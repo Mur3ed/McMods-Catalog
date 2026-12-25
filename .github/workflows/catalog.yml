@@ -1,0 +1,31 @@
+name: Build catalog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * 1'          # cada lunes: agrega packs nuevos y actualiza los existentes
+  push:
+    paths: ['addons/**', 'archivos/**']   # al subir un .mcpack/.mcaddon propio a addons/ se rehace el catalogo
+concurrency: build-catalog
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: python3 build_catalog.py 10000
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          CF_SHOTS: '600'
+      - run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add catalog.json thumbs desc shots
+          git commit -m "Update catalog" || exit 0
+          git pull --rebase origin main
+          git push
