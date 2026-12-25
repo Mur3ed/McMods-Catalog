@@ -1,0 +1,55 @@
+Boxed Up is an addon focused on cardboard-based features.
+
+Item List
+
+Cardboard
+
+The main material of the addon, used to craft other cardboard items.
+
+Cardboard Box
+
+The main feature of the addon! Use the box to capture and transport entities including entities from other addons.
+
+- Has durability: the more health the captured entity has, the more durability the box consumes when storing it
+
+- Can be enchanted with Mending and Unbreaking
+
+- If the stored entity has a name tag, its name is displayed on the box itself
+
+- The box reacts to any type of damage (players, arrows, fall damage, fire, mobs, etc.) and never destroys the stored entity:
+
+- If broken by a player, it returns as an item with the stored entity inside
+
+- If broken by any other source of damage, it opens and releases the living entity at the location
+
+- Can be rotated in 45 increments
+
+Cardboard Tube
+
+A 3D combat item with a knockback effect.
+
+Commands
+
+Type bup:config in chat to open the addon's settings menu. This is only available to world operators and does not require cheats to be enabled.
+
+Through the menu, you can add or remove entity IDs and entity families from the capture blocklist. You can also customize the cardboard box description, including whether the captured entity's name and Type ID are displayed.
+
+Translations
+
+Currently available in:
+
+- pt_BR Brazilian Portuguese
+
+- en_US English
+
+- es_ES Spanish
+
+Notes
+
+- The code from previous versions was completely rewritten for 2.0.
+
+- The new version (2.0) is not compatible with previous versions. Use it at your own risk when updating an existing world.
+
+- Found a bug? Let us know in the comments!
+
+- Have an idea that fits the addon's style? Let us know we'd love to hear it!

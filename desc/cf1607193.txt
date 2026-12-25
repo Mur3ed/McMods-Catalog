@@ -1,0 +1,69 @@
+About
+
+Builder's Wand is a survival-friendly building tool that builds lines, columns, grids, walls, connected surfaces, and simple ready-made structures. Choose a material from your inventory, click any suitable surface, and build without placing every block by hand.
+
+Features
+
+- Selectable building material choose a supported block from your inventory or copy a block directly from the world.
+
+- Five placement modes Row, Column, adjustable Grid, Wall with separate height and width, and Plane Projection.
+
+- Building blueprints a furnished medium house, a small house, an open shelter, a cheap exploration watchtower, a Stone Generator, an Enchanting Area, a Storage Shed, and a Workshop. Real build previews and material lists help you prepare.
+
+- Visual material picker block icons and the current selection in the main menu make materials easier to recognize.
+
+- Live block outlines cyan for building, red for removal, with a bounding outline for blueprints.
+
+- Survival-friendly resource use blueprints consume base blocks and crafting ingredients; the Stone Generator returns empty fluid buckets; Creative mode does not consume materials.
+
+- Safe placement existing solid blocks, liquids, plants, and other occupied positions are not overwritten.
+
+- Five-step undo history undo building or removal from the settings menu, or sneak + jump while holding the wand. Only unchanged blocks are reverted; Survival refunds and restoration use real materials.
+
+- Per-player settings mode, each modes size, material, and preview preference are saved independently.
+
+- Experimental DDUI try an alternative interface if another add-on conflicts with the usual menu. Your interface choice is saved per player.
+
+- Multiplayer friendly each player has their own configuration and undo history.
+
+How to use
+
+- Import the .mcaddon and activate both the Behavior Pack and Resource Pack in your world.
+
+- Craft the Builder's Wand at a crafting table.
+
+- Put the blocks you want to use in your inventory.
+
+- Hold the wand and sneak + use to open its settings.
+
+- Open Building Material and choose a supported block from your inventory. Select Auto: Clicked Block to use the material of the block clicked on each use. Choosing an inventory material keeps that selection fixed.
+
+- Choose a placement mode and size. Wall has separate height and width sliders. Use the action setting to switch between placing and removing blocks.
+
+- Stop sneaking and use the wand on a block face. The clicked face controls where the new blocks are placed; the selected material controls which block is placed.
+
+Experimental interface
+
+The usual interface is selected by default. Use /wand-ui to switch between it and experimental DDUI, or use /wand-ui ddui and /wand-ui json to choose one directly. The choice affects only you and is saved between sessions. Commands do not require cheats.
+
+Quick material picker
+
+While holding the wand, sneak + attack a block to select that exact block as the building material without opening the menu. The sampled block is not broken.
+
+Placement modes
+
+- Row places a straight row, up to the configured length, and stops at the first blocked position. On the top or bottom of a block, the row follows your horizontal view direction.
+
+- Column builds a vertical column upward.
+
+- Grid checks an adjustable square from 22 to 1616 and adds a layer over suitable source blocks.
+
+- Wall builds a rectangle upward and right from its bottom-left corner, with separate height and width from 2 to 16 blocks. It does not need a backing wall.
+
+- Plane Projection follows a connected solid surface and adds one layer in front of it, up to the configured block limit. Diagonal-only connections are ignored.
+
+Building blueprints
+
+Open Blueprints and choose Medium House, Small House, Shelter, Watchtower, Stone Generator, Enchanting Area, Storage Shed, or Workshop. Check the required materials and choose the available material palette, then press Use Blueprint.
+
+Aim at the top of a block: the space abov

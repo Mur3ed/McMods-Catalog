@@ -1,0 +1,47 @@
+ROOT ACCESS
+
+A prank add-on for admins: make your friends believe you have the source code of Minecraft. Change gravity, stop time, drop corrupted falling stars, corrupt someone's screen, "delete" players and bring everything back at the end.
+
+Nothing is destroyed for real: every prank undoes itself and nobody loses items. Only operators can use it; for everyone else the world just goes crazy.
+
+ROOT Terminal (new in 1.1)
+
+- Every power in menus, sorted by category: Supremacy, Corruption & Sky, Player Physics, Trolling and Fake Messages.
+
+- Pick the target from a list of players, set the duration with a slider and type messages in a text field.
+
+- Works with touch, mouse and controller. No commands or selectors to type.
+
+- Open it with sneak + use the ROOT Scepter, with /root:menu or with /scriptevent root:menu.
+
+Powers
+
+- Supremacy: Creator Mode (aura, [CREATOR] prefix and a force field), ROOT announcement, kneel, judgement, stop time (ZA WARUDO), sun cycle, Herobrine.
+
+- Corruption & Sky: corrupted falling star with a shockwave, a beautiful falling star, meteor shower, star shower, apocalypse, corrupted vision (texture, matrix, void, blood, fog).
+
+- Physics: antigravity, turbo, snail mode, freeze/unfreeze, launch, pull, swap two players, spin camera, look at me, fake lag.
+
+- Trolling: glitch, delete and restore, Elder Guardian scare, fake creeper, impossible diamond rain, shuffle inventory, fake crash, fake ban.
+
+- Fake messages: make someone talk, fake join/leave, fake op, fake achievement, fake death.
+
+- ROOT Scepter: use it on whoever you aim at; choose its mode in the menu.
+
+- Reset: undo everything at once.
+
+Install
+
+- Open the .mcaddon file (Minecraft Bedrock 1.21.100 or newer).
+
+- Turn on both packs (behavior + resources) in your world. No experiments and no cheats needed, so it also works on Realms. Other players don't need to install anything.
+
+- As an operator, type /root:menu, or /root:cetro to get the Scepter (sneak + use opens the menu). Type /root: in chat to see every command.
+
+Also on Java: Root Access (Fabric, server side).
+
+Made by Pedro Pixel Studio. Be a good (or terrible) Creator.
+
+Descricao (Portugues)
+
+Add-on de brincadeira para o admin fingir que hackeou o jogo. Na versao 1.1 tudo ficou em menus faceis (Terminal ROOT), que funcionam no toque e no controle, e nao precisa mais de experimentos. Tem estrela cadente corrompida, chuva de meteoros, apocalipse, lag falso, op falso, conquista falsa e muito mais. Abra com agachar + usar o Cetro ou /root:menu. Nada e destruido de verdade.

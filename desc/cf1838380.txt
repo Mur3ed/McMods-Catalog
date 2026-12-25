@@ -1,0 +1,113 @@
+MACES PLUS+
+
+Seven new maces for Minecraft Bedrock, from Wooden to Netherite. No jumping needed.
+
+Smash your enemies from the ground. Every mace hits like a mace should, with no fall required, no cooldown and no durability to worry about.
+
+Features
+
+- 7 new maces: Wooden, Stone, Copper, Iron, Golden, Diamond and Netherite.
+
+- Smash without jumping: every hit is a full smash attack.
+
+- Armour shredding: each hit wrecks the durability of every piece of armour the target is wearing. Higher tiers can strip armour in a few hits.
+
+- Shield breaking: hits disable shields for 5 seconds, like an axe.
+
+- Area smash: nearby mobs and players are knocked back and take splash damage.
+
+- Smash effects: the vanilla mace smash sound and shockwave play on every hit.
+
+- Block debris: the particles match the block the target is standing on, such as stone, dirt, grass, sand, planks, deepslate and netherrack.
+
+- Screen shake: a camera shake on hit that gets stronger with the tier and fades with distance.
+
+- No cooldowns: swing as fast as you like.
+
+- Unbreakable: maces never lose durability.
+
+- Vanilla-style textures: each tier is tinted to match the look of its material's other tools.
+
+- Tooltips and a Maces Plus+ group: all maces have tooltips and sit together in the Equipment tab of the creative menu.
+
+Tiers
+
+Mace
+Smash Damage
+
+Wooden Mace
+9
+
+Stone Mace
+11
+
+Copper Mace
+12
+
+Iron Mace
+14
+
+Golden Mace
+9
+
+Diamond Mace
+16
+
+Netherite Mace
+25
+
+Crafting
+
+Every mace uses the same recipe: 3 of the tier's material and 2 sticks.
+
+[ ][ M ][ M ]
+[ ][ S ][ M ]
+[ S ][ ][ ]
+
+M = material (any planks, cobblestone, copper ingot, iron ingot, gold ingot, diamond or netherite ingot)
+S = stick
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it. Minecraft will import both the behavior pack and the resource pack.
+
+- Create or edit a world and activate both packs.
+
+- If you are updating from an older version, remove the old packs first.
+
+Requires Minecraft Bedrock 1.21.90 or newer.
+
+Configuration
+
+You can change these settings at the top of scripts/main.js in the behavior pack:
+
+- splash radius and splash damage
+
+- armour damage multiplier
+
+- shield disable time
+
+- screen shake strength, length and range
+
+- whether the debris uses the target's block or the attacker's block
+
+Notes
+
+- Shield disabling puts the shield on cooldown whenever the target is holding one, because Bedrock scripts can't detect an active block.
+
+- Blocks without a matching debris particle use stone debris.
+
+- Report bugs or suggestions in the comments. Please include your Minecraft version.
+
+FAQ
+
+Do I need to jump to smash?
+No. Every hit is a smash.
+
+Can the maces break?
+No, they are unbreakable.
+
+Does it work in multiplayer?
+It should work on servers with scripting enabled, since it uses the Script API. Players need the resource pack for textures and particles.

@@ -1,0 +1,37 @@
+It is forbidden to chop down trees on bedrock. (Starting with stable 1.4, the feature that prevents losing achievements when installing this addon inside worlds was implemented.)
+
+A simple and faithful adaptation of Bedrock's classic no-punch tree-chopping system. You won't be able to chop down trees with your fists; you'll need an axe. Progress with flint tools before unlocking wooden and stone ones, just like in the original game.
+
+This version is currently based on the popular 1.12.2 version of the Java mod.
+
+Image of the campfire menu that was added in 1.4 stable.
+
+Features:
+
+You are not allowed to chop down trees to obtain wood; you must use an axe.
+
+Flint tools (pickaxe, axe, knife) that can be crafted from flint obtained from gravel and sticks.
+
+Stone, andesite, diorite, and granite are crafted from loose pieces, instead of finished blocks.
+
+Recipes for wooden and stone tools are disabled until you progress in crafting flint tools.
+
+Sheep no longer drop wool on death (shearing still works).
+
+Works with the stable scripting API; you don't need to enable or disable the beta APIs.
+
+1.26.30 Details:
+
+Compatible with the Nature, Timber Tales, and Raiyon's Tree Chopper / Capitator expansions.
+
+1.26.40 Details:
+
+At the moment there is nothing compatible (I assume it will only work with those that use vanilla blocks):/
+
+1.26.50 Details:
+
+Within stable 1.4, a beta feature was implemented that attempts to detect woods from other addons without me needing to register them inside this addon's code.
+
+Credits:
+
+This is an unofficial adaptation made by me. All credits for the original concept and design belong to AlcatrazEscapee, creator of No Tree Punching for Minecraft Java Edition (MIT License). This addon is not affiliated with or endorsed by the original author.

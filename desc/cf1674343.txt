@@ -1,0 +1,213 @@
+AFK Farm Barrels
+
+AFK Farm Barrels adds automated farm barrels that generate resources based on their type. Fuel them with Coal and let them workeven while you're offline or your game is closed.
+
+Join my discord.gg/xfThvv2MRB
+
+Features
+
+- 27 unique Farm Barrels
+
+- Works in any dimension
+
+- Uses Coal-based fuel
+
+- 3 Barrel Levels with faster production
+
+- Real-world clock for offline production
+
+- Collect drops through the barrel system or Hopper
+
+- Advanced Barrel for storing multiple farm barrels, filter loots.
+
+- Advanced Barrel is kept on death
+
+- Operator-only Admin Panel
+
+Video link will be here
+
+.... This addon is inspired from AFK farms & no more grind marketplace addons. Watch the video for more details
+
+All Farm Barrels
+
+Format: Barrel Lv.1 Time Main Loot
+
+- Bamboo 20s Bamboo
+
+- Bee 90s Honeycomb
+
+- Beetroot 25s Beetroot, Beetroot Seeds
+
+- Carrot 25s Carrot, Golden Carrot
+
+- Chicken 40s Chicken, Cooked Chicken, XP Bottle
+
+- Cobblestone 10s Cobblestone, Stone
+
+- Cow 60s Beef, Leather, XP Bottle
+
+- Creeper 75s Gunpowder, Music Discs
+
+- Dripstone 30s Pointed Dripstone, Dripstone Block, Lava/Water Bucket
+
+- Enderman 120s Ender Pearl
+
+- Fish 45s Fish, Bone
+
+- Gold 120s Raw Gold, Gold Ingot, XP Bottle
+
+- Guardian 180s Prismarine, Trim, Fish
+
+- Iron 90s Raw Iron, Iron Ingot, XP Bottle
+
+- Kelp 20s Kelp, Dried Kelp, Dried Kelp Block
+
+- Lava 180s Lava Bucket, Obsidian
+
+- Melon 35s Melon Slice, Melon Seeds, Melon Block
+
+- Moss 25s Moss Block, Pale Moss Block
+
+- Pig 50s Porkchop, Cooked Porkchop
+
+- Potato 25s Potato, Poisonous Potato, Baked Potato
+
+- Sheep 50s Mutton, Cooked Mutton, Wool
+
+- Skeleton 75s Bones, Arrows, Bow
+
+- Slime 90s Slimeball, Slime
+
+- Spider 75s String, Spider Eye, Cobweb
+
+- Sugarcane 20s Sugar Cane, Sugar, Paper
+
+- Wheat 25s Wheat, Wheat Seeds, Hay Block
+
+- Witch 240s Redstone, Glass Bottle, Spider Eye, Gunpowder, Stick, Sugar
+
+Loot tables use different weights, counts, and rolls. Some items are intentionally rarer than others.
+
+Fuel Economics
+
+All Farm Barrels use fuel based on Coal.
+
+- Coal +1 minute
+
+- Charcoal +1 minute
+
+- Coal Block +9 minutes
+
+Fuel Stacks
+
+Fuel is never wasted.
+
+Hold fuel in your hand and click the barrel to load it.
+
+If you break the barrel early, its unused time is returned as Coal.
+
+Fuel it. Farm it. Get your unused fuel back.
+
+The Handbook Author Scroll
+
+The Author Scroll is your handbook for the farm system
+
+.
+
+Craft it using:
+
+Stick + Paper + Stick
+
+Use the Author Scroll to access information and craft your first Farm Barrels.
+
+Crafting Level 1 Barrels
+
+Each Level 1 Barrel requires:
+
+- Redstone N
+
+- Clock 2
+
+- Barrel 1
+
+- Egg N
+
+- White Dye N
+
+- +1 of the barrel's first loot item
+
+The exact amount depends on the Farm Barrel.
+
+Barrel Upgrades
+
+Upgrade your Farm Barrels using Upgrade Tokens.
+
+Lv.1 Barrel + Lv.2 Token Lv.2 Barrel
+
+Lv.2 Barrel + Lv.3 Token Lv.3 Barrel
+
+Higher levels have faster production times.
+
+Advanced Barrel
+
+The Advanced Barrel eats other barrels.
+
+Kept on Death
+
+Filter out items
+
+5 Speed
+
+Absorb Barrels
+
+Click the Advanced Barrel while holding any Farm Barrel.
+
+The entry remembers the exact barrel level.
+
+Example:
+
+Bamboo Lv.3 stored as Bamboo Lv.3
+
+Not simply "Bamboo".
+
+5 Speed
+
+The Advanced Barrel runs the absorbed barrel at 5 its level's speed.
+
+Example:
+
+Bee Lv.1 90s 18s
+
+Bee Lv.2 45s 9s
+
+Bee Lv.3 30s 6s
+
+The minimum cooldown is 1 second, and production always remains fuel-bound.
+
+Player-Bound Data
+
+The Advanced Barrel's list is stored in your player data.
+
+The block only points to its owner.
+
+If another player places your Advanced Barrel, it will appear empty and idle.
+
+Filter out items
+
+The advance barrel provide filter option so your chest doesn't full with junk.
+
+Kept on Death
+
+The Advanced Barrel is not lost when you die.
+
+Lost-Item Recovery
+
+If something goes wrong, use:
+
+/scriptevent af:reset_advance [player]
+
+This clears the one-per-player lock.
+
+It can also optionally be used for a named player and is available through the Admin Panel.
+
+Real-World O

@@ -1,0 +1,23 @@
+Senja Blockstate Wand
+
+Senja Blockstate Wand brings Java Edition's famous debug stick to Minecraft Bedrock: a single wand that lets you edit the block states of any block, right in the game. Perfect for builders, map makers, and redstone engineers who want exact control over how blocks look and behave.
+
+How to use
+
+- Tap a block cycles the value of the currently selected property, for example waterlogging a chest, lighting a furnace, or turning a ladder.
+
+- Long-press a block selects the next property of that block to edit.
+
+- Sneak + tap a block opens the Block Viewer: block ID, coordinates, redstone power, every property state, and block tags.
+
+- Tricky blocks handled waterlogged blocks, pistons, observers, repeaters, and comparators update correctly.
+
+How to get it
+
+- Type /give @s senjacraft:blockstate_wand, or find it in the Creative inventory.
+
+Requirements
+
+- Minecraft Bedrock 26.60 or higher.
+
+- No experiments needed built on the stable Script API only, and achievements stay enabled.

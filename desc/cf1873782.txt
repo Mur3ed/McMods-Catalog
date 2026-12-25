@@ -1,0 +1,53 @@
+english
+
+Java Regen: Food Hearts by PyronMC
+
+Bring Java-style natural regeneration to Bedrock, with Minecraft's pixel art heart and a visual guide to each food's estimated healing.
+
+How regeneration works
+
+- With 20/20 hunger points and available saturation, the pack heals up to 1 HP (12 ) every 10 ticks (0.5 seconds). Each HP costs 1.5 saturation points.
+
+- At 18/20 hunger points or higher, slow natural regeneration heals 1 HP (12 ) every 80 ticks (4 seconds) when the fast condition is not active.
+
+- At full health, no saturation or exhaustion is spent. Below 18 hunger points, natural regeneration stops.
+
+- Food does not heal instantly: it restores hunger and saturation. Available saturation fuels fast-healing pulses. Golden Apple effects and other food effects are separate from the saturation estimates below.
+
+Java food values and estimated healing
+
+The image shows the hunger and saturation values of each food, along with its estimated healing and healing time under Java Edition rules.
+
+The calculation is HP = saturation 1.5, hearts = HP 2, and time = HP 0.5 seconds. These are theoretical maximums: hunger and saturation caps, your current saturation, missing health, food effects, and Bedrock food data can all change how much healing is actually available.
+
+The Saturation Stew figure includes the effect. Actual saturation is limited by the hunger level, so the full listed value is not guaranteed to fit in the bars. Regular Suspicious Stew gives 6 hunger points and 7.2 saturation; the flower effect is added separately.
+
+Accuracy note
+
+The image uses Java Edition values documented by the community-maintained [Minecraft Wiki food reference](https://minecraft.wiki/w/Food); it is not an official Mojang table. The [official Java 1.20.5 notes](https://feedback.minecraft.net/hc/en-us/articles/26136167989005-Minecraft-Java-Edition-1-20-5-Armored-Paws) explain food components and the meanings of nutrition and saturation, but do not publish the complete table for all vanilla foods.
+
+The pack reproduces Java-style regeneration rules, while Bedrock keeps its own behavior for eating food and applying effects. In particular, Bedrock food values differ from Java for dried kelp, sweet berries, and glow berries. The hearts in the image are Java reference estimates; they do not guarantee that each Bedrock food grants exactly the same saturation as in Java.
+
+espanol
+
+Java Regen: Food Hearts by PyronMC
+
+Lleva la regeneracion natural estilo Java a Bedrock, con el corazon pixel art de Minecraft y una guia visual de curacion estimada para cada alimento.
+
+Como funciona la regeneracion
+
+- Con 20/20 puntos de hambre y saturacion disponible, el pack cura hasta 1 HP (12 ) cada 10 ticks (0.5 segundos). Cada HP cuesta 1.5 puntos de saturacion.
+
+- Con 18/20 puntos de hambre o mas, la regeneracion natural lenta cura 1 HP (12 ) cada 80 ticks (4 segundos) cuando no esta activa la condicion rapida.
+
+- Con la vida completa no se gasta saturacion ni agotamiento. Por debajo de 18 puntos de hambre, la regeneracion natural se detiene.
+
+- La comida no cura al instante: restaura hambre y saturacion. La saturacion disponible financia los pulsos de curacion rapida. Los efectos de las manzanas doradas y otros efectos de comida son independientes de la estimacion de saturacion de abajo.
+
+## Valores de comida Java y curacion estimada
+
+La imagen muestra los valores de hambre y saturacion de los alimentos, junto con la curacion y el tiempo estimados segun las reglas de Java Edition.
+
+El calculo es HP = saturacion 1.5, corazones = HP 2 y tiempo = HP 0.5 segundos. Son maximos teoricos: los limites de hambre y saturacion, la saturacion que ya tengas, la vida faltante, los efectos de la comida y los datos de alimentos de Bedrock pueden cambiar cuanto se aprovecha realmente.
+
+La cifra del estofado con efecto Saturacion incluye el efecto. La saturacion real esta limitada por el nivel de hambre, asi que no se garantiza que todo ese valor quepa en las barras. El estofado sospechoso 

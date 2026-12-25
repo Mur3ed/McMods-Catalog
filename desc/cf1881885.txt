@@ -1,0 +1,127 @@
+Easy Builder - Building Helper Add-On
+
+Place and break blocks in lines, walls, floors, spheres, domes and more, all at once.
+Click a starting point and the shape follows your crosshair. Click again to build it. With mirrors and arrays, symmetrical buildings and rows of identical pillars take seconds.
+
+Inspired by the popular Java Edition mod Effortless Building, Easy Builder brings the same feel to Bedrock Edition.
+
+Features
+
+15 build modes
+
+Normal / Normal+ / Line / Wall / Floor / Diagonal Line / Diagonal Wall / Slope Floor / Cube / Circle / Cylinder / Sphere / Pyramid / Cone / Dome
+
+- First click sets the start. The second click finishes the shape; 3D shapes use a third click for the height
+
+- An outline shows exactly where blocks will go before you confirm
+
+- The action bar shows width depth height, block count and how many blocks you have
+
+- Options: hollow, skeleton, line thickness, circles from the center, and more
+
+Mirror, Array and Radial Mirror
+
+- Mirror: build mirrored copies across X, Y and Z at the same time
+
+- Array: repeat what you build at a set offset
+
+- Radial Mirror: rotate copies around a center in 216 slices (optionally alternating)
+
+- Stairs, slabs and other directional blocks are turned and flipped correctly in every copy
+
+- Works in Normal mode too, one block at a time
+
+Area breaking
+
+Break blocks in the same shapes you can build.
+
+Undo / Redo
+
+Up to 30 steps. In survival, undoing gives your blocks back.
+
+Randomizer Bag
+
+Register the blocks in your hotbar, and the bag places them at random, weighted by how many you hold. Great for natural-looking paths and walls.
+
+Balanced for survival
+
+- Blocks come from your inventory (the action bar turns red when you are short)
+
+- Reach Upgrades raise how much you can build at once
+
+Level
+Blocks at once
+Reach
+
+None
+64
+8
+
+Reach Upgrade I
+256
+16
+
+Reach Upgrade II
+1024
+32
+
+Reach Upgrade III
+4096
+64
+
+- Area breaking costs hunger and tool durability for every block, and stops at hunger 6 (where sprinting stops)
+
+- Blocks that drop nothing by hand, like stone and ores, need a pickaxe of the right tier (dirt and wood break with anything)
+
+- If not every block could be placed or broken, you are told how many and why
+
+How to use
+
+- Craft a Builder's Wand (a gold ingot on a stick). Modes and modifiers work while the wand is in your inventory
+
+- Use the wand (or sneak twice) to open the menu and pick a mode
+
+- Hold a block, right-click to set the start, aim to shape it, and right-click again to build
+
+Input
+Action
+
+Use the wand / sneak twice
+Open the menu
+
+Right-click
+Set a point / build
+
+Left-click
+Area break (cancels a selection in progress)
+
+/eb:menu /eb:undo /eb:redo /eb:mode <mode>
+The same from commands
+
+Recipes
+
+Builder's Wand: gold ingot + stick
+
+Reach Upgrade I: ladder + 4 iron ingots + 4 redstone
+
+Reach Upgrade II: Reach Upgrade I + 4 redstone blocks + 4 gold ingots
+
+Reach Upgrade III: Reach Upgrade II + 4 ender pearls + 4 diamonds
+
+Randomizer Bag: string (top middle) + 6 leather (in a U shape)
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.70 or later
+
+- No experimental toggles (Beta APIs) needed
+
+- Works in multiplayer and Realms (settings and previews are per player)
+
+- English and Japanese
+
+Notes
+
+- Two-block-tall blocks and blocks that change shape when placed (doors, beds, signs...) are placed the normal way
+
+- Easy Builder is an original work inspired by Effortless Building; it uses none of the original mod's code or art

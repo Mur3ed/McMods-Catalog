@@ -1,0 +1,43 @@
+Totem Utilities [1.0.0]
+
+Ever wondered how many times you've been saved by a Totem of Undying? Totem Utilities keeps track of your saves and displays a color-coded counter beside your name, making every close call visible to you and other players.
+
+The counter resets when you die, leave the world, or exceed 100 activations. Use the built-in commands to check or reset your counter, while admin can also reset individual players or someone else.
+
+- Install the Add-on: Import the Totem Utilities .mcpack file into Minecraft: Bedrock Edition
+
+- Activate the Behavior Pack: Open your world's settings, go to Behavior Packs --> My Packs, and activate Totem Utilities
+
+- Enable Beta APIs: In your world settings, open Experiments and enable Beta APIs
+
+- The counter increases by 1 whenever a Totem of Undying successfully saves you from death
+
+- Your counter appears beside your name, with colors changing according to the number of Totems used
+
+- The counter resets when you die, leave the world, or exceed 100 activations. After reaching 100, the next activation resets it to 0
+
+Command
+Description
+Permission
+
+/totemc
+View your current Totem Counter in chat and the action bar
+All players
+
+/resettc
+Reset your own counter
+All players
+
+/resettc <player>
+
+Reset a specific player's counter
+
+Admin for other players
+
+Note: To grant admin access, give a player the admin tag using: /tag <player> add admintc Players without the admin tag can only reset their own counters.
+
+This add-on might not work if used in conjunction with gamertag utilities or other add-ons that also modify gamertag assets
+
+Have questions, feedback, or ideas to share? Join our Discord community to connect with other members, get help with our projects, report issues, share suggestions, and stay updated on the latest news, releases, and improvements
+
+Discord Community: Zepai Community

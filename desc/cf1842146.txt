@@ -1,0 +1,81 @@
+Fluidity Guardian Universal Performance Guardian
+
+Discover Fluidity Guardian, an addon designed to improve performance management in Minecraft Bedrock, whether you play in vanilla worlds or use multiple addons.
+
+Designed for both players and addon developers, Fluidity Guardian provides a lightweight, adaptive, and customizable performance management system.
+
+Main Features
+
+- Real-time TPS monitoring.
+
+- Automatic lag detection.
+
+- Dynamic adjustment of processing budgets.
+
+- In-game configuration menu.
+
+- Persistent configuration settings.
+
+- Lightweight and standalone operation.
+
+- No continuous terrain scanning.
+
+- No automatic removal of items or entities.
+
+Three Performance Modes
+
+Automatic: Dynamically adjusts performance limits based on world performance.
+
+Economy: Reduces unnecessary calculations in compatible addons.
+
+Ultra Economy: Applies stronger limitations for lower-powered devices.
+
+Vanilla Minecraft Compatibility
+
+Fluidity Guardian includes optional settings that dynamically adjust random tick speed and natural mob spawning when the world experiences performance issues.
+
+Original settings are restored when performance recovers. These options are disabled by default to preserve normal survival gameplay and farm functionality.
+
+Complete Developer Kit
+
+Fluidity Guardian is also designed for integration with other Minecraft Bedrock addons.
+
+A complete development kit is included, featuring:
+
+- Fully accessible, unobfuscated source code.
+
+- Customizable configuration files.
+
+- Installation and programming tutorials.
+
+- Ready-to-use integration examples.
+
+- Cross-addon communication system.
+
+- Adaptive terrain generation management.
+
+- Particle and vegetation optimization.
+
+- Mob spawning management.
+
+- Dynamic scripted task management.
+
+Developers can make their own systems performance-aware without having to build an entire performance controller from scratch.
+
+Technical Information
+
+- Version: 1.1.0
+
+- Minecraft Bedrock: 1.26.50+
+
+- No beta APIs required.
+
+- Compatible with vanilla Minecraft.
+
+- Designed for integration with other addons.
+
+- Lightweight and customizable.
+
+Fluidity Guardian does not directly modify Minecraft's graphics engine or guarantee higher FPS. Its effectiveness depends on your world, device, configuration, and compatible addons.
+
+Fewer unnecessary calculations, smoother gameplay, smarter addons, and better control over your Minecraft experience.

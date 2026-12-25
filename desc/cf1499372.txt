@@ -1,0 +1,21 @@
+BNPC (Bedrock NPC Add-on)
+
+BNPC is a dedicated add-on for Minecraft Bedrock Edition that allows players to create interactive NPCs, bringing life and functionality to any world or server.
+
+Key Features:
+
+Dynamic Interaction: NPCs automatically track and look at players within an 8-block radius, significantly enhancing immersion.
+
+Custom Nametags: Fully customize display names with various colors and unique text to fit your theme.
+
+Command Execution: Assign specific commands to NPCs. When a player interacts with them, the NPC can execute actions such as teleporting, giving items, or opening shops.
+
+Simple Management: Easily spawn or remove NPCs with streamlined tools.
+
+Admin System:
+
+The add-on features a secure administration mode controlled via tags. To gain access, simply use the command:
+
+/tag @s add admin
+
+Once authorized, admins can sneak and click on an NPC to open advanced configuration menus, allowing for deep editing and command adjustments.

@@ -1,0 +1,65 @@
+Functional Rope v1.4
+
+Functional Rope adds climbable, dyeable, and functional ropes to Minecraft Bedrock complete with hanging decorations, customizable 3-layer banners with a Banner Loom menu, 3D mob heads, interactive flower pots, upgraded pulley lifts with hopper-compatible chests, wind charge & projectile reactions, and redstone-controlled powered ropes.
+
+Crafting
+
+- Rope: 3 String placed diagonally on a crafting table (1 rope = 3 blocks of length).
+
+- Powered Rope: 1 Rope + 1 Redstone Dust (shapeless).
+
+- Hanging Banner: 1 String above 2 Wool (any color) in a vertical column.
+
+- Pulley Lift: 2 Rope (top left & top right) + 3 Planks across the bottom row.
+
+- Pulley Lift with Chest: 1 Pulley Lift + 1 Chest (shapeless).
+
+Placing & Dyeing
+
+- Use a rope on a fence, wall, or iron/copper bars to carry the end like a lead.
+
+- Use it on another post to string the rope between them (up to 32 blocks apart).
+
+- Use it on the same post, a block below, or in the air to let it hang straight down (up to 32 blocks). Sneak + Use hangs it immediately.
+
+- Use a rope on an existing hanging rope (or a block below it) to extend it further.
+
+- Dyeing: Hold any dye and use it on a rope to colour the whole rope. Sneak + Use with the same dye to wash it back to natural.
+
+- Removing (2-Step Safety): Sneak + Use or Sneak + Hit twice within 4 seconds to remove a rope and refund its itemspreventing accidental breaks when editing nearby decor. Breaking, exploding, or pushing an anchor post also drops the rope and anything hanging on it.
+
+Climbing
+
+- Stand next to any rope and hold Jump to climb (you can climb right over the top of the fence).
+
+- On a hanging rope, you hold in place automatically; hold Sneak to climb down.
+
+- On a strung rope, you hang from it and walk along the line; hold Sneak to sink.
+
+- Press Jump + Sneak together to let go. Fall protection stays active near ropes and until you land.
+
+Tension
+
+Use the rope item on any strung rope to cycle between tight, normal, and loose. You can aim at any part of the rope, and the current tension appears above your hotbar.
+
+Hangables
+
+Hold a supported item and use it on a rope to hang it (Sneak + Use to place the block normally instead). Hit a hanging item to take it back off.
+
+- Light Sources: Lantern, Soul Lantern, all 4 Copper Lanterns (and waxed variants), Jack o'Lantern (faces you), Sea Lantern, Glowstone, Torch, Soul Torch, and all 17 Candles.
+
+- Banners & Banner Loom: Hang vanilla banners or the craftable Hanging Banner. Sneak + Right-Click a hung banner (or Sneak + Use a Hanging Banner in hand) to open the Banner Loom with 3 stackable pattern layers, all 43 vanilla patterns, 16 colors, grouped categories with icons, and an Apply To dropdown (this banner, banners beside it, or all banners on the rope). Right-click with any dye to quickly change its base color. Designs stay saved when taken down.
+
+- Mob Heads: Hang Skeleton, Wither Skeleton, Zombie, Creeper, Piglin, Dragon, and Player heads using full 3D vanilla models and textures.
+
+- Bell: Use, hit, or shoot with a projectile to ring it with a swing animation; Sneak + Hit to remove it.
+
+- Interactive Flower Pot: Right-click with any flower, sapling, mushroom, cactus, azalea, chorus flower, or bamboo (36 plants supported) to plant it. Use an empty hand to take the plant out.
+
+- Wind Charge & Projectile Reactions: Shooting a bell rings it, hitting a banner makes it whip in the breeze, and detonating a Wind Charge near a rope rings nearby bells and sends a strong gust through nearby banners.
+
+Pulley Lifts & Powered Rope
+
+- Pulley Lift: Use on any hanging rope (at least 3.5 blocks long) to attach an iron-bound oak carriage with safety railings and a gold pulley wheel. Right-click to ride Forward / Jump goes up, Back goes down, Sneak gets off. Sneak + Hit removes the lift.
+
+- Pulley Lift with Chest: Adds a 27-slot storage chest (Sneak + Right-click to open), aligned to the block grid for full Hopper supporthoppers pointing into the chest load it

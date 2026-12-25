@@ -1,0 +1,101 @@
+6 MONTHS IN THE MAKING: This is my biggest and most ambitious Add-On yet, so there's a lot to go over.
+
+Pack Contents:
+
+There are 18 different car models in this Add-On:
+
+Car List:
+
+- Lamborghini Aventador LP700-4
+
+- Alfa Romeo 4C Spyder
+
+- BMW E46 M3 GTR
+
+- McLaren 720s
+
+- Lamborghini Aventador SVJ
+
+- Ferrari LaFerrari
+
+- McLaren P1
+
+- Lamborghini Centenario
+
+- Pagani Zonda Cinque
+
+- Lamborghini Huracan
+
+- Aston Martin V8 Vantage
+
+- BMW M4 F82
+
+- Lamborghini Huracan Performante
+
+- Ferrari 458
+
+- Bugatti Chiron
+
+- Koenigsegg Agera R
+
+- Porsche 911 GT3RS (992)
+
+- BMW M4 GTS
+
+You may notice a few cars I have released previously, and the versions in this pack are completely remodeled and updated. More detail, better style, more consistent. Here's a photo showcasing the collection:
+
+You may be wondering if, like my aircraft pack, I traded the individual customization for multiple models. Rest assured, the many customization options are still available...
+
+Car Customization:
+
+CUSTOMIZATION TOOLS!!!
+
+Obtained via the creative equipment tab (it looks like a wrench) or the command:
+/give @s supercars:customizer
+This tool will allow you to customize every car in the Add-on (except the M3 GTR). To use it? simply right-click/eat the tool while close to your car of choice, or while facing the car and it opens the customization menu. In this menu, you can choose color and interior options, as well as adjust the rear wing for compatible cars.
+
+Cars with adjustable wings:
+
+- Centenario
+
+- McLaren P1
+
+- McLaren 720s
+
+- Bugatti Chiron
+
+New Physics System:
+
+You may notice that driving the cars is different than all of my previous Add-Ons. This is due to my migration from Blockbench Entity Wizard based code into Mojang's Script API system. This has unlocked lots of cool new features for current and upcoming projects.
+
+How does it work?
+
+Cars no longer steer by looking as they would when they had 'horse' code. Now, cars are entirely controlled with WASD, or the joystick for mobile/console players. This means you are free to move the camera while inside the car without causing it to move or rotate. This system has been tuned to allow you to turn sharper at lower speeds, so its easier to maneuver the car through tight spaces like parking spots or garages.
+
+Throttle systems are also updated. Now, rather than immediately reaching full speed by pressing W, the cars gradually accelerate to their full speed. Steering will also slightly slow the cars down from their top speed. Cars will also coast for a duration after you let off throttle.
+
+Sounds?
+
+My previous sound system relied on Mojang's built in step sounds, replacing them with an engine rev sound. In experimenting with the new throttle system, a new sound system was built into the throttle controller, so the engine gets higher pitched as you speed up. Also, cars now have startup sounds, as well as idle sounds. (These sounds appear to be quieter on my laptop speakers than my headphones or iPhone, so if you can't hear them it might just be your speaker choice.)
+
+PBR Compatibility?
+
+These new cars remain fully PBR compatible, with reflective paint, matte interiors, and glowing lights for vibrant visuals users, and despite their entirely refreshed driving system, they still remain consistent with my 2026 style, and fit perfectly with Add-Ons like the E46 and the Maybach GLS.
+
+FAQ:
+
+Is that it?
+
+Maybe... I have an idea for subpacks if I want to release another supercar or two. This new system is much faster to add customization to.
+
+Can you add _____ to the Add-On?
+
+I don't know.
+
+Still no crafting recipes?
+
+No crafting recipes. However, I have made all of the cars drop their spawn eggs so that if you do summon one in survival mode you won't lose it when it dies. I still think its cheating to have cars in survival anyway so just turn cheats on if its that deep.
+
+Is this backwards compatible with your old Add-Ons?
+
+Maybe? I haven't tested any. The packs that have older versions of cars that got revamped

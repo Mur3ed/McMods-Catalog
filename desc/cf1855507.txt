@@ -1,0 +1,66 @@
+PvP Arena Pro
+
+Everything you need to run a PvP map, in one add-on. Pick a kit, fight a smart bot, duel a friend in rounds, and reset the arena with one button.
+
+Features
+
+5 Pro Kits
+
+Sword, Mace, Crystal, Minecart and Elytra kits. Each comes with enchanted netherite armor, a Lunge spear, potions, golden apples, ender pearls, totems and food.
+
+Smart PvP Bot
+
+- Uses a custom player skin and 4 difficulties: Easy, Normal, Hard, Extreme
+
+- Strafes, aims, crits, backs off and heals like a real player
+
+- Hard and Extreme mirror the kit you picked: mace combos with wind charges, crystal and TNT-minecart blasts, bow shots, cobweb traps, spear lunge, pearls and unlimited totems
+
+- Turn it ON/OFF and pick the difficulty from an on-screen menu
+
+1v1 Duels
+
+- Pick any player online, choose Best of 1/3/5/7/9 and a kit
+
+- Opponent gets an Accept / Decline menu
+
+- 5-second countdown, round scores in chat, and a final winner announcement with fireworks
+
+Arena Tools
+
+- Save your arena once, repair it with one button (only changed parts are rebuilt, so it is fast)
+
+- Water control: clear arena water or block water buckets
+
+Extras
+
+Welcome title and sound, kill feed, clean chat (no command spam), clickable-style link menu for your YouTube and Discord.
+
+Setup
+
+- Import the .mcaddon and enable BOTH packs (Behavior + Resource) in your world.
+
+- Turn cheats ON and give yourself admin: /tag @s add admin
+
+- Stand in your arena (in its original state) and run: /scriptevent pvp:arena save
+
+- Put the commands below in command blocks with buttons.
+
+Commands (use with command blocks)
+
+Kits: /execute as @p run scriptevent pvp:kit <sword|mace|crystal|minecart|elytra>
+Bot: /execute as @p run scriptevent pvp:bot toggle
+Duel: /execute as @p run scriptevent pvp:duel
+Repair: /scriptevent pvp:arena repair
+Water: /scriptevent pvp:water clear
+Welcome: /scriptevent pvp:welcome
+Links: /execute as @p run scriptevent pvp:links
+Set links: /scriptevent pvp:setlink youtube <your link>
+
+Notes
+
+- The bot only attacks players in Survival or Adventure mode.
+
+- Duel spawn points can be set with /scriptevent pvp:duel pos1 and pos2.
+
+- The bot has no full pathfinding, so it works best in open arenas.

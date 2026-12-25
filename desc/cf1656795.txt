@@ -1,0 +1,99 @@
+Twixxel's Stalkers Horror Addon for Minecraft Bedrock
+
+A horror addon inspired by Twixxell-style stalkers. Creepy entities that watch, freeze, transform, and hunt the player.
+
+Features
+
+Stalker
+
+Freezes when you look at it. Moves and attacks when you look away.
+
+Tormentor Window
+
+Appears near glass and windows.
+
+Tormentor
+
+Spawns far from the player. Applies Darkness and disappears when approached. Does not attack.
+
+Stalker Hunter Shadow Stalker
+
+Appears in the distance as Stalker Hunter. If you stare at it, it transforms into Shadow Stalker and attacks no matter if you look at it or not.
+
+Quadrupedal Stalker
+
+Spawns near trees. Applies Darkness and vanishes when you get close.
+
+Stalker Hand
+
+Spawns near wooden ladders. Freezes when looked at, attacks when you look away.
+
+Mirror Stalker / Cross variants
+
+Additional creepy forms with unique appearances.
+
+Rare natural spawn. Designed for a tense horror atmosphere.
+
+Requirements
+
+- Minecraft Bedrock Edition
+
+- Beta APIs / Experimental features must be enabled
+
+Summon commands
+
+/summon twixxel:stalker
+
+/summon twixxel:tormentor
+
+/summon twixxel:horned_stalker
+
+/summon twixxel:cross_stalker
+
+/summon twixxel:shadow_cross
+
+/summon twixxel:mirror_stalker
+
+/summon twixxel:quadrupedal_stalker
+
+/summon twixxel:stalker_hand
+
+Installation
+
+1. Download the .mcaddon file
+
+2. Open it to import into Minecraft
+
+3. Create a world and enable Beta APIs
+
+4. Activate both the Behavior Pack and Resource Pack
+
+Notes
+
+This addon is in active development. Feedback is welcome.
+
+Author: sergey
+
+https://www.youtube.com/@Twixxel_lesgo
+
+Credits / Inspiration
+
+This addon is inspired by the horror style and stalker concepts popularized by Twixxel on YouTube:
+
+https://www.youtube.com/@Twixxel_lesgo
+
+It is NOT an official port and is NOT affiliated with Twixxel.
+
+How this project is different:
+
+- Original Bedrock Edition addon (not a Java mod conversion)
+
+- Custom entities, behaviors and scripts written for Bedrock
+
+- Unique stalkers: Stalker Hunter Shadow Stalker transform, Tormentor, Quadrupedal Stalker, Stalker Hand, etc.
+
+- Original textures and mechanics adapted for Minecraft Bedrock
+
+All code, behaviors and packaging for this Bedrock version are original work by the author (sergey / Serg_747463).
+
+Fan-inspired content only. All rights to the original concept belong to their respective owners.

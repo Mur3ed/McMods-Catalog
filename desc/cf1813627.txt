@@ -1,0 +1,45 @@
+TC Spawner Upgrade - Vanilla Spawner, Fully Tuned
+
+Turn a vanilla mob spawner into a configurable mob farm without adding a single custom block or item. Sneak with the matching vanilla item and the spawner records one more upgrade; the floating text tells you what it is doing.
+
+Features
+
+Seventeen Stats, One Item Each
+
+Spawn count, delays, mob limit, player and spawn ranges, health, echoing, redstone control, player requirement, youthful, burning, rooted, invisible, explosive, resistant and detailed text. Upgrades unlock only after the spawner is identified. Quartz reverses the last numeric change when used on the spawner. Netherite Ingot adds a slot: base 3, maximum 6. Every stat away from default uses one slot and returning to default frees it.
+
+Expanded Floating Text
+
+A Name Tag expands each changed stat from its short chip to a full label while unchanged stats stay hidden; Silk and free slots stay visible. Compact mode keeps five short chips. Both directions consume one tag.
+
+Cumulative Mob Detection
+
+A spawner without a recorded mob counts every supported mob that appears within five blocks. Each mob is tagged once, the count only grows, and fifteen of one species lock the spawner to that mob. A one-line [n/15] counter floats above the block and clears its window after three minutes.
+
+Its Own Spawn Engine
+
+Once the mob is known, the vanilla block becomes a quiet copy and the addon runs the cycle itself, so count, delay, ranges, effects and the mob limit are exact. Every spawned mob is tagged to its spawner, so the limit counts only that spawner's living mobs, while spawn range only decides how far new mobs can appear. Active upgrades also emit a few gentle particles around the block while a player is close.
+
+Silk Recovery
+
+Break with Silk Touch or a silk core to keep the mob and all 17 stats inside the dropped spawner. Place it again to restore the quiet block, the marker and every upgrade. Without Silk the block and its stats are lost.
+
+Player and Operator Menus
+
+Sneak with an empty hand to open Break, Info, Items, Language and Close. Info shows live progress, slots and installed stats; Items is a six-page colored guide to every stat and special item with current values and effects. Language switches English or Vietnamese per player. Operators get /tc:spawner for maintenance: Probe, Repair, Purge, Resync, a per-player Scan Debug action bar and a read-only Scan Dump.
+
+Installation and Compatibility
+
+Add the behavior and resource packs to your world. No experimental toggles or Beta APIs are required. Works in single player, multiplayer and Realms.
+
+- Note: Achievement friendly on Minecraft Bedrock
+
+Links and Support
+
+- Ko-fi: https://ko-fi.com/toancao
+
+- YouTube: https://www.youtube.com/@toancaomc
+
+- Discord: https://discord.gg/WP75Uxbsrq
+
+- CurseForge: https://www.curseforge.com/members/toancao/projects

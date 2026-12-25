@@ -1,0 +1,51 @@
+Easy Build Copy
+
+Select, copy, rotate, mirror, paste, fill and replace whole builds with one wand build spheres, domes, cylinders, pyramids, cones and arches in seconds sculpt the land from afar with Brushes and now draw bridges, rails, pipes and walls with Lines & Curves. No experimental toggles. No commands. Works in Creative, Survival and Multiplayer.
+
+Requires Minecraft Bedrock 1.21.90 or newer. Activate both the Behavior Pack and the Resource Pack.
+
+New in version 1.7.0 Facade
+
+- Facade (Edit Area > Facade) select a box and it becomes a building shell: outer walls with windows, a floor slab every storey and a roof. Blocks inside the rooms are left as they are.
+
+- Three window styles Window grid (windows with pillars between them), Ribbon windows (one long band per storey) and Curtain wall (all glass with only the floor lines).
+
+- Your blocks and sizes wall block and window block from your hotbar or the block you look at, storey height 3 to 8, window width 1 to 8, pillar width 1 to 4. The grid is centred and mirror-symmetric on every wall, with solid corner columns.
+
+- Floor slabs and the roof can be switched off, and "only fill empty space" keeps what is already there. Undo and redo like every edit; big buildings are built in the background and can be stopped at any time.
+
+New in version 1.6.0 Block Text & Block Mix
+
+- Block Text (main menu, Creative) type a text, then right-click a block to stamp it in blocks: shop signs, base names, titles, floor labels and arrows in seconds.
+
+- Clean 5 7 pixel font letters A-Z, digits 0-9 and . , ! ? - : ' " & + / ( ) # = % * @ $. Lower case is stamped as capitals.
+
+- Standing or flat Standing: the letters face you, reading left to right as you see them. Flat on the ground: the tops of the letters point away from you, for floors, roofs and map labels.
+
+- Several lines with "|" (for example WELCOME|TO MY BASE), letter size 1 to 8, thickness 1 to 8 and letter spacing 0 to 4. A yellow preview shows the size and place of the text before you click.
+
+- Right-click again to stamp the same text somewhere else. Sneak + right-click opens the text menu: Stamp here, Change the text, Undo, Redo, Stop.
+
+- Block Mix (Edit Area > Fill) pick up to two extra blocks and their share in percent, and they are scattered at random through the fill: stone bricks with cracked and mossy stone bricks for an old castle wall, grass with coarse dirt and moss for natural ground, or mixed concrete for a modern facade.
+
+- Works with every fill shape (solid, walls only, hollow box) and with "only fill empty space", which keeps every block that was already there. Like every edit it can be undone and redone, and big fills run in the background, show the time left and can be stopped at any time.
+
+- All new text in 10 languages.
+
+New in version 1.4.0 Lines & Curves
+
+- Lines & Curves (main menu, Creative) right-click blocks to set points, up to 128 blocks away, then build a line through them. Bridges, rails, roads, pipes, cables, walls and tunnels in seconds.
+
+- Smooth curve or straight lines a curve passes through every point; straight lines go point to point. Up to 32 points per line.
+
+- Round, square or wall a round or square beam 1 to 17 blocks thick, or a wall standing on the line (up to 32 high). Round and square lines can be hollow for pipes and tunnels, with open ends.
+
+- Teal preview of the path before you build. Sneak + mouse wheel changes the thickness. Option to fill only air and water.
+
+- The next line starts where the last one ended, so long routes are easy. Every line can be undone and redone.
+
+New in version 1.3.0 Brushes
+
+- Brushes (main menu, Creative) pick a brush, then right-click to use it on the block you look at, up to 128 blocks away. Made for hills, valleys, caves, paths and quick detail work.
+
+- Five actions Add (fills only air and water), Paint (changes only blocks that are already there), Erase, Smooth (rounds off bumps and fills small dips) and Paint surface (only the top blocks; grass and flower

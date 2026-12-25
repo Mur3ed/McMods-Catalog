@@ -1,0 +1,101 @@
+Everlume: Dynamic Lighting Add-on
+
+Bring your light with you! Hold a torch, lantern, or other light source and watch your surroundings light up as you explore. Works with both your main hand and off-hand, and even dropped light items glow!
+
+No Experimental Features required. Achievement-friendly! Play with dynamic lighting without sacrificing your world's achievements.
+
+Features
+
+- 60+ Supported Items: Torches, lanterns, candles, Glowstone, Sea Lanterns, End Rods, Froglights, Shroomlights, and many more, each with its own brightness.
+
+- Main Hand & Off-Hand: Light follows the item you're holding. If both hands have light sources, the brighter one takes priority.
+
+- Easy Off-Hand Gesture: Sneak + use a torch or lantern in the air to move it to your off-hand. No special items needed.
+
+- Dropped Item Lighting: Items that emit light also illuminate the area when dropped. Light disappears when they're picked up or despawn.
+
+- Underwater Lighting: Lanterns, Sea Lanterns, Glowstone, and Sea Pickles continue glowing underwater.
+
+- Fits Tight Spaces: Works in caves, 1x1 tunnels, ladders, vines, and more without replacing existing blocks or plants.
+
+- Stable Lighting: Smooth transitions with minimal flickering, even when switching light sources.
+
+- Multiplayer Support: Designed to handle multiple players and dropped items without unnecessary block updates.
+
+- Automatic Cleanup: Removes temporary lights when they're no longer needed and cleans up leftovers after unexpected shutdowns.
+
+Performance Presets
+
+Choose the setting that works best for your device.
+
+Preset
+Recommended For
+Performance
+
+Low
+Older phones and weaker devices
+Fewer updates, up to 4 dropped items
+
+Balanced
+Most devices (Default)
+Smooth performance, up to 8 dropped items
+
+Maximum
+Powerful devices
+Frequent updates, up to 16 dropped items
+
+The add-on automatically prioritizes brighter dropped items when the limit is reached.
+
+The Everlume Prism
+
+Your personal settings item! You receive one when joining a world for the first time, or craft one using 1 Torch + Glowstone Dust.
+
+Use the Prism to access:
+
+- Lighting: Toggle dynamic lighting, dropped-item lighting, and maximum brightness.
+
+- Hands: Customize main-hand and off-hand lighting.
+
+- Performance: Switch between Low, Balanced, and Maximum.
+
+- Help & Repair: Clear active lights, remove leftovers, or reset settings.
+
+All settings are saved individually for each player.
+
+How to Install
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft Bedrock Edition.
+
+- Activate both the Behavior Pack and Resource Pack in your world.
+
+- Join your world and hold any supported light source.
+
+- Enjoy exploring with dynamic lighting!
+
+Compatibility
+
+- Minecraft Bedrock Edition (Mobile & PC).
+
+- Tested on Minecraft 26.50.
+
+- Uses the stable Script API.
+
+- No Experimental Features required.
+
+- Achievement-friendly. Achievements remain enabled.
+
+- Copper torches and lanterns require a game version that supports them.
+
+Note: Disable other dynamic lighting add-ons to avoid conflicts.
+
+Known Limitations
+
+- Light moves in block-sized steps due to Minecraft's lighting system.
+
+- The Low preset may have a slight lighting delay when sprinting.
+
+- Console and Realms compatibility have not been tested.
+
+- Everlume uses invisible light blocks. Before removing the add-on, use Help & Repair to clean up active lights.

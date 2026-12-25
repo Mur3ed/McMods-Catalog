@@ -1,0 +1,14 @@
+InvSee
+InvSee lets staff inspect and manage player inventories and Ender Chests from one custom interface. It supports direct item transfers, armour and offhand access, and hotbar management, making moderation, support, and routine server administration quicker without needing players to hand over items.
+
+To use commands you must have admin tag, run `/tag @s add admin` to access player inventorys and the commands to be useable..
+
+Support: https://discord.gg/kQnHfBcrD3
+_c0nduit 2026. All rights reserved.Q: Its not showing any commands in chat.
+A: Make sure inside of the world settings the experiment BETA API is enabled
+
+Q: I cannot figure out how to open the menus.
+A: You run commands /invsee <user and /echest <user>
+
+Q: It says I don't have permission to use commands
+A: Run the command /tag @s add admin

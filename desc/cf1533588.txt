@@ -1,0 +1,97 @@
+Adventure Condiment Crunch & Farmer's Delight Compat
+
+This behavior pack adds hydration support for drinks and soups from Crunch and Farmers Delight, making them fully compatible with the Adventure Condiment thirst system.
+
+Features
+
+- Adds hydration values to drinks and soups
+
+- Ensures consistency across multiple mods
+
+- All supported items are marked as clean (NOT dirty) drinks
+
+- Improves survival immersion and balance
+
+Hydration System
+
+Hydration values follow Adventure Condiment scaling:
+
+- 5 = (2.5 drops of water)
+
+- 4 = (2 drops of water)
+
+- 2 = (1 drop of water)
+
+Supported Drinks
+
+Hydration: 5 (2.5 drops)
+
+- pb:melon_juice
+
+- pb:prickly_pear_juice
+
+- pb:sweet_berry_juice
+
+- pb:wild_berry_juice
+
+- farmersdelight:hot_cocoa
+
+- farmersdelight:melon_juice
+
+- farmersdelight:apple_cider
+
+- farmersdelight:milk_bottle
+
+- farmersdelight:glow_berry_custard
+
+Water
+
+Hydration: 4 (2 drops)
+
+- pb:glass_of_water
+
+Soups & Stews
+
+Hydration: 2 (1 drop)
+
+- pb:chicken_stew
+
+- pb:creamy_mushroom_soup
+
+- pb:hearty_meat_stew
+
+- pb:herbal_healing_soup
+
+- pb:pumpkin_soup
+
+- pb:vegitable_soup
+
+Technical Details
+
+All items are registered using:
+
+AdventureCondimentModule.registerThirstItem(itemId, hydrationValue, false);
+
+WHERE:
+
+- hydrationValue defines hydration amount
+
+- false marks item as clean drink (not dirty)
+
+Notes
+
+- This is a compatibility pack, it does not add new items
+
+- Requires the original mods to function
+
+- Designed for balanced survival gameplay
+
+- If Adventure Condiment mod will be updated for registering temperature drinks, this pack will be also updated.
+
+Compatible with:
+
+- Adventure Condiment 1.4
+
+- Farmer's Delight Bedrock 5.0.2-26.0+
+
+- Crunch 3.3

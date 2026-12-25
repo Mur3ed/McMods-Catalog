@@ -1,0 +1,201 @@
+POWER OF THE ERASURE
+
+THE POWER TO ERASE EXISTENCE
+
+Welcome to Power of The Erasure, an original Minecraft Bedrock Mobile addon created by DarknessHydra76.
+
+What if your Minecraft character possessed an ability powerful enough to erase mobs and monsters from existence with a single hit?
+
+This addon turns that idea into a playable power.
+
+With your main hand completely empty, you can activate the Power of The Erasure and instantly remove eligible mobs and monsters from your world.
+
+No "/kill" command is required.
+
+No special weapon is required.
+
+You simply need an empty main-hand slot and a target.
+
+But absolute power comes with a limit.
+
+---
+
+CORE POWER
+
+EXISTENCE ERASURE
+
+The main ability of this addon is simple:
+
+Empty hand + hit an eligible entity = Erasure.
+
+When the player's main hand contains nothing, the Power of The Erasure becomes active.
+
+When you hit an eligible mob or monster, the entity is immediately removed from existence.
+
+The ability is designed to work directly through normal gameplay.
+
+You don't need to open a menu.
+
+You don't need to equip a special weapon.
+
+You don't need to enter commands.
+
+Just use your empty hand.
+
+---
+
+POWER STATUS
+
+The addon provides an on-screen status display so you can see when the power is available.
+
+POWER ACTIVATED
+
+Portuguese:
+
+Apagamento da existencia ativado
+
+English:
+
+Existence Erasure Activated
+
+The status also displays the remaining number of available erasures.
+
+Example:
+
+90,000 / 90,000
+
+---
+
+POWER DEACTIVATED
+
+The power only works while the player's main hand is empty.
+
+If you select a slot containing an item, the ability becomes inactive.
+
+The addon displays:
+
+Portuguese:
+
+Apagamento da existencia desativado
+
+English:
+
+Existence Erasure Deactivated
+
+Simply return to an empty main-hand slot to reactivate the ability.
+
+---
+
+90,000 ERASURES
+
+The Power of The Erasure is extremely powerful, but it is not unlimited.
+
+The player receives a maximum capacity of:
+
+90,000 ERASURES
+
+Every successful erasure consumes one available use.
+
+Example
+
+90,000 / 90,000
+
+After one erasure:
+
+89,999 / 90,000
+
+After another:
+
+89,998 / 90,000
+
+The counter continues until the available amount reaches:
+
+0 / 90,000
+
+---
+
+THREE MINECRAFT DAYS
+
+When all 90,000 available erasures have been used, the ability enters a recharge period.
+
+The recharge duration is:
+
+3 MINECRAFT DAYS
+
+After the recharge period has finished, the ability becomes available again and the counter is restored.
+
+Restored capacity:
+
+90,000 / 90,000
+
+This creates a long-term limitation for the otherwise extremely powerful ability.
+
+---
+
+WHAT CAN BE ERASED?
+
+The addon is designed to erase eligible entities such as:
+
+- Minecraft mobs
+
+- Minecraft monsters
+
+- Compatible custom mobs
+
+- Compatible custom monsters
+
+- Entities created by other addons
+
+- Compatible NPC entities
+
+The entity must exist in the world while the addon is active and must satisfy the addons entity-family requirements.
+
+---
+
+PLAYER PROTECTION
+
+Players cannot be erased by the Power of The Erasure.
+
+The system checks the entity's family before allowing the erasure.
+
+Entities belonging to the Player family are protected.
+
+This includes compatible custom entities that have been configured with the Player family.
+
+Therefore:
+
+Players
+
+Protected
+
+Player-family entities
+
+Protected
+
+Normal compatible mobs
+
+Can be erased
+
+Normal compatible monsters
+
+Can be erased
+
+---
+
+NPC SUPPORT
+
+NPCs may be erased when they are compatible with the system.
+
+However, an NPC that belongs to the Player family is protected.
+
+This allows the addon to distinguish between ordinary compatible NPC entities and entities that have been configured as part of the Player family.
+
+---
+
+OTHER ADDON ENTITIES
+
+One of the interesting aspects of Power of The Erasure is that the ability can interact with compatible entities from other addons.
+
+If another addon adds a custom monster to your world and that entity is compatible with the erasure system, you can use the Power of The Erasure against it.
+
+However, co

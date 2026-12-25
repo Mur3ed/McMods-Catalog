@@ -1,0 +1,57 @@
+RR Java Combat
+
+Java style combat for Bedrock. Hit a mob with a sword and the enemies around it take sweep damage and fly back. Base damage, XP, loot and shields stay exactly as vanilla.
+
+The combat
+
+- Sweep attacks: every sword swing hits nearby enemies too. You pick the reach, 2 to 6 blocks, and the damage share, 20 to 60 percent.
+
+- Charge and Ready: swings recharge like the Java attack cooldown. The bar fills while it recharges and flashes Ready when the next charged sweep is available.
+
+- Health bar: the action bar shows the target name with current over max health, green to red as it gets weaker.
+
+- Kill streaks: quick kills call out Triple at three, Penta at five and Godlike at ten, each with its own sound and a burst of particles.
+
+- Falling hits: hits while falling show crit particles. Vanilla decides the extra damage; the addon only shows the indicator.
+
+- Lifesteal: optional, off by default. Kills can grant a short regeneration.
+
+The Combat Panel
+
+You get a Combat Panel item when you join. Use it to open the menu: settings, stats, guide and a Quiet Farm preset that mutes sounds and particles.
+
+Missing it? Sneak and use a normal book to open the same menu. Your choices are saved per player and survive world reloads.
+
+Settings
+
+- Sweep on or off, damage percent, reach and the charge cooldown.
+
+- Falling-hit feedback, combo counter and personal kill feed.
+
+- Kill celebration particles, hit particles, sounds and volume.
+
+- Optional lifesteal with its own strength.
+
+- PvP sweeps: both players must opt in.
+
+Stats
+
+Melee hits, mob and player kills, sweep hits, falling-hit indicators, axe hits, arrow hits, best streak, max combo, recorded damage and hit to kill ratio. Saved per player, with a confirm-first reset.
+
+Good to know
+
+- No experiments needed. This build runs on the stable Script API.
+
+- Sweep works with swords only. Axes hit normally and count in the stats.
+
+- Pets and targets behind walls are never swept.
+
+- Updating from an older version: your settings and stats carry over.
+
+Install: one .mcaddon file with two packs. Turn on both. Minecraft Bedrock 1.21.120 and newer.
+
+Made by Racing Raftaar
+
+AI Disclaimer
+
+Cover and gallery screenshots on this page may have been created or enhanced with AI tools.

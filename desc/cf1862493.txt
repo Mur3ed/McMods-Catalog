@@ -1,0 +1,41 @@
+ADDON: EMPTY WORLD BLOCK GENERATION WHILE WALKING
+
+I want to create a Minecraft Bedrock addon with the following mechanics:
+
+1. Completely Empty World
+
+- The addon must be used exclusively in a Void world.
+
+- The world must contain no terrain, trees, mountains, or pre-generated blocks.
+
+- The player should spawn on a safe starting platform.
+
+2. Block Generation While Walking
+
+- Every time the player walks into a new area, a block must automatically appear underneath their feet.
+
+- Blocks must generate according to the player's movement.
+
+- Blocks must appear in time to prevent the player from falling into the void.
+
+- The addon must not generate unnecessary duplicate blocks when the player stands still.
+
+3. How It Works
+
+- The player starts in a completely empty world.
+
+- As the player walks, blocks are automatically placed.
+
+- The player gradually builds their own world simply by moving.
+
+- The terrain continues expanding based on the player's path.
+
+4. Compatibility
+
+- Must work with Minecraft Bedrock Edition on Android.
+
+- Optimize performance for low-end devices.
+
+- Avoid errors, invisible blocks, and duplicate block generation.
+
+IMPORTANT: I do NOT want a normal world to be generated. This addon must work exclusively in a completely EMPTY VOID WORLD. The goal is for the player to create the terrain simply by walking.

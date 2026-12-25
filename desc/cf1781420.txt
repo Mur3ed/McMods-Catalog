@@ -1,0 +1,33 @@
+What it does
+
+SepWorks Chain Mining adds vein mining to Minecraft Bedrock. Sneak while breaking a block and every connected block of the same type breaks with it no need to mine each ore, log or stone block one by one.
+
+Features
+
+- Sneak vein mining hold sneak while mining to chain-mine connected blocks of the same type, up to 1024 blocks per vein for ores.
+
+- Ores, stone, wood and more coal, iron, gold, diamond, redstone, emerald, quartz, ancient debris, stone, cobblestone, deepslate, sand, gravel, logs, planks, hay blocks and sculk.
+
+- Correct tools matter pickaxe for ores and stone, axe for logs and planks, shovel for sand and gravel, hoe for hay blocks and sculk.
+
+- Enchantment support fortune multipliers and XP for ores, silk touch drops, and unbreaking wear are all handled.
+
+- Stone range subpacks choose Normal for no stone chain mining, or 3x3, 5x5, 7x7 or 9x9 stone ranges in the pack settings.
+
+How to use
+
+- Activate the behaviour pack in your world.
+
+- Hold the correct tool for the block you want to mine.
+
+- Sneak while breaking the block to chain-mine the whole connected vein.
+
+- To change the stone range, pick a subpack in the pack settings before starting your world.
+
+Compatibility
+
+- Minecraft Bedrock 26.50 and 26.40.
+
+- No Beta APIs or experimental gameplay required.
+
+- A behaviour pack only it works alongside your existing resource packs.

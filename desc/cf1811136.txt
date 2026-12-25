@@ -1,0 +1,63 @@
+a disc, watch it ricochet off walls, pierce through enemies and fly back to your hand. Five tiers with their
+
+Read first: this page has TWO different add-ons
+
+There are two separate downloads here. They are two different files, built as two independent developments:
+
+- Neither one is an update of the other.
+
+- They have different code, different stats and different recipes, so they can work differently.
+
+- Both are fan made and both may behave in unexpected ways.
+
+Pick the one you like and use it. If you open both, remember they are not the same add-on.
+
+Throwing Discs File 1
+
+Throw a disc, watch it ricochet off walls, pierce through enemies and fly back to your hand. Five tiers with their own damage, durability and feel.
+
+Features
+- 5 discs: Copper, Iron, Gold, Diamond and Netherite.
+- Throws where you look: up, down or any direction. It leaves your hand and converges on your crosshair.
+- Ricochets: it bounces off walls, floors and ceilings. Metal rings, wood knocks, dirt thuds, slime is very bouncy and ice slides. Sparks mark every impact.
+- Smart return: it comes straight back if nothing is in the way. If something blocks it, it bounces or finds a route around the obstacle to reach your hand.
+- Smart bounce: after a wall bounce it can bend toward the nearest hostile mob.
+- Pierces enemies: it hits everything in its path. Faster discs hit harder, head-height hits get a bonus, and each enemy pierced reduces the damage a little.
+- Extra physics: air drag, a slight curve from spin, water slows it down, and it breaks decorated pots.
+- Safe: it ignores your tamed pets, villagers, wandering traders, golems and allays.
+
+Notes for File 1
+- The physics may not be perfect: you may see odd bounces, long detours when the disc returns, or occasional misses.
+- Damage, durability, range and bounce values are fan-made proposals, not official values.
+- If a recipe does not show up in the recipe book, drop and pick up one ingot, or turn off "Recipe unlocking" in the world settings.
+- This file is not an update of File 2.
+
+Throwing Discs File 2
+
+A separate throwing-disc add-on with solid collision, material-based bounces and a disc that flies back the way it came.
+
+Features
+- 5 discs: Copper, Iron, Gold, Diamond and Netherite.
+- Solid collision: the disc has a real size. It bounces or slides and does not sink into blocks.
+- Frisbee-style flight: gravity, lift and a slight curve, plus air and water drag and a spin effect.
+- Material bounces: slime, honey, ice, soft blocks (wool, sand, dirt, snow...), metal, wood and stone all react differently, with friction when it skims along floors and walls.
+- Smart aiming: it gently steers toward nearby monsters it can see and can chain to the next one after a hit. A bounce extends the flight.
+- Return trip: in open air it retraces its outbound path in reverse. If something blocks it, it slides around it, and if it gets stuck it flies straight to your hand.
+- Pierces enemies: it slows a little with each hit, and the return trip deals reduced damage.
+- Extra details: it breaks decorated pots, ignores your tamed pets and works with Unbreaking.
+- Sounds: several sound variants for throwing, flying, hits, ricochets, sliding, turning, catching and breaking.
+
+Optional settings (requires operator permission)
+- /scriptevent disc:velocidad 1.3` speed (0.4 to 2.5)
+- /scriptevent disc:alcance 1.5` range (0.5 to 3)
+- /scriptevent disc:inteligencia 0` smart aiming (0 to 2, 0 = off)
+
+Notes for File 2
+- The physics may not be perfect: you may see odd bounces, strange return paths or occasional misses.
+- Damage, durability, range and bounce values are fan-made proposals, not official values.
+- If a recipe does not show up in the recipe book, drop and pick up one ingredient, or turn off "Recipe unlocking" in the world settings.
+- This file is not an update of File 1.
+
+Notes for both files
+- They are different add-ons, not different versions of the same one.
+- They use different item IDs, so they should not overwrite each o

@@ -1,0 +1,123 @@
+Destroy Wand Addon
+
+Destroy large areas of blocks quickly and easily with the Destroy Wand! Select an area, preview the total number of selected blocks, customize block drops, and destroy up to 10,000 blocks in a single operation.
+
+No experimental features required!
+
+How to Use the Destroy Wand
+
+Follow these 3 simple steps to destroy large areas in Minecraft:
+
+1. Equip the Destroy Wand
+
+Hold the Destroy Wand in your hand. In Survival mode, make sure you have a pickaxe in a nearby inventory slot.
+
+2. Select Your Area
+
+Right-click to mark two opposite corner positions of the area you want to destroy.
+
+- Heart particles indicate the first selected position.
+
+- The second click marks the opposite corner.
+
+- The selected area is automatically calculated.
+
+3. Review and Confirm
+
+After selecting the area, a confirmation UI will appear.
+
+- Block Counter: Displays the total number of selected blocks directly in the UI.
+
+- Maximum Limit: Destroy up to 10,000 blocks in a single operation.
+
+- Block Drops: Toggle item drops ON or OFF directly from the UI.
+
+- Select Yes to start destroying the selected blocks.
+
+If block drops are enabled, valid blocks will drop their items. If disabled, blocks will be destroyed without dropping items.
+
+Features
+
+- Large Area Destruction: Destroy up to 10,000 blocks at once.
+
+- Live Block Counter: See how many blocks are selected before confirming.
+
+- Custom Enchantments: The Destroy Wand can now be enchanted independently.
+
+- Unbreaking Support: Apply Unbreaking to the Destroy Wand to reduce its durability consumption.
+
+- Drop Toggle: Enable or disable block item drops directly through the confirmation UI.
+
+- Visual & Sound Effects: Enjoy particle and sound effects while using the wand.
+
+- Unbreakable Block Protection: Blocks such as Bedrock cannot be destroyed.
+
+Destroy Wand Enchantments
+
+The Destroy Wand now has its own enchantment durability system!
+
+Previously, durability consumption depended on the enchantments of the pickaxe used for destruction. Now, enchantments can be applied directly to the Destroy Wand.
+
+Unbreaking Enchantment:
+
+- Apply Unbreaking to the Destroy Wand.
+
+- Higher Unbreaking levels reduce durability consumption.
+
+- Your pickaxe's Unbreaking enchantment no longer controls the Destroy Wand's durability.
+
+This allows you to customize and upgrade your Destroy Wand independently!
+
+Important Notes
+
+- Hotbar Warning: Do not place the Destroy Wand in the first or last hotbar slot, as it will not work.
+
+- In Survival mode, a pickaxe is required for block destruction.
+
+- In Creative mode, the pickaxe requirement and durability consumption are disabled.
+
+- The maximum block limit is 10,000 per operation.
+
+- Unbreakable blocks, such as Bedrock, are excluded from destruction.
+
+Version History
+
+V3.5.5
+
+- Independent Enchantments: The Destroy Wand can now receive enchantments directly.
+
+- Unbreaking Support: Unbreaking on the Destroy Wand reduces its durability consumption.
+
+- Increased Block Limit: Maximum blocks per operation increased to 10,000.
+
+- UI Block Counter: The confirmation UI now displays the total number of selected blocks.
+
+- Drop Toggle: Added an option in the UI to enable or disable block item drops.
+
+V3.2.0
+
+Creative Mode Freedom
+
+- No durability loss when used in Creative mode.
+
+- Maximum block limit removed in Creative mode.
+
+- Pickaxe is no longer required for block destruction in Creative mode.
+
+V3.1.0
+
+Increased Block Limit
+
+- Before: 1,000 blocks.
+
+- After: 2,000 blocks.
+
+V3.0
+
+- Introduced the Destroy Wand with area selection and destruction functionality.
+
+Support the Developer
+
+If you enjoy this addon and want to support its development, consider buying me a coffee!
+
+Buy Me a Coffee

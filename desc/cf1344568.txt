@@ -1,0 +1,11 @@
+Better Spectate allows admins to spectate players and monitor what they are doing and can also change the camera angle for better view.
+
+Command List:
+
+/spectate start - Open the gui and select the player you want to spectate
+
+/spectate stop - Stop spectating the player
+
+/angle <enum> - Change the camera angle for better view
+
+NOTE: enable BetaAPI Experimental

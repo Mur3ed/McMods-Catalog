@@ -1,0 +1,89 @@
+Immersive Aircraft, Now on Bedrock!
+
+Immersive Aircraft: Bedrock Port (Official) brings all seven vanilla-style aircraft from Conczin's Java Edition Mod, Immersive Aircraft, directly to Bedrock! All of it! Their physics, multiplayer support, fuel, upgrades, weapons, models, animations, and sounds! It is a full port made with Conczin's permission. Vibrant Visuals isn't required, but there are VV features in the pack.
+
+(Some images are not in-game screenshots; they are scenes with the actual aircraft models & textures (courtesy of Conczin!) rendered in Blender.)
+
+Requirements
+
+- Latest version: v1.5.1, the Crafting Patch Update.
+
+- Minecraft Bedrock 1.26.60 or newer. The autopilots biome search uses Script API 2.11.0 which only came out in 1.26.60, so on older versions the scripts wont load at all.
+
+- Works on Windows, mobile, consoles & Realms. No experiments needed!
+
+- Languages: everything is translated into all 29 languages Minecraft offers, including the pack name, settings and in-game guide.
+
+Quick start
+
+- Get an aircraft. Craft one (see Crafting, it's all in the recipe book too), or take one from the Creative inventory: Equipment Aircraft. Weapons, upgrades and parts have their own groups.
+
+- Place it. Use the aircraft item on the ground.
+
+- Fuel it. Sneak and use the aircraft while holding furnace fuel (coal, charcoal, wood, blaze powder and so on). The Gyrodyne needs no fuel: it runs on your food.
+
+- Get in. Use the aircraft.
+
+- Fly. See Controls and Flying. The in-game guide (Aircraft Settings item Controls) shows the controls for the device you're playing on.
+
+You'll also get an Aircraft Settings item the first time you join a world. Dont throw it away, it has your settings, the weapon picker, aerobatics and the eject button in it!
+
+Crafting
+
+Everything is made on a crafting table, and every recipe shows up in the recipe book right from the start. The aircraft and weapons are in the Equipment tab, the parts and upgrades in the Items tab. They're named after the aircraft, so search for "Biplane", not "aircraft".
+
+You need to craft the parts first, then the aircraft:
+
+PartIngredients
+
+Hull6 Logs, 3 Iron Ingots
+
+Sail6 White Carpet, 3 String
+
+Propeller5 Iron Ingots
+
+Boiler7 Copper Ingots, 1 Furnace
+
+Engine1 Boiler, 1 Blast Furnace, 2 Pistons, 3 Cobblestone
+
+AircraftIngredients
+
+Biplane3 Hulls, 1 Engine, 1 Propeller
+
+Gyrodyne2 Sails, 2 Hulls, 1 Propeller
+
+Quadrocopter4 Propellers, 4 Bamboo, 1 Engine
+
+Airship6 Sails, 2 Hulls, 1 Engine
+
+Cargo Airship1 Airship, 4 Chests, 1 Hull
+
+Warship1 Cargo Airship, 2 Engines, 3 Hulls, 2 Sails, 1 Industrial Gears
+
+Bamboo Hopper2 Biplanes (yes, two!), 1 Hull, 1 Engine, 5 Bamboo Blocks
+
+The Biplane is the easiest one to start with. Every weapon, upgrade and tool recipe is on the wiki's Crafting page.
+
+Aircraft
+
+Several aircraft have been ported, and each has its own unique features!
+
+Biplane
+
+The Biplane has one seat. It's powered by a Boiler (furnace fuel). It has 16 cargo slots, 1 weapon slot, and 4 upgrade slots. It needs a runway to take off and has a booster slot for fireworks.
+
+Gyrodyne
+
+This has 2 seats and is powered by, well, nothing! (Okay, it's actually powered by your food, so bring snacks.) It has 18 cargo slots, 1 weapon slot, and 3 upgrade slots. Hold the W key to spin the rotor, then lift off. (For mobile players, hold the Forward button / Joystick forward to spin the rotor)
+
+Quadrocopter
+
+This copter has 1 seat and is powered by 1 boiler. It has 6 cargo slots, 1 weapon slot, & 1 upgrade slot. This mainly hovers in place and moves very precisely. It is built from bamboo.
+
+Airship
+
+The Airship has 2 seats, is powered by a boiler, and is easy to fly. It has 16 cargo slots, 1 weapon slot, & 3 upgrade slots. It is slow & steady, can climb altitude vertically (can move straight up), and has dyeable sails & banners!
+
+Cargo Airship
+
+This huge cargo ship has 2 seats, runs on a single boiler, and has 80 cargo slots (all on one screen), 0 weapon slots, & 4 upgrade slots. It's basicall

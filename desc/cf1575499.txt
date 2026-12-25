@@ -1,0 +1,76 @@
+Public player warps without a single command. Save a location, share it with the whole server, and teleport to any warp from a clean in-game menu. Players rate warps, and the most popular ones rise to the top.
+
+Perfect for SMPs, Realms and survival servers on Minecraft Bedrock: shops, bases, farms and event arenas are always one click away. Built on the stable Script API for Minecraft Bedrock 1.26.60+ no Beta APIs, no experiments.
+
+What's New in v1.3.0
+
+- Fully translated menus every menu is now in English and Ukrainian, picked from your game language. (Before, the menus were Ukrainian-only.)
+
+- Fixed: warps stopped saving on busy servers. Once the list grew large, new warps, ratings and visit counts silently failed to save. Storage is now split into chunks and holds several hundred warps.
+
+- Most popular first the warp list is sorted by rating and visits.
+
+- Moderation world operators and players with the admin tag can delete any warp.
+
+- Delete confirmation no more accidental deletions.
+
+- Fair ratings you cannot rate your own warps.
+
+- Warp details now show coordinates and dimension; names are limited to 24 characters; warps place you at the center of the block.
+
+Features
+
+- Create Warp save where you stand, give it a name. Up to 5 warps per player.
+
+- All Warps browse every public warp, with owner and rating right on the button.
+
+- Teleport across dimensions too (Overworld, Nether, End).
+
+- Rate Warps like or dislike; change your mind anytime.
+
+- Statistics visits, likes and dislikes for every warp.
+
+- Delete Warp remove your own warps (admins: any warp).
+
+- Persistent everything is stored in the world.
+
+How to Use
+
+- Hold an Emerald and use it (right-click / long press).
+
+- Pick an action: All Warps, Create Warp, Rate Warps or Delete Warp.
+
+No commands, no setup.
+
+Installation
+
+- Open the .mcaddon Minecraft imports both packs.
+
+- Enable the Behavior Pack and the Resource Pack (it contains the menu texts required).
+
+- Done. No experiments needed.
+
+Requirement
+Details
+
+Game version
+Minecraft Bedrock 1.26.60 or newer
+
+Experiments
+None
+
+Multiplayer
+Realms, dedicated servers, LAN
+
+Vibrant Visuals
+Compatible
+
+Server owners: the trigger item, the per-player limit and the admin tag are in scripts/config.js.
+
+***
+
+Community
+
+Beta builds, bug reports and voting on new features:
+
+Found a bug or have an idea? Leave a comment updates are driven by your feedback.

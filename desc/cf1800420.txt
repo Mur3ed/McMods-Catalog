@@ -1,0 +1,79 @@
+# KawEduh PC a computer inside Minecraft
+
+**Craft a computer, place it in your base, and turn your ideas into documents, tasks, and building plans.**
+
+KawEduh PC adds a desktop workspace to Minecraft Bedrock, with a file explorer and apps for planning, exploration, and organization. The interface uses vanilla Minecraft textures to fit the game.
+
+## Contents
+
+- [Organize your world](#organize-your-world)
+- [Useful apps](#useful-apps)
+- [Desktop interface](#a-desktop-interface)
+- [Crafting recipe](#craftable-in-survival)
+- [Installation and languages](#installation-and-languages)
+- [Current status and limitations](#current-status)
+
+## Organize your world
+
+Create documents, keep a journal, track tasks, and save coordinates for bases, mines, and portals. Each player has a personal virtual drive stored in the world data, so documents remain available after closing the computer.
+
+The explorer supports folders and subfolders, search, address navigation, back/forward controls, icon and detail views, sorting, copy/cut/paste, renaming, moving, and a recycle bin. Documents also retain their previous content revision.
+
+## Useful apps
+
+- **Calculator:** arithmetic, item stacks, and chest-capacity estimates.
+- **Building planner:** floor, outer-wall, and solid-volume calculations for rectangular builds.
+- **Material checklist:** compare a required item quantity with your inventory.
+- **Tasks and journal:** plan goals and record your adventures.
+- **Locations:** saved coordinates, distance, direction, portal conversion, and measurements between points.
+- **Interactive inventory:** search items, move or split compatible stacks, and save reports.
+- **Equipment:** inspect tool and armor durability.
+- **Clock:** world time, a stopwatch, and personal alarms.
+- **Death history:** turn recorded death coordinates into waypoints.
+- **Music:** play vanilla Minecraft music for yourself.
+
+## A desktop interface
+
+A full-screen desktop, taskbar, shortcuts, draggable windows, and startup/shutdown animations. Icon/detail views, maximize/restore, and folder options use local toggles within the same screen.
+
+Drag a window by its title bar. Move desktop shortcuts using the two-line grip above each icon.
+
+## Craftable in survival
+
+```text
+I G I
+R C R
+I I I
+```
+
+**I:** 5 iron ingots **G:** 1 glass **R:** 2 redstone dust **C:** 1 comparator.
+
+Place the computer and interact with it to turn it on. Commands are not required to craft or open the block in survival.
+
+World time/weather controls, receiving a computer, and waypoint teleportation require **both creative mode and operator permission**.
+
+## Installation and languages
+
+Import the `.mcaddon` and enable both project packs behavior and resources in your world.
+
+- **Declared minimum version:** Minecraft Bedrock 1.26.60.
+- **Languages:** Brazilian Portuguese and US English, selected by the client's language.
+- **Optional opening command:** `/scriptevent kpc:open`.
+
+## Current status
+
+This project is in development. The interface, dragging, focus, and audio still require final in-game verification. Packs that modify JSON UI may need compatibility adjustments.
+
+The virtual drive supports up to **48 files per player**, including recycled files, with **4,000 content characters per document**. It does not access files on your device. Alarms only notify you inside Minecraft. Data operations may recreate forms and reset visual states.
+
+**Found an issue?** Include your game version, device, other active packs, and steps to reproduce it.
+
+---
+
+Independent KawEduh PC / KawEduh OS project. Uses vanilla Minecraft textures. Not an official Mojang Studios or Microsoft product.
+
+# KawEduh PC seu computador dentro do Minecraft
+
+**Fabrique um computador, coloque na sua base e transforme suas ideias em arquivos, tarefas e planos de construcao.**
+
+O KawEduh PC traz uma area de trabalho para o Minecraft Bedrock, com um explorador de arquivos e aplicativos voltados a organizacao, exploracao e planejamento. Tudo usa texturas vanilla 

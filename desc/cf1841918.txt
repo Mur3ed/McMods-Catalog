@@ -1,0 +1,65 @@
+Continuity Glass and More
+
+Connected textures & Vibrant Visuals PBR for Minecraft Bedrock Edition.
+Build bigger, look cleaner.
+
+Glass Crosspath Planks Polished Stones Lighting Copper Chisel Optional Paths
+
+Tired of ugly seams on every glass wall or polished floor?
+Adjacent blocks now merge into one seamless surface, so windows, towers, and floors look like a single piece instead of a grid of tilescomplete with Vibrant Visuals (PBR) reflections, metallic shine, and glow.
+
+Requires Minecraft Bedrock 1.26.30+ | No Experimental Toggles | Vibrant Visuals Ready
+
+What's New in v1.3
+
+- Crosspath Planks (All 12 Wood Types): Interlocking alternating finger-joint plank blending across walls and floors craft 2 diagonally or convert in-world with the Chisel.
+
+- New Connected Blocks: Connected Chiseled Packed Ice, Amethyst Block, Chiseled Tuff, Chiseled Resin Bricks, Purpur Block, and Connected Iron Bars.
+
+- Redstone-Functional Connected Lighting: Connected Redstone Lamps and Connected Copper Bulbs (all 4 oxidation stages + waxed) with working redstone behavior and emissive PBR maps.
+
+- Translucent & Ice Set: Connected Ice, Packed Ice, Blue Ice, Honey Block, and Slime Block.
+
+- Mixed-Stage Copper Blending: Blend copper blocks, chiseled copper, grates, and bulbs across oxidation stages via /cont:copper_blend, plus backface culling on all Copper Grates.
+
+- Smooth Paths Overhaul: Flush 3D turf edges level with neighboring full blocks, new Snow Dust blending, updated pack icon, and reduced permutations for smoother performance.
+
+- Polish & Fixes: Distinct item icons for Crosspath Planks, Connected Glass, and Panes; polished Gold, Netherite, Diamond, and End Stone textures; fixed Glass Pane solid-block connections and hitboxes.
+
+Connected Glass & Glass Panes
+
+Connected Glass and Connected Glass Panes in plain, tinted, and all 16 dye colors, plus Connected Iron Bars.
+Clean borders only around the outer edge of a window with no inner frame lines, distinct inventory icons, glossy PBR reflections, and seamless top-to-bottom stacked panes.
+
+Crosspath Planks
+
+Available for all 12 vanilla wood types (Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Bamboo, Pale Oak, Crimson, and Warped).
+Mix different woods side-by-side on walls and floors to create clean, alternating finger-joint transitions with zero z-fighting. Place 2 vanilla planks diagonally in a crafting table to craft 2 Crosspath Planks, or tap placed planks with the Continuity Chisel.
+
+Connected Blocks
+
+CategoryBlocks
+
+Crosspath PlanksOak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Bamboo, Pale Oak, Crimson, Warped
+
+Polished & Chiseled StonesPolished Andesite, Polished Diorite, Polished Granite, Polished Deepslate, Polished Tuff, Chiseled Tuff, Polished Blackstone, Chiseled Polished Blackstone, Chiseled Resin Bricks, Polished Basalt, Polished Cinnabar, Polished Sulfur
+
+Library & OrganicBookshelf, Bone Block, Hay Bale
+
+SandstoneSandstone, Cut Sandstone, Chiseled Sandstone, Red Sandstone, Cut Red Sandstone, Chiseled Red Sandstone
+
+Quartz, Purpur & PillarsQuartz Block, Quartz Bricks, Chiseled Quartz Block, Quartz Pillar, Purpur Block, Purpur Pillar
+
+Stone & BarsPrismarine, End Stone, Crying Obsidian, Connected Iron Bars
+
+LightingSea Lantern, Shroomlight, Froglights (Ochre, Pearlescent, Verdant), Redstone Lamp (redstone-functional), Copper Bulbs (all 4 stages + waxed, redstone-functional)
+
+Translucent & IceIce, Packed Ice, Blue Ice, Chiseled Packed Ice, Honey Block, Slime Block
+
+Metal, Gem & SpecialIron, Gold, Diamond, Emerald, Lapis, Netherite, Amethyst, Lodestone, and Redstone Block (emits redstone power)
+
+CopperCopper Blocks, Chiseled Copper, Copper Grates (backface-culled), and Copper Bulbs in every stage (normal, exposed, weathered, oxidized) plus all waxed variants wax with Honeycomb, scrape with an Axe, or blend across stages with /cont:copper_blend
+
+Smooth Paths (Optional Companion Pack)
+
+Included as a separate optional pack inside the same .mcaddon so the ma

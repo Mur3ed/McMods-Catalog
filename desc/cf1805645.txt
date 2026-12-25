@@ -1,0 +1,65 @@
+Unstable Smp Death Plugin
+
+What it does
+
+- Plays the Wither spawning sound for connected players when a player dies.
+
+- Kicks non-operator players when they die.
+
+- Keeps them out by kicking them again if they reconnect before their ban expires. Bedrock lets them briefly join before the addon can kick them.
+
+- Operators are exempt from death bans.
+
+- Replaces the HUD hearts with the official Minecraft Hardcore heart textures.
+
+Admin settings
+
+- Run /usdp:config as an operator to open the settings form.
+
+- Choose a ban duration from 1 minute to 72 hours, in 1-minute increments.
+
+- The default duration is 10 minutes.
+
+Pack details
+
+- In-game name: Unstable Smp Death Plugin
+
+- The .mcaddon bundles the behavior pack and linked heart resource pack.
+
+Testing note
+
+The pack files and script syntax were checked, as well as the ound and texture in a minecraft world but the death ban hasnt been 100% been tested inside a Minecraft world but it has been tested in the code.
+
+Setup Note: Unstable Smp Death Plugin
+
+- Requires Bedrock 1.21.100 or later.
+
+- make sure to add both the texture and beahaviour pack for both the sound, death ban as well as the heart texture.
+
+Install the Addon
+
+- Open UnstableSmpDeathPlugin.mcaddon with Minecraft.
+
+- Wait for the import to finish.
+
+- Create a world or edit an existing one.
+
+- Go to Behavior Packs My Packs and activate Unstable Smp Death Plugin.
+
+- Check Resource Packs and make sure Unstable Smp Death Plugin Hearts is active. If another pack changes the HUD, move this one above it.
+
+- Save and start the world.
+
+Configure the Ban Timer
+
+- Join the world as an operator.
+
+- Enter /usdp:config in chat.
+
+- Set the slider to 14,320 minutes and press Submit.
+
+Addon Use Rules
+
+- Please do not reupload this addon as your own.
+
+If you have any questions you find any bugs then please let me know in the comments.

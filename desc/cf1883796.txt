@@ -1,0 +1,79 @@
+See out. Nobody sees in.
+
+One Way Glass adds a single, simple building block to Minecraft Bedrock Edition: a block that looks like normal glass from one side and solid stone from every other side. Stand on the glass side and you can see straight through it. Anyone standing on any other side just sees a stone wall.
+
+No complicated setup, no extra menus, and no long list of items to learn. You craft one block, place it, and your wall becomes a window that only works in one direction.
+
+It's made for secret bases, spy rooms, observation windows, interrogation rooms, shops, mob-watching rooms and any build where you want to see out without being seen.
+
+Why you'll like it
+
+Vanilla Minecraft gives you plenty of ways to hide a base, but none of them let you watch the world while staying hidden. Normal glass lets everyone see in, and a stone wall blocks your own view too. One Way Glass solves exactly that problem with one block.
+
+You can watch for mobs approaching your base without opening a door.
+
+You can spy on friends, shops or trading halls without being noticed.
+
+You can build "mirror room" style interrogation rooms and secret observation decks.
+
+You can make hide-and-seek and PvP maps where one side has the advantage.
+
+You can keep your base looking like a plain stone wall from the outside while it's full of windows on the inside.
+
+Features
+
+True one-way effect: the glass face is see-through, and the other five faces are solid stone.
+
+A single full block: it takes up a full block space, just like normal glass or stone, so it fits any wall, floor or ceiling.
+
+Easy survival crafting: only two common materials are needed, and one craft gives you two blocks.
+
+Flip with one tap: right-click the block with an empty hand to swap which side is the glass.
+
+Works in any direction: the glass side can face north, south, east or west depending on how you place it.
+
+Creative inventory support: it appears in the Construction tab, in the Glass group.
+
+Original textures: the stone and glass textures were made for this add-on.
+
+Clean glass look: the glass face has a light border and shine, so it's easy to tell which side is which.
+
+Lets light through: like glass, it doesn't block light, so your rooms stay bright.
+
+Lightweight: one block, one recipe and one small script, so it won't slow down your game.
+
+Safe to add to existing worlds: it only adds a new block and doesn't change anything already in your world.
+
+How it works
+
+Minecraft normally draws every face of a block so you can see it from both sides. This add-on uses a custom block whose glass face is only drawn when you look at it from the outside.
+
+When you stand on the glass side, you see through the glass face, and the stone faces on the back of the block aren't drawn from your point of view, so you see the world behind it.
+
+When you stand on any other side, you see a normal stone face and nothing behind it.
+
+The block is built from one cube with different textures on different faces, so there's no lag and nothing running in the background. The only script in the add-on handles the flip feature when you right-click.
+
+Crafting
+
+1 Glass + 1 Stone 2 One-Way Glass
+
+This is a shapeless recipe, so the two items can go in any slots of the crafting grid.
+
+You can also get the block by:
+
+Opening the creative inventory, going to the Construction tab and looking in the Glass group.
+
+Running the command /function one_way_glass, which gives you 64 One-Way Glass. Cheats need to be on for this.
+
+How to use it
+
+1. Put One-Way Glass in your hotbar and place it in your wall, window or door frame.
+
+2. Check which side is the glass. The glass side shows a clear pane with a light border, and the other sides look like stone.
+
+3. If the glass faces the wrong way, right-click the block with an empty hand. It flips straight away and plays a click sound.
+
+4. Build the rest of your base around it, and stand on the glass side to look out.
+
+Tip: the side you're standing on when you place the block decides its starting

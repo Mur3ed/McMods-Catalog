@@ -1,0 +1,13 @@
+Lumen Shader is a carefully crafted resource pack by LumenX2009 that overhauls the visual atmosphere of every Minecraft Bedrock biome through custom fog settings and water color adjustments.
+
+How It Works The pack uses Minecraft's biomes_client.json system to assign unique fog identifiers to every biome, completely replacing the default fog behavior. Each biome has custom fog that defines render distance, color transitions, and density.
+
+Biome Coverage (40+ biomes) Overworld: Plains, Forest, Jungle, Desert, Savanna, Beach, River, Mushroom Island, Extreme Hills, Birch Forest, Dark Forest, Taiga, Snowy biomes, Cherry Grove, Meadow, Stony Peaks, Dripstone Caves, Lush Caves, and more. Ocean variants: Cold, Warm, Lukewarm, Deep Ocean, Frozen Ocean, Deep Warm/Cold/Frozen Ocean. Nether: Basalt Deltas, Crimson Forest, Soul Sand Valley, Nether Wastes, Warped Forest.
+
+Water Color Deep teal/navy water surface color (#003a59) applied globally for a rich, realistic ocean feel.
+
+Nether Atmosphere Nether biomes receive dramatic colored fog: red for Nether Wastes, purple for Soul Sand Valley, crimson for Crimson Forest.
+
+Dual Fog System Base fog plus custom merged fog overlay per biome for smooth transitions. Each biome's fog inheritance is disabled for clean, precise control.
+
+Pack Size ~5.4 MB (includes 80+ individual fog JSON files).

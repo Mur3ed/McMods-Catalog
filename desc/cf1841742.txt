@@ -1,0 +1,38 @@
+Due to the sheer breadth of this mod, and the lore our team is building, we will be putting out a wiki page soon!
+
+Update!:
+
+BehaviorPrevious Version: v2.1.1Latest Version: v2.2.2
+
+Crouching meleeSword guard played a pose and applied Weakness. The code still allowed crouched melee contacts.Crouching cancels covered melee damage and clears a queued combo. Swords and polearms share an attack lock while guarding. Stand up to attack.
+
+Kunai and shurikenDirect melee contact had no equivalent crouch restriction.Direct melee hits are covered by the crouch rule. Projectile throws use their separate item-use path.
+
+Durability and Fire AspectThe previous stance had no dedicated handling for native contact side effects.A durability hook and fire handler are designed to prevent a rejected crouch attack from wearing the attackers blade or adding a fresh Fire Aspect burn.
+
+Attack and guard animationsThe three-cut system already existed. Guard poses were periodically replayed.Both hand guard poses and all 18 combo clips across six weapon families were revised. A cut can stop when the player crouches, changes the held weapon, or finishes the animation.
+
+Fear Blade handlingThe Fear Blade was already listed in the sword family and used the shared held-item animations. Its curse checked what was in the attackers hand after damage.The held model has a slot-bound grip and dedicated alignment. Curse activation checks the tracked attack, including a valid PvP hit that breaks the blade. A guarded hit does not trigger the curse.
+
+Fear Blade PvPThe player-held blades curse explicitly excluded other players.Eligible player targets can be cursed when PvP is enabled. The effect applies poison and slowness, narrows the victims FOV, and shows a private apparition and afterimage. The curse retains its six-second cooldown.
+
+Shadow Samurai ambushThe rear-strike opening against a distracted hunter checked whether the attacker was crouching.Players can sneak behind a distracted hunter, then stand and strike. The opening accepts a strike within 10 ticks of lowering guard, subject to the existing pose and positioning checks.
+
+Added the Master Ronin mob, a highly trained rouge samurai who will attack you with any of the existing 42 weapons in game. He is highly skilled, with numerous different attack styles. Looking at him or coming within 3 blocks of him will cause the creepy Master Ronin to hunt you. He spawns somewhat often in overworld during the day. If you see a Master Ronin carrying a Shuriken or a Kunai, run. He can throw much faster than you can even blink. ALSO added rare volcanos and gorgeous mountain generation.
+
+NEW!:
+Locate and defeat the Shadow Shogun to acquire his mask... which grants you the ability to summon Shadow Samurai at will. Some say killing a Shadow Samurai who is trying to steal the soul of a villager will help you locate his temple...
+
+Samurai Shogun v1.13.6 Whats new since v1.5.1
+
+Wield 21 new clan weapons, weave nine living serpents into armor, and explore 11 Japanese biomes. Four inhabited villages and the castle city of Hanamori now rise across the Overworld. Beneath them lies a single Severed Bloom Temple. The trail to its gate begins with a Shadow Samurai.
+
+Combat and equipment
+
+- 21 craftable clan weapons. The Blossom, Solar and Shadow clans each have their own kunai, shuriken, tanto, wakizashi, odachi, yari and naginata, with distinct models and PBR materials.
+
+- Three-hit melee combos. Original drawn swords and new melee weapons chain an opening strike, a return stroke and a finisher that deals 130% of base damage. Short blades trace tighter arcs, the naginata opens with a broad sweep, and the yari finishes with a thrust.
+
+- Recoverable throwing weapons. Kunai and shuriken stick in floors, walls and ceilings. Walk up to a missed throw to collect it, custom name intact.
+
+- Serpentine Shogun armor. Craft eight Nue Snake Corpses around a Storm Serpent Helmet to create nine immortal Armored Snakes. Release all nine, then fire the S

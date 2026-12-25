@@ -1,0 +1,82 @@
+English
+
+Shuumatsu No Valkyrie Addon v1.2.3
+
+Addon Features
+
+- 16 playable characters: Lu Bu, Adam, Kojiro Sasaki, Jack the Ripper, Raiden Tameemon, Qin Shi Huang, Nikola Tesla, Thor, Zeus, Poseidon, Heracles, Shiva, Buddha, Zerofuku, Hades and Beelzebub, each with a custom model.
+
+- Advanced forms: Adam (Eyes of the Lord), Jack, Raiden (100 Seals), Qin, Tesla (Super Automata), Heracles, Shiva, Zerofuku and Zeus (up to 3 forms), crafted at a crafting table.
+
+- Slot system: store up to 5 characters and switch between them with the character item.
+
+- Volundr weapons: 18 divine weapons with 3D models, such as Mjolnir, Poseidon's Trident and Hades' Bident.
+
+- RPG system: levels, EXP, money and TP (Training Points) to upgrade Health, Strength and Speed.
+
+- Custom HUD: health and EXP bars, a custom hotbar, and money, level and TP always on screen.
+
+- Merchant: an NPC selling Lucky Blocks, weapons, attribute upgrades, character upgrade and reset items, and now god summons.
+
+- Lucky Block: a block with a chance to give characters.
+
+- Mobs: Bandits, Explorers and Outlanders, with Chief variants that give bigger rewards.
+
+- Structures: merchant tents spread across the world.
+
+- Damage numbers: floating damage indicators when you hit.
+
+- Anti-lag: automatic ground item cleanup every 5 minutes (enable with /ceo).
+
+New Features
+
+- God Bosses: Thor, Zeus, Poseidon, Hades and Shiva, with boss bars, unique powers and an enraged phase below 50% HP.
+
+- Thor and Zeus: lightning, shockwave leaps and dashes.
+
+- Poseidon: a tidal pull that slows and drags players toward him.
+
+- Hades: wither, darkness and summoned servants.
+
+- Shiva: a combo of fire strikes.
+
+- Rewards: money, EXP and TP for everyone who helped, plus Lucky Blocks and a chance at the god's weapon and character.
+
+- Spawning: rare at night, by spawn egg, or summoned from the Merchant.
+
+- Character Leveling: use the "Character Upgrade" item while a character is equipped to level it up, up to level 10.
+
+- Each level adds strength, speed, health and resistance.
+
+- Each level costs more money and TP than the last.
+
+- Using it with no character equipped shows an on-screen warning.
+
+- New Merchant UI: a custom dark-and-gold shop screen with item cards, and your money and TP shown at the top.
+
+- Mob Health Display: shows current/max when you look at or hit a mob.
+
+- 3D Weapon Drops: dropped Volundr weapons appear as spinning 3D models on the ground. They are only picked up when you interact with them, and keep their enchantments and names.
+
+Balance
+
+- Attribute caps: Health 400, Strength 100, Speed 250.
+
+- Attribute cost: upgrades cost more TP the higher the attribute already is.
+
+- Character Upgrade: now properly charges its 5 TP.
+
+Bug Fixes
+
+- Chat messages now show without opening the chat.
+
+- Potion effects no longer end after about 1 second (Resistance, Jump Boost, Speed, Slowness and Health Boost now work properly).
+
+- Effect icons are back on the HUD.
+
+- Fixed the wrong price for Adam's Knuckles at the Merchant.
+
+- Fixed massive content log error spam that caused lag and random crashes.
+
+- Removed outdated UI file copies that broke the interface on newer versions.
+CREDITS: THELASTTEAM

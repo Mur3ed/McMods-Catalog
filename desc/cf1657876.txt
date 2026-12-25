@@ -1,0 +1,35 @@
+Time Loop | NOW WITH ONLY CUSTOM SKIN SUPPORT!!
+
+Every minute, your last 60 seconds get replayed by another echo or copy of yourself forever.
+
+This is inspired by the Java Fabric mod "Motion Capture."... While you play, everything you do gets recorded: where you walk, where you look, when you sneak, when you swing your pickaxe, what you're holding, and every block you break or place. Once that minute's up, an echo with your skin spawns and starts looping that exact minute on repeat, while a brand new recording starts immediately for whatever you do next! :)
+
+Keep playing and the loops stack. Ten minutes in, you've got ten echoes running around your base at once, all doing what you did, all at the same time. It gets chaotic fast.
+
+What it does:
+
+ALSO loops movement, look direction, sneaking, swinging, and equipped items for every player.
+
+Echoes replay block breaks and placements too the block actually breaks/places again when you do it in past loops, then gets put back right before the loop restarts, so nothing's permanently changed.
+
+A new player spawns every 60 seconds, no cap, they just keep piling up! :D
+
+Commands: /timeloop:info to see how many echoes are currently looping, /timeloop:clear to wipe them all and restore any blocks mid-replay, /timeloop:firstperson to make you see your echo in first person.
+
+Notes:
+
+Recording starts automatically the moment you spawn in no item or setup needed.
+
+Only uses stable @minecraft/server APIs, so you don't need to enable Beta APIs in world settings!
+
+Requires cheats to use the custom commands...
+
+Good for building up a genuinely weird base full of past versions of yourself, or just watching a crowd of echoes all mine the same hole at slightly different times!
+
+Enjoyy!! :D
+
+Fix: The LATEST version adds a new /timeloop:firstperson on or off command to make you he able to see your own echoes in first person, and Time Loop now has.... UNIVERSAL SKIN SUPPORT! YAYYY :D
+
+So now your skin shows automatically without changing or editing ANY files!! :)
+
+(I made these mods a long time ago... I just uploaded them now to share it to you guys)

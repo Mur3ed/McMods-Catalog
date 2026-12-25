@@ -1,0 +1,85 @@
+DORI THE CURSED EXPLORER
+
+Where is Dori? Very close to you... and she already saw you.
+
+Remember that cheerful explorer who taught you words in another language? Forget her. This version is cursed. Dori is a 3phase stalker boss who doesnt just chase you: she breaks your defenses, tears through your walls, whispers unsettling lines into chat, and transforms the world around her while you try to survive.
+
+A horror and survival addon for Minecraft Bedrock (1.21.0 / 1.26.66).
+
+THE BOSS: DORI (500 HP)
+
+Custom boss bar and detection range of up to 64 blocks. She can open, pass through, and break doors, climb walls, and resist knockback (0.65). She is not just another mob: she is a hunt.
+
+PHASE 1 (500334 HP): initial stalking, melee attack (5 damage), fixed stare at the player, flicker effect with imminent approach, and Slowness for you.
+
+PHASE 2 (333167 HP): faster and stronger (10 damage), jumpscare, eye laser, and she starts BREAKING blocks (wood, stone, glass, fences, logs...) to reach you even if you barricade yourself.
+
+PHASE 3 (1660 HP): her final form (16 damage). She gains flight, becomes immune to fall damage, and is even more destructive.
+
+PHASE 1 SCREENSHOT
+
+SPECIAL ABILITIES
+
+Eye laser at range (22 blocks, 6 damage, from Phase 2).
+
+Area infection and blood rain (from Phase 3).
+
+Backpack trap and blood sacs (dori:blood_drop projectile, from Phase 3).
+
+Stalker peek appearances: she stands motionless, watching you from afar.
+
+Jumpscares with fullscreen screams and cursed fog.
+
+Death jumpscare: if she kills you in Phase 2 or Phase 3, you get a final jumpscare using her appearance for that phase.
+
+Chat whispers with creepy lines and a 10% chance to scare you while sleeping and destroy your bed.
+
+If you dont damage her for 5 minutes, she disappears... for now.
+
+SLEEP DEPRIVATION & TELEPORTATION
+
+Dori feeds on your exhaustion and will not let you hide.
+
+No sleep for 2 days: when Dori spawns, she automatically starts in Phase 2.
+
+No sleep for 3 days: when Dori spawns, she automatically starts in Phase 3.
+
+Sleeping resets her: if you sleep after the 3rd day, her next spawn resets to Phase 1.
+
+She follows you between surface and caves: if Dori appears on the surface and you hide in a cave but she hasnt despawned, she teleports into the cave 100 blocks away from you. The same happens in reverse: if she appears in a cave and you flee to the surface, she teleports to the surface 100 blocks from you. There is no safe layer.
+
+HOW TO FIGHT HER
+
+Lapis Cross (dori:lapis_cross): decorative block with light and an inverted state. Placing one covers 24x24 blocks of protection, but it only repels Phase 1 and Phase 2.
+
+To repel Phase 3: place 3 crosses within a 24block radius and make sure there are no lights near you (Phase 3 Dori ignores crosses if there is light). With both conditions met, you banish Phase 3 Dori for an entire night.
+
+If the conditions are not met: Phase 3 Dori flips your crosses upside down and leaves them unusable until you place them upright again.
+
+Shotgun (dori:shotgun): 5 pellets, 25 total damage, 22block range, with cooldown.
+
+Shell (dori:shotgun_shell): craftable ammunition.
+
+CRAFTING
+
+Shotgun: iron + piston (2 recipes).
+
+Shells: gunpowder + iron (x4).
+
+Lapis Cross: lapis block + ghast tear.
+
+SPAWN AND LOOT
+
+Spawn: only in the Overworld at night or in dark caves (low light level). One at a time, both on the surface and underground. Her starting phase depends on your sleep deprivation (see above).
+
+Loot: echo shards (high chance), Totem of Undying (mid chance), diamonds and lapis blocks (high chance).
+
+VISUALS AND AUDIO
+
+Billboardstyle model with 3 textures (one per phase), stalker tremor animations, a pink/red spawn egg, and custom terror scream sounds.
+
+Requirements: Minecraft Bedrock 1.21.0 / 1.26.66. Includes Behavior Pack, Resource Pack, and Script API (@minecraft/server). Stable activities/scripts.
+
+Warning: if you hear whispers in chat... dont look back. Dori already knows where you are.
+
+Will you dare to expl

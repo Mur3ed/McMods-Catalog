@@ -1,0 +1,39 @@
+A gathering list that ticks itself off as you collect.
+
+This is the Bedrock Edition of the Pocket List mod for Java, by the same maker, and the differences are listed below.
+
+Gathering for a build means keeping count: how many planks, how much glass, did I get the lanterns? Pocket List keeps a little checklist in the corner of your screen, so you always know what you still need without opening your inventory or a notes app. Each line reads "24/64 Oak Planks" and turns green when you have enough. When the whole list is done, a chime plays and a note says so.
+
+Make a list. Craft a Pocket List Notebook (two paper and string) and use it, or type /pocket_list:open in chat. Add items by name: "oak planks" finds them, part of a name is enough, and #minecraft:planks makes a line that any kind of plank counts towards. Change an amount, take a line off, or clear off everything you've gathered.
+
+Paste a list. Paste List makes a new list from text: one item per line or between semicolons, such as "64 oak planks; 16 torches" or "Torches x16". Lines that match no item are named, never guessed. Copy List gives you the list as text to keep or share.
+
+What counts. What you carry, your offhand, and what's in the chests, barrels, shulker boxes, hoppers, dispensers and droppers you've opened nearby (within 32 blocks), as they are right now. Put the planks in a chest and the line stays green.
+
+Several lists. Keep one for the house, one for the garden; switch between them, rename them, delete them.
+
+Settings. The corner list on or off, which corner it sits in, how many lines it shows, and whether nearby containers count. Sneak and use the notebook (or type /pocket_list:toggle) to hide and show the list.
+
+On a phone or tablet. The list starts top left, out from under your thumbs. To paste a list, wait for the keyboard's suggestion bar to clear, then press and hold in the box.
+
+How it differs from the Java mod. Bedrock can't do a few things the Java way:
+
+- There are no hotkeys: the notebook and the commands open the list instead of K, and there's no pin key over an inventory slot or the recipe book. Search by name does the adding.
+
+- Breaking a line down into its ingredients isn't in this version yet.
+
+- A shulker box or bundle you carry counts as one item; nothing can look inside it. A shulker box placed and opened counts like a chest.
+
+- Your lists are saved on your player in each world, not in one file for every world.
+
+Needs Minecraft Bedrock 1.26.60 or newer (Windows, Android, iOS), no experiments. Open the .mcaddon to import it, then turn on the Pocket List behaviour pack for your world (the resource pack comes with it). Works in single player, on Realms and on servers that carry the packs. Your lists are your own: other players can't see them.
+
+About this add-on
+
+I made this for my own worlds and am sharing it in case it suits yours. It's open source under the MIT License, so you're welcome to read it, fork it or include it in a pack.
+
+Playing Java? Pocket List for Fabric, NeoForge and Forge
+
+Found a bug or have an idea? Tell me on GitHub.
+
+More of my mods, in short videos: youtube.com/@gabmaybelle

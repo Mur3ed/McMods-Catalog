@@ -1,0 +1,13 @@
+Health X ArmorTools Indicator
+Look at any mob, animal or player and see their info right above their head.
+Features
+
+10-heart health bar with exact HP, for every mob, animal and player
+Armor durability per piece (Head, Chest, Legs, Boots)
+Main-hand and offhand tool durability with bar, percent and uses left
+Damage popup after every hit
+Health shown under player names
+Works on Realms and dedicated servers. No Beta APIs needed.
+
+Setup: Enable the behavior pack in your world. Requires Minecraft Bedrock 1.26.50 or newer.
+Tip: /tag @s add hi_self shows your own armor and tool durability on the actionbar.

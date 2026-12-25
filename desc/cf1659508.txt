@@ -1,0 +1,105 @@
+Vanilla swords fight at arms length. This add-on adds craftable naginata long polearms built for spacing, reach, and wide horizontal cuts rather than spammy close-range clicking.
+
+Each tier hits one point harder than the same-material sword, but every sweep carries a ~3 second cooldown. Hold your distance, swing once, and let the fan-shaped slash do the work.
+
+Features
+
+- Long reach Native piercing_weapon reach from about 6.0 to 7.75 blocks by tier (iron 6.75).
+
+- Horizontal sweep Script-driven fan attack hits multiple mobs in front of you; side targets take reduced damage.
+
+- Heavy hits Sword damage +1 per tier (e.g. iron sword 6 iron naginata 7).
+
+- Paced combat ~3 s attack cooldown on sweeps; left-click attack only (no right-click spam).
+
+- 7 craftable tiers Wood, Stone, Copper, Iron, Gold, Diamond, Netherite (smithing upgrade).
+
+- Diagonal recipe Blade material + 2 bamboo in a diagonal pattern to suggest pole length.
+
+- Stone variants Cobblestone, cobbled deepslate, and blackstone all work for stone naginata craft/repair.
+
+- Sword enchantments Sharpness, Smite, Bane of Arthropods, Fire Aspect, Unbreaking, etc.
+
+- Sweep feedback Single fan-shaped slash trail + custom whoosh SFX.
+
+- Vanilla-friendly look 2D item sprites (no oversized 3D attachable).
+
+- Settings UI DDUI settings screen with legacy fallback.
+
+- Credits QR in-form YouTube / Ko-fi QR codes shown inside the settings form (scan from screen; no block giveaway).
+
+- English / Japanese Item names and UI text follow the game language.
+
+How to use
+
+- Install both Naginata BP and Naginata RP (or import the .mcaddon).
+
+- Enable Beta APIs in world settings.
+
+- Activate both packs on your world.
+
+- At a crafting table, place the blade material and 2 bamboo in a diagonal line (top-left bottom-right).
+
+- Equip the naginata in your main hand and left-click / attack to swing.
+
+- Open /naginata:settings for world toggles and Credits (QR codes).
+
+Commands
+
+Command
+Who
+Purpose
+
+/naginata:settings
+
+Everyone (OP edits world toggle)
+
+Reach/sweep on-off, Credits
+
+/naginata:set_enabled on/off
+
+Operator
+
+Toggle scripted reach & sweep
+
+/naginata:cmdlist
+
+Everyone
+
+Command list
+
+Turning scripted sweep off in settings still leaves normal vanilla melee damage from the item.
+
+Required / Notes
+
+Minecraft version
+
+Tested on 26.40+ (min_engine_version 1.21.130)
+
+Behavior Pack
+
+Required
+
+Resource Pack
+
+Required
+
+Experimental toggles
+
+Beta APIs ON (Script API)
+
+Multiplayer / Realms / BDS
+
+Supported (standard add-on)
+
+Achievements
+
+Worlds with Beta APIs enabled may not earn achievements same as other Script API add-ons
+
+Conflicts
+
+Does not edit player.json. Load after major animation/combat overhauls if those replace player attack behavior
+
+Load order
+
+BP + RP together.

@@ -1,0 +1,73 @@
+ACIT Addon Customization In-Game Tool
+
+ACIT (Addon Customization In-Game Tool) enhances your Minecraft Bedrock experience by giving you one clean, unified in-game UI hub to customize all your compatible addons on the fly. That means no more leaving your world, digging through subpack sliders, or juggling multiple config itemstweak speeds, loot drops, toggles, sliders, and exact custom numbers anytime, all while playing live in-game.
+
+Perfect for survival worlds, realms, multiplayer servers, or creative testing, this framework automatically detects every ACIT-compatible addon you have installed and builds their settings menus for you. All changes are saved automatically to your world and re-applied every time you rejoin. Whether you're customizing a single pack or managing a full modpack of 25+ addons, ACIT makes configuration effortless.
+
+Key Features:
+
+- All-in-One Addon Hub Automatically discovers and lists every installed ACIT-compatible addon in one sorted menu.
+
+- Live Master On/Off Switch Enable or disable any compatible addon at any time without leaving your world.
+
+- Full Custom Controls Supports Dropdowns, Sliders, Toggles, and Custom Number / Text Inputs.
+
+- Auto-Save & World Sync Your settings stay saved in your world and automatically sync back to every addon whenever the world loads.
+
+- One-Click Reset Easily restore any addon back to its default settings with a single toggle.
+
+- Safe Menu Item Gives you a locked ACIT Addon Menu Nether Star in hotbar slot 9 (with keepOnDeath enabled) and safely relocates any item already in slot 9 so nothing is ever lost.
+
+- Multiple Ways to Open Right-click/use the ACIT Addon Menu Star (slot 9), use a Clock, or run /scriptevent acit:open.
+
+- Zero Hard Dependency ACIT-compatible addons still work normally even if a player doesn't install ACIT.
+
+How to Use:
+
+- Download and import ACIT Addon Customization In-Game Tool along with any ACIT-Compatible addon(s).
+
+- Activate both ACIT and your chosen ACIT-Compatible behavior packs in your world settings.
+
+- Join your world and use/right-click the locked ACIT Addon Menu star in hotbar slot 9 (or use a Clock).
+
+- Pick any addon from the ACIT Addon Hub, adjust its settings, and hit Submitchanges take effect immediately!
+
+Compatible Addons by ItsMeXD:
+
+ACIT works seamlessly with 25+ ACIT-Compatible addons on my profile, including:
+
+- Loot & Drops: Custom Blaze, Enderman, Creeper (Gunpowder), Breeze, Iron Golem, Wither Skeleton Loot Drops, and Sniffer Custom Finder (Zero mob.json conflicts!)
+
+- Piglin & Bartering: Fast Piglin Barter, Piglin Custom Barter & Chances, Neutral Piglins, Barter Enchantor, Compost Barter, and Planter Barter
+
+- Villagers: Villager Essentials, Infinite Villager Trades, Custom Cured Discounts & No Witch Transformation, Hardworking Villagers, and Fast Villager Cure
+
+- Mobs & Gameplay: Efficient Copper Golems, Custom Happy Ghast Fly Speed, Powerful Pet Dog, Custom Iron Golem Spawning, Neutral Mobs, Long Distance Leash, and Hardworking Farmer Monsters
+
+(Check my profile below to download both Standard and ACIT-Compatible versions of every addon!)
+
+Troubleshooting:
+
+- No addons showing up in the Hub? Click the Refresh Addons button at the bottom of the ACIT Hub to re-scan active packs, and make sure you activated the ACIT-Compatible version of your addons (not the script-free Standard version).
+
+- Works on Minecraft Bedrock 1.21+ (no Beta APIs / experimental toggles required).
+
+Please do not reupload or claim this addon as your own.
+
+If you want to share it, kindly link to this download page or my profile instead.
+
+Got feedback? Drop a comment or join our Discord server I love to hear from you!
+
+Follow me for more addons:
+
+- CurseForge: https://www.curseforge.com/members/itsmexd/projects
+
+- MCPEDL: https://mcpedl.com/user/itsmexd/
+
+- YouTube: http://www.youtube.com/@itsmexd890
+
+- Instagram: https://www.instagram.com/itsmexd890/
+
+- TikTok: https://www.tiktok.com/@itsmexd949
+
+- X (formerly Twitter): https://x.com/INoob10500

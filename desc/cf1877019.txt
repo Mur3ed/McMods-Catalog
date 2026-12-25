@@ -1,0 +1,66 @@
+Stop mining ores one by one. Vein Miner + Tree Capitator breaks the whole vein or the whole tree with one hit, and it works like vanilla.
+
+New in 1.1
+
+- Vein preview: look at an ore with your pickaxe and the whole vein lights up, with a block count. Too weak a pickaxe? It tells you which one you need.
+
+- Auto replant: felled trees plant a new sapling (from the leaf drops or your inventory, never for free).
+
+- Shovel: sneak and dig a whole sand, gravel, clay or soul sand patch.
+
+- Hoe: break one ripe crop and the whole field is harvested and replanted. Unripe crops are left alone.
+
+- Drops into your inventory (optional), overflow lands at your feet.
+
+- Works with modded tools, up to 512 blocks, your mining totals in /vm:menu, its own sounds, and /scriptevent vm:showcase for a cinematic demo.
+
+Vein Miner
+
+- Break an ore with a pickaxe and the whole connected vein breaks, including diagonals and deepslate variants.
+
+- It respects pickaxe tiers, so a wooden pickaxe can't vein-mine diamonds.
+
+- Fortune and Silk Touch work. Unbreaking works.
+
+Tree Capitator
+
+- Chop one log with an axe and the whole tree falls, bottom to top.
+
+- Your builds are safe: it only fells logs that touch natural leaves, so log houses and log walls never collapse.
+
+- Fast leaf decay: leftover leaves drop saplings and apples right away (you can turn it off).
+
+Fair survival
+
+- Every block costs durability, like normal mining.
+
+- It stops before your tool breaks and tells you to repair it.
+
+- All drops and XP land where you broke the first block.
+
+No setup. It is on as soon as you turn on the pack. Sneak while mining to break just one block.
+
+Optional settings (power users: /vm:menu)
+
+- Ores and trees: Always on / Only while sneaking / Off
+
+- Max blocks per break: 32, 64, 128 or 256
+
+- Fast leaf decay on or off
+
+- /vm:toggle turns everything on or off.
+
+Each player has their own settings, so it works in multiplayer and on Realms.
+
+Changelog
+
+v1.1.0: vein preview, sapling replant, shovel + hoe modes, drops to inventory, modded tools, own sounds, showcase.
+
+v1.0.0: first release.
+
+More from CrafterCreatives
+YouTube: @CrafterCreativesMC | TikTok: @craftercreatives | All our addons and maps: craftercreatives.com
+
+Got an addon idea? We build paid custom addons and credit you: craftercreatives.com/create. Custom maps, from $25: craftercreatives.com/minecraft
+
+Enjoying it? You can support us on Ko-fi. Totally optional, everything stays free.

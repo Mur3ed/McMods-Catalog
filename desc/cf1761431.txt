@@ -1,0 +1,77 @@
+Bliss SMP Addon Update Is Here!
+
+The Bliss SMP Addon is back with a revamped and updated version for Minecraft Bedrock Edition!
+
+There's already existing gems from original bliss in this addon:-
+
+Strength Gem, puff gem, wealth gem, Speed gem, every gem from original bliss and here's what I included in my version
+
+As many of you may know, the original Bliss Addon created by Spork3r had become outdated and no longer worked properly on newer Minecraft versions. Since Bliss SMP is such an iconic SMP concept that many players have experienced at least once, I thought it deserved a new life. So, I decided to take on the project and bring it back!
+
+What's New?
+
+This revamped version brings several new additions and improvements, including:
+
+- New Gems: Discover new gems with unique abilities and mechanics.
+
+- New Items: Explore additional items designed to expand your gameplay experience.
+
+- New Mechanics: Experience fresh abilities and gameplay features inspired by, but not identical to, the original Java Edition Bliss SMP plugin.
+
+- Animations & Particles: Enjoy visual effects, custom animations, and particles that make the abilities feel more alive.
+
+- More Improvements: There are plenty of other additions and changes waiting for you to discover!
+
+My goal is to bring the Bliss SMP experience back to Minecraft Bedrock while adding my own ideas and giving players something new to explore.
+
+Bugs & Feedback
+
+Please keep in mind that this addon has not been fully tested yet, so you may encounter some bugs, glitches, or unexpected behaviour.
+
+If you find any issues while playing, please report them to me on my Discord server. Your feedback will help me identify problems and release fixes as soon as possible!
+
+Thank you for helping me improve this project.
+
+Credits & Original Project
+
+The code for the original seven gems, Strength, Fire, Puff, Wealth, Speed, Astra, and Life, belongs to Spork3r. Full credit for their original implementations goes to the original creator.
+
+I have updated the addon and added new content, mechanics, animations, particles, and other features, but I want to make it clear that the original gem code is not mine.
+
+Original Addon by Spork3r:
+
+https://mcpedl.com/bliss-addon-2/
+
+Please give credit to the original creator when referring to their work.
+
+Now here it is What I added!
+
+Commands:-
+
+/bliss:ability - Opens a menu where you can switch each of your gem abilities on or off.
+/bliss:hud <on|off> - Shows or hides the cooldown bar above your hotbar.
+/bliss:msg <on|off> - Turns the ability chat messages on or off.
+/bliss:trust <player> - For Life Gem owners only. Trusts a player so Circle of Life treats them as a teammate. Run it again on the same player to remove the trust.
+/bliss:trade - Opens a menu to trade your gem with another player.
+/bliss:credits - Shows the addon credits (original addon by Spork3r, revamp by AnightBoyy_).
+
+Commands for OP / admins only
+
+/bliss:config - Opens the config menu where you can edit the cooldown, range, duration and damage of every gem ability.
+/bliss:give <player> <gem> [tier] - Gives a gem to a player. Tier is 1 or 2 (default is 1). Gems: fire, puff, astra, strength, wealth, speed, life, ender, freeze, gravity, shadow, thunder, toxic, magnet, time, echo.
+/bliss:remove <player> [gem] - Removes gems from a player. If you do not write a gem, all of their gems are removed.
+/bliss:cdreset <true|false> - true keeps every gem cooldown at 0, false makes the cooldowns normal again.
+/bliss:disable <player> - Disables a player's gem abilities until an admin enables them again.
+/bliss:enable <player> - Enables a player's gem abilities again.
+
+New Gems:-
+
+Ender Gem
+
+The Ender Gem is the teleportation gem. It has two tiers and works while you hold it in your main hand or off hand.
+
+Tier 1 abilities
+
+Right click: teleport to the spot you are looking at, up to 10 blocks away. Cooldown 60 seconds.
+
+Hit a player or mob: the target is thrown to a random spot within 10 blocks of where it was stan

@@ -1,0 +1,112 @@
+Racing Raftaar
+
+RR HEALTH BAR
+
+Health bars above every mob's head color-coded, live updating, zero setup
+
+v1.0.0 Bedrock Edition Free BP + RP Beta APIs Required
+
+What does it do?
+
+Every mob in the game gets a health bar floating above its head. That's it. You can see how much HP any mob has left at a glance no guessing, no hitting it a bunch of times just to see if it's close to dying.
+
+The bar shows three things the mob's name, a 14-segment fill bar and the exact current HP out of max. The color changes as health drops. Green when it's healthy, yellow when it's hurt, orange getting low, red critical and dark red basically dead. Updates every half second so it stays accurate during fights.
+
+Works on everything passive mobs, hostile mobs, bosses like the Warden and Elder Guardian, custom mobs from other addons as long as they have a health component. If a mob already had a custom name before you installed the pack, it saves that name and shows it in the bar instead of the default mob type name. On death the original name is restored cleanly.
+
+How it looks in-game
+
+Zombie
+
+[]
+
+14.5/20
+
+mob at 50% HP
+
+Creeper
+
+[]
+
+4.0/20
+
+critical HP, dark red bar
+
+Features
+
++
+Health Bar on Every Mob works on all mobs in all three dimensions, updates every 0.5 seconds
+
++
+5 Color Stages green above 75%, yellow 50-75%, orange 25-50%, red 10-25%, dark red below 10%
+
++
+Exact HP Display shows current HP (decimal if not whole) and max HP side by side
+
++
+14-Segment Fill Bar visual block bar showing health percentage at a glance
+
++
+Custom Name Preserved if a mob had a custom name before install, it shows that name instead of the mob type
+
++
+Clean Death Restore original name is restored on mob death, no leftover health bar tags
+
++
+Players Excluded only mobs get health bars, player nametags are never touched
+
++
+Memory Safe automatic cache cleanup kicks in when over 500 entries to prevent memory buildup in large worlds
+
++
+All Dimensions Overworld, Nether and The End all covered, no extra setup needed
+
++
+Custom Mob Compatible works with any mob from other addons that has a health component
+
++
+Multiplayer Ready works on servers, all players see the health bars on any mob they look at
+
+Requirements
+
+Minecraft Version
+
+1.21.50 or higher
+
+Experiment Required
+
+Beta APIs ON
+
+Pack Type
+
+.mcaddon (BP + RP)
+
+Platform
+
+Bedrock Edition
+
+Terms of Use
+
+This addon is free to use but please respect the work that went into it.
+
+- Do not repost or republish this addon on any website, platform or app without permission.
+
+- Do not claim this addon as your own work.
+
+- You are free to use it in your worlds, servers and YouTube videos just give credit to Racing Raftaar.
+
+- Modifying and redistributing without permission is not allowed.
+
+More addons and updates on my blog and community:
+
+Blog YouTube Discord
+
+Blog YouTube Discord
+
+Beta APIs Notice
+
+This addon requires Beta APIs to be enabled in your world settings under Experiments. Without it the addon will not load at all. This is a Minecraft requirement for all Script API addons not a bug.
+
+AI Enhancement Notice
+
+Thumbnail and screenshots in this post have been AI-enhanced for better visual presentation. In-game visuals may look different. All gameplay features shown are real and functional.

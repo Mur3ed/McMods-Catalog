@@ -1,0 +1,159 @@
+Tinkerfold Guide
+
+What is Tinkerfold?
+
+Feature highlights
+
+- 7 forms in 1 item: Knife, Pickaxe, Axe, Shovel, Hoe, Loppers and Torch, plus a closed folded form
+
+- One shared durability pool: switching forms never repairs or damages the tool
+
+- Separate enchantments per tool: each form only takes its own kind and remembers them while folded
+
+- 3 tiers: Iron, Diamond and Netherite, upgraded at the smithing table with every enchantment kept
+
+- Torch mode: a torch-bright dynamic light (level 14) , in the main hand or the offhand
+
+- Loppers: shear leaves, vines, cobwebs and grass
+
+- Hoe and Shovel: till dirt and flatten paths with right-click
+
+- Repairs at an anvil with iron ingots, and takes Mending
+
+- Offhand ready: every form can be held in the offhand
+
+- TinkerFold has been designed with cross-addon compatibility in mind, supporting blocks from other addons wherever possible.
+
+Guide contents
+
+- Crafting
+
+- Switching tools
+
+- The tools
+
+- Durability, repair and Mending
+
+- Adding an ablility
+
+- Enchanting (and how enchants stay on each tool)
+
+- Tiers and upgrading
+
+- Offhand, tooltips and other-addon blocks
+
+- Stats at a glance
+
+- Known limits and troubleshooting
+
+Crafting
+
+A new Tinkerfold is one shapeless recipe in the crafting table, and it comes out as a closed TinkerFold. Diamond and Netherite versions are never crafted directly. They are upgrades (see Tiers and upgrading).
+
+Tinkerfold (closed, Iron)
+
+Shapeless, any arrangement, 8 items:
+
+Enchanted ingredients are not carried into the multi-tool. Craft with plain tools.
+
+Upgrade Template
+
+That is 3 Iron Ingots and 1 Red Dye, in a 2x2 square anywhere on the grid. You need one template for each upgrade step.
+
+Tree Capitator Template adds tree felling to the Axe.
+
+Tree Capitator Template: 2 logs of any kind on the top row, 2 iron ingots on the bottom
+
+Vein Miner Template adds vein mining to the Pickaxe
+
+Vein Miner Template: 2 redstone on the top row, 2 iron ingots on the bottom row.
+
+Diamond Plating
+
+Diamond Plating is for the Iron to Diamond upgrade.
+
+Switching tools
+
+Right-click with a Closed Tinkerfold to open the Folding menu, then tap the form you want. How you open it depends on whether the tool is folded or unfolded.
+
+- Sneak + right-click on a Unfolded TinkerFold opens the Folding Menu.
+
+- Every menu button shows its own Tinkerfold icon for that tool and tier.
+
+- Fold Closed appears in the menu while a tool is unfolded. Use it to fold back up and to prepare for upgrades.
+
+- Switching plays a click sound.
+
+Switching keeps durability, custom name, lore and the item's other data. Enchantments are swapped to the new tool's own set (see Enchanting).
+
+The tools
+
+Each form works like its vanilla counterpart, with a few Tinkerfold rules. Base attack damage is for the Iron tier. Diamond adds +1 and Netherite adds +2.
+
+Form
+
+What it does
+
+Base damage
+
+Closed
+
+Folded. Opens the menu. Holds the stats. No enchantments.
+
+2
+
+Knife
+
+Sword combat. Takes sword enchantments. Cuts cobweb fast.
+
+7
+
+Pickaxe
+
+Stone, ores and metal blocks.
+
+5
+
+Axe
+
+Logs, planks and wood blocks.
+
+6
+
+Shovel
+
+Dirt, sand, gravel, snow. Right-click grass to make a path.
+
+5
+
+Hoe
+
+Right-click dirt or grass to till it.
+
+4
+
+Loppers
+
+Shears leaves, vines, cobweb and grass. Not for animals.
+
+3
+
+Torch
+
+Casts light that follows you. No enchantments.
+
+1
+
+Form notes
+
+- Pickaxe, Axe, Shovel: mining speed is 8 (Iron), 10 (Diamond) or 12 (Netherite). Tool tier tags are set so they harvest what the matching vanilla tool would.
+
+- Hoe: tilling is handled by the script.
+
+- Shovel: paths are also script-driven.
+
+- Loppers: shear leaves, vines, cobweb and grasses, costing 1 durability each. Tall grass drops 2. Loppers dig 2 speed points slower than the other tools.
+
+- Torch: places an invisible level 14 light block at your body, the same brightness as a normal torch. It moves with you every 2 ticks and is removed when you put the torch away, scroll off it, switch tool, change dimension or leave the game.
+
+- Knife: breaking blocks wit

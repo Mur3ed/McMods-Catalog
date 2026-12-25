@@ -1,0 +1,19 @@
+GURJAR X Cinematic Shader is a lightweight, single-style visual pack for Minecraft Bedrock Edition, built on Mojang's native Vibrant Visuals render pipeline. Instead of overwhelming you with multiple filters to choose from, this pack focuses on doing one thing exceptionally well: delivering a warm, dramatic, movie-like atmosphere that makes every sunrise, sunset, and quiet lakeside moment feel cinematic.
+
+Lighting & Sky The sun and moon follow custom illuminance and color curves that shift through deep ambers, soft pinks, and cool blues across the day/night cycle, so golden hour genuinely feels golden. Mie scattering and horizon blending are fine-tuned for a hazy, atmospheric sky instead of the flat vanilla look.
+
+Color Grading A Hable tone-mapping curve, combined with separate midtone, highlight, and shadow grading, gives the image richer contrast, warmer highlights, and slightly cool, desaturated shadows the same technique real films use to visually separate light from dark.
+
+Shadows Soft shadow filtering with a wider texel size produces gentler, more natural shadow edges instead of harsh vanilla pixelation.
+
+Water Custom wave shape, wind-driven ripples, and a dedicated caustics texture add depth and motion to oceans, rivers, and lakes, making water feel alive rather than a flat blue texture.
+
+No sliders, no subpack menu enable the pack and the cinematic look is active by default.
+
+Requirements: Minecraft Bedrock 1.21.80+, with the Vibrant Visuals experimental toggle enabled in world settings, on a device capable of running the deferred rendering pipeline. Without Vibrant Visuals enabled, these effects won't appear.
+
+Install: Tap the .mcpack file to import it, then activate it under Resource Packs before creating or loading a world.
+
+Credits
+
+- Creator: GURJAR

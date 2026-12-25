@@ -1,0 +1,75 @@
+Industrial Mechanics engineering without electricity
+
+Build working factories powered only by rotation. Turn water, wind or your own arm into motion, carry it through shafts, gears and belts, and feed machines that crush, press, saw, mix and smelt your materials. Every part really turns, every machine shows what it is doing, and the whole network is saved with your world.
+
+1. Generate power
+
+- Water Wheel spins with flowing water next to it. Steady, free power for your base.
+
+- Windmill needs open space in front of the sails; the higher you build it, the faster it turns.
+
+- Hand Crank click it to turn it yourself (2 s per click, up to 5 s). Warns you when the load is too heavy for your arm.
+
+2. Transmit it
+
+- Shafts carry rotation in a straight line; small and large cogwheels change direction and speed (the large one doubles it and meshes diagonally).
+
+- Gearbox sends rotation around corners; belts between pulleys link two shafts up to 24 blocks apart.
+
+- Every source has a capacity in SU (stress units) and every machine has a cost. Ask too much and the network stops with an overstress warning add more sources or split the line.
+
+3. Process materials
+
+MachineWhat it does
+
+Industrial CrusherRaw ore into crushed ore (up to 2 yield), cobblestone gravel sand, bone bone meal
+
+Mechanical PressIron, copper and bronze ingots into sheets; sugar cane into paper
+
+Mechanical SawLogs into 6 planks, planks into sticks, with sawdust as a by-product
+
+Industrial MixerCrushed iron + crushed copper into bronze blend, coarse dirt, paper from sawdust
+
+Mechanical FurnaceSmelts crushed ore, raw ore, sand, cobblestone, clay and bread; burns coal, briquettes, wood and sawdust
+
+Each machine opens a panel with its status, speed, network load, progress, ingredients and products. Click with an item to insert it (sneak to insert just one); sneak with an empty hand to collect.
+
+4. Automate
+
+- Input funnel on top of a machine and output chute beside it.
+
+- Conveyor belts with automatic curves and ramps: just place them and they shape themselves. The belt direction follows the shaft that drives it.
+
+5. Control it (new in 1.1.0)
+
+- Clutch (redstone stops the line) and Gearshift (redstone reverses it); Speed Controller from 0.25 to 4.
+
+- Speedometer and Stress Meter with real needles; Engineer's Goggles read any part you look at.
+
+- New machines: Millstone (wheat flour), Encased Fan (washes or cooks items in its stream), Mechanical Drill and Mechanical Harvester (3 wide, replants). Engineer's Bench for the new recipes.
+
+6. Steam power (new in 1.1.0)
+
+- Boiler = Firebox with 14 Tanks on top (a Chimney adds +25%). Fuel goes in the firebox; water comes from a bucket, from water touching the tank or through a pipe.
+
+- The Steam Engine is a power source: place it touching the tank or link it with Steam Pipes. Valve, Pressure Gauge, Steam Whistle and Flywheel.
+
+7. Fluids (new in 1.1.0)
+
+- Mechanical Pump pulls water from behind it (straight from the water, or from a Drain) and pushes it through Fluid Pipes.
+
+- Reservoir (stackable), Faucet, Sprinkler that waters farmland and speeds up crops, and a Mixing Basin (concrete powder concrete, dirt mud).
+
+8. Item automation (new in 1.1.0)
+
+- Mechanical Arm moves items from the block behind it to the block in front (chests, belts, machines). Click it holding an item to make it move only that item.
+
+- Industrial Funnel, Item Chute, Filter, Splitter, Item Launcher, Item Detector (real redstone), Industrial Depot (1024 of one item) and the Assembler machine (precision mechanism, rails, compass, clock and more).
+
+9. Raw materials and railways (new in 1.2)
+
+- Tin and zinc ores generate in the world; crush, smelt and press them. Brass = copper + zinc in the mixer; bronze can also use tin.
+
+- Railways: straight, curved, ramp, switch and buffer rails, a signal (redstone stops the train) and station signs.
+
+- The Train Assembler builds a locomotive, tender, cargo wagon, passenger wagon and minecart. Drive with W/S on coal, or let it 

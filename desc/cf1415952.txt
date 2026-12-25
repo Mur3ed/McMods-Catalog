@@ -1,0 +1,97 @@
+hey, sorry to ask for this but please support ME by doing this link vertise,
+
+im gonna be working on another mod true survival, tysm for the support
+
+https://link-target.net/1455609/tKlktRirtOVg
+
+Are you tired of bridging? Weve got you! Auto Bridging makes it easy. Jump twice and hold shift to start, do it again to stop.
+
+updated to 1.1.1! you may use this in hardcore worlds now but i recommended not, I improved the code and fixed a bug where you will bridge down if you used soul sand.
+
+# Bedrock Bridging v1.5.0
+
+**An auto-bridge mod for Minecraft Bedrock. Walk forward and the bridge builds itself under your feet.**
+
+Made by COOLGUY4SIX. It's a behavior pack and needs Minecraft Bedrock 1.21.90 or newer.
+
+## What it does
+
+Normally you have to place a block over and over to cross a gap. With this mod you turn it on, hold a block, and walk or sprint. It places blocks under you and a little way in front of you, so you never have to stop.
+
+It also fixes the biggest problem with bridging in Bedrock, which is **lag**. It keeps you safe in a few other ways too: it won't waste your good blocks, it stops you at the end of your blocks, and it tries to stop fake fall damage from hurting you.
+
+## How to turn it on and off
+
+1. Hold a block in your hotbar.
+
+2. **Jump twice, then sneak.**
+
+3. The screen says **BRIDGE ENABLED**. Do the same thing again to turn it off (**BRIDGE DISABLED**).
+
+Some details:
+
+- One jump-jump-sneak is one switch. If you sneak again afterwards, nothing happens. You can sneak while bridging without turning it off by accident.
+
+- If you jump 3 or more times quickly, it ignores it. That way jump-bridging won't turn it on or off by mistake.
+
+- When you die, it turns itself off, so you don't respawn with it secretly running.
+
+If you're an operator, you can also use these commands:
+
+- `/scriptevent bridge:toggle` switches it on or off
+
+- `/scriptevent bridge:on` turns it on
+
+- `/scriptevent bridge:off` turns it off
+
+- `/scriptevent bridge:status` shows how many lag problems it fixed
+
+- `/scriptevent bridge:reset` clears its stats and what it learned
+
+## How the bridge is built
+
+- It looks at the way you're walking and places blocks ahead of you, about 1 to 3 blocks depending on your speed.
+
+- It never places blocks more than 6 blocks away from you.
+
+- It places up to 4 blocks per tick, so the game isn't overloaded.
+
+- It keeps the bridge flat, at the same height as the block you're standing on. If you step up or down onto a new floor, it follows that floor.
+
+- It can build over water and lava.
+
+- It doesn't place blocks while you're swimming, flying or gliding.
+
+- It only works in Survival and Creative. In Adventure and Spectator it does nothing.
+
+If you slip off the bridge, it puts one block right under you to catch you (this is called the fall catch). It does not do this while you're climbing a ladder or vine.
+
+## Using blocks in Survival
+
+- Every block it places comes out of your stack, just like normal placing.
+
+- If your stack runs out and you have another stack of the same block in your hotbar, it switches to that stack on its own.
+
+- The action bar warns you about how many blocks you have left:
+
+- **LOW BLOCKS** shows when you have under 32.
+
+- **CRITICAL BLOCKS** shows when you have under 10, with a beep.
+
+- **OUT OF BLOCKS** shows when you have none.
+
+- In Creative, blocks are free, so there are no warnings.
+
+## Emergency wall (if you run out of blocks)
+
+If you ignore the warnings and use your last block, the mod places a **wall two blocks high** right in front of you. This blocks you from walking forward onto the unfinished end of the bridge, so you don't fall and die.
+
+- The wall is free. It doesn't use anything from your inventory.
+
+- It's made of **glass**. Glass drops nothing when you break it, so you can't use the wall to get free blocks.
+
+- To get past it, break the glass or walk back.
+
+- It only blocks the way forward. You can still step off the side of the bridge.
+
+- It won't place a new wall more than o

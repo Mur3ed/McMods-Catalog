@@ -1,0 +1,35 @@
+RR Coordinates HUD v3.1.0 - The Ultimate RPG Navigation System
+
+Hey everyone! Survival mode in vanilla Minecraft is an incredible adventure, but the default navigation tools are severely lacking. The standard coordinate text tucked away in the top-left corner of your screen is tiny, boring, and gives you barely any useful information. It does not tell you your movement speed, the time of day, what chunk you are standing in, or which exact direction you are facing. Most importantly, when you die, the vanilla game gives you absolutely zero help in finding your lost diamond gear before it despawns.
+
+I created the RR Coordinates HUD Addon to completely overhaul how you view the world. This highly advanced script replaces the boring default text with a modern, dynamic, RPG-style telemetry interface right on your Action Bar. It provides real-time data, personal waypoints, and death-tracking mechanics to give you a massive survival advantage. For Version 2.0.0, the core engine has been completely rewritten. This is the Full Access Edition, meaning the advanced Waypoint System, massive customization menus, and RPG leaderboards are 100% unlocked for you right out of the box!
+
+Massive HUD Expansion & Telemetry
+
+The new Action Bar display is packed with critical, real-time survival information. It dynamically updates every fraction of a second as you move through the world, giving you complete awareness of your surroundings.
+
+- Exact Positioning: Instantly see your X, Y, and Z coordinates alongside the name of your current Dimension (Overworld, Nether, The End).
+
+- Advanced Compass: The HUD tells you exactly which way you are looking (North, South, East, West) complete with visual arrows and exact angle degrees. You will never get lost in massive caves again!
+
+- Speedometer & Vitals (/): See your exact movement speed calculated in blocks per second (b/s)perfect for Elytra flying or testing fast horses! You can also view your exact live HP without looking away from the center of your screen.
+
+- World Time & Chunks: The HUD displays the current in-game time (Morning, Noon, Night) and precisely tracks your Chunk Position (C: X,Z), which is an absolute must-have for players building complex mob farms or slime grinders.
+
+- Altitude Warnings (/): If you fall below the bottom of the world (Void danger) or climb massive mountains above Y=300, the HUD will flash an urgent warning text to keep you safe.
+
+The Interactive Waypoint System ()
+
+This is the ultimate game-changer for exploration. You no longer need to write down your base coordinates on a piece of paper.
+
+You can now securely save up to 10 Personal Waypoints directly into the system (e.g., "Main Base", "Village", "End Portal"). When you select an active waypoint from your menu, the HUD transforms into a live tracker! It will display a dynamic directional arrow ( ^ , >, v, < ) telling you exactly which way to walk, along with the live distance in blocks counting down as you get closer to your destination.
+
+The Ultimate Death Saver: Losing your gear is a thing of the past. The exact moment you die, the system instantly logs your death coordinates and the dimension you were in. You can instantly set your Death Location as your active waypoint, allowing you to easily track down and retrieve your lost loot before it disappears!
+
+Deep Customization & The Book GUI ()
+
+I completely eliminated the need for complex chat commands. To control your entire interface, simply hold any standard Book (Writable, Written, or Enchanted), Sneak (crouch), and Use the item to open the Master UI Panel.
+
+Every player has different preferences, so the HUD is completely modular. From the Book menu, you can individually toggle the Speedometer, Chunk Tracker, HP display, and Time of Day ON or OFF to keep your screen as clean as you want. You can even customize the primary color of the HUD by choosing from 8 beautiful vibrant themes (Aqua, Red, Green, Gold, Purple, Blue, White, Yellow) to match your personal style.
+
+R

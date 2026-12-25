@@ -1,0 +1,63 @@
+WARNING!!
+
+Update 2.0 is a full rework. Addon ID and item ID are different from 1.0! That means, if you replace 1.0 in your world with 2.0, you will lose existing Slasher item(s), but you can also use both in the same world!
+
+The Slasher
+
+Attacks
+
+Slash
+
+Simple horizontal slash with a wide hitbox.
+
+- Input: Attack
+
+Stab
+
+Thrusting attack that works like a spear. Can be extended to the saw attack.
+
+- Input: Use (hold to saw continuously)
+
+- Dash: Stab while airborne and moving forward to lunge further.
+
+Uppercut
+
+Upward slash that fires a beam (flying arc) projectile.
+
+- Input: Sneak + Attack
+
+Slam
+
+AoE ground pound attack. The higher you fall from, the greater the impact.
+
+- Input: Airborne + Looking down + Attack
+
+Charge system
+
+Charge is a resource unique to the Slasher. You can earn charges in several ways during combat.
+
+Strong moves consume charges.
+
+Crafting
+
+First, you have to craft Slasher Core, an ingredient.
+
+Then craft Slasher!
+
+Repairing
+
+Repair with iron ingot(s) on an anvil.
+
+Enchanting
+
+The Slasher supports Unbreaking and Mending enchantments! (since 2.0.1)
+
+Miscellaneous
+
+Bug reporting
+
+Please create a new issue on GitHub.
+
+License
+
+CC0 1.0 Universal

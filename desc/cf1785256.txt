@@ -1,0 +1,241 @@
+MONOLITH 4.0.19
+
+Monolith is a large addon for Minecraft Bedrock Edition, inspired by the S.T.A.L.K.E.R. universe and featuring elements from DOOM, ULTRAKILL, JoJo, and internet memes.
+
+The addon adds weapons, mutants, NPCs, armor, artifacts, anomalies, underground complexes, structures, and numerous gameplay mechanics.
+
+Monoliths
+
+There are two types of Monoliths in the world:
+
+- Intact Monolith.
+
+- Destroyed Monolith.
+
+Players can pray near a Monolith by crouching within a 10-block radius. The prayer takes 10 seconds.
+
+Intact Monolith
+
+- 90% positive outcome.
+
+- 10% negative outcome.
+
+- 50% additional chance to receive a random weapon.
+
+Destroyed Monolith
+
+- 20% positive outcome.
+
+- 80% negative outcome.
+
+- 5% additional chance to receive a random weapon.
+
+Positive Effects
+
+The probabilities below apply within the positive outcome category.
+
+Effect| Chance
+
+Strength and Regeneration| 25%
+
+Speed and Jump Boost| 25%
+
+Absorption and Resistance| 20%
+
+Night Vision and Haste| 15%
+
+Regeneration, Saturation, and a Golden Apple| 15%
+
+Additional Loot
+
+There is a separate 20% chance to receive additional loot after a positive outcome:
+
+- 80% random equipment.
+
+- 20% ordinary items.
+
+Possible loot includes:
+
+- Tools and armor ranging from leather to netherite.
+
+- Bows, crossbows, shields, fishing rods, and tridents.
+
+- Golden Apples.
+
+- Diamonds, iron, gold, and emeralds.
+
+- Arrows, food, experience, torches, coal, lapis lazuli, and redstone.
+
+Negative Effects
+
+Intact Monolith
+
+Outcome| Chance
+
+Common negative effects| 54%
+
+Rare negative effects| 24%
+
+Stealing the most valuable inventory item| 10%
+
+Permanent Blindness| 10%
+
+Complete Blindness for 10 minutes| 1%
+
+Gravity cancellation for 1 minute| 1%
+
+Destroyed Monolith
+
+Outcome| Chance
+
+Common negative effects| 24%
+
+Jumping disabled for 2 minutes| 5%
+
+Rare negative effects| 29%
+
+Stealing the most valuable inventory item| 15%
+
+Permanent Blindness| 15%
+
+Complete Blindness for 10 minutes| 6%
+
+Gravity cancellation for 1 minute| 6%
+
+Additional Curses
+
+- 10% reversed gravity for 20 minutes.
+
+- 9% chaotic teleportation for 10 minutes.
+
+These curses are calculated separately from the main negative effects table.
+
+Types of Curses
+
+- Common: Weakness, Hunger, Slowness, Mining Fatigue, Nausea, and Darkness.
+
+- Rare: Blindness, Nausea, Wither, severe Weakness, and other effects.
+
+- Theft: The Monolith steals the most valuable item from the player's inventory.
+
+- Permanent Blindness: Persists even after death.
+
+- Complete Blindness: A completely black screen for 10 minutes of in-game time.
+
+- Reversed Gravity: The player is constantly pulled upward.
+
+- Gravity Cancellation: Nearby entities begin floating.
+
+- Chaotic Teleportation: Every 10 seconds, the player is teleported 520 blocks away. There is a 5% chance of being transported to another dimension with each teleportation.
+
+Weapons
+
+The addon features firearms and throwable weapons.
+
+Pistols
+
+- PM.
+
+- Fort-12.
+
+- Walther P99.
+
+- Colt 1911.
+
+- Desert Eagle.
+
+Shotguns
+
+- TOZ-34.
+
+- Sawed-off Shotgun.
+
+- Winchester 1300.
+
+- SPAS-12.
+
+Assault Rifles
+
+- AKM-74/2.
+
+- AK-74.
+
+- AKS-74U.
+
+- Abakan (AN-94).
+
+- LR-300.
+
+- SIG 550.
+
+- FN F2000.
+
+- G36.
+
+Rifles
+
+- VSS Vintorez.
+
+- SVD.
+
+- SVU.
+
+- Gauss Rifle.
+
+Additional Weapons
+
+- Plasma Gun.
+
+- F-1 and RGD-5 grenades.
+
+- Throwing bolts.
+
+Weapons feature their own shooting system, magazines, ammunition, recoil, and spread mechanics.
+
+Mutants and Enemies
+
+- Snork.
+
+- Mutant Crab.
+
+- Izlom.
+
+- Mutant Rat.
+
+- Wolf Rat.
+
+- Bandits with various weapons.
+
+NPCs and Stalkers
+
+Stalkers
+
+- Fight enemies.
+
+- Use firearms.
+
+- Can sit on chairs.
+
+- Have their own dialogue.
+
+- Can be hired by the player.
+
+- Follow the player and provide combat support.
+
+- Collect loot from barrels in underground locations.
+
+Sidorovich
+
+- A trader with his own bunker.
+
+- Has a trading system.
+
+- Can defend himself against attacks.
+
+Mercenaries
+
+- Armed fighters.
+
+- Have their own camps, headquarters, and container terminal.
+
+- Players can

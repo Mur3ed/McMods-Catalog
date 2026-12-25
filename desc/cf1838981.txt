@@ -1,0 +1,129 @@
+Weapon Expansion V1.0
+
+Seven elemental swords for Minecraft Bedrock Edition. Every sword brings its own look, a Passive Skill that triggers while you fight, and an Active Skill you cast with Sneak + Use. All of them are craftable in Survival, use real item durability and are balanced to sit comfortably next to vanilla gear.
+
+No experimental toggles are required: the add-on uses the stable Script API and vanilla-style item definitions.
+
+Features
+
+- 7 unique swords: Inferno, Glacial Edge, Thunder Fang, Soul Reaper, Nature's Wrath, Celestial and Oblivion
+
+- Passive + Active skill on every sword, each with its own particles and vanilla sound effects
+
+- Real durability: built on the standard durability, enchantable and repairable item components, so Unbreaking, Mending and Anvil repair use the game's own systems
+
+- Survival-friendly recipes (shaped, Crafting Table) using vanilla ingredients only
+
+- Custom pixel-art textures in vanilla style, one distinct silhouette per sword
+
+- Fair by design: skills never place or destroy blocks, never pass through walls, and have cooldowns, healing caps and per-use damage de-duplication
+
+- Multiplayer aware: cooldowns and internal cooldowns are tracked per player
+
+- Lightweight: a per-tick particle budget keeps effects from causing lag in big fights
+
+- Easy to tune: every number lives in one config file
+
+The Swords
+
+Sword
+Role
+Damage
+Durability
+Cooldown
+Passive Skill
+Active Skill
+
+Inferno
+Fire / Offense
+7
+850
+10 s
+Burning Edge: 25% chance to ignite the target for 3 s
+Fire Wave: a flame wave up to 8 blocks forward, +5 damage and ignites everything along its path for 3 s
+
+Glacial Edge
+Ice / Crowd Control
+6
+950
+12 s
+Frozen Touch: 30% chance to apply Slowness I for 2 s
+Frost Nova: frost burst around you (radius 5), 4 damage and Slowness III for 4 s
+
+Thunder Fang
+Lightning / Burst
+7
+800
+14 s
+Static Charge: 20% chance for +2 bonus damage
+Thunder Strike: aim at an enemy within 12 blocks and call down a lightning bolt for 7 damage (visual lightning only, no fire or terrain changes)
+
+Soul Reaper
+Dark / Sustain
+6
+1000
+16 s
+Soul Harvest: 40% chance to restore 1 HP when you kill an enemy with the sword
+Soul Drain: drains enemies within 5 blocks for 4 damage each and heals you 3 HP per enemy (max 6 HP per cast)
+
+Nature's Wrath
+Nature / Crowd Control
+6
+1100
+12 s
+Nature's Blessing: 20% chance to heal 1 HP (5 s internal cooldown)
+Root Prison: roots burst from the ground in a radius-4 area in front of you, 3 damage and Slowness IV for 4 s (no real blocks are created)
+
+Celestial
+Holy / Mobility / Area
+7
+1000
+18 s
+Starlight: 20% chance to gain Speed I for 2 s (8 s internal cooldown)
+Starfall: leap a little, gather starlight, then slam it down around you (radius 5) for 6 damage with light knockback; fall protection included
+
+Oblivion
+Void / Legendary
+8
+1200
+22 s
+Void Mark: 25% chance to mark the target for 4 s (no direct damage)
+Void Rift: tear open a rift up to 10 blocks away (radius 4) for 8 damage, +2 against Void Marked targets; no block damage
+
+How to use the skills
+
+- Normal attack: just hit things. Passives trigger by chance and each has an internal cooldown so effects never spam.
+
+- Active Skill: hold the sword in your main hand and Sneak + Use Item.
+
+- PC: Shift + Right Click
+
+- Mobile: turn on the sneak button (it is a toggle), then tap / hold the use button
+
+- If a skill is on cooldown you get a message with the remaining time, and the action bar shows the countdown while you hold the sword.
+
+- Each cast costs 1 durability (Unbreaking is respected; Creative mode is free).
+
+- Skills that need a target (Thunder Strike, Soul Drain) do nothing, and cost nothing, if there is nobody to hit.
+
+Crafting recipes
+
+All recipes are shaped recipes for the Crafting Table. Top row / middle row / bottom row (- = empty):
+
+Sword
+Top
+Middle
+Bottom
+
+Inferno
+Magma Cream, Blaze Rod, Magma Cream
+-, Blaze Rod, -
+-, Stick, -
+
+Glacial Edge
+Packed Ice, Prismarine Shard, Packed Ice
+-, Packed Ice, -
+-, Stick, -
+
+Thunder Fang
+Copper In

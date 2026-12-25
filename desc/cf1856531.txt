@@ -1,0 +1,57 @@
+The is three elements to this add-on.
+
+Moving box is the main feature. Move your build using a reusable box.
+
+Builders box is to assist builders by allowing the box to retain the structure inside once it has been placed into the world.
+
+Ruler is for adjusting selection boxes and adjusting placement of builds.
+
+Moving Box (v1.3.4) packs a whole build into a cardboard box that you can carry and unpack anywhere. I've assumed this is the add-on you mean, since it's the only one in this chat.
+
+The items
+
+Moving Box: the empty cardboard box. You place it and tap it to open the capture menu.
+
+Packed Moving Box: what the box turns into after you press Save. The box pops out as an item, and you place it and tap it to unpack.
+
+Builder's Box: a variant that copies a build instead of moving it. In Survival it skips valuable blocks (diamond, emerald, gold and similar) and anything that holds items, so you can't duplicate loot.
+
+Adjustment Tool: the wooden ruler. You can also take one from the capture menu.
+
+Packing
+
+You set the area with three sliders, switching between Position and Size. The maximum is 64 blocks per axis.
+
+You can turn on or off each of these: ordinary blocks, container contents, vanilla mobs, other entities (boats, minecarts, armour stands, paintings), dropped items, custom add-on blocks, custom add-on items and custom add-on mobs.
+
+A details screen lists what's in the area and shows any warnings.
+
+Boxes can be nested up to 8 levels deep.
+
+Adjustment Tool
+
+While packing: look at a wall of the outline and tap to pull it towards you, or crouch and tap to push it away. Look at the top or bottom and tap to move it down, or jump and tap to move it up.
+
+While unpacking: tap a wall to pull the building towards you. Jump and tap the top to move it up, and tap the top to move it down. Crouch and tap to rotate it 90 clockwise. Tap any other block to move the building there.
+
+Unpacking
+
+A hologram shows where the build will go, and you pick a rotation.
+
+The outline is green when clear, yellow for a warning and red when blocked. Red markers show what's in the way.
+
+You can close a screen to walk around while the outline and hologram stay. Sneak and tap the box to clear it.
+
+Safety and recovery
+
+Packing and unpacking run as transactions, so a failure leaves your build safe in the box.
+
+A Recovery menu in any empty box finishes or restores anything that was interrupted.
+
+The hologram is capped at 12,000 blocks so it stays playable on phones and Xbox.
+
+Looks: the box has a custom cardboard model with opening and closing lid animations, particle effects and menu icons.
+
+Check out my other addons :)
+
+https://www.curseforge.com/minecraft-bedrock/search?page=1&amp;pageSize=20&amp;sortBy=relevancy&amp;search=Springer373

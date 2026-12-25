@@ -1,0 +1,41 @@
+Force Spawn Biome
+
+Force Spawn Biome is a lightweight utility script for Minecraft Bedrock that ensures every new world begins exactly where you want it: in your chosen biome. this script uses your seed's natural coordinates to find the nearest valid location.
+
+1. Features Overview
+
+A professional, unique approach to world spawning.
+
+2. Visual Comparison
+
+See the difference in your starting location.
+
+3. How It Works
+
+A breakdown of the player experience and the underlying script logic.
+
+4. Common Questions (Q&A)
+
+Why does it cause some lag on the first join?
+
+It depends on your device however the main reason is that The script scans for the nearest biome within an 8,000-block radius and teleports you instantly. This burst of processing may cause minor lag during the first few seconds of joining. Once the spawn is set, the script shuts down, and your world will run with zero lag from then on.
+
+One thing worth mentioning is that the script uses a smart locating method where it searches for the biome within 1k blocks at first if not found it goes for 2k and so on making near biomes easier to find than further ones
+
+Does it work on existing worlds?
+
+Unfortunately, no. This script is designed specifically for generating new worlds with your desired biome from the start.
+
+Can I choose a different biome?
+
+Yes! This behavior pack includes a subpack option that allows you to choose from any Vanilla Minecraft biome.
+
+What if my biome is not found within 8,000 blocks?
+
+This is very unlikely, but if it happens, the script will notify you that the selected biome could not be found within the search range for that specific seed.
+
+Is it compatible with other biome addons?
+
+No. Combining this with other biome-altering addons is difficult to support and is not recommended.
+
+Compatibility: Works on any seed, fully achievement-friendly, and optimized for both single-player and server environments.

@@ -1,0 +1,73 @@
+The Ultimate Server Essentials & Anti-Grief System!
+
+Transform your Minecraft Bedrock Realm or server into a fully-featured, professionally managed world with the Ultimate Essentials & Anti-Grief System! This single, powerful addon is the all-in-one solution for server administration, providing a rich suite of player commands, powerful staff utilities, and a robust, multi-layered security system to keep your community safe and engaged. From homes and TPA to a full economy and advanced grief prevention, this is the only management addon you'll ever need.
+
+Please subscribe trying to reach 500 subs all support is appreciated :)
+
+Your feedback is greatly appreciated!
+Please use our discord to give feedback!!
+
+You May Also Enjoy The Addon Below!!
+[Realm Compatible] RPG Skills & Prestige: Evolved - Minecraft Bedrock Addons - CurseForge
+
+How to Get Started
+
+All features are accessed through a simple and intuitive command system. To see a full list of commands available to you, just type:
+
+!help
+
+Staff members will automatically see a list of advanced admin commands. add staff tag using /tag @s add staff
+
+You can now trigger the UIs without typing chat commands! This is perfect for setting up NPC dialogues or command block hubs.
+/scriptevent nasa:menu - Forces the Player Hub to open.
+/scriptevent nasa:admin - Forces the Admin Control Panel to open (only works if they have the staff tag)..
+
+Key Features
+
+Player Essentials & Commands
+
+Give your players the quality-of-life features they expect from a top-tier server.
+
+- Multi-Home System: Set, teleport to, and manage multiple personal homes with !sethome <name>, !home <name>, !delhome <name>, and !homes.
+
+- Teleportation Suite (TPA): Safely request to teleport to other players with !tpa <player>, and manage requests with !tpaccept and !tpdeny.
+
+- Server Warps: Travel instantly to key server locations set by staff using !warp <name> and !warps.
+
+- Economy & Player Payments: Earn and trade with a built-in economy! Check your balance and safely send money to others with !pay <player> <amount>.
+
+- Private Messaging: Whisper to other players with !msg <player> <message> and quickly answer back with !r <message>.
+
+- Custom Nicknames: Set a custom chat name with !nick <name>.
+
+- Utility Commands: Quickly return to spawn with !spawn and view the server rules with !rules.
+
+- AFK System: Let others know you're away by typing !afk. The system will also automatically mark idle players.
+
+Powerful Staff & Admin Tools
+
+Manage your server like a pro with a complete set of administrative commands. (Requires the staff tag).
+
+- Moderation: Kick players with !kick <player> [reason], send server-wide announcements with !broadcast <message>, and clear the global chat with !clear-chat.
+
+- Server Management: Set the public spawn point with !setspawn, manage public warps with !setwarp <name> and !delwarp <name>, and instantly clear all dropped items with !clearitems.
+
+- Player Management: Instantly change your gamemode (!gmc, !gms, !gma), enable flight with !fly, become invisible with !vanish, and check player stats with !whois <player>.
+
+- World Control: Instantly change the time to !day or !night.
+
+Advanced Anti-Grief Protection
+
+A multi-layered security system that runs 24/7 to protect your world and players from malicious activity.
+
+- Inventory Clearing: Dangerous items like Lava Buckets, TNT, and Command Blocks are automatically removed from non-staff inventories.
+
+- Placement & Use Blocking: Prevents the placement and use of griefing items like TNT, Flint & Steel, and Bedrock.
+
+- Explosion Protection: All explosions (from TNT, Creepers, etc.) are prevented from breaking blocks, keeping your builds safe.
+
+- Anti-Combat Logging: Players who log out in the middle of a PvP fight will be automatically punished, ensuring fair play.
+
+- Chat Protection: Includes a configurable word filter to block inappropriate language and a spam prevention system to stop chat floods.
+
+- Wither & Crystal Protection: Prevents non-

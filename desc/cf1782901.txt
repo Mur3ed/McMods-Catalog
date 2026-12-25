@@ -1,0 +1,49 @@
+My Random Loot - Blocks
+
+Break a block. Get a surprise.
+
+My Random Loot - Blocks turns every block you break into a mystery drop. Mining stone, chopping wood, digging dirt, or smashing glass can give you anything from a lump of coal to a stack of diamonds. No two breaks are the same, so every trip into the world feels like opening a loot box.
+
+How it works
+
+Each time you break a block, the add-on rolls a random loot table out of nearly 1,000 and spawns the result where the block was. You always get exactly one item per block. If a loot table would give several items, one is picked at random and the rest are removed. If a table comes up empty, it rerolls up to 5 times, so you rarely get nothing.
+
+Features
+
+- Random loot: breaking a block drops 2 different random items from 1000 loot tables.
+
+- Mob spawning: each block you break has a 20% chance of spawning mobs at that spot.
+
+- Four mob groups: hostile (40%), undead (25%), nether (20%) and special (15%). Special mobs are rare and always spawn alone, such as the ravager, evoker, breeze and warden.
+
+- Sneak to skip: sneaking while you break a block gives no loot and no mobs.
+
+- Mob cap: no new mobs spawn if 12 or more monsters are already within 24 blocks.
+
+- Easy to change: the spawn chance, the mob cap and the mob lists are at the top of scripts/random.js.
+
+Great for
+
+- Chaos survival challenges
+
+- Lucky block style gameplay
+
+- Fun with friends, or streaming and YouTube videos
+
+- Speedruns and random item challenges
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.0 or newer
+
+- Works on Windows, mobile and console where behavior packs are supported
+
+Installation
+
+- Open the .mcpack file to import it into Minecraft.
+
+- Create or edit a world.
+
+- Under Behavior Packs, activate My Random Loot - Blocks.
+
+- Break a block and see what drops!

@@ -1,0 +1,73 @@
+This add-on introduces a unique way to obtain ores in Minecraft: cultivate ore fungi and transform them into ores. It supports Minecraft Bedrock Edition 1.21.130 and later.
+
+Main block and items:
+
+1. Fungus Cultivation Barrel:
+
+This is the core block of this add-on. Fungi are cultivated and mineralized in it. Add glass to the barrel's crafting recipe to craft it.
+
+-
+
+2. Lightproof Jar:
+
+It is used to store fungi. It can be crafted using tinted glass.
+
+-
+
+3. Ore Fungi:
+
+Ore fungi can be placed in a Fungus Cultivation Barrel to be cultivated and mineralized. Use a Lightproof Jar, a mushroom, wheat, and an ore to craft them.
+
+Their optimal light levels are shown in their item descriptions.
+
+-
+
+4. Light Meter:
+
+Use quartz, redstone, and a stick to craft a Light Meter. It helps you find locations with the optimal light level for different types of ore fungi.
+
+-
+
+5. Fungal Ore:
+
+Fungal ores are produced by mineralizing ore fungi in a Fungus Cultivation Barrel using bone meal. They can then be smelted in a Furnace or Blast Furnace to obtain the corresponding minerals.
+
+-
+
+6. Spent Fungus:
+
+It is produced when mineralization fails. It can be composted in a Composter with a 100% success rate.
+
+Quick Overview:
+
+Use Light Meter on a block to find a location with the optimal light level and place a Fungus Cultivation Barrel there. Place the ore fungus you want to cultivate into the barrel. Interact with the barrel while holding sugar to cultivate the fungus. Once you have enough fungus, interact with the barrel while holding bone meal to attempt mineralization.
+
+Important Mechanics (Light):
+
+Light is an important mechanic in this add-on. It affects cultivation, mineralization, and natural decay.
+
+In short:
+
+- At its optimal light level, an ore fungus grows at its normal cultivation rate and has a 90% mineralization success rate. However, it also loses 1 fungus whenever a natural-decay random tick occurs.
+
+- Higher light levels increase fungus cultivation, but reduce mineralization success rates and cause faster, more severe fungus decay.
+
+- Lower light levels reduce fungus cultivation, but increase mineralization success rates and slow down fungus decay.
+
+Additional Notes:
+
+- Fungal Coal Ore can be used directly as fuel. It has the same burn time as a vanilla log.
+
+- Hold a Lightproof Jar and interact with a Fungus Cultivation Barrel containing fungus to obtain a jar of that fungus culture. This reduces the amount of fungus in the barrel by 1.
+
+In summary:
+
+There are two main cultivation strategies:
+
+1. Cultivate the fungus at its optimal light level for relatively stable growth, then mineralize it into Fungal Ore.
+
+2. Cultivate the fungus under high light levels, then quickly move the Fungus Cultivation Barrel to a low-light environment before mineralizing the fungus.
+
+(Note: Do not break a Fungus Cultivation Barrel that contains fungus. It will only drop an empty barrel, even if you use a tool with Silk Touch. To move it to a low-light area, use pistons to push or pull it, or change the light level around the barrel.)
+
+That covers the features of Fungal Ore Craft v1.0.0. We hope you enjoy the add-on! If you encounter any bugs or have ideas to share while playing, please let me know in the comments.

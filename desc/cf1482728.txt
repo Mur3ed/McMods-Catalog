@@ -1,0 +1,52 @@
+ATF (All The Function)
+
+This addon combines popular features like vein mining, tree capitator, and sneaking to grow crops, while adding unique mechanics and extra features to improve survival gameplay.
+
+/atf:menu for configuration
+
+What's Only Me and World?
+
+Only Me are settings that only affect the player who changes them. Each player can enable or disable these features for themselves without affecting other players.
+
+World are global settings that affect everyone in the world. If any player enables or disables a world feature, the change will apply to all players.
+
+Features Explanation
+
+Multi-Break works like traditional vein mining by breaking connected blocks of the same type. It uses world.getLootTableManager() to generate block drops, so it may not work correctly with blocks that rely on custom scripted drop logic.
+
+A custom break system is included to make configuration easier.
+
+configuration file location : ../scripts/functions/veinmining_extension.js
+
+There's example :
+
+My Waypoint Create, manage, and display your own personal waypoints directly on the Locator Bar.
+
+Roll-Trade inspired by Trade Cycling by henkelmax. Sneak and interact with a villager to reroll its trades. This only works if the villager's trades have not been locked.
+Once you get the trades you want, use an Emerald to lock the villager's trades, preventing further rerolls. You can use another Emerald later to unlock the trades if you want to reroll them again.
+
+Fart 2 Fast spam sneaking to speed up crop growth. This affects all Minecraft plants, including saplings, cactus, wheat, and more.
+
+Supported Languages (1)
+
+- English @limitlesscube
+
+Q&A
+
+Q: What will be added in the next update?
+
+A: Planned Updates for v1.0.1 :
+
+- Thai @limitlesscube
+
+- Multi-Interact (strip multiple logs, shear pumpkins, and more)
+
+- Light Layout (While sneaking and holding a torch, colored indicators will appear on top of blocks. Yellow and red marks show areas with medium or low light levels.)
+
+----------------------------------------------------
+
+Q: Is this addon allowed to be included in my map or addon pack and published?
+
+A: Yes, but please give credit to me.
+
+----------------------------------------------------

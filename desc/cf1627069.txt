@@ -1,0 +1,65 @@
+Build Echo
+
+Build Echo is a Minecraft Bedrock add-on for repairing player-built structures damaged by creeper and TNT explosions.
+
+The add-on records supported blocks placed after it is activated. If an explosion destroys those blocks, cyan holograms appear in their original positions. The holograms preserve supported shapes and states such as stair direction, slab position, door orientation, fence connections, rails and redstone direction.
+
+Look at a hologram to see which block is required. Hold the matching item and interact with it to restore the block. The item is removed from your inventory when the repair succeeds.
+
+The Echo Core shows the total materials needed and can restore multiple blocks using the materials currently available in your inventory.
+
+Features
+
+Records supported player-placed blocks
+
+Detects supported creeper and TNT explosion damage
+
+Displays missing blocks as 3D cyan holograms
+
+Includes 79 hologram shape and state variants
+
+Preserves supported block positions, directions and connections
+
+Supports individual and batch repair
+
+Saves unfinished repairs when the world is closed
+
+Does not overwrite occupied or fluid-filled positions
+
+Automatically removes holograms after repair or dismissal
+
+Includes hologram visibility and accessibility settings
+
+Limitations
+
+Only blocks placed after Build Echo is activated are recorded. Existing structures are not scanned.
+
+Natural terrain is not restored.
+
+Containers and blocks containing additional data are excluded to prevent duplication. This includes container inventories, sign text, books, banner patterns, bees, custom names and loot data.
+
+Unsupported custom blocks are ignored. Some unsupported vanilla blocks may display a basic marker and require manual repair.
+
+Installation
+
+-
+
+Open Build-Echo-1.0.0.mcaddon.
+
+-
+
+Wait for Minecraft to import both packs.
+
+-
+
+Enable Build Echo Behavior on your world.
+
+-
+
+Confirm that the linked resource pack is enabled.
+
+-
+
+Enter the world and place blocks normally.
+
+Back up important worlds before installing any add-on.

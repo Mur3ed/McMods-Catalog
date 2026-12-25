@@ -1,0 +1,79 @@
+Ten elemental bows for the ForgeWorks and Elemental Blades add-ons. Each one puts an element's power into every arrow.
+
+This is the Bedrock Edition add-on of ForgeWorks Elemental Bows. Elemental Blades turns the Crying Alloy Sword into ten Elemental Blades. This add-on does the same for the Crying Alloy Bow. Put the bow in a crafting grid with one of the ten Elemental Cores and you get that element's bow. Every arrow it fires carries the element's power and leaves a trail in the element's colour.
+
+Requires two other add-ons
+
+This add-on needs both of these, installed and turned on in the same world:
+
+- ForgeWorks (Bedrock): the Crying Alloy Bow
+
+- ForgeWorks: Elemental Blades (Bedrock): the Elemental Cores
+
+Without them the bows can't be crafted, and Minecraft will warn you about missing dependencies.
+
+The ten bows
+
+BowElementWhat its arrows do
+
+Dawn BowRadiantSmite the undead for 6 extra damage and make them glow for 5 seconds
+
+Ember BowFireSet the target on fire for 5 seconds, plus 2 extra burn damage
+
+Fang BowVenomInflict Poison II for 5 seconds
+
+Gale BowWindBlast the target back along the arrow's path and up into the air
+
+Quake BowEarthStagger and slow the target. The shockwave deals 4 damage to other mobs within 3 blocks (never you, pets, villagers, golems, armor stands or other players)
+
+Rift BowEnderPhase the target to a random safe spot up to 4 blocks away on the same level (bosses can't be moved)
+
+Rime BowFrostFreeze the target with Slowness II for 4 seconds
+
+Riptide BowTideDrag the target toward you. Deals 3 extra damage when you or the target is in water or rain
+
+Storm BowLightningEvery third arrow hit calls down lightning for 6 extra damage and sets the target alight
+
+Wither BowVoidWither the target for 4 seconds and heal you for 15% of the arrow's damage
+
+Every elemental arrow also gets +1 base damage (about +4 at full draw). The tooltip of each bow shows its power.
+
+Your world is safe: the Storm lightning is only drawn (light, sparks and thunder). It never starts fires, scrapes copper, powers lightning rods or sets off TNT. The Rift Bow never drops a target off a platform or through a floor. If there is no safe spot on the same level, the target stays where it is. No bow ever places, breaks or changes a block, and no power ever hits you.
+
+Recipe
+
+In any crafting table (shapeless):
+
+Crying Alloy Bow (from ForgeWorks) + an Elemental Core (from Elemental Blades) = that element's Elemental Bow
+
+For example, Crying Alloy Bow + Ember Core = Ember Bow.
+
+The upgrade keeps everything on your bow: enchantments, custom name and durability carry over to the new bow when you craft it yourself in a crafting table or in your inventory grid. You can enchant your Crying Alloy Bow first and upgrade it later. (A bow made by a Crafter block comes out fresh.) The recipe shows up in your recipe book once you have a Crying Alloy Bow or an Elemental Core.
+
+Stats
+
+The bows are upgraded Crying Alloy Bows, so they keep its stats:
+
+- Arrows fly 25% faster than from a normal bow
+
+- 32,767 durability (the Bedrock maximum, same as the Crying Alloy Bow), enchantability 16
+
+- Repair with Crying Alloy Ingots
+
+- Epic rarity and a permanent enchanted shimmer
+
+- Same draw time, ammo and enchantments as a vanilla bow (Power, Punch, Flame, Infinity, Unbreaking, Mending)
+
+All ten bows are in the creative inventory under Equipment Bows.
+
+How to install
+
+- Install ForgeWorks and ForgeWorks: Elemental Blades first (see above).
+
+- Download forgeworks_bows-bedrock-1.0.0.mcaddon and open it. Minecraft imports the behavior pack and the resource pack.
+
+- In your world's settings, turn on all three add-ons under Behavior Packs: ForgeWorks, ForgeWorks: Elemental Blades and ForgeWorks: Elemental Bows. Their resource packs are added for you.
+
+- No experimental toggles are needed.
+
+Servers (BDS): put the three behavior packs in behavior_packs and the three resource packs in resource_packs, then add their UUIDs and versions to the world's world_behavior_packs.json a

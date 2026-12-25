@@ -1,0 +1,123 @@
+English
+
+This is a quest system featuring a custom book-style interface. Players can accept quests, track their progress in real-time, and claim rewards. Admins can create, edit, and delete quests directly in-game, without needing to touch any code.
+
+Categories:
+
+Daily and Weekly: Simple, single-objective quests.
+Special: Quests involving multiple tasks simultaneously, with a configurable time limit (from 1 to 168 hours).
+
+Objective Types: Killing mobs, mining blocks, and collecting items (quantities ranging from 1 to 200).
+
+Rewards: XP levels, items from a predefined catalog (ores, ingots, enchanted golden apples, totems, elytra, player heads, etc.), or any item currently held in your hand.
+
+How to Use
+
+Quien
+Item
+Que abre
+
+Player
+Clock
+Quest Book
+
+Admin
+Compass
+Management Panel
+
+To grant admin permissions:
+
+/tag NombreDelJugador add admin
+
+As a player:
+
+Use the clock and select a category.
+Open a quest and click "Accept." You can only have one active quest per category.
+Play as usual. Your progress will appear in the action bar, accompanied by a sound that increases in pitch as you make progress.
+Once completed, open the clock again and click "Claim Reward."
+You can also cancel a quest or view a list of players who have completed it.
+
+As an admin (using the compass):
+
+Create: Select the type (or "special" quest) and fill out the form on a single screen.
+Edit and Delete: Select the quest from a list.
+View Quests: See who completed each quest and when.
+
+There are three ways to set an objective: choose from a list, enter an ID (e.g., `gold_ore` or `mod:block`), or use the "capture" optionsimply hit the mob, break the block, or hold the item you wish to set as the objective. Useful for servers and realms
+
+It is a great tool for addressing inactivity:
+
+- Quests provide a clear objective whenever a player logs in.
+
+- Time-limited special quests are perfect for events and create a sense of urgency.
+
+- The log tracking who completed whatwhich works even when a player is offlineallows you to see who remains active.
+
+- Rewards can consist of items from your own addon or your server's economy.
+
+It does not take away achievements
+
+In Spanish, English, and Portuguese
+
+Espanol
+
+Es un sistema de misiones con interfaz de libro personalizada. Los jugadores aceptan misiones, ven su progreso en tiempo real y reclaman recompensas. Los admins crean, editan y eliminan misiones desde el juego, sin tocar el codigo.
+
+Categorias:
+
+- Diarias y semanales: misiones simples de un objetivo.
+
+- Especiales: varias tareas a la vez y tiempo limite configurable (de 1 a 168 horas).
+
+Tipos de objetivo: matar mobs, minar bloques y recolectar items (de 1 a 200 unidades).
+
+Recompensas: niveles de XP, items de un catalogo (menas, lingotes, manzana dorada encantada, totem, elitros, cabezas) o cualquier item que tengas en la mano.
+
+Como se usa
+
+Quien
+Item
+Que abre
+
+Jugador
+Reloj
+Libro de misiones
+
+Admin
+Brujula
+Panel de gestion
+
+Para dar permisos de admin:
+
+/tag NombreDelJugador add admin
+
+Como jugador:
+
+- Usa el reloj y elige la categoria.
+
+- Abre una mision y pulsa Aceptar. Solo puedes tener una activa por categoria.
+
+- Juega normal. El progreso aparece en la barra de accion con un sonido que sube de tono al avanzar.
+
+- Al completarla, abre el reloj otra vez y pulsa Reclamar recompensa.
+
+- Tambien puedes cancelar o ver quien la completo.
+
+Como admin (brujula):
+
+- Crear: elige el tipo (o mision especial) y llena el formulario en una sola pantalla.
+
+- Editar y Eliminar: eligen la mision de una lista.
+
+- Ver misiones: muestra quien completo cada una y a que hora.
+
+Para elegir el objetivo tienes tres formas: la lista, escribir un ID (por ejemplo gold_ore o mod:bloque) o la opcion de captura, donde golpeas el mob, rompes el bloque o usas el item en mano.
+
+Util para servers y realms
+
+Es una buena herramienta contra la inactividad:
+
+- Las misiones dan una meta concreta cada vez que alguien entra.
+
+- Las especiales con tiempo limite sirven para eventos y generan urgencia.
+

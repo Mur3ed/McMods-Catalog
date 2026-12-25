@@ -1,0 +1,56 @@
+How to Open Menu
+
+Run the following command in-game:
+/tc:spawnboost
+
+Note: Only the world host or operators with operator permissions can access the configuration menu.
+
+Difficulty Modes
+
+- Easy: Gentle spawn rate increase, ideal for beginners who want slightly more active nights without being overwhelmed.
+
+- Normal: Balanced spawn rates designed for standard survival worlds, boosting natural mob density and farm output.
+
+- Hard: Fast mob spawn intervals, increased mob cap, and higher probability of mobs carrying enchanted weapons and armor.
+
+- Nightmare: Relentless swarms of monsters spawning in large packs with high-tier gear and aggressive spawn intervals.
+
+- Mob Farm: Specially engineered for automatic mob grinders and sky mob farms, maximizing spawn frequency on elevated dark platforms.
+
+- Madness Mode: Warning: Do not choose this mode, you cannot survive it! Monsters spawn in broad daylight with permanent fire resistance, equipped with full purple enchanted Netherite gear and weapons. In this mode, monsters can leap over tall obstacles and smash through blocks blocking their path.
+
+- Custom: Allows full granular control over every parameter in the system.
+
+Custom Mode Guide
+
+When selecting Custom Mode, you can fine-tune every aspect of the spawning engine:
+
+- Mob Cap: Set the maximum active monster capacity around players (5 to 60).
+
+- Pack Size: Adjust the number of monsters spawned per group (1 to 4).
+
+- Height Multiplier: Scale spawn probability based on elevation Y (1.0x to 5.0x).
+
+- Max Light Level: Set the maximum light threshold for spawning (0 to 7).
+
+- Netherite Gear: Toggle whether monsters can equip high-tier Netherite armor.
+
+- Active Mobs Registry: Independently toggle which monster species are allowed to spawn.
+
+Installation and Requirements
+
+- Enable Beta APIs in World Settings under Experiments.
+
+- Apply the Behavior Pack to your world.
+
+- Use /tc:spawnboost to configure your preferred settings.
+
+Community and Support
+
+- Ko-fi: https://ko-fi.com/toancao
+
+- YouTube: https://www.youtube.com/@toancaomc
+
+- Discord: https://discord.gg/9rch87H9yM
+
+- CurseForge: https://www.curseforge.com/members/toancao/projects

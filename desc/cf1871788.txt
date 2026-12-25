@@ -1,0 +1,23 @@
+Markdown
+
+-
+Add Balance (Coins mode):
+
+Mcfunction
+/scoreboard players add @s coins 1000
+
+-
+Add Balance (Money mode):
+
+Mcfunction
+/scoreboard players add @s money 1000
+
+(Note: Scoreboard objectives coins / money are automatically created if they don't exist yet.)
+
+Requirements & Notes
+
+- Experimental Toggles Required: Uses beta @minecraft/server (3.0.0-alpha) and @minecraft/server-ui (3.0.0-alpha) APIs (min_engine_version: 1.21 - 1.26+).
+
+- Both Packs Required: Make sure both the Behavior Pack and Resource Pack are activated in your world.
+
+- Entity Compatibility: The default catalog is pre-configured for 40 hivepets:* entity IDs. Please ensure the corresponding pet entity pack is active in your worldor edit the PETS array and CUSTOM_ICONS map in scripts/main.js to use your own custom or vanilla entities and textures.

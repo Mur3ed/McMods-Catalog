@@ -1,0 +1,123 @@
+BaconCord: Features and Commands
+
+BaconCord is a Minecraft Bedrock behavior pack containing a tablet interface, command system, moderation tools, social features, economy functions, land claims, teleportation, cosmetics, events, and server administration utilities.
+
+Command Usage
+
+- Chat commands use the ! prefix by default. The prefix is configurable.
+
+- <argument> indicates a required argument; [argument] indicates an optional argument.
+
+- Command access depends on player permissions and whether the relevant module is enabled.
+
+- Some commands open an interface when run without arguments.
+
+- Native slash commands may also be available when enabled and successfully registered.
+
+Features
+
+Core
+
+- A BaconTablet item (bc:phone) for opening the interface.
+
+- Unified home screen, player directory, profile cards and quick actions.
+
+- Searchable players, menus, commands and configurable settings.
+
+- Role- and permission-aware interfaces with owner, admin, moderator, helper, VIP and member tiers.
+
+- Owner claim flow for eligible world operators when no owner exists.
+
+- Auditable staff operations, configurable command prefix and module switches.
+
+Moderation
+
+- Permanent and temporary bans, including offline player records.
+
+- Kicks, timed/permanent mutes, warnings and warning histories.
+
+- Private staff notes and player-specific moderation timelines.
+
+- Player reports with open, claimed and resolved workflows.
+
+- Freeze controls that persist across reconnects; vanish and staff mode.
+
+- Lockdown, maintenance messages and a name-aware whitelist.
+
+- Punishment panel with convenient player targeting and audited actions.
+
+Chat, Channels & Messaging
+
+- Global/local/trade/help/staff chat channels, with channel switching.
+
+- Private direct messages, threaded message UI and quick reply.
+
+- Staff chat, staff social-spy tools and searchable recent chat logs.
+
+- Chat-history management, clear-chat, hide-chat and visibility preferences.
+
+- Announcements, raw formatted messages and chat length limits.
+
+- Chat filters with prohibited words, anti-spam controls and global enable/disable.
+
+- Emoji picker, chat bubbles, join and leave customization, and presentation settings.
+
+Social, Profiles & Friends
+
+- Friend requests, accepted friendships, online indicators and friend removal.
+
+- Blocking that can suppress chat, DMs, mail and requests.
+
+- Inbox, offline mail, and mail notifications.
+
+- Profile bios, pronouns, status indicators and custom statuses.
+
+- Nicknames, nickname lookup and display/chat colours for eligible ranks.
+
+- Player cards, last-seen details and server-wide social integration.
+
+Economy, Shops & Trading
+
+- Wallets and offline transfers, transaction history and richest-player boards.
+
+- Buy/sell shop catalog and item worth checks, including sell-all summaries.
+
+- Banks with deposits, withdrawals and interest.
+
+- Auction-house listings, browsing and collection boxes.
+
+- Jobs with joining, leaving, leveling and top-worker views.
+
+- Daily rewards and streaks; bounties for target players.
+
+- Administrative money adjustments and economy configuration.
+
+Teleportation, Homes & Warps
+
+- Personal homes with names, icons, sharing and management screens.
+
+- Public server warps and editable spawn points.
+
+- Safe random teleportation, with dimension selection where supported.
+
+- Teleport requests, accept/deny/cancel and incoming-request preferences.
+
+- Return to the last teleport location or death point.
+
+- Staff teleportation to players, coordinates and groups.
+
+Land Claims & Property
+
+- Named multi-chunk lands with owner and manager/member trust levels.
+
+- Protection for building, containers, doors and other interactions.
+
+- Land flags covering PvP, explosions, mobs, entry and public access.
+
+- Player bans, visitor push-out and enter/leave title notifications.
+
+- Live claim map and temporary particle border displays.
+
+- Public land browser, ratings/likes and land marketplace interfaces.
+
+- Configurable claim allowances and optional economy costs.

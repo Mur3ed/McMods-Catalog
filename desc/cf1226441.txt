@@ -1,0 +1,79 @@
+Mystical Agriculture Bedrock (Unofficial Port)
+
+An unofficial Bedrock port of BlakeBr0's Mystical Agriculture mod. Grow ores, mob drops and other resources on crops instead of mining or hunting for them.
+
+Original mod: Mystical Agriculture on CurseForge
+
+- 53 crop types available in Survival: 32 resource crops, 20 mob crops, and Inferium Seeds.
+
+- Infusion Altar and 8 Infusion Pedestals for making seeds.
+
+- 5 essence tiers: Inferium, Prudentium, Tertium, Imperium, Supremium.
+
+- Armor, bow, sword, axe, pickaxe, shovel, hoe, shears, sickle, scythe and watering can in each tier. Each tier upgrades the previous one, starting from diamond gear.
+
+- Essence Farmland in 5 tiers. Crops grow better drops there, and can drop a second seed.
+
+- Enchanter block for making enchanted books with materials and Experience Essence.
+
+- Mystical Fertilizer for Mystical Agriculture crops only. Experience Capsules for collecting XP.
+
+- Soulstone and Soulium Ore in the Nether, plus decorative Soulstone and Witherproof blocks.
+
+- A guidebook. You get it automatically the first time you join a world. It also has a recipe browser for the Infusion Altar.
+
+Resource crops use a Prosperity Seed Base at the Infusion Altar. Mob crops use a Soulium Seed Base and a filled Soul Jar.
+
+Resource crops (32): Air, Amethyst, Coal, Copper, Coral, Deepslate, Diamond, Dirt, Dye, Earth, Emerald, End, Experience, Fire, Glowstone, Gold, Honey, Ice, Iron, Lapis Lazuli, Nature, Nether, Nether Quartz, Netherite, Obsidian, Prismarine, Redstone, Sculk, Soulium, Stone, Water, Wood.
+
+Mob crops (20): Armadillo, Blaze, Breeze, Chicken, Cow, Creeper, Enderman, Fish, Ghast, Phantom, Pig, Rabbit, Sheep, Skeleton, Slime, Spider, Squid, Turtle, Wither Skeleton, Zombie.
+
+Inferium Seeds are made at a crafting table instead: 8 Inferium Essence around Wheat Seeds.
+
+No recipe yet (24): Aluminum, Apatite, Brass, Bronze, Constantan, Electrum, Graphite, Invar, Iridium, Lead, Nickel, Peridot, Platinum, Rubber, Ruby, Saltpeter, Sapphire, Silicon, Silver, Steel, Sulfur, Tin, Uranium, Zinc. These seeds exist in the files but cannot be made in Survival.
+
+- Mine Inferium Ore (usually Y -32 to 64) and Prosperity Ore (usually Y -60 to 24). Both also have Deepslate versions deeper down
+
+- Craft a Prosperity Seed Base from Prosperity Shards and Wheat Seeds. For mob crops, upgrade it to a Soulium Seed Base with 2 Soulium Dust.
+
+- Place the Infusion Altar. It shows where the 8 pedestals go. Seed base in the center, essence on the side pedestals, ingredient on the corner pedestals.
+
+- Make Inferium Seeds first and plant them. To make Essence Farmland, right-click farmland with an essence or craft it directly.
+
+- Put an Infusion Crystal in your off hand and 4 essence in your main hand. Right-click to get 1 essence of the next tier.
+
+- For mob crops, kill mobs with a Soulium Dagger while carrying Soul Jars. The filled jar goes on the altar. Soulium Dust comes from Soulium Ore, found in Soulstone veins in the Nether.
+
+Activate the altar with the Wand (right-click, or tap on mobile):
+
+The guidebook recipe browser is sorted by essence tier. In this GIF, you can see the recipes in a more visual way
+
+- Latest STABLE version of Minecraft Bedrock. Preview may not work properly
+
+- Remember to enable both BP and RP, otherwise, it won't work.
+
+If it does not work
+
+Check these first:
+
+- Playing on Preview or an old version
+
+- Only the behavior pack or only the resource pack enabled
+
+- Corrupted download or bad import. Download it again
+
+- Another add-on conflicting with it
+
+- Aternos, a cracked copy, or expecting a Java mod. This is a Bedrock add-on
+
+Not yet implemented
+
+- Machines, Augments, Tinkering and Elemental sections of the guidebook. Coming Soon.
+
+- Boss immunity for Witherproof blocks. For now, they're decorative blocks
+
+License
+
+The original mod is under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Softwa

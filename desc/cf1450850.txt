@@ -1,0 +1,7 @@
+This JS is very simple, when the player dies, a zombie will spawn, and the zombie will inherit all the equipment and items on the player
+
+And if you die without being attacked by a zombie, you will instantly become a grave, and you can retrieve your items when you smash the grave block to pieces
+
+Issue: The enchantment on the zombies armor cannot be fixed yet because the current zombie does not support equipped slots like a player. Therefore, enchanted wearable items cannot be equipped to the zombie
+
+Zombies that receive the players armor will have a very low chance of dropping the equipped items when they die

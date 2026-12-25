@@ -1,0 +1,29 @@
+Senja Waystone
+
+A simple addon to help you travel across large distances or dimensions using the magic of teleport.
+
+What it does
+
+Craft a Warpstone, then use it with any material to create a Waystone. Place the Waystone, give it a name, and teleport to it from anywhere. Waystones can be public or private, and you can mark favorites to keep them at the top of the list.
+
+Features
+
+- Teleport between Waystones in any dimension
+
+- XP cost based on distance (1 level per 700 blocks, 3 levels between dimensions)
+
+- Warpstone Pedestal: teleport out from a secret room
+
+- Teleporter Pad: step on a pad to teleport to a linked destination
+
+- Color your Waystones with dyes (16 colors)
+
+- Waystone settings, player settings, favorites, and an admin panel
+
+- Works in multiplayer, on Realms and servers
+
+How to use
+
+Download the .mcaddon and import it into Minecraft. Apply both the Behaviour Pack and the Resource Pack to your world, and enable the Beta APIs experiment. Only stable Minecraft versions are supported.
+
+This addon does not disable Achievements, does not use player.json, and is compatible with other addons.

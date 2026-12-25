@@ -1,0 +1,21 @@
+Please use this form for bug reports, update requests, and feature suggestions. https://docs.google.com/forms/d/e/1FAIpQLSesBt2y9EJ0saXTYVAdFEKeMeDETeiFerzpOA80VsRuifYaiQ/viewform
+
+Features
+
+Morning Notification: Every morning in-game, each player is notified of their own unique "Today's Lucky Item" (chosen randomly from 40 different items).
+
+No Special Actions Required: The moment you put that day's lucky item into your inventory, you automatically complete the goal and receive a reward with a fanfare!
+
+Great Daily Rewards: Upon completion, you will randomly receive rewards such as ores (Iron, Gold), Bottles o' Enchanting, powerful buffs (Regeneration, Haste), or sometimes even a Totem of Undying!
+
+Collection System: Use the chat command /lucky:list to check your Lucky Item Collection of items you've gathered so far.
+
+Ultimate Completion Reward: Register all 40 items in your collection to earn an Elytra, Netherite Ingots, and a "Legendary Lucky Mace" equipped with the strongest enchantments (like Wind Burst III)!
+
+Commands
+
+/lucky:list - Shows your Lucky Item Collection.
+
+/lucky:lang en or /lucky:lang ja - Changes the language for notifications and commands.
+
+Note: Requires "Beta APIs" experimental toggle to be enabled in world settings.

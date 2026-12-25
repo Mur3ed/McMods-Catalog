@@ -1,0 +1,69 @@
+Java PvP for Minecraft Bedrock
+
+Java Edition combat, rebuilt on Bedrock: damage, knockback, cooldowns, shields, maces, offhand and crystal/cart PvP. All in one add-on.
+
+ENABLE THE OFFHAND PARITY AND BETA API EXPERIMENTAL TOGGLES FOR THE ADDON TO WORK
+
+Java Combat
+
+- Attack cooldown with the Java attack indicator under your crosshair
+
+- Critical hits, sprint hits, sweeping edge and weak (uncharged) hits
+
+- Java damage, armor and knockback formulas
+
+- Attribute swapping: swap items mid-swing like on Java
+
+- Haste and Mining Fatigue change your swing speed like on Java
+
+Mace and Spear
+
+- Java mace smashes, stun slams and breach swaps
+
+- Spear to mace swap: hold the spear, swap, and keep the spear's reach
+
+- Java wind charge and ender pearl physics, elytra macing
+
+Shields
+
+- Shields raise like Java, with the Java block delay
+
+- Axes disable shields, and attribute swapping to an axe works too
+
+- Shield indicator: green = ready to block, red = disabled
+
+- Banner shields: run /cubane:loom while holding a shield to pick patterns and dyes
+
+Offhand Anything
+
+Bows, crossbows, pearls, food, potions, wind charges, buckets, blocks, totems and more all work in your offhand, with Java animations.
+
+Crystal, Anchor and Cart PvP
+
+- Instant carts and crossbow carts
+
+- Hit crystals, anchor PvP and Java explosion particles
+
+- Webs can't be waterlogged, and water breaks webs and drops string, like Java
+
+- Java XP orbs from bottles
+
+Java HUD
+
+- Effect timers in the top right
+
+- Armor HUD with durability warnings
+
+- Saturation shown on your hunger bar
+
+- F3 debug screen and Java hitboxes: /cubane:debug screen and /cubane:debug hitboxes
+
+Settings
+
+Use /cubane:javapvpconfigs to change the add-on's settings, and /cubane:resetjavapvpconfigs to reset them. A full manual (PDF) is included in the behavior pack.
+
+Join the Community
+
+Found a bug or an issue, or have a suggestion? Join the Discord server and let us know!
+
+discord.gg/6QQN8xedJq

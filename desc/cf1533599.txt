@@ -1,0 +1,99 @@
+Java Edition combat for Bedrock: attack cooldown, Java damage, sweep, crits, sprint hits and right-click shield blocking. Achievement friendly, no experiments needed.
+
+Recommended
+
+Install PvP Weapon Support to make weapons from other add-ons work automatically, no tags needed.
+
+UPDATE 4.11.1
+
+- Settings menu: sneak + right-click while holding a shield (or /scriptevent jpvp:settings). Each player has their own settings.
+
+- Right-click shield can be turned off: on by default. Turn it off and right-click does nothing to the shield, so only sneaking blocks, like Bedrock.
+
+- Works with SKILL TREE in any pack order.
+
+- Hits knock back again: every hit keeps Bedrock knockback, sprint knockback, Knockback and Fire Aspect.
+
+- Attribute swapping like Java: hit and switch items at the same moment and the hit still uses the damage, attack speed and charge of the item you held before.
+
+- Netherite no longer weakens wind charges and the mace's Wind Burst.
+
+- New first-person swing for swords, axes and tridents, including custom swords and axes from other add-ons.
+
+- The firework damage setting now survives add-on updates.
+
+Requires Minecraft Bedrock 26.70 or newer. Uses the stable Script API only (no Beta APIs), so achievements stay enabled.
+
+UPDATE 4.9.5
+
+- Shield blocks explosions with right-click: creepers, TNT, end crystals, respawn anchors, beds, fireballs and fireworks are now blocked from the front, like Java. Blocked blasts cost shield durability.
+
+- Fixed infinite durability: swords, axes, pickaxes, shovels, hoes, tridents and tagged add-on weapons wear down again. Java rules: swords and tridents lose 1 per hit, tools lose 2, and Unbreaking works. No wear in Creative or on blocked hits.
+
+Features
+
+Combat
+
+- Attack cooldown bar on the action bar. It changes color when a target is in range.
+
+- Java damage formula: damage (0.2 + 0.8 charge2). Exact Java stats for every weapon and tool.
+
+- Critical hits (charged attack while falling), sprint hits with extra knockback, and the Java sweep on charged sword hits.
+
+- Sharpness, Smite, Bane of Arthropods, Fire Aspect and Knockback work. Weakness is 4 per level.
+
+- Armor, Protection and Resistance are handled by the game.
+
+- The item tooltip shows the Java damage and attack speed.
+
+Shield
+
+- Right-click to raise, right-click again to lower (Bedrock can't detect a held right-click). Sneaking also blocks.
+
+- Don't want the right-click shield? Turn it off in the settings menu: sneak + right-click while holding a shield.
+
+- Works in the main hand, or in the off hand while holding a sword, axe, tool or nothing (with an empty hand, aim at a block).
+
+- Blocks melee, arrows and explosions from the front. No knockback while blocking. Slows you to 20% speed.
+
+- Axes disable the shield for 5 seconds. Heavy hits cost durability. Attacking or switching items lowers the shield.
+
+Animations
+
+- Java cooldown animation: the weapon dips after a hit and rises as it recharges.
+
+- Java-style item swing and shield pose in first and third person.
+
+Weapon Stats (Java)
+
+WeaponWood / GoldStone / CopperIronDiamondNetheriteSpeed
+
+Sword456781.6
+
+Axe7999100.8 1.0
+
+Pickaxe234561.2
+
+Shovel2.53.54.55.56.51.0
+
+Hoe111111.0 4.0
+
+Trident: 9 damage, 1.1 speed. Mace and spears keep their vanilla damage and only get the cooldown.
+
+For Add-on Developers
+
+- jpvp:weapon + jpvp:dm:<damage> + jpvp:cd:<ticks>: register a custom weapon (e.g. jpvp:dm:7, jpvp:cd:13).
+
+- jpvp:sweep:fire: flame sweep that sets mobs on fire for 3 seconds (swords only).
+
+- jpvp:tcd:sword, jpvp:tcd:axe, jpvp:tcd:reddagger: weapon-shaped cooldown icons.
+
+- Script events jpvp:override (optional isSword) and jpvp:clear to control weapon data from another add-on.
+
+- /scriptevent jpvp:debug: shows each hit's damage and the shield state in chat.
+
+Changelog
+
+- 4.11.1: Settings menu (turn the right-click shield off), SKILL TREE compatibility, knockback restored, Java attribute swapping, new swing. Needs Bedrock 26.70.
+
+- 4.9.5: Right-click shield blocks explosions. Fix

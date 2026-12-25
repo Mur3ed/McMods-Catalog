@@ -1,0 +1,35 @@
+What it does
+SepWorks Spear Boost turns every spear and trident into a fast way to travel. Jab left click with any spear or trident and you launch forward in the direction you are looking, with a burst of wind and a trail of particles behind you. Spears enchanted with Lunge fly even further, with the dash distance multiplied by the enchantment level. It works out of the box with newly crafted, non-enchanted spears too, so you can start dashing as soon as you find your first spear.
+Features
+
+- Dash on jab: attack with any spear or trident wood, stone, copper, iron, gold, diamond, netherite or trident to launch forward.
+
+- Lunge scaling: a Lunge-enchanted spear multiplies the dash distance by its enchantment level.
+
+- Adjustable power: base multiplier from x2 to x20, set from the in-game settings menu or with quick preset commands.
+
+- Slow falling after the dash, so long flights end in a gentle glide instead of a hard landing.
+
+- Optional height boost that lifts the dash along your view pitch, capped at a height you choose.
+
+- Mid-air double boost for an extra dash while airborne handy for changing direction or recovering from a fall.
+
+- Safety shield option that protects you from fall and wall-crash damage after a dash.
+
+- Wind sound and particle trail options, plus a water and rain synergy that adds 30% launch power when wet.
+
+- Settings in English and Vietnamese, following your game language automatically.
+
+- No Beta APIs, no experimental toggles and no cheats runs entirely on stable Script APIs.
+How to use
+
+- Activate SepWorks Spear Boost in your world's behaviour packs.
+
+- Hold any spear or trident and jab (left click) to dash forward. You can also use the /sepworks:spear command to launch with your current settings.
+
+- Open the settings with /sepworks:spearsettings to tune the multiplier, slow falling, height boost, double boost, safety shield, sounds and particles.
+
+- Set the multiplier quickly with /sepworks:spear2, /sepworks:spear3, /sepworks:spear5, /sepworks:spear7 or /sepworks:spear10.
+Compatibility
+Works with Minecraft Bedrock 26.50 and 26.40. Requires no experimental toggles, no Beta APIs and no cheats, so achievements stay enabled. Works in new and existing worlds, in single player and on servers.
+Disclaimer: Some showcase images on this page were created using AI image generation tools.

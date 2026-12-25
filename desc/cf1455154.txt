@@ -1,0 +1,84 @@
+Auto Tree Replant Addon Smart Forestry System for Minecraft Bedrock 1.21+
+
+Auto Tree Replant Addon is a survival friendly Minecraft Bedrock utility addon that automatically replants saplings when you chop down the bottom log of a tree, as long as you have the correct sapling in your inventory. It creates a smooth and immersive wood farming experience by turning tree cutting into a renewable loop without commands, cheats, or artificial growth boosts.
+
+If you are looking for a Minecraft Bedrock auto replant tree addon, forestry helper mod, smart lumber system, or quality of life wood farming utility, this addon is built to feel fully vanilla while improving long term survival gameplay and SMP efficiency.
+
+What This Auto Tree Replant Addon Does
+When a player breaks the bottom log of a tree, the addon checks the log type.
+It looks for the matching sapling or fungus in the players inventory.
+If found and the soil below is valid, a new sapling is planted instantly.
+One sapling is consumed from the player inventory for each replant.
+If no sapling is available, the tree behaves normally with no replanting.
+
+Supported Trees and Plants
+Oak
+Spruce
+Birch
+Jungle
+Acacia
+Dark Oak
+Cherry
+Mangrove propagules
+Crimson fungus
+Warped fungus
+
+Supports both Overworld and Nether trees using proper sapling and fungus logic.
+
+Smart Soil Detection
+Normal trees detect grass block, dirt, podzol, coarse dirt, moss, mud, mycelium, and farmland.
+Mangrove propagules also detect clay.
+Crimson and warped fungi detect nylium and soul soil types.
+Prevents planting on invalid blocks or floating in the air.
+Ensures natural vanilla style growth rules.
+
+Bottom Log Protection Logic
+Only triggers when the bottom log of a tree is broken.
+Breaking middle or top logs will not cause replanting.
+Prevents accidental replanting inside buildings or stacked logs.
+Keeps building and custom structures safe.
+
+Temporary Sapling Protection
+Newly planted saplings are protected for a short time.
+Prevents instant accidental breaking by the same swing.
+Stops infinite break and replant loops.
+Improves reliability and player experience.
+
+Seamless Vanilla Integration
+Uses real saplings and fungi from the player inventory.
+No forced growth or speed changes.
+No UI menus or commands required.
+Feels exactly like manual replanting but automated.
+
+Performance Optimized and Server Safe
+Only activates when a log is broken.
+No constant ticking loops or world scanning.
+No chunk editing or unsafe block replacement.
+No block duplication or corruption.
+Safe for SMP servers and Realms.
+Script based addon with no resource pack dependency.
+
+How to Use
+Install the addon in your world or server.
+Chop down a tree by breaking the bottom log.
+If you have the correct sapling in your inventory, it replants automatically.
+Farm trees continuously without manual replanting.
+Works naturally with axes and normal tree chopping.
+
+Best For
+Survival worlds
+Tree farms and forestry bases
+SMP and Realm servers
+Skyblock and resource worlds
+Vanilla plus gameplay
+Automation themed worlds
+
+Compatibility
+Minecraft Bedrock Edition
+need beta api
+Script based addon
+No resource pack required
+Works in singleplayer and multiplayer
+
+SEO Keywords Hidden but Ultra Powerful
+Minecraft Bedrock auto tree replant addon, tree auto replant mod Bedrock, forestry helper addon Minecraft Bedrock, smart lumber system, automatic sapling replant mod, survival wood farming utility, oak birch spruce jungle replant addon, mangrove propagule auto plant mod, crimson warped fungus replant system, Nether tree farming addon, SMP forestry addon, realm compatible tree mod, Bedrock Edition script addon, Minecraft 1.21 tree farming addon, no command forestry mod, vanilla plus wood addon, quality of life tree mod, log break replant system Minecraft Bedrock, renewable forest addon, lumber automation mod, manual wood farm helper, balanced forestry addon, realistic tree farming system, survival forestry mod Bedrock, multiplayer wood farming utility, AFK tree farm hel

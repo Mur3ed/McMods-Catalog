@@ -1,0 +1,53 @@
+Minecraft, But Every Block Is Random (v1.0)
+
+What happens when every individual block in your Minecraft world becomes completely unpredictable?
+
+Minecraft, But Every Block Is Random transforms naturally generated terrain block-by-block across your entire world, turning mountains, hills, forests, ocean floors, underground caves, Nether caverns, and End islands into a chaotic mixture of vanilla blocks.
+
+Important: This is NOT a random mining drops addon, and it does NOT fill entire chunks or biomes with a single block type. Every eligible block position (x, y, z) is randomized independently, while mining maintains 100% vanilla drop behavior.
+
+Key Features
+
+- True Individual-Block Randomization: Every eligible terrain coordinate is independently randomized with its own vanilla block. Even two blocks sitting right next to each other can be completely different, such as Diamond Block next to Dirt, TNT next to Oak Planks, or Obsidian next to Red Wool.
+
+- Preserves Natural Terrain Shape: Mountains, hills, valleys, cliffs, oceans, rivers, trees, and underground caves retain their natural Minecraft geography. Only the block types change.
+
+- Works Everywhere You Explore: Randomization continuously applies to newly generated chunks within a 77 chunk discovery radius around every player, including the surface and underground areas down to bedrock.
+
+- All Three Dimensions Supported: Fully active across the Overworld, Nether, and The End.
+
+- Survival & Multiplayer Ready: Deterministic world-seed coordinate hashing ensures every player in multiplayer sees the exact same randomized terrain. Chunk progress also persists across reloads.
+
+- No Experimental Toggles Required: Built using the stable @minecraft/server 2.0.0 Script API, keeping your Survival worlds achievement-friendly.
+
+- Smooth, Lag-Safe Performance: Uses a tick-budgeted per-block priority system, capped at 160 block replacements and 8 ms per tick. It prioritizes nearby surroundings, including caves and Nether caverns, before processing deeper underground layers in the background.
+
+Weighted Random Block Pool
+
+Naturally generated terrain blocks are replaced using a curated vanilla block pool divided into five weighted rarity tiers.
+
+Rarity TierProbabilityExample Vanilla Blocks
+
+Common50%Stone, Cobblestone, Deepslate, Granite, Diorite, Andesite, Tuff, Dirt, Grass Block, Sand, Gravel, Sandstone, Wood Logs, Planks, Persistent Leaves, Terracotta, Netherrack, Basalt, Blackstone, End Stone
+
+Uncommon25%Stone Bricks, Deepslate Bricks, Mud Bricks, Prismarine, Quartz, Purpur, Nether Bricks, All 16 Wool & Concrete Colors, Glass, Stained Glass, Copper Variants, Coal, Copper, Iron and Quartz Ores
+
+Rare15%Iron Block, Coal Block, Lapis Block, Amethyst Block, Glowstone, Sea Lantern, Shroomlight, Froglights, Slime, Honey Block, Obsidian, Crying Obsidian, TNT, Glazed Terracotta, Gold, Redstone and Lapis Ores
+
+Very Rare8%Diamond Block, Emerald Block, Gold Block, Raw Gold Block, Diamond Ore, Emerald Ore, Purpur Pillar, Resin Block
+
+Extremely Rare2%Netherite Block, Ancient Debris, Beacon
+
+Gameplay, Structure & World Protections
+
+- Vanilla Mining Drops: Breaking any block drops its normal Minecraft loot. Nothing modifies block drops or changes your inventory.
+
+- Player Builds Are Protected: Blocks placed by players are tracked and protected, ensuring your houses, farms, and bases are never overwritten.
+
+- Interactive & Essential Blocks Stay Intact: Air, water, lava, bedrock, obsidian (protecting Nether portals and End pillars), chests, barrels, doors, beds, spawners, trial spawners, vaults, portals, crafting stations, furnaces, rails, and redstone are never replaced.
+
+- Smart Hazard Prevention: TNT is automatically excluded in the Nether and deep Overworld lava lakes (Y -50) to prevent chain explosions. Gravity blocks (sand, red_sand, gravel) only generate when supported underneath. Placed leaves are also set as persistent to prevent leaf decay.
+
+How to Install
+
+- Download and open Minecraft_But_Every_Bl

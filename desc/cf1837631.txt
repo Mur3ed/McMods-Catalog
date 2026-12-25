@@ -1,0 +1,105 @@
+I've always liked how grass looks in Minecraft from far away, and always been a little disappointed by it up close. Two flat crossed pictures, standing perfectly still, no matter how hard the wind is blowing. Fluffy Grass 3D is my fix for that.
+
+It swaps every piece of vanilla grass and fern in your world for a full 3D clump of thin, curved blades. The grass moves with the wind, bends when you walk through it, and takes its colour from the biome it grows in, so a meadow, a swamp and a savanna each look like themselves. Nothing about your world is changed permanently, and you can switch it all back with one command.
+
+What's in it
+
+- 3D grass blades. Short grass, tall grass, ferns and large ferns are all rebuilt as real 3D models instead of flat sprites.
+
+- Wind. Every clump sways gently on its own, so a field never moves in perfect sync.
+
+- Grass that reacts to you. Walk through a patch and it bends under your feet. Mobs push it over too. It springs back up once they've moved on.
+
+- Biome colours. Grass and ferns use the game's own biome tinting: deep green in jungles, yellow-brown in savannas, muddy green in swamps.
+
+- Survival-friendly. Breaking grass still drops seeds like vanilla, shears still give you the grass itself, and bone meal still grows short grass into tall grass.
+
+- Three quality levels. Pick Lite, Normal or Ultra depending on how strong your device is (details below).
+
+- Safe to remove. One command puts every plant back to vanilla before you uninstall.
+
+Quality settings
+
+The resource pack has a small gear icon in your pack list. Tap it to choose a level:
+
+<colgroup><col><col><col><col></colgroup>
+
+Level
+
+Blades per clump
+
+Wind sway
+
+Best for
+
+Lite
+
+Fewest
+
+Off
+
+Older phones and low-end tablets
+
+Normal
+
+Medium
+
+On
+
+Most phones and PCs (default)
+
+Ultra
+
+Most
+
+On
+
+Strong PCs, consoles and flagship phones
+
+If your game stutters in big grassy biomes, drop one level. The grass still looks 3D on Lite, it just doesn't sway.
+
+Commands
+
+Type these in chat with cheats on. You don't need them to play; the add-on works on its own.
+
+- /scriptevent fg3d:off stop turning new grass into 3D grass.
+
+- /scriptevent fg3d:on start again.
+
+- /scriptevent fg3d:radius 4 how far around you grass gets converted, in chunks (2 to 8, default 4). Lower it if you need more FPS.
+
+- /scriptevent fg3d:physics off grass stops bending when walked through (on to bring it back).
+
+- /scriptevent fg3d:effects off turns off the little grass particles (on to bring them back).
+
+- /scriptevent fg3d:revert turns nearby 3D grass back into vanilla grass and switches conversion off.
+
+Good to know
+
+- Grass is converted in a radius around each player, so far-off grass stays vanilla until you get closer. That's on purpose; it keeps the game smooth.
+
+- Before you remove the add-on, stand in the area you care about and run /scriptevent fg3d:revert. Otherwise any 3D grass left in the world will show up as unknown blocks once the add-on is gone.
+
+- Made for singleplayer and multiplayer worlds; grass is converted around every player in the world.
+
+- It should sit fine alongside most other add-ons and texture packs. If another pack also changes grass, put Fluffy Grass 3D above it in the list.
+
+Compatibility
+
+- Minecraft Bedrock Edition and Pocket Edition
+
+- Version 1.21.80 and newer
+
+- Android, iOS, Windows, Xbox, PlayStation and Nintendo Switch
+
+Credits and permissions
+
+Fluffy Grass 3D is made by lifeigniter. Every model, texture and particle in it was made from scratch for this add-on.
+
+You're welcome to show it in videos, streams and modpack showcases; a link back to this page is all I ask. Please don't re-upload the files to other sites or claim them as your own. Share the link to this page instead.
+
+Found a bug, or have an idea for the next update? Leave a comment. I read all of them, and the best ideas will end up in future updates.
+
+Thanks for downloading, and enjoy the grass.
+
+lifeigniter

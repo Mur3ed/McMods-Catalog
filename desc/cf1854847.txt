@@ -1,0 +1,23 @@
+Villager Baby Boom turns every natural villager birth into an instant population explosion in Minecraft Bedrock Edition. Whenever two villagers breed using standard game mechanics whether in a natural village or your own breeder they spawn 50 baby villagers at once instead of just one.
+
+Features
+
+- Universal Vanilla Breeding Trigger: Works seamlessly with normal villager breeding no sleeping required and no custom items needed.
+
+- 50 Babies Per Birth: Every single baby villager born from breeding triggers 49 additional baby villagers to spawn right alongside it.
+
+- Natural Village Chaos: Farmer villagers harvesting crops and sharing food in villages will automatically trigger massive baby booms on their own.
+
+- Lightweight & Safe: Built purely with the Bedrock Script API without overriding vanilla villager AI, professions, or trades.
+
+How It Works
+
+1. Make sure villagers meet standard vanilla breeding conditions (at least 3 unclaimed beds for 2 villagers, plus food such as bread, carrots, potatoes, or beetroot either farmed naturally by a Farmer villager or tossed by a player).
+
+2. As soon as the villagers enter love mode and give birth, 50 baby villagers will burst out at once.
+
+Installation & Requirements
+
+- Minecraft Bedrock Edition 1.26.0+
+
+- No experimental toggles required simply activate the Behavior Pack in your world settings.

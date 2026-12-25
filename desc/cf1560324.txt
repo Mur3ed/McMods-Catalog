@@ -1,0 +1,95 @@
+Welcome
+
+Mojojo, the Interdimensional Portals Network, turns plain block frames into a living network of linked portals. Build a frame out of a supported block, light it, give it a name, and it joins a network you can warp across even between dimensions. Every portal shows a full-screen animated texture, and you can repaint any portal from a library of over 140 styles.
+
+This guide covers everything you can do in game.
+
+ALSO TO NOTE I HAD A MAJOR COMPLAINT FROM THE INDIVIDUAL ABOUT THE MENU STYLE CHANGE YOU KNOW THE THE DARK THEME SO NOW THE MENU THEME WILL MOLD WITH WHATEVER YOU'RE USING
+
+Quick start
+
+1. Build a frame. Make a rectangular frame (like a Nether portal) out of any one of the supported network blocks for example crying obsidian for the Public Network.
+
+2. Light it. Use flint and steel on the inside of the frame. The opening fills with a glowing animated portal surface.
+
+3. Walk in. Stepping into the portal opens its menu.
+
+4. Register it. The first time, you're asked to give the portal a name (for example "Base Beta"). That name is now a destination.
+
+5. Travel. Walk into any other portal on the same network and pick your named portal from the list to warp straight to it.
+
+Building and lighting portals
+
+A portal frame works like a vanilla Nether portal: a flat rectangular ring with an air gap inside.
+
+Light the inside with flint and steel.
+
+The portal auto-detects its orientation, so it works on the X axis, the Z axis, and even flat on the ground (Y axis).
+
+Size limits: a normal player can light portals up to 6 blocks of interior. Admins can build giant custom portals up to 1200 blocks. If you hit the limit as a normal player, you'll see a message that larger matrices are admin-only.
+
+Networks
+
+The block you build the frame from decides which network the portal joins. Portals can only travel to other portals on the same network. Each network also has its own default color and a themed icon.
+
+Public Network: Crying Obsidian
+
+Admin Network (admin only): Diamond Block
+
+Amethyst Network: Amethyst Block
+
+Bedrock Network: Bedrock
+
+Blue Terracotta Network: Blue Glazed Terracotta
+
+Quartz Network: Quartz Block
+
+Lapis Network: Lapis Block
+
+Light Gray Terracotta Network: Silver Glazed Terracotta
+
+Green Terracotta Network: Green Glazed Terracotta
+
+Redstone Network: Redstone Block
+
+Diorite Wall Network: Diorite Wall
+
+Stone Brick Wall Network: Stone Brick Wall
+
+Chiseled Quartz Network: Chiseled Quartz Block
+
+Red Mushroom Network: Red Mushroom Block
+
+Use different frame blocks to keep separate, private groups of portals that never mix for example a personal Quartz network and a shared Public one.
+
+The portal menu
+
+Walk into a lit portal to open its menu. What you see depends on who you are and whether the portal is already registered.
+
+Registering a new portal
+
+If the portal has no name yet, you get a Register Terminal screen. Type a name and it becomes a travel destination. Names must be unique on their network duplicates are automatically numbered.
+
+Traveling (everyone)
+
+On a registered portal, normal players get the Travel Matrix: a list of every other portal on the same network, each labeled with its name and dimension (Overworld, Nether, The End, or any custom dimension). Pick one and you're warped there, cross-dimension included. A short darkness effect and portal sounds play during the jump.
+
+Admin dashboard (admins)
+
+Admins get a fuller Admin menu on any portal:
+
+Engage Travel Matrix the same warp list as above.
+
+Modify Station ID rename the portal.
+
+Override Portal Visuals repaint the portal from the full texture library (see below).
+
+Terminate Local Connection remove this portal's saved network record.
+
+Dissolve Portal Structure tear down the portal blocks entirely.
+
+Changing a portal's look
+
+Admins can open Override Portal Visuals to repaint a portal. Textures are grouped into seven dropdowns so the huge list stays manageable. Pick from whichever group you like the lowest group you set wins then confirm.
+
+Cool & Deep T

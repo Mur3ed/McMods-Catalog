@@ -1,0 +1,49 @@
+Pet Health Unlimited
+
+Never lose a tamed pet again. This add-on makes your tamed animals invincible, so they take no damage and never die.
+
+Features
+
+Tamed pets are protected in the Overworld, Nether, and End
+
+Immune to fall damage, fire, lava, drowning, mobs, and explosions
+
+Health is instantly refilled if a pet is hurt, including by void or magic damage
+
+Newly tamed and spawned pets are protected right away
+
+Works automatically, with no commands, items, or setup needed
+
+Supported pets
+
+Wolves, cats, parrots, horses, donkeys, mules, llamas, trader llamas, skeleton horses, zombie horses, and camels.
+
+How it works
+
+The add-on gives tamed pets max-level Resistance, Fire Resistance, and Water Breathing, and refreshes them every few seconds. It also restores their health whenever they take damage. Wild, untamed animals are not affected.
+
+Installation
+
+- Download the .mcpack file and open it to import it into Minecraft.
+
+- Create or edit a world and open Add-ons / Behavior Packs.
+
+- Activate Pet Health Unlimited.
+
+- Tame a pet and enjoy.
+
+Compatibility
+
+Minecraft Bedrock Edition 1.20.80 or newer
+
+Works in singleplayer and multiplayer (the pack must be enabled on the world or server)
+
+Behavior pack only, so no resource pack is needed
+
+Uses the Script API (@minecraft/server 1.11.0), so it's lightweight and should be compatible with most other add-ons
+
+Notes
+
+Pet protection is applied by the script, so very rare instant-kill effects may not be fully blocked.
+
+Feedback and suggestions are welcome.

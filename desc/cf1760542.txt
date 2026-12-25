@@ -1,0 +1,59 @@
+Pou's Deadly Hunger is a horror addon for Minecraft Bedrock where you look after Pou... or at least try to.
+
+When you join the world you pick a language (Spanish or English), place Pou with his egg and he starts asking for stuff. Top left there's a board with what he wants, the time you have left and your strikes.
+
+How it works
+
+Pou asks for 15 things, one at a time. It starts easy (a dirt block) and gets harder: apples, carrots, beetroot, steak, chicken, potatoes...
+
+You get 6 minutes per task. Miss it and that's a strike.
+
+Give him the wrong item and he complains. Fail a task and he complains louder.
+
+Every task makes him grow a bit and his face changes with how you're doing: hungry, happy, meh and angry.
+
+To feed him, use the item on him. Crouch and tap to pick him up as an egg and move him without losing progress.
+
+5 strikes, or missing his last demand, and he loses it.
+
+When he gets angry
+
+Pou turns into a huge spider and hunts you down. If it catches you, you get a jumpscare and lose half your health, and it keeps chasing.
+
+One of his tasks leaves you with spare materials: 2 iron ingots + 1 seed craft the Pou Spray. Aim it at the spider and it fires a green beam (no ammo, just a cooldown).
+
+But killing it isn't the end...
+
+Corrupted Pou
+
+A giant, twisted boss crawls out of the spider's corpse. It slams the ground and throws blocks, spits goo that leaves poison pools, roars, leaps and rains poison from above. It gets nastier when it's low on health.
+
+Spawners and commands
+
+Each Pou has its own egg in the Nature tab and its own command:
+
+/scriptevent pou:pou normal Pou
+
+/scriptevent pou:arana Spider Pou
+
+/scriptevent pou:corrupted Corrupted Pou
+
+/scriptevent pou:reset reset your game
+
+/scriptevent pou:idioma change language
+
+Install
+
+Download the .mcaddon, open it with Minecraft and enable both packs (Behavior and Resource) in your world.
+
+Notes
+
+Works best in a fresh world with some open space.
+
+Sound matters a lot here, play with it on.
+
+Found a bug? Drop a comment with a screenshot or the game log.
+
+Fan project. Not affiliated with Pou or its creator; Pou and his character belong to their original owners.
+
+Made by @ale667_

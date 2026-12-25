@@ -1,0 +1,69 @@
+A Minecraft Bedrock add-on that lets each player open a private pocket room with magical keys.
+
+Important
+
+Beta APIs / Script API experimental setting must be enabled before using this add-on.
+
+Overview
+
+Pocket Dimension is a Minecraft Bedrock add-on focused on magical room access through a flexible key system.
+
+Open a personal Blank Chamber in a custom dimension and step into a quiet private space that belongs to you. Each player gets their own room location, making the add-on suitable for both singleplayer and multiplayer use.
+
+Included Key Types
+
+Pocket Room Key: standard reusable key
+
+Fragile Pocket Key: cheap but low durability
+
+Reinforced Pocket Key: stronger durable version
+
+Master Pocket Key: premium key with no durability bar
+
+Emergency Pocket Token: one-time emergency entry item with exit-key requirement
+
+How to Use
+
+1. Use a Standard Key
+
+Works with:
+
+- Pocket Room Key
+
+- Fragile Pocket Key
+
+- Reinforced Pocket Key
+
+- Master Pocket Key
+
+Use a key to begin teleporting into your Blank Chamber.
+
+- Starts a 7-second countdown
+
+- Teleport is cancelled if you move
+
+- Teleport is cancelled if you take damage
+
+2. Emergency Pocket Token
+
+The Emergency Pocket Token is made for dangerous situations.
+
+Use it when you need to enter your room quickly, such as:
+
+- while falling from a high place
+
+- when a creeper is about to explode nearby
+
+3. Inside the Blank Chamber
+
+Once inside, you are teleported into your own personal Blank Chamber.
+
+- Each player gets a separate room
+
+- The room is designed as a clean private utility space
+
+- Works in multiplayer without sharing the same chamber
+
+Notes
+
+This add-on was built as a custom Minecraft Bedrock scripting project with custom items, room generation, multiplayer-safe ownership, and a rule-based key system.

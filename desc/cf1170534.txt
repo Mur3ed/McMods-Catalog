@@ -1,0 +1,20 @@
+Hide Nametags
+
+Created by Daniye
+
+This add-on lets you hide player name tags using the /tag command.
+
+To hide a name tag, type:
+/tag <playername> add hidename
+To show it again, type:
+/tag <playername> add showname
+
+Perfect for map makers or hosts who want a cleaner gameplay experience.
+
+Note: Do not place these commands in a repeating command block they will not work properly.
+
+I created this addon for my map "Hide N Kill" and thought it would be useful to share it with you.
+
+I understand that some people may ask, "What's the point of this if you can hide the nametag in the settings?" but I'll explain for those who don't know: if you disable the nametag in your settings, only you will be unable to see that the nametags are hidden; other players will continue to see it unless they disable it too, which is why I created this addon.
+
+This add-on DOES NOT require experimental options. Please DO NOT mix it with packs that use "player.json" to avoid errors.

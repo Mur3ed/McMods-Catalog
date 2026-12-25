@@ -1,0 +1,95 @@
+Realistic 3D Flashbang (M84 Stun Grenade)
+
+Bedrock 1.26.60+ | NO Experimental Toggles | Survival & Realms Friendly | Multiplayer PvP | EN & RU Localization
+
+Unlike basic grenade packs that simply explode on impact, Realistic 3D Flashbang brings a true tactical M84 Stun Grenade into Minecraft Bedrock with authentic CS2-style throw mechanics, real 3D ricochet & glass-shattering physics, line-of-sight peripheral blindness, and immersive shooter sound design.
+
+Key Features
+
+CS2-Style Throw & Charge System
+
+- Pull the Pin & Charge: Hold Right-Click (or hold the screen on mobile) to pull the 3D safety ring and wind up your throw.
+
+- 3 Throw Strengths (Live Action Bar HUD):
+
+- Short Tap / Brief Hold: Underhand lob right in front of you (perfect for corners).
+
+- Medium Hold: Controlled mid-range tactical throw.
+
+- Full Hold: Maximum-power overhand throw across the battlefield.
+
+- Sneak + Throw: Softens throw power for tight indoor drops.
+
+- Instant Cancel: Switch hotbar slots while holding the grenade to safely cancel the throw without wasting it.
+
+- Death Drop Mechanic: If you get eliminated while holding a primed grenade with the pin pulled, it drops live at your feet and detonates!
+
+Realistic Bounce, Ricochet & Material Physics
+
+- True 3D Ricochets: Grenades dynamically bounce off walls, floors, ceilings, and corners with realistic energy loss, rolling friction, and metallic clinks.
+
+- Surface-Aware Physics: Sparks and sharp clinks on stone/metal, hollow knocks on wood, fast sliding on ice, heavy drag on sand/snow/dirt, and splashes with bubble trails in water.
+
+- Window & Fragile Block Breaching: High-speed throws smash straight through glass blocks, glass panes, lanterns, and decorated pots and the blast shockwave shatters nearby glass and pushes loose items!
+
+Smart Line-of-Sight Blindness & Sound Suppression
+
+- Even from the Corner of Your Eye: Uses 3D Raycast + Field-of-View checks. Solid walls protect your vision, while glass and leaves let the blinding magnesium flash right through!
+
+- Smooth White-Screen Recovery: Instant pure-white flash that holds and gradually fades back to normal, with reflected light flashes if it detonates right behind you.
+
+- Immersive Shooter Audio: Custom metallic pin pull, flying safety spoon ping, surface bounces, 175 dB flashbang bang, temporary world-sound muffling, high-pitched tinnitus ear ringing, and a fading heartbeat.
+
+- PvE Useful: Nearby mobs are stunned with heavy slowness and weakness!
+
+Detailed High-Poly 3D Model & Animations
+
+- Authentic slim M84 Stun Grenade proportions with a 16-sided perforated steel shell, visible inner magnesium core, octagonal olive-drab caps, tactical cyan stripe, dual pull-pins, and contoured spoon.
+
+- Custom 1st-person and 3rd-person hold, pin-pull, throw, and 3D spinning flight animations.
+
+Survival Crafting (2 Ways!)
+
+1. Crafting Table Recipe (Gives 2 Flashbangs)
+
+- Top row: [Empty] [Redstone] [Empty]
+
+- Middle row: [Iron Ingot] [Glowstone Dust] [Iron Ingot]
+
+- Bottom row: [Empty] [Iron Ingot] [Empty]
+
+2. Physical 3D Ground Crafting
+
+Drop 2 Iron Ingots + 1 Glowstone Dust + 1 Gunpowder (or Redstone) close together on the ground to trigger a live 3D spark-welding assembly into 2 M84 Flashbangs!
+
+(In Creative mode, find it in the Equipment tab or run /give @s fb:flashbang 16.)
+
+In-Game Settings & Customization
+
+Server admins and players can customize almost every parameter live in-game (saved permanently to your world):
+
+Command
+Description
+
+/scriptevent fb:help
+Show all current settings & commands
+
+/scriptevent fb:set flashRadius=32
+Set visual blindness radius (blocks)
+
+/scriptevent fb:set deafenRadius=38
+Set ear-ringing & sound muffling radius
+
+/scriptevent fb:set blastBreakRadius=2.5
+Set glass/fragile block break radius on blast
+
+/scriptevent fb:set fuseTicks=36
+Set fuse time in ticks (20 = 1 second)
+
+/scriptevent fb:set shortThrowPower=0.52
+Adjust short lob strength
+
+/scriptevent fb:set fullThrowPower=1.45
+Adjust full throw strength
+
+/scriptevent fb:set b

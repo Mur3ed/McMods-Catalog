@@ -1,0 +1,167 @@
+Features
+
+Video Update V1.3 :
+
+- Fast Harvesting Harvest crops in a 55 area instantly
+
+- Instant Growth Grow multiple crops at once
+
+- Auto Irrigation Keep farmland hydrated automatically
+
+- Auto Breeding Animals breed without manual feeding
+
+---
+
+Blocks
+
+Feeding Bowl
+
+Automatically feeds and breeds nearby animals.
+
+- Attracts animals in a ~10 block radius
+
+- Stores food (stock system 08)
+
+- Triggers breeding when conditions are met
+
+- Includes built-in cooldown for balance
+
+---
+
+Sprinkler (V1.3 Remodel)
+
+Automatically hydrates farmland in a 99 area.
+
+- Keeps crops fully hydrated
+
+- Emits water particles
+
+- Works continuously, even after world reload
+
+---
+
+Items
+
+Sickle
+
+Harvest crops in a 55 area.
+
+- Auto replant supported crops
+
+- Durable and enchantable
+
+- Greatly speeds up farming
+
+---
+
+Super Compost
+
+Grow crops instantly in a 55 area.
+
+- Works like an advanced bone meal
+
+- Includes particles and sound effects
+
+- Perfect for rapid farming
+
+==> V1.1 <==
+
+Chicken Nest
+
+Introducing the Chicken Nest a brand new block coming to FarmTech Addon!
+
+Chickens will no longer lay eggs randomly around your farm. Place a Chicken Nest and they'll walk to it automatically every few minutes to lay their eggs inside. Collect up to 64 eggs directly from the nest with a simple tap!
+
+Custom 3D model
+
+Custom texture
+
+Interactive GUI
+
+Realistic egg-laying behavior
+
+Built for Minecraft Bedrock 1.21
+
+Part of FarmTech Addon coming soon!
+
+==> V1.2 <==
+
+Milking Station is a compact utility block designed to automate milk collection in a simple and immersive way. Place a cow on top of the station and let the system handle the restno more manual milking every time you need a bucket.
+
+The design blends a mechanical base with a functional milking unit on top, giving it a believable farm tech vibe while still fitting Minecrafts style.
+
+Features:
+
+Automatically extracts milk from cows placed on the block
+
+Works with empty buckets (depending on your system setup)
+
+Clean, compact design perfect for farms or industrial builds
+
+Fits seamlessly into survival and automation-focused gameplay
+
+Usage:
+
+Place the Milking Station on the ground
+
+Position a cow on top of it
+
+Provide empty buckets if required
+
+Collect milk without manual interaction
+
+This block is ideal for players who want to streamline farming and reduce repetitive tasks, while still keeping things balanced and immersive.
+
+---
+
+===> V1.3 <===
+
+FarmTech A brand-new farming and livestock experience!
+
+Introducing a major update to FarmTech! V1.3 brings a completely new animal survival system, including Hunger, Thirst, and Mood mechanics, alongside improved animal information displays and breeding mechanics. Take better care of your animals and manage your farm more efficiently!
+
+What's New in V1.3?
+
+Animal Gender System
+
+- Animals now have individual genders: Male and Female.
+
+- Each animal is assigned a gender when its FarmTech status is first activated.
+
+- Gender assignments alternate between Male and Female for each species.
+
+- Gender determines breeding compatibility.
+
+- Female chickens are responsible for laying eggs in the Chicken Nest.
+
+Animal Breeding System
+
+- Added a custom animal breeding system.
+
+- Animals must be compatible Male and Female to breed.
+
+- Feed both animals their appropriate breeding food to initiate the process.
+
+- Animals will approach each other to complete breeding.
+
+- Added a 5-minute breeding cooldown after successful breeding.
+
+- Action Bar and Nametag display breeding status, including the remaining cooldown time.
+
+- Animals must be ready before they can breed again.
+
+Animal Health Bar
+
+- Added a custom Health Bar display for animals.
+
+- Displays the animal's current health in hearts.
+
+- Health indicators change color depending on the animal's remaining health.
+
+- Health information is integrated into the Action Bar and Nametag.
+
+Animal Hunger System
+
+- Animals now have their own Hunger Bar with a custom glyph and percentage display.
+
+- Hungry animals will automatically s

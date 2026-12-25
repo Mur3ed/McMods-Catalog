@@ -1,0 +1,81 @@
+Auto Enchantment (v1.2.0)
+
+This mod automatically applies maximum-level enchantments to any tool, weapon, spear, or armor piece the moment you hold it in your hand or equip it. It completely removes the need to grind for enchantment books or use an enchanting table, making gameplay faster and more convenient. All enchantments are applied at their highest possible levels and work seamlessly in-game. What's New & Included:
+
+- Silk Touch vs. No Silk Touch Options: Choose whether your tools receive No Silk Touch (Fortune III) by default, Silk Touch I, or Efficiency V Only (No Silk Touch & No Fortune) via the Behavior Pack Settings slider or in-game menu.
+
+- Full Armor & Shield Support (with Thorns III): Holding or wearing any Helmet, Chestplate, Leggings, Boots, Turtle Shell, Elytra, or Shield automatically applies max-level defensive enchantments, including Thorns III, Protection IV (or your chosen Protection variant), Feather Falling IV, Respiration III, Aqua Affinity I, Swift Sneak III, Depth Strider III (or Frost Walker II), Soul Speed III, Unbreaking III, and Mending I.
+
+- Spear & Lunge III Support: Full support for Spears, automatically applying Lunge III alongside melee damage, Looting III, Fire Aspect II, Knockback II, Unbreaking III, and Mending I.
+
+- Choose Between Mutually Exclusive Enchantments: Since Minecraft does not allow conflicting enchantments (such as Sharpness, Smite, and Bane of Arthropods) on the same weapon at the same time, you can now freely choose which enchantment you want for every incompatible groupand switching options automatically replaces the old conflicting enchantment on your gear:
+
+- Sword / Axe / Spear Damage: Sharpness V (Default), Smite V, or Bane of Arthropods V
+
+- Tool Drops: No Silk Touch / Fortune III (Default), Silk Touch I, or Efficiency Only
+
+- Armor Protection: Protection IV (Default), Blast Protection IV, Fire Protection IV, or Projectile Protection IV
+
+- Boots Water Movement: Depth Strider III (Default) or Frost Walker II
+
+- Bow Mode: Infinity I (Default) or Mending I
+
+- Crossbow Mode: Multishot I (Default) or Piercing IV
+
+- Trident Mode: Loyalty III + Channeling I (Default) or Riptide III
+
+- Mace Mode: Density V (Default) or Breach IV
+
+- Extra Toggles: Turn Thorns III, Lunge III, Knockback II / Punch II, or Fire Aspect II / Flame I On or Off anytime How to Change Your Enchantment Options:
+
+- Pack Settings Slider: Click the Gear Icon on the Behavior Pack in your world settings to switch between No Silk Touch (Fortune III), Silk Touch Mode, and No Silk Touch & No Fortune.
+
+- In-Game GUI Menu: Hold any Book or Stick while Sneaking and Use (Right-Click / Long-Press) it, or run /function menu in chat.
+
+Quick Chat Commands: Run
+
+- /function option/no_silk_touch,
+
+- /function option/silk_touch,
+
+- /function option/sharpness,
+
+- /function option/smite,
+
+- /function option/bane_of_arthropods,
+
+- /function option/protection,
+
+- /function option/blast_protection,
+
+- /function option/fire_protection,
+
+- /function option/projectile_protection,
+
+- /function option/thorns_on,
+
+- /function option/thorns_off,
+
+- /function option/lunge_on,
+
+- /function option/lunge_off,
+
+- /function option/depth_strider,
+
+- /function option/frost_walker,
+
+- /function option/infinity,
+
+- /function option/bow_mending,
+
+- /function option/multishot,
+
+- /function option/piercing,
+
+- /function option/loyalty,
+
+- /function option/riptide,
+
+- /function option/density,
+
+- /function option/breach, or /function option/reset.

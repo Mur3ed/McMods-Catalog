@@ -1,0 +1,43 @@
+Vanilla hits land with a red flash and a sound. Telling Blows adds the weight: the mob you strike flinches away from the blow, and there's a mark at the spot where the weapon connected. This is the Bedrock Edition add-on of the Telling Blows mod for Java Edition.
+
+What it does
+
+- Flinch. The struck mob bends away from the direction the hit came from, then springs back. Big mobs barely move, small ones rock harder.
+
+- Contact marks that depend on the weapon. Swords leave a bright steel streak. Axes knock out chips that fall to the ground. Arrows, tridents and pickaxes leave a small puncture flash. Fists and anything blunt raise a puff of dust.
+
+- Critical hits (jumping hits) add a gold flash and a very small camera shake for the player who struck.
+
+- Shields. A blocked hit throws sparks off the shield.
+
+- Hit players flinch too, as seen by everyone else. Your own view doesn't move when you get hit.
+
+Different from the Java version
+
+- No hit-stop. An add-on can't pause the game for a split second, so critical hits get the flash and camera shake only.
+
+- No integrations with Java combat mods, and no config file. Switch it off and on with /scriptevent telling_blows:off and /scriptevent telling_blows:on.
+
+How to use it
+
+- Open the .mcaddon file and Minecraft imports it. In the world settings, turn on the Telling Blows behavior pack. Its resource pack is added with it.
+
+- No experimental toggles needed. It uses the stable Script API.
+
+- Damage, knockback and timing stay vanilla. Only what you see changes.
+
+- On a world you host, players who join get the packs automatically.
+
+Compatibility
+
+It doesn't replace any vanilla mob files. The flinch is played on top of the vanilla models, so it works next to other add-ons, including ones that change animal models.
+
+Versions
+
+Minecraft Bedrock 1.21.90 or newer. Tested on 1.26.70.
+
+Modpacks: go ahead.
+
+Community
+
+Questions, bug reports and ideas: join the Discord.

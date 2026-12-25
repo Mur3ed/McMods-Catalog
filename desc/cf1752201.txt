@@ -1,0 +1,63 @@
+# Vein Miner & Tree Capitator
+
+**Vein mining + Tree Capitator** for Minecraft Bedrock Edition.
+
+Mine entire connected ore veins with a single swing of your pickaxe, and chop down whole trees (logs + matching leaves) with your axe.
+
+---
+
+### Features
+
+**Ore Vein Mining**
+
+- Break one ore block with a pickaxe all connected ores of the same type are mined automatically
+
+- Supports: Coal, Iron, Copper, Gold, Redstone, Lapis, Diamond, Emerald, Nether Quartz, Nether Gold, Ancient Debris (and all Deepslate variants)
+
+- Fortune enchantment bonus drops are applied to the connected ores
+
+- Maximum 128 connected ore blocks per vein
+
+**Tree Capitator**
+
+- Break one log with an axe all connected logs of the **same species** are chopped
+
+- Matching leaves are also harvested (using normal Minecraft drop behavior)
+
+- Supports: Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Pale Oak, Crimson Stem, Warped Stem
+
+- Maximum 128 logs + up to 256 leaves per tree
+
+**Player-Placed Wood Protection**
+
+- If the connected wood includes blocks that may have been player-placed, a clear English confirmation menu appears before chopping
+
+- Prevents accidental destruction of builds
+
+---
+
+### Requirements
+
+- Minecraft Bedrock Edition **26.30 26.50**
+
+- Script API enabled (Experiments Beta APIs)
+
+### How to Use
+
+1. Equip a pickaxe or axe
+
+2. Mine/chop one block as normal
+
+3. Connected blocks of the same type will automatically break (with Fortune support for ores)
+
+---
+
+### Notes
+
+- Works while standing or sneaking
+
+- Bedrock Script API limitations: natural vs player-placed detection is not perfect for logs placed before the addon was loaded or before a world reload
+
+- Fortune bonus is approximated by adding extra drops on top of the normal block drops
+
+enjoy

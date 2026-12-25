@@ -1,0 +1,31 @@
+RR Server Guard v2.0.0 - The Ultimate Anti-Cheat System
+
+Hey everyone! Running a Survival Multiplayer (SMP) server or a private Realm with your friends is incredibly fun, until someone decides to ruin the experience. We all know the pain. You spend weeks building a beautiful base and grinding for your diamond armor, only to find out that one of your friends has been secretly switching to Creative Mode to spawn in stacks of enchanted golden apples. Or even worse, a random griefer joins your public server, uses a speed hack to fly across the map, and destroys everything you built.
+
+Traditional anti-cheat plugins are usually very heavy, require external server hosting, and cause massive lag for mobile players. I wanted to build a powerful, lightweight security system directly into Minecraft Bedrock. Welcome to the RR Server Guard Addon. For Version 2.0.0, I have completely rewritten the security engine. This is a fully unlocked, highly advanced Script Addon that acts as a silent, 24/7 watchdog for your world.
+
+The Core Anti-Cheat Engine
+
+This addon is designed to completely block the most common cheats and hacks that ruin survival servers. It monitors player data 20 times per second using the native Game API.
+
+- Anti-Creative & Anti-Spectator: The moment a regular player tries to change their personal game mode to Creative or Spectator to cheat or look through walls, the script catches them. Within a fraction of a second, they are instantly forced back into Survival mode before they can even grab a single block from the inventory menu.
+
+- Anti-Speed Hack Detection: Many hackers use modified clients to run at insane speeds. The server guard tracks player movement coordinates. You can set a strict Speed Limit (adjustable from 10 to 30 blocks per second). If a player moves faster than humanly possible, the script instantly rubber-bands (teleports) them back to their previous location and blocks their movement.
+
+- Anti-Fly Protection: You can set a Maximum Air Time limit (from 3 to 15 seconds). If a player who does not have an Elytra stays floating in the air for longer than the limit, the script will drag them back down to the ground.
+
+The Interactive Admin Control Panel
+
+As a server owner, typing long, complicated slash commands on a mobile phone or a console controller is incredibly annoying. I built a beautiful, custom Graphical User Interface (GUI) that gives you total control over your server with just a few clicks.
+
+To open the Admin Panel, simply hold a Recovery Compass in your hand and Use it (Long Press on mobile, or Right-Click on PC). Alternatively, you can hold a Book and Sneak (crouch) for quick menu access. From this panel, you can toggle every single protection feature ON or OFF individually. You can even toggle global PvP settings for the entire server right from this menu.
+
+Advanced Player Management System
+
+Every server has different types of players. Sometimes you need to give your trusted friends permission to build the spawn area in Creative mode, while keeping everyone else in Survival. The RR Server Guard handles this perfectly with its built-in list systems.
+
+- The Whitelist System: Through the Admin Panel, you can add specific players to the Whitelist. Whitelisted players and Admins are completely ignored by the anti-cheat. They can fly, use Creative mode, and build freely without ever being blocked or rubber-banded.
+
+- The Blacklist & Kick System: If a griefer joins your server and starts causing trouble, you do not need to type their gamertag into the chat. Just open the Player List in the menu, select their name, and hit Kick. You can also permanently add them to the Blacklist with a specific reason. If a blacklisted player ever tries to rejoin your server in the future, the script will automatically kick them before they even spawn in.
+
+- Admin Delegation: You cannot be online 24/7. Using the menu, you can easily select a trusted player and click "Make Admin." They will immediately gain access to the Rec

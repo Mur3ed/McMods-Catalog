@@ -1,0 +1,97 @@
+THE SARCASTIC PIT
+
+Ever felt like regular survival is a bit too peaceful? The Sarcastic Pit drops a massive, hungry void into your world the moment you spawnand it has a major attitude problem.
+
+Instead of just asking for items normally, the Pit speaks in sarcastic riddles. You have to figure out what it wants, gather the item, and toss it down the shaft before the timer hits zero. If you fail or take too long, it permanently takes one of your hearts.
+
+How It Works
+
+1. The Arrival Timer When you load into a new world, the Pit picks a random spot roughly 75130 blocks away and starts a 2-minute countdown.
+
+-
+
+Make it in time: The ground tears open into a 17x17 obsidian-rimmed crater and bribes you with starter loot (Diamonds, Golden Apples, Iron, Steak, and XP).
+
+-
+
+Show up late: The Pit teleports you to the edge itself and takes 1 permanent heart as a late fee.
+
+2. The Riddle Loop Once the Pit is open, it gets hungry every 18 seconds. It won't just tell you "give me a stick"it'll say something like:
+
+"I feel like eating something long, brown, and utterly pathetic. Basically your first weapon."
+
+-
+
+You have 95 seconds to figure out the riddle and throw the item into the hole.
+
+-
+
+Throw the wrong item in? It'll spit an insult right back at you.
+
+-
+
+Stuck on a riddle? At 30 seconds left, a direct hint automatically unlocks on your screen.
+
+-
+
+Run out of time? -1 permanent heart. (Down to a minimum of 1 heart).
+
+Features
+
+-
+
+50+ Unique Riddles: Covers everything from basic dirt, logs, and tools to mob drops, foods, and ores. Smart item detection accepts any variant (any wood log/plank, any wool/dye, raw or cooked meats, etc.).
+
+-
+
+Clean Multi-Line Bottom HUD: Zero chat spam. The full riddle, countdown timer, distance tracker, and your remaining heart bar ( / ) stay neatly formatted right above your hotbar.
+
+-
+
+The Pit's Pager (Popup UI Menu): Every player spawns with a custom Compass that points directly to the Pit. Right-click / hold screen with it to open a clean UI menu where you can:
+
+-
+
+Read the current riddle and status
+
+-
+
+Unlock the item hint early
+
+-
+
+Teleport straight to the Pit rim
+
+-
+
+Skip/reroll a riddle
+
+-
+
+Restore lost hearts or reset the Pit location
+
+-
+
+Lag-Free Crater Generation: Carves the pit smoothly across ticks so your world never freezes when it spawns.
+
+Installation & Compatibility
+
+-
+
+Minecraft Bedrock Version: 1.21.30+ (Works on the latest stable versions)
+
+-
+
+Experimental Toggles: None required! Just activate the Behavior Pack on a new world and play.
+
+-
+
+Multiplayer Friendly: Works in singleplayer and multiplayer worlds.
+
+-
+
+Player.json Free: Does not modify player.json, so you can stack it with other addons without compatibility issues.
+
+Backup Command: If you ever lose your Pit Pager compass, just use any regular Compass or Clock, or type !pit / /scriptevent pit:menu to bring it right back.
+
+For any enquiry/feedback, contact me on discord: @lananatala

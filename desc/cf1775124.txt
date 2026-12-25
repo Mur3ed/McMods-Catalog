@@ -1,0 +1,47 @@
+Noob Aurelia
+
+Noob Aurelia is a realistic shader for Minecraft Bedrock, built from scratch for the RenderDragon engine. The goal is a natural look that stays light enough for mid-range phones.
+
+Use mb loader for it to work
+
+What it does
+
+- A sky that changes through the day, with proper dawn and dusk colors, a sun and moon, and stars at night
+
+- Soft clouds that drift and catch the light, and get darker and heavier when it rains
+
+- Water that reflects the sky and clouds, with a sun glint and ripples that fade out in the distance
+
+- Rain that moves with the wind and stays out from under roofs
+
+- Wet ground and puddles that build up while it rains
+
+- Waving grass and plants
+
+- Faint light rays at sunrise and sunset
+
+- Light patterns on the ground in and near water
+
+- Glowing ores and shiny metal blocks
+
+- A custom End sky
+
+- Mobs and items that follow the same lighting and color grade as the world
+
+- Underwater fog and brightness th
+
+Good to know
+
+- Built for Minecraft Bedrock 1.26.60 on Android
+
+- Bedrock shaders cannot do real shadows or true reflections of terrain. Clouds, water reflections and light rays are faked.
+
+Credits
+
+- MR_Sangg_VN for the End sky texture, used with permission
+
+- veka0 for Lazurite, the tool that builds and compiles the shader materials, and for the bgfx shader compiler fork behind it
+
+Huge thanks to them. This pack would not exist without their work
+
+Created by Coolguyhehe2515

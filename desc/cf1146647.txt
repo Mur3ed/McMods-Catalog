@@ -1,0 +1,37 @@
+A simple addon that adds the over-the-shoulder perspective to Minecraft!
+
+Play in the over-the-shoulder perspective!
+
+<figure class="image align-center"></figure>
+<figure class="image align-center"></figure>
+<figure class="image align-center"></figure>
+
+Support for custom camera offsets!
+
+<figure class="image align-center"></figure>
+
+<mark class="marker-blue">*(guess where am i lol)</mark>
+
+Features:
+
+- Multiplayer supported!:Each player can change their own perspective to the over-the-shoulder view if they want.
+
+- Customizable Settings: Adjust the camera's position to suit your preferences, ensuring the perfect view for any situation.
+
+- Smooth Transitions: Experience smooth and fluid camera movements ^_^
+
+How to use it?
+
+After joining the world with the add-on activated, type ";ots" to turn on the ots camera.
+
+You can do "<mark class="marker-yellow">;ots help</mark>" to find more commands.
+
+- ;ots toggle on/off can change the camera of all players.
+
+- ;ots set anchor x y z can change the anchor(offset) of the camera to customize it!
+
+<mark class="pen-red">REQUIREMENT:</mark>
+
+<figure class="image"></figure>
+
+Remember to turn on the <mark class="marker-pink">Beta-APIs</mark> in experiments! Some of the codes in the plugin requires it!

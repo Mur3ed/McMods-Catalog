@@ -1,0 +1,71 @@
+# Sneak Vein Miner
+
+**Mine entire connected ore veins with a single swing!**
+
+Sneak while mining an ore to automatically break nearby connected blocks of the same ore type. Spend less time mining and more time exploring, building, and surviving!
+
+## Features
+
+- Automatically mines connected ore veins.
+- Supports diamond, emerald, iron, gold, copper, coal, redstone, lapis lazuli and other supported ores.
+- Supports deepslate ore variants.
+- Includes Nether quartz, Nether gold and ancient debris.
+- Maximum of 24 additional blocks per activation.
+- Preserves normal mining drops.
+- Works in multiplayer.
+- Designed for survival gameplay.
+- No experimental features or cheats required.
+- Optimized for mobile devices.
+
+## How to Use
+
+1. Enter your survival world.
+2. Find an ore vein.
+3. Equip the appropriate mining tool.
+4. Hold the sneak button.
+5. Mine one ore block.
+6. Connected blocks of the same ore type will automatically be mined.
+
+**Important:** You must be sneaking when breaking the first ore block. Only connected blocks of the same ore type are affected.
+
+## Mining Limit
+
+Each activation can automatically mine up to 24 additional connected ore blocks. This helps maintain balanced survival progression and prevents excessive processing in large mining areas.
+
+## Supported Ores
+
+| Ore | Drops |
+|---|---|
+| Coal Ore | Coal |
+| Iron Ore | Raw Iron |
+| Gold Ore | Raw Gold |
+| Copper Ore | Raw Copper |
+| Diamond Ore | Diamond |
+| Emerald Ore | Emerald |
+| Redstone Ore | Redstone Dust |
+| Lapis Ore | Lapis Lazuli |
+| Nether Quartz Ore | Quartz |
+| Nether Gold Ore | Gold Nuggets |
+| Ancient Debris | Ancient Debris |
+
+Deepslate variants are supported where applicable.
+
+## Compatibility
+
+- Minecraft Bedrock Edition 26.60+
+- Survival and multiplayer worlds
+- Mobile, Windows and compatible Bedrock platforms
+
+## Installation
+
+1. Download the `.mcaddon` file.
+2. Open it with Minecraft.
+3. Wait for the behavior and resource packs to import.
+4. Activate the addon in your world's Behavior Packs settings.
+5. Enter your world and start mining!
+
+No experimental toggles are required.
+
+## Credits
+
+Created by crownbossyt.

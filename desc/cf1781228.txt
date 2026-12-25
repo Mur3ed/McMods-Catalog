@@ -1,0 +1,121 @@
+EcoMarket
+
+A complete marketplace and economy system for Minecraft Bedrock Edition.
+
+EcoMarket brings a customizable shop and selling experience to your Minecraft world. Manage your own in-game marketplace, configure item prices, create shop categories, and build an economy system for your players.
+
+Designed for survival worlds and multiplayer servers, EcoMarket provides an intuitive chest-style GUI with flexible administration tools.
+
+Features
+
+Shop System
+
+- Customizable shop categories and items.
+
+- Admin Shop with unlimited stock.
+
+- Restock Shop with limited stock.
+
+- Custom item names, icons, prices, and descriptions.
+
+- Item search and multi-page navigation.
+
+- Purchase quantity selection and confirmation.
+
+- Category-based access permissions.
+
+Economy System
+
+- Virtual player balances.
+
+- Configurable starting money.
+
+- Custom currency symbol and name.
+
+- Balance management.
+
+- Optional transaction tax.
+
+- Balance leaderboard.
+
+- Optional player money transfers.
+
+Selling System
+
+- Dedicated chest-style selling interface.
+
+- Customizable item selling prices.
+
+- Select multiple items before selling.
+
+- Sell all eligible items at once.
+
+- Automatic transaction calculations.
+
+- Protection for named and enchanted items.
+
+- Optional selling tax.
+
+Admin Panel
+
+- Create, edit, and delete shop categories.
+
+- Add, edit, and remove shop items.
+
+- Configure item prices and stock.
+
+- Manage player balances.
+
+- Configure economy settings.
+
+- Bind shop menus to blocks or entities.
+
+- Bind individual categories to blocks or entities.
+
+- Automatically populate the shop with available game items.
+
+- Restock shop inventories manually.
+
+Language Support
+
+- Indonesian.
+
+- English.
+
+- Individual player language selection.
+
+Commands
+
+Command| Description
+
+"/em:shop"| Open the shop
+
+"/em:sell"| Open the selling menu
+
+"/em:money"| Check your balance
+
+"/em:pay"| Transfer money
+
+"/em:baltop"| View the balance leaderboard
+
+"/em:emadmin"| Open the admin panel
+
+"/em:lang"| Change language
+
+"/em:emabout"| View addon information
+
+Requirements
+
+- Minecraft Bedrock Edition.
+
+- Behavior Pack and Resource Pack.
+
+- Beta APIs enabled.
+
+- Compatible Minecraft Script API versions.
+
+Credits
+
+Developed by AztheraLab
+
+Pat of the AztheraLab Community.

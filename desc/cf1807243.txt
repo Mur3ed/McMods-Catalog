@@ -1,0 +1,19 @@
+Custom Chat Ranks lets server owners, Realm hosts, and world creators organize their community with clean <(Rank) Player> Message chat prefixes and a convenient in-game management book.
+
+Key Features
+
+- Clean Chat Formatting: Displays player ranks right before their username in chat (for example, <(Admin) Steve> Hello!), while keeping untagged players in standard <Steve> Hello! format.
+
+- Interactive Ranks Menu Book: Rename any regular Book to Ranks Menu at an Anvil and right-click it to open a clean pop-up UIno complicated chat commands required. (Coming in 1.0.1)
+
+- Full Rank Management: Select any online player from a dropdown, assign custom rank names (supporting Minecraft color codes), or remove ranks with a single toggle. (Also coming in 1.0.1)
+
+- Multiplayer & Realm Ready: Works seamlessly across singleplayer worlds, hosted multiplayer worlds, Realms, and Bedrock Dedicated Servers.
+
+- Command Compatible: Still supports vanilla /tag commands (rank:YourRank) alongside the in-game book menu.
+
+How to Use
+
+- Activate the Behavior Pack in your world settings and turn on Beta APIs under the Experiments tab.
+
+- Use an example command /tag @s add "rank:Admin".

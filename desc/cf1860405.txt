@@ -1,0 +1,61 @@
+Timberfall Animated Tree Felling
+
+Cut the base. Watch the whole tree fall.
+
+Turn chopping wood into a proper timber moment. Strike the base of a natural tree with an axe and watch the trunk, branches, and canopy tip over together. With the default settings, the wood drops near where the tree lands.
+
+See Timberfall in action
+
+View the Timberfall gallery on Imgur
+
+What Timberfall adds
+
+- Animated tree felling. The tree falls away from you, using the trunk and canopy blocks detected when you chop it.
+
+- Three fall styles. Watch a classic fall, finish it with a puff of particles, or cut trees down instantly.
+
+- Optional fallen logs. Leave some of the trunk on the ground for a second round of chopping.
+
+- Survival options. Configure axe durability, multiple chops, automatic replanting, and where the wood drops.
+
+- Player-placed log protection. Timberfall protects logs placed by players while the add-on is active, with protection enabled by default.
+
+Your first chop
+
+- Equip an axe in Survival.
+
+- Stand at the base of a natural tree and break the lowest log.
+
+- Watch it fall and pick up the wood near the landing spot.
+
+Want just one log? Sneak while chopping with the default settings.
+
+Pick your play style
+
+World operators can switch presets with these commands when commands are enabled.
+
+- Default Classic animated felling. /scriptevent cromos_timber:config preset default
+
+- Chop Three chops to bring down a tree. /scriptevent cromos_timber:config preset chop
+
+- Tidy Automatic replanting and drops near the player. /scriptevent cromos_timber:config preset tidy
+
+- Fallen Leaves part of the trunk on the ground. /scriptevent cromos_timber:config preset fallen
+
+- Instant Fells the tree instantly and drops the wood at the stump. /scriptevent cromos_timber:config preset instant
+
+Installation
+
+- Download and open the .mcaddon file from the Files tab.
+
+- Activate both the Timberfall Behavior Pack and the Timberfall Resource Pack in your world.
+
+- Load the world in Survival and try it on a natural oak.
+
+Minimum Bedrock version declared by the pack 1.21.90.
+
+Created by CROMOS.GG
+
+Share your feedback, report a bug, or show us your best timber moment on Discord.
+
+CROMOS.GG | YouTube Cromos GG | CurseForge CromosGG

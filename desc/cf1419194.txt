@@ -1,0 +1,90 @@
+NetherSpawn - Custom World Spawn in Any Dimension
+
+This Addon works perfectly on 26.0 and above (this line is updated regularly)
+
+Set your world spawn anywhere!
+
+If you want a cheap and extremely good server, check out gravelhost, use my link or the code for 25% off for your purchase.
+
+Features
+
+- Set world spawn in any dimension - Overworld, Nether, or End
+
+- Personal spawns respected - Beds and charged respawn anchors still work
+
+- Simple commands - No items or setup required
+
+- Toggle on/off - Disable temporarily without losing coordinates
+
+Commands
+
+For Everyone:
+
+Command
+Description
+
+/spawn:status
+
+Check world spawn location & your personal spawn
+
+For Admins (Operators):
+
+Command
+Description
+
+/spawn:set
+
+Set world spawn at your current location
+
+/spawn:clear
+
+Clear the world spawn
+
+/spawn:goto
+
+Teleport to the world spawn
+
+/spawn:toggle
+
+Enable/disable without clearing coordinates
+
+How to Use
+
+- Go to where you want players to spawn (end or nether dimension!)
+
+- Run
+/spawn:set
+
+- Done! Players without a bed or anchor will respawn there
+
+How Respawning Works
+
+Situation
+Result
+
+Player has bed
+Respawns at bed
+
+Player has charged anchor
+Respawns at anchor
+
+No personal spawn
+Respawns at world spawn
+
+First time joining
+Normal spawn (no teleport)
+
+Requirements
+
+- Minecraft Bedrock 1.21.130+
+
+- Operator permissions for admin commands
+
+This addon doesn't disable Achievements :)
+
+If you want to support me and donate a small amount, please consider this one time patreon donation (no subscription or membership)
+Join My Patreon
+
+Join the discord for help and chat:
+
+Areed's Discord Server

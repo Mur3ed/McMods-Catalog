@@ -1,0 +1,44 @@
+AethelLib - The first native Bedrock scripting API framework, library. a framework that is held together with duct tape and 3am coffee with the all Essentials you need
+
+"I wanted to write this in C++. Mojang gave me JavaScript. So I built a Kernel anyway."
+
+You know how this goes. You start a Bedrock project, dump everything in main.js, and three weeks later your server has the memory profile of a radioactive leak and you're staring at "Script engine error" at 2am wondering where it all went wrong.
+
+AethelLib is what happens when someone gets tired enough to fix that properly. It's an architectural framework that treats Bedrock scripting like a real engineering problem because it is one, even if Mojang doesn't.
+
+WHAT IT IS
+
+A stable foundation. You talk to the Kernel. The Kernel talks to Minecraft. When Mojang breaks the API and they will, they always do, I've seen things you fix one file instead of forty.
+
+Built for two kinds of people. If you're running a server and don't want to rewrite essentials from scratch this is for you. If you're building an addon and don't want to start from zero this is especially for you. Both of you are valid. Only one of you will read the docs.
+
+THE LARPING KERNEL (JavaScript wearing a trenchcoat pretending to be C++)
+
+Okay so. The "Kernel" is technically just a Map. Don't tell anyone.
+
+But it's a very deliberate Map. O(1) service discovery you probably don't know what that means but trust me it's fast global access from anywhere in your pack, no circular imports, no passing your instances through seventeen function arguments like it's 2008.
+
+Register once. Get anywhere. That's the whole thing.
+
+Kernel.register("mySystem", new MySystem())
+
+// anywhere else in your entire codebase, no imports needed
+Kernel.get("mySystem").doSomething()
+
+The real value isn't the Map. It's that when Mojang drifts their API at 3am on a Tuesday with zero changelog and they will you fix the Kernel. Your game logic doesn't move. Your plugins don't care. Everything just keeps working.
+
+It's a Map in a trenchcoat and it has saved me more times than I can count.
+
+WHAT'S INCLUDED
+
+(yes there's a lot. I didn't sleep much.)
+
+Core the boring but important stuff Stable Kernel with O(1) service registry (the Map) 3-phase boot sequence with staggered init to protect TPS because booting 12 systems simultaneously is how you kill a server, learned that the hard way Plugin system so your code never touches the core files. ever. Sharded database with auto-cleanup your save file will not become a 4GB monster on my watch LRU cache with TTL eviction and hit-rate stats yes I built a cache system for a block game. no I don't regret it. Interface contracts that throw real errors when you break the rules. loudly. with your name on it.
+
+Economy money goes brrr Persistent player balances that survive restarts Atomic transfers either it goes through completely or it doesn't happen at all. no dupes. I was very serious about this. Physical banknotes from $100 to $1,000,000 because immersion matters Auction house, shop, sell, and withdraw system Scoreboard mirror so your economy shows up on the sidebar
+
+Teleportation spatial manipulation Homes, warps, TPA, back, spawn, RTP RTP actually checks for a safe landing spot. you're welcome. Combat teleport blocking no escaping mid-fight like a coward Cooldowns configurable per rank because not everyone deserves instant travel
+
+Ranks & Permissions who gets to do what Tag-based rank system. if a player has the tag, they have the rank. that's it. Permission node inheritance Per-rank config for home limits, cooldowns, command access, chat colors
+
+Admin Tools the power panel Full admin panel GUI (yes there's a UI here. don't get used to it.) Complete moderation suite ban, tempban, unban, kick, mute, unmute Inventory inspection, economy override, floating text management Report management players can report things and you can actually see them Live server settings toggle any system without a restart. yes reall

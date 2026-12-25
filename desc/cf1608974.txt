@@ -1,0 +1,21 @@
+A new chat and name ranks project by Pixura Studios!
+
+Features:
+
+Hive style
+
+Optimized
+
+Uses 'Level' scoreboard for level
+
+Uses 'rank:' formatted tag for rank and name color
+
+Uses 'title:' formatted tag for Hub Titles
+
+You can't use '' and '\n' in chat (You can use '\n' in Hive chat [with texture packs] but you can't use the newline here!)
+
+Auto-maticly name colors (if a rank starts with , the name will start with first 2 characters of the rank)
+
+Don't shows level if a players has 0 point on Level scoreboard or if there is no scoreboard
+
+NOTE: Make sure to enable Beta APIs!

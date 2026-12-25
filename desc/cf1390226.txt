@@ -1,0 +1,142 @@
+What This Addon Does
+
+This pack automatically monitors mobs and players in your world.
+If more than 24 entities occupy the same block, the addon will:
+
+-
+
+Remove extra mobs automatically
+
+-
+
+Protect game performance by stopping mob overflow
+
+-
+
+Optionally damage mobs instead of removing (customizable)
+
+-
+
+Prevent crashes in mob farms, villager breeders, and redstone systems
+
+-
+
+Work fully with Script API for accurate entity detection
+
+Say goodbye to laggy farms and accidental mob explosions!
+
+Features
+
+-
+
+Smart entity counting per block
+
+-
+
+Customizable limit (default: 24)
+
+-
+
+Safe removal or damage mode
+
+-
+
+Player safety logic (Survival/Adventure handled separately)
+
+-
+
+Lightweight & optimized runs every 10 ticks
+
+-
+
+No UI needed. Fully automatic.
+
+Requirements
+
+Enable these in World Experiments:
+
+-
+
+Beta APIs / Script API
+
+-
+
+Holiday Creator Features
+
+-
+
+Upcoming Creator Features
+
+-
+
+(Optional) Molang & Custom Biomes
+
+Without these, the script will not run.
+
+Perfect For
+
+-
+
+SMP servers
+
+-
+
+Survival worlds
+
+-
+
+Lag-free mob farms
+
+-
+
+Iron farms
+
+-
+
+Villager breeders
+
+-
+
+Animal farms
+
+-
+
+Redstone-heavy areas
+
+Included Files
+
+-
+
+Behavior Pack (with Script API)
+
+-
+
+Auto-cram logic script (index.js)
+
+-
+
+Pack icon in Minecraft style
+
+Support
+
+If you want:
+
+-
+
+A custom cap
+
+-
+
+Different removal behavior
+
+-
+
+Logs shown in chat
+
+-
+
+Performance mode
+
+Just comment on the project and Ill update the addon!
+
+IT IS STILL NOT PERFECT SO I WILL UPDATE IT SO THAT IT MATCHES PERFECTLY

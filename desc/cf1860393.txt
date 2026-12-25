@@ -1,0 +1,87 @@
+# Rubedo Revived Anti-Cheat for Minecraft Bedrock
+
+Rubedo, the anti-cheat by Smell of curry (MIT, 2022), brought back for modern Minecraft Bedrock. Protect your Worlds, Realms and Servers from hackers, griefers and spammers.
+
+Watch the video: https://youtu.be/qEVdtuGdrKQ
+
+Discord (suggestions, bugs, help): https://discord.gg/XXj2pdAUfh
+
+## New in v2.15.0
+
+- Anti-Grief [BETA]: choose for each exploding thing (Creepers, Ghast fireballs, Withers, TNT, TNT minecarts, End crystals, Beds/respawn anchors) whether it explodes, breaks blocks or hurts mobs. Never destroyed / Can still be destroyed block lists, a Never hurt mob list, fire removed after explosions, and explosive items only Admins can have.
+
+- Regions: crouch on two corners to make one. Switches for mining, placing, doors, containers, using blocks, PvP, entering, explosions, explosive items and PvP combat control. Protected from explosions by default.
+
+- PvP combat control: Normal or Relaxed, for the world or per region. Knockback (hits, TNT, crystals, wind charges, fishing rods) no longer counts as flying.
+
+- Chat filter: 1,000+ words in 16 languages, slang, spelled-around words. Now on by default.
+
+- New checks: Phase, Scaffold, Fast Break, Nuker, Chest Stealer.
+
+- New [BETA] checks: Jesus, NoFall, GhostHand, ElytraFly, Vehicle, Velocity (anti-knockback).
+
+- Staff tools: Ore Alerts (X-ray detection), Admin Log, Player History, Operators page, Anti-Bot CAPTCHA, chest GUI Utility tools, longer spam mutes.
+
+- Lots of bug fixes (fewer false flags in PvP and parkour).
+
+- There's a secret Easter egg hidden in the menu. Try to find it!
+
+## Features
+
+- Anti-cheat: fly, speed, blink, reach, killaura, CPS, nuker, scaffold, phase, X-ray alerts, crashers, illegal items, gamemode and more, grouped in categories.
+
+- Rubedo Settings menu (-gui): players, roles, reports, regions, punishments, Anti-Grief and the self-check, with a picture on every button.
+
+- Chest GUI: player heads inventories and ender chests.
+
+- Roles: Owner, Co-Owner, Admin, Staff, Member. You can only punish players below you.
+
+- Moderation: kick, ban, mute, freeze, sky jail, whitelist, warnings, Auto Mod punishments.
+
+- Nerd Settings: change almost every number and message in game.
+
+## Which file?
+
+- Stable: no experiments. Minecraft 1.26.60+. Best for Realms.
+
+- Beta: needs Beta APIs, Minecraft 1.26.70. Every check works.
+
+## Setup / after updating
+
+1. Delete the old pack in Settings Storage, then import the new one.
+
+2. Step 1: /function rubedo/start (Rubedo checks itself).
+
+3. Step 2: /function rubedo/op (become Owner, get the GUI diamond).
+
+4. Give Staff+ roles to your operators.
+
+5. Ore Alerts are off by default: turn them on and whitelist legit miners. Check the Admin Log now and then.
+
+Heads up: the chat filter is now on by default, regions now block explosions by default, and region commands are Admin-only.
+
+Source and full guide: https://github.com/brytentavares446-bit/rubedo-revived
+
+# ===== Discord / PlanetMinecraft post =====
+
+Rubedo Revived v2.15.0 is out!
+
+The biggest update yet for the free Bedrock anti-cheat. Works on Stable (1.26.60+) and Beta (1.26.70).
+
+Anti-Grief [BETA]: stop TNT, creepers and crystals from breaking blocks or hurting mobs. Block lists, mob lists, no fire, explosives for Admins only
+
+Regions: crouch on two corners, with their own explosions, PvP and explosive item rules
+
+PvP combat control: Normal or Relaxed. Knockback no longer flags fly
+
+Chat filter: 1,000+ words in 16 languages, now on by default
+
+New checks: Phase, Scaffold, Fast Break, Nuker, Chest Stealer, and [BETA] Jesus, NoFall, GhostHand, ElytraFly, Vehicle, Velocity
+
+Staff tools: Ore Alerts, Admin Log, Player History, Operators page, Anti-Bot
+
+Lots of false-flag fixes
+
+There's a secret Easter egg hidden in the menu. Try to find it!
+
+After updating: delete the old pack in Settings Storage, import, run /function rubedo/start then /function rubedo/op. Region commands are now Admin-only and regions block explosions by defau

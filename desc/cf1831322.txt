@@ -1,0 +1,56 @@
+Sitting comfortably?
+
+Good, because vanilla cushions x add-ons sure weren't!
+
+DA Cushions is your survival-friendly companion pack that finally lets you sit your square, little butt on Minecraft's square, little cushions, on and around every custom block from every released DA pack!
+
+Version 1.0.0 is here!
+
+Mojang gave us cushions, and we love them. The catch, though? Vanilla cushions just don't work with custom blocks! Half the time, nothing happens, and the other half the time they pop off faster than that creeper right behind you, like they've got some personal vendetta against geometry...
+
+DA Cushions fixes that - when a cushion wants to be somewhere vanilla can't handle, well, we handle it anyway! Please welcome with me, cushion support for the following DA block types:
+
+- Stairs: on the bottom step in the middle of the block and under upside-down stairs
+
+- Slabs: on top of bottom slabs and under top slabs
+
+- Trapdoors: on top of closed and open trapdoors in any orientation
+
+- Buttons: on top or beneath wall-placed and floor-placed buttons, even if pushed!
+
+- Doors and Fence Gates: in the doorway
+
+- Fences, Walls, Bars, Glass Panes and Curtains: on the floor beneath them (works even better than Vanilla!)
+
+- Lanterns: on and under standing or hanging lanterns
+
+- Chains and Lightning Rods: on and under vertical and horizontal placed blocks
+
+- Carpets: on the top? Because where else?!
+
+So how do you place them?
+
+Just... use it? There is no difference between the way these cushions are placed compared to vanilla, except that we do an additional check (raycast, to be specific) to check and see if you should be able to place this cushion on the bottom, even though you're hitting, say, the inside of a fence corner. It's vanilla, plus!
+
+Known Issues
+
+In its current state, this expansion has been developed primarily to work alongside other DA Addons, and therefore may not work with all custom packs.
+
+PLEASE LEAVE A COMMENT and I'll do my best to add support for other popular addons!
+
+Settings
+
+Please enable Experimental Toggles (Beta API) for best results. The pack's scripts use the Beta script API (for now).
+Remember - DA Cushions is an add-on that works alongside the other DA block packs. It doesn't add blocks of its own, it just makes the ones you already have more comfortable. So install it alongside any DA pack (Concrete, Terracotta, Stone Bricks and more) you've got, and they'll all just work.
+
+You might also like:
+
+- DA Simple Stone Bricks + Copper! Adds sulfidated copper blocks, including a copper bulb, lantern, and more
+
+- An expanded Terracotta block set - adds Terracotta shingles, slabs, stairs, and walls, just like you'd expect in Vanilla Minecraft
+
+- The DA Concrete expansion - adds copper trapdoors, doors, fences, walls and gates, all functionally identical to Vanilla
+
+- DA Game Rules Expansion (new in 2026!)
+
+- A simple, highly-functional Durability Viewer

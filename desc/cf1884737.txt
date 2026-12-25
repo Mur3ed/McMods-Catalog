@@ -1,0 +1,29 @@
+Silly TNT adds ten TNT blocks for Minecraft Bedrock Edition. This is not a pile of hundreds of ever bigger bombs. It is a small, hand-picked set where every block does its own silly thing: a firework show, a rain of animals, a thunderstorm, a trampoline, a garden that sprouts in a blink, a game of musical chairs for everyone nearby.
+
+Only two of them actually blow things up, and those two are there so the others have something to make fun of. :)
+
+How it affects Minecraft
+
+- What it adds: ten new blocks with their own lit TNT entities, recipes, textures and texts. Nothing else.
+
+- What it does not change: vanilla TNT, other blocks, items, mobs, loot tables, world generation and existing recipes are untouched. Vanilla TNT is only an ingredient in the recipes and works as usual.
+
+- Scripting: the blocks are driven by a script using Minecraft's stable scripting API (@minecraft/server 2.6.0). No experimental features are needed. Requires game version 1.26.30 or newer.
+
+- Game rules: tntExplodes is respected: with it off, the blocks cannot be lit. Mega and Radioactive TNT switch tntExplosionDropDecay on during the blast and put it back right after, so the whole landscape doesn't turn into items. No other game rule is changed.
+
+- Ordinary explosions: an explosion from vanilla TNT, a creeper or anything else lights nearby Silly TNT blocks instead of destroying them. All other blocks are affected as usual.
+
+- Lighting them: the blocks are lit with flint and steel or a fire charge. No fire is placed on the block.
+
+- What can change in the world: Mega and Radioactive TNT destroy blocks. Lightning TNT can start fires and hurt things. Garden TNT places grass and flowers. Swap TNT moves players and creatures. Bounce TNT launches them into the air. Mystery TNT gives them an effect for 15 seconds. Animal Rain TNT adds animals and Treasure Rain TNT adds items. Firework TNT changes nothing at all.
+
+- Performance: the blocks do nothing until lit. Big blasts can cause lag in large worlds.
+
+- Other add-ons: not tested together with other add-ons.
+
+- Removing it: if you remove the packs from a world, the blocks disappear from it.
+
+Installation
+
+Open the .mcaddon file to import both the behavior pack and the resource pack. Turn on both packs in the world. No experimental features are needed.

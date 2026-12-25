@@ -1,0 +1,57 @@
+Custom Questbook is an unofficial Minecraft Bedrock addon. It brings a flexible questing system to Bedrock, letting players create, manage, and complete quests through a custom questbook interface.
+
+Watch this video for better understanding
+
+https://youtu.be/cRzRGSfPfVs?si=57fyD3J1-R9UpIJZ
+
+FEATURES
+
+Custom Questbook UI: Craft the Quest Book with 1 book + 1 stick, or get it automatically when you first join a world. Right-click to open it.
+
+Classic & Pocket UI sizes: Sneak + use the book to switch between a large Classic layout and a compact Pocket layout for phones. It's saved per player.
+
+Quest Maps: Quests sit on a visual map. Animated conveyor lines connect each quest to the ones it needs, and they turn green when completed. Lines can be routed straight or diagonal, and editors can place manual arrows.
+
+Chapters: Split quests into chapters, with a Side Quests group. Each chapter can have its own custom background image.
+
+Quest Objectives: Collect or hand in items, kill mobs, visit biomes (wildcards supported), or use simple check-off tasks.
+
+Quest Rewards: Items, XP levels, or custom commands.
+
+Repeatable Quests: Make any quest completable more than once.
+
+Claim All & Pin: Claim every finished quest with one button, or pin a quest to keep its progress on your screen.
+
+Completion Notifications: Achievement-style pop-ups when a quest is ready or completed.
+
+In-game Quest Editor: Create, edit, move, and delete chapters and quests, tasks, rewards, and dependencies without leaving the game. The world owner, operators, and players with the tag questbook_editor can edit. "Complete edit" locks the editor when you're done.
+
+Cross-Addon Items: Quests can use item identifiers and texture paths from other addons' resource packs.
+
+For Addon Creators: Ship your own quest lines with /scriptevent cqb:register and /scriptevent cqb:replace, or edit default_quests.js to change the starting quests.
+
+COMPATIBILITY
+
+Minecraft Bedrock Edition 1.21.130 or newer.
+
+Both the behavior pack and the resource pack must be enabled.
+
+Works with other addons that add custom items.
+
+Intended for survival gameplay and custom adventure experiences.
+
+KNOWN LIMITATION (UI CONFLICTS)
+
+This addon changes two UI files: ui/server_form.json and ui/hud_screen.json. Minecraft only applies one resource pack's version of a file, so addons that change the same files may conflict with this one. This mostly affects custom chest or menu UI addons, addons with custom forms, and addons that change the HUD title or pop-ups.
+
+If a menu looks broken or the questbook doesn't open, move this addon's resource pack to the top of your pack list (or move the other addon above it, whichever you want to keep working). If you need both, contact me for a merged UI file.
+
+CREDITS
+
+Created by Anas. Anyone can use my code to make their own quest addon, just make sure to give me credit
+
+CONTACT
+
+Discord: @anshbeingreal
+
+Instagram: @vnmzxe

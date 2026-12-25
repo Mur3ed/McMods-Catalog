@@ -1,0 +1,33 @@
+Gideon's Teleportation Tool (Bedrock Add-On)
+
+A lightweight, survival-friendly teleportation utility for Minecraft Bedrock Edition. Set a primary home, recall to your exact death location across dimensions, and manage up to 5 custom named waypointsall stored privately per player for seamless multiplayer support.
+
+Features
+
+- Set Home & Teleport Home: Save your main base coordinates in any dimension and return anytime.
+
+- Cross-Dimension Death Recall: Automatically records your exact coordinates and dimension (Overworld, Nether, or End) upon death so you can recover your gear.
+
+- 5 Custom TP Locations: Save up to 5 separate waypoints (Set 1 Set 5) anywhere in your world.
+
+- Custom Naming: Rename any slot to whatever you want (e.g., End Portal, Village, Ancient City).
+
+- One-Click Clear: Reset any waypoint slot whenever you want to free it up.
+
+- Multiplayer Ready: Every player gets their own private home, death recall, and 5 waypoint slots without interfering with other players.
+
+How to Craft & Use
+
+- Auto-Receive or Craft: You automatically receive the Teleportation tool on first spawn, or you can craft one anytime in a Crafting Table using 9 Dirt (fill all 9 slots).
+
+- Open Menu: Hold the Teleportation tool and right-click (or tap/hold on mobile) to open the Gideon menu.
+
+Required World Settings (IMPORTANT)
+
+To ensure the UI menus and scripts work properly, you MUST enable the following setting before loading your world:
+
+- Open World Settings Experiments.
+
+- Turn ON Beta APIs.
+
+- Activate both the Behavior Pack and Resource Pack in your world.

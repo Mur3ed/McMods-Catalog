@@ -1,0 +1,31 @@
+Physics Cape is a resource pack that adds an animated cape to your character in Minecraft Bedrock.
+
+Features
+
+- Smooth, spring-based movement
+
+- Reacts to running, jumping, falling and turning
+
+- Gentle simulated wind
+
+- Hidden while wearing an Elytra
+
+- Easy to customize: replace textures/cape/cape.png with any 10:16 image
+
+Notes
+
+- Use a classic skin and unequip your default cape.
+
+- The cape is client-side: other players only see it if they use the pack.
+
+- With the pack enabled, all players on your screen wear the same cape.
+
+- May conflict with other packs that modify player.entity.json.
+
+How To Change
+
+- Go to pack folder textures/cape/cape.png
+
+- Remove the cape.png and copy your image to the cape folder
+
+- Rename your image with cape.png

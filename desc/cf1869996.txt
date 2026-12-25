@@ -1,0 +1,105 @@
+Replay With Nikhil V3
+
+Film smooth cinematic shots inside your Minecraft world. Use one Director Remote to pick a camera preset, record keyframes for a custom path, lock the view on a target, and reset instantly if anything goes wrong.
+
+HOW TO USE
+
+1. Craft the Director Remote at a crafting table (redstone, 2 iron ingots, glass).
+
+2. Use the remote to open the Nikhil V3 Director menu.
+
+3. Shot Presets: pick a preset and it starts right away. Length, easing and FOV come from Camera Settings.
+
+4. Keyframe Path: stand where you want a keyframe, look at your subject and tap "Add keyframe here". Add at least two, turn on preview markers to check the path, then play it.
+
+5. Target: choose what the camera looks at (you, a block you are looking at, or an entity you are looking at).
+
+6. Pause or resume a shot, or return the camera to you smoothly.
+
+7. Emergency reset: sneak and use the remote, or pick EMERGENCY RESET in the menu. The normal view comes back immediately.
+
+PRESETS
+
+- Orbit Showcase: circles the subject at a steady height
+
+- Side Pan: the view sweeps across the subject
+
+- Push-In Dolly: slowly moves toward the subject
+
+- Crane Rise: rises from the ground to an overhead view
+
+- Tracking Follow: follows the target from behind
+
+- Tripod Static: a locked camera that keeps looking at the subject
+
+- Low Hero Angle: a low camera that makes the subject look tall
+
+- High Drama: a high camera looking down on the subject
+
+FEATURES
+
+- 8 camera presets with original names
+
+- Keyframe paths with smooth spline movement and preview particles
+
+- Target lock on you, a block or an entity
+
+- Settings for shot length, easing, FOV, smoothness and keyframe time
+
+- Pause and resume a running shot
+
+- Smooth return to the player
+
+- Emergency reset from the menu or with sneak + use
+
+- Automatic cleanup on death, dimension change, leaving, rejoining and script reload
+
+- Light on performance: one shared tick loop that runs only while a shot or marker preview is active
+
+REQUIREMENTS
+
+- Minecraft Bedrock Edition 26.60 or newer
+
+- Stable Script API (@minecraft/server 2.11.0 and @minecraft/server-ui 2.0.0). No experimental toggles needed.
+
+INSTALLATION
+
+1. Open the .mcaddon file. Minecraft imports both packs.
+
+2. Edit a world and activate both packs under My Packs in World Settings.
+
+3. Get the remote with /give @s replaynikhil:director_remote, or craft it.
+
+HOW TO TEST (for reviewers)
+
+1. Use the Director Remote. The Nikhil V3 Director menu should open.
+
+2. Open Shot Presets and start Orbit Showcase. The camera should circle you smoothly. Then use Emergency Reset and check that the normal view returns.
+
+3. Add 3 keyframes at different spots, turn on preview markers and check the particles. Play the path. The camera should move smoothly between the keyframes.
+
+4. Pick Target > Block I'm looking at, start a preset, and check that the camera looks at that block.
+
+5. Use Pause Shot, then Resume Shot.
+
+6. Sneak and use the remote while a shot is running. The view should reset at once.
+
+7. Die or change dimension during a shot. The camera should be released and keyframes cleared.
+
+KNOWN LIMITATIONS
+
+- Scripts cannot record Bedrock replay files. This add-on makes live camera shots. Use a screen recorder to capture them.
+
+- Field of view changes depend on the camera API. If FOV does not change, use the Default setting.
+
+- Lock/unlock is handled as Pause/Resume. The player can still move during a shot.
+
+- Keyframes are kept only until death, dimension change or a reset from the cleanup path.
+
+CHANGELOG
+
+1.0.0: First release.
+
+Found a bug? Comment with your Minecraft version, your device, and the steps to reproduce it.
+
+Made by MineMods Team.

@@ -1,0 +1,109 @@
+Village Quest
+
+Every villager has a job, and now every villager has work for you. Right-click any villager to open a menu with Shop and Quest. Deliver items, earn emeralds and XP, and with a little luck unlock rare Special quests and Reward Choice quests.
+
+No experimental features required. Nothing to toggle in World Settings. Achievements stay enabled. Your world is never flagged, so you can keep earning achievements.
+
+Features
+
+Quests for every villager type
+
+Farmer, Librarian, Weaponsmith, Armorer, Toolsmith, Fletcher, Cleric, Fisherman, Butcher, Shepherd, Cartographer, Mason, Leatherworker, plus unemployed villagers and Nitwits. Each profession asks for items that fit its trade and rewards you with things that fit it too.
+
+Normal quests
+
+- Four difficulties: Easy, Normal, Hard, Very Hard
+
+- Harder quests ask for more, and pay noticeably more: emeralds, profession items, a chance at a bonus item, and XP
+
+- Each villager offers a fresh quest every few days, and every player gets their own quest from the same villager
+
+Special quests and Reward Choice quests
+
+After you complete 10 normal quests, villagers can occasionally offer something bigger:
+
+- Special quests: tougher objectives and a rarity-based reward (Common to Legendary)
+
+- Reward Choice quests: finish the objectives, then pick one of three rewards
+
+- Every special reward also pays emeralds and XP, so even a Common result is worth it
+
+- Librarians have a very small chance of rewarding a Mending book. It is never guaranteed and has a long personal cooldown
+
+Fair limits
+
+- Up to 2 quests per Minecraft day
+
+- One quest per villager profession per day
+
+- One active normal quest and one active special quest at a time
+
+- Special quests have a 7 day cooldown
+
+Active quest overlay
+
+A small panel in the bottom-right corner shows your active quests and live progress, such as Wheat 5/12. Finished objectives get a green check mark.
+
+Turn it on or off any time with the command (works for everyone, no operator rights or cheats needed):
+
+/vq:hud
+/vq:hud on
+/vq:hud off
+
+Multiple languages
+
+Every player picks their own language with /vq:language, no operator rights or cheats needed. Menus, quests, item names, rewards and the overlay all switch instantly.
+
+Available now: English and Portugues (Brasil). More languages can be added in future updates.
+
+/vq:language
+
+Safe by design
+
+- Villagers stop and face you while the menu is open
+
+- Full inventory? Rewards are saved and delivered later, nothing is lost
+
+- Reward choices are saved, so closing the menu never loses your options
+
+- Your progress is stored per player and survives restarts
+
+How to play
+
+- Right-click a villager.
+
+- Choose Quest to see what they need.
+
+- Accept a quest, gather the items, then return to a villager of the same profession.
+
+- Open Quest again and press Complete Quest to collect your reward.
+
+Trading as normal: just sneak + right-click any time to open the normal trade window.
+
+Installation
+
+- Download VillageQuest v1.1.0.mcaddon and open it. Minecraft imports both packs automatically.
+
+- Create or edit a world and open Add-Ons.
+
+- Enable Village Quest under Behavior Packs. The matching resource pack, which draws the overlay, turns on with it.
+
+- Do not turn on any Experimental toggles. They are not needed.
+
+Requires: Minecraft Bedrock Edition 1.26.50 or newer.
+
+FAQ
+
+Do I need Experimental features? No. Village Quest uses only the stable Script API.
+
+Will this turn off achievements? No. Achievements stay enabled.
+
+Is it multiplayer friendly? Yes. Every player has their own quests, limits, cooldowns, rewards and language.
+
+How do I change the language? Type /vq:language and pick English or Portugues (Brasil). New players start in English.
+
+How do I hide the overlay? Type /vq:hud. You will also see a reminder in chat whenever you join the world.
+
+A villager says there is no quest. You may have already taken that villager's current request. Quests change every few days.
+
+Does it work with other addons? It should w

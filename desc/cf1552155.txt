@@ -1,0 +1,85 @@
+Smooth Vibe Shader [Render Dragon Supported]
+
+Created by Eyrae <3
+
+Welcome to the Smooth Vibe Shader, a lightweight, highly atmospheric graphical overhaul built entirely from the ground up for Minecraft Bedrock's modern Render Dragon engine (1.21+).
+
+Unlike heavy shader packs that rely on massive, performance-tanking PBR texture files, this pack focuses purely on the vibe. By utilizing native JSON rendering parameters, it softens the environment, beautifully blends the horizon, and makes your world feel incredibly cinematic without sacrificing your framerate.
+
+The Two-Tier Rendering System (Crucial Information)
+
+Because Bedrock runs on everything from high-end PCs to older mobile phones, this shader is specifically engineered with a Two-Tier System. Your experience will depend entirely on whether your device supports Bedrock's experimental graphics pipeline.
+
+Tier 1: Maximum Potential (Vibrant Visuals / Deferred Rendering ENABLED)
+
+To experience the true, full potential of this shader, you must play on a device that supports the Vibrant Visuals graphics mode. When activated, the engine unlocks the full Deferred Rendering pipeline, transforming your game with the following features:
+
+-
+
+Cinematic Color Grading: Utilizes a custom reinhard_luminance tone mapper to completely eliminate the harsh, washed-out contrast of vanilla Minecraft. Midtones are smoothed, shadows are deepened, and saturation is organically boosted.
+
+-
+
+Warm Directional Lighting: The sun casts a permanent, soft golden-hour hue across the world, while the moon provides a soft, atmospheric blue light for eerie nights.
+
+-
+
+Native Bloom: Highlights, light sources, and emissive blocks naturally glow, giving the environment a hazy, realistic depth.
+
+-
+
+Soft Shadows: Harsh block shadows are dynamically softened to create realistic lighting falloff in caves, forests, and player-built structures.
+
+Tier 2: The Universal Fallback (Standard Graphics)
+
+If your PC or phone does not support the Vibrant Visuals toggle, do not worry! The shader will still work natively, shifting into its minimum potential state. You will not get the dynamic lighting or bloom, but you will still receive a massive upgrade over the vanilla game:
+
+-
+
+Custom Atmospheric Fog: The shader pushes the fog start closer to the player, creating a dense, cinematic depth of field.
+
+-
+
+Horizon Blending: Completely hides ugly, abrupt chunk-loading borders by perfectly blending the terrain into the sky.
+
+-
+
+Immersive Biomes: Snowy mountains feel genuinely freezing and distant, while oceans gain deeper, richer water fog colors.
+
+How to Install and Activate
+
+To ensure the shader works correctly, please follow these exact steps after downloading the .mcpack file:
+
+-
+
+Open the .mcpack file to automatically import it into Minecraft.
+
+-
+
+Create a new world (or edit an existing one) and apply the Smooth Vibe Shader in your Resource Packs menu.
+
+-
+
+Load into the world. You will instantly notice the Tier 2 custom atmospheric fog.
+
+-
+
+To unlock Tier 1 Maximum Potential: Pause the game, navigate to Settings > Video, scroll all the way down to Graphics Mode, and change the dropdown from Standard to Vibrant Visuals (or Deferred Technical Preview).
+
+-
+
+The game will briefly reload, and your full lighting and bloom will activate!
+
+Compatibility:
+
+-
+
+Versions: Minecraft Bedrock 1.21.0 and higher.
+
+-
+
+Devices: Works on Windows PC, Android, and iOS (Tier 1 features are strictly dependent on your specific hardware's capability to run the Deferred Graphics pipeline).
+
+Enjoy the vibe, and feel free to leave feedback or bug reports in the comments or on discord to me: @lananatala :)
+
+support me via kofi: Eyrae-Kofi

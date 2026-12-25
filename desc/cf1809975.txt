@@ -1,0 +1,141 @@
+Hyubi Shaders
+
+Transform Minecraft into a softer, more colorful and atmospheric world with Hyubi Shaders.
+
+Hyubi Shaders is a custom visual pack created by Hyubi with two separate versions:
+
+Minecraft Bedrock using Vibrant Visuals / Lebendige Grafik
+Minecraft Java using OptiFine or Iris
+
+Both versions share the same colorful Hyubi identity with dreamy lighting, vivid sunsets, purple nights, enhanced water, stronger atmosphere and multiple selectable visual styles.
+
+5 Visual Styles
+
+Choose the look that fits your world:
+
+Dream
+
+The signature Hyubi look.
+
+Soft colors, slightly increased saturation, turquoise shadows and warm peach highlights create a dreamy and colorful atmosphere.
+
+Neon
+
+More contrast, stronger saturation and purple-toned shadows for a vibrant fantasy look.
+
+Golden
+
+Warm cinematic colors with softer film-like tonemapping and beautiful golden-hour lighting.
+
+Frost
+
+A cooler blue-toned style with reduced saturation and a clean winter-like atmosphere.
+
+Retro
+
+Lower contrast, faded blacks and a softer vintage-film appearance.
+
+Beautiful Day & Night Lighting
+
+Hyubi Shaders completely changes the atmosphere of the Overworld.
+
+During the day, expect:
+
+Bright azure skies
+Soft peach-white sunlight
+Clear horizons
+More colorful environments
+
+Sunrise and sunset use strong coral-pink and violet tones, creating a much more dramatic Golden Hour.
+
+At night, the world changes into a deep purple atmosphere with brighter violet moonlight.
+
+Improved Light Colors
+
+Different light sources receive their own atmosphere:
+
+Torches use warm orange lighting
+Lanterns glow with a deeper warm tone
+Soul Fire uses bright cyan light
+Redstone emits strong red-pink colors
+
+This gives caves, houses and builds much more character.
+
+Enhanced Water
+
+Water receives stronger visual effects with:
+
+Visible waves
+Improved caustics
+A more turquoise appearance
+Enhanced underwater atmosphere
+
+Lakes, rivers and oceans feel much more alive while still fitting naturally into Minecraft.
+
+Minecraft Bedrock Edition
+
+The Bedrock version uses Minecraft's official Vibrant Visuals system.
+
+Important: Bedrock Edition cannot load traditional GLSL shader packs like Minecraft Java.
+
+Hyubi Shaders for Bedrock is therefore built as a Vibrant Visuals PBR resource pack.
+
+To use it, enable:
+
+Settings Graphics Graphics Mode Vibrant Visuals
+
+In German Minecraft this option is called:
+
+Lebendige Grafik
+
+The Bedrock pack requires a compatible Minecraft version with Vibrant Visuals support.
+
+Bedrock Features
+
+5 selectable visual subpacks
+Dream, Neon, Golden, Frost and Retro
+Custom sunlight and moonlight
+Pink and violet sunrise / sunset lighting
+Custom sky colors
+Enhanced atmospheric scattering
+Stronger volumetric fog
+Soft shadows
+Custom local light colors
+Enhanced water and caustics
+Custom color grading
+PBR capability
+Custom pack icon
+
+Optional Fireflies
+
+A second Bedrock package includes optional Fireflies.
+
+At night and during clear weather, small glowing particles can appear around players in the Overworld.
+
+They spawn outdoors in areas with enough skylight and use multiple glowing colors including yellow-green and pink.
+
+Fireflies only appear during the night and are designed to make forests, fields and other outdoor areas feel more magical.
+
+Note: The Firefly version includes a Behavior Pack and therefore may disable achievements.
+
+If you only want the visual changes, use the normal resource-pack version.
+
+Minecraft Java Edition
+
+The Java version goes even further and includes effects that are not available through Bedrock Vibrant Visuals.
+
+Hyubi Shaders for Java is designed for OptiFine / Iris and is based on my previous AstraLex V93 shader project, itself built from BSL Shaders by Capt Tatsu.
+
+Java Exclusive Features
+
+Dream Glow
+
+A soft Orton-style glow creates a dreamy atmosphere around bright parts of the image.
+
+Pink Bloom
+
+Bright areas receive a subtle pink-tinted bloom effect.
+
+Dynamic Fireflies
+
+Fireflies are generated directly inside the shader using world-space calcu

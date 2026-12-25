@@ -1,0 +1,25 @@
+Epic Sky Dungeons (Structures) - Bedrock
+
+Ten huge dungeons floating in the sky for Minecraft Bedrock: a flying galleon, windmills, a storm spire, a cloud temple, hanging gardens, a roc nest, an observatory, a chained citadel, a frost crown and a sun ziggurat. Each one is a full multi-piece structure with its own boss spot and loot.
+
+Features
+
+- 10 sky dungeons, up to 96x96x96 blocks, built from several pieces.
+
+- Boss key item, Sky Vault block, Cloud Feather and Wind Lantern.
+
+- Commands for testing and exploring (need cheats): /scriptevent nicktale_sky:place galleon places a dungeon where you stand, /scriptevent nicktale_sky:locate galleon shows the nearest one with coordinates and distance, and /scriptevent nicktale_sky:locate lists all ten.
+
+- Works together with Epic Sky Bosses, which adds the bosses and creatures. Both add-ons can be used alone.
+
+Requirements
+
+Minecraft Bedrock 1.21.100 or newer. Enable the Beta APIs/Script API option only if your version asks for it. Put the behavior pack and the resource pack in the world.
+
+Known notes
+
+- If you install both add-ons, a harmless "boss_key has already been overridden" warning can appear in the content log.
+
+- Natural generation is experimental; use the commands to place dungeons for sure.
+
+Also available for Java (Forge, NeoForge and Fabric). All Rights Reserved.

@@ -1,0 +1,75 @@
+Bedwars Core
+
+Protect your bed. Break theirs. Try not to slip into the void.
+
+Tired of spending 6 hours wiring redstone command blocks only for a friend to accidentally break one? Bedwars Core brings the definitive competitive Bedwars mini-game experience to Minecraft Bedrock with zero command blocks and zero setup headaches powered entirely by Minecraft's modern JavaScript Script Engine.
+
+Just drop into your world, run the 5-minute auto-scanner wand, and let the chaos begin!
+
+Key Features
+
+- 5-Minute Island Auto-Scanner: Hold the Setup Wand, tap once on each island, and let the engine automatically find your beds, spawn points, and team generators with real-time particle beacons.
+
+- Zero-Lag Smooth Rollbacks: Go wild building 200-block wool bridges and obsidian forts! When the match ends, all placed blocks clean up smoothly piece-by-piece and broken beds physically rebuild instantly.
+
+- Lobby Hub Device: Spawn in the lobby with a handy Hub Device to choose teams, check lifetime stats and win streaks, customize cosmetics, and adjust game rules.
+
+- 1-Click Match Presets: Instantly switch between Classic, Rush (2.0x gens, fast respawn), Hardcore (0.8x gens, no item sharing), and Chaos (3.0x gens, no fall damage, double loot) modes!
+
+- Teammate Item Sharing: Stand together on a generator pad with your teammates everyone receives duplicate copies of dropped iron and gold.
+
+- Fair Void Attribution & Siphoning: Punching an enemy off a bridge awards you the kill credit, animated kill effects, and automatically siphons all their carried coins straight into your inventory.
+
+- Forgiving Gear Downgrades: Falling into the void only reduces tool and armor tiers by 1 level (Diamond Iron Stone) and automatically re-equips them when you respawn.
+
+- Interactive Spawner & Forge Upgrades: Right-click Diamond/Emerald public spawners to upgrade map-wide spawn speeds (Tier I, II, III) with live floating hologram countdowns, or upgrade your base into an Iron Forge and Emerald Forge!
+
+- Stay-in-Shop Mode & Auto-Hotbar Sorting: Rapidly buy blocks and consumables without the menu closing. Purchases auto-route into neat slots (Swords Slot 1, Blocks Slot 2, Tools Slot 3, Food Slot 8).
+
+- Unlockable Cosmetics: Equip dramatic Final Kill Effects (Lightning, Fireworks, Blood Splatter, Heart Pop, Totem) and celebratory Victory Dances (Firework Finale, Floor is Lava, Meteor Shower, Anvil Cascade).
+
+- Ghost Spectator Compass: Knocked out early? Tap your compass to jump between living players with a free-look spectator camera.
+
+- Post-Game MVP Recap & Career Ranks: Earn ranks from [RECRUIT] to [LEGEND] and review the end-match MVP leaderboard and personal performance breakdown.
+
+- Built-in Anti-Abuse: Workstations (crafting tables, furnaces, anvils) and enemy team chests are locked during match play to prevent unauthorized item crafting and griefing.
+
+- Native Bilingual Localization: Full built-in support for English (en) and German (de).
+
+Magic Gadgets & Tactical Weapons
+
+Item
+In-Game ID
+What It Does
+
+Lobby Hub Device
+bw:hub_device
+Interactive lobby item to select teams, view lifetime stats profiles, equip cosmetics, and configure match settings.
+
+Bridge Wand
+bw:bridge_wand
+Projects an instant 15-block wool bridge in the direction you are facing.
+
+Wind Pearl
+bw:wind_pearl
+Teleports you forward and detonates a gust of wind, blasting nearby enemies off the edge.
+
+Pocket Wall
+bw:pocket_wall
+Deploys an instant 3x3 wooden defense wall in front of you.
+
+Pop-up Tower
+bw:popup_tower
+Instantly deploys a 5-block tall defensive tower with an integrated climbing ladder for quick high ground.
+
+Bedwars Fireball
+bw:fireball
+Launches a high-velocity explosive ghast fireball at enemy bases or for fireball jumping.
+
+Frost Trap
+bw:frost_trap
+Place near your bed to freeze, blind, and damage intruders for 4 seconds while sounding an alarm to your team.
+
+Guardian Feather
+bw:guardian_feather
+If you slip and fall into the void, automatically launches you straight back up to safety wit

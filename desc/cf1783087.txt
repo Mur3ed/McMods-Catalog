@@ -1,0 +1,197 @@
+The Sun Is No Longer Your Friend...
+
+In this addon, the sun is no longer a source of warmth and light. It becomes a deadly threat to your survival!
+
+During the daytime, stepping into direct sunlight can be extremely dangerous. You only have a few seconds to find shelter before the sun starts burning you alive.
+
+Explore carefully, build protective shelters, hide underground, and rethink the way you survive in Minecraft.
+
+Remember: The darkness is your shelter. The sunlight is your enemy.
+
+FEATURES
+
+1. Deadly Sunlight
+
+The sun is now a dangerous environmental threat in the Overworld.
+
+- Direct daylight can set players on fire.
+
+- Staying exposed for too long triggers a burning effect.
+
+- You receive a warning before the sunlight starts hurting you.
+
+- Fire is repeatedly refreshed while you remain exposed.
+
+- Finding shelter immediately stops the exposure countdown.
+
+Don't underestimate the sun. Even a few seconds outside can be dangerous!
+
+2. Exposure Grace Period
+
+You won't start burning immediately.
+
+The addon gives you a short window to react when entering direct sunlight.
+
+Mechanic
+Value
+
+Grace Period
+3 seconds
+
+Exposure Check
+Every 1 second
+
+Fire Duration
+3 seconds
+
+Fire Refresh Interval
+2 seconds
+
+Use these precious seconds to find a nearby building, cave, or another safe location.
+
+3. Shelter Detection System
+
+Not every location is dangerous.
+
+The addon checks the blocks above your head to determine whether you are protected from direct daylight.
+
+Safe shelter examples:
+
+- Houses and buildings.
+
+- Underground caves.
+
+- Mountains and tunnels.
+
+- Solid roofs.
+
+- Glass roofs.
+
+- Leaf-covered areas.
+
+Any solid covering block can protect you from the sunlight.
+
+Important: Glass and leaves also count as shelter.
+
+4. Environmental Protection
+
+The addon uses Minecraft's native fire-setting system with environmental checks enabled.
+
+- Water can prevent normal fire application.
+
+- Rain can interfere with fire application.
+
+- Getting underwater can help protect you from burning.
+
+Always consider your surroundings when escaping the sunlight.
+
+5. Nighttime Is Safe
+
+The sun cannot hurt you when nighttime arrives.
+
+- Daytime: Dangerous.
+
+- Nighttime: Safe.
+
+- Underground: Safe.
+
+- Nether: Safe.
+
+- End: Safe.
+
+Nighttime is your opportunity to explore, gather resources, and prepare for the next sunrise.
+
+6. Survival-Friendly Compatibility
+
+The addon is designed to work without requiring additional resource packs or experimental gameplay features.
+
+- Creative Mode is excluded.
+
+- Spectator Mode is excluded.
+
+- No custom blocks required.
+
+- No custom items required.
+
+- No additional Resource Pack required.
+
+- No experimental features required.
+
+GAMEPLAY TIPS
+
+Here are some useful survival tips:
+
+- Build a shelter: Always have a roof above your head.
+
+- Explore caves: Underground areas provide reliable protection.
+
+- Prepare before sunrise: Finish outdoor activities before daytime.
+
+- Carry building materials: You may need emergency shelter.
+
+- Watch the warning: Find cover as soon as the sunlight warning appears.
+
+- Use the night: Gather resources and travel while it is dark.
+
+TECHNICAL INFORMATION
+
+Information
+Details
+
+Addon Name
+The Sun Is Your Enemy
+
+Edition
+Minecraft Bedrock Edition
+
+Addon Type
+Behavior Pack
+
+Version
+1.0.0
+
+Minimum Minecraft Version
+1.21.0
+
+Script API
+@minecraft/server 1.11.0
+
+Experimental Features
+Not Required
+
+Resource Pack
+Not Required
+
+Language
+English
+
+License
+MIT
+
+INSTALLATION GUIDE
+
+- Download the .mcpack file.
+
+- Open the file using Minecraft Bedrock Edition.
+
+- Wait for the import to finish.
+
+- Create a new world or edit an existing world.
+
+- Navigate to Behavior Packs.
+
+- Activate The Sun Is Your Enemy.
+
+- Keep Experimental Features disabled.
+
+- Enter your world and prepare to survive!
+
+FREQUENTLY ASKED QUESTIONS
+
+Q: Does the addon work in Minecraft Bedrock 1.21.0?
+
+Yes! The addon targets Minecraft Bedrock 1.21.0 and uses the stable Script API 1.11.0.
+
+Q: Do I need Experimental Features?
+
+No. Experimental feat

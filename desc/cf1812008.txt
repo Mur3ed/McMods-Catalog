@@ -1,0 +1,59 @@
+Block Builder
+
+Block Builder is a world-editing kit for Minecraft Bedrock, in the spirit of Axiom and WorldEdit on Java. Select a region, or pick a whole tree or house with one click, then move it, copy it, stack it, hollow it or save it as a schematic. Shape the land with terrain brushes, push walls out with the Extrude Tool, and build lines, circles, spheres and curved paths from the block in your hand. Everything is done with eleven tools you hold, a menu, and commands if you like them. Every edit can be undone and redone.
+
+It is one add-on with nothing else to install, and it runs on ordinary worlds with no experimental toggles.
+
+The tools
+
+Run /bb:tools to get them all.
+
+- Selection Tool. Left-click a block for the first corner, right-click for the second. The box then grows handles: an arrow on each side to push it out or pull it in, and a knob on each corner to drag it. They can be clicked from up to 48 blocks away.
+
+- Magic Wand. Use it on a block to pick everything joined to it: the same block, the same block in the same state, or the whole object, such as a tree or a house, without the ground. Left-click adds more. The picked blocks are outlined, and the selection tools then work on just those.
+
+- Builder Tool. The menu: save and load schematics, the selection tools, fill, replace, undo, redo, settings. With a paste in hand it becomes the gizmo: move it with arrows, turn it with knobs, scale it, mirror it, and left-click to place.
+
+- Extrude Tool. Aim at a wall, floor or roof and the flat surface around the block is outlined. Use pushes it out a block, left-click pulls it in.
+
+- Terrain Tool. Six brushes for the ground: smooth, shave, raise, lower, flatten and roughen. Hold to keep going. Grass stays on top, the soil layers carry on underneath, plants and water follow, and trees and buildings are never touched.
+
+- Draw Tool. Draws a sphere, cube, cylinder, pyramid or a lumpy rock that is different every time. Hold to sweep them along the ground.
+
+- Paintbrush. Paints a block or a weighted mix onto what you look at, scattered or in patches.
+
+- Stamp Tool. Drops a schematic, or a random one from a group, with random rotation and size. Good for trees and rocks.
+
+- Build Modes. Place a block as usual and it becomes the first point of a line, wall, floor, cube, circle, cylinder, sphere, dome, cone or a curved path, shown as a live preview until you click the last point. Add mirror, array and radial copies.
+
+Selection tools
+
+Open the Builder Tool menu and choose Selection tools, or use the commands.
+
+- Move and Clone pick the selection up as a preview standing exactly where the blocks are. Push it with the arrows, turn it, mirror it, scale it, then left-click to place. A move is one undo step.
+
+- Stack repeats the selection end to end, with a gap if you want one. Smear drags its shape out a block at a time.
+
+- Erase, Hollow, Walls, Outline, Drain (removes water and lava) and Count (lists what is inside).
+
+- Fill and Replace take a block or a weighted mix such as 40% dirt, 20% grass, 40% moss.
+
+Schematics and pasting
+
+- Save any selection as a named schematic. It is kept with the world.
+
+- A paste is a live preview that draws every block with its real model: stairs, torches, doors, flowers and lanterns, in the state they will be placed in.
+
+- Turn it in 90 degree steps, tilt it, mirror it left to right or front to back, flip it upside down, scale it from a quarter to four times, and nudge it a block at a time. Stairs, slabs and doors turn and flip to match.
+
+- Bedrock structures can come in and go out: import what a structure block saved, or export a schematic for /structure load.
+
+Getting started
+
+- Download BlockBuilder_v0.13.0.mcaddon and open it. Minecraft imports both packs.
+
+- In your world settings, turn on Block Builder BP under Behavior Packs. The resource pack is added with it.
+
+- In the world, run /bb:tools.
+
+- Left-click a block with the Selection Tool, right-click another, then use the Builder Tool for the menu

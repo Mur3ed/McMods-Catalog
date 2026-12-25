@@ -1,0 +1,31 @@
+Home Point Add-on
+
+Save your favorite locations and teleport back to them instantly in Minecraft Bedrock (PE)!
+
+Features:
+
+- Multiple Homes: Save up to 10 named locations (e.g. base, farm, mine)
+
+- Instant Teleport: Jump back to any saved home with one command
+
+- Cross-Dimension: Homes remember which dimension they were set in (Overworld, Nether, End)
+
+- Teleport Cooldown: Short cooldown (5 seconds) between teleports to prevent spam
+
+- Works for ALL players: no operator permissions and no cheats needed
+
+- Easy setup: just install and use, no configuration required
+
+Commands:
+
+- /home:set [name]: Save your current location (default name: "home")
+
+- /home:tp [name]: Teleport to a saved home
+
+- /home:list: List all your saved homes
+
+- /home:del [name]: Remove a saved home
+
+Home names are not case sensitive and can be up to 24 characters long.
+
+Perfect for survival worlds, SMPs, and servers where players need a quick way back to base without command blocks or plugins.

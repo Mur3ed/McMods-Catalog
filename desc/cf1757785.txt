@@ -1,0 +1,247 @@
+Custom Music Discs V1 Brazilian Phonk Edition
+
+Turn your Minecraft Bedrock jukebox into a Brazilian-phonk listening station! Custom Music Discs V1 adds 19 custom music discs, each with its own in-game title, item texture, crafting recipe, sound mapping, and bundled OGG audio track.
+
+Collect the discs, craft them using familiar Minecraft materials, and play your chosen track in a vanilla jukebox. The addon uses custom disc items and sound definitions, and it does not replace vanilla record assets such as Cat.
+
+Features
+
+-
+
+19 custom music discs with distinct track names.
+
+-
+
+19 bundled audio tracks stored as OGG Vorbis files for the resource pack.
+
+-
+
+Individual disc textures using the existing custom item textures.
+
+-
+
+19 shapeless crafting recipes. Each recipe uses 4 Paper plus one unique vanilla ingredient.
+
+-
+
+Vanilla jukebox playback. Hold a custom disc and interact with a jukebox to start its corresponding track.
+
+-
+
+Stop-and-drop behavior. Interact with the same active jukebox again to stop the track and drop the disc into the world.
+
+-
+
+Jukebox-break handling. If a jukebox playing a custom track is broken, the track stops and the matching disc drops at the jukebox location.
+
+-
+
+Spatial audio range. Sound definitions set a maximum distance of 64 blocks with spatial attenuation.
+
+-
+
+No chat messages for the custom playback interactions.
+
+-
+
+Vanilla records remain untouched. This addon does not replace the vanilla Cat disc or other vanilla record assets.
+
+Included Tracks
+
+-
+
+Beco do Tambor
+
+-
+
+Mao Pesada
+
+-
+
+Pele de Fumaca
+
+-
+
+Coroa de Gelo II
+
+-
+
+Bate Bate Boom
+
+-
+
+Mascot Final Form
+
+-
+
+Dados Na Mao
+
+-
+
+Hands Off Baby
+
+-
+
+Arcade Batidao Loop
+
+-
+
+Ba-da-ki-do
+
+-
+
+Forge Reset
+
+-
+
+Gremlin Combo
+
+-
+
+Save Point Feral
+
+-
+
+Ctrl Alt Feral
+
+-
+
+Rua em Ruinas
+
+-
+
+Combo do Arcade
+
+-
+
+Bicho Pisa
+
+-
+
+Na Noite
+
+-
+
+Pisca e Vira II
+
+Crafting
+
+Every disc has its own recipe using 4 Paper and one unique ingredient:
+
+Music disc
+Extra ingredient
+
+Beco do Tambor
+Coal
+
+Mao Pesada
+Redstone
+
+Pele de Fumaca
+Iron Nugget
+
+Coroa de Gelo II
+Flint
+
+Bate Bate Boom
+Feather
+
+Mascot Final Form
+String
+
+Dados Na Mao
+Bone Meal
+
+Hands Off Baby
+Wheat
+
+Arcade Batidao Loop
+Clay Ball
+
+Ba-da-ki-do
+Copper Ingot
+
+Forge Reset
+Glass Pane
+
+Gremlin Combo
+Oak Sapling
+
+Save Point Feral
+Rotten Flesh
+
+Ctrl Alt Feral
+Leather
+
+Rua em Ruinas
+Stick
+
+Combo do Arcade
+Sweet Berries
+
+Bicho Pisa
+Bamboo
+
+Na Noite
+Poppy
+
+Pisca e Vira II
+Potato
+
+How to Use
+
+-
+
+Import the .mcaddon into Minecraft Bedrock Edition.
+
+-
+
+Enable both the Behavior Pack and Resource Pack for your world.
+
+-
+
+Craft a custom music disc using its recipe.
+
+-
+
+Hold the disc and interact with a vanilla jukebox to begin playback.
+
+-
+
+Interact with that active jukebox again to stop the music and drop the inserted disc. Breaking the active jukebox also stops playback and drops the matching disc.
+
+Audio Sources and Licensing
+
+The included SOURCES_AND_LICENSES.txt lists the source page for each supplied track and records that the individual pages displayed CC0 1.0 when the package was assembled. Source/license listings are provenance notes, not a legal guarantee. Check each source page and applicable terms before redistribution, especially if the sources' terms change.
+
+Pack Details
+
+-
+
+Release: V1 (1.0.0)
+
+-
+
+Platform: Minecraft Bedrock Edition
+
+-
+
+Pack components: Behavior Pack + Resource Pack
+
+-
+
+Manifest minimum engine version: 1.26.44
+
+-
+
+Items: 19 custom music discs
+
+-
+
+Recipes: 19 shapeless recipes
+
+-
+
+Audio: 19 OGG Vorbis tracks
+
+Please enable both packs. Always test in your own world and back up worlds before changing addons.

@@ -1,0 +1,63 @@
+SafeZone v1.1
+
+Create and manage protected SafeZones in Minecraft Bedrock with a simple /sz:menu UI featuring block protection, anti-explosion, full no-sword PvP, silent mob despawn, container access, builder bypass, and clean action-bar notices.
+
+Built on @minecraft/server 2.1.0 and @minecraft/server-ui 2.0.0 with no experimental toggles required.
+
+undefined
+
+Key Features
+
+- Admin Menu (/sz:menu) Restricted to players with the admin tag.
+
+- Quick Position Picker Use Set Pos 1 and Set Pos 2 to save your current spot and auto-fill Add Zone.
+
+- Add & Edit Zones Protect any 3D area with simple toggles:
+
+- No Break
+
+- No Place
+
+- No Explosions Blocks TNT, Creepers, and blast damage inside zones while keeping outside explosions working.
+
+- No PvP Fully cancels swords, axes, fists, bows, and knockback if either player is in a zone.
+
+- No Damage Blocks fall, fire, drowning, and other damage.
+
+- No Hunger Keeps hunger full inside the zone.
+
+- No Interact Blocks doors, levers, buttons, and more.
+
+- Allow Chests Lets players use chests, ender chests, barrels, shulker boxes, crafting tables, furnaces, anvils, and workstations.
+
+- No Mobs (Despawn) Silently despawns mobs with no drops or death sound; keeps villagers, wandering traders, tamed pets, and named mobs safe.
+
+- Admin Bypass
+
+- Manage Zones
+
+- Edit Settings Rename, resize, or change toggles anytime.
+
+- Show Border Preview the zone outline with particles.
+
+- Teleport Jump straight to any saved zone.
+
+- Add / Remove Builder Give or remove per-zone build access (online dropdown or Gamertag).
+
+- Delete Zone Remove zones safely with a confirmation prompt.
+
+- Clean Notices Simple action-bar enter/leave alerts with no chat spam or unnecessary potion icons.
+
+- Persistent & Lightweight Saved in world dynamic properties and cached in memory.
+
+undefined
+
+How to Use
+
+- Import the .mcpack and enable SafeZone v1.1 under Behavior Packs.
+
+- Give yourself the admin tag: /tag @s add admin
+
+- Run /sz:menu in chat, set Pos 1 and Pos 2, and tap Add Zone.
+
+undefined

@@ -1,0 +1,206 @@
+Graves
+
+A professional, vanilla-friendly death system for Minecraft Bedrock Edition.
+
+Created by Mint Dino Version 1.0.0
+
+You died! Your grave has been created.
+
+Graves keeps your inventory, armor, offhand, and XP safely stored at your death location instead of scattering your items across the ground. Simply return to your grave, open it like a chest, recover your belongings, and get back to playing.
+
+Fully offline. Works in singleplayer, LAN, and multiplayer. No internet or external services required.
+
+Features
+
+Automatic Graves
+
+When you die, Graves automatically creates a grave and stores your:
+
+- Main inventory
+
+- Armor
+
+- Offhand
+
+- XP configurable
+
+Your items are kept safe until you recover them.
+
+Full Item Preservation
+
+Items retain their important data, including:
+
+- Enchantments
+
+- Durability
+
+- Custom names
+
+- Lore
+
+- Item data supported by Bedrock
+
+Items are transferred directly between real game containers rather than reconstructed from scratch.
+
+Smart Grave Placement
+
+Graves intelligently search for a safe location if your exact death position isn't suitable.
+
+This handles deaths involving:
+
+- Lava
+
+- Water
+
+- Solid blocks
+
+- The void
+
+- Tight spaces
+
+- Other unsafe locations
+
+Your items should never be lost simply because there wasn't a suitable block at your death position.
+
+Grave Ownership
+
+By default, only the player who died can recover their grave.
+
+Other players attempting to access it will be denied.
+
+You can optionally allow other players to loot graves through configuration.
+
+Multiple Graves
+
+You can have multiple active graves at the same time.
+
+Previous graves are never automatically overwritten by newer deaths.
+
+A configurable maximum number of graves per player is available.
+
+Grave Expiration
+
+Configure how long graves remain in the world.
+
+Set:
+
+graveLifetime = 0
+
+to make graves never expire.
+
+When an occupied grave expires, its items are dropped into the world rather than silently deleted.
+
+Explosion Protection
+
+Graves can be protected from explosions.
+
+With:
+
+explosionProof = true
+
+your grave can survive things such as TNT explosions.
+
+Grave Compass
+
+Craft a Grave Compass that tracks your latest active grave.
+
+While holding it, you'll receive a live action-bar readout showing:
+
+- Distance
+
+- Direction
+
+- Dimension when the grave is in another dimension
+
+The compass uses a text-based readout because the stable Bedrock Script API cannot dynamically point a custom compass needle toward arbitrary coordinates.
+
+Lightweight
+
+Graves is designed around event-driven systems rather than constantly scanning the world every tick.
+
+This keeps the addon lightweight and suitable for normal survival worlds and multiplayer.
+
+How To Use
+
+Create a Grave
+
+Simply die.
+
+You'll receive a message:
+
+You died! Your grave has been created.
+
+Your grave will appear at your death location or at the nearest safe fallback location.
+
+Open Your Grave
+
+Normal interact:
+
+Open the grave like a chest and manually retrieve your items.
+
+Sneak + interact:
+
+Use Quick Collect to automatically pull as many items as possible into your inventory.
+
+Items that don't fit remain safely inside the grave.
+
+XP Recovery
+
+XP is automatically recovered the first time the grave is opened.
+
+XP can only be claimed once.
+
+Grave Compass
+
+Recipe
+
+Craft the Grave Compass on a crafting table:
+
+I
+I G I
+R
+
+Where:
+
+- I = Iron Ingot
+
+- G = Compass
+
+- R = Redstone
+
+The resulting Grave Compass points you toward your latest active grave through an action-bar distance/direction readout.
+
+Commands
+
+/graves:list
+
+Available to: Everyone
+Cheats required: No
+
+Lists your active graves and their distances.
+
+Example:
+
+Your Graves:
+
+#1 124 blocks away
+#2 843 blocks away
+#3 Nether
+
+/graves:nearest
+
+Available to: Everyone
+Cheats required: No
+
+Shows information about your nearest/latest active grave.
+
+Useful when you've lost track of where you died.
+
+/graves:adminlist
+
+Available to: Operators
+
+Lists every active grave in the world.
+
+Useful for server administration and cleanup.
+

@@ -1,0 +1,164 @@
+Anti Spam is a behavior-pack addon that monitors player chat and automatically detects:
+
+Rapid messaging (too many messages in a short time)
+Repeated identical messages
+Repeated characters (e.g. aaaaaaa, !!!!!!!)
+Blocked words (NG words)
+
+When a violation is detected, the addon can mute or kick the player. Mute status and NG-word warning counts are saved to the world, so they persist across reconnects and world reloads.
+
+All admin commands require Operator permission level 2 (same as /op). Cheats do not need to be enabled.
+
+Installation
+
+1. Place the "Anti Spam" folder in your behavior packs directory:
+.../development_behavior_packs/Anti Spam/
+
+2. Open your world settings.
+
+3. Go to Behavior Packs and activate "Anti Spam".
+
+4. Re-enter the world (or restart it) so the scripts load.
+
+Settings are stored inside the world using Dynamic Properties. They survive world saves and reloads.
+
+Language Settings
+
+The addon supports Japanese, English, and both (bilingual).
+
+Commands:
+/spam:language ja Japanese only
+/spam:language en English only
+/spam:language both Both languages (default)
+
+Default: both Messages appear like: English text |
+
+What Gets Detected
+
+1. Rapid messaging
+
+If a player sends more messages than allowed within the configured time window, it counts as spam.
+
+Default: More than 3 messages within 3 seconds triggers punishment.
+
+2. Same message spam
+
+If a player sends the same message repeatedly in a row, it counts as spam.
+
+Default: 3 identical messages in a row triggers punishment.
+
+3. Repeated characters
+
+If a single character is repeated too many times in one message, it counts as spam.
+
+Default: 8 or more consecutive identical characters (e.g. hellooooo, !!!!!!!!).
+
+4. NG words (blocked words)
+
+Messages containing blocked words are cancelled immediately.
+
+Detection features:
+Case-insensitive matching (for English letters)
+Full-width / half-width normalization
+Katakana Hiragana normalization (for Japanese)
+
+Note: Matching is substring-based. A blocked word inside a longer word will also trigger a match.
+
+Punishments
+
+Spam punishment
+
+Controlled by: /spam:punishment
+
+Type "mute":
+Player cannot chat for a set duration (default: 60 seconds)
+
+Type "kick":
+Player is kicked from the world
+
+NG word punishment
+
+Controlled by: /spam:ngpunishment (separate from spam punishment)
+
+Type "kick":
+After reaching the warning limit, the player is kicked (default)
+
+Type "mute":
+After reaching the warning limit, the player is muted
+
+Type "warn_only":
+Only warnings are shown; no kick or mute at the limit
+
+NG word warning flow (default):
+1st violation warning (1/3)
+2nd violation warning (2/3)
+3rd violation kick (or mute, depending on settings)
+
+Warning counts are saved per player and persist across reconnects.
+
+Exemptions
+
+The following players are not checked:
+
+Server Operators (OP) exempt by default
+Players with the tag "spam_exempt" exempt
+
+To exempt a specific player without giving OP:
+/tag <player>
+add spam_exempt
+
+To disable OP exemption:
+/spam:config exempt_operators 0
+
+To re-enable OP exemption:
+/spam:config exempt_operators 1
+
+Commands Reference
+
+All commands start with /spam: and require Operator (level 2).
+
+View settings
+
+/spam:status
+
+Shows all current settings: language, punishments, limits, exemptions, etc.
+
+Language
+
+/spam:language <ja|en|both>
+
+Examples:
+/spam:language ja
+/spam:language en
+/spam:language both
+
+NG word management
+
+/spam:ngword list /spam:ngword add <word>
+/spam:ngword remove <word>
+
+Examples:
+/spam:ngword list
+/spam:ngword add badword
+/spam:ngword remove badword
+
+Words are matched exactly as entered (but detection uses normalization at runtime).
+
+Spam punishment
+
+/spam:punishment mute <seconds>
+/spam:punishment kick
+
+Examples:
+/spam:punishment mute 60
+/spam:punishment mute 120
+/spam:punishment kick
+
+When using kick, the optional <seconds>
+argument is not required. If you provide it, it still updates the stored mute duration for future mute use.
+
+NG word punishment
+
+/spam:ngpunishment <mute|kick|warn_only>
+
+E

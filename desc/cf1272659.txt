@@ -1,0 +1,31 @@
+Since many similar function modules online require watching a bunch of ads before downloading, which is quite frustrating, I decided to write one myself.
+
+The editable item attributes are:
+
+- Name
+
+- Lore
+
+- Amount
+
+- Durability
+
+- Lock Mode
+
+- Keep On Death
+
+- Can Destroy
+
+- Can Place On
+
+- Enchantments
+
+- Dynamic Property
+
+Due to the limitations of the Script API, all numerical values are restricted by the vanilla game, meaning it is not possible to create things like level 255 enchantments.
+
+To open the editing menu, first hold the item you want to modify and give yourself the edit_item tag:
+/tag @s add edit_item
+
+Figure out the rest on your own~~
+Feel free to let me know about any bugs or suggestions!

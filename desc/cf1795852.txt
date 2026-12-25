@@ -1,0 +1,59 @@
+CobbleDrock Utilities
+
+Homes, warps and teleporting for CobbleDrock, with a retro Pokemon-style flair.
+
+CobbleDrock Utilities is a sub-add-on for CobbleDrock that adds survival-friendly teleport commands. Players save homes with their own icons, travel to public warps, jump to random locations, and ask friends for teleports. Each trip plays one of two original animations inspired by classic handheld Pokemon games. It runs alongside CobbleDrock without changing any of its files.
+
+Features
+
+Homes with icons
+
+Save homes with /sethome and choose from 10 icons (House, Heart, Star, Bed, Farm, Mine, Storage, Base, Portal, Flag).
+
+/homes lists your homes in chat and floats their icons in the world, with distance and direction.
+
+Homes are private to each player and kept between sessions.
+
+Warps, random teleport and friends
+
+/warp shows every public warp, and /warp <name> takes you there.
+
+/rtp teleports you to a random safe location.
+
+/tpa <player> sends a teleport request. The other player answers with /accept or /decline.
+
+Two original animations
+
+Warp Spin: a spinning energy helix and a flash, with a descent on arrival.
+
+Sky Swoop: swirling wind and feathers, a climb into the sky, then a swooping landing.
+
+Players choose which animation they see, or Quick Blink for a short one, and can turn particles and sounds off.
+
+A countdown and a "don't move" notice appear before each teleport, and moving cancels it.
+
+All sounds and visuals are original.
+
+Safe by design
+
+Destinations are preloaded and checked so you don't land in lava or water.
+
+If you disconnect mid-teleport, you're put back on solid ground when you rejoin.
+
+Teleporting is blocked during CobbleDrock battles, and your party Pokemon can follow you.
+
+For admins
+
+The Utility Controller item is creative-only and opens the admin panel for admins only. admin tag needed use " /tag @s add admin". From there you can set:
+
+home limits for everyone, plus per-player overrides
+
+public warps, optionally locked behind a tag
+
+cooldowns, charge time and RTP range
+
+permission tags for each feature
+
+global effect switches and defaults for new players
+
+a custom admin tag alongside the built-in admin tag

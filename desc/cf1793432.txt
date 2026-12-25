@@ -1,0 +1,69 @@
+Based on Silent Gear by SilentChaos512 (MIT license): https://github.com/SilentChaos512/Silent-Gear
+
+This is an unofficial Bedrock port. How it differs from the original: the modular gear system (building tools from parts) cannot exist on Bedrock, so every metal has fixed ready-made tool and armor sets. Material traits, blueprints, repair kits, the gear crafting station, alloy forge, flax and fluffy plants are not included. Only six metals, their ores and alloys are ported.
+
+English
+
+Silent Gear for Minecraft Bedrock
+
+An unofficial Bedrock port of Silent Gear. It adds six new metals, their ores and alloys, and ready-made tool and armor sets for each metal.
+
+Features
+
+Six metals: Crimson Iron, Azure Silver, Crimson Steel, Azure Electrum, Tyrian Steel and Blaze Gold. Each has an ingot, a nugget and a storage block.
+
+New ores: Crimson Iron generates in the Nether (in netherrack and blackstone) and Azure Silver generates in the End. Both drop raw ore and have raw ore blocks.
+
+Alloys: Crimson Steel, Azure Electrum, Blaze Gold and Tyrian Steel are crafted with the recipes from the original mod.
+
+54 tools and armor pieces: every metal has a sword, pickaxe, axe, shovel, hoe, helmet, chestplate, leggings and boots. Durability, damage, mining speed and protection come from the original mod's material data.
+
+Over 90 recipes, including smelting for ores and raw metals.
+
+Installation
+
+Download the .mcaddon file and open it. Minecraft imports it automatically.
+
+When creating a world, enable both the behavior pack and the resource pack.
+
+Turn on "Creation of Custom Biomes", otherwise ores will not generate.
+
+Ores only appear in newly generated chunks.
+
+Compatibility: Minecraft Bedrock 26.50 or newer. It works on its own and does not need Silent's Gems. Gem tool and armor sets are included in the separate Silent's Gems port.
+
+Differences from the original: the modular system (building gear from parts) is not possible on Bedrock, so every metal has fixed ready-made sets. Material traits (like Hasty or Hearty) and armor toughness are not ported. Blueprints, repair kits, the gear crafting station, the alloy forge, flax and fluffy plants are not included.
+
+Credits: the original Silent Gear mod was created by SilentChaos512 (github.com/SilentChaos512/silent-gear). Textures and design come from it under the MIT license. This port is unofficial and not affiliated with the author.
+
+Silent Gear SilentChaos512 ( MIT): https://github.com/SilentChaos512/Silent-Gear
+
+Bedrock. : ( ) Bedrock , . , , , , , . , .
+
+Silent Gear Minecraft Bedrock
+
+Silent Gear Bedrock. , , .
+
+: , , , , . , .
+
+: ( ), . , .
+
+: , , .
+
+54 : , , , , , , , . , , .
+
+90 , .
+
+.mcaddon , Minecraft .
+
+behavior pack resource pack.
+
+Creation of Custom Biomes, .
+
+.
+
+: Minecraft Bedrock 26.50 . Silent's Gems. Silent's Gems.
+
+: ( ) Bedrock , . (, ) . , , , , .
+
+: Silent Gear SilentChaos512 (github.com/SilentChaos512/silent-gear). MIT. .

@@ -1,0 +1,188 @@
+-----Ever wondered how cool mobs would look if they naturally spawned with Armor Trims?
+This addon gives your world a fresh look by letting key mobs appear wearing stylish trimmed armorsimple, clean, and lightweight.
+
+Features
+
+Behavior packs Only.
+No experiments. No commands. Works instantly, in any world.
+Equal chance between spawning with trimmed and untrimmed armor.
+Commands completely removed now fully JSON-based.
+Added adjustable Sub-packs / Settings
+Armor can have a 50% chance to be enchanted increased from 25%
+Works on Mini Version 1.26.20 & above
+No experimental OR Cheats toggles needed
+Fully survival-friendly and balanced
+Trim patterns chosen randomly for variety
+Lightweight and lag-free
+
+Subpacks/settings
+
+1. vanilla/default -
+
+- Keeps the addon closer to vanilla behavior.
+
+- Mobs: Zombie, husk, Skeleton, bogged, stray, Parched, Piglin.
+
+- These mobs can naturally spawn wearing armor.
+
+2 .None-Vanilla -
+
+- Adds additional mobs that normally aren't included in the default selection and expands the armor possibilities.
+
+- Mobs: vanilla+ Zombie Villager, drowned, wither skeleton, Piglin brute, zombie Pigman
+
+- This mode also allows Netherite armor to appear.
+
+3 Testing Mode
+
+- Designed for testing the addon.
+
+- Armor spawning is greatly increased, up to +70%
+
+- Recommended difficulty: Hard
+
+- Uses the same mobs as the Default setting
+
+4 Wear Single Set
+
+- Not Ready
+
+- This is a planned setting that would make mobs wear a full single armor set instead of randomly receiving only one, two, or three pieces.
+
+- The feature is currently unfinished and may change based on suggestions.
+
+5 Low Armor Drop Rate
+
+- The mob's armor-spawning chance remains the same as the Default setting, but the chance of actually obtaining that armor after killing the mob is greatly reduced.
+
+- This is intended for players who want armored mobs without making armor drops too common.
+
+Designs
+
+--- leather --
+
+rib + resin
+
+random colour
+
+--- "copper" ---
+
+sentry +iron
+
+ward + diamond
+
+spire + resin/redstone
+
+ward + amethyst
+
+bolt + resin
+
+bolt + amethyst
+
+--- gold ---
+
+flow + emerald
+
+silence + resin
+
+--- chainmail---
+
+rib+ resin
+
+bolt + gold
+
+silence+ emerald
+
+flow + gold
+
+--- iron ---
+
+silence+ iron
+
+flow+diamond
+
+--- diamond ---
+
+raiser + amethyst
+
+resin + rib
+
+silence+ diamond
+
+silence+ lapis
+
+silence + nether quartz
+
+--- Netherite ---
+
+eye + resin
+
+silence + iron
+
+flow + Amethyst
+
+vex + neitherite
+
+https://youtube.com/shorts/k3lAhU_Fz30?si=I6yBEHKs6cbYUzl_
+
+Armor & Trim System
+
+Equal trim chance, 50% Enchanted Chance. Along with names!
+
+The addon contains armor variants with different trim designs.
+
+Equal Trim Chances
+
+Different trim variants within the same armor type have an equal chance of being selected.
+
+The number of available designs affects the chance of receiving a particular variant.
+
+Enchantment Chance
+
+Armor has a 50% chance of being enchanted, increased from the previous 25%.
+
+Armor Names
+
+The custom armor pieces also have names. They don't provide a special gameplay advantage, but help distinguish the different variants.
+
+Armor Variant Chances
+
+The chance of receiving an untrimmed piece depends on the armor's available variants:
+
+Armor TypeUntrimmed Chance
+
+Chainmail1/4
+
+Iron1/2
+
+Custom Copper1/6
+
+Gold1/2
+
+Diamond1/5
+
+Netherite1/4*
+
+* Netherite is available only in Non-Vanilla Mode & Testing mode.
+
+How Armor Spawning Works
+
+You must kill the mob and rely on the loot system for a chance to obtain its equipment.
+
+The chance for a mob to spawn wearing armor is controlled by the world's difficulty and regional difficulty.
+
+Difficulty Chance
+
+- Peaceful: 0%
+
+- Easy: 10%
+
+- Normal: 40% (50% in Testing Mode)
+
+- Hard: 80% (100% in Testing Mode)
+
+These values determine the base chance for a mob to spawn with armor. Regional difficulty further affects the final chance, depending on the mob's location and the time spent in that region.
+
+The regional difficulty check has a maximum chance of 25%.
+
+Important: This system only determines whether

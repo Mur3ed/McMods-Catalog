@@ -1,0 +1,52 @@
+Universal VeinMiner & TreeCapitator (Bedrock Edition)
+
+Tired of spending hours chopping tall oak trees or clearing massive veins of deepslate ores block-by-block? Universal VeinMiner brings fast, satisfying chain-mining to Minecraft Bedrock Edition!
+
+Simply crouch and break any blockwhether using an enchanted tool or your bare handsto instantly harvest up to 64 connected blocks of the same type.
+
+Key Features
+
+-
+
+Universal Chain-Mining: Works on practically any block in the gameores, logs, stone, dirt, netherrack, and more.
+
+-
+
+Full Enchantment Support:
+
+-
+
+Fortune: Multiplies ore drops (diamonds, lapis, redstone, coal) just like vanilla mining.
+
+-
+
+Silk Touch: Preserves intact blocks (ice, glass, unsmelted ores) instead of fragmenting them.
+
+-
+
+Experience (XP) Compatible: Breaking ore veins naturally drops XP orbs at the harvest site (unless using Silk Touch).
+
+-
+
+Bare-Hand Friendly: Strip entire tree trunks or clear ground instantly even without specialized tools equipped.
+
+-
+
+World-Safe Safeguards: Hardcoded protection blacklists unbreakable structures like Bedrock, End Portals, Nether Portals, and Command Blocks.
+
+-
+
+Optimized Performance: Uses a flood-fill algorithm capped at 64 blocks to keep ticks smooth and prevent server lag spikes.
+
+How to Use (Controls)
+
+Operating the add-on requires no complicated UI or commands:
+
+Action
+Control (Keyboard / Controller / Touch)
+
+Activate Chain-Mining
+Hold Crouch (Shift / Sneak) while breaking the target block.
+
+Normal Mining
+Break any block without crouching (mines 1 single block as usual).

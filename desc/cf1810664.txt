@@ -1,0 +1,53 @@
+# Fall Enchantments [Script Addon]
+
+**Turn every fall into massive power!** **Fall Enchantments** is a custom Script API addon for Minecraft Bedrock that upgrades every weapon, tool, and armor piece in your hotbar whenever you fall from heights completely bypassing Minecraft's vanilla enchantment limits!
+
+---
+
+## Key Features
+
+* ** Unlimited Custom Levels:** Break past vanilla limits (like Sharpness V or Protection IV). Stack your enchantments up to **Level 250,000**!
+
+* ** Exponential Tier Scaling:** The higher you fall, the bigger the boost. Every 10 blocks multiplies your level reward by 10x:
+
+* **10 19 blocks:** `+10 Levels`
+
+* **20 29 blocks:** `+100 Levels`
+
+* **30 39 blocks:** `+1,000 Levels`
+
+* **40 49 blocks:** `+10,000 Levels`
+
+* **50 59 blocks:** `+100,000 Levels`
+
+* **60+ blocks:** `+250,000 Levels` *(Max Cap)*
+
+* ** Real Custom Combat & Defense Effects:** These aren't just visual numbers! Custom levels apply real gameplay mechanics including massive bonus attack damage (**Sharpness**), extended burn duration (**Fire Aspect**), heavy knockback (**Knockback**), and extreme damage/fall reduction (**Protection** & **Feather Falling**).
+
+* ** Smart Item Detection:** Automatically applies only valid enchantments to each item type in your hotbar supporting **Swords, Axes, Pickaxes, Shovels, Hoes, Bows, Crossbows, Tridents, Maces, and full Armor sets**.
+
+* ** Glowing Lore & Glint:** Upgraded items receive a custom enchantment glint and clean, vibrant color-coded lore so you can easily track your massive levels.
+
+* ** 100% Script-Based:** Uses no `player.json` modifications, making it compatible with almost any other addon or texture pack!
+
+---
+
+## Installation & Requirements
+
+1. Download and open the `.mcpack` / `.mcaddon` file to import it into Minecraft Bedrock.
+
+2. Create or edit a world and activate **Fall Enchantments** under **Behavior Packs**.
+
+3. ** IMPORTANT:** Go to **World Settings > Experiments** and turn **ON**:
+
+* **Beta APIs** *(Required for custom enchantment effects and dynamic properties to work)*.
+
+4. Enter the world, put your gear in your hotbar (slots 19), and take a leap!
+
+---
+
+## Pro Tips for Survival
+
+* **Use a Water Bucket:** Landing in water still counts your fall distance safely without taking lethal fall damage!
+
+* **Stack Your Gear:** You can fall multiple times to keep accumulating levels on top of your existing ones until you hit the 250,000 cap.

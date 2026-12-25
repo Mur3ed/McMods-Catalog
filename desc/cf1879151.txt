@@ -1,0 +1,36 @@
+CCTV Security System is a zero-command, craft-and-place security add-on/mod (available in Minecraft Bedrock Edition with Behavior & Resource Packs, as well as Minecraft Java Edition for Fabric 1.21.1 / 26.3 and Paper 26.3) that adds functional 3D surveillance hardware, remote viewing, stealth disguises, and video recording/playback.
+Core Features
+
+- Craftable 3D Hardware (Zero Commands):
+
+- CCTV Security Camera: Crafted on a standard crafting table (3 Iron Ingots on top, Glass + Spyglass + Glass in the middle, Iron Ingot + Redstone + Iron Ingot on the bottom). Automatically adapts its 3D geometry to wall, ceiling, or floor placement and goes live immediately.
+
+- CCTV Security Monitor: Crafted with 3 Iron Ingots on top, 3 Glass Panes in the middle, and Redstone + Block of Redstone + Redstone on the bottom.
+
+- Live Remote & Cross-Dimensional Viewing:
+
+- Interact with any Monitor to open the CCTV Security Control Room interface and view live feeds from anywhere in the world or across dimensions (Overworld, Nether, End).
+
+- Top-Screen Control Bar (Bedrock v4): Watching a live feed or recording renders a transparent top bar with a bright red EXIT button in the top-right corner, alongside quick controls ( PREV, NEXT , 1x/2x/4x zoom, NV night vision, REC / STOP, and CTRL) without touching your inventory or hotbar.
+
+- Privacy, Hidden Mode & Block Disguises:
+
+- Owner-Only Privacy: Placed cameras are private to the owner by default so other players cannot spy on your feeds unless you add their gamertags to the Friend Whitelist or set the camera to Public.
+
+- Stealth & Disguises: Toggle Hidden Mode to shrink the camera into a tiny pinhole or disguise it as a full decorative block (Oak Planks, Stone Bricks, Bookshelf, Deepslate Tiles, Smooth Quartz, Cobblestone, or Glass) via Settings or by sneaking and interacting with the camera.
+
+- Real Recording & Humanoid Player Replay:
+
+- Start, pause, resume, and stop recordings directly from the Monitor UI or live top bar; clips persist across world/server restarts in the Video Recording Library.
+
+- Playback reconstructs recorded scenes in front of the camera lens with rewind (-3s), pause/play, and playback speed (1x, 2x, 4x) controlsfeaturing 3D humanoid player models with real player names, skins, armor, held items, mobs, and block placements/breaks (plus .mp4 export via FFmpeg on the Fabric Java version).
+
+- Advanced Security Tools:
+
+- PTZ Optics: Adjust horizontal pan (Yaw), vertical tilt (Pitch), detection range, and 1x / 2x / 4x optical zoom.
+
+- Night Vision / Infrared Mode: Illuminates dark caves and nighttime feeds.
+
+- Motion Intruder Alerts & Siren: Logs unauthorized players or hostile mobs with timestamps, sends live alerts to the owner, and lets you trigger an audible Security Siren or 2-Way Intercom Voice Broadcast through the camera.
+
+- Auto-Patrol Tour & Entity Scanner: Automatically cycles through your cameras every 5 seconds or scans nearby players and mobs with exact distances.

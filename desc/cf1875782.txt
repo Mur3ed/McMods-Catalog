@@ -1,0 +1,51 @@
+In vanilla a lightning bolt can land next to a flock of sheep and nobody so much as blinks. Storm Skittish makes animals notice: when lightning strikes, the mobs nearby flinch, crouch, rear up or hide, each in a way that fits its own model. This is the Bedrock Edition add-on of the Storm Skittish mod for Java Edition.
+
+What it does
+
+- Horses, donkeys and mules rear up. A horse with a rider only flinches, so you stay in the saddle.
+
+- Cows, sheep, pigs, goats and llamas flinch, then crouch on braced legs with their heads low.
+
+- Wolves, cats and foxes press themselves flat to the ground.
+
+- Chickens and parrots jump, flap and lose a feather. Parrot feathers come in the parrot's own colours.
+
+- Villagers and wandering traders crouch and cover their heads.
+
+- Monsters and golems aren't scared. They only glance around.
+
+- Distance matters. Mobs further from the strike react a moment later, as the thunder reaches them.
+
+- Restless in a storm. While it thunders, animals now and then look around or hang their heads.
+
+Different from the Java version
+
+- No wide eyes and no shiver after the scare.
+
+- Only vanilla mobs react. Mobs from other add-ons are left alone.
+
+- No config file. Switch it off and on with /scriptevent storm_skittish:off and /scriptevent storm_skittish:on.
+
+How to use it
+
+- Open the .mcaddon file and Minecraft imports it. In the world settings, turn on the Storm Skittish behavior pack. Its resource pack is added with it.
+
+- No experimental toggles needed. It uses the stable Script API.
+
+- Mob movement, AI and hitboxes stay vanilla. Only what you see changes.
+
+- On a world you host, players who join get the packs automatically.
+
+Compatibility
+
+It doesn't replace any vanilla mob files. The reactions are played on top of the vanilla models, so it works next to other add-ons, including ones that change animal models.
+
+Versions
+
+Minecraft Bedrock 1.21.90 or newer. Tested on 1.26.70.
+
+Modpacks: go ahead.
+
+Community
+
+Questions, bug reports and ideas: join the Discord.

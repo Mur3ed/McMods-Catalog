@@ -1,0 +1,87 @@
+This Add-On was inspired by Terraria's attributes. It adds certain attributes to tools and armor. For now the Add-On is still under development, in the future, more attributes will be added.
+
+Sword Attributes
+
+Broken - Makes the tool deal less damage to entities.
+
+Bouncy - Causes the user to be propelled upwards when attacking.
+
+Violent - Causes that after an attack on an entity, the attacked entity receives the bleeding effect, taking 4 more damage.
+
+Bloody - When the user attacks an entity, he receives regeneration II for 2 seconds.
+
+Normal - No special effects.
+
+Destroyed - Deals damage to the user when it hits a creature.
+
+Tool Attributes
+
+Destroyed
+
+Violent
+
+Normal
+
+Broken
+
+Fast - Temporarily increases mining speed after breaking a block with the tool.
+
+Slow - Temporarily reduces mining speed after breaking a block with the tool.
+
+Lucky - After breaking an ore, it will drop 2x more loot (except energium ore)
+
+Armor Attributes
+
+Currently, armors receive attributes, but they do not give effects to the armors.
+
+List of Armor Attributes
+
+Normal
+
+Resilient
+
+Broken
+
+Compatibility with Other Add-Ons
+
+Attributes work with items from other Add-Ons, as long as the items have the following tags for attribute type:
+
+Armor Attributes - You need to add the tag "minecraft:is_armor" to make the item able to receive armor attributes.
+
+Sword Attributes - You need to add the tag "minecraft:is_tool" to make the item able to receive sword attributes.
+
+Tool Attributes - You neee to add the tag "minecraft:is_shovel", "minecraft:is_axe", "minecraft:is_pickaxe" or "minecraft:is_hoe" to make the item able to receive tool attributes.
+
+Reforging Weapons
+
+First, you will need to create a modification table:
+
+After that, click on it with an energium fragment in hand to add it to the table (maximum storage per table: 5)
+
+After that, click on the tool you want to reforged in your hand, and its attributes will be rerolled, spending one energium from the table.
+
+To get energium fragments you need to mine them, for this you need an iron pickaxe or better, they are found in any layer below layer 64.
+
+Vanilla Items that Receive Attributes
+
+All Vanilla Armor Pieces.
+
+All Vanilla Swords.
+
+All Vanilla Pickaxes.
+
+All Vanilla Shovels.
+
+All Vanilla Hoes.
+
+All Vanilla Axes.
+
+Vanilla Mace.
+
+Other Information
+
+Purple attributes do not add or remove anything from the item.
+
+Light blue attributes add some improvement to the item.
+
+Red attributes make the item worse in some way.

@@ -1,0 +1,19 @@
+Auto Totem
+
+What it does:
+
+Whenever your offhand slot is empty especially right after a Totem of Undying pops it automatically equips another totem from your inventory into your offhand. No more manually re-equipping totems mid-fight.
+
+Features:
+
+Checks every tick for instant response
+
+Won't touch your offhand if something's already there (like a shield) only fills it when empty
+
+Plays a sound and shows a message when a new totem is equipped
+
+Installation:
+
+Add as a Behavior Pack to your world enable Beta APIs experiment.
+
+Requirements: Minecraft Bedrock 1.21+

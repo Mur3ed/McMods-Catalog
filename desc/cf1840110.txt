@@ -1,0 +1,71 @@
+# VORTEX: Extreme Weather
+
+### by Tiumox Studios
+
+Storms in your Bedrock world will never feel safe again. VORTEX adds living tornadoes, from thin rope funnels to monstrous EF5 wedges. They rip the land apart block by block, throw the debris hundreds of blocks into the sky and drop it back down as real blocks. The bigger the tornado, the darker and more violent the world around it becomes.
+
+## Tornadoes EF1 to EF5
+
+- Five strength ratings. Each has its own size, wind speed, destruction power and atmosphere.
+
+- Natural shapes. EF1 tornadoes can appear as a slender, curving rope or as a cone hanging from a lowered wall cloud. Stronger ones grow into stovepipes and wide wedges. Every tornado leans and bends with the storm, and it ropes out as it dies.
+
+- Strong pull. The inflow reaches far beyond the funnel. Get too close and you will be dragged in, lifted to the top and thrown out.
+
+- Natural spawning. Tornadoes can form during rain and thunderstorms. The strongest ones (EF4 and EF5) only appear in thunderstorms. Dust devils whirl on calm, clear days.
+
+## Real destruction
+
+- Blocks are torn off and become flying blocks with their own texture. They are dragged across the ground, carried up the funnel to the top, flung out in every direction, and placed back as the same block where they land.
+
+- Material strength matters. An EF1 strips leaves, plants, glass and wool. An EF3 tears wooden houses apart. Only EF4 and EF5 tornadoes can break stone and brick. Obsidian, chests and ores are never touched.
+
+- The core sweeps everything. Trees are uprooted completely, and grass is scoured down to bare dirt, leaving a visible damage path. The outer winds do lighter, patchy damage that fades with distance.
+
+## Waterspouts, sand and fire
+
+- Over water, the tornado becomes a blue waterspout with a churning ring of spray at its base.
+
+- In deserts, the whole funnel turns into a sand tornado. Every sand block it grabs releases a burst of swirling sand grains.
+
+- Over fire or lava, it becomes a fire whirl. It sucks up flames, glows orange and showers embers out of its top.
+
+## Weather with wind physics
+
+- Rain, snow and hail are replaced with new versions that follow the wind. Drops and flakes slant, drift and swirl with local gusts and with the tornado's spin. They stop on roofs, so you stay dry indoors.
+
+- Hail falls in every thunderstorm, in waves. Larger stones bounce near strong tornadoes.
+
+- A prevailing wind blows from the west. Falling leaves, snowflakes and campfire smoke drift with it. Campfire smoke rises straight indoors and bends in the open.
+
+## Catastrophic atmosphere
+
+- The sky darkens as the storm gets stronger. Fog, a heavy cloud ceiling and a dark horizon all grow with tornado size and proximity.
+
+- Sound and alerts. Roaring wind, debris noise, lightning, tornado sirens and on-screen alerts warn you when danger approaches. The camera shakes when a tornado is close.
+
+## Shelter
+
+- Underground, or inside a building whose roof and walls are stronger than the tornado, you are safe. You will not be pulled or lifted, and the shaking drops sharply.
+
+- Choose your shelter wisely. A wooden house only protects you from weak tornadoes. A stone bunker can ride out an EF3 and survive much of an EF4.
+
+## Vibrant Visuals ready
+
+- The resource pack declares PBR support for Vibrant Visuals. The storm fogs include volumetric settings for that mode.
+
+## How to use
+
+- Tornado Flares (EF1 to EF5) summon a tornado where you place them.
+
+- Commands: /summon tornado:storm_ef1 through /summon tornado:storm_ef5, or /summon tornado:dust_devil.
+
+- Settings: each option can be switched with /scriptevent vortex:<option> on|off. Options: siren, fog, shake, lightning, hail, alerts, destruction, debris, rain, wind, sky, tickarea, lite, debug.
+
+- Lighter mode: lite on reduces the effects for weaker devices.
+
+- Protect your builds: destruction off keeps the storms without destroying anything.
+
+## Requirements
+
+- Minecraft Bedrock 1.21.120 or newer. Activate both 

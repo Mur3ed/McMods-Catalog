@@ -1,0 +1,96 @@
+Full guide with pictures on my website
+
+New YouTube channel: @thedemontuanmc: pack showcases and new releases
+
+Always get the latest version and the newest updates first on thedemontuan.dev
+
+Throw your axe like a viking. Charge it, let it fly, and watch it spin into a tree, a zombie or the wall behind it. The axe sticks exactly where it hits until you take it back.
+
+One add-on, Bedrock 1.21.0 and newer (tested up to 26.66). No experimental toggles, works with every vanilla axe.
+
+Pictures on this page are AI-generated illustrations; the real in-game look is different.
+
+Quick start
+
+- Open the .mcaddon file. Minecraft imports the behavior pack and the resource pack.
+
+- Edit your world Behavior Packs activate ThrowAxe (the resource pack is added with it).
+
+- Hold an axe, hold sneak to charge, then use it (right-click / tap) while looking at the air.
+
+How it works
+
+- Charge: hold sneak with an axe. The bar on the action bar fills in 1 second; gold means full power.
+
+- Throw: use the axe in the air. Looking at a block close by? Then you strip logs and scrape copper as usual, nothing is thrown. No sneak, no throw: your axe stays a normal axe.
+
+- Power: a light throw flies at 1 block per tick for half the axe's damage. A full charge flies as fast as a trident and hits as hard as a swing.
+
+- Enchantments work: Sharpness, Smite, Bane of Arthropods and Fire Aspect add damage; Unbreaking saves durability. Strength and Weakness count too.
+
+- It sticks: the blade sinks into the exact spot it hits, on any block shape. Break that block and the axe falls and sticks into the next one.
+
+- Hit a mob and the axe bounces off and drops to the ground next to it. Kills count as yours.
+
+- Take it back: walk into it, or hit it (for axes stuck high on a wall or ceiling). With a full inventory it stays where it is. You get back the exact same axe: name, enchantments, durability.
+
+- Durability: 1 per throw. A nearly broken axe can't be thrown.
+
+- Creative: you keep your axe; the thrown one is a copy.
+
+Commands (cheats on)
+
+Command
+What it does
+
+/scriptevent tdt_throwaxe:toggle
+Throwing on or off for everyone
+
+/scriptevent tdt_throwaxe:uninstall
+Drops every thrown axe as an item and turns throwing off, so you can remove the add-on safely
+
+Good to know
+
+- An axe that falls into the void is lost, like a trident.
+
+- It does not replace any vanilla file, so it works next to other add-ons.
+
+Also on Java Edition
+
+The original is a Java datapack (1.21.11+, hold right-click to charge). The guide on my website covers both editions.
+
+More on my website
+
+TDT Datapack is the home of every pack I make: full guides with pictures, install help, changelogs and news when a new pack or update comes out.
+
+Want to play new datapacks, mods and add-ons early and get the newest updates for the ones you already have? Visit TDT Datapack first: new releases and updates come out there before anywhere else.
+
+- This pack: full ThrowAxe guide and changelog
+
+- More packs:
+
+- Saitama: One Punch Man: 8 punch modes, Genos and Lord Boros
+
+- Mahoraga: Wheel of Adaptation: adapt to any damage after 5 turns
+
+- Sukuna: King of Curses: Dismantle, Cleave and the Malevolent Shrine domain
+
+- Shadow Monarch: Arise: raise the mobs you kill as a shadow army
+
+- Realistic Survival: thirst, the toilet, injuries and body temperature
+
+- Sword Blocking: 1.8 sword blocking is back
+
+- Double Jump & Ninja Moves: air jumps, wall jumps and climbing
+
+- Never miss an update: tap the bell on the pack page to get a notification the moment a new version is out, or open "Check for updates" in the pack's in-game settings
+
+- Community: Discord server: new releases are posted there automatically, plus help and suggestions
+
+- Questions or bugs: contact me or leave a comment here
+
+- Videos: @thedemontuanmc on YouTube
+
+- Made by TheDemonTuan
+
+How to install: Video tutorial Written guide

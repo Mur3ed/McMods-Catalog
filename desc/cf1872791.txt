@@ -1,0 +1,39 @@
+Command: /deathsound
+
+Permission: Only players with the op tag can open the menu.
+
+Server-wide: One selected sound applies to every player.
+
+Death detection: Whenever any player dies, the selected sound plays for everyone online.
+
+Menu: Inventory-style GUI.
+
+Sound selection
+
+Level Up
+
+Ender Dragon Roar
+
+Wither Spawning
+
+Anvil Dropping
+
+Item Breaking
+
+Stone Placing
+
+Ender Pearl
+
+Experience Orb
+
+Potion Dropping
+
+Additional behavior
+
+Selection is saved so it persists after server restarts.
+
+Only OP-tagged players can change the sound.
+
+Players without the OP tag cannot access the menu.
+
+The menu displays the currently selected sound.

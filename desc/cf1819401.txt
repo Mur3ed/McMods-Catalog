@@ -1,0 +1,77 @@
+# Owner Control & Chaos Menu (MCBE)
+
+An all-in-one GUI control panel for Minecraft Bedrock Edition! Designed for world hosts, server owners, and content creators, this add-on automatically detects the **World Owner** upon launch and grants them four custom menu items to control world rules, mob spawns, chaos events, and player utilitieswithout typing a single command.
+
+## Automatic World Owner Protection
+
+* **Owner-Only Items:** Only the player matching the registered **World Owner username** receives the four control items on spawn.
+
+* **Anti-Grief Lock:** Even if another player picks up or clones a menu item, opening the UI is strictly blocked for non-owners.
+
+---
+
+## The 4 Control Menu Items
+
+### 1. Settings Menu (`Diamond`)
+
+* **Random Mob Drops:** Replaces normal mob loot with random items from the game registry.
+
+* **Random Block Drops:** Replaces broken block drops with random items.
+
+* **Lock Crafting:** Prevents players from opening Crafting Tables and Crafters.
+
+* **Ore Vein Miner:** Sneak (crouch) while mining any ore to break up to 64 connected blocks at once.
+
+* **Summon `[Mob]`:** Spawn presets (including Warden, Wither, and Ender Dragon) or any custom entity ID.
+
+* **Effect `[Player]` `[Effect]` `[Time]` `[Power]`:** Apply or clear status effects on individual players or `@a`.
+
+* **Restore Owner Items:** Re-claim any missing menu items anytime.
+
+### 2. Admin Control Wand (`Stick`)
+
+* **Tree Vein Miner:** Sneak while chopping logs to fell entire trees up to 64 blocks.
+
+* **Dynamic Lighting:** Holding torches, lanterns, glowstone, or lava buckets illuminates the area around you as you move.
+
+* **Mob Spawn Controls:** Instantly **Disable/Enable All Mobs** or **Disable/Enable Hostile Mobs** only.
+
+* **Quick Gamemode Switcher:** Toggle your personal gamemode between **Survival** and **Creative**.
+
+### 3. Chaos Menu (`Iron Ingot`)
+
+* **Rain `[Item or Mob]`:** Rain items (diamonds, TNT, anvils) or mobs/lightning over a target player or everyone.
+
+* **Glitch `[Player]`:** Hits a target with rapid micro-teleports, random camera spins, Enderman sounds, and nausea.
+
+* **Kill `[Player]` / Kill Everyone:** Eliminate a single target or the entire lobby.
+
+* **Freeze / Lag Storm:** Triggers heavy explosion particle bursts and strong slowness/mining fatigue on a target or everyone.
+
+* **Summon Structure on `[Player]`:** Load built-in structures (`village_plains`, `ancient_city`, `trial_chambers`, etc.) or custom saved structures at a player's position.
+
+* **Clear `[Player]`:** Wipe a selected player's inventory.
+
+### 4. Utility & Teleport Tome (`Emerald`)
+
+* **Teleport Controls:** Teleport to any player, bring a player to you, or warp back to World Spawn.
+
+* **Personal Powers:** Toggle **God Mode** and **Super Speed & Jump**, or trigger **Full Heal & Item Reinforcement**.
+
+* **Time & Weather:** Change the world time and weather in one click.
+
+* **Item Magnet & Auto-Smelt:** Pull dropped items within 10 blocks and automatically smelt mined iron, gold, and copper ores.
+
+---
+
+## Installation & Requirements
+
+1. Download and open `OwnerControlChaosMenu-v5.mcaddon` to import it into Minecraft Bedrock.
+
+2. Create or edit a world and activate **Owner Control & Chaos Menu v5** under **Behavior Packs**.
+
+3. *(If required by your game version)* Enable **Beta APIs** under the **Experiments** tab in World Settings.
+
+4. Load into the world first so your username is a
+
+utomatically registered as the **World Owner**.

@@ -1,0 +1,75 @@
+UM STORAGE
+
+By Unknown Mcpe
+
+Store your items on storage disks or connected chests, craft from one terminal, transfer items with buses, and auto-craft multi-step recipes.
+
+Storage Network
+
+- Storage Core: The center of your network. Connect Terminals, Disk Drives, Storage Buses, and Pattern Providers to it using Network Cables. Interact with it to check disk space, active crafting jobs, or switch between Disk Drive mode and Chest mode when both are connected. Each Core supports 1 active Terminal and 1 active Disk Drive.
+
+- Disk Drive: Holds up to 8 Storage Disks. Front lights show which slots have disks inside.
+
+- Network Cable: Connects your Storage Core, Terminals, Disk Drives, Storage Buses, and Pattern Providers together.
+
+- Storage Bus: Place facing a Chest or Barrel and connect it to the Core with Network Cables to show chest items inside your Terminal. Multiple Storage Buses can be connected together.
+
+- Storage Disks (1k / 4k / 16k / 64k): Keep your items, enchantments, durability, and custom names safe inside a Disk Drive.
+
+- 1k Storage Disk: 1,000 items | 16 types
+
+- 4k Storage Disk: 4,000 items | 32 types
+
+- 16k Storage Disk: 16,000 items | 64 types
+
+- 64k Storage Disk: 64,000 items | 64 types
+
+Terminals
+
+- Storage Terminal: Lets you view, store, and take out items from your network. Same stackable items merge into one slot with compact item counts (such as 1k), while tools and armor stay in separate slots.
+
+- Crafting Terminal: Includes everything from the Storage Terminal plus a 3x3 crafting grid and Pattern Mode.
+
+Terminal Buttons:
+
+- Search (left sidebar): Filter items by name.
+
+- Sort / Reset (left sidebar): Clear search and sort by highest item count.
+
+- Auto-Craft (left sidebar): Open the Auto-Craft menu to pick a pattern, enter a quantity, check needed ingredients, and start or end a crafting job.
+
+- Pattern View (left sidebar): Switch the Terminal display to view, add, or remove Encoded Patterns in connected Pattern Providers.
+
+- Clear Grid (red X, Crafting Terminal): Move items in the 3x3 grid into storage.
+
+- Output Mode (Crafting Terminal): Toggle whether crafted items go to your Inventory or straight into Storage.
+
+- Pattern Mode (right button, Crafting Terminal): Turn ON to place a Blank Pattern in the top slot, set a recipe in the 3x3 grid, and click Encode to create an Encoded Pattern.
+
+Auto-Crafting
+
+- Pattern Provider: Holds up to 9 Encoded Patterns and connects to your Storage Core with Network Cables.
+
+- Recipe Processor: Place at least 1 Recipe Processor next to a Pattern Provider to run crafting patterns. Adding more Recipe Processors around it speeds up crafting.
+
+- Pattern Scanner: Place next to a Furnace, Blast Furnace, or Smoker (with a Pattern Provider placed on top of the Furnace). Interact with a Blank Pattern, smelt 1 item, and the Pattern Scanner will save the smelting pattern into the Pattern Provider above. Keep fuel in the Furnace when auto-smelting.
+
+- Blank Pattern & Encoded Pattern: Used to save crafting and smelting recipes for your Pattern Providers.
+
+Item Automation
+
+- Importer Bus: Place facing a Chest, Barrel, or Furnace and connect to the Core with Item Pipes to pull items into storage. Open it to set up to 6 filter items (leave empty to import everything).
+
+- Exporter Bus: Place facing a Chest, Barrel, or Furnace and connect to the Core with Item Pipes to push filtered items out of storage.
+
+- Item Pipe: Connects Importer Buses and Exporter Buses to the Storage Core.
+
+Addon Compatibility
+
+- Um Storage Drawers: Connect a Storage Bus to a Drawer or Drawer Controller and link it to your Storage Core to view, store, and extract drawer items directly from your Terminal and Auto-Crafting network.
+
+- UtilityCraft: Auto-crafting works directly with UtilityCraft machines (Crusher, Electro Press, Incinerator, and Infuser) place a Pattern Provider on top of the machine and scan recipes with the Pattern Scanner.
+
+Crafting Parts & Guide Book
+
+- Silicon Plate: Smelt Nether Quartz in a F

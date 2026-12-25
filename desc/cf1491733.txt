@@ -1,0 +1,28 @@
+Detailed Explanation For EMOJICRAFT.
+
+Minecraft Bedrock Edition does not natively support standard Unicode emojis in the chat.
+
+This addon solves that problem using a combination of a Custom Font Resource Pack and a Script API Behavior Pack.
+
+-
+
+The Font Engine: The Resource Pack injects 48 brand-new, hand-drawn 10x10 pixel-art icons into the game's Private Use Area (PUA) font system. They are mathematically scaled (Ascent: 9, Height: 12) to ensure they never overlap with the text above or below them.
+
+-
+
+The Script Interceptor: The Behavior Pack uses the @minecraft/server Script API to monitor outgoing chat messages. When it detects a valid shortcode (like :tnt:), it seamlessly intercepts the message, replaces the shortcode with the custom invisible font character, and broadcasts it to the server!
+
+Note: This addon processes everything server-side. This means it works flawlessly on multiplayer worlds and Realms, provided all players have the Resource Pack downloaded!
+
+Full List of Supported Emojis
+
+Type any of these shortcodes in the chat to use them! (Case-insensitive)
+
+Faces & Expressions
+:smile: | :grin: | :laugh: | :pleading: | :nerd: | :sweat: | :rofl: | :cry: | :angry: | :cool: | :think: | :party:
+
+Gestures & Symbols
+:thumbsup: | :thumbsdown: | :wave: | :heart: | :fire: | :skull: | :100: | :star: | :cross: | :check: | :warning: | :music: | :moon: | :sun: | :cloud: | :drop: | :rip: | :target: | :zap: | :eyes:
+
+Minecraft & Items
+:sword: | :diamond: | :creeper: | :apple: | :pizza: | :cake: | :coffee: | :box: | :tnt: | :gg: | :ghost: | :crown: | :bell: | :lock: | :key: | :coin:

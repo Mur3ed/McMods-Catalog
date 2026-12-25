@@ -1,0 +1,53 @@
+Veinminer
+
+Sneak + mine one ore harvest the whole vein in a single swing. A small quality-of-life add-on for Minecraft Bedrock that does exactly what every miner wishes the game did by default.
+
+What it does
+
+Hold sneak (crouch) and break any ore with a pickaxe Veinminer flood-fills outward and breaks every connected block of the same type. Works on logs too: sneak + chop with an axe fells the whole tree trunk.
+
+Features
+
+All vanilla ores supported coal, iron, copper, gold, lapis, redstone, diamond, emerald, deepslate variants, nether quartz, nether gold, and ancient debris
+Logs and stems every wood type plus crimson/warped stems and their stripped variants
+Any pickaxe works wooden through netherite, including custom add-on pickaxes
+Per-player toggle type !vein in chat to turn it on or off for yourself. State persists across sessions
+Safe cap limited to 64 blocks per swing so nothing lags
+No new items, no new crafting drop it into any world and it just works
+Multiplayer-friendly each player controls their own veinminer state
+
+How to use
+
+1. Install the .mcaddon (double-click to open in Minecraft)
+2. Create or edit a world and enable the Veinminer behavior + resource pack
+3. Turn on the "Beta APIs" experiment (required)
+4. Sneak, mine an ore, watch the magic
+
+Toggle commands
+
+| Command | What it does |
+| ------------------------ | --------------------------------- |
+| !vein | Toggle veinminer on/off |
+| !vein on | Force on |
+| !vein off | Force off |
+| /scriptevent vein:toggle | Same, but works in command blocks |
+
+Compatibility
+
+Minecraft Bedrock: 1.21.0 and newer
+Platforms: Windows, Console, Mobile, Realms
+Experiments required: Beta APIs
+Cheats: not required
+
+Known limitations
+
+Fortune enchantment scaling isn't applied to vein-broken blocks (Bedrock script API limitation drops use the natural drop table).
+Achievements are disabled in any world with Beta APIs enabled. This is a Mojang restriction, not the add-on.
+
+Feedback
+
+Bugs, requests, or ideas? Drop them in the comments I read every one. If you enjoy it, a rating helps it reach more players.
+
+Like cursing your friends? Check out my other add-on, Crown of Ultimate Power.
+
+Want to donate? Paypal me. https://www.paypal.com/paypalme/NoahMay99

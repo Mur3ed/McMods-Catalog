@@ -1,0 +1,92 @@
+Java Mechanics
+
+Bringing selected Java Edition mechanics to Minecraft Bedrock Edition.
+
+Java Mechanics is a script-based add-on that recreates two distinctive Java Edition mechanics in Bedrock: stale fishing hooks and persistent ender pearl chunk loading.
+
+The goal is to make Java-style technical contraptions, redstone mechanisms and pearl stasis systems possible in Bedrock Edition.
+
+Features
+
+Fishing Rod Mechanics
+
+Recreates Java Edition's stale fishing hook behaviour.
+
+- Fishing bobbers can activate wooden and weighted pressure plates.
+
+- An invisible anchor maintains pressure plate activation when the original bobber becomes stale.
+
+- Stale hook states are maintained when the player changes dimensions or the hook's chunk unloads.
+
+- Using a fishing rod again retrieves the stale hook instead of creating a new cast.
+
+- Retrieving the hook releases the pressure plate.
+
+- Fishing rod durability follows Java's ground-retrieval behaviour.
+
+Ender Pearl Mechanics
+
+Recreates Java-style ender pearl persistence and chunk loading.
+
+- Maintains a 55 chunk ticking area around tracked ender pearls when capacity allows.
+
+- Saves pearl ownership and location using dynamic properties.
+
+- Restores tracked pearl locations when the owner rejoins the world.
+
+- Supports pearl tracking across the Overworld, Nether and End.
+
+- Supports cross-dimensional teleportation.
+
+- Applies Java-style ender pearl teleport damage (5 HP).
+
+- Supports up to 32 tracked pearls per player.
+
+Technical Information
+
+- Minecraft Bedrock Edition
+
+- Minimum engine version: 1.21.100
+
+- Required Script API: @minecraft/server 2.11.0
+
+- Script-based Behavior Pack
+
+- No additional Resource Pack required by this project.
+
+Important Notes
+
+- Fishing hook stale-state tracking is session-based and does not persist across world restarts or player logouts.
+
+- Ender pearl ownership and location data are saved for restoration after relogging.
+
+- Chunk loading depends on available ticking-area capacity. If the requested 55 area cannot be created, the add-on attempts smaller areas.
+
+- The maximum tracked pearl count is 32 per player.
+
+- Stone pressure plates are not activated by fishing hooks.
+
+Installation
+
+- Download the .mcpack file.
+
+- Open the file with Minecraft Bedrock Edition.
+
+- Allow Minecraft to import the Behavior Pack.
+
+- Open your world settings.
+
+- Navigate to Behavior Packs and activate Java Mechanics.
+
+- Enter your world.
+
+Make sure your Minecraft version supports the required Script API dependency.
+
+Compatibility
+
+Minimum Minecraft Bedrock engine version: 1.21.100
+
+Required dependency: @minecraft/server version 2.11.0.
+
+Java Mechanics
+A Minecraft Bedrock technical mechanics add-on.

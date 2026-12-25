@@ -1,0 +1,91 @@
+Server Essential MENU
+
+Server Essential MENU is the ultimate, all-in-one Minecraft Bedrock add-on designed to power up your server with a premium suite of features. From administrative suites to dynamic economy systems, competitive clan wars to immersive mini-gamesthis add-on delivers a high-performance, responsive experience.
+
+This add-on is currently in beta testing. Expect regular feature updates, performance improvements, and video tutorials explaining each component!
+
+Recent Feature Updates (Changelog)
+
+We have recently added and optimized several high-performance features to elevate the player experience:
+
+- Togglable HUD Money Display (Slot 3)
+
+- Added a dedicated real-time balance display (6Money: f$[amount]) visible above the player doll.
+
+- Fully integrated an ON/OFF toggle in the HUD Settings menu utilizing a clean gold ingot icon.
+
+- Clan War Surrender Option
+
+- Fully implemented the /j:clansurrender command, allowing clan owners to surrender during both preparation and active war phases.
+
+- Automatically announces surrender events to both clans and cleans up the active war/preparation state immediately.
+
+- Real-Time CPS Counter
+
+- Displays Clicks Per Second (CPS) live in Slot 8 on the HUD, using custom sword-themed progress indicators to track player combat intensity.
+
+- Spawn Zone Alerts & Audio-Visual Slides
+
+- Slide-in HUD overlay (Welcome to the Spawn) triggered upon entering the spawn protection zone, accompanied by a premium activate chime sound.
+
+- HUD Force Refresh Tool (HUD Fixer)
+
+- Added a HUD Fixer button in the player settings menu to flush cached state layers and execute a staggered 18-slot redraw to avoid text overlap.
+
+- Tick Interval Optimizer & ClearLag
+
+- Automated performance optimization to prevent server lag. Shifted heavy ticking updates onto non-overlapping game ticks, and added automated ground item sweep warnings.
+
+Features Breakdown
+
+Premium 18-Slot HUD Display
+
+- Dynamic Sidebar & Compass: Responsive HUD components rendering local time, online player counts, coordinates, and active war targets.
+
+- Custom Toggle Settings: Turn individual HUD modules (Compass, Sidebar, CPS, Biome Sounds, and Money Display) ON/OFF at any time.
+
+Clan & Emblem System
+
+- Clan Bank & Stats: Shared vaults for depositing clan money and live tracking of wins, losses, kills, and team scores.
+
+- Custom Emblems: Build and edit unique graphic emblems inside the screen UI to represent your clan.
+
+- Clan Wars: Initiate wagered 1v1 clan battles with countdown timers, arena boundaries, and automated cash payouts.
+
+Advanced Land Claim & Plot Protection
+
+- Interactive Claiming: Purchase, lease, and expand plots of land in-game.
+
+- Fine-Grained Permissions: Restrict building, block-breaking, gate/button usage, and chest access for guests, or delegate co-owner status.
+
+Secure Trading UI
+
+- Anti-Scam Double Confirmation: Trade items and scoreboard money with players nearby using an interactive GUI that prevents bait-and-switch scams.
+
+Vault Bank & Economy
+
+- Scoreboard Integration: Syncs seamlessly with Bedrock scoreboard money.
+
+- High-Security Vault: Protect your funds from bounty hunters by storing them in a secure personal bank vault.
+
+- Bounty Hunting: Place custom money bounties on other players that are paid out to their killers.
+
+Immersive Warp & Portal System
+
+- Permanent Hub Nodes: Dedicated teleports to essential landmarks (Spawn, Shop, PVP, Nether, End, Arena, Event, VIP).
+
+- Self-Expiring Custom Warps: Set temporary custom warps that automatically expire after 30 minutes.
+
+- Fade Transitions: Features smooth camera fade-outs, action bar countdowns, travel distance sound effects, and portal animations.
+
+Recreational Mini-Games
+
+- Interactive Chess: Play fully functional Chess games with other players on the server using an overlay screen.
+
+- Casino Suite: Try your luck at Blackjack, Slot Machines, and Roulette with your server scoreboard balance.
+
+In-Game Tutorials & Guides
+
+1 Opening the Essential Menu
+
+- How-to:

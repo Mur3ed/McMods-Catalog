@@ -1,0 +1,66 @@
+Info
+
+SafeGuard is a Minecraft Bedrock anti-cheat add-on with protection against combat, item, and world-abuse hacks, plus a full set of admin moderation tools.
+
+SafeGuard offers a variety of features, all of them listed below by category. Almost all of the cheat detections require Beta APIs, so please turn that on inside Minecraft's experiment settings when creating/editing your world.
+
+Also please note that all of SafeGuard's detection modules are disabled by default - to enable one, get the SafeGuard admin panel (/give @s safeguard:admin_panel) and navigate to Settings.
+
+For any questions or help please join the official SafeGuard Discord server: discord.gg/nGu5gehXs3
+
+[!CAUTION]
+SafeGuard is distributed free of charge, exclusively through this GitHub repository and our official MCPEDL page. Any other website, app, or Discord server claiming to offer SafeGuard is an impersonation that wasn't uploaded by the developer, and may therefore be unsafe. Do not click their links or download their .mcpack files. We never use link shorteners or advertisement links (e.g. Adfly). Report any unauthorized uploads to Blazer on discord.
+
+License
+
+SafeGuard is licensed under CC BY-NC-SA 4.0. In plain terms: you're free to modify and redistribute the code (including forks), as long as you credit the original SafeGuard project, keep any fork under this same license, and never charge money for it or any modified version.
+
+Owner Status
+
+SafeGuard owner status allows players to use the in-game config editor and clear ban logs at will. To obtain owner status you must first edit the OWNER_PASSWORD field inside config. Then obtain the SafeGuard admin panel and head over to Settings -> Config Editor. If setup correctly you will be prompted to enter the password you set. After entering the correct password you will be granted owner status and can edit the config. Please note that config changes made through the config editor only save on the current instance of the world - to export the config, use the config debug option to log the current config to your console.
+
+[!NOTE]
+If you are unsure how to edit the config file, please refer to the expandable section in Setup Instructions titled "How to Edit .mcpack Addon Files (Windows & Mobile)."
+
+[!IMPORTANT]
+Owner status is an extremely sensitive permission and you should never give anyone your owner password.
+
+Cheat Detections
+
+Combat Cheat Detections
+
+- High CPS Check: Flags players clicking faster than the max CPS set in config
+
+- Killaura Check: Flags hitting too many entities at once, an aim angle that snaps to an exact whole-degree value, or attacking while performing another action
+
+- No Swing Check: Flags attacking, placing, or breaking a block with no arm swing beforehand
+
+- FOV Check: Flags hitting an entity or placing a block without actually looking at it
+
+- Anti Fast Use: Flags throwing potions, snowballs, or experience bottles faster than humanly possible
+
+- Auto Totem Check: Flags re-equipping a totem of undying faster than humanly possible, or with suspiciously consistent timing
+
+- Auto Crystal Check: Flags auto crystal behavior
+
+- Combat Log Detection: Punishes a player who leaves the game while flagged as in combat (punishment type set in config)
+
+World Cheat Detections
+
+- Anti Block Nuker: Flags breaking more blocks in a single tick than allowed in config, and restores the broken blocks
+
+- Anti Scaffold: Flags placing blocks with a suspiciously round angle head rotations
+
+- Anti Air Place: Cancels placing a block with nothing solid supporting it
+
+- Anti Invalid Durability: Detects and repairs items with impossible durability values (a sign of item duplication/editing)
+
+- Anti Invalid Equipment: Bans a player instantly for wearing an item in an armor slot it can't legitimately go in
+
+- Anti Namespoof: Kicks and bans players joining with an invalid username
+
+Chat Protection
+
+- Blocks messages over the character/word limits set in config
+
+- Blocks repeated (spam) messages and messages sent 

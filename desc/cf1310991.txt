@@ -1,0 +1,143 @@
+Chest Security & RPG Mechanics Addon Bedrock Edition
+
+Enhance your Minecraft Bedrock gameplay with a full-featured RPG and chest protection system, packed with quests, races, and party mechanics. Ideal for multiplayer servers and RPG worlds!
+
+Chest Lock System
+
+-
+
+Password-Protected Chests: Secure any chest using a renamed tripwire hook.
+
+-
+
+Only Owner Can Break: Chest destruction is restricted to its registered owner.
+
+-
+
+Explosion & Piston Proof: Chests are immune to environmental destruction.
+
+-
+
+Failed Attempt Logging: Each incorrect password is recorded.
+
+-
+
+Intruder History: View names of players who attempted access.
+
+-
+
+Auto Recovery: Chests are automatically restored if destroyed, with full inventory recovery.
+
+-
+
+Password Saved Permanently: DynamicProperties ensure passwords persist across sessions.
+
+-
+
+Confirmation Prompt: Passwords must be confirmed when set.
+
+-
+
+Custom Management UI: Change or remove passwords with an intuitive interface.
+
+RPG Features
+
+-
+
+Stat System: Upgrade Strength, Defense, and Speed using free points or diamonds.
+
+-
+
+Critical Hits: 20% chance of +50% damage when Strength 50.
+
+-
+
+Mob Level Scaling:
+
+-
+
+Mobs spawn with level 110 based on the nearest player.
+
+-
+
+Stronger mobs wear better gear and gain potion effects.
+
+-
+
+Poisonous mobs (spiders, silverfish) apply poison on hit.
+
+-
+
+Mini-bosses (10% chance) and bosses (1% chance) spawn with enhanced stats, health, and abilities.
+
+-
+
+Bosses gain Speed I and Jump Boost III.
+
+-
+
+Mobs display their level and health as name tags.
+
+-
+
+Optimized Performance: Distant mobs are skipped to reduce lag.
+
+Race Roulette
+
+-
+
+Random Race Generator: Players can spin a race roulette to receive a random race.
+
+-
+
+Unique Abilities Per Race: Each race grants special effects or passives.
+
+-
+
+Cooldown & Fairness: Prevent abuse with spin limits and balanced probabilities.
+
+Quest System
+
+-
+
+Mission Objectives: Players can complete tasks such as killing mobs or collecting items.
+
+-
+
+Reward System: Quests grant XP, items, or stat points.
+
+-
+
+UI Interface: Players view, track, and claim rewards from an easy-to-use menu.
+
+Player Ranking
+
+-
+
+Progression Leaderboard: Players are ranked based on experience, missions completed, or power.
+
+-
+
+Real-Time Updates: Rankings are automatically updated as players progress.
+
+-
+
+UI Viewable: Players can see current rankings through an in-game menu.
+
+Party System
+
+-
+
+Party Creation & Management: Invite, accept, kick, and leave members easily.
+
+-
+
+Friendly Fire Protection: Prevent damage between party members.
+
+-
+
+Teleport to Allies: Fast travel to party members.
+
+-
+
+Works Seamlessly with RPG System: Stats and mechanics apply normally in party play.

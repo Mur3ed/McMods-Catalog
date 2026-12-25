@@ -1,0 +1,63 @@
+Vanilla mobs all die the same way: they turn red, tip over sideways and vanish in a puff of smoke. With this add-on each kind of mob dies in its own way. This is the Bedrock Edition add-on of the Death Throes mod for Java Edition.
+
+What changes
+
+- Zombies (and husks, drowned, zombified piglins) hit the ground face first, arms stretched out.
+
+- Skeletons fall apart: legs give way, the ribcage and arms drop, the skull rolls off last.
+
+- Spiders flip onto their back and curl their legs in.
+
+- Creepers puff up once as if to explode, then sag down.
+
+- Chickens and parrots lose feathers (parrots in their own colour) and flop over.
+
+- Four-legged animals (cows, pigs, sheep, wolves, cats, horses, camels, foxes...) fold their legs and roll onto one side.
+
+- Villagers, illagers, piglins, the warden sink to their knees, then fall forward.
+
+- Endermen shake and slip away. Vexes, allays and breezes fade out.
+
+- Blazes drop their rods. Ghasts deflate. Slimes and magma cubes splat flat.
+
+- Bats spiral down, phantoms glide down like a broken kite, bees end up on their back.
+
+- Fish, squid, dolphins, guardians turn belly up in water.
+
+- Iron golems crumble. Snow golems melt. The wither falls out of the sky.
+
+81 vanilla mobs are covered. The ender dragon and the shulker keep their vanilla deaths.
+
+Different from the Java version
+
+- The body doesn't stay. Bedrock removes a dead mob after about one second and an add-on can't keep it longer, so each death plays out in that second and the body then disappears as in vanilla. The Java version keeps bodies on the ground for a few more seconds.
+
+- The vanilla death smoke still appears.
+
+- No config file. Switch it off and on with /scriptevent death_throes:off and /scriptevent death_throes:on.
+
+How to use it
+
+- Open the .mcaddon file and Minecraft imports it. In the world settings, turn on the Death Throes behavior pack. Its resource pack is added with it.
+
+- No experimental toggles needed. It uses the stable Script API.
+
+- Drops, XP and hitboxes stay the same. Nothing changes in gameplay.
+
+- On a world you host, players who join get the packs automatically.
+
+- Quick look: /scriptevent death_throes:test zombie (or any other mob) summons the mob 3 blocks in front of you and kills it a second later.
+
+Compatibility
+
+It doesn't replace any vanilla mob files. The animations are played on top of the vanilla models, so it works next to other add-ons, including ones that change animal models. Mobs whose models were changed by a resource pack still get the poses, but they may look off.
+
+Versions
+
+Minecraft Bedrock 1.21.90 or newer. Tested on 1.26.70.
+
+Modpacks: go ahead.
+
+Community
+
+Questions, bug reports and ideas: join the Discord.

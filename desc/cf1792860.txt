@@ -1,0 +1,60 @@
+Your horse survives the creeper, the fall, the lava lake and the hole into the void. Stable Script API, no experiments, so achievements stay on.
+
+Which mounts
+
+Group
+Mounts
+
+Horses
+horse, donkey, mule, skeleton horse, zombie horse
+
+Camels
+camel, camel husk
+
+Llamas
+llama, trader llama
+
+Others
+pig, strider, nautilus, zombie nautilus, happy ghast
+
+A mount is protected once it is tamed, saddled or carrying a player. Wild ones nobody rides can still be hunted (or turn on wildToo to protect them all). Bedrock counts every camel as tamed from birth, so for camels, pigs, striders and happy ghasts it is a saddle or a rider that counts.
+
+- No damage of any kind: mobs, players, falls, fire and lava, drowning, explosions, suffocation, lightning, freezing.
+
+- The void: a mount that falls out of the world is lifted back to the last ground it stood on.
+
+- Lava: a mount that walks into lava is lifted back out to the last ground it stood on, and the fire goes out (striders are left to swim).
+
+- /kill still clears one if an operator needs to (setting).
+
+- Works side by side with our Pets Can't Die add-on.
+
+Commands and settings
+
+- /mounts: which mounts are protected here. Anyone can use it.
+
+- Operators: /mountsconfig lists the settings; /mountsconfig setting number (switches as 1 or 0) or /mountsconfigtext setting on changes one, saved in the world. They also sit at the top of scripts/main.js.
+
+- Settings: horses, camels, llamas, others, wildToo (off), rescueFromVoid, rescueFromLava, allowKillCommand (all on unless noted).
+
+Tested
+
+Tested on Bedrock Dedicated Server 1.26.63; not yet seen in a real game client.
+
+- 23 checks with a simulated player in a Beta-APIs test world (the add-on itself uses no beta API): tamed horses, donkeys, mules, llamas and trader llamas take a 1,000-damage hit with no loss; wild horses, camels and llamas still die; saddled camels, pigs and striders can't die; a wild donkey can't die while a player rides it and can again once they get off; a tamed horse takes no damage from 14 causes (falls, lava, fire, drowning, magic, wither, suffocation, anvils, lightning, explosions, freezing, contact) or three TNT at its feet; a tamed horse in lava was lifted out in 13 ticks and one in the void came back; horses 0 and wildToo work; /kill still clears a mount, and allowKillCommand off protects from it.
+
+- In the real-client run: /mounts lists the protected mounts, operator settings work and survive a restart.
+
+- 60 checks with real network clients in a world with no experiments and cheats off, shared by all five wave 7 add-ons: every command reaches the client, operator-only commands refuse other players, settings and saved data survive a restart and /reload. After the run, level.dat still shows cheats off, no experiment ever used and never loaded in creative.
+
+- 15 checks with all 41 of our Bedrock packs in one world (the five wave 7 add-ons and 36 others; 40 behaviour and 10 resource packs, 314 commands): every command still registers and answers, a meteor runs, no script errors, level.dat clean.
+
+- Checks on the shipped file: manifest, stable API only, no beta module, the settings block at the top of the script, particle and sound names found in the installed game's own lists, images, and a scan for other creators' and franchises' names.
+
+Not tested: a real phone, console or PC client, or a real Realm. Taming was done with the game's own tame event, saddles with /replaceitem and riding by the script, not by a player's own clicks. Nautiluses, zombie nautiluses, zombie horses, camel husks and happy ghasts are on the list but were not spawned in a test. No achievement was earned in a test; the tag means level.dat shows no experiment and cheats off after a run.
+
+Install: open the .mcaddon and add the behaviour pack to your world. Needs Minecraft 1.26.10 or newer (stable Script API 2.6.0, the first with a damage event that can be cancelled); it has only been run on 1.26.63. Licence: MIT.
+
+Not affiliated with Mojang or Microsoft.
+
+Mo

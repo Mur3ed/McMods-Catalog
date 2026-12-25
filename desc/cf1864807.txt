@@ -1,0 +1,50 @@
+Summary
+
+This mod adds a fun and useful upgrade system to vanilla copper golems. Entirely optional, and easy to understand, YBCG simply aims to give players a better experience using copper golems for their intended purpose... to sort items!
+
+Yankee's Better Copper Golems
+
+The YBCG addon provides a system of expansion to improve copper golems, and gives them nice looking badges to show what abilities they have! Just interact with your golem while holding the required upgrade material to give them the desired abilities. This addon should not break any golems that already exist, and should give vanilla behavior priority, unless specifically overridden with the upgrades. With this system, each upgrade is optional, and provides a specific purpose, intending to improve the golem's abilities iteratively with each level of upgrade correlating to its strength. The upgrades are not mutually exclusive, and all upgrades should work with each other, including waxing!
+
+Iron Upgrade - Heavy Lifting
+
+Cost: 1 Iron ingot
+
+Increases the amount of items a golem can carry, from the vanilla 16 -> 32.
+
+Gold Upgrade - Speed Walking
+
+Cost: 1 Gold ingot
+
+Boosts movement speed by 1.5X the vanilla movement speed.
+NOTE: Does not affect chest search speed, or idle/wander time. Solely buffs walking speed.
+
+Diamond Upgrade - Extra Motivated Worker
+
+Cost: 1 Diamond
+
+Lowers the amount of time golems take to search chests, from 3 seconds, to only 1 second! Additionally, lowers the time golems are idle when not working, from 7 seconds to 3 seconds.
+
+Redstone Upgrade - Logistics Module
+
+Cost: 1 Redstone dust
+
+Allows golem's to pass through each other (and other mobs). This means they will no longer get stuck on each other in enclosed spaces where there is not enough room to pass by one another. Additionally, this means the player will not be able to push them by walking into them. This upgrade does not reduce their hitbox, meaning they can still be damaged by players, mobs, lava, etc.
+
+Wool Upgrade - Muffled Casings
+
+Cost: 1 Wool
+
+Silences all noise produced by copper golems. This will make your auto-sorting room much less noisy!
+
+Netherite Upgrade - Enhanced Neural Network
+
+Cost: 1 Netherite ingot
+
+Greatly improves the copper golems memory and sorting abilities, increasing the number of chests they can remember from 10 -> 20.
+
+Feedback Appreciated
+
+This is my first mod, and I am always looking for ways to improve, so if you have any ideas to make this mod better, please let me know. If you discover any bug, please comment so I can investigate. Some of the vanilla logic surrounding copper golems is already a bit buggy, so I am not sure how much I will actually be able to fix, but if I will gladly try my best!
+
+This is the first in what I am hoping will be a series of addons that aim to enhance the vanilla Minecraft experience, please leave any ideas/requests in the comments!

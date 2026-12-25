@@ -1,0 +1,105 @@
+FallingTree for Bedrock
+
+Tired of breaking every log one by one? With FallingTree, you can break a single log and take down the entire tree at once. It makes gathering wood much easier without adding unnecessary features.
+
+This is a Bedrock Edition port of the original FallingTree mod by Rakambda. Credit for the original mod and idea goes to them.
+
+Features
+
+-
+
+Easy to use: Break a log with an axe and the rest of the tree will come down with it, dropping its items.
+
+-
+
+Two breaking modes: Choose between Instantaneous, which breaks the whole tree at once, and Shift Down, which breaks it one block at a time.
+
+-
+
+Smart leaf detection: Leaves that would normally decay are removed automatically, while leaves connected to nearby trees are left alone.
+
+-
+
+Tool durability options: Customize how much durability is used, with support for Unbreaking.
+
+-
+
+Player builds are protected: Logs without the right leaf coverage won't be treated as trees, helping prevent accidental damage to builds.
+
+-
+
+Custom settings: Adjust sneak requirements, tree size limits, creative mode behavior, block lists, tool lists, and more.
+
+-
+
+Multiplayer support: Works in singleplayer, Realms, and servers without requiring client-side mods or experiments.
+
+Default Settings
+
+By default, any axe can be used to chop down any supported tree. Sneaking temporarily disables FallingTree, trees can have up to 100 logs, and each additional log uses tool durability.
+
+You can change these settings anytime through the in-game menu.
+
+Commands
+
+Commands require cheats to be enabled or operator permissions.
+
+Command
+Description
+
+/scriptevent fallingtree:config
+Opens the settings menu
+
+/scriptevent fallingtree:toggle
+Turns FallingTree on or off for yourself
+
+/scriptevent fallingtree:reset
+Resets all settings to their defaults
+
+Note: After entering the config command, close the chat window to allow the settings menu to open.
+
+Installation
+
+-
+
+Download and open the .mcpack file.
+
+-
+
+Edit your world, go to Behavior Packs, and activate FallingTree.
+
+-
+
+Load into your world and start chopping!
+
+Notes
+
+-
+
+Some features from the original Java mod, such as animated falling modes, the Chopper enchantment, and mining speed settings, aren't supported on Bedrock.
+
+-
+
+You can add modded logs through the menu under "Block, tool and tag lists".
+
+-
+
+Drops and mining XP follow your tool's enchantments, so Fortune and Silk Touch can also apply to leaves.
+
+-
+
+The default tree limit is 100 logs to help prevent lag from very large trees.
+
+Credits and License
+
+-
+
+Original mod: Rakambda (Modrinth | GitHub)
+
+-
+
+Bedrock port: TheRealNev
+
+-
+
+License: LGPL-3.0. Source code is included in the pack (scripts/main.js).

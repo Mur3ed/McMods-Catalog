@@ -1,0 +1,66 @@
+No Beta APIs Required
+
+Just Sneak while holding a Hoe. no more clicking every single crop in the field one by one, and no more running back to replant.
+
+Features
+
+- Crop Vein-Harvest, Sneak + break any fully grown crop with a Hoe to instantly harvest every connected mature crop of the same type
+
+- Maturity-Aware, Only fully grown crops are harvested; unripe crops are left untouched and act as a natural boundary for the harvest
+
+- Inventory-Gated Replant, Harvested plots are automatically replanted, but only if you actually have the matching seeds in your inventory
+
+- Partial Replant, Short on seeds? Only as many plots as you have seed for get replanted, the rest are left bare.
+
+- Fortune Support Where It Matters, Fortune boosts yield on crops that vanilla allow (Wheat, Carrots, Potatoes, Beetroot, Nether Wart) and correctly has no effect on Cocoa, just like vanilla
+
+- Unbreaking Support, Hoe durability is consumed per plot harvested, with Unbreaking taken into account
+
+- Creative Mode Compatible, Works in Creative Mode with the correct tool; no durability loss
+
+- Up to 1,280 blocks per harvest
+
+Supported Crops
+
+Crop
+Replant Item
+
+Wheat
+Wheat Seeds
+
+Carrots
+Carrot
+
+Potatoes
+Potato
+
+Beetroot
+Beetroot Seeds
+
+Nether Wart
+Nether Wart
+
+Cocoa Beans
+Cocoa Beans
+
+Potatoes keep vanilla's small chance of yielding a Poisonous Potato on harvest, just like breaking them by hand.
+
+How to Use
+
+- Equip any Hoe
+
+- just sneak
+
+- Break any fully grown crop
+
+- The whole connected patch harvests at once and replants itself automatically wherever you have the seed to spare!
+
+Requirements
+
+- Minecraft Bedrock Edition 26.0 or higher
+
+- No Beta APIs required uses fully stable Script API (@minecraft/server 2.7.0)
+
+Open source and free under Alp's Add-on License. you may use, modify, and share it freely. Not permitted for sale on the Minecraft Marketplace. Derivative works must stay open and under the same license.
+
+Made by AlpDBang

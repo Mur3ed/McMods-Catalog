@@ -1,0 +1,45 @@
+# Fire Truck With Water Cannon
+
+A fully drivable fire truck for Minecraft Bedrock, made by **SVPDEV**.
+
+## Features
+- **Drivable** fire truck with 4 seats (driver, co-driver and 2 crew)
+- **Two-tone siren + flashing blue lights** jump while driving to turn them on/off
+- **Water cannon** sprays an arcing water jet for 30 s that puts out fires and burning mobs up to ~12 blocks ahead
+- **Equipment storage** with 27 slots
+- **Working headlights** that light up the road at night
+- Horn, engine start/idle/stop sounds, brakes and exhaust smoke
+- Windows you can see through see the crew inside!
+- English and Spanish
+
+## How to use
+- **Craft** the Fire Truck (see recipe) and place it on the ground
+- **Use / right-click**: get in and drive
+- **Jump while driving**: siren and lights on/off
+- **Hit the truck**: open the menu (siren, water cannon, storage, horn, headlights, pick up)
+- **Sneak**: get out
+
+**Recipe** (crafting table):
+| | | |
+|---|---|---|
+| Lapis Lazuli | Water Bucket | Lapis Lazuli |
+| Red Dye | Chest | Red Dye |
+| Coal Block | Iron Block | Coal Block |
+
+## Installation
+1. Open the `.mcaddon` file Minecraft imports both packs.
+2. Create a world (or edit one) and activate **SVPDEV Fire Truck** in Behavior Packs. The resource pack is added automatically.
+
+## Requirements
+- Minecraft Bedrock **1.21.50** or newer
+- No experimental toggles needed
+
+## Languages
+English, Spanish
+
+## Credits
+Made by **SVPDEV**. 3D model, textures, sounds and code are original.
+
+---
+## Espanol
+Camion de bomberos que puedes conducir, con sirena de dos tonos, luces azules, canon de agua que apaga el fuego, 4 asientos y almacen de equipo de 27 casillas. **Saltar al conducir:** sirena. **Golpear:** menu. **Agacharse:** bajar.

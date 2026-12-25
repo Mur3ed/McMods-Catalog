@@ -1,0 +1,33 @@
+Bit's Vanish Mod
+
+I am then I'm not! :D
+
+A lightweight admin vanish addon for Minecraft Bedrock. Go invisible, fake a leave message, and watch the server without anyone knowing you're there then pop back in whenever you want.
+
+Commands
+
+- /vanish go invisible and send a fake "left the game" message
+
+- /unvanish come back, with a fake "joined the game" message
+
+- /online list only the players who are actually visible (vanished admins excluded)
+
+- /yap send a chat message while still vanished
+
+- /oc admin container manager for remotely peeking into chests
+
+Features
+
+- Two clean, separate commands for vanish/unvanish
+
+- Fake join/leave messages to keep your vanish convincing
+
+- Admin-only permission level by default
+
+- Script API powered no cheats or command blocks required
+
+Requirements
+
+This addon requires the "Beta APIs" experiment to be turned on in your world settings (Create/Edit World Experiments). Without it, the pack will not load.
+
+Made by Bitrlst! :)

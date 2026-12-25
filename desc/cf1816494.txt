@@ -1,0 +1,139 @@
+# Block Lock System
+
+Protect your storage on survival worlds and servers. Lock chests, barrels,
+
+shulker boxes, furnaces, hoppers and trapdoors with your own key and password.
+
+**Languages: English and Turkce (switch any time from the in-game menu)**
+
+## Features
+
+- Personal vault key: only its owner can use it, even if someone steals it
+
+- One key can lock as many blocks as you want
+
+- Lock a chest by hold-breaking it with your key. Trapdoors and fence gates: right-click
+
+- Double chests are protected as one, from either half
+
+- Trapdoors and fence gates close automatically when locked
+
+- Unlock with a password for 30 seconds, then it re-locks by itself
+
+- Remote menu: lock or unlock your blocks from anywhere with your password
+
+- Locked blocks cannot be broken, even in creative mode, and survive TNT and creepers
+
+- Alerts: you are warned if someone enters a wrong password, tries to break your
+
+block or blows it up. If you are offline, you see the alerts when you join
+
+- Brute-force protection: 3 wrong passwords block that player for 2 minutes
+
+- Works separately in the Overworld, Nether and End
+
+- Full Turkish and English support in menus, messages and the welcome text
+
+## Supported blocks
+
+Chest, trapped chest, ender chest, barrel, shulker boxes, copper chests,
+
+furnace, blast furnace, smoker, hopper, dropper, dispenser, brewing stand,
+
+crafter, chiseled bookshelf, lectern, jukebox, decorated pot,
+
+all trapdoors and fence gates.
+
+## How to use
+
+1. Run `/tag @s add kilit` (needs cheats or operator rights)
+
+2. Hold a stick and right-click to open the menu
+
+3. Choose "New Lock", enter a number and a password
+
+4. A vault key appears in your inventory
+
+5. Hold the key and hold-break a chest, or right-click a trapdoor, to lock/unlock
+
+## Notes
+
+- Behavior pack only. No experiments and no beta APIs needed
+
+- Requires Minecraft Bedrock 1.21.0 or newer
+
+- Doors are not supported
+
+- A hopper placed under a locked chest can still pull items
+
+---
+
+# Turkce
+
+Hayatta kalma dunyalarnda ve sunucularda esyalarn koru. Sandk, fc, shulker
+
+kutusu, ocak, huni ve tuzak kaplarn kendi anahtarn ve sifrenle kilitle.
+
+**Diller: Ingilizce ve Turkce (oyun ici menuden istedigin zaman degistirebilirsin)**
+
+## Ozellikler
+
+- Kisiye ozel kasa anahtar: calnsa bile sadece sahibi kullanabilir
+
+- Tek anahtarla istedigin kadar blok kilitleyebilirsin
+
+- Sandg anahtarla uzun basarak kilitle. Tuzak kaps ve cit kaps: sag tk
+
+- Cift sandklar iki yarsndan da tek kilitle korunur
+
+- Tuzak ve cit kaplar kilitlenince otomatik kapanr
+
+- Sifreyle 30 saniye ac, sonra kendiliginden tekrar kilitlenir
+
+- Uzaktan kontrol menusu: sifrenle bloklarn istedigin yerden ac veya kilitle
+
+- Kilitli bloklar yaratc modda bile krlamaz, TNT ve creeper patlamasndan etkilenmez
+
+- Uyarlar: biri yanls sifre girerse, blogunu krmaya calsrsa veya patlatrsa
+
+sana mesaj gelir. Cevrimdsysan girince gorursun
+
+- Sifre krma korumas: 3 yanls sifreden sonra o oyuncu 2 dakika engellenir
+
+- Overworld, Nether ve End ayr calsr
+
+- Menuler, mesajlar ve karslama yazs tam Turkce ve Ingilizce
+
+## Desteklenen bloklar
+
+Sandk, tuzak sandg, ender sandg, fc, shulker kutular, bakr sandklar,
+
+ocak, eritme ocag, tutsuleyici, huni, dusurucu, dagtc, simya stand,
+
+crafter, oyma kitaplk, kursu, muzik kutusu, suslu comlek,
+
+tum tuzak kaplar ve cit kaplar.
+
+## Nasl kullanlr?
+
+1. `/tag @s add kilit` yaz (hile veya operator yetkisi gerekir)
+
+2. Elinde cubukla sag tkla, menu aclr
+
+3. "Yeni Kilit Kur" sec, bir numara ve sifre gir
+
+4. Envanterine kasa anahtar gelir
+
+5. Anahtar elindeyken sandga uzun bas veya tuzak kapsna sag tkla, kilitlenir/aclr
+
+## Notlar
+
+- Sadece Behavior Pack. Deneysel ayar veya beta API gerekmez
+
+- Minecraft Bedrock 1.21.0 veya ustu gerekir
+
+- Kaplar desteklenmiyor
+
+- Kilitli sandgn altna konan huni esya cekebilir
+
+By Th3D4rkn3ss0

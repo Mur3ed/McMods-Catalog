@@ -1,0 +1,51 @@
+Explosion Item v2 Minecraft Bedrock Edition
+
+Explosion Item v2 (Bedrock) turns every dropped item into a ticking hazard for Minecraft Bedrock Edition 1.21.90+ / 26.x! Built on the stable Bedrock Script API 2.1.0 with zero experimental toggles required, crater debris protection, and an instant Safe World Mode toggle.
+
+Original Project & Credits: Port of Explosion Item (CurseForge) (Modrinth) original concept & author Senior_Mixsily (Author); Bedrock Edition port & maintenance by X1miyaStudio (Maintainer).
+
+Key Features
+
+- Value- & Stack-Scaled Explosions: From tiny junk blasts (1.6) to rare/epic lightning detonations (6.518.0) with logarithmic stack scaling.
+
+- Live Fuse Countdown & Particles: Every armed item displays a live countdown ( 2.0s) with warning smoke/lava particles and fuse alerts on high-value drops.
+
+- Anti-Lag Crater Debris Protection: Prevents explosion-broken terrain blocks from triggering runaway infinite chain lag on mobile & Realms (cap: 24 active fuses).
+
+- Native Settings Menu (/x1miya:explosionitem): Toggle Safe World Mode (zero block damage), Fire, Enable/Disable, Power Multiplier (50%200%), and EN / RU language works for operators even without cheats.
+
+Installation
+
+- Download Explosion_Item_Bedrock_v1.0.0.mcaddon.
+
+- Open with Minecraft Bedrock Edition and activate both Behavior Pack and Resource Pack in your world settings. No experimental toggles required.
+
+- Minecraft Bedrock Edition: 1.21.90+ / 26.x Stable @minecraft/server 2.1.0 & @minecraft/server-ui 2.0.0
+
+- License: All Rights Reserved Senior_Mixsily & X1miyaStudio
+
+Explosion Item v2 Minecraft Bedrock Edition
+
+Explosion Item v2 (Bedrock) Minecraft Bedrock Edition 1.21.90+ / 26.x Script API 2.1.0 !
+
+: Explosion Item (CurseForge) (Modrinth) Senior_Mixsily (Author); Bedrock Edition X1miyaStudio (Maintainer).
+
+- : , .
+
+- : ( 2.0s), / actionbar.
+
+- : , , Realms.
+
+- /x1miya:explosionitem: ( , , 50200%, /, EN / RU).
+
+- Explosion_Item_Bedrock_v1.0.0.mcaddon Minecraft Bedrock.
+
+- (BP RP) . .
+
+Links & Hosting Partner /
+
+X1miyaStudio Website: x1miyastudio.github.io GitHub: X1miyaStudio/Explosion-Item-Bedrock
+
+Hosting partner (Affiliate link): Get 10% off your Minecraft server with RealisticNode use promo code X1MIYA after clicking the link!
+
+( / Affiliate): 10% Minecraft RealisticNode X1MIYA!

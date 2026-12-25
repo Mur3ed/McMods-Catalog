@@ -1,0 +1,31 @@
+What it does
+SepWorks Deep-Mine Navigation adds a compact action-bar HUD for underground exploration in Minecraft Bedrock. While you are mining or travelling below the surface, it shows your current coordinates, the direction you are facing, and the mining zone you are in, so you can tell at a glance how deep you are and what to expect nearby.
+Features
+
+- Live coordinates and compass direction in the action bar while underground
+
+- Depth-based mining zones: Surface, Shallow, Deep and Bedrock layers in the Overworld, plus Nether and End variants
+
+- Special-area indicators for Deep Dark, Lush Caves, Dripstone Caves, Trial Chambers and Ancient Cities
+
+- Three display themes to switch the HUD layout
+
+- Radar-silent display while sneaking, and a critical-danger alert when your health drops low
+
+- Lightweight updates in small batches, designed to stay smooth in single-player and multiplayer worlds
+
+- Standalone behaviour pack; no resource pack required
+How to use
+
+- Add the SepWorks Deep-Mine Navigation behaviour pack to your world.
+
+- Go underground or start mining: the HUD appears automatically in the action bar.
+
+- Sneak to switch to the compact radar-silent display.
+
+- Switch between the three display themes using the pack's theme event.
+Compatibility
+
+- Minecraft Bedrock, game versions 26.50 and 26.40 for this file
+
+- Single-player and multiplayer worlds

@@ -1,0 +1,43 @@
+Basic Auto Harvest is a practical solution for players looking to save time while farming in Minecraft. The addon intelligently monitors the growth stages of crops planted on nearby farmland. As soon as a crop reaches full maturity, the system instantly harvests it and transfers all dropped items directly into the chest, no manual gathering required.
+
+Key Features
+
+- Fully grown crops are harvested automatically without any manual player interaction.
+
+- Items are sent straight into the chest rather than dropping on the ground, preventing despawns and lag.
+
+- Matches standard Minecraft hydration logic (4 blocks in every direction from the water source).
+
+- The chest is submerged in water (waterlogged), leaving every surrounding block available for crops.
+
+Supported Crops (for now)
+
+- Wheat
+
+- Carrots
+
+- Potatoes
+
+- Beetroot
+
+- Pitcher Plant
+
+- Torchflower
+
+- Sweet Berry
+
+How to Setup
+
+- Dig 1 block down into the ground.
+
+- Fill the hole with water and place a chest directly inside the water to create a waterlogged chest.
+
+- Hoe the ground surrounding the chest up to 4 blocks outward in all directions (forming a 9x9 farm layout with the chest at the center).
+
+- Insert 1 Hoe of any tier into the first slot of the chest.
+
+- Stand directly on top of the chest and type /autoharvest in the command chat.
+
+Note:
+
+The durability of the hoe will decrease as crops are cut. If the hoe is damaged, the system will stop. Insert a new hoe to restart the system.

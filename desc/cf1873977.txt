@@ -1,0 +1,19 @@
+Use /green:jump "<height>,<stack>" <amount> <canFallDamageBoolen>
+
+<height>:jump height
+
+<stack>:The maximum number of jumps in that jump, for example: "2" means you have a double jump.
+
+<amount>:How many times can you use this jump before it expires and you revert to vanilla height jumps,"0" is permanent
+
+<canFallDamageBoolen>:use true/fale to toggle (default is off if you don't text) It simply depends on whether you take damage from the height of the jump or not.
+
+Ex:/jump "h1:2,2; h2:3,3" 4 true : You will have two phase jumps.You will have two different jump,The first jump is 2 blocks high and you can jump twice(double jump),When you land, or if you only jump one stack and then land, consider yourself to have completed phase 1 and moved on to phase 2:You will have a 3-block high jump and can jump 3 times(triple times).After completing 2 stages, you've used up one amount and only have 3 amounts left. When the amount reaches 0, you'll revert to jumping with vanilla intervals.
+
+Ex:/jump "h1:2,2" 4 true :Similar to the above, but you only have one jump period, and the amount will be deducted until that phase is over.
+
+Note: You need to use this command a few times for it to calculate the correct jump distance.And you can adjust the addon's maximum parameters in the config file at the top of jump.js in the addon's scripts folder.
+
+Using "h2:3,2; h1:1,3" will still calculate the index 3,2 as belonging to the first jump, regardless of setting h1, h2.Therefore, naming them h1, h2... only helps you observe and adjust them more easily, but the order doesn't change.
+
+That's all \_()_/

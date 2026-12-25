@@ -1,0 +1,100 @@
+Evident's Fancy Achievements
+
+Complete all 100 fancy achievements!
+
+Take on the ultimate achievement challenge in Minecraft Bedrock Edition! Evident's Fancy Achievements adds 100 unique achievements to your world, ranging from simple challenges to some truly strange tasks.
+
+Can you complete them all?
+
+Features
+
+- 100 Unique Achievements: Discover and complete 100 custom challenges.
+
+- Mob Challenges: Kill every hostile mob and tame every tameable mob.
+
+- Exploration Challenges: Open every type of door and complete various exploration tasks.
+
+- Unusual Challenges: Hatch a Sniffer in the End, freeze to death, and much more!
+
+- Progress Tracking: Keep track of your progress with built-in achievement counters.
+
+- Global Counter: Allow everyone on your world to work together toward the same achievements.
+
+Commands
+
+Command
+Description
+
+/efa:progress
+Shows your achievement progress in chat.
+
+/efa:achievements
+Opens the achievement list.
+
+/efa:achievements all
+Shows all achievements.
+
+/efa:achievements unlocked
+Shows unlocked achievements.
+
+/efa:achievements locked
+Shows locked achievements.
+
+/efa:achievements tracked
+Shows achievements with progress counters.
+
+/efa:settings
+Opens the settings menu (Operators only).
+
+/efa:reset
+Opens the achievement reset menu (Operators only).
+
+Settings
+
+- Global Counter (Default: OFF): When enabled, all players share the same achievement progress, and unlocks are announced to everyone. When disabled, each player has individual progress.
+
+- Disable Unlock Sound: Disables the random.levelup sound when an achievement is unlocked.
+
+- Disable Unlock Message: Disables achievement unlock messages in chat.
+
+How Progress Works
+
+- Each achievement can only be unlocked once.
+
+- Some achievements have progress counters displayed in the achievement list (for example, (12/37 mobs) or (40/100 blocks)).
+
+- To complete the "Kill Every Hostile Mob" achievement, you must break the Creaking Heart to defeat the Creaking, as it cannot be killed through normal attacks.
+
+Compatibility
+
+- Edition: Minecraft Bedrock Edition
+
+- Recommended Version: v1.26.70+
+
+License and Usage
+
+Copyright (c) 2026 Prime Software Development. All rights reserved.
+
+You are allowed to:
+
+- Use this add-on on your own worlds and servers.
+
+- Include it in modpacks, provided proper credit is given.
+
+- Create videos, streams, and monetized content featuring this add-on.
+
+You are NOT allowed to:
+
+- Sell this add-on.
+
+- Reuse its source code.
+
+- Re-upload modified or unmodified versions as your own.
+
+If you feature this add-on in any content, please credit PrimeStrat and include a link back to the original project.
+
+Credits
+
+Special thanks to EvidentP for the support!
+
+Created by PrimeStrat

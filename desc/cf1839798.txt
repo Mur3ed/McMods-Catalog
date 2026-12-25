@@ -1,0 +1,131 @@
+Heartless Horizon+ Bedrock Edition
+
+Christmas update check it out!
+
+An unofficial, independently developed Minecraft Bedrock add-on inspired by heart-based hardcore survival mechanics.
+
+Experience a different style of survival where every heart matters. Heartless Horizon+ introduces custom heart mechanics, unique heart types, special abilities and a life-based survival system.
+
+Features
+
+- Custom heart system.
+
+- Multiple special heart types.
+
+- Player life tracking.
+
+- Unique player abilities.
+
+- Custom heart indicators.
+
+- Player status tracking.
+
+- Custom player usernames.
+
+- Admin management commands.
+
+- Custom information interface.
+
+- Persistent player data.
+
+All In-Game Commands
+
+Information Commands
+
+Command| Description
+
+"/hh:information"| Opens the main information UI.
+
+"/hh:info"| Alternative command to open the information UI.
+
+"/hh:status"| Displays your current hearts, heart type, lives, abilities and status.
+
+Admin Commands
+
+These commands require the "admin" player tag.
+
+Command| Description
+
+"/hh:view <players>"| Checks a player's hearts, lives and heart mode.
+
+"/hh:revive <players> [hearts]"| Revives a player with a specified number of hearts.
+
+"/hh:set <players> <hearts>"| Sets a player's hearts.
+
+"/hh:add <players> <hearts>"| Adds or removes hearts from a player.
+
+"/hh:reset <players>"| Resets a player to 10 hearts and normal mode.
+
+"/hh:heart <players> <mode>"| Changes a player's heart type.
+
+"/hh:setname <players> <username>"| Gives a player a custom username.
+
+"/hh:resetname <players>"| Removes a player's custom username.
+
+Available Heart Modes
+
+- "normal"
+
+- "hardcore"
+
+- "council"
+
+- "god"
+
+- "immortal"
+
+- "bliss"
+
+- "shadow"
+
+- "ghost"
+
+Command Examples
+
+- "/hh:view @s"
+
+- "/hh:revive @s 10"
+
+- "/hh:set @s 20"
+
+- "/hh:add @s 5"
+
+- "/hh:reset @s"
+
+- "/hh:heart @s ghost"
+
+- "/hh:setname @s PlayerName"
+
+- "/hh:resetname @s"
+
+Development Credits
+
+Creator: Sword Productions
+
+Developer: Sword Productions
+
+Testing Team: Sword Team
+
+Original Gameplay Inspiration: Heartless Horizon
+
+Copyright & Legal Disclaimer
+
+This is an unofficial, independently developed Minecraft Bedrock add-on.
+
+This project is NOT affiliated with, endorsed by, sponsored by, or officially connected to the original Heartless Horizon project or its developers.
+
+Heartless Horizon is referenced solely to identify the gameplay inspiration behind this independent project.
+
+All original trademarks, copyrights and intellectual property remain the property of their respective owners.
+
+All code, textures, interfaces and other assets are independently developed unless otherwise credited. No ownership of the original Heartless Horizon project is claimed.
+
+Compatibility
+
+Platform: Minecraft Bedrock Edition.
+
+Check the supported Minecraft version before installing.
+
+Thank You!
+
+Thank you for supporting Sword Productions and Sword Team. Enjoy Heartless Horizon+!

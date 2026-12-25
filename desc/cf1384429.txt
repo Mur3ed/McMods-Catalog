@@ -1,0 +1,137 @@
+MeowFish
+
+Minecraft Bedrock Auto Fishing
+
+Current Version
+
+v1.1.0
+
+Minimum Minecraft Version: 1.21.120
+
+Important: Please use the latest version of MeowFish to enjoy full functionality, including off-hand fishing rod support. Older versions do not support off-hand fishing.
+
+Compatibility Notice
+
+Starting with v1.0.0, the minimum supported Minecraft version was raised from 1.21.0 to 1.21.120.
+
+Versions prior to v1.0.0 supported Minecraft Bedrock 1.21.0 and later.
+
+How to Use
+
+- Download and import the MeowFish behavior pack into Minecraft.
+
+- Enable MeowFish in your world's Behavior Packs settings.
+
+- Hold a fishing rod and sneak (crouch) while casting the line to activate auto-fishing.
+
+To open your personal settings, use the custom command:
+
+- /meow:setting
+
+Alternatively, rename a piece of paper to one of the following:
+
+- MF (Simplified Chinese)
+
+- MF (Traditional Chinese)
+
+- MFSetting (English)
+
+Then use it:
+
+- PC: Right-click the paper.
+
+- Mobile: Long-press the paper.
+
+Personal Settings
+
+The personal settings menu provides the following options:
+
+Setting
+Description
+
+Language
+Choose between Simplified Chinese, Traditional Chinese, and English.
+
+Force Auto-Fishing
+Activates auto-fishing without requiring you to sneak.
+
+Durability Protection
+Protects your fishing rod's durability while fishing.
+
+Auto Replace Fishing Rod
+Automatically searches your inventory for another usable fishing rod when the current rod breaks.
+
+Reduce Bobber Sinking
+Reduces how far the bobber sinks to help avoid interference with other entities.
+
+Welcome Tip
+Controls whether usage tips are displayed when you enter a world.
+
+Loot Spawn Mode
+Choose how loot appears: Vanilla style (flies from the bobber to the player), at the player's position, or at the bobber's position.
+
+Particle Effects
+Choose between None, Low, Normal, and Fancy particle effects. The Fancy option can be controlled by the administrator.
+
+Sound Volume
+Adjust the volume of the fishing bite alert sound.
+
+Loot Filtering
+
+When enabled by the administrator, players can configure loot filtering through the Advanced Settings menu.
+
+- Supports whitelist and blacklist modes.
+
+- Allows individual filtering rules for each item.
+
+- Displays item icons in the filtering interface.
+
+- Provides a personal toggle to enable or disable filtering.
+
+Advanced Settings & Administration
+
+- Reset Settings: Restore personal settings to their defaults.
+
+- Administrator Access: Enter the management center after administrator key verification.
+
+- Runtime Monitoring: View players currently using auto-fishing and their runtime status.
+
+- Performance & Cache Monitoring: Check state-cache and speed-cache hit rates and inspection counts.
+
+- Recent Issues: View recently recorded runtime issues.
+
+- Global Control: Administrators can pause or resume auto-fishing globally and manage active player sessions.
+
+Loot System
+
+MeowFish uses built-in vanilla fishing loot tables and an independent loot-roll engine.
+
+The built-in data covers both regular fishing and jungle fishing loot tables, including fish, junk, and treasure pools.
+
+Additional features include:
+
+- Biome tag matching for biome-specific fishing loot.
+
+- Diagnostic logs for empty or failed loot-table loading.
+
+- Reduced reliance on runtime queries of vanilla loot tables.
+
+Compatibility with modded custom loot tables depends on their data structures and item definitions.
+
+Compatible Game Versions
+
+- Minimum supported version: Minecraft Bedrock Edition 1.21.120
+
+Achievement Compatibility: Achievements are supported on all supported game versions except 1.26.50 and 1.26.51.
+
+Please make sure your Minecraft version is supported before installing the behavior pack.
+
+Administrator Configuration
+
+Global settings are available in:
+
+behavior_packs/scripts/SystemSettings.js
+
+The configuration file includes options for default behavior, language, loot filtering, particle effects, the circuit breaker, and debug logging.
+
+Please read the comments for each option before making 

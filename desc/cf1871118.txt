@@ -1,0 +1,75 @@
+VacaLife
+
+An Enhanced Cattle Breeding Experience for Minecraft Bedrock
+
+Created and Developed by harizola
+
+VacaLife is a Minecraft Bedrock Edition add-on designed to enhance cattle farming through an automatic breeding system and a dedicated calf growth mechanic.
+
+By introducing proximity-based reproduction and automatic calf development, VacaLife offers a more dynamic and convenient cattle farming experience while preserving the familiar vanilla behavior of Minecraft.
+
+Features & Mechanics
+
+Automatic Cow Breeding
+
+- Adult cows reproduce automatically when eligible.
+
+- No hearts, manual feeding, or player interaction are required for reproduction.
+
+- Breeding checks are performed every 5 seconds.
+
+- Eligible cows must be within a 2-block radius of each other.
+
+Calf Limitation System
+
+- Each parent can have only one registered living calf at a time.
+
+- Parents become eligible for reproduction again once their registered calf is no longer alive.
+
+- This system helps regulate reproduction and maintain controlled cattle populations.
+
+Automatic Calf Growth
+
+- Calves become adults after 20 minutes of active growth.
+
+- A player must be within 64 blocks for growth progression to occur.
+
+- Growth progress is managed and tracked by the add-on.
+
+- The system provides a consistent growth experience without requiring manual intervention.
+
+Preserved Vanilla Behavior
+
+- Calves retain their natural parent-following behavior.
+
+- Adult cows maintain their normal interaction with wheat.
+
+- Existing vanilla behaviors are preserved alongside the add-on's additional mechanics.
+
+Compatibility & Technical Information
+
+- Platform: Minecraft Bedrock Edition
+
+- Minimum Version: Minecraft Bedrock 1.26.70+
+
+- Script API: @minecraft/server 2.12.0
+
+Creator Credits & Appreciation
+
+Original Creator & Developer: harizola
+
+VacaLife is an original project created and developed by harizola.
+
+If you enjoy VacaLife and decide to feature it in your videos, reviews, showcases, tutorials, or other content, I would sincerely appreciate it if you could give credit to the original creator.
+
+A simple mention of harizola and the name VacaLife in your video, post, or description would mean a lot and help others discover the original project.
+
+If possible, please also include a link to the original add-on page when sharing your content.
+
+I kindly ask that you do not present the original project as your own creation. If you make modifications, please clearly distinguish your version from the original VacaLife.
+
+Your support, recognition, and respect for the work behind this project are greatly appreciated.
+
+Thank you for your time, consideration, and support!
+
+Enjoy VacaLife!

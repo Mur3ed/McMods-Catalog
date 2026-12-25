@@ -1,0 +1,126 @@
+Sideways Core
+
+Runtime edition (easy for everyone) to be released at a later date.
+
+If you enjoy what we do (or you want your own), consider supporting us! Every little bit means the world! https://ko-fi.com/usersidewayssimple!
+
+Sideways Core is a reusable JavaScript toolkit for Minecraft Education developers, created by Sideways Simple.
+
+This version introduces the foundations of a modular development toolkit, including:
+
+- Player management
+
+- Team management
+
+- Score management
+
+- Match management
+
+- Capture point management
+
+NOTICE: This is an early development release. Features may change, be incomplete, or contain bugs. Compatibility and functionality are still being tested.
+
+SIDEWAYS CORE
+Developer Preview | Installation & Usage Guide
+
+By Sideways Simple
+
+- OVERVIEW
+
+Sideways Core is a reusable JavaScript toolkit for Minecraft Education developers.
+
+It currently includes five systems:
+
+- PlayerManager
+
+- TeamManager
+
+- ScoreManager
+
+- MatchManager
+
+- CaptureManager
+
+This is an experimental Developer Preview. Bugs, incomplete features and compatibility issues may occur.
+
+- INSTALLATION
+
+- Download the Sideways Core package.
+
+- Extract the downloaded files.
+
+- Copy the toolkit files into your development project.
+
+- Preserve the original folder structure.
+
+- Import the modules you need into your JavaScript scripts.
+
+- BASIC USAGE
+
+Import the central controller:
+
+import { SidewaysCore } from "./SidewaysCore.js";
+
+const core = new SidewaysCore();
+
+core.initialize();
+
+- USING THE SYSTEMS
+
+Create teams:
+
+core.teams.createTeam("red", "Red Team");
+core.teams.createTeam("blue", "Blue Team");
+
+Create a capture point:
+
+core.captures.createPoint("central");
+
+Manage scores:
+
+core.scores.addScore("red", 10);
+
+Start a match:
+
+core.matches.startMatch();
+
+- CONFIGURATION
+
+Open scripts/config.js to configure the toolkit.
+
+You can enable or disable individual systems and adjust debug settings.
+
+- KNOWN LIMITATIONS
+
+- This is an experimental preview.
+
+- Some features may require additional implementation.
+
+- Compatibility should be tested in your Minecraft Education environment.
+
+- CaptureManager currently stores capture-point data. Automatic player detection and capture progression are not included.
+
+- BUG REPORTS
+
+If you encounter a problem:
+
+- Record what you were trying to do.
+
+- Describe what happened.
+
+- Include any error messages.
+
+- Include your Minecraft Education version.
+
+Please report bugs so Sideways Simple can improve future releases.
+
+- DISCLAIMER
+
+Sideways Core Developer Preview is supplied as experimental software. Use it for testing and development. Features and APIs may change in future releases.
+
+SIDEWAYS SIMPLE
+Simple ideas. Different possibilities.
+
+Simple ideas. Different possibilities.
+
+By Sideways Simple

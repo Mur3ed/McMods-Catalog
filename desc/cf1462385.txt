@@ -1,0 +1,9 @@
+This project is an in-game rank management system developed for Minecraft Bedrock Edition.
+
+Administrators with the op tag can use a graphical panel to add, remove, or clear player ranks. Ranks are stored using player tags and displayed in chat inside square brackets.
+
+Example:
+
+[Admin] [VIP] PlayerName: message
+
+The system supports up to 5 ranks displayed at once and allows color codes for custom styling.

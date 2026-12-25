@@ -1,0 +1,27 @@
+Overview
+
+Unstable Chunk turns every mistake into a high-stakes survival challenge for Minecraft Bedrock!
+
+Whenever you take damagefrom a fall, a mob, or lavathe chunk you are standing in becomes unstable. A visible particle border outlines the chunk, a color-coded countdown begins, and 8 seconds later the entire chunk collapses.
+
+Features
+
+- Instant damage detection (fall, mobs, fire, projectiles)
+
+- Visible particle perimeter marking the exact 16x16 chunk boundaries
+
+- Color-coded 8-second countdown alerts in chat/actionbar
+
+- Persistent chunk tracking: moving out of the chunk will NOT cancel the collapse
+
+- Lightweight, pure Script API addon (@minecraft/server 2.0.0)
+
+Compatibility & Notes
+
+- Minecraft Bedrock Edition 1.21.90+ (including 1.26.x)
+
+- Includes both Behavior Pack and Resource Pack inside a single .mcaddon file
+
+- Warning: Test on a new or backup worldcollapsed chunks destroy terrain!
+
+- Created with Kubo Forge

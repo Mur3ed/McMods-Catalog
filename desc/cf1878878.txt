@@ -1,0 +1,35 @@
+Player History Where Did You Die?
+
+Bedrock only remembers your current spawn point and your last death, and a dedicated server does not write deaths to its console log. Player History starts keeping the full record, so the history is there when you need it.
+
+Features
+
+- Every death recorded where you died, when, in which dimension, and what killed you. Type /senjacraft:deaths to see your own death history, newest first.
+
+- Every spawn point recorded beds, respawn anchors and /spawnpoint changes are all tracked. Type /senjacraft:spawns to see where you have set your spawn.
+
+- Saved per player the newest 50 deaths and 50 spawn points per player are stored in the world, surviving relogs and restarts in single player, Realms and servers.
+
+- Server console friendly every death and spawn change is printed to the console, and operators can check anyone from the console with scriptevent senjacraft:deaths SomePlayer or scriptevent senjacraft:spawns SomePlayer.
+
+- Readable times entries show how long ago they happened, with the exact UTC time beside them.
+
+- Achievement-friendly stable Script API only, no Beta APIs, no experimental toggles and no cheats required; the commands work on Survival worlds with cheats off.
+
+How to use
+
+- Import Player_History_v1.0.0.mcaddon and activate both packs in your world.
+
+- Play as normal deaths and spawn-point changes are recorded automatically.
+
+- Type /senjacraft:deaths or /senjacraft:spawns whenever you need your history.
+
+Requirements
+
+- Minecraft Bedrock 26.63 / 26.70
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json.
+
+Not affiliated with Mojang or Microsoft.

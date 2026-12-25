@@ -1,0 +1,39 @@
+Advanced Scoreboard & Floating Text
+
+A powerful Minecraft Bedrock addon for creating customizable personal scoreboard, floating text and floating leaderboards displays hologram.
+
+Features
+
+### Personal Scoreboard
+Customizable scoreboard
+Editable server name
+Custom line formats
+Custom colors using Minecraft formatting codes
+`$value` support
+Add and remove scoreboard display entries
+Supports custom scoreboard objectives
+Rank and playtime entries
+Enable / disable the personal scoreboard
+
+### Floating Text
+Create, edit, and delete floating text
+Customize displayed text
+Manage existing floating text directly in-game
+
+### Floating Leaderboards
+Create floating leaderboards from existing scoreboard objectives
+Custom leaderboard headers
+Configurable player count from 115
+Compact number formatting
+Offline player memory
+Offline players are marked clearly
+Only the configured Top N players are retained
+
+### Designed for Bedrock
+Built for modern Minecraft Bedrock scripting APIs with a focus on reliability, customization, and easy in-game management.
+
+## Compatibility
+
+Minecraft Bedrock Edition
+
+Check the file version information for the supported Minecraft version.

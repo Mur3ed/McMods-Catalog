@@ -1,0 +1,61 @@
+SepWorks Waystones Fast Travel Scrolls Teleport Pads
+
+SepWorks Waystones adds a complete survival-friendly fast-travel network to Minecraft Bedrock. Build and discover Waystones, organize destinations, travel with XP costs, use portable teleport items, link Teleport Pads, and find naturally generated Waystones across the Overworld.
+
+Features
+
+- Place private or public Waystones with persistent custom names.
+
+- Discover generated Waystones and keep a personal destination network.
+
+- Mark destinations as favorites.
+
+- Same-dimension travel costs 1 XP level per 600 blocks, capped at 6 levels.
+
+- Cross-dimensional Waystone travel costs 6 levels.
+
+- Warp Stone for portable travel (20-second cooldown after a trip).
+
+- Return Scroll for returning to the previous location.
+
+- Death Scroll for a safe return after death.
+
+- Home Scroll for home/spawn travel.
+
+- Pair Teleport Pads for free point-to-point travel with anti-bounce protection.
+
+- Natural wilderness Waystones in the Overworld.
+
+- Biome-aware village Waystone sanctuaries generated at runtime.
+
+- Custom sounds, original visual identity and PBR assets prepared for Vibrant Visuals.
+
+- US English and Mexican Spanish localization.
+
+- Singleplayer and multiplayer/server support.
+
+How to use
+
+- Craft a Waystone and place it, then interact with it to give it a name.
+
+- Interact with any discovered Waystone to open the network menu and travel.
+
+- Craft scrolls and the Warp Stone for portable travel, and link two Teleport Pads for free A-to-B trips.
+
+- Explore the Overworld to discover natural Waystones and village sanctuaries.
+
+Installation
+
+- Import SepWorks Waystones v1.0.0.mcaddon.
+
+- Activate both the Behavior Pack and Resource Pack in the world.
+
+Requirements
+
+- Minecraft Bedrock 26.40+
+
+- Stable Script API (@minecraft/server 2.8.0 and @minecraft/server-ui 2.1.0)
+
+Scope
+
+Natural Waystone generation is focused on the Overworld. Travel itself supports dimension-aware destinations; naturally generated Nether/End Waystones are not part of this release.

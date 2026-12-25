@@ -1,0 +1,85 @@
+# Sky Gliders
+
+Soar across mountain peaks, deep ravines, and Nether cliffs long before you ever reach the End! **Sky Gliders** adds four survival-craftable, tiered hang gliders with smooth directional steering, sneak-to-dive control, and active **Thermal Updraft Boosts**built to feel right at home in vanilla Survival.
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+`
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **Mainhand & Offhand Gliding:** Hold any glider in your main hand or offhand while falling to deploy automatically, preventing fall damage and letting you steer smoothly in the direction you look.
+
+- **Sneak to Dive:** Hold **Sneak** in mid-air to fold your glider and drop quickly toward a landing spot; release Sneak at any time to catch the air again.
+
+- **Thermal Updraft Boost:** Press **Use** (Right-Click / Tap) while airborne to launch upward on a gust of wind, extending your flight over mountains and oceans.
+
+- **Glider Console:** **Sneak + Use** while standing on the ground to open the **Sky Gliders Console**toggle Auto-Glide, toggle the Actionbar HUD, and inspect tier stats without commands.
+
+- **Balanced Survival Progression:** Upgrade your glider from early-game Leather all the way to late-game Phantom, and repair any glider on an anvil using its matching material.
+
+---
+
+## How to Use
+
+| Action | Control | Effect |
+
+| :--- | :--- | :--- |
+
+| **Glide** | Hold Glider in Mainhand or Offhand while falling | Automatically slows your fall and glides forward |
+
+| **Steer** | Look left, right, or straight ahead | Smoothly turns your flight path |
+
+| **Fast Dive** | Hold **Sneak** while airborne | Folds the glider for a controlled fast descent |
+
+| **Thermal Updraft** | Press **Use** (Right-Click / Tap) in mid-air | Launches you upward and forward (tier cooldown applies) |
+
+| **Glider Console** | **Sneak + Use** on the ground | Opens settings for Auto-Glide, HUD, and tier stats |
+
+---
+
+## Glider Tiers & Crafting
+
+Each tier improves horizontal glide speed, reduces sink rate, increases Thermal Updraft power, shortens boost cooldown, and boosts durability. Recipes auto-unlock in your Recipe Book as you gather the materials.
+
+| Tier | Glide Speed | Updraft Cooldown | Durability | Repair Material |
+
+| :--- | :--- | :--- | :--- | :--- |
+
+| **Leather Glider** | Standard | `12s` | `120` | Leather |
+
+| **Copper Glider** | Fast | `10s` | `240` | Copper Ingot |
+
+| **Iron Glider** | Very Fast | `8s` | `480` | Iron Ingot |
+
+| **Phantom Glider** | Soaring | `6s` | `960` | Phantom Membrane |
+
+![Sky Gliders Crafting Recipes](recipes_preview/recipes_grid.png)
+
+---
+
+## Installation
+
+1. Download **`sky-gliders.mcaddon`**.
+
+2. Open the `.mcaddon` file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+3. In **World Settings Add-Ons**, activate **both** **Sky Gliders BP** and **Sky Gliders RP**.
+
+4. Leave all **Experimental** toggles **OFF**no experiments or cheats are needed!
+
+---
+
+## Compatibility & FAQ
+
+- **Are Achievements preserved?** Yes! Sky Gliders uses zero experimental toggles and works in pure Survival with Allow Cheats turned OFF.
+
+- **Does it work on existing worlds and Realms?** Yes. You can safely add it to existing survival worlds, multiplayer servers, and Realms without modifying vanilla player files.
+
+- **Why isn't my glider deploying?** Make sure Auto-Glide is enabled in the Glider Console (**Sneak + Use** on the ground), you are not sneaking, and you are actively falling in mid-air.

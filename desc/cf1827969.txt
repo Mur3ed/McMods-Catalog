@@ -1,0 +1,81 @@
+Anti Dupe
+
+Stop Dupes. Protect Your Server.
+
+Protect your Minecraft world from item duplication and unfair gameplay with Anti Dupe! Designed for SMPs, Realms, and multiplayer servers, this addon detects suspicious duplication machines, monitors inventories, and helps maintain a fair survival economy.
+
+Features
+
+- Dropper Protection: Detects and restricts suspicious double-dropper duplication machines.
+
+- Piston Protection: Detects suspicious piston-based duplication mechanisms.
+
+- Bundle Monitoring: Monitors suspicious bundle quantity increases.
+
+- Shulker Box Monitoring: Detects unusual shulker box quantity increases.
+
+- Hopper Regulator: Includes a craftable block for controlled hopper operation.
+
+- Container Monitoring: Monitors registered containers and nearby hopper minecarts.
+
+- Inventory Monitoring: Reports suspicious item quantity increases.
+
+- Automatic Scanner: Detects suspicious existing machines near players.
+
+- Persistent Protection: Remembers registered suspicious machines after server restarts.
+
+- Cross-Dimension Support: Supports the Overworld, Nether, and End.
+
+- Optimized Performance: Uses limited scanning to reduce unnecessary server load.
+
+Admin Alerts
+
+Enable suspicious activity notifications using the following command:
+
+/tag @s add baku_antidupe_admin
+
+Admins receive alerts containing suspicious activity details and machine locations for investigation.
+
+Installation
+
+- Download and import the addon.
+
+- Activate the Behavior Pack and Resource Pack.
+
+- Enable the addon in your world, Realm, or server.
+
+- Enter your world to activate the protection system.
+
+Compatibility
+
+- Minecraft Bedrock Edition
+
+- Survival and Multiplayer Worlds
+
+- SMP Servers and Realms
+
+- Stable Script API 2.0.0
+
+- Minimum engine version: 1.26.0
+
+What's New in v1.2.1?
+
+- Complete Anti Dupe rebranding.
+
+- New logo and improved pack appearance.
+
+- Improved duplication machine detection.
+
+- Inventory and container monitoring.
+
+- Persistent suspicious machine tracking.
+
+- Optimized pack size.
+
+Important Notes
+
+This addon helps prevent and detect duplication exploits but cannot guarantee protection against every Minecraft duplication bug. Suspicious inventory activity is reported rather than automatically deleted. Some redstone setups may require manual review.
+
+Keep your economy fair. Protect your SMP. Stop duplication.
+
+Created by Baku

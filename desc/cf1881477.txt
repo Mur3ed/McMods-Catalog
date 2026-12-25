@@ -1,0 +1,45 @@
+Lag Clear and Mob Limiter Keep Your Server Fast
+
+Dropped items pile up, mob farms run away, and nobody knows which chunk is to blame. This add-on handles all three quietly in the background: items are swept on a timer with warnings first, mobs are capped per chunk, and one command shows exactly what is loaded. Everything is changeable in game nothing needs editing on disk.
+
+Item sweeps
+
+- Every 10 minutes dropped items are cleared, with warnings at 30, 10 and 5 seconds so nobody loses loot by surprise.
+
+- With fewer than 20 items on the ground nothing happens at all, so chat stays quiet on calm worlds.
+
+- Left alone: items younger than a minute (hopper lines keep working), renamed items, valuables such as netherite, elytra, totems, shulker boxes, enchanted books and tridents, and anything near a recent player death.
+
+- Arrows stuck in the ground are swept too; experience orbs stay by default. If the server stays slow, the next sweep starts early.
+
+Mob limits
+
+- 24 monsters and 32 animals per chunk by default; villagers only if you set a limit.
+
+- Mobs over the limit are removed quietly with no drops, furthest from players first.
+
+- Never removed: named, tamed, leashed or ridden mobs, mobs carrying a rider, bosses and golems.
+
+Commands
+
+- /senjacraft:lag ticks per second, how many items and mobs are loaded, the most common entities, the busiest chunk and the next sweep. Anyone can use it.
+
+- /senjacraft:clearlag items, mobs, all or cancel clear right now or cancel the coming sweep (operators).
+
+- /senjacraft:lagconfig list every setting; operators change any of them in game, for example /senjacraft:lagconfig sweepMinutes 5. Settings are saved in the world.
+
+Good to know
+
+- Stable Script API only no Beta APIs, no experimental toggles, achievements stay on, and the commands work with cheats off.
+
+- Made for Realms, dedicated servers and local worlds. Scripts only see loaded chunks, so nothing happens where nobody is nearby.
+
+Requirements
+
+- Minecraft Bedrock 26.50 / 26.60
+
+Install
+
+Open the .mcaddon, then add the behaviour pack to your world, or put it in your server's behavior_packs folder and list it in world_behavior_packs.json.
+
+Not affiliated with Mojang or Microsoft.

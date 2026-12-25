@@ -1,0 +1,40 @@
+What it does
+SepWorks Simple Waypoint lets you mark places that matter in your Minecraft Bedrock world and find your way back to them. Craft a waypoint map, create named waypoints, then hold the map to see a locator arrow pointing toward your chosen waypoint.
+
+Features
+
+- Named waypoints you create anywhere in your world
+
+- Locator arrow and distance shown while holding the waypoint map
+
+- Waypoint list with coordinates, so you can see exactly where each point is
+
+- Organise waypoints A to Z, Z to A, or by most recently used
+
+- Create and delete waypoints from a simple in-game menu
+
+- Show or hide coordinates and distance in the options
+
+- Teleport option available in Creative mode only
+
+- Stable Script API modules, no Beta APIs experiment required
+
+How to use
+
+- Craft a SepWorks Cartography Paper at a cartography table using 2 papers.
+
+- Use the cartography paper to turn it into a SepWorks Waypoint map.
+
+- Sneak and use the waypoint map to open the configuration menu, then choose Create Point and name your waypoint.
+
+- Use the waypoint map (without sneaking) to open your waypoint list and pick a destination.
+
+- Hold the waypoint map to follow the locator arrow and distance to your chosen waypoint.
+
+- Sneak and use the map again at any time to create, delete, or reorganise waypoints.
+
+Compatibility
+
+- Minecraft Bedrock, game versions 26.50 and 26.40 for this file
+
+- Behaviour pack with stable Script API modules (@minecraft/server 1.11, @minecraft/server-ui 1.1)

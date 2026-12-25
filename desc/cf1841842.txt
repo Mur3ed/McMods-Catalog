@@ -1,0 +1,52 @@
+SCP Winter Horror: Protocol Weissnacht
+
+Five winter SCP anomalies. One endless whiteout. You cannot simply fight them with a sword.
+A psychological horror survival addon built on dwindling body heat, creeping paranoia, and brink-of-death ambushes.
+
+Achievement Friendly Key Features Anomalies Core Systems Installation Compatibility Changelog License
+
+When Vero-Inc.'s Sector-0 Cryogenic Containment fails, Protocol Weissnacht locks down the region and plunges the entire Overworld into a relentless freezing whiteout. Five notorious winter SCP anomalies have escaped into the fog, and you cannot simply fight them with a sword.
+
+This addon is built around true psychological horror rather than mindless monster spam or unfair instant kills. Every mechanic, from dwindling body heat and creeping paranoia to isolated co-op hallucinations and non-lethal brink-of-death ambushes, is designed to keep your pulse racing long after the encounter ends.
+
+Achievement Friendly
+
+Keep earning achievements and trophies. Protocol Weissnacht uses only stable @minecraft/server and @minecraft/server-ui APIs and requires no experimental toggles, so it is safe to install on new and existing survival worlds.
+
+Key Features
+
+- Psychological AI Director (anti-gank system): a 4-phase tension director (Calm, Pressure, Escalation, Relief) enforces a strict cap of 1 active anomaly per player cluster, so there are no chaotic mob ganks, only slowly building dread.
+
+- Brink-of-death terror, no cheap insta-kills: anomaly ambushes drop your health to a 1-heart (2 HP) floor instead of killing you outright, leaving you fragile, shaking, and afraid of every sound in the dark.
+
+- Isolated co-op paranoia (1-4 players): hallucinations, spatial footsteps, glitching Vero-Inc. HUD alerts, and phantom vanilla mob audio (such as a Creeper hiss right behind you at critical HP) trigger individually per player, sparking real paranoia among friends.
+
+- Helplessness control-lock, motion-sickness safe: key ambushes and hypnotic freezes briefly lock your movement and gaze for 1.5 to 2.2 seconds with positional-only camera shake (no rotational tilt), backed by an anti-softlock recovery watchdog on respawn and rejoin.
+
+- Handcrafted Blockbench art direction: all 5 anomalies and the 3D tactical tools use multi-cube silhouettes, rotated bones, per-face shaded pixel-art textures, and emissive eyes that glow through dense fog.
+
+- Fragmented lore exploration: find 6 classified VERO-LOG files across two naturally spawning structures, built with zero valuable ore or metal blocks to protect survival balance.
+
+The 5 Escaped Anomalies
+
+AnomalyClassification & RolePsychological Mechanic
+
+SCP-4666 (The Yule Man)Keter, Base StalkerStalks sheltered players from outside windows, vanishes when stared at, escalates into roof knocks and extinguishing exterior torches before breaching from blind spots.
+
+SCP-096 (The Shy Guy, Incident 096-1-A)Euclid, Gaze Paranoia & Apex JumpscareWeeps quietly in the snowfields. Direct unblocked line of sight to its face triggers a 5-second agitation scream, then relentless pursuit to the brink of death.
+
+SCP-1529 (King of the Mountain)Euclid, Hypnotic WatcherStalks isolated survivors in open or high terrain. Prolonged eye contact causes Hypnotic Freeze, locking movement while false messages of warmth appear as hypothermia sets in.
+
+SCP-5140 (EVEREST / The Frozen Dead)Keter, Uncanny AmbushDisguised as an ice-pierced corpse. Motionless while watched, but creeps closer and drains body heat the moment you look away.
+
+SCP-323 (Wendigo Frost Host)Euclid, Audio MimicMimics whispers, footsteps, and creaking doors in the fog to lure players out of warm zones, and is drawn to mechanical crank noise in open areas.
+
+Core Systems
+
+1. Sanity & Body Heat
+
+- Warm safe zones: campfires, soul campfires, torches, lanterns, and lit furnaces project a 6-block warm radius that halts freezing and steadily restores both Body Heat and Sanity.
+
+- Escalating psychological tiers:
+
+- Sanity 75-50: phanto

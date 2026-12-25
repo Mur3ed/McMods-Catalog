@@ -1,0 +1,99 @@
+Plus
+
+This version was created because the previous one was just a script, which limited us in many ways. In contrast, this is an addon version, meaning it includes both behavior and resource files. It also modifies vanilla mobs to make them stronger and more powerful.
+
+You can still download the script version, which doesn't modify vanilla mobs, from here; however, it's weaker and will no longer be maintained.
+
+Dynamic Difficulty | MCPEDL
+
+This version does not disable achievements, and the execution time was changed from every tick to every 60 to 240 ticks. This may cause mobs to take longer to upgrade, but it helps reduce lag during execution.
+
+Attention:
+
+This script/addon is not designed to work with other addons by default. If you want to make it compatible with your favorite weapons or armor addon, follow these steps:
+
+Open the config.js file of the addon using Visual Studio, Notepad, or, if you're on Android, an app like Acode.
+
+Add the weapon IDs to the Weapons section as follows:
+
+"ID": damage,
+Example:
+
+"epictools:quartz_sword": 20,
+
+export const baseDamage = {
+"epictools:quartz_sword": 20,
+"minecraft:wooden_sword": 4,
+};
+
+For armor, add the material IDs to the Armors section like this:
+
+"material id": [helmet, chestplate, leggings, boots],
+Example:
+
+"quartz": [5, 10, 8, 5],
+
+export const armorProtection = {
+"quartz": [5, 10, 8, 5],
+"leather": [1, 3, 2, 1],
+};
+
+Armor Tiers
+
+This is the level of armor that will give you protection points. Here you can add your custom armor so they can equip it.
+
+Don't forget to add their armor points in armorProtection.
+
+Threshold is the armor level.
+
+If you want to know what level of armor you would have,
+
+you must add up the ArmorProtection points of each piece you have,
+
+plus 0.4 points for each level of Protection Enchantment.
+
+example:
+
+{ threshold: 31, armor: "custom:quartz" },
+
+Here you need to add the id
+
+By editing these sections, you can make the addon compatible with other custom weapons or armor you want to use.
+
+It's very simple
+
+This addon script enhances the difficulty of your survival game in Minecraft. It detects your armor level and tool damage to make mobs, like zombies, skeletons, and creepers, more challenging. As you equip yourself better, skeletons will upgrade their bows, and zombies will upgrade their swords based on your tool damage. Additionally, mobs will receive better armor as you progress and upgrade yours.
+
+This script makes the survival experience more dynamic, as enemies scale in difficulty with your progress, ensuring a constant challenge. With every upgrade to your gear, mobs will adapt, providing a more balanced and exciting challenge
+
+How does the armor system work in this addon?
+
+This addon adjusts the difficulty of enemies based on the protection of your armor. As you upgrade your gear, mobs (zombies, skeletons, etc.) also become more challenging. Here's how it works:
+
+1. Protection for each piece of armor:
+
+Each armor type (leather, gold, iron, diamond, netherite, etc.) provides different protection values depending on the piece:
+
+- Leather: 1 for helmet, 3 for chestplate, 2 for leggings, 1 for boots.
+
+- Golden: 2 for helmet, 5 for chestplate, 3 for leggings, 1 for boots.
+
+- Chainmail: 2 for helmet, 5 for chestplate, 4 for leggings, 1 for boots.
+
+- Iron: 2 for helmet, 6 for chestplate, 5 for leggings, 2 for boots.
+
+- Diamond: 3 for helmet, 8 for chestplate, 6 for leggings, 3 for boots.
+
+- Netherite: 4 for helmet, 9 for chestplate, 7 for leggings, 4 for boots.
+
+- Turtle: 2 for helmet.
+
+2. Enhancement with enchantments:
+
+If your armor has the Protection enchantment, each level increases the protection of each piece by 0.4 points. This makes your armor even stronger, and consequently, mobs will also become stronger.
+
+3. What armor will mobs get?
+
+The addon adjusts the mobs' armor based on your total protection. Heres the reference for what armor mobs will wear based on your gear:
+
+- If your total protection is 29 or higher, mobs will get netherit

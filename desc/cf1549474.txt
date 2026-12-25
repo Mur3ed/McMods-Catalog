@@ -1,0 +1,109 @@
+Death Chest Pack
+
+Your loot stays protected even after death!
+
+The Death Chest Pack is an advanced Minecraft Bedrock addon designed to make death recovery safer and easier. Whenever a player dies, their dropped loot is collected and stored inside a personal protected Death Chest.
+
+The updated system also includes safe chest placement, owner protection, death coordinates and floating player identification, making it especially useful for survival and multiplayer worlds.
+
+Updated Features
+
+- Automatic Death Chest A Death Chest is automatically created whenever a player dies.
+
+- Automatic Loot Storage Dropped items are collected and safely stored inside the chest.
+
+- Chest Coordinates Exact Death Chest coordinates are shown so players can easily return to their loot.
+
+- Smart Air Block Detection The addon searches around the death position for the nearest suitable air block.
+
+- No Existing Block Replacement The chest will not blindly replace the block where the player died.
+
+- Valuable Block Protection Builds, ores, storage blocks and other important blocks remain protected from accidental replacement.
+
+- Owner Locked Chest Only the player who owns the Death Chest can access it.
+
+- Anti-Steal Protection Other players cannot simply open another player's Death Chest and steal the loot.
+
+- Break Protection Unauthorized players are prevented from breaking another player's protected chest.
+
+- Floating Owner Name The owner's player name appears above the Death Chest for easy identification.
+
+- RGB-Style Name Display The floating player name uses a colorful changing appearance.
+
+- Multiplayer Friendly Each player's Death Chest remains individually protected.
+
+- Safer Item Recovery Loot stored inside the chest is protected from normal dropped-item despawning.
+
+- Lightweight System Designed to provide useful functionality without unnecessary gameplay clutter.
+
+How It Works
+
+- Player dies somewhere in the world.
+
+- The addon detects and collects the player's dropped loot.
+
+- Nearby positions are checked for a suitable air block.
+
+- The Death Chest is created at the nearest safe available position.
+
+- Collected items are transferred into the chest.
+
+- A floating owner-name label appears above the Death Chest.
+
+- The chest coordinates are provided to the player.
+
+- Only the rightful owner can access and recover the protected loot.
+
+Smart Safe Placement
+
+Older Death Chest systems may simply place a chest directly at the death position. This can become dangerous when an important block already exists there.
+
+This addon instead searches for the nearest suitable air block around the player's death location and creates the Death Chest there.
+
+This greatly reduces the risk of valuable blocks, structures, ores or player builds being overwritten by the Death Chest.
+
+Personal Chest Protection
+
+Each Death Chest belongs to the player who died and created it. Other players are restricted from accessing or breaking someone else's protected Death Chest.
+
+This makes the system much more suitable for multiplayer survival worlds and servers, where loot protection is important.
+
+Floating Owner Identification
+
+Each Death Chest displays a floating label containing the owner's player name and the Death Chest identifier.
+
+The player-name section uses an RGB-style color effect, making the chest easier to recognize while giving the system a more polished appearance.
+
+Why Choose This Addon?
+
+- Automatically protects dropped loot
+
+- Displays Death Chest coordinates
+
+- Searches for nearby safe air blocks
+
+- Helps prevent important block replacement
+
+- Owner-only chest access
+
+- Protection against multiplayer loot stealing
+
+- Floating owner-name identification
+
+- RGB-style player-name display
+
+- Ideal for survival gameplay
+
+- Great for multiplayer servers
+
+- Simple and easy loot recovery
+
+Disclaimer
+
+All images used in this project are AI-enhanced for improved visual presentation and quality purposes only.
+
+Premium Credits
+
+Owner & Creator: GAVTII
+
+Crafted with care to

@@ -1,0 +1,121 @@
+Welcome to OcoPaco's coding essentials! This is an addon that greatly expands the capabiltiy of commands. Here is a list of everything this addon offers and how to use it all!
+
+========================================================================
+
+Glow Effect
+
+-------------
+
+This has been removed for now because of viberant visuals.
+
+Detect Actions
+
+----------------
+
+To use Detection Actions, simply give the player the tag 'Detect:Actions'. They will then get one of the following tags when doing one of the following actions.
+
+`Detect:Sneaking` is given when the player crouches.
+
+`Detect:Jumping` is given when the player jumps.
+
+`Detect:Sprinting` is given when the player sprints.
+
+`Detect:OnGround`r is given when the player is on the ground.
+
+`Detect:Falling` is given when the player is falling.
+
+`Detect:Gliding` is given when the player is using an elytra.
+
+`Detect:IsSwimming` is given when the player is swimming (and sprinting).
+
+`Detect:InWater` is given when the player is in water.
+
+`Detect:Sleeping` is given when the player is sleeping.
+
+`Detect:IsEmoting` is given when the player is emoting.
+
+example: title @a[tag=Detect:Sneaking] actionbar You Are Sneaking!
+
+Detect Coords
+
+----------------
+
+After giving a player the tag `Detect:Coords` and then add the scoreboards `DetectXCoord` , `DetectYCoord` , and `DetectZCoord`. Each players coords will be put on these scoreboards. The example below will give you slow falling if your Y level is above 100.
+
+example: effect @a[scores={DetectYCoord=100..}] slow_falling 1 1
+
+Detect Rotation
+
+----------------
+
+After giving a player the scoreboard Detect:Rotation, their rotation will be put on the scoreboard DetectX and DetectY
+
+Detect Momentum
+
+----------------
+
+After giving a player the scoreboard Detect:Momentum, their momentum will be put on the scoreboard DetectMomentum.
+
+Kill Detection
+
+---------------
+
+Start by making a scoreboard named "Detect:Kills". Whenever someone gets a kill, they will get one on this scoreboard. Below is an example of how to detect it in a command.
+
+example: title @a[scores={Detect:Kills=1..}] actionbar You got a kill
+
+Teams
+
+--------
+
+If you want teammates to not be able to hit each other, give them the tag "team1". Any player with the "team1" tag cannot hit another with the "team1" tag. This goes up to "team24". Even things like arrows bounce off!
+
+example: /tag @a add team2
+
+Custom Nametags
+
+--------------------
+
+Giving someone a tag starting with "nametag:" will give them a new nametag. Typing "@s" will say the players nametag. The example below will give everyone a red nametag.
+
+example: /tag @a add "c[Red] @s"
+
+NametagOverride
+
+--------------------
+
+Works the exact same as custom nametags, BUT overrides the username when a player sends a message in chat.
+
+example: the tag "nametagOverride:Sercret Player" will make the players username in chat appear as "Secret Player"
+
+Item Use Detection
+
+----------------------
+
+After giving someone the tag `Detect:ItemUse`, they will get the tag `UsedItem:` followed by the item they used every time they use said item. (UsedItem:''minecraft:diamond_sword'') The example below will give an iron ingot when using iron_ore.
+
+example: /give @a[tag=UsedItem:minecraft:iron_ore] iron_ingot
+
+(removes tag after 20 ticks)
+
+Hit Detection
+
+----------------
+
+After giving someone the tag `Detect:Hits`, they will get the tag `Detect:HitPlayer` every time they hit a player. The example below will say a player who hit another player.
+
+example: /title @a actionbar @a[tag=Detect:HitPlayer] hit a player!
+
+Was Hit Detection
+
+--------------------
+
+After giving someone the tag `Detect:WhenHit`, they will get the tag `Detect:WasHit` every time they take damage. The example below will say a player who was hit.
+
+example: /title @a actionbar @a[tag=Detect:WasHit] lost health!
+
+Projectile Hit Detection
+
+--------------------------
+
+After giving someone the tag `Detect:WhenHit`, they will get the tag `Detect:WasHitBy<entity>` every time they get 

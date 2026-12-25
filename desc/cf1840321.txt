@@ -1,0 +1,113 @@
+Border+ World Border Addon
+
+Bring the Java Edition World Border to Minecraft Bedrock! Set a border for every dimension, resize it smoothly over time, and watch an animated wall light up around your world: blue when stable, red when shrinking, green when growing.
+
+- Per-dimension borders Overworld, Nether and The End each get their own size, center and on/off switch
+
+- Animated color-coded wall blue = stable, red = shrinking, green = growing, just like Java
+
+- Smooth resizing shrink or grow the border over any number of seconds, with sine, cubic or linear easing
+
+- Solid collision wall players can't walk through it, and it ignores blocks in the way
+
+- 3 wall modes entity (solid wall), teleport (no entities, pushes players back) or off (damage only)
+
+- Warning message an actionbar warning appears when players get close to the border
+
+- Border damage players outside the border take damage after a safe buffer (Java defaults: 0.2 per block per second, 5 block buffer)
+
+- Build protection block placing and breaking outside the border is blocked
+
+- Bypass system give the border_bypass tag to make players immune, or let all OPs bypass. Spectators ignore the border automatically
+
+- In-game config menu change everything with /border:menu, no file editing needed
+
+- Saved per world your settings stay after you close the world
+
+- Command block friendly every command also works as /scriptevent border:...
+
+- Java-sized limit maximum border size is 59,999,968 blocks
+
+- Download Border.mcaddon and open it. Minecraft imports both packs automatically.
+
+- Create or edit a world, then activate Border BP (Behavior Pack) and Border RP (Resource Pack).
+
+- Enter the world and type /border:menu or /border:info.
+
+The Resource Pack is required for the animated border wall.
+
+Commands need operator / Game Director permission, except /border:info which anyone can use. Commands apply to the dimension you are standing in.
+
+CommandDescription
+
+/border:menuOpen the configuration menu
+
+/border:infoShow border info for the current dimension
+
+/border:set <size> [seconds]Set the border size (diameter), optionally over time
+
+/border:add <amount> [seconds]Grow or shrink the border by an amount
+
+/border:center [x] [z]Set the border center (empty = your position)
+
+/border:dmg <amount>Damage per block per second outside the border
+
+/border:buffer <distance>Safe zone distance outside the border
+
+/border:warning <distance>Distance where the warning starts
+
+/border:wall <entity|teleport|off>Choose the wall mode
+
+/border:ease <sine|cubic|linear>Choose the resize easing curve
+
+/border:toggleTurn the border on or off
+
+/border:resetReset all settings to default
+
+Examples
+
+- /border:set 1000 set the border to 1000 blocks instantly
+
+- /border:set 200 60 shrink to 200 blocks over 60 seconds
+
+- /border:add -100 30 shrink by 100 blocks over 30 seconds
+
+- /tag PlayerName add border_bypass make a player immune to the border
+
+SettingDefault
+
+Overworld size2000 blocks
+
+Nether size250 blocks
+
+The End size1000 blocks
+
+Border center0, 0
+
+Damage0.2 per block per second
+
+Damage buffer5 blocks
+
+Warning distance5 blocks
+
+Wall modeEntity
+
+Wall render distance96 blocks (adjustable 16192)
+
+Wall opacity80%
+
+Everything can be changed in-game with /border:menu. Advanced defaults live in scripts/config.js.
+
+- Minecraft Bedrock 1.26.0 or newer
+
+Does it affect performance? Collision entities only spawn within a few blocks of players, and the wall's render distance is adjustable in the menu.
+
+Can I translate or edit the in-game messages? Yes. The default in-game text is Indonesian. Messages are in scripts/lang.js, and menu/command texts are in scripts/ui.js and scripts/commands.js.
+
+Can the border follow a different center? Yes. Use /border:center x z, or run /border:center with no values to center it on yourself.
+
+Support & Feedback
+
+Found a bug or have a suggestion? Leave a comment or open an issue. If you use this addon in a video or server, a link back is always appreciated!
+
+Credits: Made by Nperma

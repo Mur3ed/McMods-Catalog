@@ -1,0 +1,165 @@
+BAKU TPA+
+
+Version 1.2.1 | Created by Baku
+
+BAKU TPA+ is a simple, powerful and multiplayer-friendly teleportation addon for Minecraft Bedrock Edition. Easily teleport to your friends, invite players to your location and manage teleport requests using a clean vanilla Minecraft interface.
+
+Designed for Survival Worlds, SMPs, Realms and multiplayer servers, with consent-based teleportation, configurable settings and improved teleport protection.
+
+Main Features
+
+- Teleport to other players using TPA requests.
+
+- Invite players to your location using TPA Here.
+
+- Accept or deny teleport requests.
+
+- Player selection without typing usernames.
+
+- Automatic request expiration.
+
+- Teleport countdown system.
+
+- Request cooldown and anti-spam protection.
+
+- Cancel pending requests and active teleports.
+
+- Enable or disable incoming requests.
+
+- Improved safe teleportation system.
+
+- Cross-dimension teleportation.
+
+- Clean vanilla Minecraft UI.
+
+- Designed to work without enabling cheats.
+
+What's New?
+
+- TPA Dashboard: Manage all teleportation features from a single menu.
+
+- Player Search: Easily find online players by searching their names.
+
+- Incoming Requests: View, accept or deny pending teleport requests directly from the UI.
+
+- Outgoing Requests: View and cancel your pending request.
+
+- Request Timer: View the remaining expiration time when opening a request menu.
+
+- Action Bar Countdown: View the teleport countdown above your hotbar.
+
+- Sound Effects: Receive audio feedback during teleport request interactions.
+
+- Personal Settings: Enable or disable incoming requests and sound effects.
+
+- Admin Settings: Customize teleportation settings for the entire world.
+
+- Persistent Settings: Personal and world settings are saved across sessions.
+
+- Anti-Spam Protection: Limits incoming requests to a maximum of 10 pending requests per player.
+
+All Commands
+
+/tpamenu
+
+Opens the main TPA Dashboard, where you can manage teleport requests, search players and access personal settings.
+
+/tpa
+
+Opens a list of online players. Select a player to send a request to teleport to their location.
+
+Direct command: /tpa PlayerName
+
+/tpahere
+
+Opens a player selection menu. Select a player to invite them to teleport to your location.
+
+Direct command: /tpahere PlayerName
+
+/tpaccept
+
+Accepts an incoming teleport request. You can also specify the sender's username.
+
+Example: /tpaccept PlayerName
+
+/tpdeny
+
+Rejects an incoming teleport request.
+
+Example: /tpdeny PlayerName
+
+/tpacancel
+
+Cancels your pending outgoing request or active teleport countdown.
+
+/tpalist
+
+Opens the Incoming Requests menu, where you can view and manage pending requests.
+
+/tpatoggle
+
+Enables or disables incoming teleport requests. Disabling requests also cancels existing incoming requests.
+
+/tpaadmin
+
+Opens the Admin Settings menu. This command is restricted to players with the required administrative permissions.
+
+/tpahelp
+
+Displays all available TPA commands and their basic functions.
+
+Note: If a short command is unavailable, use its full namespaced version, such as /baku:tpamenu or /baku:tpa.
+
+How to Use
+
+Teleport to a Friend
+
+- Enter /tpa in the Minecraft chat.
+
+- Select the player you want to teleport to.
+
+- Wait for the player to accept your request.
+
+- Remain still during the teleport countdown.
+
+- You will be teleported if a safe destination is available.
+
+Invite a Friend
+
+- Enter /tpahere in the Minecraft chat.
+
+- Select the player you want to invite.
+
+- Wait for the player to accept your request.
+
+- The invited player must complete the teleport countdown.
+
+- The player will be teleported to your location if it is safe.
+
+Accept or Deny Requests
+
+- Enter /tpalist or /tpamenu.
+
+- Open Incoming Requests.
+
+- Select a pending request.
+
+- Choose Accept or Deny.
+
+You can also use /tpaccept or /tpdeny directly in chat.
+
+TPA Dashboard
+
+Use /tpamenu to access the following options:
+
+- Teleport to Player
+
+- Invite Player
+
+- Incoming Requests
+
+- Outgoing Request
+
+- Cancel Teleport
+
+- Personal S

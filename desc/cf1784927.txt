@@ -1,0 +1,63 @@
+Unlimited Survival Duplikat 7 FIX
+
+Version 1.1.13 | Minecraft Bedrock Edition
+
+Overview
+
+Unlimited Survival Duplikat 7 FIX is a Minecraft Bedrock add-on designed to enhance Survival gameplay with convenient item management, unlimited survival features, and automatic equipment maintenance.
+
+Main Features
+
+- Unlimited Survival Stick: Main access item for the add-on's features.
+
+- Item Catalog: Access a variety of Minecraft items.
+
+- Block Catalog: Browse and access different building blocks.
+
+- Enchantment System: Manage enchantments through the available menu.
+
+- Ammo Refill: Automatic ammunition restoration.
+
+- Durability Repair: Automatic durability repair for compatible armor and tools.
+
+Version 1.1.13 What's New?
+
+Torch Duplication Fix
+
+- Removed torch restoration from empty inventory slots.
+
+- Prevents torches from reappearing when moved.
+
+- Prevents unwanted restoration after dropping torches.
+
+- Removed periodic torch duplication behavior.
+
+- Restores only one torch after a confirmed placement consumes the final torch in the selected slot.
+
+- Keeps the existing refill system for other supported items.
+
+Improvements
+
+- Updated torch restoration logic.
+
+- Improved inventory slot handling.
+
+- Preserved existing features and functionality.
+
+- Validated JSON files and JavaScript syntax.
+
+Technical Information
+
+- Platform: Minecraft Bedrock Edition
+
+- Package Format: MCADDON
+
+- Includes: Behavior Pack (BP) and Resource Pack (RP)
+
+- Script Language: JavaScript
+
+Testing Notice
+
+The add-on's JSON configuration, JavaScript syntax, and package structure have been checked. Full in-game testing has not yet been performed.
+
+Enjoy a more convenient Minecraft Survival experience with Unlimited Survival Duplikat 7 FIX!

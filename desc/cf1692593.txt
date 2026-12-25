@@ -1,0 +1,215 @@
+My Machine adds 12 useful machines to Minecraft Bedrock. Each machine has a different function, from automatic crafting and mining to farming, fishing, smelting, XP storage, and more.The machines are designed to make repetitive tasks easier while still keeping the gameplay simple.
+
+Video Update v1.1 :
+
+MACHINES
+
+1. AutoCraft
+
+Specifications
+
+- Fuel: Required
+
+- Storage: Up to 64 item slots
+
+- Modes: Auto / Redstone
+
+- Crafting speed: About 1 craft per second in Auto mode
+
+- Power: ON / OFF
+
+- Recipe system: Selected crafting recipes
+
+- Level: None
+
+How it works
+
+AutoCraft is a machine that automatically crafts items for you.
+
+Add the required materials and fuel, then choose the recipe you want to craft.
+
+In Auto Mode, the machine will continue crafting while it has enough materials and fuel.
+
+In Redstone Mode, the machine crafts when it receives a redstone pulse.
+
+AutoCraft can also take materials from nearby containers, making it easier to build a fully automated setup.
+
+Short Description
+
+AutoCraft lets you automate crafting. Add the materials and fuel, select a recipe, and let the machine do the work.
+
+Recipe
+
+Ingredients:
+
+- 7 Iron Ingot
+
+- 2 Redstone
+
+- 1 Crafting Table
+
+- 1 Dropper
+
+2. Block Breaker
+
+Specifications
+
+- Fuel: Not required
+
+- Activation: Redstone
+
+- Target: Block directly in front
+
+- Level: None
+
+How it works
+
+Block Breaker breaks the block directly in front of the machine when activated by redstone.
+
+It is useful for automatic farms, cobblestone generators, resource systems, and other redstone builds.
+
+Short Description
+
+Block Breaker automatically breaks blocks in front of it when powered by redstone.
+
+Recipe
+
+Ingredients:
+
+- 8 Cobblestone
+
+- 1 Iron Pickaxe
+
+3. Block Placer
+
+Specifications
+
+- Fuel: Not required
+
+- Activation: Redstone
+
+- Storage: Up to 5 item types
+
+- Storage per item: Up to 64
+
+- Level: None
+
+How it works
+
+Block Placer places blocks or supported items in front of the machine when it receives a redstone signal.
+
+You can put the items directly into the machine. A container placed above the Block Placer can also be used to refill it automatically.
+
+It can be useful for farms, redstone machines, automatic building systems, and other setups.
+
+Short Description
+
+Block Placer automatically places stored blocks and supported items when powered by redstone.
+
+Recipe
+
+Ingredients:
+
+- 8 Cobblestone
+
+- 1 Dispenser
+
+4. Bonsai
+
+Specifications
+
+- Fuel: Required
+
+- Level 1: 20 seconds
+
+- Level 2: 15 seconds
+
+- Level 3: 5 seconds
+
+- Upgrade 1: Iron Ingot
+
+- Upgrade 2: Copper Ingot
+
+- Growing media: Dirt, Sand, or Soul Sand depending on the plant
+
+How it works
+
+Bonsai automatically grows plants placed inside the machine.
+
+Different plants require different growing media:
+
+- Dirt: Tree saplings, Mangrove Propagule, Bamboo
+
+- Sand: Cactus, Sugar Cane
+
+- Soul Sand: Nether Wart, Warped Fungus, Crimson Fungus
+
+The machine uses fuel while working. Upgrading it reduces the time needed to grow plants.
+
+Short Description
+
+Bonsai is an automatic plant-growing machine. Choose the right growing material, add fuel, and let it grow plants for you.
+
+Recipe
+
+Ingredients:
+
+- 5 Cobblestone
+
+- 1 Dirt
+
+5. Cobblestone Generator
+
+Specifications
+
+- Fuel: Required
+
+- Level 1: 20 seconds
+
+- Level 2: 10 seconds
+
+- Level 3: 3 seconds
+
+- Upgrade 1: Iron Ingot
+
+- Upgrade 2: Copper Ingot
+
+How it works
+
+The Cobblestone Generator produces cobblestone automatically.Add fuel to the machine and wait for the generation process to finish. Higher levels produce cobblestone faster.
+
+Short Description
+
+Cobblestone Generator gives you a simple way to produce cobblestone automatically.
+
+Recipe
+
+Ingredients:
+
+- 6 Cobblestone
+
+- 1 Lava Bucket
+
+- 1 Water Bucket
+
+6. Fishter
+
+Specifications
+
+- Fuel: Required
+
+- Level 1: 20 seconds
+
+- Level 2: 15 seconds
+
+- Level 3: 3 seconds
+
+- Requirement: Nearby water
+
+- Upgrade 1: Iron Ingot
+
+- Upgrade 2: Copper Ingot
+
+How it works
+
+Fishter is an automatic fishing machine.Place it near water, add fuel, and let the m

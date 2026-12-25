@@ -1,0 +1,30 @@
+Unofficial add-on. Kaleidoscope Ranching is an original fan-made expansion. It is not a port of a Java mod, is not affiliated with the authors of Kaleidoscope Cookery, and is not an official Mojang or Microsoft product.
+
+Kaleidoscope Ranching turns vanilla livestock "feed twice, breed" into a ranch that needs care and pays you back. It runs on top of Kaleidoscope Cookery v1.6.6 and adds its recipes and guidebook pages through Cookery's public extension API, without changing Cookery itself.
+
+Features
+Ten animals: cow, sheep, goat, pig, chicken, rabbit, buffalo, yak, duck and goose male and female, pregnancy, and each one lies down to sleep at night with its eyes closed.
+Care and reward: feeding, brushing, affection, illness and medicine. Well-kept animals breed and produce more.
+Farm to table: butcher rack, air-drying and curing, milking and four kinds of cheese, nests and incubators, leather, wool and cloth then cook it all in Cookery's stockpot, wok and steamer (50+ dishes).
+Immersive: no text pops up on screen. Progress shows in the world: meat darkens as it dries, what's inside a workstation changes color in three stages, eggs crack as they near hatching, the incubator lamp goes dark when it's cold, and the egg candler lights the eggs to show the chick inside.
+Set it on the table: cheese wheels, pizza, stews and gratins can be placed and shared; seven drinks (milk wine, milk tea, cream cocoa, yogurt and more) can be set down and drunk in one go. You can eat even on a full hunger bar.
+Guidebook: a Ranching chapter in Cookery's guidebook covers every animal, tool, facility and food, in English, Traditional Chinese and Simplified Chinese.
+Optional integrations: Kaleidoscope Tavern (dairy drinks, milk wine in a horn cup) and Kaleidoscope Fishing Voyage (baits, fish-bone calcium, sea-salt drying).
+Requirements
+Minecraft Bedrock Edition, minimum engine version 1.26.1.
+Required: Kaleidoscope Cookery v1.6.6.
+Optional: Kaleidoscope Tavern, Kaleidoscope Fishing Voyage.
+Installation
+Install Kaleidoscope Cookery v1.6.6 first.
+Open the .mcaddon file to import it (it contains the behavior pack and the resource pack).
+In the world settings, enable both Cookery and Ranching packs.
+Back up your world first, or try it in a new world: Ranching replaces vanilla cows, sheep, goats, pigs, chickens and rabbits with its own versions.
+Notes
+Balance values may still change after more testing.
+Report problems on GitHub Issues: https://github.com/garlicpretty-creator/Kaleidoscope_Ranching_BR/issues
+::,:v1.6.6 ,;, v1.6.6
+
+License
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) , Custom License,:
+
+Kaleidoscope Ranching 2026 garlicpretty-creator. Licensed under CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode The Kaleidoscope Tavern extension SDK in scripts/api/tavern_sdk/ is under the BSD 3-Clause License. Minecraft is a trademark of Mojang Synergies AB; this is an unofficial add-on.

@@ -1,0 +1,81 @@
+Log Overload uses a 26-direction scanning system instead of the usual 6-direction detection for better compatibility with large, complex, and modded tree structures.
+
+When you break one log, the connected tree structure and surrounding leaves will be destroyed automatically, making wood gathering faster and cleaner without floating logs left behind.
+
+Unlike many tree capitator addons that struggle with oversized or unusually connected trees, Log Overload is designed to properly handle large vanilla and modded tree structures with more complex log placement and vegetation connections.
+
+How to use the mod:
+
+PC (Bedrock): Hold Shift to sneak
+
+Mobile: Use the sneak / crouch control
+
+Then you can use your fist or any type of axe to activate the mod
+
+Vanilla Minecraft (Default Trees)
+
+Modded Trees
+
+Changelog
+
+Log Overload v2.1
+
+Mangrove roots included
+
+Logs & leaves now break faster working on all vanilla and modded trees.
+
+Added a new 26-direction scanning system instead of the usual 6-direction detection for better tree connectivity and modded tree compatibility
+
+Log Overload v3.0:
+
+Breaking is now faster and more efficient.
+
+Smoother Breaking: Logs and leaves are processed per tick for less lag and smoother animation.
+
+Support for Modded Trees: Works with extra log types
+
+Log Overload v4.0
+
+New Features:
+
+Added:
+
+Warped Wart Block
+
+Nether Wart Block
+
+Shroomlight
+
+Twisting Vines
+
+Weeping Vines
+
+...to be destroyed when breaking a single log
+
+Bug Fixes:
+
+Fixed naming issues in the script and module.
+
+Log Overload v4.2
+
+Added huge mushrooms to be destroyed when breaking one block of it
+
+Improved stability and performance optimizations
+
+Important Notice:
+
+Log Overload v4.2 will remain the stable/classic version of the mod
+
+Future versions will introduce a radius based tree capitator system for larger scale destruction and faster forest clearing
+
+This mod is designed with modded tree compatibility in mind, including non-vanilla logs and leaves.
+
+Community Notes:
+
+If you are using modded trees, leaves, roots, stems, or other vegetation blocks that are not part of vanilla Minecraft, feel free to leave the mod name in the comments
+
+I may add support for compatible modded trees in future updates whenever possible
+
+Feedback, bug reports, and suggestions are always welcome.
+
+I may not update this mod very often, but I will try my best to keep it maintained.

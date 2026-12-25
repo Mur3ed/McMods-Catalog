@@ -1,0 +1,79 @@
+VV Optimizer (Vibrant Visuals Performance Tuning)
+
+Author: Unknown01
+
+Platform: Minecraft Bedrock (Android Only)
+
+Requirements: MB Loader (recommended) or patched/re-signed Minecraft APK.
+
+Overview
+
+VV Optimizer is a custom Vibrant Visuals configuration pack for Minecraft Bedrock on Android. It fine-tunes heavy rendering parameters to deliver noticeably smoother FPS while keeping the original Vibrant Visuals look intact.
+
+What Was Optimized
+
+- Shadows: Adjusted shadow distance and shadow quality in platform and shadow configs.
+
+- Reflections: Tuned reflection quality and reflection probe regeneration rates.
+
+- Atmosphere & Lighting: Balanced volumetric fog density/steps and deferred lighting settings.
+
+Installation Guide
+
+Method 1: MB Loader (Recommended Easiest & Safest)
+
+No APK editing or re-signing required. Works with an unpatched 64-bit (arm64-v8a) Minecraft installation.
+
+- Install MB Loader: Download MB Loader from Google Play (supports Minecraft Bedrock 1.26.x / v26.60+). Keep your base Minecraft app unpatched and uncloned.
+
+- Import the Pack: Open MB Loader Settings tap Import addon and select VV_Optimizer.mcpack (or open the .mcpack directly with MB Loader from your file manager).
+
+- Launch & Activate:
+
+- Go to the Home tab in MB Loader and tap Load with MBL2.
+
+- In Minecraft, open Settings Global Resources and activate VV Optimizer above other packs.
+
+- Open Settings Video, enable Vibrant Visuals, and test in a world.
+
+Note: If your Minecraft version doesn't load custom renderer JSONs through MB Loader, use Method 2 below.
+
+Method 2: MT Manager + Auto Sign (Direct Folder Replace)
+
+IMPORTANT WARNING:
+
+- Back up your worlds first (/Android/data/com.mojang.minecraftpe/files/games/com.mojang/minecraftWorlds).
+
+- Re-signing an APK changes its signature, so you must uninstall the Play Store app (after backing up worlds) before installing the signed APK.
+
+- Open assets/ in MT Manager:
+
+- Extract the pack so you can see the renderer folder.
+
+- In MT Manager, tap your single/merged Minecraft .apk on the LEFT panel choose View open the assets folder (do not go inside assets/renderer/).
+
+- On the RIGHT panel, open the folder containing your extracted renderer folder.
+
+- Add & Replace All:
+
+- Long-press the renderer folder on the RIGHT panel and tap Add to copy it directly into assets/ on the LEFT panel.
+
+- Check Replace All (and ensure Auto Sign is enabled). MT Manager will automatically overwrite only the modified files while keeping untouched vanilla files.
+
+- Install & Verify:
+
+- Back out of the APK view so MT Manager finishes auto-signing.
+
+- Uninstall the original Minecraft app (after backing up your worlds).
+
+- Tap the newly signed APK in MT Manager Install, then enable Vibrant Visuals in Settings Video.
+
+Disclaimer & Credits
+
+This pack is not copied from or associated with any other pack. It was inspired by the general idea of making Vibrant Visuals run smoother on low-end devices, but no file from another pack was taken, edited, or read. Base config values come from vanilla Minecraft, and the modifications were written with help from an AI assistant (Claude) based on my testing and adjustments.
+
+- This is an unofficial community configuration pack and is not affiliated with, endorsed by, or associated with Mojang Studios, Microsoft, or the Sodium mod project.
+
+- Base renderer configuration structures belong to Mojang/Minecraft and are subject to Minecraft Usage Guidelines.
+
+- Custom parameter tuning and documentation by Unknown01. Please credit Unknown01 if you share or build upon these configuration tweaks.

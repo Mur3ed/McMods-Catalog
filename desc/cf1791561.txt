@@ -1,0 +1,53 @@
+DPG VeinMiner by DPGCore
+
+Short Description
+
+DPG VeinMiner lets you mine connected ore blocks in one go. Activate VeinMiner with a command, break an ore, and quickly collect the entire connected vein!
+
+Full Description
+
+DPG VeinMiner is a Minecraft Bedrock add-on by DPGCore that makes mining faster and more convenient. Instead of breaking every ore block individually, you can mine an entire connected ore vein with a single mining action.
+
+Features
+
+Fast Vein Mining
+
+- Mine connected ore blocks in one action.
+
+- Save time while exploring caves and mining underground.
+
+- Supports various vanilla ores, including Coal, Iron, Copper, Gold, Redstone, Lapis Lazuli, Diamond, Emerald, Nether Quartz, Nether Gold, and Ancient Debris.
+
+Easy Activation
+
+- Enable VeinMiner whenever you want.
+
+- Disable it to return to normal mining.
+
+- Activation is managed individually for each player.
+
+Commands
+
+Activate VeinMiner
+
+- "/activateminer"
+
+- "/DPG:activateminer"
+
+Deactivate VeinMiner
+
+- "/deactiveminer"
+
+- "/DPG:deactiveminer"
+
+Important Notes
+
+- VeinMiner is disabled by default.
+
+- Use the activation command before mining connected ores.
+
+- Mining respects tool durability and normal mining mechanics where supported.
+
+- Designed for Minecraft Bedrock Edition.
+
+Created by DPGCore

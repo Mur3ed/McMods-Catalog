@@ -1,0 +1,113 @@
+Aoki Weapon Leveling
+
+Adds EXP and levels to swords, axes, the mace, bows, crossbows, and the trident. Every mob you defeat builds up EXP, and your weapons level up on their own. The higher the level, the more damage they deal.
+
+Update Log
+
+ver1.1.0
+
+ver1.1.0 Axes, Mace and English version
+
+- Axes (wooden through netherite) and the Mace now level up
+
+- English version added (separate file from the Japanese version)
+
+- Earlier versions were the Japanese version. To update a world you already play, use the Japanese file (AokiWeaponLeveling_JP). Switching a world to the English version may not carry over your weapon levels
+
+- With Magic Sword: elemental swords level up, and the weapon level is kept when you turn a sword into an elemental sword
+
+- With Magic Sword: each Magic Sword mob gives its own amount of EXP
+
+ver1.0.0
+
+- First release
+
+Full list of changes: see the Changelog of each file in the Files tab.
+
+Features
+
+- Weapon Leveling: Works on wooden, stone, copper, golden, iron, diamond, and netherite swords and axes. Higher-tier materials reach a higher maximum damage, but they also need more EXP to get there.
+
+- Mace: The Mace levels up too. It grows more slowly per level, because its smash attack is already very strong.
+
+- Bows, Crossbows and the Trident: Ranged weapons level up through the exact same system as melee ones.
+
+- Wide Mob Coverage: Every major vanilla hostile mob (zombies, skeletons, illagers, Nether, End, and bosses) has its own EXP value. Mobs that aren't on the list, including hostile mobs added by other add-ons, still grant EXP as long as they belong to the "monster" family.
+
+- Level-Up Feedback: A chat message and a sound play the moment a weapon levels up.
+
+- Lore Display: Each weapon shows its current level, the EXP needed for the next one, and its damage multiplier right in its item lore.
+
+- Level Cap: Level 10 is the maximum, so weapons never scale without limit.
+
+Working with my other add-ons
+
+When you install my other add-ons together, Weapon Leveling changes like this.
+
+Magic Sword (Magic Sword: Spells & Elements)
+
+- Elemental swords and elemental magic swords (16 in total) level up. Elemental swords grow like a diamond sword, and magic swords deal damage like a netherite sword
+
+- When you turn a leveled diamond sword into an elemental sword, or an elemental sword into a magic sword, its weapon level is kept
+
+- Each Magic Sword mob gives its own amount of EXP: from 2 for small mobs up to 15 for structure lords
+
+- Use Magic Sword 1.1.1 or newer. With Magic Sword 1.1.0, the "Level" lines and the "Engravings" lines erase each other on engraved swords (only the display is affected; levels and engravings are not lost)
+
+Installation
+
+- Double-click the .mcaddon file to import it into Minecraft
+
+- Enable the behavior pack in your world (the resource pack is added with it)
+
+Updating from an older version: earlier versions were the Japanese version, so import the Japanese file (AokiWeaponLeveling_JP) the same way. Your weapons keep their levels. If a world still uses the old version, remove the pack in the world settings and add it again.
+
+Notes
+
+- Uses the Script API (@minecraft/server). No experimental toggles needed. Minecraft Bedrock 1.21.120 or newer
+
+- There are separate Japanese and English versions in the Files tab ("Japanese" / "English"). Install only one of them
+
+Terms of Use
+
+- Do not redistribute this addon or modified versions of it. Please link to this page instead of reuploading
+
+- You are free to modify it for your own private use. Publishing or distributing modified versions is not allowed
+
+- Videos and livestreams are welcome. Please include a link to this page when you feature it
+
+Links
+
+- Guide and details (Japanese): https://aokingdom.jp/addons/aoki-weapon-leveling/
+
+- Updates on X: https://x.com/AOKNG_DOM
+
+- YouTube: https://www.youtube.com/@Kingdom-ch
+
+Aoki Weapon Leveling
+
+ver1.1.0
+
+ver1.1.0:
+
+- ()
+
+- ()
+
+- (AokiWeaponLeveling_JP)
+
+- :
+
+- :
+
+ver1.0.0
+
+-
+
+Changelog
+
+- :
+
+- : 1
+
+- :

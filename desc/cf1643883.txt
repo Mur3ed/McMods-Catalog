@@ -1,0 +1,47 @@
+Maddie's Verdant Wraith
+
+YOU MUST ENABLE THE RP AND BP, DOWNLOAD SEPERATELY WITH THE DOWNLOAD LINKS IN FILES, AND ENABLE BOTH FOR IT TO WORK. USE THE LATEST RESOURCE AND BEHAVIOR PACK DOWNLOAD LINKS IN THE FILES SECTION OF THIS PAGE!
+
+A cinematic atmosphere and spectral ambience addon for Minecraft Bedrock Version 7 (MAX)
+
+Maddie's Verdant Wraith transforms the Overworld into a hauntingly beautiful, emerald-lit world where ancient spirits linger and the night breathes. Built on Bedrock's Deferred Rendering pipeline, this addon layers a full suite of cinematic visual upgrades over a restrained, hand-tuned spectral ambience system, all without overwhelming your screen or tanking your performance.
+
+Visuals
+
+The resource pack ships with 32 authored PBR relief maps across a wide range of vanilla blocks, giving stone, wood, and brick surfaces genuine depth and texture under dynamic lighting. A 512-class soft shadow system casts smooth, graduated shadows that shift naturally with the sun and moon cycle, while emerald volumetric light tints the atmosphere with a subtle green haze that deepens at dusk. Skies use physically-based Rayleigh and Mie scattering with a custom horizon blend, producing golden sunrises, moody overcast days, and ink-dark nights. A filmic highlight rolloff prevents blown-out whites and keeps the image feeling grounded and cinematic throughout.
+
+Water receives its own dedicated treatment: 18-octave wave simulation with verdant caustic projection, high-layer reflections, and tuned particle concentrations for chlorophyll and suspended sediment, making rivers and oceans feel alive and distinctly green-tinted.
+
+Spectral Ambience
+
+The behavior pack drives a lightweight, view-aware particle system that populates the world around you in real time. Four distinct effects drift through the Overworld:
+
+Effect
+
+Behaviour
+
+Fog Banks
+
+Slow, rolling mist that refreshes every four seconds, staying low and wide in your peripheral vision
+
+Wraith Veils
+
+Translucent spectral silhouettes that drift at mid-height; a rare paired formation appears only at night
+
+Ghost Flames
+
+Soft emerald flames that flicker at standing height, occasionally accompanied by a rune burst
+
+Rune Fragments
+
+Medieval stone shards that erupt in brief bursts near ghost flame sites, roughly once per minute
+
+The system is deliberately half-rate and scan-free effects are staggered across a two-second tick interval so no single frame spawns more than one particle. Chunks that unload mid-spawn are silently skipped rather than retried, keeping the script overhead minimal.
+
+Requirements
+
+- Minecraft Bedrock 1.21.120 or later
+
+- Deferred Rendering (Render Dragon) must be enabled
+
+- Apply both the resource pack and the behavior pack to your world

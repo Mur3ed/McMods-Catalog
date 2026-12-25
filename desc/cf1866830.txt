@@ -1,0 +1,33 @@
+Facecam Paper Doll - TikTok & YouTube Live Overlay
+
+Supported Minecraft versions: Bedrock 1.21.50+ including 26.x (1.26).
+
+- Big paper doll, facecam style a large live view of your own character in a corner of the screen, framed like a streamer's facecam, instead of the tiny vanilla paper doll.
+
+- Follows your current skin and armor rendered live from your player.
+
+- Two platform looks LIVE ON TIKTOK (cyan/pink border) or LIVE ON YT for YouTube (red/white border).
+
+- Two frame shapes Square (head and shoulders) or Rectangle (head and torso). Legs are designed not to show.
+
+- Any of the 4 corners, picked through subpacks.
+
+- Designed to stay visible beyond the HUD on specific screens such as Classic inventory/crafting and chests. It does not cover every screen.
+
+- Resource pack only, no behavior pack no Beta APIs, no Allow Cheats. Client-side Global Resources pack, only you see it.
+
+- No in-game settings menu corner, platform, and shape are chosen through 16 subpacks.
+
+Facecam Paper Doll is a Minecraft Bedrock live overlay for streamers and content creators who record or stream straight from the game TikTok LIVE, YouTube, or short-form clips without a separate streaming overlay. Your character becomes the facecam.
+
+Features: 16 subpack combinations (4 corners x TikTok/YouTube x Square/Rectangle). Default: bottom right, TikTok, Square. Square is 96x96 head and shoulders, Rectangle is 96x120 head and torso. Minimum engine version 1.21.50.
+
+How to install: Import Facecam_Paper_Doll.mcpack, activate it in Settings > Global Resources (above Java Chat UI if you use it), then fully restart Minecraft. To change corner/platform/shape, open the pack's gear icon in Global Resources, pick one of the 16 subpacks (names are Indonesian: Kiri Atas=top left, Kanan Atas=top right, Kiri Bawah=bottom left, Kanan Bawah=bottom right, Kotak=Square, Persegi Panjang=Rectangle), then fully restart.
+
+Screens covered: HUD, Classic inventory/crafting, chest, anvil, brewing stand, cartography, enchanting, grindstone, horse, loom, beacon, and Pocket anvil/loom/crafter. Not covered: furnace, smithing, stonecutter, trading, books, Pocket inventory, chat, pause, and main menus.
+
+Known limitations: Long held items (swords, tridents, shields, drawn bow, swinging poses) can stick out past the border a deliberate trade-off so the character stays big and readable. Not guaranteed on servers that force their own resource pack. A big doll can cover UI underneath it. Large helmets, capes/elytra, sneaking, swimming or flying can shift the crop. Only you see it.
+
+Keywords: paper doll, facecam, streamer, TikTok, YouTube, live overlay, Bedrock, no behavior pack, HUD, UI, GUI, overlay, live, streaming, VTuber, skin, Global Resources, resource pack, MCPE
+
+Created by N3rva17 CurseForge: n3rva17 | MCPEDL: nerva17

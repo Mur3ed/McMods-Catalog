@@ -1,0 +1,77 @@
+Block Pick - Trees and Perks (Finished)
+
+To make your survival world more engaging! Attack enemies with powerful blocks! Protect yourself with defensive blocks! Or heal yourself with healing blocks!
+
+Changelog (Version 1.3.3)
+
+- Added 7 more Block Styles: Cherry Leaves, Cherry Log, Mangrove Leaves, Mangrove Log, Mangrove Root, Pale Oak Leaves, Pale Oak Log
+
+- Added 16 more Perks: Acacia Log, Cherry Log, Cobblestone, Deepslate, Dirt, End Stone, Gravel, Honey Block, Jungle Leaves, Mangrove Leaves, Netherrack, Obsidian, Sand, Sea Lantern, Spruce Log, Stone
+
+Features
+
+- Currently has 40+ Blocks: Amethyst Block, Cobblestone, Dirt, End Stone, Gravel, Honey, Jungle Log, Mushroom Stem, Netherrack, Obsidian, Pale Oak Leaves, Quartz Block, Sculk, and more
+
+- Unique Styles: Each block has its own different way of using it, some are quite powerful
+
+- Style Switching: Click on a new block to swap the block on your hand, the new block will go into your hand and the old block will replace the new block
+
+- Style Combo: If you know how each style works, you can combo some styles by activating different block combinations, making you even more powerful and dangerous
+
+- Perks: A passive ability for some certain Blocks, the ability is constantly active if you had the block in your 9th slot
+
+How to Use
+
+- Equip your 9th hotbar slot and click (mobile) / right-click (pc) or interact with a block
+
+- The block will go into your hotbar as "[Block Name] Style"
+
+- Click and hold (mobile) / right-click (pc) or use the item to activate its style
+
+Style List
+
+- Example
+
+- "Block Name" Style: "Style Name"
+
+- Cooldown: A timer for how long a style can be reuse when it activate or ended. Won't be very accurate. The shown number is when the player use the full duration of the ability.
+
+- Style: A description of the style and how it perform. Activate it by using the item. All description start with "On activate,...", and will describe from beginning to end. Numbers mention won't be very accurate.
+
+- Perk: A passive ability that keep running in the background and will trigger when the condition is met.
+
+- Sub Style: The description for a second ability inside the Block Style, currently only apply for Furnace Style.
+
+- Requirement: A weakness or blocking for certain Block Style, making it unable to be activate unless the condition is met.
+
+- Acacia Leaves Style: Surviving Instinct
+
+- Cooldown: 15s
+
+- Style: Buff the player with speed and regeneration based on adrenaline level. Upon being hit, the player will release a particle distraction to run away easily. Adrenaline level increase to max if the player keep getting hit. This ability end after 30s.
+
+- Acacia Log Style: Hunting Mark (Perk)
+
+- Cooldown: 30s
+
+- Style: Reveal all nearby enemy location by tracking them with a line of particle, repeat once a while. By looking at the enemy, the player can dash toward it and dealing damage, this has a cooldown. This ability end after 20s.
+
+- Requirement: Need enemy nearby
+
+- Perk: While crouching once, reveal how many player or mob is nearby.
+
+- Amethyst Block Style: Crystal Streak
+
+- Cooldown: 150s
+
+- Style: A sound of amethyst will keep playing as of revealing the player arrival. Buff the player with strength, speed and resistance based on killstreak level. Debuff nearby enemy with weakness once. For each kill, the player strength duration will increase. Killstreak level increase when the kill count reach certain stage with some stage rebuff the player speed and resistance. This ability end when the strength duration finish.
+
+- Requirement: Need enemy nearby
+
+- Ancient Debris Style: Juggernaut Surge
+
+- Cooldown: 75s
+
+- Style: Buff the player with resistance, strength, absorption and fire resistance while debuff with slowness. Nearby enemy got push and launch upward taking damage and fall damage. For a repeating time, nearby enemy get push and launch further taking damage. This ability end after 45s.
+
+- Perk: Buff the player with resistance overtime. The player will ins

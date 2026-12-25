@@ -1,0 +1,35 @@
+Upgrade Any Tool Level Up to 10
+
+Upgrade Any Tool makes your gear grow with you. Every block you break and every mob you defeat feeds XP into the tool in your hand pickaxes, axes, shovels, hoes, shears, swords, maces, bows, crossbows and tridents all level up to 10, gaining real enchantments and repairing themselves as they go.
+
+Features
+
+- Tools level up from use 1 XP per block broken, 5 XP per ore or ancient debris, 5 XP per hostile kill (half for other mobs) and 120 XP per boss.
+
+- Real enchantments every level each level adds the next enchantment on the tool's own path, such as Efficiency, Fortune, Sharpness, Looting, Power, Punch, Quick Charge, Piercing, Impaling and Loyalty, with the next upgrade shown in the item lore.
+
+- Self-repair every level up restores 30% of durability, and reaching the top level adds Mending.
+
+- Check your progress type /senjacraft:tool to see the level, XP and next upgrade of the tool in your hand.
+
+- Operator settings tune max level, XP rates, repair amount and announcements in game with /senjacraft:toolconfig; settings are saved in the world.
+
+- Achievement-friendly stable Script API only, no Beta APIs, no experimental toggles and no cheats required.
+
+How to use
+
+- Import Upgrade_Any_Tool_v1.0.0.mcaddon and activate both packs in your world.
+
+- Use any tool or weapon as normal it earns XP and levels up on its own.
+
+- Type /senjacraft:tool at any time to check its level and next upgrade.
+
+Requirements
+
+- Minecraft Bedrock 26.50 / 26.60
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json.
+
+Not affiliated with Mojang or Microsoft.

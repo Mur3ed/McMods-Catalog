@@ -1,0 +1,37 @@
+RAGDOLL FOR BEDROCK !
+
+CAPE PHYISC provides the most realistic cape physics in Minecraft Bedrock. Traditional cape packs employ only one bone and, thus, lack realism. With our project, you can get the most natural movements with the help of manually created 24 bone chain. We may increase it to 32 bones in future updates.
+
+Features:
+
+True Fluidity: The 24 bone skeleton will allow your cape to move, curve, and wave realistically without sharp bends.
+
+Nested Geometry: Employing custom sized nested segments, the cape will keep its coherent structure during the most intense rotations or sprinting.
+
+Dynamic Molang Logic: Our own math strings will give different behaviors to the cape depending on the player's activity:
+
+Sprinting: Lift and Drag
+
+Sneaking: Correct draping taking into account the player's crouch height
+
+Jumping/Falling: Vertical momentum.
+
+Swimming: Water resistance.
+
+Technical Specifications:
+
+Number of Bones: 24 High-Fidelity Segments
+
+Compatibility: The cape is compatible with any regular 64x32 cape textures.
+
+Optimization: Performance-tested for mobile devices.
+
+Installation:
+
+Download the .mcpack file.
+
+Import to Minecraft with double click.
+
+Apply to your Global Resources.
+
+Note: Make sure your skin uses a cape to apply the custom physics.

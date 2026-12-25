@@ -1,0 +1,217 @@
+Java Craft
+
+Bring the Java Edition gameplay experience to Minecraft Bedrock!
+
+Java Craft is a comprehensive gameplay enhancement addon that recreates and adapts Java Edition mechanics for Minecraft Bedrock Edition.
+
+Experience Java-inspired combat, shields, weapons, inventory interactions, HUD elements, mob mechanics, items, enchantments, advancements and technical features all while keeping Bedrock's original world generation and core gameplay.
+
+Features
+
+Java Combat
+
+- Java-style attack cooldown and attack strength.
+
+- Weapon-specific attack speed.
+
+- Java-inspired weapon damage.
+
+- Critical hits.
+
+- Sweeping sword attacks.
+
+- Sprint attacks and knockback.
+
+- Combat particles and sounds.
+
+- Attack strength indicator.
+
+Shields & Weapons
+
+- Java-style shield blocking.
+
+- Directional shield protection.
+
+- Shield durability mechanics.
+
+- Axe shield disabling.
+
+- Weapon-specific damage and speed profiles.
+
+- Custom weapon animations and feedback.
+
+Java HUD
+
+- Java-inspired attack indicator.
+
+- Active status effect display.
+
+- Configurable HUD styles.
+
+- Adjustable effect positions and sizes.
+
+Inventory & Containers
+
+- Java-inspired inventory interface.
+
+- Pick up and place items.
+
+- Split item stacks.
+
+- Shift-click item movement.
+
+- Collect matching items.
+
+- Drag-to-distribute item stacks.
+
+- Java-style item tooltips.
+
+- Container interaction improvements.
+
+Block Mechanics
+
+- Java-inspired block behavior systems.
+
+- Block interaction and support rules.
+
+- Block integrity and update handling.
+
+Mob Mechanics
+
+- Mob behavior enhancements.
+
+- Java-inspired mob combat.
+
+- Improved mob perception and combat states.
+
+- Experimental skeleton strafing behavior.
+
+World & Gameplay
+
+- Java-style gameplay features.
+
+- World and dimension-related mechanics.
+
+- Java-inspired coordinates display.
+
+- Death location information.
+
+- Java-style advancements and progression.
+
+Items & Enchantments
+
+- Java-inspired item mechanics.
+
+- Weapon and tool damage profiles.
+
+- Enchantment-related damage improvements.
+
+- Food and potion behavior adjustments.
+
+- Item cooldown indicators.
+
+Technical Features
+
+- Redstone inspection tools.
+
+- Technical information commands.
+
+- Performance-aware systems.
+
+- Compatibility diagnostics.
+
+- Configurable feature modules.
+
+Sounds & Visual Effects
+
+- Java-inspired combat sounds.
+
+- Critical hit and sweeping particles.
+
+- Damage feedback.
+
+- Optional camera feedback effects.
+
+Settings & Customization
+
+Java Craft includes an in-game settings menu with multiple configuration categories.
+
+Available settings include:
+
+- General
+
+- Combat
+
+- Shields & Weapons
+
+- HUD
+
+- Inventory & Containers
+
+- Blocks
+
+- Mobs
+
+- World
+
+- Items & Enchantments
+
+- Technical
+
+- Controls
+
+- Sounds
+
+- Visuals
+
+- Java Gameplay
+
+- Performance
+
+- Debug
+
+Performance Presets
+
+Choose a configuration that suits your world and device:
+
+- Java Parity: Prioritizes Java-inspired gameplay.
+
+- Balanced: Recommended default configuration.
+
+- Performance: Reduces processing overhead.
+
+- Maximum Compatibility: Designed for worlds using multiple addons.
+
+Additional options include Low-End Mode, automatic performance adjustments, particle limits, sound limits and individual feature controls.
+
+Compatibility & Technical Information
+
+- Platform: Minecraft Bedrock Edition.
+
+- Minimum declared Minecraft engine version: 1.21.0.
+
+- Script API: @minecraft/server 1.11.0.
+
+- UI API: @minecraft/server-ui 1.1.0.
+
+- Includes Behavior Pack and Resource Pack.
+
+- Modular architecture with independently configurable systems.
+
+Some Java Edition mechanics are simulated, partially supported or unavailable because of Bedrock's API limitations. Experimental features may require additional settings.
+
+Installation
+
+- Download the Java Craft .mcaddon file.
+
+- Open it with Minecraft.
+
+- Wait for both packs to import.
+
+- Activate Java Craft Behavior Pack and Resource Pack in your world.
+
+- Enable any required experimental settings.
+
+- Enter your world.
+
+- Use the Java Craft Settings item to co

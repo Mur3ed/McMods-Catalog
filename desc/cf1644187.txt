@@ -1,0 +1,28 @@
+# RAGE MODE - Behavior Pack (v1.0)
+
+Unleash your inner berserker when on the brink of death! **Rage Mode** automatically activates whenever your health drops to **2 hearts (4 HP) or below**.
+
+### Features & Buffs:
+When Rage triggers, you instantly gain:
+- **Carved Pumpkin Helmet** automatically equipped on your head.
+- **Resistance XI** Massively reduced incoming damage.
+- **Speed IV** Extreme movement speed to catch or escape enemies.
+- **Strength XVI** Devastating melee attack power.
+- **Jump Boost IV** High jump height.
+- **Instant Health** Immediate burst healing upon activation.
+
+---
+
+### Ground Slam Ability:
+While in Rage Mode, jumping or falling from **at least 4 blocks high** triggers an explosive **Ground Slam** upon landing:
+- **3x3 Block Break:** Instantly shatters non-indestructible blocks under your feet (Bedrock & Obsidian are protected!).
+- **Mob Shockwave:** Sends surrounding entities (within 5x5) flying with gradual knockback and upward momentum!
+- Explosive visual particle emitter & sound effects on impact.
+
+---
+
+### No Cooldown System:
+Rage Mode lasts for **30 seconds**. There is **no cooldown** as long as your HP remains at 2 hearts or lower, Rage will immediately re-trigger!
+
+> **Compatible with:** Minecraft Bedrock Edition 1.21+
+> **Requires:** Experimental Gameplay / Script API enabled in world settings.

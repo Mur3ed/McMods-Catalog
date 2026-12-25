@@ -1,0 +1,13 @@
+How good is your memory, really?
+
+Face an open space and type /draw:play. A black frame with a white canvas builds itself in front of you, and a pixel picture appears on it. You get a few seconds to look. Then the canvas turns white again.
+
+Now paint it back. Along the bottom of the frame sits a little palette: one square for each colour in the picture, plus a white one that erases. Tap a colour to pick it up, then tap the squares of the canvas to paint them. Tapping a square twice with the same colour clears it. Nothing to collect, nothing to place: it all works by tapping, so it is quick on a phone.
+
+Happy with it? Tap the green check block in the corner. Get it perfect and the board checks itself the moment the last square is right. Wrong squares light up in red glass, the right answer shows for a moment, and you get your stars: three for a perfect copy, two from 80 percent, one from 60. Extra squares you painted count against you, so guessing does not pay.
+
+There are 12 levels, from a red heart to a five colour rainbow, and the picture stays up for less time as you climb: 8 seconds at the start, 5 by the end. One star unlocks the next level. After that, /draw:random makes a new picture every round.
+
+Commands, no cheats needed: /draw:play, /draw:random, /draw:done checks now, /draw:stop removes the board, /draw:restart goes back to level 1. The host and operators can use /draw:off, and /draw:tap x y z lets command blocks tap the board for map makers.
+
+Good to know: the board only builds where the space is completely empty (7 blocks wide and 8 high, 4 blocks in front of you), nobody can break it during a round, and when it removes itself it only takes away its own blocks. Walk more than 24 blocks away and the round ends. If the game closes mid round, the board is cleaned up next time. Your best stars are saved per player. Achievements stay on. Script only, works with other add-ons. Works on Bedrock 1.26.50 and newer (tested on 1.26.70).

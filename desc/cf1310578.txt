@@ -1,0 +1,73 @@
+RSS-Feed
+
+About
+
+The Minecraft Bedrock RSS Reader is a script that lets players access real-time news, updates, or blog feeds directly within the game. Using this tool, you can stay informed with the latest headlines from your favorite websites or Minecraft news sources, without leaving your world.
+
+I highly recommend to check out my Github repositorie out, for the best experience and legacy versions from this plugin!
+
+How to use?
+
+- Open the menu (by sneaking and jumping at the same time, noding in spectator mode or by interacting with a stick)
+
+- Select Settings
+
+- Add a RSS Feed with it's URL & Have fun!
+
+Installation
+
+This add-on only works on a dedicated server. Other clients (consoles, phones, etc.) can join to the server after the installation.
+
+1. Get the AddOn
+
+- Download the latest .mcpack / .mcaddon here
+
+2. Prepare your World
+
+- Doubleclick the downloaded file to import it.
+
+- Launch Minecraft and open (or create) your world.
+
+- Go to Behavior Packs Available and activate RSSFeed.
+
+- Under Experiments, enable Beta APIs, then Play or Create.
+
+- Close Minecraft once its loaded.
+
+3. Prepare the Dedicated Server
+
+- Download the latest server ZIP here
+
+- Extract it to a folder and run bedrock_server.exe once (allow firewall access).
+
+- When you see Server started., close it.
+
+4. Copy Your World
+
+- Press Win + R, paste:
+
+%localappdata%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\minecraftWorlds
+
+- Copy the mostrecently modified world folder into your servers worlds directory.
+
+- Delete the default Bedrock level folder and rename your copied folder to Bedrock level.
+
+5. Set Up the Bedrock Dedicated Server
+
+- Open config/default/permissions.json in your server folder.
+
+- Replace its contents with: { "allowed_modules": [ "@minecraft/server-gametest", "@minecraft/server", "@minecraft/server-ui", "@minecraft/server-admin", "@minecraft/server-editor", "@minecraft/server-net" ] }
+
+- Run bedrock_server.exe again. You should see: Experiment(s) active: gtst Hello from RSSFeed ...
+
+6. Connect & Play
+
+- Run bedrock_server.exe
+
+- In Minecraft, either join the LAN world automatically or add your servers IP under Servers.
+
+License & Attribution
+
+This project is licensed under the MIT License. Thank you for respecting my attribution requirements and supporting this project!
+
+Thank you for respecting the license terms and supporting this project!

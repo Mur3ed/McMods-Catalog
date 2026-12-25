@@ -1,0 +1,85 @@
+# Lonely Shadow
+
+by Kreative Blocks
+
+Everyone has a shadow. Yours has been watching you for a very long time.
+
+Lonely Shadow is a horror addon with a slow, sad story. After you sleep, or after a whole day awake, your shadow appears in front of you. It copies everything you do, only a little late. Every time it returns, it is less late than before.
+
+## How it works
+
+- A solid black copy of you appears right in front of you, facing you
+
+- It copies your movement: walking, turning, jumping, crouching, sprinting, mining and placing blocks
+
+- The first time it is about 5 seconds behind you
+
+- Every day it comes back closer: 5 seconds, 3.5, 2, 0.8... and then it is no longer late at all
+
+- On the fifth appearance it copies you perfectly
+
+## The White Room
+
+When it finally catches up, you are taken to a huge white room. The shadow stands far away, perfectly still, looking at you. Then its eyes light up and it runs.
+
+## The Story
+
+The shadow has a story, and it tells it slowly. Pay attention to what it whispers to you in chat on its second and fourth visits. The final chapter is shown at the very end.
+
+It will not hurt you in a normal way. It only wants one thing.
+
+## The Ending
+
+When the shadow catches you, the screen goes black and the last chapter of the story begins. Then something happens that you have to see for yourself.
+
+After the ending, the shadow is gone for good.
+
+## Features
+
+- Works with Script API
+
+- Custom black shadow figure that copies your moves with a shrinking delay
+
+- 5 appearances over 5 days
+
+- A white room chase
+
+- A 3-chapter sad story, told in chat and on screen
+
+- Custom title logo and pack icon
+
+- Test commands for creators
+
+## Test commands
+
+Turn on cheats and type these in chat:
+
+- /scriptevent sd:appear 1 (the shadow appears with the first delay, use 1 to 5)
+
+- /scriptevent sd:room (go straight to the white room)
+
+- /scriptevent sd:ending (play only the ending)
+
+- /scriptevent sd:reset (start over)
+
+- /scriptevent sd:clear (clear the screen if something gets stuck)
+
+- /scriptevent sd:status (see your progress)
+
+- /scriptevent sd:help (all commands)
+
+## How to install
+
+1. Download the .mcaddon file and open it with Minecraft
+
+2. Create a world and turn on BOTH the Behavior Pack and the Resource Pack
+
+3. Play in Survival mode and sleep through the nights
+
+Tip: the shadow only appears if you sleep or stay awake for a full day, so just play normally. Don't try to run away from it.
+
+Warning: this addon has a scary chase, a sad story and a full-screen ending. Not recommended for people who scare easily.
+
+Note: the screen effects use the same part of the screen as some other HUD addons, so it may not work together with them (like my Heartbeat, Lungs and Sleepless addons).
+
+Bugs or ideas? Leave a comment and I will fix it.

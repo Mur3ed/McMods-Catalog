@@ -1,0 +1,154 @@
+Switch Trade
+
+Want to get different items from villager trades instead of always receiving the usual result? Switch Trade changes the items received from trades, giving you different ways to exchange items through the existing villager trading system.
+
+Each trade is fixed. Players cannot manually change individual trades themselves.
+
+What Does This Addon Do?
+
+This addon changes the trade items used by villagers.
+
+The main idea is to let you obtain items related to different villager professions without always having to provide the items normally required by that trade.
+
+It works by modifying the trade JSON files only no entity files are used.
+
+Subpacks
+
+The addon includes several different trade modes. Some are complete, while others are still being developed.
+
+1 Reverse Trade Items
+
+The main completed mode.
+
+Trade items are reversed, allowing you to exchange items in the opposite direction from the normal trade.
+
+2 Exchange Item
+
+Trades exchange items for emerald, but do not give Emeralds.
+
+3 Make Emerald
+
+Trades give only Emeralds in exchange for items, but don't give item.
+
+4 Switch Trade to Opposite Profession
+
+Switches a profession's trades to those of the opposite profession.
+
+A fun idea for pranking your friends.
+
+Table
+
+#
+Profession A
+Profession B
+Why I paired them
+Size (tiers / trades)
+
+1
+armorer
+weapon_smith
+defence offence
+5 / 18 5 / 9
+
+2
+butcher
+farmer
+meat crops
+5 / 11 5 / 14
+
+3
+cartographer
+librarian
+maps books
+5 / 31 5 / 17
+
+4
+fisherman
+fletcher
+water forest
+5 / 12 5 / 12
+
+5
+leather_worker
+shepherd
+hide wool
+5 / 12 5 / 24
+
+6
+stone_mason
+tool_smith
+stone metal tools
+5 / 9 5 / 16
+
+7
+cleric
+wandering_trader
+magic random
+5 / 11 1 / 100
+
+5 Vanilla
+
+Returns villagers to their normal vanilla trades with no trade changes.
+
+6 2026 Trades
+
+Uses the newer 2026 trade setup. Not recommended.
+
+Trade Screenshots
+
+Mason,
+
+Shepherd
+
+Tool smit,
+
+weapon smit,
+
+Librarian,
+
+Leatherworker,
+
+Butcher,
+
+Farmer,
+
+Fisherman
+
+, Fletcher,
+
+Cartography,
+
+Cleric,
+
+Armorer,
+
+wandering Trader
+
+Best Experience
+
+For the best experience, use Villager Profession Changer & Villager Trade unlocker alongside this addon.
+
+It allows you to switch a villager's profession instantly, making it much easier to access different trade sets.
+
+If you are not using Villager Profession Changer, make sure Mob Griefing is enabled so villagers can change professions and refresh their trades normally.
+
+This is a vanilla Minecraft requirement, not something added by this addon.
+
+Piglin Trades
+
+Piglin trades are not included.
+
+Piglins do not use the same trading system as villagers, so they are not supported by this addon.
+
+Version
+
+Minimum Version: 1.26.20.4
+Trade JSON Version: 1.26.20.4
+
+Future
+
+The current trades are fixed players cannot freely edit individual trades themselves.
+
+More trade-switching options may be added in future updates.
+
+This addon is focused on changing the trade results, not changing the villagers themselves.

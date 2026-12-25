@@ -1,0 +1,65 @@
+MQ's AppleSkin MQ
+
+See your saturation, compare food before eating, and keep an eye on your health in Minecraft Bedrock Edition.
+
+,,
+
+An unofficial Bedrock port of AppleSkin, the Java Edition mod by squeek502.
+
+squeek502 Java AppleSkin
+
+Add-on 2.0.7 Minimum Bedrock version: 1.21.100 (pack requirement)
+
+2.0.7 : 1.21.100
+
+See the hidden layer
+
+MQ's AppleSkin adds saturation and exhaustion overlays to the hunger bar, so you can keep track of more of your food state while exploring.
+
+,
+
+Recorded demo using the published 2.0.7 add-on. / 2.0.7
+
+Know before you eat ,
+
+Hold a food item to preview the hunger and saturation you could have after eating, along with potential health recovery. Switch between foods to compare them against your current state.
+
+,,
+
+Real in-game previews; results depend on your current hunger, saturation and health. / ,
+
+Put saturation to work
+
+The add-on also includes saturation-based fast regeneration. With natural regeneration enabled, full hunger and some saturation, health can recover faster while saturation is used up. This feature is enabled by default and can be switched off separately.
+
+,,,
+
+Recorded demo: watch health return as saturation falls. / :,
+
+Choose what you see
+
+HUD elements can be toggled individually. For example, use /mqps:hud Saturation false to hide the saturation overlay, or change false to true to show it again.
+
+HUD , /mqps:hud Saturation false ; false true
+
+Use /mqps:feature FastRegeneration false to turn off the fast-regeneration feature, or change the final value to true to enable it.
+
+/mqps:feature FastRegeneration false ; true
+
+Start playing
+
+- Import / Download the .mcaddon file and open it with Minecraft Bedrock Edition. .mcaddon , Minecraft
+
+- Enable both packs / Enable the behavior pack and resource pack in your world.
+
+- Try it in Survival / Hold an apple or steak and check the preview before eating. ,
+
+The HUD is intended for Survival and Adventure play. Back up existing worlds before adding or updating packs.
+
+HUD ,
+
+Feature illustrations are labeled. The gameplay pictures are frames from a staged Minecraft demo using the published 2.0.7 add-on.
+
+2.0.7
+
+Bedrock port / :lxhzzy Original Java mod / Java :AppleSkin by squeek502 License / :MIT

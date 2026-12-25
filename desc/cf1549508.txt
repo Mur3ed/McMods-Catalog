@@ -1,0 +1,22 @@
+This resource pack allows to change overlay color of all entities when they take damage. By default this resource pack changes it to red, as an example. There are also preset colors at settings for those who don't want to customize. Java Edition pack by SuperAnt_, Bedrock Edition by Parzival_
+
+Custom Damage Color Instructions (PC Only)
+
+This provides information on how to set up custom damage colors. Unfortunately, custom colors setup currently only work on PC. If you dont have a PC, you can DM me on Discord and Ill try to help. For PC users, make sure you have Python installed before starting: https://www.python.org/downloads/
+
+- Go to "C:\Users\YourUsername\AppData\Roaming\Minecraft Bedrock\Users\Shared\games\com.mojang\resource_packs\CustomDamage\subpacks\custom"
+
+- Find "change_color.py" then run
+
+- Get hex color codes at: https://rgbcolorpicker.com/0-1
+
+- Enter hexcode at step 2 then run Minecraft
+
+- Change resulotion settings to "Custom"
+
+- FINISH!
+
+For the original Java Version:
+Java Edition | Java Author's Profile
+
+Owner's Permission:

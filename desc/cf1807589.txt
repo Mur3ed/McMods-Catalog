@@ -1,0 +1,47 @@
+BetterHitSounds for Bedrock
+
+Make every hit feel satisfying. BetterHitSounds replaces the default attack sounds in Minecraft Bedrock Edition with a punchy custom hit sound, with no mods or add-ons needed.
+
+Features
+
+Custom hit sound whenever you land a hit
+
+Slight random pitch on every hit, so it never sounds repetitive
+
+Critical hits get their own louder, higher-pitched version
+
+Missed swings keep the vanilla sound, so only real hits play it
+
+Lightweight resource pack that only changes what you hear
+
+How to install
+
+Open the .mcpack file to import it into Minecraft.
+
+Go to Settings Global Resources and activate BetterHitSounds.
+
+Fully close and reopen the game. New sounds need a full restart to load.
+
+Notes
+
+The separate critical hit sound needs Minecraft Bedrock 1.21.130 or newer. On older versions, crits use the normal hit sound.
+
+If you hear no change, check that the pack isn't below another pack that changes sounds, and that your Players volume slider isn't at zero.
+
+Credits and original project
+
+This pack is a Bedrock port of the Fabric mod BetterHitSounds, licensed CC0 1.0 (public domain): https://github.com/hardik-verma/BetterHitSounds
+
+The hit sound comes from the original mod.
+
+Developed by super ores developer, aka Rouver Cabriana.
+
+How this project differs from the original
+
+The original is a Java Edition Fabric mod with a config screen, a combo pitch ramp, crit boost and distance falloff.
+
+This is a Bedrock Edition resource pack, so it needs no mod and no code.
+
+It only replaces Bedrock's own attack sounds, with random pitch variation and a louder, higher-pitched sound on crits.
+
+It has no settings screen, no combo system and no distance scaling, because resource packs can't do those.

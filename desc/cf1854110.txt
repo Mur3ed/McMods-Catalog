@@ -1,0 +1,57 @@
+Neon Torch Pack Glow Up Your World!
+Made by: EmperorKrishna
+Supported Versions: Minecraft Bedrock Edition 1.20.80 1.21+ (No Experimental Toggles Required)
+
+Overview
+
+Light up your caves, cyberpunk builds, gaming rooms, and survival bases with the Neon Torch Pack! This lightweight Minecraft Bedrock add-on adds 6 vibrant, craftable Neon Torches with full Light Level 15 brightness, custom 3D standing and wall-mounted models, and survival-friendly crafting recipes.
+
+Features
+
+- 6 Vibrant Neon Colors: Red, Blue, Green, Purple, Pink, and White (neon:neon_torch_red, neon:neon_torch_blue, neon:neon_torch_green, neon:neon_torch_purple, neon:neon_torch_pink, neon:neon_torch_white)
+
+- Light Level 15 Brightness: Illuminates dark areas brightly and prevents hostile mob spawns.
+
+- Cutout Neon Glow: Uses alpha_test cutout rendering with face_dimming and ambient_occlusion disabled so the neon tips stay bright from every angle.
+
+- Standing & Wall Placement: Place upright on floors or attach cleanly to North, South, East, and West walls with automatic wall-bracket geometry.
+
+- Walkable Collision: Players and mobs can walk right through torches without getting stuck.
+
+- Survival-Friendly: Instant break speed, drops minecraft:torch when broken, and auto-unlocks in your Recipe Book when you pick up Dye or Sticks.
+
+- No Experiments Needed: Works out of the box across Windows, Android, iOS, Xbox, PlayStation, and Switch.
+
+How to Craft (Crafting Guide)
+
+On a Crafting Table (33 grid), arrange 1 Dye over 2 Sticks vertically to craft 4 Neon Torches:
+text
+[ X ] <- Dye (Red / Blue / Green / Purple / Pink / White)
+
+[ # ] <- Stick (minecraft:stick)
+
+[ # ] <- Stick (minecraft:stick)
+
+- Red Dye (minecraft:red_dye) + 2 Sticks 4 Red Neon Torch
+
+- Blue Dye (minecraft:blue_dye) + 2 Sticks 4 Blue Neon Torch
+
+- Green Dye (minecraft:green_dye) + 2 Sticks 4 Green Neon Torch
+
+- Purple Dye (minecraft:purple_dye) + 2 Sticks 4 Purple Neon Torch
+
+- Pink Dye (minecraft:pink_dye) + 2 Sticks 4 Pink Neon Torch
+
+- White Dye (minecraft:white_dye) + 2 Sticks 4 White Neon Torch
+
+(In Creative Mode, find all 6 under Items Torches, or use /give @s neon:neon_torch_red.)
+
+How to Install
+
+- Open Neon_Torch_Pack.mcaddon (or import both .mcpack files) to install both the Behavior Pack and Resource Pack into Minecraft Bedrock.
+
+- In your World Settings Behavior Packs, activate Neon Torch Pack (Behavior) (which automatically links Neon Torch Pack (Resources)).
+
+- Load your world and craft or place your neon torches!
+
+Created by EmperorKrishna

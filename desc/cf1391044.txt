@@ -1,0 +1,125 @@
+1. Overview
+
+With Hostile Pet, you can collect eggs dropped by hostile mobs and hatch them into adorable mini companions. These mini mobs will follow you, protecting you and fighting by your side
+
+*Note* This addon is currently being expanded. The current version includes 15 pets. Future updates will continue to add more pets
+
+2. Features
+
+Egg Collection & Hatching
+
+- Defeat hostile mobs to collect their eggs (e.g., Zombies drop Zombie Eggs) with a 0.5% chance (up to 1% at Looting III).
+
+V1.0 Added mini versions of Zombie, Skeleton, Stray, Drowned, Bogged, Creeper, Spider, Cave Spider, Husk, Enderman
+
+V1.1 Added mini versions of Ghast, Blaze, Wither Skeleton, Piglin, and Zombified Piglin.
+
+- Some eggs, such as Skeleton, Stray, Bogged, Zombie, and Drowned, can burn if left outside in daylight
+
+The zombie egg burns when exposed to daylight
+
+- Eggs will hatch into mini mobs after 1020 minutes
+
+Taming
+
+- Each mini mob can be tamed and healed using a specific item corresponding to its type::
+
+- Mini Zombie, Mini Husk, Mini Drowned, Mini Zombified Piglin: Rotten Flesh
+
+- Mini Skeleton, Mini Stray, Mini Bogged, Mini Wither Skeleton: Bone
+
+- Mini Creeper: Gunpowder, TNT (heal)
+
+- Mini Spider, Mini Cave Spider: Same as wolf
+
+- Mini Enderman: Ender Pearl
+
+- Mini Ghast: Fire Charge
+
+- Mini Piglin: Porkchop
+
+- Mini Blaze: Blaze Rod
+
+- Once tamed, mini mobs will follow the player, protecting them and fighting alongside them
+
+Behavior
+
+- Tamed mini mobs will follow the player and defend them from hostile mobs, similar to wolves
+
+- Some mini mobs can pick up and equip items, such as Mini Zombie and Mini Skeleton variants
+
+- Ranged Combat:
+
+- Mini Skeleton, Mini Stray, and Mini Bogged can use a bow when equipped
+
+- Mini Piglin can use crossbow
+
+- Mini Drowned can use a trident for both ranged and melee attacks
+
+- Item Management: To remove an equipped item from a mini mob, put the pet into a sitting state and use a shears while sneaking
+
+- Mini Creeper: Explodes when close to a target. After exploding, it becomes vulnerable unable to move or attack and takes 1520 seconds to return to normal.
+
+- Mini Piglin: You can give it gold ingots to barter for various items
+
+Chance (%)
+Item
+
+0.26%
+Enchanted Golden Apple
+
+1.30%
+Book (Soul Speed)
+Book (Enchant Lvl 30 Treasure)
+
+2.07%
+Diamond Boots (Soul Speed)
+Potion Fire Resistance
+Splash Potion Fire Resistance
+
+2.59%
+Golden Apple
+Diamond (13)
+Ender Pearl (24)
+Dried Ghast
+
+5.18%
+String (39)
+Quartz (512)
+
+10.36%
+Obsidian
+Crying Obsidian (13)
+Blaze Powder (26)
+Leather (24)
+Golden Carrot (13)
+Nether Brick (28)
+Arrow (612)
+Gravel (816)
+Blackstone (816)
+
+3. Note:
+
+- Hitbox Warning: Mini mobs have a small hitbox and can slip through narrow gaps between blocks, so be careful when navigating your base or structures
+
+- Difficulty Recommendation: Play on Easy or higher. Some pets may despawn if played in Peaceful mode
+
+- Gamerule: Keep mobGriefing set to true
+
+4. Compatibility:
+
+- Compatible with Minecraft Bedrock Edition 1.21.130
+
+- Does not require experimental gameplay to be enabled
+
+- Compatible with most addons and works with Achievements
+
+5. Credits / Author Info
+
+- Author: Neon Cursor
+
+- YouTube Channel: Channel
+
+- Support / Donate: Patreon
+
+- Do not re-upload or modify without permission

@@ -1,0 +1,77 @@
+Essentials Menu
+
+The Ultimate Social & Moderation Overhaul!
+Take complete control of your Minecraft Bedrock server or Realm with the only management script you'll ever need. This massive update introduces a fully integrated rank system, offline mail, custom chat filters, and a dynamic TPA system. Manage everything entirely in-game through a beautiful UI without ever touching a command block!
+
+Please subscribe trying to reach 1000 subscribers all support is appreciated :)
+Check out our discord for custom rewards and special updates and early access
+
+You May Also Enjoy The Addons Below!!
+[Realm Compatible] RPG Skills & Prestige: Evolved - Minecraft Bedrock Addons - CurseForge
+
+How to Get Started
+
+- For Players: Simply type !menu in the chat to open the personal utility dashboard.
+
+- For Admins: First, give yourself the admin tag: /tag @s add Admin. Then, type !menu to access the full Admin Panel, or !staff to bypass the player menu entirely.
+
+- Quick Commands: You can also use fast chat commands like !back, !afk, !msg, and !pay!
+
+Social & Chat Systems [NEW]
+
+- Rank System & Chat Formatting: Assign ranks (Owner, Admin, Mod, MVP, VIP, Member) that display beautifully in the chat with custom color prefixes!
+
+- Offline Mailbox: Send mail to offline players. They will receive an unread mail notification the next time they join the server!
+
+- Private Messaging: Instantly DM other players using the UI or the !msg command.
+
+- Custom Nicknames: Players can set custom nicknames that seamlessly integrate into the chat filter and rank displays.
+
+- Smart AFK System: Players are automatically marked as [AFK] after 5 minutes of inactivity, or they can toggle it manually with !afk.
+
+Teleportation & Travel [NEW]
+
+- TPA System: Send Teleport Requests to other players. Targets receive a notification and have 60 seconds to Accept or Deny.
+
+- Multi-Home Expansion: The Personal Home system now scales by rank! Members get 3 homes, VIPs get 5, and Admins get 10!
+
+- The /back Command: Teleported by mistake or died? Use !back (or the UI button) to instantly return to your previous location.
+
+- Public Warps & Spawn: Admins can set public warps (like Shops or Arenas) that players can access instantly from the menu.
+
+Advanced Moderation [NEW]
+
+- Automated Chat Filter: Add banned words to a custom filter. Configure the system to automatically Censor, Block, or Warn players who violate the filter.
+
+- Warning & Auto-Punish System: Issue formal warnings to players. If they hit 3 warnings, they are auto-kicked. If they hit 5, they are automatically banned!
+
+- Timed Bans & Mutes: Ban or mute players for specific durations (e.g., 7 days or 10 minutes). The system tracks the time and auto-expires the punishments.
+
+- World Border Enforcement: Set a maximum travel distance from spawn. Any player who crosses it is safely pushed back!
+
+- True God Mode & Freeze: Completely freeze rulebreakers in place, or enable True God Mode for admins (which completely cancels incoming damage events).
+
+Complete In-Game Configuration
+
+- Manage Kits: Create, delete, and edit kits entirely in-game. Set permission tags (like VIP-only), add items, and configure cooldowns.
+
+- Server MOTD: Set a custom Message of the Day that broadcasts to players exactly when they log in.
+
+- Economy Manager: Easily set a default starting cash balance for brand-new players, view the eco leaderboard, or edit individual wallets.
+
+- Saved Announcements: Toggle the automatic server announcer, change how often it sends messages, and save broadcast templates.
+
+Important Requirements & Realms Setup
+
+For this addon to function correctly, you MUST enable Cheats and the following Experimental Option in your world settings:
+
+- Beta APIs
+
+Playing on a Realm?
+You cannot enable Beta APIs directly on an active Realm. To play with this addon on a Realm, you must do the following:
+
+- Create a new world (or download your current Realm) locally on your device.
+
+- Enable Cheats and Beta APIs.
+
+- Activate the Addon Behavior and 

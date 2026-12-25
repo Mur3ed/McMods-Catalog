@@ -1,0 +1,23 @@
+Oculumbra is a horror add-on for Minecraft Bedrock.
+
+After 5 nights, a message appears in chat: "Shadow_Stalker joined the game." The creature lurks in the darkness of caves, standing still and watching you with a single red eye. Get too close, or stay too long, and it attacks.
+
+Features:
+
+Chat message when it joins the game
+
+Spawns in caves after 5 nights
+
+Watches you before attacking
+
+Custom animations (idle, walking, attacking)
+
+Scary sound when the player dies, and the creature vanishes
+
+Spawn egg included
+
+Testing: /scriptevent go:stalker or /summon go:shadow_stalker
+
+Install: Open the .mcaddon file, then enable both packs in your world.
+
+Credits: Sound: "Ambient Horror" by Tekiyo (OpenGameArt.org, CC0)

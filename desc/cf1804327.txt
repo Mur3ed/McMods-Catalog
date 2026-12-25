@@ -1,0 +1,57 @@
+Add-on / Behavior Pack (Survival, Utility)
+
+Short description:
+
+Break any flower and get OP enchanted gear and supplies to beat the Ender Dragon. Bedrock version of the Java flower-loot mod.
+
+Full description:
+
+Flower OP Drops turns every flower into a loot box. Each flower you break drops one random maxed-enchanted gear item and 12 supply stacks, so you can go from spawn to Ender Dragon in minutes. Works with all vanilla flowers, and the flower itself still drops.
+
+Features:
+
+Works on all flowers: dandelion, poppy, orchids, allium, tulips, daisy, cornflower, lily of the valley, wither rose, torchflower, eyeblossoms, sunflower, lilac, rose bush, peony, pitcher plant, pink petals
+
+Gear drops (max-level enchants): netherite helmet, chestplate, leggings, boots, sword, pickaxe, axe, shovel, bow, elytra, shield, totem of undying
+
+Supply drops: arrows, golden apples, enchanted golden apples, ender pearls, eyes of ender, blaze rods, firework rockets, obsidian, cobblestone, water bucket, cooked beef, golden carrots, carved pumpkin, TNT, diamond blocks
+
+No experiments or Beta APIs needed
+
+Chat message "Flower OP Drops loaded!" confirms it is active
+
+How to install:
+
+Download FlowerOP.mcaddon and open it with Minecraft.
+
+Wait for "Successfully imported".
+
+Create or edit a world, go to Behavior Packs, activate "Flower OP Drops".
+
+Join the world, break any flower, and collect your loot.
+
+Compatibility:
+
+Minecraft Bedrock Edition 26.60 (tested by me)
+
+Likely works on 26.20 and newer; not for 1.21.x or older
+
+Script API: @minecraft/server 2.7.0
+
+Platforms: Android, iOS, Windows 10/11, consoles with add-on support
+
+Tags: flowers, op items, ender dragon, loot, survival, netherite, enchanted, script api, behavior pack
+
+Changelog:
+
+v1.0.3: Fixed enchantments, added pack icon
+
+v1.0.2: Updated to Script API 2.x for 26.x
+
+v1.0.0: First release
+
+FAQ:
+
+Does it work on multiplayer or Realms? It should, if the pack is active on the world or server (Aternos too if add-ons are enabled). I haven't tested this.
+
+Can I change the drops? Drop lists are in scripts/main.js.

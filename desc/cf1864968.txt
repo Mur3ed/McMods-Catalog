@@ -1,0 +1,55 @@
+Spawn Hub turns any Bedrock world into a ready-to-play server hub. Everything works from simple menus and chat commands, so players do not need to learn anything complicated.
+
+Land claims
+
+Protect your base with a claim block. Manage it with /ps, add friends with /trust and remove them with /untrust. Other players cannot build or break blocks inside your claim.
+
+Shop, market and economy
+
+- Item shop with categories, opened from a clean menu (/shop)
+
+- Player market: put the item in your hand up for sale with /sell <price> and browse lots with /market
+
+- Scrap buyer (/skup) that buys junk items for a small price
+
+- Balance, payments between players and a top of the richest players (/bal, /pay, /top)
+
+- Daily reward and daily kit (/daily, /kit)
+
+Spawn island
+
+A spawn island is generated automatically. It has a fountain, a shop stand, a daily reward block, a bridge to a PvP arena and an arch to the wild. Spawn is protected. Admins can move it (/setspawn) or rebuild it (/rebuildspawn).
+
+Auto mine
+
+A cube of stone, coal, iron, gold, emerald and diamond is built on the spawn island. Stone is the most common block, diamond and emerald are the rarest. The mine resets on a timer, warns players in advance and moves them out before it resets. A hologram above the mine shows the countdown. Admins can change ore chances, reset time and warning time in game with /mine.
+
+Travel and social
+
+/home, /sethome, /back, /warp, /wild (random teleport), /tpa requests, two personal saved points, /afk and bounties on players.
+
+Ranks and moderation
+
+Ranks with chat name tags: Player, VIP, Cool, Admin and Owner. Admins can ban, mute and warn players, read reports and edit the rules. Admins can also create holograms, edit the shop, change the side info panel and use build tools (selection wand, /build menu, /undo).
+
+Installation
+
+1. Import the .mcaddon file.
+
+2. Enable both packs (behavior pack and resource pack) in your world.
+
+3. Open config.js and set OWNER_NICK to your nickname. The first time that nickname joins the world, it becomes the owner.
+
+4. Type /menu in game, or /commands to see every command.
+
+Requirements
+
+Minecraft Bedrock 1.26.60 or newer.
+
+Notes
+
+- In-game menu and chat text is in Russian.
+
+- Admin commands need the Admin or Owner rank, or operator permission.
+
+- Bug reports and suggestions are welcome in the comments.

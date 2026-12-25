@@ -1,0 +1,55 @@
+Block & Image Video Player + MMD Dance
+
+- MMD dance (.pmx + .vmd) turn an MMD model and a dance into a dancing figure. The showcase download has one ready to play.
+
+- No experimental toggles works with every experimental option off. Cheats can stay off too.
+
+- Convert in your browser, on any OS the free web converter runs on Windows, Mac, Linux, Chromebook and phones. Nothing to install.
+
+- Open source MIT license. All the code is on GitHub.
+
+- Tested in game on Minecraft Bedrock 1.26.71 (Windows 11 PC). Phones and consoles are not tested yet.
+
+Watch videos in Minecraft Bedrock made of real blocks, or as smooth 30 fps textures (image mode), with synced sound. Flat screens, walk-around 3D holograms, and a trompe-l'oeil dancer that is repainted for your eye as you move. New in v6.48: build a cinema or an open-air live stage around your video with one command, a gaming monitor block, and Video Screens that react to redstone. Since v6.46: a Projector block that puts a screen on the wall it faces, Video Screen blocks for image mode, and Video Screen sound that fades with distance. Since v6.44: the showcase includes an MMD dance, as a figure of real blocks, a glass-case figure and a rendered video. Since v6.41: the Video Screen block place it, use it and pick a video; no commands needed, up to 16 screens with a video each, 4 playing at once. No cheats and no experimental toggles needed. Converting your own video is free and runs in your browser even on your phone.
+
+This download is the showcase: 5 demo clips (an original animated short, three 3D holograms and a dancing trompe-l'oeil figure) and the same MMD dance shown three ways (a figure of real blocks, a glass-case figure and a rendered video). To play your own video, convert it first with the free web converter or Windows app (see below) it is not an in-game video player for files on your device.
+
+Recorded in game (Windows 11): the source clip, block mode and image mode side by side.
+
+New in v6.48: a cinema and a live stage in one command
+
+Stand in a big, flat, empty area, face the way you want to build, and type one command. The venue goes up in a few seconds, the video starts and you are moved to a seat.
+
+Command
+What you get
+Flat space needed (wide deep, height)
+
+/badapple_img:stage live
+Open-air live stage, image mode: the MMD video on a 6436 screen
+113 77, 63 high
+
+/badapple_img:stage cinema
+Cinema, image mode: the MMD video on a 6436 screen
+87 88, 61 high
+
+/badapple:stage cinema
+Cinema, block mode: the animated short on a 12872 screen of real blocks
+158 129, 107 high
+
+/badapple:stage live
+Open-air live stage, block mode: the animated short on a 12872 screen
+200 114, 113 high
+
+A venue never replaces blocks: if anything is in the way, nothing is built and the chat tells you where the first block is. The buildings are inspired by a famous 1927 movie palace in Hollywood and a hillside amphitheatre in Los Angeles, without their names or logos. Only operators can use the command, and the building stays until you break it yourself.
+
+A gaming monitor for your desk (image mode). Take a Monitor from the Items tab, place it, use it and pick a video. It is wider than one block, so leave one block free on its left, right and above.
+
+New shapes. The Video Screen is now a light-beam pedestal and the Projector has a real lens that points at the wall. Blocks you already placed change by themselves.
+
+Redstone and effects. A Video Screen placed next to a redstone signal plays while the signal is on. In the block's menu, Effects and redstone also has light that follows the picture, particles and directional sound (all off by default).
+
+Recorded in game (Windows 11, Minecraft 1.26.71). The desk, the wall, the benches and the pedestals were built for the pictures; the add-on builds only the venues.
+
+Good to know before you download
+
+- Your own videos must be converted first with the free web converter (it works on phones too) or the Windows app. The add-on can't open video files stored on your 

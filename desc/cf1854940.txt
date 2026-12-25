@@ -1,0 +1,57 @@
+Anderluster (Bedrock)
+
+A creature that won't let you alone.
+
+A few of you asked for a Bedrock version of my Java mod, so here it is. It's a horror add-on: no new blocks or biomes, it just makes the night a lot less safe. Creatures show up on their own after sunset, and once they do you can't really ignore them.
+
+The Anderluster
+
+Tall (3.4 blocks), floats, goes through stuff and can't be pushed. It spawns near you at night and hunts you.
+
+It has 7 phases and looks different in each one. It breathes, knocks and screams, with sounds coming from all around, so headphones help. It breaks doors too, so closing one won't save you.
+
+When it shows up you get a message on screen: "SHOOT IT FAST! Before it transforms". Take too long and it turns into something worse. In some phases it knocks and a 3, 2, 1 countdown starts. Sneak and use a bed, stay still, and it leaves. If you don't, it kills you.
+
+So you're building at night, everything goes quiet, you hear breathing right behind you and the warning pops up. Shotgun or bed? Pick fast.
+
+The Knocker
+
+It shows up outside your glass windows and knocks. It needs glass near you to appear, and only one can be around at a time. It stares at you through the window, knocks, cracks the glass and breaks it. Glass walls and sleeping don't mix.
+
+The shotgun
+
+You need something to fight back, so there's a craftable shotgun:
+
+```
+
+I I I
+
+P F _
+
+P _ _
+
+```
+
+(I = iron ingot, P = planks, F = flint and steel)
+
+Around 30 damage up close (enough to kill a player), dropping to 6 at 24+ blocks. Range is 26 blocks and one shot can hit up to 4 targets. There's a short delay between shots and it breaks after 5, so don't waste them. It has its own shoot animation and sound.
+
+How often they show up
+
+Only at night. The Anderluster roughly every 20-40 minutes of real time, the Knocker every 15-25. Beds and glass houses start to matter: one saves you, the other is a weakness.
+
+Spawning
+
+Spawn eggs are in the creative inventory (search "Anderluster" or "Knocker"). With cheats on you can also use:
+
+/summon anderluster:anderluster
+
+/summon anderluster:knocker
+
+/give @s anderluster:shotgun
+
+To start an event right away: /anderluster:spawn anderluster (or knocker). /anderluster:stop ends it.
+
+Requirements
+
+Minecraft Bedrock 1.21.100 or newer. No Forge or GeckoLib.

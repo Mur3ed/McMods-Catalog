@@ -1,0 +1,84 @@
+New in 2.2.1: the fairy model
+
+Where to find it
+Right-click your Sprite Settings item (the colorful cog). The menu now has a Model button.
+
+/ Two models
+
+- Cube: the glowing cube with orbiting corner cubes. This is the default.
+
+- Fairy: a tiny fairy girl with blonde hair, a dress, and light-blue wings.
+
+Your choice is saved per player, so it only changes your own Sprite. Shes no bigger than the cube form.
+
+Colors
+Her dress and wings change color just like the cube does:
+
+- ore colors when she finds an ore
+
+- red when danger is near
+
+- your chosen idle color, or random
+
+Wings and the Animations toggle
+The old Corner cubes switch is now Animations:
+
+- In cube form, it turns the orbiting corner cubes on or off.
+
+- In fairy form, it turns the wing flapping on or off. With it off, her wings stay still.
+
+Her wings flap fast when shes alarmed and slowly while she rests.
+
+Sleeping
+When she sleeps she dims and shuts her eyes.
+
+Where she looks
+She faces whatever shes scouting. When she has nothing to look at, she faces you.
+
+Sprite: Your Companion Fairy
+
+Meet Sprite, a tiny slightly annoying glowing fairy who lives in your back and looks out for you.
+
+She stays tucked away until something comes within 10 blocks. Then she slips out, flies over, and hovers beside it while a small panel shows you what she found. When its gone, she zips back and disappears into your back again, ready to reappear the next time she detects something. When you stand still for a while, she comes out to play: she explores, gets curious about the world around you, watches you work, and even falls asleep.
+
+Sprite is inspired by Navi, the fairy companion from The Legend of Zelda: Ocarina of Time. Like Navi, she hides at your side and flies out to things worth noticing.
+
+Getting more eggs
+
+Put 1 Glowstone Dust in a Stonecutter to get 1 Sprite Spawn Egg. If you already have a Sprite, using another egg does nothing and the egg stays in your inventory.
+
+Where she goes
+
+Idle: shes hidden inside your back, with her glow turned off. Something detected: she appears, flies to it, and hovers around it.
+
+Its gone (mined, killed, or out of sight or range): she flies back to you and vanishes into your back again.
+
+She flies like a real fairy: blocks stop her, so she hovers at the face of an ore set into a wall instead of sinking into it.
+
+What she looks for
+
+She picks one target at a time, in this order:
+
+1. Mobs. Hostile mobs come first, then passive ones.
+
+2. Ores. Only ores that are actually exposed, meaning she has a clear line of sight to them.
+
+She cannot see through walls, and she doesnt track other players, so she stays quiet around your friends.
+
+With several ores in range, Sprite targets the closest visible one and sticks with it until its mined, then moves to the next. Connected ores of the same kind count as one vein (Iron Ore 8). Mobs always come first.
+
+The panel (HUD)
+
+While shes out, a panel on the right side of your screen shows:
+
+Mobs: the name and health hearts. If several hostile mobs of the same kind are nearby, it shows a count, like Zombie 3. Big mobs with more than 10 hearts (Iron Golem, Wither, Warden...) also show their real HP in red, like Iron Golem 60/100. She also displays Mob speed like Speed: 9.7 b/s. The speed is in blocks per second.
+
+Ores: the icon, the name and the vein size, like Iron Ore 8. The count shrinks as you mine. The panel disappears as soon as she turns back to you.
+
+Her personality
+
+After about 30 seconds of standing still with nothing to scout, Sprite slips out of your back in a little puff and drifts in a slow loop around your right shoulder. She glows softly and her corner cubes orbit slowly. About every 80 seconds she swells up and settles back, like a breath. The moment you move she tucks back into your back, and if she spots a mob or ore she drops everything and flies to it. After a target she waits another 30 seconds before coming out again.
+
+While shes out, every 3060 seconds she does something on her own:
+
+Curious: she d

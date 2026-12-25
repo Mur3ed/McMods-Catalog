@@ -1,0 +1,155 @@
+More Ways to Get XP
+
+A Minecraft Bedrock addon that adds many new ways to earn XP; through built-in activities (crops, sprinting, hitting entities, etc.) and fully custom events you can create yourself in-game via forms, no behavior pack editing required.
+
+Features
+
+- 15 built-in XP events you can turn on/off and set the XP amount for (crops, sprinting, hitting entities, etc.) no typing needed beyond a form or one command.
+
+- Custom events, set up your own "get XP for [doing something] to [a specific mob/block]" rule using a simple in-game form.
+
+- Everything is configured through in-game forms (/xpform), the same kind of pop-up menu you see for shops or settings in other addons. A manual command (/xpset) is also available for built-in events if you prefer typing.
+
+- Settings are saved permanently in the world, they survive closing and reopening the world, or restarting the server.
+
+- XP orbs appear right at the center of the block or entity, not awkwardly stuck at the edge.
+
+Built-in Events
+
+Event
+What triggers it
+Default
+
+crops
+Harvesting a fully grown crop
+ON, 24 XP
+
+any_block
+Breaking any block
+OFF, 11 XP
+
+sprinting
+Currently sprinting
+OFF, 11 XP
+
+jumping
+Currently jumping
+OFF, 11 XP
+
+sleeping
+Currently sleeping
+OFF, 11 XP
+
+swimming
+Currently swimming
+OFF, 11 XP
+
+climbing
+Currently climbing a ladder or vine
+OFF, 11 XP
+
+every_morning
+Every in-game morning
+OFF, 11 XP
+
+standing_on_iron_block
+Standing on an iron block
+OFF, 11 XP
+
+hitting_entity
+Hitting any mob/entity
+OFF, 11 XP
+
+killing_entity
+Killing any mob/entity
+OFF, 11 XP
+
+open_the_door
+Opening a door
+OFF, 11 XP
+
+sneak_near_iron_golem
+Sneaking near an iron golem (within 5 blocks)
+OFF, 11 XP
+
+eating
+Eating any food
+OFF, 11 XP
+
+facing_villager
+Looking directly at a villager (within 8 blocks)
+OFF, 11 XP
+
+Heads up: any_block, hitting_entity, and killing_entity are global, turning them on applies to every single block/mob, no exceptions. If you only want XP for something specific (e.g. only killing zombies, not every mob), use a Custom Event instead, see below.
+
+You configure these either through the form (/xpform set) or by typing a command (/xpset), pick whichever is easier for you.
+
+Custom Events
+
+Custom events let you target something specific instead of "every block" or "every mob". There are 4 types to choose from when creating one via /xpform add:
+
+Type
+What it means
+
+hitting_entity
+Get XP for hitting one specific kind of mob (e.g. only zombies)
+
+killing_entity
+Get XP for killing one specific kind of mob
+
+breaking_block
+Get XP for breaking one specific kind of block (e.g. only diamond ore)
+
+standing_on_block
+Get XP for standing on one specific kind of block
+
+Each custom event needs the specific block/mob's typeId (explained below) and a name of your choosing so you can recognize it later in the list (/xpform own).
+
+Understanding "typeId"
+
+A typeId is just Minecraft's internal name for a block or mob, the same name you'd see when using commands like /give or /summon. It always looks like minecraft:something, for example:
+
+- minecraft:zombie (a zombie)
+
+- minecraft:cow (a cow)
+
+- minecraft:diamond_ore (diamond ore block)
+
+- minecraft:emerald_block (emerald block)
+
+Commands
+
+/xpform <set|add|own|delete>
+
+The main command, every option here opens an easy-to-use pop-up form, you don't need to type anything else after this.
+
+Option
+What it does
+
+set
+View & edit the 15 built-in events (turn on/off, set XP amount)
+
+add
+Create a new custom event
+
+own
+View & edit the custom events you've already created
+
+delete
+Remove one or more custom events
+
+/xpset <event> <min> <max> <enable>
+
+A manual command for configuring built-in events only, if you'd rather type a command than use the form.
+
+/xpset <event_name> <min> <max> <true or false>
+
+Examples:
+
+/xpset crops 3 5 true
+/xpset sprinting 1 2 true
+/xpset any_block 1 1 false
+
+- <event_name> must be one of the 15 built-in events listed in the table above (typed exactly, e.g. crops, sprinting).
+
+- <min> and <max> are whole numbers, the amo

@@ -1,0 +1,85 @@
+Simply Dynamic Light - V3.1.0
+
+Simply Dynamic Light is an advanced dynamic lighting engine designed for Survival & Addon Compatibility. Hold any light source and the world around you lights up in real time no player.json, no conflicts.
+
+Why Choose This Addon?
+
+V3.0.0 is a complete rewrite focused on multiplayer reliability, deeper customization, and long-term maintainability. The entire codebase has been rebuilt from scratch into a clean modular architecture faster, more stable, and ready for the future.
+
+Features
+
+- Real dynamic lighting from held items in main hand and off-hand.
+
+- Light emission from dropped items on the ground.
+
+- Mob light emission: Blazes, Magma Cubes, Glow Squids, Allays, Charged Creepers, and more.
+
+- Burning entities emit light while on fire.
+
+- Custom Light Items: add any item with a configurable light level, off-hand support, and underwater flag.
+
+- Custom Light Mobs: assign a light level to any mob, including modded ones.
+
+- Per-player light toggle each player can disable their own light independently.
+
+- Double-Sneak gesture to move items to/from the off-hand.
+
+- Right-Click Offhand Swap: optional alternative to double-sneak right-click any light item to move it to/from the off-hand instantly. Disabled by default.
+
+- Action Bar indicator showing your current light level while holding a light source.
+
+- Ghost Light Fixer: cleans up bugged light blocks in a 15-block radius.
+
+- Visual settings menu no commands needed.
+
+- Performance presets: Quality, Balanced, and Performance modes.
+
+- Full multiplayer support with no light flickering between players.
+
+Feature Showcase
+
+How to Configure
+
+You don't need to memorize commands. Open the settings menu in two ways:
+
+- Config Item: Right-click (or hold screen) with the Config Item in your inventory.
+
+- Chat Command: Type /scriptevent dl:menu at any time.
+
+Admins can use /scriptevent dl:reload to hot-reload config without restarting the world.
+
+Inside the menu:
+
+- Adjust update speed with Quality / Balanced / Performance presets, or set a fully custom interval.
+
+- Toggle individual features: Mob Light, Dropped Items, Action Bar, Double-Sneak, Right-Click Offhand Swap, and more.
+
+- Manage Custom Light Items and Custom Light Mobs add, edit, or remove entries.
+
+- Fix Ghost Lights and toggle your Personal Light on or off.
+
+Technical Specifications
+
+Built for stability and maximum compatibility:
+
+- No player.json: 100% compatible with addons that modify the player animations, custom armor, furniture, and more.
+
+- Shared Light Registry: A global position registry prevents multiplayer conflicts. Light blocks are only removed when the last player tracking them moves away no flickering.
+
+- Smart Scan Radius: Optimized 24-block entity scan to minimize CPU load on servers.
+
+- Multi-dimension: Works in Overworld, Nether, and End.
+
+- Modular Architecture: Clean codebase split into core / features / ui / utils layers for reliable updates.
+
+- Compatible Version: Works on Minecraft Bedrock 1.21.300+.
+
+Support
+
+Simply Dynamic Light is 100% free.
+
+Creating quality code takes time. If you enjoy the addon:
+
+Support us on Ko-fi (Click Here)
+
+Simply Dynamic Light Memorie Studio

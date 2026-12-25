@@ -1,0 +1,71 @@
+Java Combat Pro Minecraft Bedrock 1.26+
+
+Real Java 1.9+ Combat + Java Chat Zero Experimental Toggles!
+
+Switch between Java & Bedrock Combat anytime, toggle live attack info, and customize your HUD using simple /jc commands.
+
+Main Features
+
+Attack Cooldowns & Crosshair Indicator
+
+- Real Java weapon speeds (Swords, Axes, Trident, Pickaxes, Shovels, Hoes & Mace) + hotbar swap cooldown
+
+- Air-Swing Reset & live Crosshair Attack Bar with glowing Sword+Plus Ready icon
+
+- True spam-click nerf rapid clicking deals weak damage and removes Bedrock spam knockback
+
+Sweeping Edge (Sword Sweep)
+
+- Full-charged Sword hits trigger an animated crescent slash arc hitting nearby mobs in front
+
+- Damage scales automatically with Sharpness enchantments
+
+Java Axe Damage + 5-Second Shield Stun
+
+- Heavy Java Axe damage (Wood/Gold 7 Stone/Copper/Iron/Diamond 9 Netherite 10)
+
+- Disables blocking Shields for 5 seconds + true 1.5x Java Crits & Sprint Knockback
+
+- (Note: Vanilla Bedrock tooltips still display +6, while actual hits deal full Java damage.)
+
+Java Chat UI & Custom Combat SFX
+
+- Moves HUD chat neatly to the bottom-left + dark translucent chat window with message history
+
+- Includes 6 custom combat SFX (Strong hit, Weak tap, Crit, Sweep, Sprint Knockback, Shield Break)
+
+Commands (/jc or !jc)
+
+Works in Survival Mode Without Cheats!
+
+CommandWhat It Does
+
+/jc on / /jc offSwitch between Java & Bedrock Combat anytime
+
+/jc debugToggle live attack info (damage comparison in chat)
+
+/jc statsView held weapon speed, cooldown & perks
+
+/jc barShow / Hide the Crosshair Attack Bar
+
+/jc sweepToggle Sword Sweep Attack ON / OFF
+
+/jc soundsToggle Custom Combat SFX ON / OFF
+
+/jc helpShow all commands (also works with !jc)
+
+How to Install
+
+- Download and open Java_Combat_Pro.mcaddon to auto-import both packs
+
+- Enable Java Combat Pro in Behavior Packs & Resource Packs
+
+- Load your world Zero Experimental Toggles needed!
+
+More Packs by YashGameplay
+
+- Max FPS Boost & Optimizer
+
+- Rem Animated UI (Re:Zero)
+
+- YashGameplay's CurseForge Profile (Night Vision, PvP Packs & Utility Addons)

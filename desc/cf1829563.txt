@@ -1,0 +1,101 @@
+DimGuard - Lock the Nether and the End on your server by RG42X
+
+Ever opened a new server and watched someone rush to the Nether in the first ten minutes? Or had the End beaten before the big event you were planning?
+DimGuard lets you decide when players can travel. Lock a dimension from the admin panel and it stays closed until you open it again. No commands to remember, no cheats, nothing complicated.
+
+Achievements stay enabled No cheats No experimental toggles Worlds, Realms & Servers
+
+What it does
+
+- Nether portals won't light flint and steel and fire charges simply don't work on the obsidian frame. Players see your message instead.
+
+- The End stays sealed Eyes of Ender can't be placed in the End portal frame.
+
+- No sneaking in an old portal, the lava trick, a dispenser... if someone still makes it through, they're sent right back to where they were standing, safe and next to the portal.
+
+- Already inside? anyone who was in a dimension when you locked it goes back to their spawn point.
+
+- Nether and End are separate lock one, both, or none.
+
+- Operators can always pass the lock is for players, not for you.
+
+Your message, your style
+
+Forget the boring "not available" text. Players see exactly what you write, right above their hotbar, with a soft sound.
+
+Message
+When it shows up
+
+Nether
+Someone tries to light a Nether portal
+
+End
+Someone tries to place an Eye of Ender in the frame
+
+Return
+Someone got through and was sent back. Write {dim} and it turns into "Nether" or "End".
+
+The message editor is made to be easy:
+
+- Color buttons 17 colors, each one shown in its own color so you know what you're picking.
+
+- Bold and italic with one tap.
+
+- Mix colors as you write type & plus a letter (like &c for red). Works on phone and console, where the symbol is hard to type.
+
+- Preview after every change you see the message with its real colors before saving.
+
+- Test it on screen see it in your own action bar exactly like players will.
+
+- Reset went too far? Go back to the original text with one button.
+
+How to open the panel
+
+- DimGuard Admin item in the creative inventory (Items tab), with an enchantment glint. Only operators can use it; anyone else just gets a polite "operators only".
+
+- Command /rg42x:dimguard no cheats needed, operators only.
+
+Test mode
+
+Here's the funny part: you're the operator, so DimGuard lets you through.
+Turn on Test mode in the panel and the lock applies to you like any other player, so you can check everything on your own. It turns off by itself when you leave the world.
+
+Installation
+
+- Download the .mcaddon file and open it. Minecraft imports it automatically.
+
+- Create or edit a world Behavior Packs activate DimGuard (the resource pack is added with it).
+
+- Grab the DimGuard Admin item from the creative inventory, or type /rg42x:dimguard, and lock what you want.
+
+Requirements
+
+- Minecraft Bedrock 1.21.100 or newer.
+
+- Works on Windows, mobile, consoles, Realms and dedicated servers.
+
+- No experimental toggles needed.
+
+FAQ
+
+Does it disable achievements?
+No. It uses no cheats and no experimental features.
+
+Is anything locked when I install it?
+No. Both dimensions start open. Nothing changes until an operator locks one.
+
+Does it delete portals?
+No. Portals stay where they are. While a dimension is locked they just won't let players through.
+
+Can regular players use the admin item?
+No. Even if someone in creative grabs it, only operators can open the panel.
+
+What language is it in?
+The admin panel is in Spanish. The messages players see are yours, so write them in any language you want.
+
+More content at rg42x.com Version 1.0.0
+
+DimGuard - Bloquea el Nether y el End en tu servidor por RG42X
+
+Te ha pasado que abres un servidor nuevo y a los diez minutos alguien ya esta en el Nether? O que matan al dragon antes del evento que tenias preparado?
+Con DimGuard tu decides cuando se puede viajar. Bloqueas una dimension desde el panel y se queda cerrada hasta que tu la vuelvas a abrir. Sin comandos raros, sin trucos, 

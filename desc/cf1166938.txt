@@ -1,0 +1,15 @@
+The rotator (aka a turntable or spinner) is a simple block that is able to rotate the blocks above it to the left or the right.
+
+The direction can be adjusted by interacting with the block.
+
+The rotator will activate via redstone
+
+When spinning slime or honey blocks, all adjacent block are also able to be moved!
+
+Rotators have a turn limit of 24 blocks.
+
+Note that if a block is rotated into an unmoveable block it will break, this can create some interesting farms like this!
+
+Crafting:
+
+Outdated Trailer:

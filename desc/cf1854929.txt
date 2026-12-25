@@ -1,0 +1,39 @@
+Senja Wing Harness
+
+Stop choosing between protection and flight. Senja Wing Harness lets you wear your elytra in the back accessories slot while your chestplate stays equipped so you keep your armor and still take to the skies.
+
+Features
+
+- Back-Slot Elytra wear the elytra in the back accessories slot (provided by the Novelty addon) instead of the chest slot.
+
+- Keep Your Chestplate your chestplate stays equipped while you fly. No more swapping armor for wings.
+
+- Simulated Flight Physics jump in mid-air to start gliding; steer with your view direction and gain speed by diving, just like a real elytra.
+
+- Firework Boost use a firework rocket while gliding for a burst of speed.
+
+- Real Durability the elytra still wears down while gliding, and Unbreaking still protects it.
+
+- Visible Wings a 3D elytra model renders on your back while you wear it.
+
+- Vanilla Slot Still Works an elytra worn in the normal chest slot keeps working as usual.
+
+- For Other Add-ons developers can enable flight for their own items or tags through the senjacraft:register_tag / senjacraft:register_chestplate scriptevents, and items tagged flight:enable_flight also enable flight.
+
+Requirements
+
+- Minecraft Bedrock 1.21.70 or newer (Windows, Android, iOS).
+
+- The Novelty addon is required it provides the back accessories slot.
+
+- Enable the Beta APIs experimental toggle when you create the world.
+
+- Note: flight uses simulated physics, not the vanilla gliding mechanic, so it may feel slightly different from a normal elytra.
+
+How to use
+
+- Install this add-on together with the Novelty addon.
+
+- Put an elytra into the back accessories slot.
+
+- Jump in mid-air to start gliding. Use a firework rocket for a boost.

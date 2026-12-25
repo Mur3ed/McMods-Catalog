@@ -1,0 +1,127 @@
+Echo Relic
+
+Leave an echo of yourself behind and let it fight for you.
+
+What is Echo Relic?
+
+Echo Relic adds a single, powerful, craftable relic to Minecraft Bedrock Edition. Right-click it and a ghostly copy of yourself appears behind you. The echo follows you, draws nearby monsters toward it and hits back far harder than you do. After 12 seconds it fades away in a burst of purple particles.
+
+Each relic is a limited resource: it has only 5 uses and then crumbles to dust, so you have to craft a new one. Use it wisely!
+
+In one line: craft the relic, right-click, get a see-through copy of yourself that tanks and kills for you for 12 seconds.
+
+Features
+
+- Echo Relic item enchantment glint, stack size 1, 8-second cooldown, only 5 uses (shown on the durability bar).
+
+- Ghost copy of the player a full player-shaped model (with skin overlay layers) that looks like you, shown see-through like a faint watercolor ghost.
+
+- Per-player skins every player can get their own echo skin using the built-in skin slots (classic and slim arm models supported).
+
+- Monster magnet hostile mobs go after the echo, giving you room to fight, flee or reposition.
+
+- Hits hard the echo deals 327% more damage than your own most recent hit (see the stats below).
+
+- Follows and defends you the echo walks with you and fights what attacks you.
+
+- 12-second lifetime it stays for 12 seconds or until it is defeated (20 health), then disappears with purple particles.
+
+- Atmosphere soft mystical sound, purple particle burst and aura, and a chat message when the echo is created.
+
+- Crafting recipe no commands needed in survival.
+
+- Simple & lightweight one item, one entity and one small script. No complex AI.
+
+How to get it
+
+Crafting recipe (crafting table):
+
+Amethyst Shard
+Ender Pearl
+Amethyst Shard
+
+Diamond
+Echo Shard
+Diamond
+
+Amethyst Shard
+Ender Pearl
+Amethyst Shard
+
+4 Amethyst Shards, 2 Ender Pearls, 2 Diamonds and 1 Echo Shard (found in Ancient Cities).
+
+Command: /give @s echo_relic:echo_relic
+
+A spawn egg for the echo entity is also available in Creative mode for testing (echo_relic:player_echo).
+
+How to use
+
+- Hold the Echo Relic and right-click.
+
+- Your echo appears slightly behind you. You hear a soft chime and see purple particles.
+
+- The echo follows you, attracts nearby monsters and attacks them.
+
+- After 12 seconds (or when it is defeated) the echo disappears in a purple burst.
+
+- Wait for the 8-second cooldown, then summon again until the relic's 5 uses run out.
+
+Stats
+
+Echo Relic
+
+Identifier
+echo_relic:echo_relic
+
+Uses
+5 (breaks afterwards; unlimited in Creative)
+
+Cooldown
+8 seconds
+
+Stack size
+1
+
+Player Echo
+
+Identifier
+echo_relic:player_echo
+
+Lifetime
+12 seconds
+
+Health
+20 (10 hearts)
+
+Scale
+0.95
+
+Damage
+About 4.27 your most recent hit (327% more). Example: you hit for 2 hearts the echo hits for roughly 8.5 hearts. If you have not hit anything in the last 30 seconds, it assumes a 2-heart hit.
+
+<small>The bonus damage ignores armor and does not apply to players.</small>
+
+Make the echo look like YOU
+
+The pack ships with 9 skin slots in the resource pack at textures/entity/skins/skin_0.png to skin_8.png. Slots 04 use the classic (Steve, 4px arms) model; slots 58 use the slim (Alex, 3px arms) model.
+
+- Take your skin as a 6464 PNG.
+
+- Replace one of the slot files with it. For the see-through ghost look, remove every other pixel (a checkerboard pattern) from the skin before using it.
+
+- Open scripts/main.js in the behavior pack and link your gamertag (lowercase) to that slot:
+
+const SKIN_BY_NAME = {
+"yourgamertag": 1,
+"yourfriend": 2,
+};
+const DEFAULT_SKIN_SLOT = 1; // used for players who are not listed
+const DAMAGE_MULTIPLIER = 4.27; // 327% more damage
+
+Heads-up: the included skins are only placeholders (Steve-like characters). The pack does not read a player's live skin automatically skins come from the slots above.
+
+Installation
+
+- Download the .mcaddon file and open it with Minecraft both packs import automatically.
+
+- Create or edit your world and

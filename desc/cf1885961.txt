@@ -1,0 +1,99 @@
+Holo Workshop v1
+
+Made by Hamzah
+
+Crafting in Minecraft becomes something you can see and touch. Set items down on a glowing 33 pad and they float above the table as spinning 3D holograms. When the pattern matches a real recipe, the finished item appears above the pad and the lamps turn green. Tap the table to craft it.
+
+Features
+
+Holo Crafting Table
+
+- Real 3D holograms. Items on the pad use their own vanilla textures, with over 800 textures covered.
+
+- Aim-based placement. Tap the exact square you want. Sneak-tap places a whole stack.
+
+- Over 1,200 vanilla recipes. Shaped (including mirrored), shapeless, and tag-based, such as any planks.
+
+- Result preview. The hologram shows what you'll get and how many.
+
+- Bulk crafting. Craft once with a tap, or as many as your stacks allow while sneaking.
+
+- Rotation-aware pad. The grid is read from the first player's point of view, so recipes look the way you build them.
+
+- Keeps item data. Named and enchanted items keep their data on the pad.
+
+- Container returns. Milk, water and lava buckets and honey bottles leave their empty container behind.
+
+- Wear armor instantly. Sneak-craft armor to equip it straight away.
+
+- Safe to break. Break or blow up the table and everything on it drops.
+
+Holo Smelter
+
+- Three spots: smelt, fuel, output.
+
+- Automatic. It runs by itself, using the vanilla furnace recipes.
+
+- Progress hologram. A floating preview shows the percentage, and the vent glows while it burns.
+
+- Easy collection. Tap a side with an empty hand to collect.
+
+Holo Blueprint (recipe book)
+
+- Search any recipe by name.
+
+- "What can I craft now?" lists recipes you can make from your inventory.
+
+- Auto-fill. Pick a recipe while aiming at a table and the items are pulled from your inventory onto the pad.
+
+- Settings for sounds, hints, motion and more.
+
+Comfort features
+
+- Aim guide: green sparks show where a tap works, red where it doesn't.
+
+- Sweep fill: hold use and drag across the pad to fill empty spots.
+
+- Smooth motion: items glide into place, and ingredients fly into the result when you craft.
+
+- First-use hints for new players, which can be turned off.
+
+- World hologram limit that operators can set for weaker devices.
+
+How to use
+
+- Craft the blocks.
+
+- Holo Crafting Table: redstone, glass, planks and sticks.
+
+- Holo Smelter: cobblestone, redstone and a furnace.
+
+- Holo Blueprint: book, redstone and lapis.
+
+- Set items down by tapping the glowing squares with an item. Tap with an empty hand to take items back.
+
+- Craft by tapping any side of the table with an empty hand. Sneak to craft as many as you can.
+
+Installation
+
+- Download and open the .mcaddon file. Minecraft will import both packs.
+
+- Create or edit a world and enable both the Behavior Pack and the Resource Pack.
+
+- If the blocks or holograms don't appear, check the world's Experiments settings and enable any required toggles.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.70 or newer.
+
+- Uses the Script API, so scripting must be available in your world.
+
+Notes
+
+- Some special vanilla recipes (banners, maps, suspicious stew) aren't included.
+
+- The smelter gives no XP, and every smelt takes the same time.
+
+- Hoppers and automation aren't supported.
+
+- Please report bugs or suggestions in the comments. Include your Minecraft version and what you did just before the problem.

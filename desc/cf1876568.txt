@@ -1,0 +1,91 @@
+ApexCore All-in-One Bedrock SMP Add-on
+
+Created by HexoLord
+
+ApexCore adds a complete SMP server system to Minecraft Bedrock Edition using clean Chest GUIs, with no Beta APIs or experimental toggles required.
+
+How Features Work
+
+Server Shop & Potions (/shop, /sell)
+
+Type /shop to open the Chest GUI shop with 8 categories: Ores, Farming, Combat, Building, Mob Spawners, Enchants & Potions, Special, and Redstone. Inside Enchants & Potions, you can browse max-level Enchanted Books or 36 real vanilla Drinkable, Splash, and Lingering Potions. Tap any item to buy x1, x16, x64, or a custom amount, or use /sell to sell items from your inventory.
+
+Smart Spawners
+
+Buy any of 25 mob spawners from /shop and place them down. They generate mob loot and XP automatically with zero lag. Right-click a placed spawner with the same spawner to stack it (sneak to stack your whole hand). Right-click the spawner to open its GUI, view unlimited multi-page 54-slot loot storage, collect XP, take items, or sell everything at once. Spawners can only be mined with an Iron, Diamond, or Netherite Pickaxe.
+
+Land Claims (/claims)
+
+Buy a Golden Shovel and Inspector Stick inside /claims. Right-click two opposite corners with the Golden Shovel to claim your land (minimum 4x4, up to 5 claims). Tap inside any claim with a Stick to see the Gold and Glowstone corner borders. Use /claims to teleport to your claims, expand them, switch between Public and Private mode, trust or untrust friends, buy more claim blocks, or unclaim for a full refund.
+
+Crates (/crates, /opencrate)
+
+Use /crates to preview rewards and buy physical Crate Keys across 5 tiers (Wooden, Iron, Gold, Diamond, and Mythic Netherite). Once you have keys in your inventory, use /opencrate to open 1 key or open all keys at once.
+
+Veinminer (/vein)
+
+Use /vein to buy Veinminer time (+5 min, +30 min, or custom minutes) and get the Vein Pickaxe and Vein Axe. Simply mine any ore or chop any tree normally to break the entire vein or tree automatically no crouching required.
+
+Homes, Bank, RTP & TPA
+
+- Homes (/home, /sethome): Save up to 3 homes and teleport back anytime from the Homes GUI.
+
+- Random Teleport (/rtp): Instantly teleport to a safe random location in the Overworld.
+
+- Teleport Requests (/tpa): Send teleport requests to other online players.
+
+- Bank (/bank, /balance): Deposit or withdraw money safely between your wallet and bank.
+
+- Animated Scoreboard: Live right-side scoreboard displaying your key player stats.
+
+Commands
+
+/shop [search] - Open Server Shop
+
+/sell or /sellgui - Sell items from inventory
+
+/vein - Open Veinminer menu
+
+/crates - Open Crate Key Shop
+
+/opencrate - Open your Crate Keys
+
+/claims - Manage Land Claims & buy Claim Blocks
+
+/claimprivate - Toggle Private/Public on your current claim
+
+/trust <player> - Trust a player in your claim
+
+/untrust <player> - Remove a trusted player
+
+/unclaim - Remove your current claim (full refund)
+
+/home [name] - Open Homes GUI or teleport to a home
+
+/sethome [name] - Set a home at your location
+
+/rtp - Random teleport in the Overworld
+
+/tpa - Send a teleport request
+
+/bank - Open Bank menu
+
+/balance - Check your balance in chat
+
+/menu - Open ApexCore quick menu
+
+/smphelp - View all commands
+
+Installation
+
+1. Download and import ApexCore.mcaddon into Minecraft Bedrock Edition.
+
+2. Activate both ApexCore [Behavior] and ApexCore [Resource] in your world settings.
+
+3. No Experimental Toggles or Beta APIs are needed.
+
+Credits
+
+Created by HexoLord.
+
+Chest UI powered by Chest-UI (Herobrine64 & LeGend077, CC-BY-4.0).

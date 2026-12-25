@@ -1,0 +1,92 @@
+Show who is streaming, recording or away right above their head. Advanced Status is a lightweight utility for Minecraft Bedrock SMPs, Realms and roleplay servers: automatic AFK detection plus special statuses for content creators.
+
+Built on the stable Script API for Minecraft Bedrock 1.26.60+ no Beta APIs, no experiments.
+
+What's New in v1.1.0
+
+- No Beta APIs required the add-on now runs on the stable game API.
+
+- Slash commands replace the old ! chat commands: /status:afk, /status:stream, /status:rec, /status:online, /status:menu.
+
+- Smarter AFK looking around now counts as activity too.
+
+- Status memory survives relogs leave while AFK and your Streaming / Recording status comes back next time.
+
+- Fixed: the 1.0.1 packs had mismatched versions (the Resource Pack could fail to load).
+
+- The add-on no longer replaces the vanilla player entity.
+
+- Menus in English and Ukrainian.
+
+Chat prefixes were removed: the stable game API does not allow add-ons to change chat messages. Statuses are shown on nametags above players' heads.
+
+Features
+
+- Auto-AFK a player who does not move or look around for 2 minutes is marked AFK; any movement brings them back.
+
+- Status memory streaming and went AFK to grab a snack? Your Streaming status comes back automatically.
+
+- Creator statuses [Streaming] (purple) and [Recording] (red) above your head.
+
+- Two ways to control it a menu on the Clock, or slash commands.
+
+- Server announcements when someone goes AFK or returns.
+
+How to Use
+
+Menu
+
+Hold a Clock and use it (right-click / long press), then pick a status.
+
+Commands
+
+Command
+Status
+
+/status:stream
+Streaming (purple)
+
+/status:rec
+Recording (red)
+
+/status:afk
+AFK right now
+
+/status:online
+Back to Online
+
+/status:menu
+Open the menu
+
+Commands work for every player and do not need cheats.
+
+Installation & Requirements
+
+- Open the .mcaddon Minecraft imports both packs.
+
+- Enable the Behavior Pack and the Resource Pack in your world.
+
+- Done no Beta APIs or experiments required.
+
+Requirement
+Details
+
+Game version
+Minecraft Bedrock 1.26.60 or newer
+
+Experiments
+None stable Script API only
+
+Multiplayer
+Realms, dedicated servers, LAN
+
+Vibrant Visuals
+Compatible
+
+***
+
+Community
+
+Beta builds, bug reports and voting on new features:
+
+Found a bug or have an idea? Leave a comment updates are driven by your feedback.

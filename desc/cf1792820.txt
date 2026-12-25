@@ -1,0 +1,107 @@
+OPEN SONG PACK STUDIO
+
+Free browser-based music importer
+
+Version 2.9.01 Minecraft Bedrock 1.26.40 minimum
+
+Bring your own music into Minecraft Bedrock with the retro MZ-RH1 Hi-MD Player, inspired by the portable audio experience of the early 2000s.
+
+Import your favorite songs using the free Song Pack Studio web tool, record them onto colorful MiniDiscs, build your personal music library, and listen privately or share your music with nearby players. Customize wearable headphones and earphones with your favorite colors, fits, and armor stats.
+
+The add-on ships with no songs. You provide your own audio, and Song Pack Studio converts it into Minecraft-compatible song packs.
+
+What's New in v2.9.01
+
+- Support for multiple song packs in the same world.
+
+- Improved song identification and automatic duplicate handling.
+
+- Native TTML lyrics support.
+
+- Progressive word-by-word and character-by-character lyric highlighting.
+
+- Simultaneous vocals and synchronized background lyrics.
+
+- Expanded Song Suggestions system with an operator inbox.
+
+- Personal request tracking and request history.
+
+- No song request cooldown.
+
+- Improved Request Song interface.
+
+- Increased speaker range from 16 to 24 blocks.
+
+- Craftable blank MiniDisc recoloring.
+
+- Improved audio and lyrics importing on iOS/iPadOS.
+
+- Adjustable audio conversion quality.
+
+How It Works
+
+- Craft: Make a blank MiniDisc, a MiniDisc Recording Deck, and an MZ-RH1 Hi-MD Player at a crafting table.
+
+- Import: Open Song Pack Studio and import your audio files with optional LRC, enhanced LRC, or TTML lyrics.
+
+- Install: Import the generated Songs add-on into Minecraft and enable both its Behavior Pack and Resource Pack alongside Retro Music Player.
+
+- Record: Interact with the MiniDisc Recording Deck, choose a song, and burn it onto a blank MiniDisc. The disc retains its original shell color.
+
+- Play: Use the MZ-RH1 to equip it in your offhand, then sneak + use with a recorded MiniDisc to load the song.
+
+The Music Player
+
+Enjoy a nostalgic music player interface with customizable colors and convenient playback controls.
+
+- Play, pause, stop, previous, and next controls.
+
+- Shuffle and Sequential play orders.
+
+- Repeat mode to loop your current song.
+
+- Search, rename, sort, and reorder songs through Manage Playlist.
+
+- Store up to 300 loaded tracks per music player.
+
+- Automatically advance to the next track.
+
+- Volume controls from 0% to 100% in 20% increments.
+
+- 36 customizable window color presets, including pastel and light colors.
+
+- Animated playback visualizer.
+
+- Scrolling titles for longer song names.
+
+- Private listening and public speaker modes.
+
+The visualizer is a decorative animation and does not measure the actual audio frequency spectrum. Paused tracks restart from the beginning when resumed.
+
+Multiple Song Packs
+
+Build and expand your music collection without replacing your existing song packs.
+
+The updated Song Pack Studio allows you to create independent song collections, assign recognizable pack names, and configure pack priorities.
+
+Select New pack identity when creating an additional collection. Enable both generated packs for every collection you want to use, then reopen your world.
+
+- Support for up to 16 registered song pack identities.
+
+- Up to 1,000 songs per song pack, subject to device and data limits.
+
+- Automatically combined song libraries.
+
+- Content-based song identification using SHA-256 fingerprints.
+
+- Identical audio files can be recognized even when their filenames differ.
+
+- Automatic duplicate resolution using song pack priorities.
+
+- View registered collections through Installed Song Packs.
+
+- Compatibility with existing legacy song packs.
+
+Removing a song pack does not automatically delete your recorded MiniDiscs or saved playlist entries. Its songs become unavailable until the original pack or a compatible replacement is restored.
+
+Re-encoded or modified audio files may receive different song IDs. Song Pack Studio includes a legacy ID pres

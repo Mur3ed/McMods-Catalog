@@ -1,0 +1,121 @@
+DPG T.P.A Player Teleport Request Add-on
+
+DPG T.P.A by DPGCore
+
+Want to teleport to your friends in Minecraft Bedrock? DPG T.P.A makes it easy!
+
+Send teleport requests to other online players, let them accept or deny your request, and teleport to them after a short 3-second countdown. With an interactive menu and player search system, connecting with friends has never been easier.
+
+Interactive TPA Menu
+
+Open the DPG T.P.A menu using either command:
+
+- "/tpa"
+
+- "/dpg:tpa"
+
+Both commands open the same easy-to-use teleport menu.
+
+Player Search System
+
+- Search for online players by username.
+
+- View available online players.
+
+- Select a player to send a teleport request.
+
+- Quickly find your friends.
+
+- Cannot send a request to yourself.
+
+Teleport Requests
+
+Send a TPA request to another player.
+
+The target player receives a notification with two options:
+
+- Accept Accept the teleport request.
+
+- Deny Reject the teleport request.
+
+3-Second Teleport Countdown
+
+When a player accepts your request:
+
+- A 3-second countdown begins.
+
+- The requester receives countdown notifications.
+
+- After the countdown, the requester teleports to the target player's location.
+
+- The target player stays at their current location.
+
+Request Management
+
+- View incoming TPA requests.
+
+- View outgoing TPA requests.
+
+- Cancel pending requests.
+
+- Receive notifications when requests are denied or canceled.
+
+- Requests expire after 60 seconds.
+
+- Invalid or duplicate requests are prevented.
+
+Smart Request Handling
+
+- Online player validation.
+
+- Self-request protection.
+
+- Duplicate request prevention.
+
+- Disconnect handling.
+
+- Countdown cancellation if a player leaves.
+
+- Safe handling of expired requests.
+
+Chat Notifications
+
+All messages use the DPG T.P.A prefix for a clean and organized experience.
+
+Examples:
+
+- TPA request sent!
+
+- Player accepted your request.
+
+- Teleporting in 3 seconds...
+
+- Teleport successful!
+
+- Your request was denied.
+
+- Your request expired.
+
+Commands
+
+Command| Function
+"/tpa"| Open the DPG T.P.A menu
+"/dpg:tpa"| Open the DPG T.P.A menu
+
+No separate accept, deny, or cancel commands are required. All actions are available through the interactive menu.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.100 or newer.
+
+- DPG T.P.A Behavior Pack.
+
+- Required Script API capabilities enabled.
+
+Creator
+
+DPGCore
+
+Make teleporting between friends simple with DPG T.P.A!
+
+Send requests. Accept invitations. Teleport together.

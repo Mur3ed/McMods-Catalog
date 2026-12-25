@@ -1,0 +1,87 @@
+Arborea: Bushy Leaves
+
+Arborea replaces vanilla leaves with custom 3D blocks while keeping vanilla logs, saplings and survival mechanics.
+
+It adds procedural tree generation, biome-based foliage colors, falling leaf particles, custom leaf decay and tree felling.
+
+Commands
+
+All commands work without cheats.
+
+/a:particles [on|off]
+
+Toggles falling leaf particles for the current player. Without an argument, displays the current state.
+
+Default: on. The setting is saved per player.
+
+/a:particles_amount [low|default|high|xhigh]
+
+Controls the number of falling leaf particles displayed.
+
+low = 50% default = 100% high = 200% xhigh = 300%
+
+Without an argument, displays the current level. The setting is saved per player.
+
+Permission: Available to all players.
+
+/a:treecapitator [on|off]
+
+Toggles tree felling for the entire world. When disabled, logs break individually, just like vanilla.
+
+Default: on. The setting is saved per world.
+
+Permission: Operators only.
+
+Features
+
+3D Leaves
+
+Leaves use custom geometry built with the Bedrock 1.26.20 block format. Each block has a solid 161616 core surrounded by tilted foliage planes that extend beyond its sides, creating fuller and more layered canopies.
+
+Every leaf block has two geometry variants with horizontal or vertical foliage planes. Trees randomly select one during generation, adding visual variation even between trees of the same type.
+
+Biome-Based Colors
+
+Grayscale textures use Minecraft's native foliage tinting to match the surrounding biome.
+
+Procedural World Generation
+
+Every Arborea tree is generated procedurally. No structure files are used, either during world generation or sapling growth.
+
+Each tree has an equal chance of using either foliage orientation. The generator also adds extra tall grass after terrain generation, without interfering with tree placement.
+
+Saplings grow naturally at the vanilla pace and respond to the randomtickspeed game rule. Bone meal also works on all supported saplings.
+
+Falling Leaf Particles
+
+Arborea uses scripts to recreate vanilla falling leaf particles for its custom blocks. Particles appear when the block below a leaf is air or water.
+
+Performance: Particles are limited to visible leaves within 32 blocks and inside the player's field of view. Occlusion checks prevent particles from appearing through walls, hills or roofs. The system also adjusts particle counts based on graphics settings, including Vibrant Visuals, and low-memory devices.
+
+Per-player settings: Each player controls their own particle visibility and amount without operator permissions or cheats.
+
+Script-Based Leaf Decay
+
+Since Bedrock does not apply leaf decay to custom blocks, Arborea implements its own system through the Script API.
+
+Performance: Decay checks use a queue with a per-tick limit on block reads, preventing large trees from causing performance spikes.
+
+Tree Felling
+
+Breaking a log from a naturally grown Arborea tree with an axe causes the logs above the cut to fall.
+
+Axe only: Works with any axe, including axes from other addons. Breaking logs by hand or with other tools only removes the targeted block.
+
+Natural trees only: Only trees whose logs connect to naturally generated Arborea leaves of the same species can be felled. Vanilla trees and log structures are unaffected.
+
+Player builds are protected: Logs placed by players are tracked and never felled, even when connected to a natural tree.
+
+Controlled felling: Only logs above the broken block fall, leaving the stump intact. Logs break one layer at a time with vanilla particles, sounds and drops. The remaining canopy then decays.
+
+Mega trees: All four logs in a row of a 22 trunk must be broken to fell the tree. Breaking a branch does not trigger felling.
+
+Neighboring trees: Connected branches do not cause neighboring trees to fall.
+
+Safety checks: If the system cannot reliably identify a complete tree due to unloaded chunks or an excessively large connected forest, felling is canceled. Trees never fall partially.
+
+Du

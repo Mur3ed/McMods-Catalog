@@ -1,0 +1,18 @@
+Economy + Shop + Auction House
+A full server economy for Minecraft Bedrock. No experiments, no resource pack, just drop it in.
+Earn money, buy anything, sell your loot, and trade with other players through simple menu screens.
+Features
+/shop: buy any item in the game, including items from other add-ons. Browse 11 categories or search by name, with a quantity slider and live balance.
+/sell: sell the item in your hand, all of one item, pick from your inventory, or sell all stackables at once. Damaged tools sell for less, and enchanted or renamed items are protected from accidental sale.
+/auction (/ah): list items at your own price for 24 hours, 48 hours or 7 days. Other players can browse, search and buy. You can cancel listings, and sales are paid out even if you're offline. Expired items are held for you to claim.
+Bundles: the contents are read, so they sell and auction with everything inside.
+Money: /balance, /pay <player> <amount>, /baltop. New players start with $500.
+Admin: /addmoney, /setmoney, and /setprice <item> <buy> [sell] to change any price in game.
+Works everywhere: slash commands and chat commands (!shop, !sell, !ah, !bal).
+Configurable
+Start balance, shop sell ratio (40%), auction fee (5%), listing limits and all default prices are in two small script files.
+Known limits
+Shulker boxes can't be sold or auctioned because the game doesn't let scripts read their contents.
+Potions, books, banners, maps, fireworks and leather armor can't be auctioned for the same reason.
+Bundle support needs Minecraft 1.26.40 or newer. A compat build is included for older versions.
+Requirements: Minecraft Bedrock 1.26+, scripting enabled (it is by default).

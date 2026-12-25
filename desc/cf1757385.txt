@@ -1,0 +1,113 @@
+# SMP Essentials+ (DonutSMP style)
+
+**Summary (for the CurseForge "summary" field):**
+
+A complete DonutSMP-style SMP for Bedrock: shop, sell, auction house, orders, crates, RTP, TPA, homes, teams, bounties, sidebar and more. All with menus. No experiments needed.
+
+---
+
+## Description (paste in the CurseForge description)
+
+Turn any world, Realm or server into a **DonutSMP-style SMP** in one click. Everything works with **menus** (type `/menu`), everything is **configurable in game** by admins, and no experimental toggles are needed.
+
+### Economy
+
+- `/shop` 8 categories + a **Shard Shop** (admins can edit everything in game)
+
+- `/sell` sell your whole inventory, your hand, or item by item. `/worth` shows prices
+
+- `/ah` **Auction House** with pages, sorting, search, your listings and expired items
+
+- `/orders` **buy orders**: ask the server for items, other players deliver them and get paid
+
+- `/bal`, `/pay`, `/baltop`, `/coinflip` money, payments, leaderboard and 50/50 bets
+
+- **Shards**: earned in the AFK zone (`/afk`) and by killing players
+
+### Crates & rewards
+
+- `/crates` Common, Rare and Legendary crates with an opening animation
+
+- `/daily` daily reward with a streak bonus
+
+- Starter kit for new players
+
+### Teleports
+
+- `/rtp` random teleport in the Overworld, Nether or End (safe spot search)
+
+- `/spawn`, `/afk`, `/warp`, `/back`
+
+- `/home`, `/sethome`, `/delhome`, `/homes`
+
+- `/tpa`, `/tpahere`, `/tpaccept`, `/tpdeny`, `/tpacancel`
+
+- 5 second warmup, cancelled if you move or take damage
+
+### PvP & players
+
+- **Combat tag**: no teleport during a fight, combat loggers are killed when they come back
+
+- `/bounty` put money on someone's head
+
+- `/stats` + leaderboards (money, kills, playtime, shards)
+
+- `/team` teams with home, team chat (`/tc`), no friendly fire, tag above the head
+
+- `/dm` + `/r` private messages
+
+- `/vault` private storage
+
+- `/settings` toggle the sidebar, TPA requests and private messages
+
+### HUD
+
+- **Personal sidebar** on the right: money, shards, kills, deaths, playtime, team, bounty, combat timer
+
+- Money in the player list, health under names
+
+### Special items (creative inventory Equipment)
+
+- **Wolf Bow** every shot summons **100 tamed wolves**
+
+- **TNT Rod** drops **70 lit TNT** where you look
+
+- Both are also hidden in a **buried treasure chest** far from spawn!
+
+### For admins
+
+`/smpadmin` opens the admin panel: server name and IP on the sidebar, spawn, AFK zone, warps, **shop and sell price editor**, economy, crate keys, all settings (cooldowns, spawn protection, kill rewards, combat log...).
+
+Admins = operators, or players with the tag `smp_admin` (`/tag <player> add smp_admin`).
+
+### Install
+
+1. Open the `.mcaddon` file.
+
+2. In your world settings, enable **SMP Essentials+ (BP)** in Behavior Packs (the resource pack is added automatically).
+
+3. Join, go to your spawn and type `/setspawn`, then `/setafk` where you want the AFK zone.
+
+Requires **Minecraft Bedrock 1.21.100+**. Works in single player, Realms and dedicated servers (BDS).
+
+If a command name is already used by another add-on, use the prefix: `/smp:rtp`, `/smp:shop`...
+
+*Inspired by DonutSMP. This add-on is not affiliated with DonutSMP.*
+
+---
+
+## Changelog
+
+**1.1.0**
+
+- New: crates (`/crates`), daily reward (`/daily`), buy orders (`/orders`), private vault (`/vault`), coinflip (`/coinflip`), warps (`/warp`), `/back`
+
+- New: admin panel to change every setting in game, shop editor and sell price editor
+
+- New: starter kit, kill rewards, automatic tips in chat
+
+- The sidebar pauses while a big title is shown
+
+**1.0.0**
+
+- First release

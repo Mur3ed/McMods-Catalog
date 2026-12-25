@@ -1,0 +1,196 @@
+Discord Chat Integration Addon
+
+**For Minecraft Bedrock Dedicated Servers Only**
+
+A powerful addon that bridges your Minecraft server with Discord, allowing real-time chat integration and player activity notifications.
+
+What This Addon Does
+
+Real-Time Chat Integration
+
+- In-Game Discord: Every chat message from players appears in your Discord channel
+
+- Player Join/Leave: Automatic notifications when players connect or disconnect
+
+- Rich Embeds: Beautiful Discord messages with player avatars and server branding
+
+Smart Message Management
+
+- Message Queuing: Batches messages for efficient sending
+
+- Auto-Send: Automatically sends messages every 5 seconds (configurable)
+
+- Manual Control: Send messages on-demand when needed
+
+- Error Handling: Retries failed messages automatically
+
+Easy Configuration
+
+- UI Interface: Beautiful in-game forms for setup (/discord:ui)
+
+- Command Line: Alternative commands for advanced users
+
+- Persistent Storage: Settings saved with your world
+
+- No External Dependencies: Everything runs within Minecraft
+
+Quick Setup
+
+1. Server Requirements
+
+- Minecraft Bedrock Dedicated Server
+
+- Operator permissions for setup
+
+- Internet connection for Discord webhooks
+
+2. Discord Setup
+
+- Right-click your Discord channel
+
+- Go to Edit Channel Integrations Webhooks
+
+- Create a new webhook and copy the URL
+
+- You only need the part after /webhooks/ (e.g., 1234567890/abcdef123456)
+
+3. In-Game Setup
+
+/discord:ui
+
+- Enter your webhook ID/token (short format)
+
+- Set your server name
+
+- Configure auto-send and logging
+
+- Save and test!
+
+Commands Reference
+
+Main Commands (Admin Only)
+
+- /discord:ui - Open configuration interface Recommended
+
+- /discord:setup <id/token> - Set webhook (short format)
+
+- /discord:servername <name> - Set server display name
+
+- /discord:send - Send queued messages now
+
+- /discord:auto - Toggle automatic sending
+
+- /discord:status - Show current configuration
+
+- /discord:test - Add test message to queue
+
+- /discord:logging - Toggle console logging
+
+- /discord:clear - Reset all settings
+
+- /discord:help - Show command help
+
+Webhook Format
+
+Instead of the full Discord URL:
+
+https://discord.com/api/webhooks/1234567890/abcdef123456
+
+Just use the short format:
+
+1234567890/abcdef123456
+
+Features
+
+Message Types
+
+- Chat Messages: Player conversations with avatars
+
+- Join Notifications: When players connect
+
+- Leave Notifications: When players disconnect
+
+- Test Messages: For configuration testing
+
+Discord Embeds
+
+- Player Avatars: Automatic Minecraft head images
+
+- Color Coding: Green for chat/joins, red for leaves
+
+- Server Branding: Your custom server name in footers
+
+- Timestamps: Accurate message timing
+
+- Dimension Info: Shows which world dimension
+
+Smart Controls
+
+- Auto-Send: Sends messages every 5 seconds when enabled
+
+- Manual Send: Send messages on-demand
+
+- Queue Management: Holds up to 50 messages
+
+- Logging Control: Toggle console output on/off
+
+Server Configuration
+
+Required Permissions File
+
+Create or update /home/container/config/default/permissions.json:
+
+{
+"allowed_modules": [
+"@minecraft/server-gametest",
+"@minecraft/server",
+"@minecraft/server-ui",
+"@minecraft/server-admin",
+"@minecraft/server-net",
+"@minecraft/server-editor"
+]
+}
+
+Addon Installation
+
+- Upload the addon to your server's behavior_packs folder
+
+- Add to your world's behavior_packs in world_behavior_packs.json
+
+- Restart the server
+
+- Configure using /discord:ui
+
+Security & Permissions
+
+Admin Only Access
+
+- All Discord commands require Operator permissions
+
+- Uses Minecraft's built-in permission system
+
+- Cannot be triggered by command blocks or automation
+
+- Secure webhook URL storage
+
+Data Storage
+
+- Webhook URLs stored securely in world data
+
+- No external files or databases required
+
+- Settings persist with world saves
+
+- Automatic cleanup on configuration reset
+
+Discord Appearance
+
+Chat Messages
+
+[Player Avatar] PlayerName
+Their chat message here
+Server Name overworld | Today at 3:45 PM
+
+Join/Leave Notifications
+
+[Pl

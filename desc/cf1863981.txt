@@ -1,0 +1,61 @@
+RAMDN Blueprint Engine
+
+Transform the way you build in Minecraft Bedrock with an advanced blueprint management system designed for builders, creators, and multiplayer servers.
+
+Features
+
+- Save and manage up to 24 building blueprints.
+
+- Copy buildings to new locations.
+
+- Rotate structures by 90, 180, or 270.
+
+- Relocate existing buildings.
+
+- Instant, layer-by-layer, and block-by-block construction modes.
+
+- Custom construction animation duration.
+
+- Building material estimates.
+
+- Automatic backups and undo history for the last five operations.
+
+- Custom Blueprint Wand and Blueprint Controller.
+
+- Persistent blueprint storage.
+
+- Administrator permission system.
+
+- English and Arabic interfaces.
+
+- Designed for multiplayer worlds.
+
+Getting Started
+
+Activate both the Behavior Pack and Resource Pack, enable cheats, and use the following commands:
+
+Administrator access:
+
+/tag @s add ramdn_blueprint_admin
+
+Get blueprint tools:
+
+/scriptevent ramdn:blueprint_tools
+
+Open the management panel:
+
+/scriptevent ramdn:blueprint
+
+Select two corners of your building with the Blueprint Wand, save your blueprint, and choose where to construct it.
+
+Compatibility
+
+- Minecraft Bedrock 1.21.90+
+
+- Maximum blueprint volume: 32,768 blocks
+
+- Version: 1.0.0 Beta
+
+Always back up important worlds before using building relocation or restoration features.
+
+Developed by RAMDN.

@@ -1,0 +1,63 @@
+Extreme Weather brings realistic storms to your world. Storms can form naturally near you, depending on the biome, or you can summon them with custom items.
+
+Storms
+
+Tornadoes (EF0EF5): Each level is stronger than the last, with a bigger funnel and a supercell cloud above it. Higher levels pick up more blocks, and EF5 can lift almost anything except bedrock. Blocks become flying blocks that spin through the funnel and land as their original block.
+
+Hurricanes (Categories 15): Spiral storms with a calm eye, strong winds, and lightning. Category 3 and up break weak blocks in the eyewall.
+
+Supercells: Rotating wall clouds, lightning, rain, and hail. They can spawn tornadoes.
+
+Dust storms: A thick, billowing dust wall that blinds and slows anyone inside.
+
+Blizzards: Snow and wind that slow players and chill them.
+
+Derechos: Fast straight-line windstorms that push players and break weak blocks.
+
+Ice storms: Freezing rain with falling ice shards.
+
+Waterspouts: Tornadoes over water.
+
+Clouds: White, grey, and black clouds drift overhead. Clouds darken as storms approach.
+
+Items
+
+Tornado EF0EF5 charms
+
+Hurricane Category 15 cores
+
+Supercell Orb, Waterspout Shell, Dust Bomb, Blizzard Flake, Whirlwind Fan, Gust Wand, Derecho Horn, Ice Storm Crystal
+
+Storm Tracker (shows nearby storms, severity, and direction)
+
+Storm Lens (night vision and a live storm readout)
+
+Particle Meter (estimates the particles the addon is producing)
+
+Storm Clearer (ends every storm and clears the sky)
+
+Installation
+
+1. Open ExtremeWeather.mcaddon to import both packs.
+
+2. Create or edit a world, and add the behavior pack and resource pack.
+
+3. If the storms don't work, turn on Beta APIs in the world's Experiments settings.
+
+4. Set the game's particle option to the highest setting to see the effects fully.
+
+Changelog (v1.29)
+
+Storms: tornadoes EF0EF5, hurricanes Categories 15, supercells, dust storms, blizzards, derechos, ice storms, and waterspouts.
+
+Natural storm spawning based on biome, and cloud formation that can develop into supercells.
+
+Custom items for every storm level, with custom art and names.
+
+Storm sounds, lightning flashes, rain streaks, and sky clouds.
+
+Flying blocks that turn back into their original block when they land, and doors that land at full height.
+
+Storm Lens, Storm Tracker, Particle Meter, and Storm Clearer.
+
+Pack icons for both packs.

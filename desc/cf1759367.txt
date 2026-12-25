@@ -1,0 +1,61 @@
+Realistic firearms for Minecraft Bedrock, made by Zenthrix20
+
+Tactic Arsenal adds 11 guns with reload animations and ammo tracking. It also adds magazines and grenades, all craftable in survival. It targets Minecraft Bedrock 1.26.50 and newer.
+
+Weapons
+
+Assault rifles: M16A1, AKM, FN FAL, HK G3
+
+Machine guns: RPK, PKM
+
+Marksman rifle: SVD, with a scope reticle
+
+SMG: HK MP5
+
+Pistols: M1911, Makarov PM, FN Browning High Power
+
+Each gun uses its own magazine item and has its own sounds, recoil and animations. Reloading consumes magazines from your inventory.
+
+Grenades
+
+M67 Frag Grenade: explodes after a fuse. It damages and knocks back entities and does not break blocks.
+
+M18 Smoke Grenade: releases a thick smoke cloud that lasts about 20 seconds.
+
+M84 Flashbang: blinds and slows nearby players.
+
+Grenades have custom models and throw animations, plus pin and spoon sounds. They have a 1-second cooldown between throws.
+
+Ammo counter HUD
+
+A bottom-right display shows current ammo over magazine size and the ammo type, then the gun name and magazines left. The current-ammo number turns red when you are low.
+
+Effects and sound
+
+Custom muzzle flash, sparks and ejected casings
+
+Glowing bullet tracers
+
+Bullet-hole and debris effects where bullets hit blocks
+
+Spark and flash effects with a ricochet sound when bullets hit metal blocks (iron, copper, gold, anvils, rails and more)
+
+Gunshots are audible from a long way off, with a separate far-distance sound
+
+A reverb version of every gunshot plays when you shoot underground
+
+Survival friendly
+
+Every gun, magazine and grenade has a vanilla crafting recipe, using iron, gunpowder, copper, leather and similar materials. No commands or creative mode needed. The addon also includes a few extra armor and melee items (M88 Afghanka, Chicom chestplate, M1967, M1 helmet, SSh-68 helmet, OG-107 and a claymore).
+
+Notes
+
+The ammo counter uses a custom HUD file. If you use another pack that replaces hud_screen.json (for example some FPS or UI packs), put Tactic Arsenal above it or the counter may not show.
+
+Cave reverb switches on when you are at or below y=60 with solid blocks above you.
+
+Report problems with your Content Log lines and your game version.
+
+Credits
+
+Created by Zenthrix20.

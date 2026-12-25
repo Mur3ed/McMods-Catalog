@@ -1,0 +1,27 @@
+Every ore you mine can pay extra
+
+Mining ore now pays better the more you do it. Each ore you break has a chance to drop a bonus item on top of the normal drop, you earn mining points and levels that raise that chance, and rich veins can grow into the stone beside them so a vein keeps going as you dig. It works in worlds you already have: no new chunks needed, no experiments, achievements stay on.
+
+What it does
+
+- Bonus drops: every ore mined has a 25% chance of one extra drop at mining level 0. Copper, redstone and lapis give double, since they drop in numbers anyway.
+
+- Mining levels: mining ore earns points and levels (up to level 20). Each level adds 2% bonus chance, up to 65%. Check yours with /sepworks:mining.
+
+- Rich veins: mining an ore can turn neighbouring stone or deepslate into the same ore (netherrack into quartz, nether gold ore or ancient debris in the Nether), so veins grow as you dig. At most 2 blocks per ore mined, 12% per neighbour.
+
+- Fair rules: ore you placed yourself gives nothing extra, so a Silk Touch place-and-mine loop gets you nowhere. Silk Touch ores and ores above your pickaxe tier give no bonus. Ancient debris is off by default.
+
+- All ores covered: coal, copper, iron, lapis, gold, redstone, diamond, emerald, quartz, nether gold ore and ancient debris in stone, deepslate and the Nether.
+
+- Operator controls: /sepworks:oreconfig lists every setting and /sepworks:oreconfigtext changes one by word bonus chance, levels, vein growth and more, saved in the world. Operators can also set a player's mining points with /sepworks:miningset.
+
+How it is built
+
+Script API only: @minecraft/server 2.1.0, stable. No custom items, blocks or entities, no experiments, no resource pack. Achievements stay on.
+
+Install
+
+Open the .mcaddon, then add the behaviour pack to your world, or put it in your server's behavior_packs folder and list it in world_behavior_packs.json. Needs Minecraft 1.21.100 or newer.
+
+Not affiliated with Mojang or Microsoft.

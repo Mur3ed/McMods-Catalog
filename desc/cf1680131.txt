@@ -1,0 +1,59 @@
+Admin+
+
+Run your Minecraft Bedrock world from one menu: ranks, moderation, travel and more.
+
+Staff open /admin. Players open /menu. Nobody has to learn commands.
+
+Watch the full tour on YouTube
+
+Why Admin+
+
+- Staff don't need operator. Each rank has its own switches, so you decide, for example, that a Mod can mute but not ban.
+
+- Your rank order is the chain of command. Staff can only act on people ranked below them, and nobody can give out a power they don't have.
+
+- Every staff action is logged. See who did what, and undo most of it.
+
+- No commands to remember. Type one on its own and Admin+ asks for the rest.
+
+What's in it
+
+- Ranks: your own colours, chat tags and tags above heads. Give a rank for an hour, a week or for good with /grant. When it ends, they get their gamemode back, and if you want, their old inventory and a trip to spawn, even if they were offline.
+
+- Moderation: warn, mute, kick and ban, each with a reason. Players can /report someone and check their own /warnings.
+
+- Staff tools: vanish, staff mode with /mm, a look inside any inventory, and admin items like the Ban Hammer.
+
+- Travel: warps, a protected spawn, homes, /back, /rtp and teleport requests.
+
+- Chat: chat rooms (including one only staff can see), private messages and display names.
+
+- Lag clear you can leave on: it merges piles of the same item first, and never takes named, enchanted or valuable items, shulker boxes, death drops or anything just dropped. It clears by itself only when items pile up or the server slows down, always after a countdown, and staff can bring cleared items back. /lagcheck shows the server's speed and where the load is.
+
+- Server: a guest list, maintenance mode, floating text and live leaderboards.
+
+- Automation: simple "when this happens, do that" rules, like greeting every new player.
+
+- For players: /menu holds travel, people, land claims, their own settings and name effects.
+
+Install
+
+- Download the .mcaddon from the Files tab and open it.
+
+- In your world's settings, add Admin+ BP and Admin+ RP. Admin+ needs both.
+
+- Turn on Beta APIs under Game Experiments.
+
+- Join the world and type /admin.
+
+If Beta APIs is off, Admin+ can't run, and it tells you so a few seconds after you join.
+
+Help and links
+
+- Discord: discord.gg/pydakXtf6v
+
+- Bugs and ideas: GitHub issues
+
+- Source and every version: GitHub
+
+- Website: axiomation.website/adminplus

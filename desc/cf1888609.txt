@@ -1,0 +1,41 @@
+Ultimate Pickaxe turns any pickaxe into a powerful mining tool: break one ore to mine the whole vein, or dig out a 22, 33 or 77 area in a single swing. Sneak + right-click a pickaxe to open the menu, where you can switch modes, set a max block limit, auto-collect drops into your inventory and protect your pickaxe from breaking.
+
+Features
+
+- Vein miner: break one ore with any pickaxe and the whole connected vein is mined.
+
+- Area mining: dig a 22, 33 or 77 hole in one swing, in the direction you're mining.
+
+- Sneak + right-click menu: open the settings with any pickaxe and switch modes on or off.
+
+- Max block limit: set how many blocks the vein miner can break at once, from 8 to 128.
+
+- Collect to inventory: drops and XP go straight to you instead of falling on the ground.
+
+- Protect pickaxe: stops mining before your pickaxe breaks.
+
+- Works with any pickaxe: wooden to netherite, and it respects the tool tier, so a weak pickaxe can't mine blocks it shouldn't.
+
+- Enchantments supported: Fortune, Silk Touch and Unbreaking work on every extra block.
+
+- Safe digging: won't break bedrock, spawners, chests, portals, liquids or other protected blocks.
+
+- Lag-friendly: large veins are mined in small batches so the game doesn't freeze.
+
+- Per-player settings: each player keeps their own menu choices.
+
+- Creative mode friendly: works without using durability or giving extra drops.
+
+- FAQ
+
+- How do I install it?
+Download the file and open it, and Minecraft will import the pack automatically. Then go to Settings Storage or create a new world, open Behavior Packs, activate "Ultimate Pickaxe" and create or load your world. Make sure Beta APIs / Script API is allowed if your version asks for it. Requires Minecraft Bedrock 1.21.120 or newer.
+
+- How do I open the menu?
+Hold any pickaxe, sneak and right-click. The menu lets you turn the vein miner and the 22, 33 and 77 holes on or off, set the max blocks, and choose auto-collect and pickaxe protection.
+
+- Why isn't it mining extra blocks?
+Check that at least one mode is turned on in the menu. Also make sure you're holding a pickaxe, and that it's strong enough for the block (for example, diamonds need an iron pickaxe or better). Blocks like bedrock, chests and spawners are never broken.
+
+- Will it break my pickaxe quickly?
+Every extra block uses durability, just as if you'd mined it yourself, and Unbreaking helps. Turn on "Protect pickaxe" in the menu and it will stop before the tool breaks.

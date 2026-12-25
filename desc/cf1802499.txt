@@ -1,0 +1,157 @@
+DPG Land Claim Creative Only
+
+A Creative Build Protection Add-on by DPGCore
+
+Description
+
+Protect your Creative builds with DPG Land Claim Creative Only, a professional land protection add-on for Minecraft Bedrock Edition.
+
+Manage all your claims through one simple, centralized neon-themed GUI. Use the DPG Claim Device to create, protect, customize, and manage your building areas without complicated commands or multiple items.
+
+Designed for mobile, PC, and multiplayer worlds, this add-on provides an easy-to-use claim protection system for Creative builders.
+
+Features
+
+Claim Creation
+
+- Create your own protected building areas.
+
+- Customize claim names.
+
+- Adjustable claim sizes from 1010 to 400400 blocks.
+
+- Size adjustment in steps of 5 blocks.
+
+- Maximum of 5 claims per player.
+
+- Claims cover the full build height.
+
+Full Claim Protection
+
+Protect your builds against unauthorized:
+
+- Block breaking and placing.
+
+- Container access.
+
+- Doors, buttons, and levers.
+
+- Entity interactions.
+
+- Bucket and liquid modifications.
+
+- Explosions inside claims.
+
+Protection works in multiplayer and continues in any game mode.
+
+Trusted Player System
+
+- Trust and untrust players.
+
+- Manage individual player permissions.
+
+- Break Blocks permission.
+
+- Place Blocks permission.
+
+- Container access permission.
+
+- Door and lever interaction permission.
+
+- Entity interaction permission.
+
+- Build and Edit permission.
+
+Safe Claim Teleportation
+
+- Teleport to your own claims.
+
+- 3-second teleport countdown.
+
+- Teleport cancels if you move or take damage.
+
+- Safe landing location detection.
+
+Claim Management
+
+- Rename claims.
+
+- Resize claims.
+
+- View claim boundaries with particles.
+
+- Toggle claim protection.
+
+- View claim information.
+
+- Remove claims with a confirmation screen.
+
+Admin Panel
+
+Operators and players with the "dpg_creative_claim_admin" tag can:
+
+- View all claims.
+
+- Search claims by owner.
+
+- Manage any claim.
+
+- Remove any claim.
+
+- Manage offline players' claims.
+
+- Bypass claim protection.
+
+Persistent Data
+
+Claim information, trusted players, permissions, and settings are saved and persist through world restarts and player reconnects.
+
+GUI Design
+
+- Single centralized menu.
+
+- Neon cyan, blue, and purple DPG theme.
+
+- Mobile-friendly interface.
+
+- Simple and organized buttons.
+
+- No scattered menus or unnecessary items.
+
+Commands
+
+- "/dpg:creativeclaim" Open the main claim menu.
+
+- "/dpg:creativeclaims" View your claims.
+
+- "/dpg:creativeclaimadmin" Open the Admin Panel.
+
+- "/dpg:creativeclaimhelp" View help and commands.
+
+- "!creativeclaim" Open the main claim menu.
+
+Claim Device
+
+Get the DPG Claim Device using:
+
+"/give @s dpg:creative_claim_block"
+
+Right-click or use the device to access the main GUI.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.100+
+
+- Creative Mode for creating and managing claims.
+
+- No experimental features required.
+
+- Behavior Pack and Resource Pack activation may be required.
+
+Important
+
+Claim creation and management are restricted to Creative Mode. Existing claims remain protected even if the owner changes to another game mode.
+
+Created by DPGCore
+
+Protect your builds. Manage your land. Build without worries.

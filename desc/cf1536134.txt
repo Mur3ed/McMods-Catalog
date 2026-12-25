@@ -1,0 +1,34 @@
+This resource pack implements the look and size of the hands from the Java version, including holding objects such as maps in the main and off-hand, as well as adding the view bobbing from the Java version to provide a better experience.
+
+Full experimental off-hand support: The pack now fully supports the experimental off-hand feature from the latest Minecraft release. Off-hand weapons and items render, animate, and behave correctly in first person.
+Changes included in this pack:
+
+- Java Main Hand Size: Matches the exact first-person main-hand scaling and position from Java Edition.
+
+- Java Shield Position: Adjusts the shield's holding angle and placement in first-person to match Java Edition.
+
+- Map Holding Visuals: Corrected off-hand appearance when holding maps / Improved dual-hand view model when holding a map with both hands.
+
+- Java View Bobbing: Restores classic Java Edition camera and hand movement animations (cannot be exact due to Bedrock engine limitations)
+
+In-game screenshots:
+Main hand size Appearance when holding items with the off-hand
+Appearance when holding a map
+Appearance of both hands when holding a map
+Appearance of the off-hand when holding a map
+Appearance when holding shieldsVideo review TERMS OF USE
+You are allowed to:
+
+- Create showcase or review videos featuring this pack, provided that credit is given to @Flxen and direct links to the official CurseForge or MCPEDL pages are included in the description.
+
+- Use this pack freely in your streams, videos, or private gameplay.
+
+You are NOT allowed to:
+
+- Modify, rename, or make slight edits to this pack (partially or entirely) to reupload it and claim it as your own creation, custom edit, or original project.
+
+- Extract, copy, or reuse internal code, JSON data, or audio files to use in your own public packs, client builds, or compilations.
+
+- Package this content into modified APK/APPX files or monetize downloads using link shorteners (such as Linkvertise or AdFly).
+
+If you have any questions regarding permissions or usage, feel free to leave a comment on the official project page. The "Java Style Handz" pack by Eduardo_Victor_BR is actually version v1.1 of Java HVB, which has been modified to pass itself off as his own; please do not download it. Java HVB has been the original pack since 2023.

@@ -1,0 +1,67 @@
+Verocrft: Auction House Addon
+
+A premium, fully-featured, and highly customizable Player Auction House addon for Minecraft Bedrock Edition (1.20.10+). Players can list items for auction, bid on other players' listings, manage active auctions, and claim their rewards (items/money) from a secure Claim Box.
+
+Styled with a premium medieval slate-charcoal and gold-trimmed GUI, it integrates seamlessly with companion addons like RPG/Dynamic Economy Addons and uses Ducats as its default currency.
+
+Achievement Friendly: no experimental toggles required, so achievements stay fully enabled in your world.
+
+What's New in v1.0.5
+
+Zero-Config Plug & Play Auto-Detection
+
+- Automatic detection of Verocraft ecosystem addons (Dynamic Economy and Verobank) using a world session token (vc:session_id).
+
+- Return to Market and Open Verobank navigation buttons automatically appear in the main menu when the related addon is active, no manual config editing needed.
+
+- The session token mechanism prevents ghost status, buttons automatically disappear if the companion addon is removed.
+
+Full Verobank Companion Integration
+
+- Bank Collateral Auctions: defaulted Verobank loans are automatically listed as public auctions under the seller "[Verobank]", with an automatic 20% discount if no bids come in.
+
+- Seller Trust Badges: displays a customer's bank trust tier (Bronze, Silver, Gold, Platinum) next to their seller name.
+
+- Price & Whitelist Sync: supplies real transaction price estimates and collateral tiers (S, A, B, C) for the bank's loan calculations.
+
+Universal Rebranding & Engine Hardening
+
+- Interface and branding refreshed to be more intuitive for all players.
+
+- All World Dynamic Property keys are now guaranteed to stay under Minecraft Bedrock's hard 32-character limit.
+
+- Cleaned up documentation and non-essential comments for server admins.
+
+Main Auction Menu: the primary listing browser where players see all active auctions, item icons, current bids, and remaining time.
+
+Listing an Item: the form players use to select an item from their inventory, set a starting price, and choose a listing duration.
+
+Placing a Bid: the bid screen showing the current highest bid, minimum next bid, and an input field for the player's offer.
+
+Claim Box: where players collect won items, refunded bids, or Ducats from completed auctions, especially useful for offline transactions.
+
+Key Features
+
+-
+
+Dynamic Auction Loop & Bid System Players can list items from their inventory for custom durations. Other players can place real-time bids, with minimum bid increments enforced via a flat value or percentage rate. Outbid players are refunded automatically, if they're offline, the refund is placed safely in their personal Claim Box.
+
+-
+
+Upfront-Fee-Less Listing (Tax-on-Sale) No upfront listing fees, every listing is free. A customizable sales tax (default 5%) is only deducted from the final sale price once an auction is successfully won. A minimum listing price of 50 (customizable) keeps listings high-value.
+
+-
+
+High-Value Whitelist Economy Selling is restricted by default to high-value, non-farmable items (Diamond/Netherite equipment, Elytras, Tridents, Totems, and Enchanted Books), keeping the server economy clean and clutter-free.
+
+-
+
+Multilingual & Localized UI The entire interface, messages, logs, and error warnings are fully localized, with built-in support for English (US) and Indonesian (ID). Fully compatible with in-game language settings using client-side translation keys (rawtext).
+
+-
+
+Dynamic Custom Item Texture Resolver & Interceptor Automatically resolves texture paths for custom items added by other addons. A block path interceptor redirects any block icons to a clean generic fallback (like paper), since Bedrock script forms can't render terrain/block atlas paths directly on buttons. Explicit custom icons can also be set manually in the config.
+
+-
+
+Advanced NBT and Lore Serialization Automatically serializes and deserializes item counts, custom name tags, enc

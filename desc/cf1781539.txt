@@ -1,0 +1,247 @@
+ORBITAL STRIKE CANNON
+
+Aim. Activate. Annihilate.
+
+Turn your Minecraft world into a battlefield with the Orbital Strike Cannon! This addon introduces two powerful orbital weapons capable of unleashing devastating explosions from above and destroying everything in their path.
+
+WEAPONS
+
+1. Orbital Strike Stab
+
+A powerful vertical orbital attack.
+
+-
+
+Target a block to activate the strike.
+
+-
+
+Creates a continuous vertical shaft of explosions.
+
+-
+
+Travels downward from the surface toward the bottom of the dimension.
+
+-
+
+Destroys blocks along its path.
+
+-
+
+Deals damage and knockback to nearby entities.
+
+2. Orbital Strike Nuke
+
+A massive orbital bombardment with customizable rings!
+
+-
+
+Creates a complete 360-degree circular formation of TNT above the target.
+
+-
+
+TNT formations appear ring by ring, starting from the center.
+
+-
+
+The completed formation briefly hangs in the air.
+
+-
+
+TNT releases ring by ring, creating a spectacular chain of explosions.
+
+-
+
+Can be customized from 1 to 30 rings.
+
+-
+
+Larger ring counts create a much wider bombardment.
+
+HOW TO USE
+
+-
+
+Obtain an Orbital Strike weapon through crafting or commands.
+
+-
+
+Hold the weapon in your hand.
+
+-
+
+Aim at the block you want to destroy.
+
+-
+
+Right-click / use the item or swing it.
+
+-
+
+Watch the orbital strike unleash its destruction!
+
+Targeting range: Up to 128 blocks.
+
+CRAFTING RECIPES
+
+Both weapons are unlocked from the beginning and can be crafted using a crafting table.
+
+Orbital Strike Stab
+
+-
+
+8 TNT
+
+-
+
+1 Fishing Rod (center)
+
+Orbital Strike Nuke
+
+-
+
+8 TNT Minecarts
+
+-
+
+1 Fishing Rod (center)
+
+COMMANDS
+
+All weapon-giving commands require cheats to be enabled.
+
+Orbital Strike Stab Commands
+
+Give yourself Orbital Strike Stab weapons:
+
+/orbital:stab1 Gives 1 weapon.
+
+/orbital:stab10 Gives 10 weapons.
+
+/orbital:stab36 Gives 36 weapons.
+
+Available amounts: 136.
+
+Orbital Strike Nuke Commands
+
+The Nuke command lets you customize both the number of weapons and their ring count.
+
+Command format:
+
+/orbital:nuke<AMOUNT>ring<RINGS>
+
+Examples:
+
+/orbital:nuke1ring7
+
+-
+
+Gives 1 Nuke with 7 rings.
+
+/orbital:nuke5ring15
+
+-
+
+Gives 5 Nukes with 15 rings each.
+
+/orbital:nuke1ring30
+
+-
+
+Gives 1 maximum-size Nuke with 30 rings.
+
+/orbital:nuke36ring30
+
+-
+
+Gives 36 Nukes with 30 rings each.
+
+Available settings:
+
+-
+
+Amount: 136.
+
+-
+
+Rings: 130.
+
+-
+
+Default crafted Nuke: 7 rings.
+
+Cleanup Command
+
+/orbital:clear
+
+-
+
+Removes tracked item entities created by Orbital Strike explosions.
+
+-
+
+Helps clean up dropped items after large-scale destruction.
+
+-
+
+Does not require cheats.
+
+DESTRUCTION FEATURES
+
+-
+
+Real vanilla TNT entities for the Nuke formation.
+
+-
+
+Block-breaking explosions.
+
+-
+
+Custom entity damage and knockback.
+
+-
+
+Explosion effects with sound effects.
+
+-
+
+Automatic TNT management and fuse control.
+
+-
+
+Chunk-loading support for Nuke strikes.
+
+-
+
+Strike cleanup management.
+
+-
+
+Protection against overlapping orbital TNT being pushed around by nearby explosions.
+
+-
+
+Limits on simultaneous active TNT to help manage performance.
+
+REQUIREMENTS
+
+-
+
+Minecraft Bedrock Edition.
+
+-
+
+Behavior Pack and Resource Pack.
+
+-
+
+Minecraft Server Script API 2.5.0 dependency.
+
+-
+
+Cheats enabled for weapon-giving commands.
+
+IMPORTANT: Large orbital strikes, especially 30-ring Nukes, can create significant explosions and may affect world performance. Use carefully!
+
+Enjoy the destruction!

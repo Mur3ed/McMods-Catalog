@@ -1,0 +1,95 @@
+VELOCITY SHADER (Minecraft: Bedrock Edition)
+
+Next-Gen Deferred Lighting Real-Time Cascaded Shadows Physical PBR Water Atmospheric Scattering
+
+Velocity Shader brings cutting-edge deferred shading and physically-based rendering (PBR) to Minecraft: Bedrock Edition. Built on the official RenderDragon Deferred Technical Preview, Velocity Shader delivers breathtaking cinematic visualsdynamic directional shadows, realistic water with animated caustics, volumetric atmospheric sky scattering, per-biome tonemapping, and glowing emissivesall while keeping your experience lightweight, smooth, and stutter-free.
+
+KEY FEATURES
+
+Dynamic Orbital Lighting & Soft Shadows
+
+- Real-Time Cascaded Shadows: True directional shadow maps that respond dynamically to sun and moon angles, terrain elevations, and player builds.
+
+- Realistic Diurnal Curves: Smooth solar transitions from daylight illumination to fiery golden-hour sunsets and deep lunar radiance.
+
+- Ambient Bounce Lighting: Realistic indirect light calculations that brighten shadowed valleys, alcoves, and overhangs naturally.
+
+Next-Gen PBR Water & Caustics
+
+- Physical Wave Propagation: Dynamically simulated multi-octave water wave depth, speed, and frequency.
+
+- Animated Caustic Networks: Realistic light refraction patterns projected onto ocean beds and lake bottoms (caustics.png).
+
+- Sub-Surface Absorption: Water clarity shifts naturally from crystal-clear shallow shores to deep-ocean indigo based on depth and suspended sediments.
+
+Atmospheric Scattering & Dynamic Horizons
+
+- Rayleigh & Mie Scattering: Realistic atmospheric light scattering turning the sky vibrant azure at noon and deep crimson/amber at dusk.
+
+- Horizon Glow: Natural horizon gradient blending eliminating jarring render chunk edges.
+
+- Aurora Borealis & Polar Skies: High-latitude night skies illuminated by soft atmospheric curtains.
+
+Emissive Materials & Point Lighting (PBR / MER)
+
+- Point Light Emission: Torches, redstone lanterns, campfires, sea lanterns, and glowstones emit real colored light radiosity.
+
+- Glowing Entities: Emissive eye textures for Endermen, Ender Dragon, glowing squids, and soul entities.
+
+- Metallic, Emissive, Roughness (MER): Finely tuned roughness and metallic surfaces that catch realistic specular highlights.
+
+Per-Biome Color Grading
+
+Custom tailored exposure, contrast, and color curves for every biome:
+
+- Lush Caves & Jungles: Vibrant greens, soft ambient humidity, and warm sunlight penetration.
+
+- Deserts & Badlands: High dynamic range exposure with sun-bleached warmth.
+
+- The Nether: Menacing crimson and basalt haze with heightened emissive contrast.
+
+- The End: Otherworldly void styling with balanced stellar contrast.
+
+SUBPACK OPTIONS (Choose In-Game)
+
+Velocity Shader comes with built-in subpacks selectable directly from the pack settings:
+
+Preset
+Description
+Best For
+
+Beautiful Sky (Default)
+Custom realistic skybox, atmospheric clouds, and horizon fog integration.
+Maximum immersion & cinematic gameplay
+
+Vanilla Sky
+Retains Minecraft's vanilla dynamic block cloud simulation with PBR lighting.
+Classic Minecraft sky aesthetic
+
+To switch: Go to Settings > Global Resources > click Velocity Shader > click the Gear icon.
+
+REQUIREMENTS & COMPATIBILITY
+
+- Platform: Minecraft: Bedrock Edition on Windows 10 / 11 (PC). (Also compatible with Android/iOS preview builds supporting the RenderDragon Deferred pipeline).
+
+- Game Version: Minecraft Bedrock 1.20.30+ (including 1.20.80, 1.21+, 1.26+).
+
+- Hardware: Dedicated or modern integrated GPU supporting DirectX 11/12 (NVIDIA GeForce, AMD Radeon, or Intel Arc / Iris Xe).
+
+STEP-BY-STEP INSTALLATION GUIDE
+
+Step 1: Download & Import
+
+- Download Velocity-Shader.mcpack (6.89 MB).
+
+- Double-click the file (or open it with Minecraft).
+
+- Minecraft will launch and show a top notification:
+
+Import started... $\to$ Successfully imported 'Velocity Shader'.
+
+Step 2: Activate the Resource Pack
+
+- In Minecraft, navigate to Settings > Global Resources > My Packs.
+
+- Find Veloc

@@ -1,0 +1,67 @@
+Redstone Power Indicator
+
+Ever built a redstone contraption that just refuses to work, and spent ages trying to figure out what's wrong? We've all been there.
+
+Sometimes, the hardest part of working with redstone is simply knowing where the signal is getting lost.
+
+Redstone Power Indicator makes troubleshooting a whole lot easier. It displays the current power level (015) directly above every redstone dust wire within 32 blocks of you. No commands, no extra menus, and no need to break apart your builds just to find a dead wire.
+
+The labels update automatically as the redstone signal changes and disappear when you move out of range. Just build, test, and see exactly what's happening with your redstone.
+
+Features
+
+- Live Power Levels: See the exact power level (015) of every redstone dust wire.
+
+- 32-Block Range: Labels automatically appear nearby and disappear when you move away.
+
+- Instant Updates: Power readings refresh every tick, so you're always seeing the latest values.
+
+- Works Everywhere: Use it in any dimension, in singleplayer, multiplayer, or even Realms.
+
+- Personal Settings: Every player can choose their preferred label size using /rpi:settings. Your choice is saved automatically.
+
+- Achievement Friendly: No experiments or beta APIs needed.
+
+- Lightweight: Runs entirely through scripting, without adding any extra entities or blocks to your world.
+
+How to Install
+
+- Download the .mcpack file.
+
+- Open the file and let Minecraft import it.
+
+- Create a new world or load an existing one.
+
+- Open World Settings Add-ons Behavior Packs and activate Redstone Power Indicator.
+
+- Join your world, place some redstone dust, and you're ready to go!
+
+- Want to change how big the labels look? Just run /rpi:settings.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.30 or newer.
+
+Future Ideas
+
+I've got a few more ideas that I'd love to add in future updates:
+
+- Customizable display radius.
+
+- Color-coded labels based on power level.
+
+- Support for repeaters and comparators.
+
+- A command to toggle the indicator on or off.
+
+These features aren't available yet, but they're definitely worth exploring!
+
+Feedback & Contact
+
+Found a bug? Have an idea for a new feature? Or just want to chat about redstone?
+
+Feel free to reach out to me on Discord: @WavePlayz
+
+I'd love to hear your feedback!
+
+Made with@minecraft/server2.8.0 using the Minecraft Bedrock Scripting API.

@@ -1,0 +1,32 @@
+Player Status+ shows what other players are doing at a glance. A small animated pixel-art icon floats above a player's head, and a colour tag appears in front of their name, so you always know who is around, busy or away.
+
+STATUSES
+[Zz] Idle: shown when a player has not moved or acted for 5 minutes (adjustable from 1 to 30 minutes)
+[Sleeping]: a moon with floating Z's while a player is in bed
+[Menu]: an animated chest opens while a player has a chest, furnace, crafting table, anvil, trade window and similar screens open
+[Combat]: crossing swords with a spark when a player fights a hostile mob or another player
+
+FEATURES
+Preview Icons button to see every animation instantly
+Status+ Menu item, given on your first join (craft another with a compass and redstone)
+Personal settings: share your status, see other players' icons, see your own icon
+Admin settings: idle time, icon range, icons on/off, name tags on/off, idle notices in chat
+Built-in Diagnostics screen
+Works in multiplayer, realms, servers and single-player
+No experimental toggles needed
+
+HOW TO USE
+1. Import the .mcaddon file.
+2. Activate both the Behavior Pack and the Resource Pack on your world.
+3. Join the world, right-click the Status+ Menu item and press Preview Icons.
+
+Admin settings are available to operators, to players with the tag yogamerz_ps_admin, and to the only player in a private world.
+
+COMPATIBILITY
+Minecraft Bedrock / Pocket Edition 1.21.80 and newer.
+
+ABOUT THE CREATOR
+Made by yogamerz, an independent creator who builds Minecraft Bedrock add-ons, textures and shaders for Pocket and Bedrock players. Follow for more updates and new add-ons.
+
+DISCLAIMER
+Bedrock add-ons cannot see when a player is typing in chat, so there is no typing animation. This is an original work with original code and textures by yogamerz. It is not affiliated with, endorsed by or associated with Mojang or Microsoft. Minecraft is a trademark of Mojang AB. Please do not re-upload this add-on or claim it as your own. Credit and a link to the original page are required for any showcase or video.

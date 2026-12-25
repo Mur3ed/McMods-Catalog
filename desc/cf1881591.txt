@@ -1,0 +1,160 @@
+Stand on the Letter
+
+One random letter. A ticking countdown. A disappearing world. Can you survive?
+
+Stand on the Letter is a Minecraft Bedrock Edition challenge addon that puts your block knowledge, quick thinking, and survival skills to the test.
+
+Every round, a random letter is chosen, and you have a limited amount of time to stand on a matching block. When the countdown ends, all nonmatching blocks around you temporarily disappear, leaving you with nowhere to hide!
+
+Find the right block or risk falling straight into the void.
+
+How It Works
+
+1. The Letter Roll
+
+Random letters rapidly appear on your screen before the game settles on one final letter. The addon considers nearby blocks when choosing a letter, making each round different depending on your surroundings.
+
+2. Find the Right Block
+
+Once a letter is selected, you have 10 seconds by default to find and stand on a matching block.
+
+The letter can be the first letter of any word in the block's English name.
+
+For example, if the chosen letter is D, the following blocks will work.
+
+Block
+Result
+
+Dirt
+Safe
+
+Diamond Block
+Safe
+
+Dark Oak Planks
+Safe
+
+Cobbled Deepslate
+Safe
+
+Coarse Dirt
+Safe
+
+Polished Deepslate Stairs
+Safe
+
+Cobblestone
+Unsafe
+
+Sand
+Unsafe
+
+Bedrock
+Unsafe
+
+You can also use blocks from your inventory and place them beneath your feet before the countdown ends.
+
+3. The World Disappears
+
+When time runs out, every nonmatching block within 20 blocks in each horizontal direction around you disappears.
+
+- A 41 41 block area is affected.
+
+- Destruction extends down to the bottom of the dimension.
+
+- Matching blocks remain floating in place.
+
+- Even bedrock can disappear!
+
+- Normal fall damage and void damage apply.
+
+If you're standing on the correct block, you're safe. Otherwise, you'd better hope there's something beneath you to break your fall!
+
+4. The World Returns
+
+After 10 seconds, the missing terrain starts rebuilding itself.
+
+The addon saves the original terrain and restores blocks, their orientations, container contents, and other supported block data.
+
+Once everything is restored, prepare yourself for the next round!
+
+Commands
+
+The challenge does not start automatically. You can begin whenever you're ready!
+
+Command
+Description
+
+/SOTL start
+Starts the challenge.
+
+/SOTL stop
+Stops the challenge and restores missing terrain.
+
+/SOTL interval 60
+Sets the interval between rounds to 60 seconds.
+
+/SOTL search 30
+Gives players 30 seconds to find a matching block.
+
+/SOTL status
+Displays the current game status and saved settings.
+
+Every command provides confirmation, and your customized timings are saved between world sessions.
+
+Default Settings
+
+Setting
+Default Value
+
+Round Interval
+60 seconds
+
+Search Time
+10 seconds
+
+Restoration Delay
+10 seconds
+
+Destruction Radius
+20 blocks
+
+Affected Area
+41 41 blocks
+
+Automatic Start
+Disabled
+
+Installation
+
+- Download the .mcpack file.
+
+- Open it using Minecraft Bedrock Edition.
+
+- Wait for the import to finish.
+
+- Create a new world or edit an existing one.
+
+- Navigate to Behavior Packs and activate Stand on the Letter.
+
+- Enter the world in Survival or Adventure mode.
+
+- Type /SOTL start to begin!
+
+Important Notes
+
+- Block matching uses English block names regardless of your Minecraft language.
+
+- Players can place matching blocks before the countdown ends.
+
+- Only the host or operators can change game settings.
+
+- Large multiplayer games and liquid-heavy areas may experience temporary performance drops.
+
+- Terrain restoration does not rewind players, mobs, dropped items, or other entities.
+
+- Avoid disabling the addon while terrain restoration is in progress.
+
+- Always create a backup of important worlds before playing, as fluid movement, redstone updates, and other Minecraft physics can affect surrounding terrain.
+
+Think fast, choose wisely, and watch your step. The next letter could be your last!

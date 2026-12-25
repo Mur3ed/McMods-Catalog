@@ -1,0 +1,77 @@
+Equipaments
+
+Equipaments & Stuff
+
+Equipaments & Stuff is an unofficial expansion for UtilityCraft built around technological progression: a powered armor, upgradable tools, flight equipment, and a wireless energy network to automate and empower your world.
+
+You'll find:
+
+- Exosteel Armor A technological Helmet, Chestplate, Leggings, and Boots that can be upgraded with improvement modules.
+
+- Exosteel Modules Flight , Speed , Night Vision , Water Breathing , Jump , Feather Falling , Dash , Magnet , Saturation , Purify , Energy , Reflect , and four tiers of Shield (Basic to Supreme).
+
+- Atomic Tool An upgradable multi-tool with Damage (4 tiers), Fortune (4 tiers), Looting (4 tiers), and Silk Touch modules. Features 4 switchable mining modes.
+
+- Jetpack A technological flight equipment compatible with the Exosteel energy system.
+
+- Mecha Trident A technological weapon: melee hits deal normal damage; right-click throws a projectile that returns to your inventory on its own; sneak + right-click grants a flight impulse, no water or rain required. All actions consume energy from the item's own tank, reduced by installed Energy Modules.
+
+- Charging Chamber Recharges Exosteel pieces (armor, tool, jetpack, trident) as well as compatible Draconic Evolution items/batteries, with a speed upgrade slot.
+
+- Upgrade Chamber Permanently installs improvement modules onto Exosteel pieces, with speed and energy upgrades to speed up the process.
+
+- Wif Point & Wif Plug Wireless energy network system: create public or private networks (with passwords), connect multiple blocks, and manage everything through a dedicated menu.
+
+Materials and Blocks
+
+New resources such as Exosteel Ingot, Dust, Plate, Rod, and Block, plus Emerald Alloy, Emerald Rod, Steel Rod, Omega Chip, and Energy Tablet.
+
+Compatibility
+
+All items include creative versions to make testing and map building easier.
+
+How to switch the Atomic Tool's modes
+
+Hold the tool, stay sneaking , and right-click to cycle to the next mode. The cycle always follows this order:
+
+- Slow uses little energy per block mined.
+
+- Normal uses more energy, but grants Mining Speed (Haste 1).
+
+- Fast uses even more energy, but grants Haste 5.
+
+- Off uses no energy at all, but applies the same Mining Fatigue the tool gets when its tank is empty.
+
+The current mode is shown on the action bar every time you switch. If the tool runs out of energy, it behaves as if it were set to "Off" until it's recharged in the Charging Chamber.
+
+Credits & Original Content
+
+This is a fan-made, unofficial add-on and is not affiliated with, endorsed by, or sponsored by Dorios Studios.
+
+It requires the original UtilityCraft add-on to work: https://www.curseforge.com/minecraft-bedrock/addons/utilitycraft
+
+All credit for UtilityCraft's items, blocks, machines, textures, and systems belongs to Dorios Studios. Equipaments & Stuff does not include, repackage, or modify any of UtilityCraft's original files it only adds new, separate content (armor, tools, jetpack, trident, and the wireless energy network) that hooks into UtilityCraft through its own public recipe/register APIs, without editing the base add-on in any way.
+
+Differences from the original: UtilityCraft does not include any of the technological armor, atomic tools, jetpack, trident, or wireless energy network featured in this expansion these are new systems created entirely for Equipaments & Stuff. It also requires the official Ascending Technology expansion.
+
+Requires UtilityCraft 3.4.5 or higher and the official Ascending Technology expansion.
+
+Crafts (Infuser)
+
+Emerald Alloy infuse a Steel Ingot with 2x Emerald Dust as the catalyst.
+
+Exosteel Dust infuse Titanium Dust with 2x Aetherium Dust as the catalyst.
+
+Omega Chip infuse an Absolute Chip with 2x Emerald Alloy as the catalyst.
+
+Crafts (Press)
+
+Exosteel Plate flatten an Exosteel Ingot into a Plate.
+
+Crafts (Crusher)
+
+Exosteel Dust break down an Exosteel Ingot into Dust.
+
+Crafts (incinerator and furnece)
+
+Exosteel ingot -- s

@@ -1,0 +1,83 @@
+COMPACT HEALTH BAR is a lightweight Minecraft Bedrock addon that replaces the default multi-row heart system with a single compact row. Instead of stacking extra hearts across multiple lines, it uses color-coded hearts to represent higher health levels keeping your HUD clean and easy to read.
+
+Change from this
+
+To this
+
+Key Features:
+
+- Displays only one row of hearts, regardless of how much health you have.
+
+- Color-coded hearts show different total health tiers (e.g. red for 20 HP, orange for 40 HP, etc.).
+
+- Works seamlessly with custom health systems, status effects, and commands.
+
+- Compatible with custom health bar styles (see RP CUSTOM section below).
+
+Custom Health Bars (Requires BP CUSTOM v9.1 and RP CONFIG v9.1):
+
+Default - default hearts
+
+Default hb - default health bar
+
+Rainbow - rainbow hearts
+
+Rainbow hb - rainbow health bar
+
+Refined - refined hearts
+
+Refined hb - refined health bar
+
+Hardcore - hardcore hearts
+
+Purple gradient - health with purple gradient
+
+Purple gradient hb - health bar with purple gradient
+
+Toxic - toxic hearts
+
+Toxic hb - toxic health bar
+
+Deep dark - hearts with deep dark style
+
+Ice - hearts with ice texture
+
+Fire - fire hearts
+
+Nature - nature hearts
+
+Water - blue water hearts
+
+Lightning - bright yellow hearts
+
+Holy
+
+Demonic
+
+Void
+
+Phantom
+
+Sweet
+
+Mushrooms
+
+Alien
+
+Pink shell
+
+White
+
+Give your game a cleaner, smarter health bar while keeping all the functionality!
+
+Installation guide:
+
+You need behavior pack - it will calculate and display info
+
+Resource pack with config - it will remove old health bar and set position of new
+
+Resource pack with textures - it will set texture of new health bar
+
+*Use armor bar+ to display armor bar correctly
+
+Found bug? Wanna add your own health bar styles? Join the official Discord server

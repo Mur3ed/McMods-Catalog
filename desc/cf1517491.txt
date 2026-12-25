@@ -1,0 +1,126 @@
+Robot Crab Boss 4.4
+
+A mid-game boss for Minecraft Bedrock: a giant war-machine crab with 37 skills inspired by crab and robot bosses from other games and mods. Every attack is telegraphed with warning circles, has its own animation, animated pixel particles and sounds, and can be dodged.
+
+Achievement friendly: no Experiments, no Beta APIs, no cheats needed
+Spawns naturally on beaches and in mangrove swamps at night
+Script API 2.11.0 (the latest stable version)
+The boss and all its skills run from the behavior pack itself
+
+Where to find it
+
+- The Robot Crab comes ashore at night on beaches and in mangrove swamps
+
+- It only appears once your world is 3 days old, so you have time to gear up
+
+- It's rare: at most one attempt every 612 minutes, 2448 blocks away from you
+
+- Only one Robot Crab per area
+
+- A wild Robot Crab leaves if every player walks far away. One you summon yourself stays.
+
+- You can also summon it with the Spawn ROBOT CRAB egg (creative inventory) or /summon pa:robot_crap
+
+The Boss
+
+- 500 HP, 1.8x scale, melee hits for 12 + Weakness
+
+- Picks an attack every 12 seconds, based on its phase and how far you are
+
+- The skill name and a dodge tip appear on your action bar
+
+- Area attacks show a warning circle on the ground; shots charge up before firing
+
+- Smoke rises from its body all fight long. It gets thicker and darker as the boss takes damage.
+
+Phases
+
+- Phase I (10060%): 16 skills
+
+- Phase II: OVERDRIVE (6030%): roars, speeds up, hits harder (Strength I), unlocks 11 more skills
+
+- Phase III: BERSERK (below 30%): Speed II, Resistance I, Strength II, unlocks 5 more skills
+
+- Core Meltdown (once, below 15%): a 6-second countdown, then a nuke. It deals 45 damage at the core, 22 inside the red circle and leaves radiation (Wither, Nausea, Slowness, Blindness). A shockwave reaches 22 blocks. Run, or hit the boss nonstop to breach the core.
+
+Windows to strike back
+
+- Stunned: when it crashes into a wall while charging, when its shield shatters, or when its repair or the meltdown core is broken
+
+- Overheat: it slumps over, pouring smoke and fire
+
+- While stunned or overheated, the boss takes 50% more damage
+
+Skills
+
+Phase I
+
+- Claw Slam: smashes both claws down
+
+- Claw Combo: right swipe, left swipe, double smash
+
+- Crabhammer: charges a claw with water and hammers down, with a water geyser (Kingler)
+
+- Steam Burst: vents scalding steam all around and blinds you
+
+- Bubble Barrage: homing bubbles that lift you into the air (Bubble Crab)
+
+- Hydro Cannon: a high-pressure water jet that pushes you back
+
+- Gatling Burst: 20 bullets from both claws
+
+- Scrap Shrapnel: two fans of spinning scrap metal
+
+- Homing Missiles: 6 missiles that chase you, then fly straight
+
+- Plasma Mortar: plasma shells crash onto pink circles around you
+
+- Tesla Storm: lightning under every player
+
+- Quake Stomp: three shockwaves. Jump when they reach you
+
+- Deploy Drones: drop pods with Crab Drones
+
+- Energy Shield: takes reduced damage and zaps attackers
+
+- Crab Charge: a sideways dash. Make it hit a wall to stun it
+
+- Overheat: its weak moment
+
+Phase II
+
+- Guardian Laser: a long charge, then 3 laser shots. Block with a shield
+
+- Leap Slam: jumps and lands on the circle under you
+
+- Pincer Grab: grabs you, then throws you
+
+- Harpoon Claw: a chained claw pulls you in from far away
+
+- Buzzsaw Spin: spins like a saw blade and chases you
+
+- Magnet Pulse: pulls you in, then an EMP blast
+
+- Burrow Ambush: digs underground, a mound hunts you, then it erupts
+
+- Laser Turrets: plants two destructible turrets
+
+- Mine Layer: blinking proximity mines
+
+- Coral Spikes: six lines of spikes burst out of the ground
+
+- Flamethrower: a sweeping cone of fire
+
+- Repair Protocol: heals 40 HP. Hit it to interrupt
+
+Phase III
+
+- Orbital Strike: satellite beams on every player
+
+- Railgun: one devastating slug. Sidestep when the barrel flashes
+
+- Tesla Spiral: a spiral of lightning strikes
+
+- Laser Sweep: locks on, then sweeps a death laser across 130
+
+- Thunder Cage: rings 

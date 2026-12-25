@@ -1,0 +1,58 @@
+Santa's Midnight Delivery adds Santa Claus to Minecraft Bedrock as a living mob, a flying sleigh, and a full gift-delivery system built around a Christmas tree you place in your house.
+
+FEATURES AND HOW THEY CHANGE YOUR GAME
+
+Christmas Tree block
+
+- A 3-block-tall decorated tree that gives off light. Craft it (gold nugget, 3 spruce leaves, 2 red dye, spruce log) or pick up the free one every player gets when joining a world.
+
+- It marks where Santa delivers your gift, so you choose the spot.
+
+Nightly gift delivery
+
+- Every 2 days, at night, Santa lands his sleigh in front of your house, climbs down, opens your door, walks to the tree and places a gift box.
+
+- Your house must have at least one glass block or pane, a door and a bed within 8 blocks of the tree, and a walkable path from the door to the tree. If something is missing, a chat message tells you what.
+
+- The box appears in a different spot and a different colour each time.
+
+- Open it once for 1-5 good items (diamonds, emeralds, golden apples, ender pearls, and rarely totems, elytra or netherite scrap).
+
+- You cannot sleep on a delivery night until Santa has put the gift down, so you will see the visit.
+
+Santa Claus mob
+
+- A 3-block-tall, round, waddling Santa with a spawn egg.
+
+- Give him a cookie and he eats it and dances happily with hearts.
+
+- He takes no knockback when hit, but his belly wobbles.
+
+Santa's Sleigh (spawn egg)
+
+- A glowing sleigh with five reindeer (the leader has a red nose) and Santa seated, flying in circles above where you spawn it.
+
+Sky flyby
+
+- Most nights a glowing Santa sleigh crosses in front of the moon. A chat message tells you to look up, and a faint "Ho ho ho" plays from far away.
+
+- The flyby is skipped on nights when Santa is delivering to your house.
+
+Krampus and Evil Santa (spawn eggs)
+
+- Two creepy Christmas mobs: a tall horned Krampus with chains and a long beard, and a gaunt, hunched evil Santa with glowing eyes. They only wander and do not attack.
+
+GAMEPLAY CHANGE
+
+- Zombies of every kind (zombie, husk, drowned, zombie villager, zombified piglin, zoglin, zombie horse) and creepers cannot spawn. Any that exist are removed.
+
+COMMANDS (cheats on)
+/scriptevent xmas:visit - start a gift delivery now
+/scriptevent xmas:moon - start the moon flyby now
+/scriptevent xmas:clear - remove spawned sleighs
+
+REQUIREMENTS
+Minecraft Bedrock Edition 26.70. Import the .mcaddon and enable both the resource pack and the behavior pack in your world.
+
+CREDITS
+Sound effect "Ho Ho Ho! Merry Christmas!" by DRAGON-STUDIO (Pixabay, Pixabay Content License).

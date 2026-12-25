@@ -1,0 +1,32 @@
+# No Chat Reports Bedrock
+
+A cutting-edge chat management and security addon developed for Minecraft Bedrock Edition. Built entirely using the official **Script API**, this addon replaces the standard chat engine with a custom secure layer, preventing unauthorized chat reporting mechanisms on your server.
+
+Perfect for dedicated servers, realm owners, and communities who want full control over their chat environment without external interference.
+
+---
+
+## Key Features
+
+* **Complete Chat Control:** Automatically intercepts and reroutes standard chat messages through a custom secure formatter.
+* **Staff-Only Commands:** In-game tags allow designated moderators to toggle the system dynamically.
+* **Zero Lag:** Extremely lightweight script engine optimized for multiplayer performance.
+* **Clean UI:** Professional layout highlighting secure chat tags for active users.
+
+---
+
+## Commands & Configuration
+
+### In-Game Chat Commands (Requires 'staff' tag):
+* `!off` - Temporarily deactivates the secure chat engine.
+* `!on` - Reactivates the secure chat engine.
+
+### Official Slash Command (Available to Everyone):
+* `/pat:credits` - Displays the official addon version and development credits.
+
+---
+
+IMPORTANT NOTE:
+You MUST enable "Beta APIs" in your world's Experiments settings for this addon to work properly!
+
+## About the Developers This project is proudly created and maintained by **PAT Studios**. If you encounter any issues or have suggestions for future updates, feel free to leave a comment on our project page!

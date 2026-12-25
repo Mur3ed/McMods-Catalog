@@ -1,0 +1,41 @@
+Gives new players a survival loadout on their first spawn.
+
+What you get:
+
+Full armor set: winter hood, coat, leggings, and boots if the Adventure Condiment addon is installed, otherwise leather helmet, chestplate, leggings, and boots.
+
+1 backpack: Leather Backpack if Travel Backpacks is installed, otherwise the OTG Backpack, otherwise a vanilla bundle.
+
+1 gun: TaCZ Glock 17 or KREP G17 if installed, otherwise a bow.
+
+60 rounds of ammo: 9mm for TaCZ or KREP, otherwise arrows.
+
+8 torches
+
+8 bread
+
+1 golden apple
+
+1 stone axe
+
+1 water bottle
+
+It works with no addons installed, using only vanilla items.
+
+Optional addons:
+
+Adventure Condiment: https://www.curseforge.com/minecraft-bedrock/addons/adventure-condiment
+
+Travel Backpacks: https://www.curseforge.com/minecraft-bedrock/addons/travel-backpacks
+
+OTG Backpack: https://www.curseforge.com/minecraft-bedrock/addons/otg-backpack
+
+KREP: https://youtu.be/jYQYziKW8Dw
+
+TaCZ: https://github.com/RadiantByte/TACZ-Bedrock-Android/releases (TaCZ requires LeviLauncher to work).
+
+This kit uses items from these addons, and we respectfully credit their creators for them. Please support them by visiting their pages.
+
+Customizing: the kit is set up in `scripts/main.js`. You can change items and amounts in `STARTER_LAYOUT`, the armor sets, the gun fallback list, and the commands in `STARTER_COMMANDS`. Free to modify and redistribute.
+
+The kit is given once per player per world. Players who already received it won't get it again.

@@ -1,0 +1,105 @@
+Wilderness & Expedition: Survival Overhaul (Masterpiece Edition)
+
+Pack your cart. Pitch your camp. Survive the dark.
+
+The wilderness does not forgive. Your cart spills its cargo on a steep turn, the ceiling groans when you mine too deep, damp gas hides in the dark, and one torch in the wrong cave can set off a chain of explosions. Now you have handcarts and cargo rafts, tents and portable workbenches, working wolves, ropes and climbing gear, and real field medicine to fight back.
+
+Join the Discord community for updates, bug reports and sneak peeks!
+
+Features
+
+- Handcarts (wooden and iron): a 54-slot rolling chest that follows you or your horse, and spills cargo on sharp turns and steep drops
+
+- Cargo rafts with storage, steered by where you look
+
+- Canvas tents that shelter you from rain and set your spawn point
+
+- Portable toolkits: a crafting table, furnace and anvil that fold back into your inventory
+
+- Drying racks and cooking spits for jerky, roasts and stew
+
+- Waystones and a Surveyor's Compass with an on-screen arrow and distance
+
+- Working wolves: Guard, Hunt and Pack Carrier stances with a dog whistle
+
+- Livestock care: bedding, water, sickness and a cure
+
+- Cave-ins, toxic gas and gas explosions below Y=0
+
+- Ropes, pitons and climbing gloves
+
+- Wild herbs, splints, bandages and salves with co-op revives
+
+- Field repairs and outdoor wood weathering
+
+- Explorer's Field Journal and a live Expedition HUD
+
+- Staggered updates to stay light on phones and Realms
+
+- Easy to edit: the main numbers are in one config table, and all text uses language keys
+
+The live HUD
+
+A status line is always shown above your hotbar:
+
+[ Clear | Air OK | Camp Stable | Guarding | Healthy ]
+[ Rain | Toxic Gas | Exposed | No Pet | FRACTURE ]
+
+It shows the weather where you stand (Clear, Rain, Storm, Sheltered), your air quality (Air OK, Stale Air, Toxic Gas, Filtered), your camp (Camp Stable, Exposed, No Camp), your pet status (No Pet, Free, Guarding, Hunting, Packing, Livestock Sick) and your condition (Healthy, Fracture, Bleeding, Downed). While you hold the Surveyor's Compass, the HUD shows your waypoint instead.
+
+Nomadic logistics
+
+Handcarts
+
+- Place the cart on the ground. It holds 54 slots.
+
+- Hitch: sneak and hit it with an empty hand. If you are riding a horse, it hitches to the horse. Do it again to unhitch.
+
+- It trails about 2 blocks behind you and unhitches if you get more than 14 blocks away.
+
+- Stability: sharp turns at speed and steep drops make it wobble. After a few wobbles it spills cargo, and a fuller cart spills more often. The iron cart is steadier than the wooden one.
+
+- Dismantle: sneak and hit it with any axe. You get the cart back and the contents spill out.
+
+Cargo rafts
+
+Use the raft on water or ground to place it. It holds 27 slots and carries two riders. It moves toward where you look, and sneaking stops it. Dismantle it the same way as a cart.
+
+Pack animals
+
+Tamed mules, donkeys and llamas near you keep their chest sorted automatically while you travel.
+
+Tents, toolkits and cooking
+
+Item
+What it does
+
+Canvas Tent
+Within 4 blocks you are sheltered from rain, and placing it sets your spawn point. Sneak next to it to set your spawn again
+
+Portable Crafting, Smelter and Anvil
+Place the roll to get the real block. Break the block and it folds back into the roll
+
+Drying Rack
+Holds 4 raw meats. Over a lit campfire it makes Jerky in about 1 minute (about 4 minutes without a fire)
+
+Cooking Spit
+Holds 6 items. Over a lit campfire it roasts raw meat in about 30 seconds. A bowl plus 2 vegetables or mushrooms makes rabbit stew
+
+Waystone
+Place it and name it. Use the Surveyor's Compass to pick a waystone and follow the arrow
+
+Put a lit campfire directly under a rack or spit. Jerky is a strong, filling food.
+
+Working pets
+
+Use the Dog Whistle to command all your tamed wolves within 32 blocks:
+
+Stance
+What it does
+
+Follow / Free
+Normal wolf behavior
+
+Guard Camp
+Stays within 10 blocks of where you set it. Creepers, skeletons, strays, w

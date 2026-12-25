@@ -1,0 +1,144 @@
+Miku Plushie // Minecraft Bedrock
+
+An unofficial Minecraft Bedrock port of the Miku Plushies Java mod by the 4nyNoob and SuoYukii
+
+Craft the plushies, wear them as hats, bring them to life as tiny companions, grow leeks for them, and watch them dance!
+
+Features
+
+- 90+ plush variants Miku, Teto, Neru, Rin, Len, Luka, Meiko, Gumi, Kaito, Aiko, Konoha, seasonal variants, crossover variants, and Brazilian Miku variants.
+
+- Every plush can be placed as a block and worn as a hat.
+
+- Plush blocks make character sounds when placed, broken, or used as weapons.
+
+- Use a Vocaloid Heart on a placed plush block to summon an already tamed plushie!
+
+- Tamed plushies follow, sit, and fight together with their owner.
+
+- Plushies can equip swords, spears, and all vanilla armor sets from leather to netherite.
+
+- Use sneak + secondary action on a plush to unequip items one at a time.
+
+- Plushies can be healed with leeks; injured plushies can also eat nearby mature leek crops on their own and heal.
+
+- Leeks generate naturally in taiga biomes, can be farmed, and harvested for leeks and seeds.
+
+- Most Teto variants craft into fully functional pickaxes with durability, enchants, and a break sound.
+
+- Reworked dance animations with smoother transitions! some plushies have expanded dance pools and now slowly cycle randomly through all avaliable dances.
+
+- Jukebox music makes nearby plushies dance. Custom music discs supported via script events.
+
+- Neru's Phone plays her Triple Baka intro with the iconic phone animation.
+
+- Resource subpacks for English dub sounds and legacy textures.
+
+- Translations for English, Brazilian Portuguese, and Simplified Chinese ported & extended from original mod.
+
+- Creative inventory groups for plushies and items.
+
+- Fully achievements compatible! Play in your hardcore survival world and enjoy the set of really cute companions right by your side.
+
+Gameplay
+
+Dancing
+
+Plushies dance near playing jukeboxes. Miku, Teto, Neru, and others have multiple dance animations and will cycle between them while music plays! Also, custom music discs play/stop are supported via script events, I'm planning to release an addon soon that takes advantage of this fact, it's still a WIP...
+
+Combat & Equipment
+
+Tamed plushies can help in fights. Give them a sword, spear, or armor piece and they will equip it automatically into the correct slot.
+
+To remove gear, sneak and use secondary action on the plush. Items are dropped one at a time held weapon first, then armor slots.
+
+Hats
+
+Every plush doubles as headwear so you can have a smol Miku or Teto with you at all times!
+
+![Teto plush hat with Miku](https://raw.githubusercontent.com/YupCore/miku-plushie-mod-bedrock/bedrock-latest/assets/gameplay/teto hat w miku.png)
+
+Neru's Phone
+
+Use Neru's Phone to trigger her iconic Triple Baka intro, complete with the clicking sound and phone animation.
+
+Leeks
+
+Wild leeks generate in taiga and mega taiga biomes. Break wild crops to collect leeks and seeds, then plant seeds on farmland. PS. drop rates are generous ^_^
+
+Leek crop properties:
+
+Property
+Details
+
+Growth stages
+0 7 (8 stages)
+
+Light requirement
+Level 9 or higher
+
+Grows faster on
+Moisturized farmland
+
+Bone meal
+Supported
+
+Mature drop
+Leeks + seeds
+
+Passive behavior
+Injured nearby plushies may eat mature crops
+
+Tip: Holding a leek tempts plushies, can tame them, and heals tamed plushies for 4 HP.
+
+Crafting
+
+The in-game recipe book contains the full list. The recipes below cover everything you need to get started.
+
+Basic Plush Blocks
+
+Most base plushies use colored wool in a 32 crafting table shape.
+
+Miku Plush
+
+Cyan Wool
+White Wool
+Cyan Wool
+
+Cyan Wool
+Gray Wool
+Cyan Wool
+
+Miku Plush
+
+Other base plushies follow the same 32 pattern with their character's colors:
+
+Plush
+Wool Colors
+
+Miku
+Cyan, White, Gray
+
+Teto
+Red, White, Light Gray
+
+Neru
+Yellow, White, Brown
+
+Rin
+Yellow, White
+
+Len
+Yellow, White, Gray
+
+Luka
+Pink, Yellow, Brown
+
+Meiko
+Brown, White, Red
+
+Gumi
+Lime, White, Orange
+
+Kaito
+Blue, White, Oran

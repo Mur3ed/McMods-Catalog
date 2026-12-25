@@ -1,0 +1,25 @@
+Turbo Rail removes the vanilla minecart speed cap on Powered Rails in Minecraft Bedrock Edition. Minecarts gradually accelerate from a normal start up to 200 blocks/second, staying locked onto sharp 90-degree corners without derailing whether empty or ridden by a player or mob and can launch sky-high off elevated ramps.
+
+Features
+
+Progressive Turbo Acceleration: Minecarts start at normal speed and smoothly build momentum on active Powered Rails up to 10 blocks/tick (200 blocks/sec).
+
+Anti-Derail Cornering: Custom sub-step rail tracking keeps minecarts locked onto sharp 90-degree turns, allowing tight corners and compact 3x3 loops without flying off the track.
+
+Universal Rider Support: Automatically calibrates momentum whether the minecart is empty, ridden by a player, or carrying any mob.
+
+Ramp Launcher: Exiting an open-ended elevated Powered Rail ramp triggers an explosive boost that launches the minecart high into the air.
+
+Instant Braking: Unpowered Powered Rails act as smooth brakes to bring high-speed minecarts to a controlled stop.
+
+Usage Ideas
+
+Ultra-Fast Transit & Roller Coasters: Power your long-distance rail lines with active Powered Rails and regular corner rails leave at least 1 straight rail block between consecutive turns.
+
+Compact Loop & Ramp Launcher: Build a 3x3 loop (4 regular corner rails + 4 active Powered Rails) connected via a Lever to a 2-block ascending Powered Rail ramp. Push a minecart onto the loop to build blur-level speed, then flip the Lever to launch into the sky.
+
+Installation & Requirements
+
+Minecraft Bedrock Edition 1.26.0+
+
+No experimental toggles required simply activate the Behavior Pack in your world settings.

@@ -1,0 +1,91 @@
+# Throwing Disc Minecraft Bedrock Addon
+
+**Throw it. Watch it bounce. Catch it on the way back.**
+
+Throwing Disc adds the brand-new returning ranged weapon to Minecraft Bedrock Edition, and nothing else. No extra mobs, no new blocks, no changes to your world. Just one very satisfying weapon in five tiers, built to feel like it belongs in vanilla.
+
+---
+
+## What is the Throwing Disc?
+
+The throwing disc is a boomerang-style weapon. You throw it in the direction you're looking, it spins through the air, slices through anything in its way, and then flies back to you. It doesn't travel far, but it makes up for that with tricks vanilla ranged weapons can't do:
+
+- **It returns to you.** No picking it up off the ground, no retrieving it from a lava pit.
+- **It ricochets.** Hard surfaces bounce it back into play, so walls, floors and ceilings become part of your aim. Every bounce also lets the disc fly a little farther.
+- **It pierces.** One throw hits every mob lined up along its path, so standing in a row next to your friends is a bad idea.
+- **It hits twice.** Enemies caught on the way out can be hit again on the way back.
+
+---
+
+## The Five Tiers
+
+| Tier | Damage | Durability | How to get it |
+|---|---|---|---|
+| Copper Throwing Disc | 2 hearts | 190 | Craft with 4 copper ingots |
+| Iron Throwing Disc | 2.5 hearts | 250 | Craft with 4 iron ingots |
+| Golden Throwing Disc | 2 hearts | 32 | Craft with 4 gold ingots |
+| Diamond Throwing Disc | 3 hearts | 1561 | Craft with 4 diamonds |
+| Netherite Throwing Disc | 3.5 hearts | 2031 | Upgrade a Diamond disc at a smithing table |
+
+*Damage is per hit. Values are tuned for this addon and can be changed (see Configuration).*
+
+### Recipes
+
+**Copper, Iron, Golden and Diamond** use the same diamond-shaped pattern with four of the matching material:
+
+```
+[ ] [M] [ ]
+[M] [ ] [M]
+[ ] [M] [ ]
+```
+
+**Netherite** is made at a smithing table with a Diamond Throwing Disc, a Netherite Upgrade Smithing Template and a Netherite Ingot.
+
+Each disc has its own hand-drawn icon and its own in-flight texture, so you can tell what's coming at you at a glance.
+
+---
+
+## How to Play
+
+1. Craft a disc (or grab one from the Creative inventory under **Equipment**).
+2. Hold it and **right-click** (or tap to use on mobile and consoles).
+3. The disc flies out in the direction you're facing.
+4. It bounces off walls, pierces mobs and comes back to you.
+5. Throw again once it's back in your hand.
+
+**One disc can be in the air per hand.** You can't spam-throw the same disc, so timing and positioning matter.
+
+### Pro tips
+
+- **Bank shots:** stand beside a wall and angle your throw so the disc bounces back through a group of mobs.
+- **Corridors are deadly:** a long hallway full of zombies is the perfect target for a piercing disc.
+- **Mind the range:** a flat throw into open space won't go far. Use a nearby wall to extend it.
+- **Watch your durability:** every throw costs 1 durability, and the disc breaks on its final throw. Repair it on an anvil with its matching material.
+
+---
+
+## Features at a Glance
+
+- Five craftable tiers: Copper, Iron, Golden, Diamond, Netherite
+- Returns to the thrower after every throw
+- Ricochets off hard surfaces, up to 4 bounces per throw
+- Each bounce extends the flight distance
+- Pierces and damages every mob along the path
+- Hits on both the outward and return trip
+- Spinning in-flight model with a unique texture per tier
+- Throw sounds, ricochet sounds and catch sounds
+- Durability, anvil repair and a short use cooldown
+- Prepared for off-hand throwing (see Compatibility)
+- Works in Survival, Creative and Adventure
+- No Experiments or Beta APIs required
+- Lightweight: one item set, one projectile, one script
+
+---
+
+## Installation
+
+1. Download **ThrowingDisc.mcaddon**.
+2. Open the file. Minecraft Bedrock will launch and import both packs automatically.
+3. Create a new world, or edit an existing one.
+4. Under **Behavior Packs** and **Resource Packs**, activate **Throwing Disc**.
+5. Load the world. A 

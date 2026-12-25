@@ -1,0 +1,127 @@
+Imposter Commands
+
+Admin Commands
+
+/imposterhelp
+
+Shows a list of all available Imposter Commands and how to use them.
+
+/randomimposter
+
+Randomly selects players to become imposters.
+
+Example:
+
+/randomimposter 2
+
+Selects 2 random players as imposters.
+
+/clearimposters
+
+Removes all imposter roles from players.
+
+Use this to end a round or reset the game.
+
+/showtags <true/false>
+
+Controls whether player nametags are visible.
+
+Example:
+
+/showtags false
+
+Hides player nametags.
+
+/imposterteamvisibility <true/false>
+
+Controls whether imposters can see other imposters through special particles.
+
+Example:
+
+/imposterteamvisibility true
+
+Allows imposters to identify their teammates.
+
+/revealimposters <true/false>
+
+Controls whether everyone can see who the imposters are.
+
+Example:
+
+/revealimposters true
+
+Shows imposter particles to all players.
+
+/clearimposterondeath <true/false>
+
+Controls whether imposters lose their role when they die.
+
+Example:
+
+/clearimposterondeath true
+
+Removes the imposter role after death.
+
+/spectateondeath <true/false>
+
+Controls whether dead players become spectators.
+
+Example:
+
+/spectateondeath true
+
+Allows eliminated players to continue watching the game.
+
+/wispspectators <true/false>
+
+Controls spectator particle effects.
+
+Example:
+
+/wispspectators true
+
+Shows a floating wisp effect around spectators.
+
+Player Commands
+
+!impchat
+
+Allows imposters to privately communicate with each other.
+
+Example:
+
+!impchat Where should we go?
+
+Only living imposters can see imposter chat.
+
+Non-imposters cannot use this command.
+
+Spectator Features
+
+When spectator mode is enabled:
+
+-
+
+Dead players become spectators after respawning.
+
+-
+
+Spectators receive special wisp particles.
+
+-
+
+Spectators can only communicate with other spectators.
+
+-
+
+If killed by a player, spectators are moved to the killer's location.
+
+-
+
+If killed by the environment, spectators return to their death location.
+
+World Setting Requirements
+
+- Beta APIs
+
+- Enabled Imposter Commands BP

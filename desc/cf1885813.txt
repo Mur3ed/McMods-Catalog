@@ -1,0 +1,44 @@
+Please note that this is an expansion, not a server or a map; it is exclusively for Astramon. Task: Create a standalone utility sub-pack (Behavior Pack & Resource Pack) designed to work seamlessly alongside the AstraMon Minecraft Bedrock Add-on.
+
+Feature Description: [ien mo ta tinh nang tien ich ban muon lam bang tieng Viet hoac tieng Anh, VD: Add a multi-home teleportation system, an Astral-themed UI menu, or a minimap/radar helper].
+
+Technical & Compatibility Requirements:
+
+- Pack Structure: Design this as a modular sub-pack so it can be bundled inside .mcaddon or loaded independently on top of the main AstraMon packs without conflicts.
+
+- Namespace & IDs: Strictly use a unique namespace (e.g., astramon_util: or ast_util:) for all custom items, script events, dynamic properties, tags, and JSON UI controls. Never overwrite existing AstraMon or vanilla identifiers.
+
+- Minecraft Version: Latest stable Minecraft Bedrock Edition (use current stable @minecraft/server and @minecraft/server-ui API versions).
+
+- Data Persistence: Use world or player Dynamic Properties to save player data reliably across sessions and server restarts.
+
+- UI & HUD Safety: If modifying JSON UI (such as hud_screen.json), use safe bindings/modifications that do not break AstraMon's custom HUD elements or hud_actionbar_text.
+
+- Performance: Avoid heavy operations inside system.runInterval every tick; use event-driven logic (world.afterEvents / world.beforeEvents) to ensure zero lag on multiplayer servers.
+
+- Cross-Platform Input: Ensure all menus and triggers work smoothly on Touch (mobile), Controller, and Keyboard/Mouse.
+
+Output Format:
+
+- Complete folder and file hierarchy for both Behavior Pack (BP) and Resource Pack (RP).
+
+- Valid manifest.json files with proper module dependencies and UUID placeholders.
+
+- Clean, modular JavaScript (scripts/main.js) and JSON files.
+
+- Brief installation and testing steps in-game.
+
+. Lenh mo ASTRAMON Mini Map
+
+Chuc nangLenh
+
+Mo
+
+Mini Map
+/astramon:minimapa_abrir
+
+Tat Mini Map/astramon:minimapa_fechar
+
+Bat/tat nhanh/astramon:minimapa
+
+Mo cai at/astramon:minimapa_config

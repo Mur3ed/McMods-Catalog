@@ -1,0 +1,75 @@
+Wayfarer's Kit (Bedrock Add-On)
+
+A small kit for people who build and travel, made to feel like vanilla. Every tool has a fair price in Survival and becomes a helper in Creative. It uses only stable APIs, so no experiments are needed, and it works on Realms.
+
+Builder's Wand (Copper, Iron, Diamond, Netherite)
+
+- Click point A, then point B: the wand builds a Line, Wall, Floor, Cube or Hollow Cube, with a live outline preview.
+
+- Put the block to build with in the hotbar slot to the right of the wand.
+
+- Survival: it uses blocks from your inventory and some durability. Each tier builds more per action: 64, 256, 1,024 and 4,096 blocks.
+
+- Creative: free, up to 32,768 blocks per action.
+
+- Sneak + use opens the mode menu, which also has Undo: the blocks come back to you.
+
+Ruler
+
+Click two blocks to see the size, the volume and the distance between them.
+
+Graves
+
+When you die, your items wait in a gravestone where you fell, with the coordinates in chat. Only you can open it for 15 minutes; after that anyone can, which helps Hardcore friends. Half of your levels are kept in the grave.
+
+Waystone Posts
+
+Place a Post and give it a name. Use it to open a menu with every other Post in the dimension, and travel for a few XP levels. Look at a Post to see its name.
+
+Recall Scroll
+
+Hold still for 5 seconds to return to your bed or respawn anchor. Costs 2 levels and is interrupted if you move or take damage.
+
+Wayfarer's Journal
+
+- 12 achievements, plus your building stats.
+
+- Works even when the game's own achievements are off.
+
+- Sneak + use the Journal to undo your last build.
+
+- Switch the language between Portuguese and English.
+
+Settings (operators)
+
+/scriptevent wayfarer:config <graves|publicMinutes|recallLevels|travelDiv> <value>
+
+Install
+
+Open the .mcaddon file and enable both packs (behavior + resource) on your world or Realm. Requires Bedrock 1.21.90 or newer.
+
+Notes:
+
+- Graves use keep inventory internally, so items go to the grave instead of scattering.
+
+- Like every add-on, it turns off the game's own achievements on that world; the Journal keeps the kit's achievements.
+
+Also available for Java Edition as a data pack.
+
+Portugues
+
+Kit com cara de vanilla para quem constroi e viaja.
+
+- Varinha do Construtor: o bloco vai no slot a direita da varinha. Modos Linha, Parede, Piso, Cubo e Cubo oco, com previa e desfazer.
+
+- Regua.
+
+- Lapides.
+
+- Marcos de Viagem com nome.
+
+- Pergaminho de Retorno.
+
+- Diario com 12 conquistas.
+
+Sem experimentos. Funciona em Realms.

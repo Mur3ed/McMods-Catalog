@@ -1,0 +1,39 @@
+This add-on is very simple. In fact the simplest and the best you will ever find!
+
+Using this add-on, you can create custom kits for your server or world or minigame!
+
+Obtaining the Item
+
+This add-on adds an item named Kits Manager. You can find this in Items tab in creative menu.
+
+Or you can give it to you by this command: /give @s sk:kits_manager
+
+Using Kits Manager Item
+
+You can do the following with this item:
+
+- Create your own Kits.
+
+- Delete your kits. (Do not delete pre defined kits, i.e., woodkit, stonekit.)
+
+- Set your starter kit that is given to a player upon its world's first join.
+
+- View and test all your kits.
+
+- Reset everything if something went wrong.
+
+- Give your created kit with this command: /tag <player> give_kit:<kitname>
+
+- For Example: /tag @s give_kit:woodkit
+
+This video explains everything:
+
+You can also do the following using commands!
+
+- /scriptevent sk:reset - Reset everything. Cannot rewind.
+
+- /scriptevent sk:manageKits - Open the Kits Manager Form.
+
+Credits: LeGend077 (me)
+
+Uses QuickItemDatabase: https://github.com/Carchi777/QUICK-ITEM-DATABASE by Carchi77.

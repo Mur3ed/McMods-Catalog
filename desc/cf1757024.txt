@@ -1,0 +1,167 @@
+Ufo Problems is a Minecraft Bedrock Edition addon based on the free game Ufo Problems, created by eldou3d.
+
+This addon brings fully functional UFO vehicles into Minecraft Bedrock, with survival progression, modular construction, multiplayer support, combat, persistent damage, repairs, abduction mechanics, custom HUD elements, and cross-platform compatibility.
+
+The UFO can be built piece by piece in Survival, upgraded with a detachable weapon module, damaged independently by section, repaired using materials, stored as an item while preserving its current health, and used by multiple players at the same time.
+
+Main Features
+
+- Fully controllable UFO vehicle
+
+- Horizontal, lateral and diagonal movement
+
+- Ascending and descending controls
+
+- Turbo flight
+
+- Smooth rotation and visual tilt while moving
+
+- First-person and third-person support
+
+- Compatible with keyboard, controller and mobile controls
+
+- Up to 4 players per UFO:
+
+- 1 pilot
+
+- 3 passengers
+
+- Passengers rotate together with the UFO
+
+- Players can shoot arrows from inside the UFO without damaging their own ship
+
+Survival Progression
+
+The UFO is not obtained as a single item from the beginning.
+
+It must be crafted through several individual components:
+
+- UFO Body Section
+
+- UFO Rotor
+
+- UFO Glass Dome
+
+- UFO Chassis
+
+- UFO Weapon Module
+
+These components are then combined to create the complete UFO.
+
+Recipes are designed around materials such as quartz, copper, lapis lazuli, glass, redstone, amethyst and other resources obtained throughout normal Survival progression.
+
+Modular Weapon System
+
+The UFO can be used in two different configurations:
+
+- Unarmed UFO
+
+- Armed UFO
+
+The weapon module can be installed onto the UFO and later removed using compatible tools.
+
+The armed UFO uses a custom blue energy projectile with:
+
+- Direct damage
+
+- Explosion damage
+
+- Block destruction
+
+- Custom firing sound
+
+- Correct aiming toward the player's crosshair
+
+The weapon itself has independent durability from the main UFO hull.
+
+UFO Health System
+
+The UFO uses two separate health systems:
+
+- Hull health: 1400 HP
+
+- Weapon health: 900 HP
+
+The weapon is intentionally weaker than the main hull, making it possible to disable an enemy UFO's weapon before completely destroying the vehicle.
+
+Both health values are displayed through a custom HUD.
+
+Damage includes visual delayed red indicators, while repairs use green recovery indicators.
+
+Repair System
+
+The hull and weapon can be repaired independently.
+
+Hull repair materials:
+
+- Lapis Lazuli
+
+- Copper Ingot
+
+- Amethyst Shard
+
+Weapon repair materials:
+
+- Iron Ingot
+
+- Blaze Rod
+
+- Diamond
+
+Repairing consumes one material only when health is actually restored.
+
+Persistent Damage
+
+UFO damage is persistent.
+
+If a damaged UFO is:
+
+- Stored as an item
+
+- Placed again
+
+- Converted between armed and unarmed versions
+
+- Reloaded after leaving the world
+
+its remaining hull and weapon health is preserved.
+
+Removing a damaged weapon module also preserves the weapon's current health, preventing players from repairing it for free by uninstalling and reinstalling it.
+
+UFO Abduction
+
+The unarmed UFO includes an experimental abduction system.
+
+When the pilot targets a living entity:
+
+- A tractor beam appears below the UFO
+
+- The entity is pulled toward the ship
+
+- The entity is held underneath the UFO once fully captured
+
+- Pressing the control again cancels the abduction
+
+If no valid entity is detected, the same control can be used to descend.
+
+The abduction system works with mobs and other living entities and uses a custom animated energy beam effect.
+
+Multiplayer
+
+The UFO supports up to 4 players at the same time.
+
+Passengers can:
+
+- Ride inside the UFO
+
+- Rotate together with the ship
+
+- Shoot bows and other compatible projectiles outward
+
+- Fight from inside without damaging their own UFO
+
+This makes the UFO useful not only as transportation, but also as a multiplayer combat vehicle.
+
+Cross-Platform Support
+
+The addon was designed to work across Min

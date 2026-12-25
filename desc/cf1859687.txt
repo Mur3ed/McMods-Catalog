@@ -1,0 +1,51 @@
+What if dying wasn't the end? Craft the Checkpoint Crystal, save your moment, and keep going. If you die afterwards, the world rewinds to exactly where you saved, and you get to try again.
+
+How it works
+
+Right-click the Checkpoint Crystal to save a checkpoint. From that point on, the game remembers everything you change. When you die, the screen fades, "Return by Death" appears, and you wake up at your checkpoint as if nothing happened.
+
+What comes back
+
+- Your position and the direction you were facing
+
+- Your full inventory, armor, offhand and selected slot
+
+- Health, hunger and XP (you always return with at least 4 hearts)
+
+- The time of day
+
+What the world forgets
+
+- Blocks you broke, placed or blew up are restored
+
+- Plants and torches that dropped off are put back
+
+- Mobs you killed return where they stood
+
+- Items and XP that dropped after the checkpoint vanish
+
+- You get a short moment of protection when you return
+
+Getting started
+
+- Craft the crystal with a Clock, an Amethyst Shard and a Diamond (shapeless)
+
+- Right-click: save checkpoint
+
+- Sneak + right-click: rewind on demand
+
+- Optional commands: /scriptevent rbd:save, /scriptevent rbd:return, /scriptevent rbd:clear
+
+Good to know
+
+- Every player has their own checkpoint, and it stays saved when you leave the world
+
+- Works in the Overworld, Nether and End
+
+- Saving a new checkpoint replaces the old one
+
+- Chest contents, flowing water and lava, fire and redstone are not rewound
+
+- Up to 8,000 block changes are remembered per checkpoint
+
+- Instant respawn is turned on once you save a checkpoint

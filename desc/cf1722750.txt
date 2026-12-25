@@ -1,0 +1,65 @@
+EuForia Bedrock Skyblock
+
+Most servers that do offer skyblock -> Pay-to-win ranks, features that stopped updating two years ago, and a wall of /commands nobody explains when all you wanted was somewhere to build.
+
+EuForia Bedrock Skyblock is our answer: a personal floating island for every player. One command /euforia:skyblock and you get your island, your team, your permissions and your visitors: permissions are one dropdown per action and config files, nine hub actions instead of a command wall. No cheats, no experimental toggles. And because it is a pack, your world is yours same rules on any server, forever.
+
+EuForia Bedrock Skyblock is a server-style skyblock dimension every player claims a private island in a sky-only dimension, brings a team of up to ten, security & permissions, and grows alone or together. The same rules on Bedrock, with no plugin to install, no server restart and no database to administer just two packs and one command.
+
+Recommendation Addons to Improve Skyblock Experience!
+
+Economy: https://www.curseforge.com/minecraft-bedrock/addons/euforia-bedrock-economy
+
+Lowpoly Resource Pack: https://www.curseforge.com/minecraft-bedrock/texture-packs/euforia-lowpoly-8x8
+
+Achievement-Friendly product_type: addon
+
+euforiaproject.com | Join our Discord
+
+Know Before You Build
+
+The addon is deliberately strict in four places. None of these are bugs they are the load-bearing walls of an island world:
+
+- 120 islands per world. The counter is world-wide and stored in the world data. A big server eventually fills up, and you get a dedicated "this world is full" message instead of a confusing storage error.
+
+- Reset is once per 24 real hours per island. The cooldown is wall-clock time (server downtime counts), but a failed rebuild refunds it a crash never burns your daily reset.
+
+- Team cap of 10 members, and takeover only unlocks after the previous owner has been offline 7+ days.
+
+Bottom line: every friction point exists to make griefing and accidental loss impossible the void rescue and landing validation run on every single teleport, not just the safe ones.
+
+The Sky
+
+Every teleport is validated before it happens chunk preload, then a scan for solid ground with two free headroom cells. Lava traps, portal traps and void columns all fail safe instead of stranding you. And if your home point is ever destroyed, the island is scanned for the safest landing and you get an honest notice that it was a fallback.
+
+The Truth
+
+Skyblock is not about starting with nothing. It is about a place that is unambiguously yours.
+
+Give players a real island and they stop hoarding. They stop grief-trolling spawn. They start building something that lasts because when the ground is yours, every block placed is a decision.
+
+"There are many great games out there . . . but Minecraft will always be home."
+
+EUFORIA_PROJECT
+
+What It Does
+
+One hub command, 9 actions every button with its own vanilla icon, no command list to memorize:
+
+- Claim & home the next grid slot, a 77 classic preset with oak tree and starter chest, then validated teleports home whenever you want
+
+- Safe set-home your home is saved as the validated ground you stand on, never raw air; void spots are refused with a clear message
+
+- Fallback home tp destroy your home column and Go home still lands you on the safest spot on the island, with a notice that says so
+
+- Teams members up to 10, ranks from Visitor to Sub-owner, invite, trust, coop, promote, transfer, ban, kick
+
+- Protection in one dropdown 7 actions (break, place, interact, chests, doors, buttons, buckets), each with its own icon, each set to one group with a single pick
+
+- Per-player exceptions allow, deny or clear one action for one member; ban wins, owner bypasses, exceptions beat group rules
+
+- Island settings PVP, fire spread, mob spawning, explosions, respawn anchor, lock, public listing
+
+- Visits & ratings public islands in a browse list, visitor spawn you choose, 15 star ratings only after a real visit
+
+Technology St

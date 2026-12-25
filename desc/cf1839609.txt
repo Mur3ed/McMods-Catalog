@@ -1,0 +1,31 @@
+# Rotation Mini Map
+
+A mini map that **turns with you**. It sits in the top-right corner, always points where you look, and uses the same colors as the game's own map.
+
+## Features
+- **Rotating map**: "up" is always where you are facing, and an N marker on the frame shows north.
+- **Vanilla look**: real map colors, slope shading on land, depth shading on water, and a dark-gold frame.
+- **Player marker**: small white pointer in the center, like the in-game map.
+- **Mob dots** (upright "+" signs, they do not rotate):
+- Red: hostile mobs
+- Green: animals
+- Yellow: villagers
+- Blue: fish and sea creatures
+
+- Mobs on a different height (caves, towers) are shown as tiny faint dots, and far above or below they are hidden.
+- **Banner waypoints**: rename a banner with an anvil and place it anywhere. It appears on the map in its own color and stays there even when you walk far away. Far banners sit on the frame in their direction, and a distance label (m, then km) orbits outside the map.
+- **Up to 5 banners** are shown at once. A 6th appears when you break an older one.
+
+## How to use
+1. Create a world and activate **both** packs: *Rotation Mini Map (Behavior)* and *Rotation Mini Map (Resources)*.
+2. Walk around. The map appears after a short loading moment.
+3. For waypoints: rename a banner at an anvil, then place it.
+
+## Notes and limitations
+- Areas outside the game's **simulation distance** cannot be read, and appear as paper-colored until you get closer.
+- Banner color is detected from the banner in your hand before placing it. If it cannot be detected, the marker is purple.
+
+## Feedback
+Found a bug or have an idea? Leave a comment, and please include your game version and a screenshot.
+
+By Khalifa_Hawill

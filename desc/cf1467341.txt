@@ -1,0 +1,29 @@
+Walking thousands of blocks back from a mine or trying to meet up with friends on a Realm takes up half your session. Instant Warp v4.0 adds personal Homes, public Server Warps, a global Spawn, TPA requests, Death Return, and Random Teleport inside one clean menu opened with a custom Warp Stone item.
+
+Version 4.0 replaces the old Book trigger (which players could turn into bookshelves) with a dedicated 16x16 Warp Stone that stays on death, runs on stable Script APIs with zero Beta APIs or experimental toggles, and keeps vanilla Achievements enabled.
+
+Navigation Features
+
+- Warp Stone Controls: You get a Warp Stone on first join (stays on death, or craft one with an Ender Pearl, Amethyst Shard, and Iron Nugget). Tap it to open the Warp Menu, or sneak and tap to warp straight to your Primary Home.
+
+- 20 Personal Homes & 10 Favorites: Save up to 20 private locations across the Overworld, Nether, and End, pick a Primary Home for the quick shortcut, and pin your most-used Homes or Warps under Favorites.
+
+- 20 Public Warps & Server Spawn: Share a Server Shop, Nether Hub, or community town with everyone on your world. Admins can lock Public Warp creation to operators in Server Admin Settings.
+
+- TPA & TPA-Here Requests: Send a request to warp to an online friend or invite them to your spot. Requests last 60 seconds and show an Accept/Deny prompt right inside the Warp Stone menu.
+
+- Death Return, Go Back & Random TP: Automatically saves your exact death coordinates so you can recover your gear, lets you Go Back to your previous position, and includes Overworld Random Teleport (500 to 3,000 blocks) with brief Slow Falling and Resistance for safe landing.
+
+Safe Countdown, Admin Controls & Stats
+
+- Combat-Safe Countdown: Warps use a 3-second stand-still countdown (configurable from 0 to 5 seconds) that cancels if you walk away or take damage, stopping combat logging in PvP.
+
+- Server Admin Settings: Operators can adjust teleport delay, warp cooldown (0 to 60 seconds), admin-only warp permissions, toggle RTP/TPA/Death Return, or enable optional vanilla Compass tap support.
+
+- Ranks, 12 Milestones & Leaderboard: Track total warps, distance traveled, milestones unlocked, and top travelers across your world.
+
+Install: Import the .mcaddon file and activate both the Behavior Pack and Resource Pack on Minecraft Bedrock 1.21.90 through 26.70+. No experimental toggles are needed.
+
+AI Disclaimer
+
+Just a quick note about the pictures on this Add-on. The main cover thumbnail and the screenshots in the gallery were enhanced using ai image tools.

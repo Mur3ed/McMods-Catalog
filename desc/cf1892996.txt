@@ -1,0 +1,57 @@
+Quick Chest Sorter
+
+Tired of digging through messy chests every time you come back from mining? Quick Chest Sorter is a lightweight, vanilla-friendly addon that organizes your storage in a single tapwithout adding clutter, extra items, or turning off your achievements.
+
+I made this purely as a hobby project just to make life a little easier in my own survival world, and figured I'd share it in case it helps yours too!
+
+How to Use
+
+Make sure your hand is empty, then:
+
+- PC (Keyboard & Mouse): Hold Shift (sneak) + Right-Click the container.
+
+- Mobile (Touch): Tap the Sneak button (crouch) + tap the container.
+
+- Controller (if playing on console/gamepad): Hold Sneak (usually B / Circle / RS) + press Use / Interact (LT / L2).
+
+Thats it! Your items will instantly be stacked together and neatly sorted. You can still open containers normally, and sneaking with an item or block in your hand works just like vanillaso placing hoppers, signs, or extra chests won't be interrupted.
+
+Supported Containers
+
+- Regular Chests & Double Chests
+
+- Trapped Chests
+
+- Barrels
+
+- Shulker Boxes (dyed & undyed)
+
+(Note: Ender Chests aren't supported in v1.0.0 yet.)
+
+Features
+
+- Smart Stacking: Automatically merges identical stackable items.
+
+- Clean Sorting: Orders items alphabetically (AZ) and puts larger stacks first.
+
+- Metadata Safe: Preserves durability, enchantments, and custom namestools and unique items won't get messed up.
+
+- Lightweight: Behavior pack only, no resource pack needed.
+
+Achievement Friendly
+
+Built using only stable @minecraft/server APIs and the official addon flag (product_type: "addon").
+
+- No experimental toggles required.
+
+- Keep Cheats: OFF in your world settings and your achievements will stay unlocked!
+
+Installation
+
+- Download the .mcpack file.
+
+- Double-click/open it to import directly into Minecraft Bedrock.
+
+- Activate Quick Chest Sorter under Behavior Packs in your world settings.
+
+Have a suggestion or found a bug? Leave a commentfeatures like Quick Stack, category sorting, and Ender Chest support may come in future updates!

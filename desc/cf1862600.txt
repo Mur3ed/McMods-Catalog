@@ -1,0 +1,123 @@
+RPG World Ambience
+
+Turn your Minecraft Bedrock world into a living RPG setting: giant forests, floating islands, ruins, pyramids with puzzles, dead zones, hidden treasure, and a soundtrack that changes with the biome, the time of day and the danger around you.
+
+What's inside
+
+Dynamic soundtrack
+
+- 165 music tracks that play according to the biome you are in.
+
+- Calm, adventure and suspense tracks for every climate: meadow, woods, cherry grove, jungle, taiga, peaks, swamp, desert, badlands, snow, shore, ocean, mushroom, cave, sky and night.
+
+- Action music during combat, hordes, low health and the Blood Moon.
+
+- Sailing shanties when you are on a boat.
+
+- Ambient sounds and particles that follow each region.
+
+Trees and nature
+
+- Over 100 tree models: oaks of many shapes, birches, spruces, pines, acacias, jungle trees, cherry trees, willows, palms, azaleas and giant trees.
+
+- Dead trees and dry, dead zones: patches of cracked soil, gravel, dry bushes, fallen logs, bones and dried-up lake beds.
+
+- Oases, ponds, dunes, rocks, crags, hoodoos and mossy boulders.
+
+Floating islands
+
+- More than 60 floating islands in many styles: meadow, cherry blossom, amethyst crystal, desert, jungle, mesa, savanna, snow, taiga, ruins, lakes and dead islands.
+
+- Many have trees, lakes, crystals, ruins with chests and lanterns.
+
+Structures to explore
+
+- Ruined houses, towers, mage towers, alchemist huts on stilts (with stairs and a balcony), gates, wells, tombs, graveyards, statues, wagons, camps and obelisks.
+
+- Sunken structures and shrines scattered across the biomes.
+
+- Every lantern is attached to a block, so nothing floats in mid-air.
+
+Snow structures
+
+- Igloos, a watchtower with stairs and a lookout deck, an ice shrine, a camp and an ice arch.
+
+Pyramids with puzzles
+
+- Sand, badlands and ice pyramids, each with an entrance corridor, two puzzle rooms and a treasure vault with chests.
+
+- Room 1: click the colored concrete pillars in the order shown on the mural.
+
+- Room 2: step on the pressure plates over the colored concrete, in the same order as the mural.
+
+- The mural is a column of glazed terracotta, read from bottom to top. Solve it and the lapis lazuli seal breaks.
+
+Hidden chests
+
+- Chests buried in small chambers, with a subtle clue on the surface (mossy cobblestone, cut sandstone, packed ice, mud and more).
+
+- Variants for forest, desert, badlands, snow, taiga and swamp.
+
+Random events
+
+They happen on their own from time to time, depending on the time of day and the weather:
+
+EventWhen
+
+Meteor showernight, clear sky
+
+Magical auroranight, clear sky
+
+Thick fogany time
+
+Firefliesnight, clear sky
+
+Butterfliesday, clear sky
+
+Flock of birds high aboveday, clear sky
+
+Leaf gustday, forests and taiga
+
+Floating dandelion seedsday, meadows and forests
+
+Wandering traderday, clear sky
+
+Glowing treasure chestany time
+
+Bandit ambushnight
+
+Blood Moonnight
+
+To test one right away, use this command in chat: /scriptevent ba:event event_name (for example birds, stars, bloodmoon).
+
+Installation
+
+- Download RPG_World_Ambience_v1.mcaddon.
+
+- Open the file with Minecraft Bedrock: it installs both the behavior pack (BP) and the resource pack (RP) at once.
+
+- Create a new world or edit an existing one and enable both packs.
+
+- To see structures and islands generate, explore terrain that has not been generated yet. Chunks that already exist will not receive them.
+
+Requirements
+
+- Minecraft Bedrock 1.21.120 or newer.
+
+- Script API (@minecraft/server 2.3.0): if the behavior pack fails to load, turn on Beta APIs in the world's Experiments.
+
+- Works on mobile, Windows and consoles that support addons.
+
+Notes
+
+- The addon uses scripts for events, music and puzzles, so scripting must be enabled in the world.
+
+- If you use other structure or biome addons, spawn rates may vary.
+
+- If you find an unknown block or an error in the log, leave a comment with the error line so it can be fixed.
+
+Version
+
+1.0.0: first public release.
+
+Enjoying it? Leave a comment and tell us whi

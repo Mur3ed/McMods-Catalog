@@ -1,0 +1,103 @@
+Flyable Helicopters - Jurassic World Edition
+
+Fully flyable helicopters for Minecraft Bedrock with realistic vertical flight controls!
+
+Helicopters Included
+
+Working:
+
+- Helicopter JW001 - 5 passengers, advanced flight system
+
+- Jurassic Helicopter - 4 passengers, classic model
+
+Non-functional:
+
+- Helicopter ACU - Files included but currently broken
+
+Flight Controls
+
+- Look Down Ascend (3 speed levels by angle)
+
+- Look Straight Hover
+
+- Look Up Descend slowly
+
+- WASD Move horizontally
+
+- Mouse Steer
+
+- Shift Exit
+
+No fall damage. Safe mid-air exits.
+
+How to Spawn
+
+In-game spawn eggs:
+
+- Helicopter JW001
+
+- Spawn Jurassic Helicopter
+
+- Helicopter ACU (doesn't work)
+
+Commands:
+
+/summon jurassic_world:helicopterjw001
+/summon jurassic_world:helicopter
+/summon helicopteracu:helicopter_by_gabriel
+
+Features
+
+- Engine startup/shutdown sounds
+
+- Looping flight audio
+
+- Animated spinning rotors (main + tail)
+
+- Dynamic tilt based on movement
+
+- Multiple passenger seats
+
+Installation
+
+- Download both packs (BP + RP)
+
+- Import to Minecraft
+
+- Enable in world settings
+
+- Fly!
+
+What's Inside
+
+Behavior Pack:
+
+- Custom entity files
+
+- Flight control functions
+
+- Sound definitions
+
+- UUID: 7f3e1a2b-9c8d-4e5f-b0a1-d2c3b4a5e6f7
+
+Resource Pack:
+
+- 3D models & textures
+
+- Rotor animations
+
+- Spawn egg textures
+
+- UUID: a9b8c7d6-e5f4-3210-9876-543210fedcba
+
+Technical
+
+- Format: 1.20.0
+
+- Min Engine: 1.19.0
+
+- Gravity toggle system
+
+- Effect-based altitude control
+
+Created by Gabriel | v1.2.0

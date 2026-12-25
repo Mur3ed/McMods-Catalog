@@ -1,0 +1,70 @@
+New land gets more to look at: mossy boulders in forests, fallen logs, driftwood on beaches, sandstone and striped badlands pillars, ice boulders in snowy land, flower and berry patches, pebbles, lily pads and small crystal pockets underground. One data pack: no script, no commands, no experiments.
+
+What it adds
+
+Where
+What
+
+Forests, birch and dark forests, jungles, taigas, swamps
+Mossy boulders (mossy cobblestone, cobblestone, moss)
+
+Plains, meadows, hills, stony peaks
+Stone and andesite boulders, pebbles
+
+Savannas
+Granite boulders, fallen acacia logs
+
+Deserts
+Sandstone boulders and sandstone pillars, 4 to 7 tall with a cut sandstone cap
+
+Badlands
+Striped pillars of terracotta and red sandstone, 4 to 7 tall
+
+Snowy plains, slopes, peaks, groves, cold taigas
+Packed ice boulders with a little blue ice
+
+Jagged peaks, cherry groves
+Calcite and tuff boulders
+
+Every wooded biome
+Fallen logs of the local wood (oak, birch, spruce, jungle, acacia, dark oak, cherry, pale oak, mangrove), 3 to 5 long, sometimes with moss, a mushroom or leaf litter on top
+
+Beaches
+Driftwood (stripped oak)
+
+Plains, meadows, forests
+Flower patches and the odd pumpkin patch
+
+Dark forests, taigas, swamps
+Mushroom patches
+
+Taigas, groves, hills
+Sweet berry patches
+
+Swamps and mangrove swamps
+More lily pads
+
+Underground, everywhere
+Small amethyst block pockets in a calcite shell, deep in stone. No budding amethyst, so no free farm
+
+- Only land generated after you add the pack changes. Old chunks stay as they are.
+
+- It adds to the game's own world generation through feature rules. It replaces no vanilla file, so it sits alongside other packs.
+
+- Oceans and rivers get nothing on the surface.
+
+Tested
+
+Tested on Bedrock Dedicated Server 1.26.63; not yet seen in a real game client.
+
+- 54 checks in world generation: two seeds, each generated once without and once with the pack (no experiments, cheats off), and 21 spots of 80 x 80 blocks visited by a real client and counted block by block. The same seed gives the same land, so the difference is what the pack placed. Measured extra blocks per spot: mossy cobblestone +75 (forest), +181 (taiga), +65 (jungle); granite +117 (savanna); packed and blue ice +38 (snowy slopes); andesite and cobblestone +49 (hills); sideways logs +13 to +22 per wooded biome (+5 in mangroves); driftwood +6 (beach); flowers +24, mushrooms +43, berry bushes +26, pebbles +27, lily pads +34 (mangrove swamp); 4 pillar caps each in a desert and a badlands spot; 45 amethyst blocks across the underground samples; ocean surface unchanged. level.dat showed no experiment ever used.
+
+- 30 checks with the game's own /place feature on a flat test world: every fallen log, driftwood, both pillar kinds (4 to 7 tall), and every patch builds as it should. Boulders and crystal pockets can't be built by /place on this server, so those were only checked in generated land.
+
+- 37 checks with real network clients in a world with all three of our wave 6 packs, no experiments and cheats off; the server logs no unknown block or feature error.
+
+- 50 checks on the shipped files (shared with two other packs): every rule points at a feature that exists, every feature used by another exists, none is left unused, no vanilla file is replaced, and no budding amethyst anywhere.
+
+Not tested: a real phone, console or PC client, or a real Realm. Nobody has walked through the land on a screen; the images are renders of blocks read back from the server, drawn as plain cubes. Cherry groves, jagged peaks and groves weren't among the test spots, so the fallen cherry logs and calcite boulders were only seen from /place feature. Lily pads went up in the mangrove spot; the one swamp spot, half swamp and half taiga, showed no change. Your amounts will vary with seed and area. No achievement was earned in a test; the tag means level.dat shows no experiment and cheats off.
+
+Install: open the .mcpack, then add the behaviour pack to your world before you explore new land. The pack asks for Minecra

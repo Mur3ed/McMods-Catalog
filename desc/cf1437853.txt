@@ -1,0 +1,98 @@
+The easiest way to give your players ranks on a Minecraft Bedrock server, Realm or SMP. Open a menu, pick a player, pick a rank done. The rank shows up as a colored tag above the player's head for everyone to see.
+
+Built on the stable Script API for Minecraft Bedrock 1.26.60+. No Beta APIs, no experimental toggles it just works.
+
+What's New in v2.0.3
+
+- Fixed: menus showed raw text keys (like ranks.menu.title) instead of real text. All menu and chat texts are back, in English and Ukrainian.
+
+- World operators can manage ranks out of the box. The world owner, Realm owner and operators no longer need the admin tag. This fixes the most common "it doesn't work for me" report.
+
+- The player list now shows each player's current rank.
+
+- Safer: no errors if the selected player leaves while the menu is open.
+
+- No Beta APIs required (since v2.0).
+
+Features
+
+- GUI Rank Manager no commands to remember. Use an Amethyst Shard to open it.
+
+- Nametags the rank is displayed above the player's head, e.g. [Admin] Steve.
+
+- Secure only operators or players with the admin tag can open the manager.
+
+- Instant feedback the player gets a chat notification and a sound when their rank changes.
+
+- Tag based ranks are stored as rank:<id> tags, so you can also use them in commands and other add-ons (@a[tag=rank:vip]).
+
+- Localized English and Ukrainian, picked automatically from the game language.
+
+Included Ranks
+
+Rank
+Color
+
+Owner
+Red
+
+Admin
+Dark red
+
+Moderator
+Green
+
+VIP
+Gold
+
+Player (default)
+Gray
+
+How to Use
+
+- Permission: be a world operator, or run /tag @s add admin.
+
+- Open the menu: hold an Amethyst Shard and use it (right-click / long press).
+
+- Assign: pick a player, then pick a rank.
+
+That's it the nametag updates within two seconds.
+
+Give a rank with a command instead: /tag <player> add rank:vip (remove the old rank: tag first).
+
+Installation
+
+- Open the .mcaddon Minecraft imports both packs.
+
+- Enable the Behavior Pack and the Resource Pack in your world.
+
+- Done. No experiments needed.
+
+Requirement
+Details
+
+Game version
+Minecraft Bedrock 1.26.60 or newer
+
+Experiments
+None
+
+Multiplayer
+Realms, dedicated servers, LAN
+
+Vibrant Visuals
+Compatible
+
+FAQ
+
+It doesn't work / the menu doesn't open. Update to v2.0.3, enable both packs, and make sure you are an operator or have the admin tag. Older files required the Beta APIs toggle this one does not.
+
+Where is the chat prefix? Chat formatting needs a Beta-only game API. To keep the add-on working without experiments it was removed in v2.0. Ranks are shown on nametags.
+
+***
+
+Community
+
+Beta builds, bug reports and voting on new features:
+
+Found a bug or have an idea? Leave a comment updates are driven by your feedback.

@@ -1,0 +1,95 @@
+Replay Mod Record, Replay & Film Your World (Cinematic Camera, Multiplayer) 1.26+
+
+Record your world and watch it back from any angle. Auto Hollywood camera, keyframe cinematics, multiplayer replays, crash-safe saving and 10 languages.
+
+VERSION / REQUIREMENTS
+
+Version: 1.1.18 Minecraft Bedrock: 1.26.40 or newer Required: none (no Experiments needed for the base features) Author: Vinny Gamer Official
+
+Replay Mod
+
+Record, replay and film your world.
+
+Replay Mod lets you record everything that happens around you in Minecraft Bedrock and watch it back later from any angle you like. Build something, fight a boss, race with friends, then re-watch it with free cameras, Hollywood-style shots or your own hand-made cinematic. Perfect for YouTubers, map makers, builders and servers.
+
+Features
+
+Recording
+
+- Records players, mobs, armor, held items, animations, block changes, time of day and weather together.
+
+- Several players can be recorded at the same time (up to 16).
+
+- Crash-safe: the recording is journaled to world storage while you play and saved chunk by chunk, so a crash or a closed world loses at most a few seconds. Unfinished recordings are recovered on the next load.
+
+- Add markers while recording.
+
+- Pause and resume recording.
+
+- A library of up to 100 replays, with rename, delete and a storage overview.
+
+Playback
+
+- Play, pause, seek, jump back or forward 10 seconds and change speed from 0.25x to 4x.
+
+- Multiplayer: other players can join the running replay, each with their own camera.
+
+- Viewers keep their inventory. It is stored safely and given back when the replay ends.
+
+- Time of day and weather are recreated while you watch, and restored afterwards.
+
+- Watchers can look but not touch: block breaking and placing is disabled during playback.
+
+- Safety nets: your world, inventory and blocks are restored even after a crash during a replay. /vgreplay:fix is available as an emergency cleanup.
+
+Cameras (8 modes) Free, Follow, Shoulder, Front, Orbit, Top, First person and Auto Hollywood.
+
+- Every camera except Free and First person is block aware and never clips through walls.
+
+- Auto Hollywood plans a whole shot list in advance (orbit, dolly, crane, whip, bullet, spiral, over-the-shoulder, hero, drone and more), checks it against the real terrain and avoids ghosts. The same replay always gets the same camera work, even after pausing or seeking.
+
+Keyframe cinematics
+
+- Add keyframes at your current view (up to 60 per cinematic).
+
+- Preview the camera path with particles.
+
+- Set the time to reach each keyframe, FOV and replay time, and even time-warp the replay.
+
+- Path is ray-checked so it never passes through blocks.
+
+- Save up to 8 cinematics and load them later.
+
+Screen-record mode
+
+- Hides the HUD and chat messages.
+
+- Shows a pure green screen for 0.5 s at the start and a pure red screen for 0.5 s at the end, so you can cut your screen capture frame-accurately.
+
+Compression and storage
+
+- 4 precision presets: Compact, Balanced, High, Ultra.
+
+- Adaptive smart rounding based on remaining storage.
+
+- "Optimise size" re-encodes a replay with coarser precision. The new copy is written and verified before the original is removed.
+
+- Configurable storage quota, recording length and autosave interval.
+
+Customisation
+
+- Character skin (Alex or Steve), mob radius, tracked mob limit, max mob ghosts shown, camera distance, height, FOV and smoothing, sounds, HUD and more.
+
+- 10 languages: English, Tieng Viet, Espanol, Portugues (Brasil), Francais, Deutsch, , , Bahasa Indonesia and . Switch with /vgreplay:lang.
+
+How to use
+
+- Install the addon and create a new world (or edit an existing one). Add both the Behavior Pack and the Resource Pack.
+
+- Right-click the Replay Menu item (the clock in your hotbar) or type /vgreplay:menu.
+
+- Press Start recording, play normally, then press Stop and save.
+
+- Open the Replay library, choose your replay and press Play.
+
+- Use the Replay Remote items in your hotbar to play, pause, seek and change cam

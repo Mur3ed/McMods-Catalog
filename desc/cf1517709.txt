@@ -1,0 +1,85 @@
+Pepe's Dynamic 3rd Person Crosshair
+
+A simple and accurate solution to bring the Java Edition third-person crosshair experience to Minecraft Bedrock Edition.
+
+Overview
+
+Most existing third-person crosshair packs for Bedrock Edition fall short in key areas:
+
+- They replace your crosshair instead of using your active one
+
+- They break compatibility with PvP packs
+
+- They require complicated setup
+
+This pack fixes all of that.
+
+Features
+
+- Uses your active crosshair texture
+
+- Fully compatible with PvP packs and custom crosshairs
+
+- Works with the default crosshair if no pack is applied
+
+- No complex setup required
+
+- Clean and consistent behavior in third person
+
+How It Works
+
+This pack binds your crosshair directly to the HUD using the same texture system used by PvP packs.
+
+- No texture pack active default crosshair is shown
+
+- Texture pack active crosshair from that pack is used automatically
+
+No replacements. No conflicts. No extra configuration.
+
+Installation
+
+- Import the pack into Minecraft Bedrock Edition
+
+- Go to Settings Global Resources
+
+- Activate the pack
+
+- Move it above any pack that modifies the crosshair
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.0+
+
+- Works with:
+
+- PvP packs
+
+- Custom crosshair packs
+
+- Default textures
+
+Pack Information
+
+- Name: Pepe's Dynamic 3rd Person Crosshair
+
+- Version: 1.0.0
+
+- Author: Pepe
+
+Notes
+
+- Pack priority matters. Place this pack above others that modify crosshairs
+
+- Designed for players who want accurate third-person aiming without breaking their setup
+
+Why This Pack
+
+You keep your setup.
+
+You keep your crosshair.
+
+You get proper third-person functionality.
+
+Without Custom Pack
+
+With Custom Pack

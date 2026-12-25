@@ -1,0 +1,89 @@
+A Bedrock Edition port of Illager Invasion: https://www.curseforge.com/minecraft/mc-mods/illager-invasion This add-on brings eleven new Illagers to your world, five structures for them to live in, and new gear to take from them. It works in survival with no experimental toggles.
+
+Requires Minecraft Bedrock 26.50 or newer.
+
+New Illagers
+
+- Alchemist: an archer who switches to lingering potions when provoked. Only poison affects him.
+
+- Archivist: a bookish caster who enchants nearby Illagers and lifts enemies into the air. He runs away rather than fight.
+
+- Basher: a shield-bashing bully who charges into you. Hit his shield with an axe to stun him.
+
+- Marauder: throws spinning hatchets. Kill him for a rare chance at the Platinum Infused Hatchet. Half of all pillager patrols now include Marauders.
+
+- Provoker: an archer who buffs the Illagers around him.
+
+- Sorcerer: an elusive caster who teleports away and sets the ground alight with purple magic fire. Drops Unusual Dust.
+
+- Necromancer: raises the undead, strengthens nearby undead and fires skull bolts.
+
+- Inquisitor: a heavy warrior with a large shield. Break his guard first, then strike.
+
+- Firecaller: looks harmless until he starts hurling magma.
+
+- Invoker: the strongest Illager, with a boss bar. Found in woodland mansions and late raid waves. He summons fangs and his own vex-like Surrendered, and drops Primal Essence, used to craft the Imbuing Table.
+
+- Illusioner: finally in survival, with a new look. He hides behind mirror images and blinds you. Drops Illusionary Dust.
+
+Our Illagers also join village raids from the first wave.
+
+New Structures
+
+- Firecaller Hut: a small house with farms, in badlands.
+
+- Illager Fort: a walled outpost with a tower, in taigas.
+
+- Illusioner Tower: a multi-floor tower full of Illusioners, in taigas and dark forests.
+
+- Labyrinth: a huge underground maze with plenty of loot and even more Illagers.
+
+- Sorcerer Hut: a small hideout in dark forests.
+
+New Items and Gear
+
+- Imbuing Table: push an enchantment past its normal maximum. Each use costs a Hallowed Gem.
+
+- Hallowed Gem: crafted from Unusual Dust, Illusionary Dust, amethyst and a diamond.
+
+- Platinum Infused Hatchet: a throwable axe, rarely dropped by Marauders. Repair it with Platinum Sheets.
+
+- Platinum Chunk and Platinum Sheet: four chunks make a sheet.
+
+- Horn of Sight: reveals every monster nearby.
+
+- Lost Candle: tells you when ores are nearby.
+
+- Potion of Berserking: brew it from an Awkward Potion and a Goat Horn. Extend it with Redstone or strengthen it with Glowstone.
+
+Differences from the Java version
+
+Bedrock add-ons can't do everything a Java mod can, so a few things work differently and I'm actively working on tweaking. Known Differences:
+
+- The Imbuing Table opens a menu instead of a container screen. Levels past the normal maximum show in purple in the item's description. A few enchantments (Fortune, Luck of the Sea, Lure, Loyalty, Riptide, Impaling, Piercing, Breach, Density and Wind Burst) stay capped at vanilla's maximum.
+
+- The Horn of Sight marks monsters with particles, because Bedrock has no Glowing effect.
+
+- The Potion of Berserking is its own drinkable item, with no splash, lingering or tipped-arrow versions.
+
+Credits:
+
+All credit for the original mod goes to its creators. This port only rebuilds their work for Bedrock.
+
+- Dricky: made the original Illager Expansion, including its art.
+
+- Fuzs: maintains Illager Invasion: https://www.curseforge.com/minecraft/mc-mods/illager-invasion
+
+- ZekeSmith: recovered the original source code.
+
+- safrodev: worked on the 1.19.2 version and made the Horn of Sight.
+
+- Tamlighter: made new textures.
+
+- cowsha: designed structures and assets.
+
+The original code and art are MIT licensed, and both licences are included in the add-on. If you play on Java, please support the original: Illager Invasion on CurseForge: https://www.curseforge.com/minecraft/mc-mods/illager-invasion
+
+Bugs and Feedback
+
+Found a bug? Report it in the commen

@@ -1,0 +1,17 @@
+Spawn Mechanism Controls lets you manage four vanilla mob-spawning mechanisms independently in Minecraft Bedrock.
+
+FEATURES
+- Pause and restore regular monster spawners, normal trial spawners, and ominous trial spawners through an operator-only menu.
+- Disable ordinary vanilla natural spawning using the optional Natural Spawning OFF companion behavior pack.
+- Preserve unrelated mobs, including command-summoned entities. Disabled spawner blocks are backed up in world storage and replaced temporarily with inert barriers.
+
+INSTALLATION
+Import the .mcaddon file. Enable Spawn Controls - Spawner Categories in the world's Behavior Packs. To disable natural spawning, also enable Spawn Controls - Natural Spawning OFF; leave it disabled for normal spawning. Reload the world after changing the companion pack. Keep Minecraft's built-in Mob Spawning gamerule ON so trial spawners remain functional.
+
+As an operator, crouch while holding a clock and interact with a crafting table, or run /scriptevent spawnctl:menu with cheats enabled. The menu lets you control the three spawner categories independently.
+
+IMPORTANT
+Active trial challenges are not interrupted mid-fight. Changes to spawners occur in loaded areas near players. Before removing the add-on, run /scriptevent spawnctl:restore, revisit disabled areas, and confirm /scriptevent spawnctl:status reports backupCount=0. Back up your world first. The optional natural-spawning pack overrides 60 vanilla spawn rules and may conflict with other add-ons editing those rules. Custom mob spawning is not automatically covered.
+
+TESTING
+Tested on Bedrock Dedicated Server 1.26.66.1 and the Windows Bedrock 26.65 client. Both packs imported, the settings menu opened and saved, and all three spawner categories were independently paused and restored. The dedicated server demonstrated natural spawning disabled while trial spawners remained functional. The natural-spawning comparison in the graphical client was inconclusive.

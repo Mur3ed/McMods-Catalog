@@ -1,0 +1,145 @@
+GRASS JACKPOT OP LOOT FROM GRASS
+
+Created by BRGAMERS | Target: Minecraft Bedrock Edition 1.21.100+
+
+Turn every field of short grass into an exhilarating treasure hunt!
+
+Overview
+
+Tired of breaking grass and only finding wheat seeds? Grass Jackpot transforms ordinary survival exploration into high-stakes excitement! Every time you punch or break minecraft:short_grass, the game rolls on a custom, balanced, 45-item weighted loot engine, dropping exactly one valuable reward right before your eyes.
+
+From early-game iron and lapis lazuli to game-changing netherite gear, tridents, elytras, and beacons every patch of grass could be your golden ticket!
+
+Key Features
+
+- 45 Unique Vanilla Rewards: Carefully tiered into Common, Valuable, and OP/Mega Jackpot categories.
+
+- Weighted Drop Algorithm: Mathematically normalized 100% probability distribution preserving true rarity tiers.
+
+- Authentic In-World Spawns: Rewards spawn naturally at the broken grass block position no unnatural inventory stuffing.
+
+- Dynamic Audio-Visual Feedback: Clean action-bar notifications (never chat spam!), distinct sound cues (from pleasant orb chimes to thunderous totem blasts), and celebratory particles.
+
+- Genuinely Enchanted Books: High-tier book drops roll authentic vanilla enchantments such as Mending I, Sharpness V, Unbreaking III, and Efficiency V!
+
+- Anti-Exploit & Anti-Spam: Built with internal deduplication and strict block validation. Only short grass triggers rewards dirt, grass blocks, flowers, and ferns are completely unaffected.
+
+- Ultra Lightweight & Survival Friendly: Uses the official stable Bedrock Script API. Zero tick-lag, no continuous global loops, and 100% multiplayer compatible.
+
+45 Reward Types by Tier
+
+Tier 1 Common Rewards (~61.0% Total Chance)
+
+Reliable resource boosts to jumpstart your survival journey (14 items per drop):
+
+- Diamond (14) 10.168%
+
+- Emerald (14) 9.151%
+
+- Gold Ingot (14) 8.134%
+
+- Iron Ingot (14) 8.134%
+
+- Copper Ingot (14) 6.101%
+
+- Lapis Lazuli (14) 5.084%
+
+- Redstone Dust (14) 5.084%
+
+- Amethyst Shard (14) 4.067%
+
+- Nether Quartz (14) 3.050%
+
+- Bottle o' Enchanting (14) 3.050%
+
+Tier 2 Valuable Rewards (~24.4% Total Chance)
+
+Precious minerals, monster drops, and rare building blocks (12 items or 1 block):
+
+- Diamond Block (x1) 3.050%
+
+- Gold Block (x1) 2.034%
+
+- Iron Block (x1) 2.034%
+
+- Netherite Scrap (12) 2.034%
+
+- Obsidian (x1) 2.034%
+
+- Ender Pearl (12) 2.034%
+
+- Emerald Block (x1) 2.033%
+
+- Ancient Debris (x1) 2.033%
+
+- Crying Obsidian (x1) 1.525%
+
+- Blaze Rod (12) 1.525%
+
+- Ghast Tear (12) 1.017%
+
+- Phantom Membrane (12) 1.017%
+
+- Shulker Shell (12) 1.017%
+
+- Heart of the Sea (x1) 0.508%
+
+- Totem of Undying (x1) 0.508% [Mega Jackpot!]
+
+Tier 3 OP & Mega Jackpot Rewards (~14.6% Total Chance)
+
+Endgame weapons, armor sets, flight gear, and godly treasures (strictly 1 item each):
+
+- Golden Apple (12) 2.034%
+
+- Netherite Ingot (x1) 1.525%
+
+- Diamond Sword (x1) 1.017%
+
+- Diamond Pickaxe (x1) 1.017%
+
+- Enchanted Book (x1, with genuine enchantments) 1.017%
+
+- Diamond Chestplate (x1) 0.763%
+
+- Diamond Helmet (x1) 0.763%
+
+- Diamond Leggings (x1) 0.763%
+
+- Diamond Boots (x1) 0.763%
+
+- Netherite Sword (x1) 0.508%
+
+- Netherite Pickaxe (x1) 0.508%
+
+- Trident (x1) 0.508%
+
+- Netherite Block (x1) 0.508% [Mega Jackpot!]
+
+- Enchanted Golden Apple (x1) 0.508% [Mega Jackpot!]
+
+- Netherite Chestplate (x1) 0.254%
+
+- Netherite Helmet (x1) 0.254%
+
+- Netherite Leggings (x1) 0.254%
+
+- Netherite Boots (x1) 0.254%
+
+- Elytra (x1) 0.254% [Mega Jackpot!]
+
+- Beacon (x1) 0.102% [Mega Jackpot!]
+
+How to Play
+
+- Ensure the Grass Jackpot Behavior Pack and Resource Pack are activated in your world settings.
+
+- Explore any biome in Survival or Adventure mode.
+
+- Break any regular short grass block (minecraft:short_grass).
+
+- Watch the reward item burst into the world at your feet, accompanied by celebratory sounds and action bar announcements!
+
+Technical Specifications & Compatibility
+
+- Target Game Version: Minecraft Bedrock Edition 1.21.100+ 

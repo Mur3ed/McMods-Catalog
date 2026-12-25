@@ -1,0 +1,35 @@
+Chunk Borders shows you where chunks start and end in Minecraft Bedrock Edition, like the chunk border view in Java.
+
+How to use
+
+Tap a stick to turn the lines on.
+
+Tap a stick again to turn them off.
+
+The screen shows the chunk number you're in and its X and Z range.
+
+What you see
+
+Blue vertical lines around the chunk edge, with extra dots on the corners.
+
+Yellow rings every 4 blocks of height.
+
+The lines reach 24 blocks below you and 48 above.
+
+Everything sits exactly on the chunk edges, where X or Z is a multiple of 16.
+
+Good to know
+
+It's a behavior pack. On a server or Realm, the owner has to install it.
+
+The lines are made of particles, so you walk straight through them and they never affect gameplay.
+
+You can change the toggle item and the look in the settings at the top of the script.
+
+Install
+
+Import the .mcpack file.
+
+Create or edit a world and turn on the behavior pack.
+
+Join the world, then tap a stick and you will be able to see the chunk boarder

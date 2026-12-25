@@ -1,0 +1,118 @@
+Ultimate Coordinates HUD: Speedometer & Death Saver
+
+Never get lost. Never lose your loot again.
+
+Where are you? How fast are you going? And where exactly did you just die? Ultimate Coordinates HUD puts your coordinates, a live speedometer and a Death Saver on your screen. After you die, an arrow on your HUD points you straight back to your items.
+
+Join the Discord community for updates, bug reports and sneak peeks!
+
+Features
+
+- Coordinates HUD: XYZ, facing direction with degrees, dimension and optional world time
+
+- Nether calculator on screen: your Nether or Overworld coordinates are shown live, so portals line up
+
+- Real speedometer: blocks/s, km/h or mph with a color speed bar, your movement state and your top speed
+
+- Death Saver: the exact spot, dimension and cause of your last 10 deaths are saved automatically
+
+- Tracker arrow: after you respawn, the HUD points you back to your death with the distance and height difference
+
+- Saved locations: save up to 10 named spots like your base or a village and track any of them
+
+- Menu clock: a special clock opens the menu. It can't be dropped, it stays with you when you die, and it can't be crafted
+
+- Fully customizable: 12 switches, 3 speed units and 8 HUD colors, saved for each player
+
+- Lightweight: pure script pack with no resource pack to download
+
+- Easy to edit: the main numbers are at the top of one script file
+
+The HUD
+
+Three lines appear above your hotbar:
+
+XYZ 120 64 -300 | E (+X) 90 | Overworld | Nether 15 -38
+5.1 b/s [] Sprinting | Top 21.6
+Last Death ^> 142m -12y
+
+Turn off anything you don't need, or use Compact mode to squeeze it into fewer lines.
+
+The speedometer
+
+Your speed is measured from how far you really move, so it works on foot, in a boat, on a horse, flying with an elytra and more. The number and the bar change color as you speed up:
+
+Speed
+Color
+
+Under 6 blocks/s
+Green
+
+6 to 12 blocks/s
+Yellow
+
+12 to 25 blocks/s
+Gold
+
+25+ blocks/s
+Red
+
+The HUD shows what you are doing (Walking, Sprinting, Sneaking, Swimming, Flying, Gliding, Falling or Riding) and your top speed this session. The menu also shows your all-time top speed, average moving speed, trip distance and total distance. Switch units any time between blocks/s, km/h and mph.
+
+The Death Saver
+
+When you die, the pack saves everything you need to get back:
+
+Saved
+Details
+
+Location
+Exact X, Y and Z
+
+Dimension
+Overworld, Nether or The End
+
+Cause
+What killed you, or who
+
+Day
+The world day you died
+
+Right after you respawn you get a Death Saved title and a chat message with the coordinates. The HUD then tracks the spot with an arrow, the distance in blocks and how many blocks up or down it is. When you get close it says YOU ARE HERE, and particles mark the exact spot within 48 blocks so you can find your items fast.
+
+Open the Death Saver in the menu to see your last 10 deaths. You can track any of them, share one to chat so your friends can help, or delete it.
+
+Died in the Nether and now you're in the Overworld? The HUD tells you which dimension your death is in, so you never run around the wrong world.
+
+Saved locations
+
+Save your current position with a name of up to 16 characters, like Base, Mine or Village. Choose one and the same HUD arrow guides you there. You can save up to 10 spots, share any of them to chat and delete them when you're done.
+
+The menu clock
+
+You get a special clock called HUD Menu the first time you join. Right-click it to open the menu:
+
+- Locked to you: it can't be dropped or moved out of your inventory
+
+- Safe when you die: you keep it, and if it ever goes missing it is given back when you join or respawn
+
+- Can't be crafted: only the special clock opens the menu, and normal clocks do nothing
+
+Lost your clock somehow? Run /scriptevent uch:menu to open the menu anyway.
+
+Menu
+
+Button
+What it does
+
+HUD On/Off
+Shows or hides the whole HUD
+
+Death Saver
+Your last 10 deaths with track, share and delete
+
+Saved Locations
+Save, track, share and delete your spots
+
+Speedometer
+Speed in all uni

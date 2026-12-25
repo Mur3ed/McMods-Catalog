@@ -1,0 +1,45 @@
+Natural Disasters The World Fights Back
+
+Every 20 to 40 minutes, something goes wrong near a player: a meteor falls, the ground starts to shake, or a tornado touches down. You always get a 10 second warning first just enough time to run, if you are paying attention.
+
+The disasters
+
+- Meteor a red ring marks the impact point, then it hits. Anyone standing too close gets hurt, and the crater can leave ores behind.
+
+- Earthquake rumbling, shaking and cracking ground for about 12 seconds.
+
+- Tornado a funnel forms and wanders for about 30 seconds, throwing blocks and pushing players around.
+
+Your builds are safe
+
+- Block damage is capped at most 60 blocks per disaster by default.
+
+- Only natural ground and plants are ever changed; containers, beds, signs and spawners are never touched.
+
+- Turn block damage off completely and disasters still shake, push and hurt, but change no block at all.
+
+Commands
+
+- /senjacraft:disasters whether disasters are on, when the next one may come, and anything happening right now. Anyone can use it.
+
+- /senjacraft:disasternow meteor, earthquake, tornado or random start one right now, near a player or at a spot (operators).
+
+- /senjacraft:disasterstop end every disaster happening now (operators).
+
+- /senjacraft:disastersconfig list or change every setting in game, for example /senjacraft:disastersconfig maxMinutes 30. Settings are saved in the world.
+
+Good to know
+
+- Stable Script API only no Beta APIs, no experimental toggles, achievements stay on, and the commands work with cheats off.
+
+- Made for Realms, dedicated servers and local worlds. Disasters only strike near loaded chunks where players actually are.
+
+Requirements
+
+- Minecraft Bedrock 26.50 / 26.60
+
+Install
+
+Open the .mcaddon, then add the behaviour pack to your world, or put it in your server's behavior_packs folder and list it in world_behavior_packs.json.
+
+Not affiliated with Mojang or Microsoft.

@@ -1,0 +1,92 @@
+Scout Minimap
+
+A real minimap in the corner of your screen. Three hand-made styles. A performance budget we measured.
+
+Three hand-made styles
+
+- Vanilla: the game's own map colors, paper and grey frame, square like a real map.
+
+- Apocalypse: rusted steel ring with hazard tape, muted survivor colors.
+
+- Medieval: carved wood and brass, sepia parchment, ink rivers.
+Each style comes round or square, in 3 sizes, in any of the 4 corners.
+
+See what matters
+
+- Mob heads: zombies, creepers, skeletons, cows... 84 creatures drawn by hand, hostile mobs first. Creatures from other add-ons get a generic hostile or passive head.
+
+- Your last death: a skull marks the spot (on the edge of the map when it is far). Walk back to it and it clears itself. A chat message gives you the coordinates when you respawn.
+
+- Your spawn point: bed, respawn anchor, /spawnpoint flag or world spawn.
+
+- Other players, vehicles from Wasteland Motors and graves from Gravestones.
+
+Made to run everywhere
+
+- North-up (the arrow turns) or rotating map (a north symbol on the rim that never disappears).
+
+- Zoom x1, x2, x4, or auto: it zooms out when you ride, fly or drive.
+
+- Caves and the Nether: the map shows a slice at your head height.
+
+- Live map: placed and broken blocks and explosions are redrawn.
+
+- Shared terrain cache: players in the same area scan the terrain once.
+
+Performance (measured, not promised)
+
+- Nothing is sent while you stand still.
+
+- At most 5 map updates per second and 24 KB/s per player while moving.
+
+- At most 48 terrain columns scanned per tick for the whole world.
+
+- Script time: about 0.7 ms per tick on average, 2 ms at most (in-game, /blokapik:minimap perf, one moving player); 0.1 to 0.3 ms standing still.
+
+- The whole map is one text label: no clipping masks, no hundreds of interface controls.
+
+- Type /blokapik:minimap perf to see the cost on your own device.
+
+Settings
+
+- /blokapik:minimap : opens the menu (or sneak and use a compass).
+
+- /blokapik:minimap on | off | cleardeath | perf | help | reset
+
+- /blokapik:minimapset <setting> <value> : style, shape, size, zoom, corner, rotate, mobs, players, death, spawn, coords, deathmsg
+
+- /blokapik:minimapadmin <setting> <value> (operators): allow_mobs, allow_players, require_compass, max_fps, scan_cols, max_heads
+Settings are saved per player. No cheats needed.
+
+Plays nice with other add-ons
+
+- The action bar is never used: dashboards and status bars of other add-ons stay intact.
+
+- Map updates travel as hidden titles. While you stand still nothing is sent, so other titles are never touched.
+
+- Toxic Fog alerts (big alerts, the 0:30 warning and the 10-to-1 countdown) and Block Cards table titles pause the map updates: they stay whole.
+
+- A title from another add-on shown while you walk can be cut short by a map update. Add-on makers can pause the minimap for a player:
+/scriptevent blokapik:minimap_hold @s <ticks> (or from a script: system.sendScriptEvent("blokapik:minimap_hold", "<player id> <ticks>"))
+
+Compatibility
+
+- No experimental toggles. Minecraft Bedrock 1.26.60 or newer.
+
+- Languages: English, Francais, Espanol (every text: menus, settings, chat messages, command help).
+
+- Not compatible with other minimap add-ons that use the same font pages (E2 to E7), nor with UI packs that replace the whole HUD screen.
+
+More by Blokapik
+
+- Wasteland Motors: drivable post-apocalyptic vehicles (your car shows on the map).
+
+- Toxic Fog: a deadly fog event; its alerts stay readable with the minimap.
+
+- Gravestones: a grave keeps your items when you die (your grave shows on the map).
+
+- Block Cards: a real card table for your world, with cute Cardling bots.
+
+- Immersive Ragdolls: mobs crumple into physics ragdolls that react to every hit.
+
+By Blokapik. Please don't re-upload. Links, videos and showcases are welcome.

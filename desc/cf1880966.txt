@@ -1,0 +1,45 @@
+Elemental Brands Six Swords, Six Powers
+
+Craft six elemental swords and unleash a different special attack with each one. Every brand is a real survival sword first enchantable, repairable with diamonds and a spell on a cooldown second: use it (right-click, or hold on touch) to fire its power.
+
+The six brands
+
+- Storm Brand (lightning rod) Chain Spark strikes what you look at and jumps to 3 more mobs nearby.
+
+- Ember Brand (blaze rod) Flare Burst burns and throws back every mob within 4 blocks.
+
+- Frost Brand (blue ice) Rime Ring hurts and slows every mob within 5 blocks.
+
+- Void Brand (eye of ender) Gravity Pull drags mobs within 10 blocks in towards you.
+
+- Tide Brand (prismarine crystals) Surge Dash launches you forward, knocking mobs in your path aside.
+
+- Grove Brand (golden apple) Mending Bloom heals you, nearby players and your pets.
+
+How to craft and use
+
+- Import Elemental_Brands_v1.0.0.mcaddon and activate both packs in your world.
+
+- Craft a brand in a crafting table, one column: the material on top, a diamond, then a stick.
+
+- Use the sword for its special attack. Each power recharges in a few seconds and costs a little durability; the action bar shows when it is ready again.
+
+- Type /senjacraft:brands any time for the recipes, powers and your recharge times.
+
+Good to know
+
+- Friendly mobs such as villagers, golems and allays are spared by default, and tamed pets are never hit.
+
+- Operators can tune every cooldown, the power multiplier and the friendly-fire rules with /senjacraft:brandsconfig; settings are saved in the world.
+
+- Stable Script API only no Beta APIs, no experimental toggles, achievements stay on, and the commands work with cheats off.
+
+Requirements
+
+- Minecraft Bedrock 26.50 / 26.60
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json.
+
+Not affiliated with Mojang or Microsoft.

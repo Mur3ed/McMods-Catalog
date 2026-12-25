@@ -1,0 +1,107 @@
+Effect & Size Menu
+
+Take control of player effects and character sizes with one powerful menu!
+
+Effect & Size Menu is a Minecraft Bedrock Add-On that allows authorized players to manage status effects and change player sizes through an easy-to-use interactive menu.
+
+Features
+
+Effect System
+
+- Apply various status effects to yourself or other players.
+
+- Choose from 18 different effects.
+
+- Customize effect duration from 30 seconds to permanent.
+
+- Adjust effect levels from 1 to 10.
+
+- Hide effect particles.
+
+- Remove individual effects or all effects at once.
+
+- Permanent effects can return after death or rejoining the world.
+
+Player Size System
+
+- Change player size with 8 different options:
+
+- Micro (x0.1)
+
+- Tiny (x0.25)
+
+- Small (x0.5)
+
+- Normal (x1)
+
+- Big (x2)
+
+- Giant (x4)
+
+- Mega (x5)
+
+- Titan (x10)
+
+- Customize your character's size.
+
+- Camera adjusts according to player size.
+
+- Switch between first-person, third-person back, and third-person front views.
+
+Language Support
+
+- English
+
+- Thai
+
+- Switch languages directly in-game.
+
+Permission System
+
+- Restricted to OP, world owner, or players with authorized tags.
+
+- Supports OP, remote, and esm tags.
+
+- Designed for server administration.
+
+Commands
+
+Command| Description
+
+"/esm:menu"| Open the main menu
+
+"/esm:wand"| Get the Effect & Size Wand
+
+"/esm:cam"| Switch camera view
+
+"/esm:lang"| Switch language
+
+"!esm"| Get the wand
+
+"!lang"| Switch language
+
+How to Use
+
+1. Import and activate the Behavior Pack and Resource Pack.
+
+2. Join your world.
+
+3. Authorized players will receive the Effect & Size Wand.
+
+4. Use the wand to open the main menu.
+
+5. Choose Effect System or Player Size System.
+
+Requirements
+
+- Minecraft Bedrock Edition
+
+- Requires Script API support.
+
+- Recommended Minecraft version: 1.26.xx or newer.
+
+Enjoy managing effects and changing player sizes!
+
+If you enjoy this addon, please leave a comment and share your feedback.
+
+Created by: Claude

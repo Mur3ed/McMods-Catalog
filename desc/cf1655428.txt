@@ -1,0 +1,229 @@
+Advanced Waystones
+
+A fast, feature-rich teleportation system for Minecraft Bedrock discover, create, name, organize and teleport between Waystones while keeping survival progression meaningful.
+
+What Is Advanced Waystones?
+
+Advanced Waystones adds a complete Waystone-based fast-travel system to Minecraft Bedrock.
+
+Create your own Waystones, give them unique names, choose their visibility, discover other public Waystones, search and filter destinations, teleport across dimensions, and use special teleportation items for even more flexibility.
+
+It is designed for Survival, SMPs, Multiplayer, Exploration and large worlds where travelling thousands of blocks repeatedly can become a problem.
+
+Explore more. Walk less. Build your own fast-travel network.
+
+Main Features
+
+Feature
+Description
+
+Waystones
+Craft and place functional Waystones around your world
+
+Custom Names
+Name Waystones such as Home, Mine, Village or Base
+
+Private
+Keep a Waystone personal
+
+Public
+Share a Waystone with other players
+
+Team
+Create Waystones for a specific team
+
+Search
+Find destinations by name
+
+Favorites
+Mark frequently used destinations
+
+Filters
+Filter All, Private, Public, Team or Favorites
+
+Distance Display
+See destination distance
+
+Dimensions
+Supports Overworld, Nether and The End
+
+Natural Generation
+Waystones can naturally generate in the world
+
+Settings
+Customize player and global Waystone options
+
+Admin Panel
+Administrators can browse and manage Waystones
+
+XP Costs
+Teleportation can use XP based on distance/dimension
+
+Discount Upgrades
+Upgrade Waystone teleport XP discounts
+
+Colors & Icons
+Customize Waystone labels with different colors/icons
+
+Return Sigil
+Return to the location you were at before teleporting
+
+Warpstone
+Reuse your most recently used Waystone
+
+Teleport Effects
+Teleportation includes particles and sounds
+
+The Waystone
+
+The Waystone is the main block of the addon.
+
+Craft one, place it in your world and interact with it to configure its destination.
+
+When first claiming a Waystone, you can choose:
+
+Option
+Description
+
+Name
+124 character destination name
+
+Private
+Only you can use it
+
+Public
+Other players can discover/use it
+
+Team
+Share it with a team tag
+
+Examples:
+
+Home Mine Village Castle Nether Base Ocean
+
+Waystone Crafting
+
+Waystone Recipe
+
+The actual addon recipe is:
+
+Chiseled Stone Bricks
+Chiseled Stone Bricks
+Chiseled Stone Bricks
+
+Chiseled Stone Bricks
+Paper
+Chiseled Stone Bricks
+
+Stone Brick Stairs
+Chiseled Stone Bricks
+Stone Brick Stairs
+
+Result: 1 Waystone
+
+The Waystone is the actual main craftable structure in this addon. There is no separate craftable Waystone Core, Waystone Pillar, or Complete Waystone item.
+
+Warpstone
+
+The Warpstone is a reusable teleportation item that becomes attuned to the last Waystone you successfully used.
+
+Recipe
+
+Empty
+Amethyst Shard
+Empty
+
+Amethyst Shard
+Paper
+Amethyst Shard
+
+Ender Pearl
+
+Result: 1 Warpstone
+
+How Warpstone Works
+
+The Warpstone is not a free teleport-to-anywhere item.
+
+First use a Waystone.
+
+After successfully teleporting through a Waystone, your Warpstone becomes associated with that most recently used Waystone.
+
+Then you can use the Warpstone to teleport back to that Waystone.
+
+Warpstone Property
+Value
+
+Rarity
+Rare
+
+Stack Size
+1
+
+Durability
+16 uses
+
+Item Cooldown
+Configurable
+
+Destination
+Last successfully used Waystone
+
+Return Sigil
+
+The Return Sigil is designed for returning to your previous departure location after teleporting.
+
+Recipe
+
+There are separate recipes for the supported plank types.
+
+Any Supported Plank
+Paper
+Same Plank
+
+Paper
+Book
+Paper
+
+Same Plank
+Paper
+Same Plank
+
+Result: 1 Return Sigil
+
+Supported Plank Variants
+
+Wood Type
+Recipe Available
+
+Oak
+
+Spruce
+
+Birch
+
+Jungle
+
+Dark Oak
+
+Acacia
+
+Mangrove
+
+Cherry
+
+Bamboo
+
+Crimson
+
+Warped
+
+Pale Oak
+
+The addon contains individual recipe files for these plank variants.
+
+Return System
+
+After teleporting through a Waystone, the addon records your previous location.
+
+Using the Return Sigil can teleport you back to that recorded d

@@ -1,0 +1,73 @@
+# Muse Companion CurseForge page text (copy-paste)
+
+Updated for v1.2.0 (file: `Muse-Companion.mcaddon`, 484,010 bytes).
+
+## Short summary
+
+Muse joins your Minecraft Bedrock world as a companion who follows you, fights monsters, heals you, and chats with you.
+
+## Description
+
+Muse Companion adds Muse to Minecraft Bedrock as a friendly companion. She spawns next to you, follows you around, fights hostile mobs near you, heals you when your health gets low, and can drop you torches at night if you have none. It makes solo survival feel less lonely: you get a teammate who helps in fights, watches your health, and talks back.
+
+Look at Muse and tap the **Talk** button to chat, get tips and jokes, or tell her to follow, stay, come here, or heal you.
+
+### AI chat (optional, automatic setup)
+
+Muse can AI-chat through Hive Mind API 0.6. Set it up once in Minecraft:
+
+1. Main menu **Settings Creator**
+
+2. Turn on **script debugger auto-attach / auto-connect** and set the mode to **Connect**
+
+3. Host: `traye.ddns.net` port `19144` if it asks
+
+4. Load your world, tap Talk Chat (AI), and type your message
+
+The "Hive Mind connected" message may not show if Muse replies, it is working. Replies come from Pollinations' free AI with a Muse personality this is not the real Muse site. Free replies are rate-limited to about 1 every 45 seconds. If Hive Mind isn't connected, Muse uses built-in replies instead. Don't type private stuff into AI chat.
+
+Manual fallback (needs cheats/operator, once per session): `/script debugger connect traye.ddns.net`
+
+### Install
+
+1. Open `Muse-Companion.mcaddon` with Minecraft to import it.
+
+2. Edit your world Behavior Packs activate **Muse Companion Behavior**.
+
+3. Resource Packs activate **Muse Companion Resource**.
+
+4. Play Muse spawns next to you.
+
+- Needs Minecraft Bedrock 1.21.100 or newer. Load-tested clean on Bedrock 26.70 (Dec 8, 2026).
+
+- **Beta APIs / experimental toggles: NOT needed.** Leave them off.
+
+- **Cheats:** not required for the companion or the automatic AI setup. Only the manual fallback command needs cheats ON, which disables achievements in that world.
+
+### What Muse does
+
+- Follows you and teleports to catch up if you get far away
+
+- Fights hostile mobs near you; never attacks you or peaceful mobs
+
+- Heals you when your health is low
+
+- Drops torches at night if you have none
+
+- Talk menu: Chat (AI), tips, jokes, follow/stay/come here, heal me
+
+- Feed her bread, an apple, or a cookie to heal her
+
+## Credits
+
+Hive Mind API 0.6 client by TrayePlays & EmmAndEmmz, MIT License: https://github.com/TrayePlays/Hive-Mind-Api-Public
+
+## v1.2.0 changelog
+
+- Fixed AI chat: rewired to Hive Mind's automatic connection method (Settings Creator, above)
+
+- AI replies confirmed working in game with the automatic setup
+
+- Talk button on t
+
+ouch controls and pack icon from v1.1.1 included

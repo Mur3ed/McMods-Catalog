@@ -1,0 +1,24 @@
+Adds a complete Star Man Armor set.
+
+v1.1.0
+
+The armor is an upgraded version of Netherite Armor with powerful superhuman abilities. Each armor piece grants a unique ability:
+
+Helmet - Laser Vision: fire a powerful laser (hold to charge it for more damage).
+Chestplate - Flight + Force Grip: take off with a double-tap jump and sprint to fly faster and faster. At top speed you smash through blocks in your path. The Grip ability item lets you grab a target from a distance, pull it to you, hold it and throw it. The longer you hold it, the more damage it takes when thrown.
+Leggings - Fire Resistance.
+Boots - Speed and Strength, with speed levels you can switch between.
+
+Wear the complete armor set to unlock total invulnerability.
+
+Flight camera
+
+While flying you get a cinematic camera that pulls back as you speed up. If you find it uncomfortable, change it at any time with:
+/strmn:flycam free - cinematic camera (default)
+/strmn:flycam third_person - standard third-person camera
+
+Compatibility
+
+This addon works without enabling Cheats or Education Edition. Flight abilities function entirely in Survival mode.
+
+Flight system: if Education Edition is enabled, the armor uses Minecraft's built-in flying (mayfly), which is the smoothest option. Without Education Edition, flight is script-based, so movement may occasionally feel choppy or stutter. This is a limitation of script-based movement.

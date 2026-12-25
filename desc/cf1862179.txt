@@ -1,0 +1,97 @@
+Addon developed by ADERUONS
+
+ABOUT
+
+Texturizer Wand is a single tool that places blocks at random from hotbar slots 6 to 9. Fill those four slots with the blocks you want to mix, click, and the wand picks one for you every time. It is made for the part of building that takes the longest: giving walls, floors, roofs and terrain a natural, uneven texture instead of one flat material.
+
+This addon is achievement-friendly, so achievements stay enabled as long as you don't turn on cheats or other experimental toggles in your world.
+
+FEATURES
+
+THREE MODES
+
+- Place: puts one random block on the face you click. Works in Creative and Survival. In Survival it uses 1 item from the slot it picked.
+
+- Replace: swaps the block you click for a random one. Creative only.
+
+- Area: click point A, then point B, and the whole box is filled with random blocks (up to 32,768 blocks). Creative only. A filter lets you choose what gets replaced: all solid blocks, air only, or only blocks of the same type as point A.
+
+Switch modes by sneaking and right-clicking in the air.
+
+WEIGHTING (how often each slot is picked)
+
+Right-click in the air to open the settings form and choose one of three ways:
+
+- Manual: set a weight from 0 to 10 for each slot. 0 means the slot is never used.
+
+- One priority slot: pick a slot that gets 3x the chance of the others.
+
+- Priority order: rank slots 1 to 4, from most often to least often.
+
+Each way keeps its own settings, so switching between them does not erase your manual weights.
+
+BLOCK DIRECTION
+
+Blocks like stairs, logs, pillars, furnaces, hoppers, observers and more face the way you are looking and the face you click, like vanilla placement. Prefer the block's default direction? Switch "Block direction" to "Block default" in the settings form.
+
+VANILLA-LIKE CONTROLS
+
+- Standing and clicking a chest, door, crafting table, button, lever and other interactive blocks does the normal vanilla action.
+
+- Sneak and click to make the wand place a block there instead.
+
+SLAB MERGING
+
+Placing a slab onto the same type of slab turns it into a double slab, just like vanilla, instead of stacking or leaving a gap.
+
+UNDO
+
+Type /tex:undo to undo the last operation (up to 20 operations or 100,000 blocks). Undo works in Creative only, and your Creative history is kept if you switch to Survival and back.
+
+SAFE BY DEFAULT
+
+Bedrock, barriers, command blocks, structure blocks, jigsaw blocks and blocks with an inventory (chests, furnaces, hoppers) are never overwritten.
+
+HOW TO USE
+
+- Craft the wand with 1 stick (shapeless, works in the 2x2 inventory grid). In Creative, find it in the Equipment tab.
+
+- Put 1 to 4 block types in hotbar slots 6 to 9. Empty slots and non-block items are skipped.
+
+- Hold the wand, sneak and right-click a block to place, replace or fill.
+
+- Right-click in the air for settings. Sneak and right-click in the air to change mode.
+
+COMMANDS
+
+- /tex:undo: undo the last operation (Creative only).
+
+LANGUAGES
+
+English and Bahasa Indonesia. The addon follows your game language.
+
+INSTALLATION
+
+Download the .mcaddon file and open it with Minecraft. Then enable the behavior pack "Texturizer Wand BP" on your world. The resource pack is added automatically.
+
+REQUIREMENTS
+
+- Minecraft Bedrock 1.26.50 or newer.
+
+- No Experimental toggles required.
+
+COMPATIBILITY AND KNOWN ISSUES
+
+- Not yet tested with other addons. If you try it with one, please tell me in the Comments tab whether it works.
+
+- The direction of some blocks (anvils, doors, fence gates, crafters) may face the opposite way from what you expect. If you see this, switch "Block direction" to "Block default" and tell me which block it was.
+
+CREDITS
+
+Created by Aderuons.
+
+License: You may include this addon in modpacks and videos with credit. Do not re-upload it as your own.
+
+Tiktok: https://tiktok.com/@aderuons5
+
+How to report: Report bugs in the Comments. Please include your Minecraft version and what you were doing.

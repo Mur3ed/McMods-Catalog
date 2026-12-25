@@ -1,0 +1,67 @@
+Overview
+
+"Newb x Feathered" is a lightweight, stylized RenderDragon shader for Minecraft Bedrock built on Newb Shader. It keeps the vanilla look intact while adding vibrant clouds, warm sunsets, starry nights, calm reflective water and terrain, rain puddles, chunk and subtle plant wavy animations.
+
+Features
+
+Two cloud styles (Voxel and Radiant)
+
+Warm sunrises and sunsets, deep night skies, and a custom End sky
+
+Custom sun, moon, godrays, and twinkling stars
+
+Fake reflective water with subtle waves, underwater caustics, and underwater light streaks
+
+Rain mist, unobtrusive rain, rain puddles, rain dampness effect, snow particles, and weather speckles
+
+Waving plants, leaves, vines, and lanterns
+
+Glowing ores with a soft shimmer
+
+Chunk animation
+
+Compatibility
+
+Platforms: Android, iOS and (Windows/PC and consoles are supported!)
+
+Minecraft Bedrock: 1.26.60+ (RenderDragon)
+
+Note: Shaders are not officially supported on Minecraft Bedrock, so an unofficial loader is required (it will not work on unpatched vanilla Minecraft).
+
+Installation Guide
+
+Android (Using MB Loader App)
+
+- Install the MB Loader app.
+
+- Launch Minecraft from MB Loader.
+
+- Import the .mcpack file and activate Newb x Feathered in Settings Global Resources.
+
+- Go to Video Settings and turn OFF "Render Clouds" so vanilla clouds don't overlap the shader clouds.
+
+iOS (Using Minecraft with Hynis) Note: Using shaders on iOS is not very straightforward and is not recommended for beginners.
+
+- Get the Minecraft with Hynis IPA from the Newb Shader Discord server and sideload it using your preferred sideloading tool.
+
+- Import the .mcpack file and activate Newb x Feathered in Settings Global Resources.
+
+- Go to Video Settings and turn OFF "Render Clouds".
+
+Windows Using Wyvern Loader
+
+- Download and setup Wyvern from here
+
+- Open Minecraft then click 'Inject' in Wyvern
+
+- Import the resource pack and activate it in global resources.
+
+Credits and License
+
+Original Project: https://github.com/devendrn/newb-x-mcbe
+
+Variant License: This compiled shader pack is distributed under CC BY-ND 4.0. Please do not redistribute or re-upload modified copies of this .mcpack without permission.
+
+Community
+
+Have feedback, bug reports, or screenshots to share? Leave a comment on the CurseForge page! Newb Shader Community Discord: https://discord.gg/newb-community-844591537430069279

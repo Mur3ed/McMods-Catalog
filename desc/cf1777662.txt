@@ -1,0 +1,15 @@
+AI Crystal Bot PVP adds a simulated player that you can summon using a simple command.
+
+Enter the required summon command in-game.
+Also Enable Beta API
+
+1.
+/scriptevent ashpack:crystal_spawn CrystalEasy
+/scriptevent ashpack:crystal_spawn CrystalNormal
+/scriptevent ashpack:crystal_spawn CrystalHard
+
+2.
+
+/scriptevent ashpack:crystal_start CrystalEasy
+/scriptevent ashpack:crystal_start CrystalNormal
+/scriptevent ashpack:crystal_start CrystalHard

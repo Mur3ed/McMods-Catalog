@@ -1,0 +1,91 @@
+Quality of Feature
+
+Releases | Behavior Packs | Curseforge & MCPEDL | Resource Packs | WiKi | LICENSE & COPYRIGHT
+
+Due to CurseForge's 2-week update cycle, the addon files here may be outdated. Please check GitHub for the latest version.
+
+A Minecraft Bedrock achievement friendly addon that adds small vanilla-friendly features.
+Each module is configurable through the in-game pack settings panel.
+
+Overview
+
+- Dynamic lighting
+
+- Open adjacent doors with a single interaction
+
+- Repair damaged anvils with iron ingot
+
+- Hardens Concrete powder when touches water
+
+- Composter, Cauldron accepts more items
+
+- Carry containers while preserving their contents
+
+- Swap mainhand and offhand with a double sneak
+
+- Harvest crops with automatic seed replanting, supports offhand seed priority
+
+- Extra mob drops
+
+- Battering Bat with glow berry
+
+- Extra crafting and smelting recipes
+
+Modules
+
+Dynamic Light
+
+Held or dropped items emit light based on their type. The light smoothly fades after the source moves away or is removed. burning entities, glowing entities and item frames also emit light based on what they contain.
+
+alt-message In the open ocean, the player rows a boat while holding a lantern, making the water surface glow below. They stop, jump in, switch to a conduit, and swim deeper. The qof:light_block is placed inside the water itself, illuminating the seafloor and kelp.
+
+How It Works?
+
+- Some items are prevented from emitting light underwater
+
+- Table at github.com/aitji/QoF
+
+alt-message In a mushroom cave, a soul lantern sits on the ground emitting light. The player walks in from the right, picks it up, and the room goes dark. And then drops it back in the same spot and walks away.
+
+- When a player holds or drops a light-emitting item, a qof:light_block is placed at the relevant position each tick.
+
+- When the source is gone, the light level decreases linearly each tick until it reaches zero, then the block is restored to air or water.
+
+alt-message A flaming arrow is fired into a target block. While the arrow is burning, it emits light. The player walks through the lit area, picks the arrow up, and leaves. Light disappears when the source is gone.
+
+- Nearby glowing or burning entities also emit light passively.
+
+Double Door
+
+Interacting with one door automatically opens or closes the adjacent door at the same time*. Works with all door types, keeping paired doors in sync without any extra input.
+
+*script might take up to 2 tick to update block permutation
+
+Anvil Repairing
+
+Damaged anvils can be repaired by interacting with them while holding an iron ingot. The anvil steps up one stage per ingot consumed.
+
+alt-message The player walks into a cozy spruce house, repairs a damaged anvil twice to bring it back to full, mines it with an iron pickaxe, places a new damaged anvil, and walks out.
+
+Repair chain:
+Damaged Anvil -> Chipped Anvil -> Anvil
+
+[TIP] Hold the interact button to repair continuously. A short delay between repairs is applied to prevent accidental over-use.
+
+Hardens Concrete Powder
+
+Concrete powder items will automatically convert to concrete when they enter water. The conversion happens after a short delay that scales with the stack size*, and the resulting concrete.
+
+*non linearly
+
+alt-message Top-down view centered on a water pool with an allay floating nearby emitting soft light. The player walks in from the bottom-center and throws concrete powder into the pool. After a short delay the powder converts, and the player picks up the resulting concrete and walks off.
+
+Cauldron+
+
+Cauldrons in Bedrock Edition now have expanded functionality with QoF (Quality of Feature)
+
+alt-message First-person view: The player walks into their bedroom and stops at a cauldron. They wash blue stained glass into regular glass, add red dye to the cauldron, and dye the glass red. They then switch to yellow dye, turning the cauldron's red water orange, before using it to dye more glass and a cushion.
+
+Composter+
+
+Expands the composter to accept

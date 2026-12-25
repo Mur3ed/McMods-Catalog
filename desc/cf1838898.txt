@@ -1,0 +1,93 @@
+Eldoria RPG: Rise of Legends is an expansive RPG adventure experience for Minecraft Bedrock. Explore a world filled with equipment, combat progression, powerful creatures, special abilities, and challenging boss encounters. Build your character, collect weapons and armor, master combat skills, and summon bosses through a dedicated ritual system.
+
+KEY FEATURES
+
+- RPG-focused equipment and combat progression.
+
+- Hundreds of custom weapons with registered combat damage values.
+
+- Weapon skills including Slash, Spin, Heavy, Fire, Shadow, Blood, and Dash.
+
+- Custom armor sets and equipment with themed visuals and effects.
+
+- Ritual Book with a boss selection menu, key and material requirements, confirmation before consumption, cooldowns, duplicate-boss protection, and encounter feedback.
+
+- Boss encounters with victory/failure handling and rewards flow.
+
+- Magic staffs and special item abilities.
+
+- Additional content, items, blocks, creatures, and gameplay systems.
+
+WEAPON CATALOG DAMAGE AND SKILLS
+
+The values below are the damage values registered in custom_weapon_combat_data.js. Skills are listed only when they are associated with a weapon in the data file. Damage is the value configured in the addon system; it should not be interpreted as guaranteed final damage in every situation.
+
+- Abyssal Katana (dk:abyssal_katana) Damage: 31 Skill: Shadow attack
+
+- Acid Schthy (dk:acid_schthy) Damage: 19 Skill: Spinning attack
+
+- Amber Sword (dk:amber_sword) Damage: 12 Skill: No special skill registered
+
+- Amethyst Axe (dk:amethyst_axe) Damage: 9 Skill: No special skill registered
+
+- Amethyst Rapier (dk:amethyst_rapier) Damage: 25 Skill: Spinning attack
+
+- Amethyst Sword (dk:amethyst_sword) Damage: 5 Skill: No special skill registered
+
+- Anchor (dk:anchor) Damage: 25 Skill: Spinning attack
+
+- Andesite Sword (dk:andesite_sword) Damage: 5 Skill: No special skill registered
+
+- Aquamarinium Battle Axe (dk:aquamarinium_battle_axe) Damage: 20 Skill: Spinning attack
+
+- Aquamarinium Sword (dk:aquamarinium_sword) Damage: 17 Skill: No special skill registered
+
+- Astut Claws (dk:astut_claws) Damage: 19 Skill: No special skill registered
+
+- Axeblade (dk:axeblade) Damage: 17 Skill: Heavy strike, Spinning attack
+
+- Bamboo Sword (dk:bamboo_sword) Damage: 5 Skill: No special skill registered
+
+- Bamboo Wood Piackaxe (dk:bamboo_wood_piackaxe) Damage: 5 Skill: No special skill registered
+
+- Bamboo Wooden Sword (dk:bamboo_wooden_sword) Damage: 5 Skill: No special skill registered
+
+- Baned Glaive (dk:baned_glaive) Damage: 17 Skill: Spinning attack
+
+- Batlhe Staf (dk:batlhe_staf) Damage: 10 Skill: Spinning attack
+
+- Bettle Scale Sword (dk:bettle_scale_sword) Damage: 12 Skill: No special skill registered
+
+- Black Stone Club (dk:black_stone_club) Damage: 6 Skill: No special skill registered
+
+- Blackstone Sword (dk:blackstone_sword) Damage: 5 Skill: No special skill registered
+
+- Blood Axe (dk:blood_axe) Damage: 9 Skill: No special skill registered
+
+- Blood Battle Axe (dk:blood_battle_axe) Damage: 11 Skill: Spinning attack
+
+- Blood Broad Sword (dk:blood_broad_sword) Damage: 30 Skill: Blood attack
+
+- Blood Katana (dk:blood_katana) Damage: 21 Skill: Blood attack
+
+- Blood Steel Chakran (dk:blood_steel_chakran) Damage: 25 Skill: Spinning attack
+
+- Blood Sword (dk:blood_sword) Damage: 12 Skill: No special skill registered
+
+- Blue Flame Katana (dk:blue_flame_katana) Damage: 25 Skill: Special slash
+
+- Bone Cub (dk:bone_cub) Damage: 35 Skill: No special skill registered
+
+- Bone Dagger (dk:bone_dagger) Damage: 3 Skill: Special slash
+
+- Bone Sword (dk:bone_sword) Damage: 6 Skill: No special skill registered
+
+- Booged Bone Sword (dk:booged_bone_sword) Damage: 4 Skill: No special skill registered
+
+- Butcher Crazy Knife (dk:butcher_crazy_knife) Damage: 5 Skill: Heavy strike
+
+- Chorus Fruit Wooden Sword (dk:chorus_fruit_wooden_sword) Damage: 5 Skill: No special skill registered
+
+- Chorus Wooden Sword (dk:chorus_wooden_sword) Damage: 5 Skill: No special skill registered
+
+- Coppe

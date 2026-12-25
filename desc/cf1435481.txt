@@ -1,0 +1,94 @@
+Protect player accounts on your Minecraft Bedrock server. Every player registers a password in a clean GUI and must log in each time they join. Until then they cannot move, break or place blocks, open chests, use items or fight.
+
+Made for offline-mode and cracked-friendly servers, SMPs and roleplay worlds where a name alone is not enough. Built on the stable Script API for Minecraft Bedrock 1.26.60+ no Beta APIs, no experiments.
+
+What's New in v1.1.0
+
+- Stronger passwords passwords are now stored as salted SHA-256 hashes (200 rounds). Old accounts keep working and are upgraded automatically on the next login.
+
+- Brute-force protection 5 wrong attempts lock the login for 60 seconds.
+
+- Chests are safe players who are not logged in can no longer open chests, doors, or trade with villagers.
+
+- Protected while logging in you cannot be hurt, and you cannot attack, until you log in.
+
+- The login menu opens automatically when you join.
+
+- Change Password button for logged-in players.
+
+- Admin reset forgot everything? An operator runs /scriptevent auth:reset <player>.
+
+- Fixed: the Security Book was literally named auth.item.name. It now has a proper name; old books are replaced automatically.
+
+- Fixed: an account registered with an empty e-mail could be reset by anyone a recovery word (3+ characters) is now required.
+
+- Fixed: one message was always shown in Ukrainian; everything is localized now.
+
+- Recovery codes expire after 2 minutes.
+
+Features
+
+- GUI registration and login through a Security Book every player receives on join.
+
+- Full lockdown before login no movement, no block breaking or placing, no item use, no chests, no combat.
+
+- Salted SHA-256 password hashing passwords are never stored in plain text.
+
+- Password recovery with a recovery word / e-mail and a one-time code.
+
+- Logout and Change Password from the same book.
+
+- authenticated tag on logged-in players use it in commands or other add-ons (@a[tag=authenticated]).
+
+- Auto-localization English and Ukrainian.
+
+How to Use
+
+- Join the login menu opens by itself (or use the Security Book).
+
+- Register with a password (5+ characters) and a recovery word or e-mail you will remember.
+
+- Log in every time you join. That's it.
+
+Forgot your password? Forgot Password enter your recovery word type the code shown in chat set a new password.
+
+Admins: /scriptevent auth:reset <player> deletes an account so the player can register again.
+
+Installation
+
+- Open the .mcaddon Minecraft imports both packs.
+
+- Enable the Behavior Pack and the Resource Pack in your world.
+
+- Done. No experiments needed.
+
+Requirement
+Details
+
+Game version
+Minecraft Bedrock 1.26.60 or newer
+
+Experiments
+None
+
+Multiplayer
+Dedicated servers, Realms, LAN
+
+Vibrant Visuals
+Compatible
+
+Good to Know
+
+- Accounts are stored in the world, per player name.
+
+- The recovery "e-mail" is only a secret word no e-mails are ever sent.
+
+- A player who is not logged in can still drop items from their own inventory (the game gives add-ons no way to block this).
+
+***
+
+Community
+
+Beta builds, bug reports and voting on new features:
+
+Found a bug or have an idea? Leave a comment updates are driven by your feedback.

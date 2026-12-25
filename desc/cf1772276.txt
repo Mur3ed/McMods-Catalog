@@ -1,0 +1,36 @@
+What it does
+SepWorks Waypoints & Warps gives you a simple warp menu in chat. Type !warp to open it, save your current spot as a named waypoint, teleport back to any saved waypoint even across dimensions or delete a waypoint you no longer need. Your waypoints are saved in the world, so they remain after server restarts.
+
+Features
+
+- Create a waypoint at your exact current location with a name you choose.
+
+- Teleport to any saved waypoint from a simple menu, across dimensions.
+
+- Delete individual waypoints when you no longer need them.
+
+- Waypoints persist in the world after restarts.
+
+- No items, blocks or crafting required everything works from the chat menu.
+
+- Runs on stable script APIs with no Beta APIs or experimental gameplay required.
+
+How to use
+
+- Activate the SepWorks Waypoints & Warps behaviour pack in your world.
+
+- Type !warp in chat to open the main menu.
+
+- Choose Create Waypoint, enter a name, and your current location is saved.
+
+- Choose Teleport to Waypoint, pick a saved waypoint, and you are teleported there.
+
+- Choose Delete Waypoint to remove a saved waypoint.
+
+Compatibility
+
+- Minecraft Bedrock 26.50 and 26.40.
+
+- Works in Survival worlds; no experimental toggles required.
+
+- Behaviour pack only (.mcpack); no resource pack needed.

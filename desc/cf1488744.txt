@@ -1,0 +1,59 @@
+No Player Animations
+
+No Player Animations is a simplistic resource pack for Minecraft Bedrock Edition that removes all default player animations, giving your character a completely static appearance so you can focus on player more.
+
+Overview
+
+No Player Animations overrides every default player animation with static values, effectively freezing the player model in a neutral pose across all gameplay states. Whether you are sprinting, sneaking, swimming, or swinging a sword, the model remains completely still.
+
+Features
+
+- Fully static player model across all gameplay states
+
+- Complete animation coverage including movement, combat, equipment stances, and environmental interactions
+
+- Zero performance overhead, animations are overridden rather than stripped, ensuring full engine compatibility
+
+- Plug and play, no configuration required
+
+What's Disabled
+
+- Animation Group Coverage
+
+- Movement: Walk, run, stationary, single-arm variants
+
+- Arms: Bob, holding
+
+- Legs: Walk, inverted, stationary, single variants
+
+- Combat: Attack positions, attack rotations
+
+- Stances: Sneaking, sneaking inverted
+
+- Aquatic: Swimming body and legs, all variants
+
+- Mounted: Riding arms and legs
+
+- Equipment: Bow, crossbow (equipped and hold), shield (main hand and off hand)
+
+- Miscellaneous: Cape, glide, sleeping, upside-down base pose
+
+Notes
+
+- This is a client-side Resource Pack. No server-side installation is required.
+
+- Compatible with Minecraft Bedrock Edition 1.21.0 and above
+
+- Can be used alongside other resource packs. For best results, place this pack above others in the load order.
+
+- Also if you are going to edit this resource pack, please read the LICENSE file before making any changes.
+
+Pack Information
+
+- Version: 1.0
+
+- Minimum Engine Version: 1.21.0
+
+- Author: Praxelic
+
+If you like the pack, consider following me. Bug reports and feedback are welcome in the comments.

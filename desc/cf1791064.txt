@@ -1,0 +1,34 @@
+What it does
+SepWorks Mob Health Radar is a lightweight entity radar and health HUD for Minecraft Bedrock. It shows the health of nearby mobs right in your action bar, so you always know what you are fighting and how close it is to going down with no menus, no commands and no setup.
+
+Features
+
+- Live radar: hostile mobs within 16 blocks appear in the action bar with their name and a five-segment health bar.
+
+- Hit lock-on: a mob you just hit stays tracked for 5 seconds, even if it moves out of the normal radar filter.
+
+- Merchant spotting: wandering traders and trader llamas get a star marker, with a NEW CONTACT tag the first time you meet one.
+
+- Low-health warning: the radar frame turns red when your own health drops to 30% or below.
+
+- Radar silent: sneak to clear the display and go quiet.
+
+- Grouped display: mobs of the same kind are grouped with a count, so a horde stays readable.
+
+- Zero-lag design: the radar updates once per second and only redraws the action bar when the text changes.
+
+How to use
+
+- Enable SepWorks Mob Health Radar in your world or global Behaviour Packs.
+
+- Play normally the radar appears in the action bar whenever mobs are near.
+
+- Hit a mob to lock on to it for 5 seconds; sneak to hide the radar.
+
+Compatibility
+
+- Works on Minecraft Bedrock 26.50 and 26.40.
+
+- Works in single-player worlds, Realms and multiplayer servers.
+
+- No experimental toggles, no Beta APIs and no cheats are required, and achievements are unaffected it runs on the stable Script API.

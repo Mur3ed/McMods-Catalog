@@ -1,0 +1,15 @@
+You spawn in. Everything looks normal. Four minutes later the little paper doll in the corner is gone. Then the effect icons. Then the item names. By the time your hunger bar and crosshair vanish you are playing on feel, and somewhere around the 45 minute mark your hotbar breaks too.
+
+That is the challenge. How long can you keep playing with a screen that falls apart?
+
+What breaks, in order: paper doll, effect icons, item names, tool tips, air bubbles, armour bar, XP bar, mount hearts, hunger bar, crosshair, hearts, hotbar.
+
+It also glitches. After the third break, parts that still work flicker off for a second now and then, with a little crackle, just to keep you nervous.
+
+The fix: eat a golden carrot. Each one repairs the most recent broken part. Golden carrots need gold and carrots, so in Survival every repair costs you something.
+
+Your touch controls never break, so it stays playable on a phone. Progress is saved per player, so quitting does not reset your broken screen (and does not fix it either). Type /hud:status to see what is broken and how long until the next break.
+
+Host and operators: /hud:off repairs everyone and stops the breaking, /hud:on starts it again, /hud:break breaks the next part right now for a quick demo. No cheats needed.
+
+Good to know: every player has their own clock. Achievements stay on. Script only, works with other add-ons. Works on Bedrock 1.26.50 and newer (tested on 1.26.70).

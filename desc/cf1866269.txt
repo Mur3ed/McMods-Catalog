@@ -1,0 +1,83 @@
+# Real Grave+
+
+Die with distinction.
+
+Let us be candid: losing one's belongings upon death is a rite of passage for the unrefined. Real Grave+ is for those who have outgrown it. When you fall, the world does not scatter your life's work across the landscape for hoppers, zombies and the void to enjoy. It lays you, and everything you carry, to rest in a proper grave.
+
+You play at your own pace. Your items wait. As they should.
+
+---
+
+## What it does
+
+When you die, a grave appears where you fell: two slabs of coarse dirt, side by side, resting flush against the ground in the direction your body was facing. Beneath that unassuming surface lies a private vault holding everything you owned.
+
+- Your entire inventory, preserved. Hotbar, main inventory, all four armor pieces and your off-hand all fit in the grave. Its 45 slots are one single chest plus two additional rows, which is enough room for a full inventory with space to spare.
+
+- A proper interface. The grave opens with its own custom screen, titled simply "Grave" (or Cova, Sepultura, , Tombe, depending on your language), not a borrowed chest.
+
+- Silent and dignified. No creaking lid, no chest sounds, no animation. A grave is a quiet affair.
+
+- Withdraw only. Take what you like; you may not deposit. Anything you try to place inside is politely returned to you. A grave is not a storage unit.
+
+- It leaves when its work is done. The moment you retrieve the last item, the grave vanishes without a trace.
+
+- Indestructible by hand. You cannot punch it out of existence, and the dirt slabs cannot be mined. It stays until you have collected what is yours.
+
+- Yours alone. In multiplayer, only the person who died can open their grave. Others are told, courteously, that it is not theirs.
+
+## Experience is a toll
+
+Death carries a price, and Real Grave+ charges it in experience. All XP is forfeited on death, and no orbs are dropped nor stored in the grave. Your items survive; your levels do not.
+
+## A discreet message
+
+Upon your death, only you receive a private chat message with the exact coordinates of your grave and the dimension it lies in. No broadcast. No audience. The message is delivered in your own language.
+
+## Safety nets
+
+Elegance is no excuse for fragility.
+
+- Real Grave+ enforces the keepInventory game rule while it is active, so nothing is dropped in the first place.
+
+- Should that rule ever fail, a fallback sweeps up drops within a few blocks of your death and places them in the grave instead of letting them litter the ground.
+
+- If your fall ends somewhere unsuitable (water, lava, mid-air, inside solid blocks), the addon searches nearby for a sensible resting place with solid ground beneath it.
+
+- The grave works in the Overworld, the Nether and the End.
+
+## Languages
+
+Fully translated, including the in-game interface, the grave's name, the coordinate message and the addon description, in:
+
+English Espanol Portugues (BR/PT) Francais
+
+## Installation
+
+1. Download the .mcaddon file and open it; Minecraft will import both packs automatically.
+
+2. In your world's settings, activate both the Behavior Pack and the Resource Pack.
+
+3. That is all. No commands, no configuration. Die gracefully.
+
+## Administrators
+
+Four commands for those who run the show:
+
+| Command | Effect |
+
+|---|---|
+
+| /scriptevent realgrave:status | Shows whether the addon is on, the keepInventory state and how many graves are loaded |
+
+| /scriptevent realgrave:off | Disables the addon and restores your original keepInventory setting |
+
+| /scriptevent realgrave:on | Re-enables it |
+
+| /scriptevent realgrave:clean | Removes orphaned grave slabs within 8 blocks (a rare cleanup) |
+
+## Compatibility notes
+
+- Real Grave+ replaces the chest interface only for its own graves. Ordinary chests, barrels and shulker boxes are untouched.
+
+- Do not run it alongside other grave or tombstone addons (for instance Grave Stone and similar). They would compete over the same item-handling and the same interface file, and only one c

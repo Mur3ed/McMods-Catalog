@@ -1,0 +1,98 @@
+Dynamic Lights
+
+Light up dark caves, ravines, and ocean monuments in real time just by holding a torch, lantern, glowstone, or wearing a craftable Miner's Helmetno torch spam required! Built for pure Survival with smooth offhand support, tiered Miner's Helmets with underground mining perks, and a Glow Charm settings console.
+
+- Minecraft Version: Bedrock Edition 1.21.70+ (including 26.60+)
+
+- Experimental Toggles: None required (Achievement-Friendly)
+
+- Multiplayer & Realms: Fully supported
+
+- Included Packs: Behavior Pack (BP) + Resource Pack (RP)
+
+Features
+
+- Real-Time Held & Offhand Lighting: Hold any supported light source in your mainhand or offhand to cast dynamic light around you as you explore, mine, and build.
+
+- Three Tiered Miner's Helmets: Craft Copper, Iron, and Diamond Miner's Helmets for hands-free illumination while keeping your hands free for pickaxes, shields, and swords.
+
+- Underground Mining Perks: Iron and Diamond Miner's Helmets grant Haste I when mining below Y = 50, and the Diamond Miner's Helmet adds optional Night Vision for effortless deep-slate exploration.
+
+- Glow Charm Console: Use the craftable Glow Charm to toggle Dynamic Lights on or off per player, enable/disable offhand lighting, toggle helmet perks, and view all supported light sources.
+
+- Survival-Safe & Lag-Free: Never replaces water or solid blocks, automatically cleans up lights when you switch items or log out, and runs smoothly on mobile, console, and Realms.
+
+How to Use
+
+- Held / Offhand Lighting: Hold a Torch, Lantern, Soul Torch, Glowstone, Sea Lantern, Blaze Rod, or other supported light item in your mainhand or offhand to illuminate your surroundings automatically.
+
+- Hands-Free Mining: Craft and equip any Miner's Helmet in your helmet armor slot to emit continuous light without holding a torch.
+
+- Configure Settings: Hold the Glow Charm and press Use (Right-Click / Tap) to open the Dynamic Lights Console, where you can customize your personal lighting preferences at any time.
+
+Items & Crafting Recipes
+
+Miner's Helmets & Glow Charm
+
+Item
+Light Level
+Armor
+Durability
+Special Perks
+
+Copper Miner's Helmet
+12
+2
+185
+Hands-free dynamic light
+
+Iron Miner's Helmet
+14
+3
+280
+Hands-free light + Underground Haste I (Y < 50)
+
+Diamond Miner's Helmet
+15
+4
+420
+Max light + Underground Haste I + Toggleable Night Vision
+
+Glow Charm
+12
+
+Opens the Dynamic Lights Console on Use
+
+Supported Vanilla Light Sources
+
+- Level 15 (Maximum): Glowstone, Sea Lantern, Shroomlight, Froglights, Jack o'Lantern, Beacon, End Rod, Lantern
+
+- Level 14: Torch, Campfire, Lava Bucket, Blaze Rod
+
+- Level 12: Soul Lantern, Soul Campfire, Glow Berries, Glow Ink Sac
+
+- Level 10: Soul Torch, Redstone Torch, Magma Block, Crying Obsidian
+
+- Level 7: Amethyst Shard, Glow Lichen
+
+Crafting Recipes
+
+(All recipes auto-unlock in the Recipe Book when you collect their ingredients.)
+
+Installation
+
+- Download dynamic-lights.mcaddon.
+
+- Open the .mcaddon file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+- Open World Settings Add-Ons, and activate both Dynamic Lights BP and Dynamic Lights RP.
+
+- Leave all Experimental Toggles OFFachievements remain enabled!
+
+Compatibility & FAQ
+
+- Are achievements still enabled? Yes! Dynamic Lights uses zero experimental toggles and works in pure Survival with cheats off.
+
+- Can I add this to an existing world? Yes, it is safe to add to existing Survival worlds and Realms, and it does not modify player.json, so it stacks cleanly with other addons.
+
+- Why isn't my light working underwater? For survival balance, dynamic light blocks only appear in air spaces so they never create artificial breathing pockets underwater.

@@ -1,0 +1,26 @@
+Shy Guy Add-On [Update 1.0]
+
+Core Features:
+
+Hardcore Stamina System: A fully custom, dynamic UI stamina bar (with UI scaling and color warnings). Sprint too much and you'll face a heavy slowness penaltyyou can't outrun the monster forever.
+Auto-Generated Containment Site: The moment you enter a new world, the system automatically calculates a safe random location (within 30 blocks of spawn, at least 5 blocks away from the player) and generates a secure containment facility using modern structure commands.
+
+Development Status: Work In Progress (WIP)
+
+This project has been completely remade from the ground up using the modern Script API.
+Note: Some transitional animations are still being polished and refined in future updates. The current build focuses on the core survival mechanics and visual atmosphere. Stay tuned for future updates!
+
+Performance & Compatibility:
+
+Heavily optimized for mobile devices. Cleaned out all legacy JSON errors and bloated commands. Runs smoothly even on low-end phones (Tested on budget devices).
+
+---
+
+Credits & Permissions:
+
+Director & Core Developer: TV-Skey
+Models: thenocrabo31 (With explicit permission) - Original asset sourced from his project "SCP-Block Protocol"
+Animations: prpt_huggy
+Original Concept: Inspired by the classic SCP-096 Add-on by BendyTheDemon18.
+
+(Note: This project is a heavy modernization and does not redistribute unauthorized assets. Full credits go to the respective creators listed above.)

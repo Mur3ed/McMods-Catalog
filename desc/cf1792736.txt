@@ -1,0 +1,135 @@
+EuForia Bedrock Minimap
+
+EUFORIA DEBUG SCREEN ENGINE IS REQUIRED TO RUN THIS ADDON
+
+https://www.curseforge.com/minecraft-bedrock/addons/euforia-debug-screen
+
+A real-time minimap addon for Minecraft Bedrock Edition surface terrain, cave slices, contour lines, mob radar, waypoints and landmarks, drawn live on your HUD with no map item, no client mod and no cheats.
+
+Vanilla Bedrock gives you a paper map that never shows mobs, caves, or waypoints the way Java minimaps do. EuForia Bedrock Minimap continuously scans the world around you and draws a live, zoomable map surface, caves, contour lines, mob radar, waypoints and landmarks using only stable Script APIs and a custom font renderer.
+
+Full wiki: euforiaproject.com If you want to request addons, leave suggestions, or give us direct feedback, feel free to visit our website!
+
+The Minimap
+
+To open the menu /euforia:map or /map to toggle it straight on. The map arrives as a framed HUD panel, with cardinal badges, a scale indicator and a status plate for altitude and facing.
+
+"The world, at a glance."
+
+The same menu holds everything else: display and feature toggles, zoom, the waypoint manager, the death marker page, the cartographic legend and a full map refresh.
+
+What's New?
+
+Fixed Minimap Bugs in the Nether and Caves
+
+Know Before You Fly
+
+- One title channel: the minimap uses the on-screen title as a data bus. Other addons that print titles will fight with it.
+
+- Undocumented JSON-UI string operations: the HUD renderer relies on them, so every engine bump is re-verified rather than assumed.
+
+The Map
+
+Feature
+Effect
+Notes
+
+Live surface map
+Terrain height, water depth, hillshade, tree canopies
+2-tick updates (~10 fps)
+
+Zoom
+1 / 2 / 4 / 8 33 m / 66 m / 132 m / 264 m across
+16 deliberately omitted
+
+Detail levels
+33 cells across the viewport
+63/95 reserved (detail b/c), not exposed in 1.0.0
+
+Compass heading
+Cardinal badges on the frame + a rotating player arrow at the centre
+map stays north-up
+
+Cave mode
+Automatic cave cross-section when underground
+auto / surface / cave
+
+Topographic mode
+Contours every 4 m, index contours every 16 m, cliffs 3 m, sea-floor depth
+toggle
+
+Cartographic frame
+Square viewport, double gold rule, scale indicator
+fixed
+
+Radar, Waypoints & Landmarks
+
+Feature
+Effect
+Notes
+
+Mob radar
+Class-coloured markers for hostiles, animals and players
+94 mob types
+
+Mob heads
+Hand-drawn pixel-art faces on their own overlay layer
+12 px, one glyph each
+
+Landmark POI
+Villages, outposts, ancient cities, ocean monuments, fortresses, spawners, trial chambers, geodes, portals, chests
+scanned area only
+
+Waypoints
+Named, 6 colour presets, 4 pin icons, live distance + bearing
+per player
+
+Death marker
+Automatic skull marker where you died
+toggle
+
+Cartographic legend
+In-game symbol and contour guide
+menu page
+
+Saved Map & Menu
+
+Feature
+Effect
+Notes
+
+Saved regions
+Explored 44-chunk regions persist as RLE data
+64 regions, LRU eviction
+
+Status plate
+Altitude ASL and 8-point facing
+toggle
+
+Display & Features
+Toggle contours, bathymetry, radar, mob stickers, classic 44 heads, POIs, hillshade, cave mode, plate, death marker
+instant
+
+Refresh Map
+Clears the view and rescans from scratch
+menu button
+
+Safety
+Stable APIs only, no experiments, no cheats
+achievements stay on
+
+Usage
+
+- Import EuForia Bedrock Minimap V.1.0.0.mcaddon enable the Behavior Pack (the Resource Pack activates automatically through the manifest dependency)
+
+- Sneak + use a Compass/Clock (or /scriptevent euforia:minimap) Show Map, or run /euforia:map the minimap appears
+
+- Same menu for zoom, features, waypoints, legend and refresh
+
+- No experimental toggles, no cheats achievements stay on
+
+Developed by EuForia Project
+
+Built and maintained by the EuForia Project team An experimental developer team; who dreams of providing products that everyone around the world uses! Every product we ship targets the stable Scripting API so your addons survive Minecraft updates without rewrites.
+
+Website & Full Documentation: euforiaproject.co

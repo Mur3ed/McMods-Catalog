@@ -1,0 +1,105 @@
+A slow-burn horror experience for Minecraft Bedrock.
+
+Overview
+
+I keep seeing PNG horror mods that jump scare you like crazy and insta kill you. It feels like once you have a few too many installed it is overwhelming to deal with. Which they are scary in their own ways, this one is different. This is a slower and more creepy style mod. Theres still a jumpscare, but you won't instantly die. Its more about something strange is going on that feels odd. It builds over time. You feel like you are being watched and once caught, something looks through your eyes...
+
+Features
+
+- Slow-burn horror gameplay
+
+- Stalking AI with escalating behavior
+
+- Multi-level Affliction system
+
+- World events caused by Affliction
+
+- Screen effects tied to Affliction
+
+- Configurable settings
+
+- Multiplayer compatible
+
+- Vanilla-friendly design
+
+More info in spoilers section
+
+Configuration
+
+A configuration file is included to customize the experience.
+
+Options include things such as:
+
+- Spawn frequency
+
+- Difficulty
+
+- Audio
+
+- Visual effects
+
+- Debug settings
+
+- Other gameplay values
+
+This allows the add-on to be adjusted from a more subtle horror experience to a much more active one.
+
+Spoilers
+
+The following sections explain how the major gameplay systems work.
+
+The Main Entity
+
+The primary creature patrols the world looking for players.
+
+When it spots someone, it will stop and stare. Looking away before the countdown finishes allows it to resume patrolling. If the countdown completesor if the creature is attackedit begins chasing its target.
+
+This is configureable based on Aggression.
+
+Level 1 Agression: You must stare at each other for about 7 seconds before he chases. if you look away before countdown ends he does not chase.
+
+Level 2 Aggression: You only need to look at him once and the countdown begins, then he chases regardless if you look back at him or not.
+
+Level 3 Aggression: He only needs to see you to begin cooldown then chase.
+
+This aggression level is also adjusted in game during gameplay naturally, as once the final boss spawns it sets aggression to level 3.
+
+Affliction
+
+Being caught applies an Affliction instead of immediately ending the encounter.
+
+The Affliction has five levels. Each time you're caught, it becomes stronger until it is cured.
+
+Higher Affliction levels increase the frequency of paranormal events.
+
+Removing the Affliction
+
+The Affliction is not permanent and can be cured at any stage.
+
+You can remove it by using any of the following:
+
+- Eating a Spider Eye
+
+- Drinking any potion brewed with a Spider Eye
+
+- Drinking any potion brewed with a Fermented Spider Eye
+
+A small pop up appears giving you a hint something will happen if you consume it for related items. Once the necessary item is consumed, it immediately clears 1 Affliction level. You need to keep consuming to remove each affliction level you are affected by. Once you do, it stops any related visual or gameplay effects, but will still naturally spawn creepy eyes by default as long as mod is active. (Currently death also removes affliciton but I will have a config setting to change if you want this or not, as hitting affliciton 5 can be a bit hard if you keep dying.)
+
+Eyes in the World
+
+As Affliction increases, mysterious eyes begin appearing throughout the world.
+
+These eyes become more common with each Affliction level and act as a visual reminder that something is watching.
+
+Eyes on the Screen
+
+While afflicted, eyes will occasionally appear directly on the player's screen.
+
+These become more frequent at higher Affliction levels and are accompanied by sound effects and other visual feedback.
+
+Final Boss
+
+If a player dies while at Affliction Level V, the Affliction creates the final boss directly at their death location.
+
+IMPORTANT NOTE!!! It will DESTORY all blocks in a cylander shape around your death location and rise until it reaches a surface area then stop. It deletes stones and other less valuble blocks, but will KEEP ores, like diamond to coal. If this lags 

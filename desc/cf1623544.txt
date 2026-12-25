@@ -1,0 +1,51 @@
+Deathswap Advanced is a remake of the classical minigame Deathswap! The goal is to eliminate other players by building traps.
+
+There are a lot of other Deathswap addon in Minecraft bedrock. But Deathswap Advanced provides a easy-to-use UI and fully customizable game. Deathswap Advanced also provides a spectator system. Say "bye bye" to teleport to other players by commands!
+
+Current Version: V1.0.7
+
+Features
+
+- Customizable settings (Swap Time,Random Time, etc)
+
+- No Complex UI
+
+- Easy to setup
+
+- Spectators system
+
+- Team Mode
+
+- Different Modifiers
+
+Requirements
+
+- Minecraft Bedrock Edition (1.26.1+)
+
+- Beta-apis (optional)
+
+Notes
+
+- Instant respawn, command feedbacks, command blocks output must be turned off all times for best experience and avoid bugs or glitches (The addon should have already setup for you)
+
+- Deathswap Advanced only works in the overworld dimension. Others such as nether and the end are disabled
+
+- You can execute a force reset by "/function DSreset"
+
+- The settings item can be obtained by "/give @s deathswap:setting" or search it in the creative menu
+
+- The spectators menu can be opened by touching other players while in spectators mode
+
+- Deathswap Advanced is still in a early development stage. Bugs or glitches may occur. You can report those by comments. Sorry for any inconvenience!
+
+Acknowledged problems
+
+- Name of spectators menu disappear (Fixed)
+
+- Winner of Team Mode sometimes does not show (Fixed)
+
+- Glitched Reset (Fixed)
+
+Fixed bugs and glitches and new contents will be released in next version!
+
+Have fun on swapping!

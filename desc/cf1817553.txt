@@ -1,0 +1,83 @@
+# EXISTENCE FROM NOWHERE
+
+A horror add-on for Minecraft Bedrock Edition. Every few minutes something comes for you. You never know which monster it will be, and each one has its own rules for how to survive.
+
+## Monsters
+
+Each monster has an equal chance of being picked.
+
+- **Guilt** Find the bathtub and turn off the faucet before it finds you.
+
+- **Father Fester** A spider-like horror that chases you.
+
+- **Cone Zone** A stalker. Don't look at it for too long, or you lose medicine.
+
+- **The Boiled One** A stalker like Cone Zone, but if the bar runs out it pulls you to it. Its first appearance is a scripted encounter that doesn't attack.
+
+- **The Doctor** Hide in an enclosed place.
+
+- **Heliogene** A deadly sun. Stay indoors.
+
+- **Anklager (new)** The Accuser.
+
+- The camera pulls out of your character. Two seconds later a harmless neon yellow pillar appears in front of you.
+
+- The pillar vanishes and Anklager walks up to you.
+
+- He judges you on the innocent animals, villagers and players you have killed, and you can argue your defense.
+
+- Few sins: he leaves. Too many sins: a pillar of fire kills you.
+
+- You can't do anything during the cutscene. If several players are nearby, he picks one.
+
+## Medicine system
+
+You have a medicine bar that drains over time. Find **Fran** to get medicine. If the bar hits zero, something worse arrives.
+
+## Nightmare Dreams (new)
+
+Every time you sleep there is a **30% chance** of a nightmare. Each dream is a separate arena far from the normal world.
+
+1. **The All-Seeing Sky** A normal world under a sky made of eyes.
+
+2. **World of Eyes** Everything is made of eyes.
+
+3. **Infinite Ocean** After 20 seconds the water turns to blood. Five seconds later the screen and camera freeze, a sound plays, and you wake up.
+
+In dreams 1 and 2, the **Nightmare Man** appears after 20 seconds. He always stares at you and gets faster every second. When he catches you, the dream ends and you wake up in your bed.
+
+## Commands
+
+Use `/scriptevent <command>`:
+
+| Command | What it does |
+
+|---|---|
+
+| `anklager:start` / `stop` / `status` | Control the Anklager event |
+
+| `anklager:sins <n>` / `reset` | Set or clear your sins (for testing) |
+
+| `dream:start [1-3]` | Start a dream (empty = random) |
+
+| `dream:stop` | End your dream |
+
+| `dream:rebuild` | Rebuild the dream arenas |
+
+| `boiled:start`, `doctor:start`, `heliogene:start` ... | Start any monster |
+
+| `existence:random` | Start a random event |
+
+## Languages
+
+English, Portugues (Brasil) and Espanol.
+
+## Notes
+
+- Requires Minecraft Bedrock 1.21.60 or newer.
+
+- Enable both the Behavior Pack and the Resource Pack.
+
+- Dreams take place in The End dimension, in isolated arenas far from spawn.
+
+- Play at night, with the lights off, and good luck.

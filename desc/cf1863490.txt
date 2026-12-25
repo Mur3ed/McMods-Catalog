@@ -1,0 +1,69 @@
+Orbital Null Cannon V1
+
+Two powerful fishing-rod weapons for Minecraft Bedrock Edition (tested on 26.60). Aim at a block, right-click, and watch the sky and ground react.
+
+Items
+
+Orbital Skull Nuke
+
+Fires 5 rounds of wither skulls from high above your target.
+
+The skulls come down in rings, from small to big, so the blast spreads outward from the centre.
+
+You choose the number of rings, from 1 to 36. A 36-ring nuke covers a radius of about 72 blocks.
+
+Damages and withers everything in the blast.
+
+Chunks around the target are loaded before it fires, so it works even when you aim far away.
+
+Orbital Skull Stab
+
+Fires a line of TNT minecart explosions that digs a long diagonal shaft down toward the bottom of the world.
+
+Opens a temporary obsidian portal frame at the surface where the stab starts.
+
+Each rod is single use. It is used up when you fire it.
+
+Crafting
+
+Both recipes are shaped, with a Fishing Rod in the centre and Wither Roses on the edges:
+
+Nuke: TNT in the corners.
+
+Stab: TNT Minecarts in the corners.
+
+A crafted Nuke fires 14 rings.
+
+Commands (cheats required)
+
+Command What it does
+
+/skullnuke<rods>ring<rings> Gives Nuke rods with a chosen ring count. Rods: 136. Rings: 136.
+
+/skullstab1 to /skullstab36 Gives that many Stab rods.
+
+/skullstab <amount> Gives Stab rods, up to 36.
+
+/skullremove Removes item drops left by the blasts.
+
+Examples:
+
+/skullnuke5ring10 gives 5 Nuke rods that each fire 10 rings.
+
+/skullnuke36ring36 gives 36 Nuke rods with 36 rings each, which is a full inventory.
+
+The ring count is shown on each Nuke rod as Rings: N.
+
+Install
+
+1. Download the .mcaddon file and open it. Minecraft imports both packs.
+
+2. Create or edit a world and turn on both the behavior pack and the resource pack.
+
+3. Enable cheats to use the give-commands.
+
+Warning
+
+This add-on is very destructive. Back up your world first.
+
+High ring counts spawn thousands of entities. A 36-ring Nuke spawns about 20,800 wither skulls, and several at once can lag or crash weaker devices. If your game struggles, use fewer rings, for example 1520.

@@ -1,0 +1,27 @@
+Vibrant Visuals Starter Shader
+
+The VV Starter Shader is a shader in which you can edit to make it your own!
+
+YOU MUST READ THE README.md! [make the file into .zip or use WinRAR to read it first!]
+
+The File Structure:
+
+VibrantVisuals_Shader_Starter/
+manifest.json has the required "pbr" capability
+lighting/global.json sun, moon, ambient, sky intensity
+atmospherics/atmospherics.json sky colors + scattering
+color_grading/color_grading.json saturation, contrast, temperature, tonemap
+water/water.json clarity, caustics, waves
+pbr/global.json default metalness / roughness for everything
+local_lighting/local_lighting.json example torch/lantern colors
+README.md full beginner guide
+
+How to use it
+
+Make the file into .zip (by renaming it YourShaderName.zip or use WinRAR.
+Open any of the JSON files, change numbers, add a pack_icon.png and tweak the manifest.json!
+Import the .mcpack into Minecraft.
+Activate it in Global Resources (or the world).
+Set Graphics Mode Vibrant Visuals.
+
+NOTE: The description above was made by AI, since I couldn't think of what to write.

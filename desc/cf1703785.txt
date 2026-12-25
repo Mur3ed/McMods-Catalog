@@ -1,0 +1,69 @@
+About
+
+FlameSight reduces the fire covering your screen and lets you choose exactly how low it should be.
+
+The pack offers six practical presets for normal and soul fire. Hide the flames completely for maximum visibility, keep a tiny animated flame, choose a balanced option for survival, or switch back to the full vanilla height without installing another pack.
+
+Features
+
+- Six selectable presets include Hidden, Minimal, Low, Clear Center, Balanced and Vanilla
+
+- Hidden mode removes normal and soul fire from view completely
+
+- Low mode selected by default for clear visibility without hiding fire completely
+
+- Reduces both normal fire and blue soul fire
+
+- Preserves the original animated flame style
+
+- Improves visibility during PvP, survival combat, Nether exploration, and building
+
+- Pure resource pack with no scripts, behavior pack, cheats, or experiments
+
+- Can be activated through Global Resources for client-side use
+
+- Compatible with Vibrant Visuals and does not disable it for the world
+
+- Lightweight 16 textures
+
+How to use
+
+- Download and open the .mcaddon file to import FlameSight into Minecraft Bedrock.
+
+- Open Global Resources, or edit a world and open Resource Packs.
+
+- Activate FlameSight: Adjustable Low Fire.
+
+- Select the gear icon beside the active pack.
+
+- Choose one of the six modes:
+
+- Hidden 0 px: Removes normal and soul fire from view for maximum visibility.
+
+- Minimal 2 px: Maximum visibility with a very small flame.
+
+- Low 4 px (Default): Clear view while keeping fire easy to notice.
+
+- Clear Center keeps the edges of each flame eleven pixels high and dips to one pixel in the middle. The same shape applies to fire blocks in the world.
+
+- Balanced 8 px: A middle ground between visibility and the vanilla appearance.
+
+- Vanilla 16 px: Restores the complete vanilla flame height.
+
+- Reload the world after changing modes. If Minecraft keeps the previous texture in memory, restart the game once.
+
+Notes
+
+- FlameSight changes fire visuals only. Even in Hidden mode, fire damage, duration, spread, light, and gameplay mechanics are unchanged.
+
+- Another resource pack that replaces fire_0, fire_1, soul_fire_0, or soul_fire_1 can override FlameSight depending on pack order.
+
+- Servers and Realms that enforce their own resource packs may override Global Resources.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.50 or newer
+
+- No external dependencies
+
+- No experimental settings required

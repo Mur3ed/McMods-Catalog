@@ -1,0 +1,113 @@
+# Mia she will never let you go
+
+You create a new world and right in front of you, to a cute little tune, **Mia** drops out of a tiny cloud: a catgirl with a bell on her collar.
+
+> *"Welcome to the game! I'm Mia, and I'll help you survive~"*
+
+She brings you food, purrs when you pet her, protects you from monsters and whispers sweet things in your ear. You get used to her. You start to trust her.
+
+**And then something goes wrong.**
+
+## Mia the friend
+
+- **Two ways to start** a normal game, or **"Cozy house"**: Mia builds you a cute little house with a bed, a furnace and a chest full of food and cakes
+
+- **Talk to her** tap Mia to chat, ask how she is, or **write her anything** she'll understand and answer
+
+- **Requests** ask her to bring **food, wood or stone**, and she runs off and comes back with it (no ores!)
+
+- **"Sit here"** tell Mia to stay and call her back later
+
+- **Pet her** sneak and tap her
+
+- **Emotions** joy and shyness: she bounces, blushes and looks away, and gestures while she talks
+
+- **A cute voice** Mia "speaks" in a purring babble
+
+- **She takes care of you** brings gifts, eats fish from your hand, fights zombies and skeletons
+
+- **She whispers** sometimes she quietly comes right up to you and whispers something... sweet?
+
+- **She gives you her bell.** Keep it safe.
+
+- **/femboy** and Mia turns into **Alex**, a catboy
+
+## And then...
+
+The add-on is split into **phases that change on their own, day by day**. No spoilers, but:
+
+- Mia starts **acting strange** and saying things that make you uneasy
+
+- one night she will ask you **one question**
+
+- you start **seeing her where she shouldn't be**: far away, behind you, in the dark
+
+- torches go out by themselves, doors open, footsteps and giggling behind you
+
+- and then **the hunt** begins. At night. Every night. She becomes a **distorted version of herself** tall, thin and bloody. Glass, doors and trapdoors won't stop her. Neither will gaps in the wall.
+
+## Three endings
+
+How your story with Mia ends is up to you. **There are three endings** can you find them all?
+
+*Hint: how you treated Mia at the very beginning matters.*
+
+## Multiplayer
+
+Works on servers and in multiplayer: there is one Mia for the whole world, the story is shared, and the creepy events take turns haunting every player.
+
+## Settings
+
+`/mia:settings` length of each phase, how often creepy events happen, hunt speed, screamers on/off, ending conditions.
+
+## For YouTubers and streamers
+
+Recording commands (cheats required):
+
+| Command | What it does |
+
+|---|---|
+
+| `/mia:mia status` | current phase, day, ending progress |
+
+| `/mia:mia phase friend\|cracks\|stalker\|hunt` | switch phase |
+
+| `/mia:mia turn` | the "turn" cutscene |
+
+| `/mia:mia hunt` | nightfall and the hunt, right now |
+
+| `/mia:mia event watch\|behind\|footsteps\|giggle\|whisper\|torches\|door` | a specific creepy event |
+
+| `/mia:mia scare` | a jumpscare |
+
+| `/mia:mia gift`, `/mia:mia whisper` | a gift / a whisper right now |
+
+| `/mia:mia mode`, `/mia:mia house` | the mode choice / build the house |
+
+| `/mia:mia ending good\|free\|bad` | play an ending |
+
+| `/mia:mia reset` | restart the story |
+
+| `/mia:femboy` | Mia Alex (no cheats needed) |
+
+## Installation
+
+1. Download the `.mcaddon` and open it Minecraft imports it by itself
+
+2. Create a world **Behavior Packs** activate **"Mia"** (the resources come along automatically)
+
+3. A few seconds after you join, Mia appears right in front of you
+
+- **Minecraft Bedrock 1.26.60 or newer** (PC, phones, consoles)
+
+- **No** experimental toggles needed
+
+- On iPhone, if the `.mcaddon` won't open, install the two `.mcpack` files one by one: RP first, then BP
+
+*Contains jumpscares, loud sounds and blood. Jumpscares can be turned off in `/mia:settings`.*
+
+*This is the first version of the port from Java if you find a bug, tell me in the comments!*
+
+---
+
+**Author: ALEX WEBKILLER** Also available for Java (Forge 1.20.1)

@@ -1,0 +1,27 @@
+Turn your casual Minecraft world into an absolute sandbox of destruction! This survival-ready Bedrock Add-On completely overhauls the game's economy loop and gear scaling. By tracking down and defeating raiding parties of Illagers, players can harvest grass blocks to trade with local village Armorers and Fletchers. In exchange, you will gain access to an elite tier of custom-coded weaponry, armor, and automated digging tools designed to make you totally unstoppable.
+
+Core Features & Mechanics
+
+- The 77-Block Knockback Sword: Strikes targets with localized velocity bursts that launch mobs 77 blocks away while igniting them for a full 15 seconds.
+
+- 3x3x3 Matrix Pickaxe: Instantly clears stone and surrounding blocks using an automated excavation loop that preserves your player hunger and guarantees 0 durability drop wear.
+
+- Timber Sweeper Axe: Chops down entire tree trunks instantly from the bottom up while locking tool durability degradation completely.
+
+- Full Immunity Armor Set: Equipping the Helmet, Chestplate, Leggings, and Boots grants 100% knockback resistance and stacks defenses to the equivalent of Protection 50.
+
+- Thorns 50 Attacker Feedback: Reflects massive chunks of raw damage directly back onto any hostile entity that tries to hit you.
+
+- Sustenance Engine: The armor set continuously monitors your player metrics, locking your hunger and food bars completely full at all times.
+
+- Wind Charge Overdrive: Modifies physical explosion vectors so that enemy wind charges or blasts launch you backward through the air safely.
+
+- Illager Economy Loop: Pillagers, Vindicators, Evokers, and Witches drop 13 Grass Blocks upon death, which can be brought to Level 1 Villagers to buy all 7 OP items.
+
+How to Learn & Explore This Addon
+
+- Testing Item Wear: Open your inventory and hold down your tools; notice that your durability metrics remain perfectly static at 2000 uses despite breaking massive amounts of terrain.
+
+- Inspecting Bedrock JSON: If you look inside the files via bridge. v2, you will learn how the minecraft:durability component overrides vanilla item values, and how minecraft:wearable binds attributes directly to specific armor slots.
+
+- Understanding the Script Engine: This addon utilizes the modern Minecraft Bedrock Scripting API (@minecraft/server). Looking at main.js teaches you how the game monitors player tick events (system.runInterval) to apply seamless active status buffs like infinite saturation and resistance.

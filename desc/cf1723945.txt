@@ -1,0 +1,67 @@
+RealLife Phone Smartphone Add-on for Bedrock 26.0
+
+Craft a working smartphone and use it like a real phone inside Minecraft.
+
+Features
+
+Craftable Smartphone item
+
+Full interactive UI (stable Script API no Beta APIs required)
+
+Apps included:
+
+Clock Real time + Minecraft day/night
+
+Calculator Button-pad calculator (+ )
+
+Contacts Online players, private messages, locate
+
+Messages Private & broadcast quick messages
+
+Weather View / change weather (ops)
+
+Camera Save location photos to Notes
+
+Notes Quick notes with coordinates
+
+Games Number Guess, Rock-Paper-Scissors, Coin Flip
+
+Emergency Call Summon a temporary Iron Golem bodyguard (60s, then despawns)
+
+Tools Flashlight (Night Vision), GPS, Compass, Battery, Alarm/Timer
+
+Settings About & sound test
+
+Crafting recipe:
+
+Iron Ingot | Glass Pane | Iron Ingot
+
+Iron Ingot | Redstone | Iron Ingot
+
+Iron Ingot | Glass Pane | Iron Ingot
+
+Or: /function phone:give
+
+Requirements:
+
+Minecraft Bedrock 26.0 or newer
+
+Behavior Pack + Resource Pack (both required)
+
+Stable Script API only (no experimental toggles needed)
+
+How to install:
+
+1. Enable both the Behavior Pack and Resource Pack in your world
+
+2. Craft the phone or run /function phone:give
+
+3. Hold the phone and use/right-click to open it
+
+Commands:
+
+/function phone:give Give yourself a smartphone
+
+/function phone:help Show help text
+
+Made for creators and survival players who want a fun, realistic phone experience in Bedrock.

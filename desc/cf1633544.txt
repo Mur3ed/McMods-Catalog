@@ -1,0 +1,107 @@
+ShopNWork Trade. Rule. Conquer.
+
+ShopNWork is an expansive Minecraft Bedrock Add-on that seamlessly bridges player-run retail automation with living village management, territory conquest, and dynamic warfare.
+
+Whether you want to build a thriving commercial retail empire, become the Mayor of a growing settlement, automate trade roads across biomes, or engage in tactical PvP landmark conquest ShopNWork gives you full control in 100% Survival mode!
+
+1. Player-Run Shop & Commerce Engine
+
+Build and run your own working shop for singleplayer or multiplayer trading!
+
+-
+
+Purse & Coin System: Coins serve as the base currency. Store funds securely on your personal Purse, deposit/withdraw at any time, or right-click other players to perform instant money transfers.
+
+-
+
+Cash Register: Maintain a permanent shop balance with deposit and withdrawal options for shop owners.
+
+-
+
+Sales Counter: Hold any item and click the counter to set sales quantity and price. Customers buy instantly with an empty hand. Multiple players can list stock on shared counters!
+
+-
+
+Checkout Belt: A shared customer basket where buyers place items, allowing cashiers to view total costs and settle payments seamlessly.
+
+-
+
+Item Display & Showcase: Display items gracefully for shop presentation and advertising.
+
+-
+
+Redstone Shop Sign: Toggle floating OPEN / CLOSED shop status automatically via redstone signals!
+
+-
+
+ExTel Machines (Export & Recycling): Export surplus resources (wood, coal, wheat, apples) or dump mining by-products (cobblestone, stone, granite, netherrack) into automated teleporters for extra coin income.
+
+-
+
+Tool Vending Machines: Automated dispensers located in villages supplying basic stone tools for fresh spawns and new villages.
+
+2. Village Growth, Housing & Mayor Administration
+
+Discover vanilla villages automatically from far away and transform them into prosperous capitals!
+
+-
+
+Village Guesthouses: Every discovered village features a Guesthouse with a personal Bed (respawn point), crafting table, campfire, and a starter supply chest.
+
+-
+
+Dynamic Bed & Population Tracking: Build your own custom houses! The village core continuously scans placed beds (minecraft:bed) and living villagers in real time. As players add beds and villagers breed, the capacity updates dynamically (Villagers: X / Beds: Y).
+
+-
+
+Permanent Visible Village Boundaries: Every village features a permanently visible particle border at terrain surface level! Players can instantly see exactly where village domain begins and ends without toggling any settings.
+
+-
+
+Village Map & Teleport Compass: New players join with a Village Compass to locate/teleport to the nearest active village.
+
+-
+
+Mayors Office & Reputation: Build reputation by delivering local merchant requests, defeating hostiles near town, or donating to the treasury. Become Mayor to unlock taxes, municipal buildings, and custom village names!
+
+-
+
+Tax Office: Collect daily coin contributions from adult villagers. Feed villagers Dark Bread to double their daily tax contributions!
+
+3. The Mayors Journal & Universal Dashboard
+
+Access full territory management anywhere in the world!
+
+-
+
+Mayors Journal: Every player receives an un-droppable, soulbound Mayors Journal item that automatically stays in your inventory.
+
+-
+
+Universal UI (@minecraft/server-ui): Right-click or tap the Journal anywhere to open the Mayor's Dashboard:
+
+-
+
+My Villages & Statistics: Check coordinates, citizen & bed capacity, active guards (X / 20), Landmark Energy (HP / 1000), Dark-Bread bakery stock, and 72-hour shield countdowns.
+
+-
+
+Sound Village Alarm: Instantly order garrisoned guards to rally at the landmark core.
+
+-
+
+Rename Village: Give custom names to your settlements.
+
+-
+
+In-Game Guidebook: Read all tutorial chapters directly in-game.
+
+-
+
+Infrastructure & Pathbuilder Shop: Buy automated road builders directly from the menu.
+
+4. Village Conquest, Flags & Offline Protection
+
+-
+
+Indestructible Flags & Live Hologram: Every village landmark features a f

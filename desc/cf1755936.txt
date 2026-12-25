@@ -1,0 +1,95 @@
+Vortex Edge PvP Trainer v1.0
+
+Complete Description, Tutorial & All Modes
+
+Vortex Edge PvP Trainer is a Minecraft Bedrock Edition add-on designed to help players improve their PvP skills by fighting a custom training bot. Practise sword combat, axe combat, combos, aim tracking, movement, dodging, and defence in different training modes and difficulty levels.
+
+The add-on includes a custom PvP bot, a training menu, an arena-building system, combat statistics, automatic bot respawning, and beginner-friendly practice assistance.
+
+Features
+
+- Custom PvP Bot: Fight a custom Vortex Bot that targets you and uses different movement and combat behaviours.
+
+- Four Difficulty Levels: Choose Easy, Normal, Hard, or Dream Mode.
+
+- Eight Training Modes: Practise different PvP skills, from beginner combat to advanced movement.
+
+- Training Menu: Access the main features through the Vortex Edge PvP Menu item.
+
+- Custom Arena: Build an arena with an open layout or obstacles.
+
+- Combat HUD: Monitor hits landed, hits received, current combo, best combo, bot defeats, training time, and difficulty.
+
+- Automatic Respawning: Defeated training bots respawn automatically during an active training session.
+
+- Training Statistics: View session results and saved all-time progress.
+
+- Practice Assistance: Receive temporary recovery effects in Beginner Practice mode when your health becomes low.
+
+How to Install and Start
+
+- Download the "VortexEdgePvPTrainer_v1_0_K3M8.mcaddon" file.
+
+- Open the file with Minecraft Bedrock Edition and wait for the import to finish.
+
+- Open your world settings and activate both the Vortex Edge behavior pack and resource pack, if they are not activated automatically.
+
+- Make sure your Minecraft version supports the Script API dependencies required by the add-on. The included behavior pack specifies Minecraft 1.21.100 or later and Script API version 2.0.0.
+
+- Enable any experimental settings required by your Minecraft installation, if applicable.
+
+- Enter your world. The Vortex Edge PvP Menu item should be added to your inventory when you first join.
+
+- Hold and use the Vortex Edge PvP Menu item to open the training menu.
+
+If the menu item is missing, check that the behavior pack is active and that the script loaded correctly.
+
+How to Use the Main Menu
+
+- Start Training / Restart Training
+
+Starts a training session and spawns the bot near you, or at your saved arena if you have built one in your current dimension. Your session statistics begin counting, and the bot can respawn after being defeated.
+
+- Select Difficulty
+
+Opens the difficulty selection menu. Choose the challenge level that suits your skills.
+
+- Select Training Mode
+
+Choose one of the eight available training drills. The selected mode determines the training behaviour and equipment provided when applicable. Restart training to begin a fresh session with your chosen settings.
+
+- Spawn PvP Bot
+
+Spawns an additional Vortex Bot in front of you. You can use it for a quick fight without starting a full training session. Full session statistics are available when you use Start Training.
+
+- Heal and Reset Bot
+
+Heals nearby bots or replaces the active training bot with a fresh one. Use this when a bot becomes difficult to practise against or you want to reset the fight.
+
+- Stop Training
+
+Ends the active training session, removes its managed bot, saves your session statistics, and displays a session summary.
+
+- View Training Stats
+
+Shows your current session statistics and saved all-time totals, including training sessions, total training time, hits landed, hits received, hit ratio, bot defeats, and your best consecutive-hit combo.
+
+- Arena Tools
+
+Opens the arena-building options described below.
+
+All Four Difficulty Levels
+
+Easy
+
+Best for beginners.
+
+- Slow, simple combat behaviour.
+
+- Lower bot damage.
+
+- Minimal strafing and jumping.
+
+- Longer pauses after the bot hits you.
+
+Use Easy to learn attack timing, practise basic sword swings, and become comfortable fighting a movi

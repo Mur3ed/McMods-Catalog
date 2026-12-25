@@ -1,0 +1,68 @@
+# Epilogue of the End
+
+You beat the Ender Dragon. Now the real fight begins.
+
+**Epilogue of the End** adds six bosses, plus one hidden boss, for players who have finished the End. Each boss has its own arena, multiple phases, telegraphed attacks, a unique fighting style and a cinematic ultimate attack. Defeat them in order, craft gear themed after each boss, and unlock new ways to move and fight.
+
+- **Edition:** Bedrock Edition 1.26.40 or newer (tested on 1.26.50)
+- **Experimental toggles / Beta APIs:** not required
+- **Dependencies:** none
+- **Install:** open the `.mcaddon` file, then enable both the Behavior Pack and the Resource Pack in your world
+
+## How to start
+
+1. Defeat the Ender Dragon and collect Dragon's Breath.
+2. Craft **Sentinel's Call**: Dragon's Breath in the center, surrounded by 8 Ender Pearls.
+3. Use it anywhere. A special arena is built in the End and you are teleported in. The boss appears a moment later.
+4. Each boss drops the material for the next boss's summoning item.
+
+Win or lose, you are sent back to where you started.
+
+## The bosses
+
+| # | Boss | Style |
+|---|---|---|
+| 1 | **Void Sentinel** | Pure speed. Dashes, afterimages and flanking strikes |
+| 2 | **Shulker Queen** | Controls gravity. Bullet storms, levitation and a reflecting shell |
+| 3 | **Abyss Knight** | A duelist. Counters careless hits and sends slash waves across the floor |
+| 4 | **Obsidian Behemoth** | Shatters the earth. Jump over its shockwaves and dodge falling obsidian |
+| 5 | **White Dragon** | Ruler of the sky. Three phases, sweeping breath and pillars of light |
+| 6 | **???** | A nameless lord of black aura. Reads your next step and devours your soul |
+| ? | **Perfect White Dragon** | The hidden boss. Every light in one dragon, with its own ultimate: Genesis |
+
+## The hidden boss
+
+Defeating ??? always drops the **Heart of the White Dragon**. You can also craft it from 4 Nameless Remnants, 4 White Dragon Scales and a Nether Star. Use it to face the **Perfect White Dragon** in the Yin-Yang Sky arena. Its light grows with every phase, and in its final phase it takes on its perfect form.
+
+## Boss gear
+
+- **Six weapons**, one per boss, each with a special effect. **Sneak + use** to unleash a smaller version of that boss's ultimate, with its own player animation (60 to 90 second cooldown).
+- **Six full armor sets** with piece effects and set bonuses.
+- **Acrobatics:** wear a full set to sprint faster, jump higher, flip and jump again in midair. Each set moves differently:
+- Void: Void Step (a long midair dash)
+- Gravity: Gravity Flip (a high backflip jump)
+- Abyss: Abyssal Somersault (a double flip)
+- Obsidian: Meteor Drop (sneak in midair to slam down and hit nearby enemies)
+- White Dragon: two midair jumps, and hold jump while falling to glide
+- Nameless: Shadow Walk (teleport forward in midair)
+
+## Features
+
+- **Telegraphed combat:** every attack has a warning, an active window and a recovery window you can punish
+- **Phases:** bosses grow stronger at lower health, with a dramatic title for each phase
+- **Ultimate attacks:** each boss unleashes one cinematic ultimate
+- **Seven custom arenas** built automatically, each with its own look
+- **No cheesing:** ranged damage is reduced outside recovery windows, and bosses pull back players who camp on pillars or stay out of reach
+- **Detailed models:** every boss and every armor set has a detailed original model, and armor icons match how the armor looks when worn
+- **Vibrant Visuals support:** metal, gems and glowing parts react to light when Vibrant Visuals is on
+- **Fully localized:** English and Japanese. Other languages fall back to English
+- **Lightweight effects:** particle effects are rendered client-side to keep the game smooth
+
+## Commands
+
+- `/yy_studio:lang auto | ja | en` sets the language used for boss names on the boss bar (no cheats required)
+
+## Notes
+
+- Each boss arena holds one challenger at a time (the player who used the summoning item)
+- Player animations (weapon u

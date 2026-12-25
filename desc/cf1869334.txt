@@ -1,0 +1,55 @@
+Shaz's Bloodmoon Fog is a lightweight Minecraft Bedrock resource pack made for horror maps, ARG builds , and creepy events where you want the entire sky and fog to suddenly turn blood-red on commandcomplete with a crimson blood moon!
+
+Unlike permanent red sky packs, this pack gives mapmakers full controlyou can trigger the creepy red fog using a simple chat command, button, or hidden pressure plate, and turn it right back off whenever you want!
+
+### Features:
+
+* Command-Triggered Red Sky & Fog: Turn the entire horizon and overhead sky a deep, eerie crimson using Minecraft's /fog command.
+
+* Custom Blood Moon: Replaces the daytime sun with a crimson blood moon that shines right through the red mist.
+
+* Stackable Horror Mist: Run the command twice to turn distant trees and builds into glowing red silhouettes.
+
+* Mapmaker Friendly: Works cleanly with command blocks and pressure platesno bloated mods or forced mobs.
+
+### IMPORTANT SETUP & KNOWN QUIRKS (Read First!):
+
+1. Activate in World Settings: Edit your world, go to Resource Packs, and activate Shaz's Foggy Red Sky.
+
+2. Turn ON Beta APIs: Go to Experiments in your World Settings and toggle **ON** Beta APIs (required for the custom fog to render).
+
+3. Beautiful Skies & Moon Size Note: In Settings > Video, if Beautiful Skies is ON, the blood moon will show upthough it looks weirdly large right now. If you turn Beautiful Skies OFF, the moon disappears, leaving a pure solid red sky. (This pack is still in *v0.1** and I'm still learning, so I plan to clean up the moon sizing in future updates!)*
+
+4. Render Clouds OFF: Toggle Render Clouds OFF in Video Settings for the cleanest horror look.
+
+### Commands:
+
+* Turn ON Red Sky & Fog:
+
+/fog @a push shaz:red_sky redsky
+
+* Make the Fog Thicker (Recommended for Full Overhead Red Sky + Silhouette Mist):
+
+Run this second command right after the first:
+
+/fog @a push shaz:red_sky redsky2
+
+* Set Time for Best Blood Moon Placement:
+
+/time set noon
+
+* Turn OFF (Back to Normal):
+
+/fog @a remove redsky
+
+/fog @a remove redsky2
+
+### Installation:
+
+1. Download ShazsFoggyRedSky.mcpack.
+
+2. Open the file to import it into Minecraft Bedrock.
+
+3. Enable the pack on your world and turn on Beta APIs in Experiments.
+
+(Feel free to use this pack in your own horror maps, videos, or serversjust link back to this page if you share it!)

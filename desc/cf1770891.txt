@@ -1,0 +1,129 @@
+MILITARY SUPPLY AIRDROP ADD-ON
+BEDROCK EDITION
+
+Bring high-stakes military supply drops to your Minecraft Bedrock world!
+
+Designed for survival worlds, faction SMPs, battle royale maps, and minigames, Military Supply Airdrop adds parachute-delivered supply crates, customizable loot, a 3D Military Walkie-Talkie, and an in-game Admin Dashboard.
+
+KEY FEATURES
+
+PARACHUTE SUPPLY DROPS
+
+Custom 3D Blockbench models featuring a parachute, suspension ropes, and a reinforced cargo crate.
+Supply crates descend from the sky toward the selected drop location.
+Landing effects include smoke particles and sound effects.
+The parachute detaches after the crate reaches the ground, allowing players to access the supplies.
+
+3D MILITARY WALKIE-TALKIE
+
+Custom 3D handheld radio item: custom:walkie_talkie
+Use the item to open the Airdrop Command Center.
+Players with the admin tag can use the admin controls.
+
+IN-GAME ADMIN DASHBOARD
+
+Call an Airdrop: Deploy a crate above your position, at specified X/Z coordinates, or near an online player.
+Automatic Drops: Configure recurring drops at an interval of your choice, with warning countdowns.
+Active Crate Locator: View active crate coordinates and distances, with a teleport option.
+Clear Drops: Remove active crates across dimensions.
+Custom Alerts: Edit drop announcements, titles, subtitles, and claim notices.
+Custom Loot: Add items by ID, save the item you are holding, or import your 9-slot hotbar into a custom loot setup.
+
+PERSISTENT DROP QUEUE
+
+Drop missions targeting unloaded or unticking chunks are stored in the world's persistent queue.
+When a player comes within 96 blocks of the target, the queued airdrop resumes its descent.
+
+FIVE LOOT TIERS
+
+1. Supplies Survival food, building resources, iron gear, torches, and tools.
+2. Medical Healing and regeneration items, golden carrots, enchanted golden apples, and other configured supplies.
+3. Military Diamond equipment, netherite items, crossbows, enchanted bows, TNT, and ammunition.
+4. Legendary High-tier equipment and rare items, including netherite armor, Elytra, Totems of Undying, Nether Stars, and enchanted books.
+5. Custom Loot kits configured by server admins through the in-game editor.
+
+QUICK START
+
+1. GRANT ADMIN ACCESS
+
+Give yourself the admin tag to access the Walkie-Talkie interface and admin controls:
+
+/tag @s add admin
+
+2. GET THE MILITARY WALKIE-TALKIE
+
+Use one of these commands:
+
+/airdrop:radio
+/give @s custom:walkie_talkie
+
+You can also open the menu directly with:
+
+/airdrop:menu
+
+3. CALL AN AIRDROP
+
+Using the Walkie-Talkie:
+Hold the Walkie-Talkie and interact with it (right-click on supported desktop controls, or tap and hold on touch devices). Choose the immediate airdrop option and select a loot tier.
+
+Using commands:
+
+/airdrop:call
+/airdrop:call 100 -250
+/airdrop:call ~ ~ tier_legendary
+
+Using Script Events:
+
+/scriptevent airdrop:call 100 -250 tier_military
+/scriptevent airdrop:menu
+/scriptevent airdrop:clear
+
+4. CLAIM THE SUPPLIES
+
+1. Approach the landed crate and interact with it.
+2. The crate opens with an unlock sound and provides its configured loot.
+3. The crate is removed after 20 seconds (configurable).
+
+COMMAND REFERENCE
+
+/airdrop:menu
+Permission: Admin
+Opens the Admin Dashboard.
+
+/airdrop:call [x] [z] [tier]
+Permission: Admin
+Deploys a supply drop at the target location.
+
+/airdrop:radio
+Permission: Admin
+Gives you the 3D Military Walkie-Talkie.
+
+/airdrop:text
+Permission: Admin
+Opens the announcement and screen-alert editor.
+
+/airdrop:loot
+Permission: Admin
+Opens the custom loot and hotbar importer.
+
+/airdrop:locate
+Permission: Admin
+Lists active drops with coordinates and teleport options.
+
+/airdrop:clear
+Permission: Admin
+Clears active supply crates.
+
+/airdrop:timer [minutes]
+Permission: Admin
+Sets the recurring drop interval, for example: /airdrop:timer 30
+
+/airdrop:tier [tier]
+Permission: Admin
+Sets the default loot tier.
+
+/airdrop:help
+Permission: Anyone
+Displays command help and available information.
+
+INSTALLATION & WORL

@@ -1,0 +1,43 @@
+House Packer
+
+Tired of rebuilding? House Packer wraps your entire house into ONE block. Carry it, place it somewhere new, break it, and your house unfolds, complete with a flat base to sit on.
+
+How It Works
+
+1. Craft and place the House Packer block inside your house, at floor level in the centre.
+
+2. Tap it to choose the area: Width, Length and Height (3 to 48 blocks each).
+
+3. Break it to pack. The house dissolves layer by layer, with sounds and particles, into a "Packed House" block item.
+
+4. Place that block anywhere and break it. The area is cleared, the ground is levelled, and your house unfolds.
+
+Features
+
+Custom size: any Width Length Height from 3 to 48, set with a simple slider menu.
+
+Packs the layer under your house too, so your foundation comes along.
+
+Auto flat base: a grass and dirt base is built before the house appears, so it never floats on rough terrain.
+
+Mobs and entities are saved with the house.
+
+Safe by design: if anything fails (area not loaded, too close to the height limit, protected blocks inside), you get your block back and nothing is lost.
+
+Cinematic effects: layer-by-layer dissolve, beams, chimes and particles.
+
+Smart item: every Packed House shows its size, owner and pack date.
+
+Backup command: type !size 20 10 30 in chat if the menu won't open.
+
+Crafting Recipe
+
+Diamonds in the four corners, iron ingots on the four sides, and a chest in the middle.
+
+Notes
+
+Made for Minecraft Bedrock 1.21.100 or newer. Install both packs (Behavior and Resource) and enable them on your world.
+
+Protected blocks such as bedrock, command blocks and structure blocks can't be packed.
+
+Enjoy, and tell me what you build!

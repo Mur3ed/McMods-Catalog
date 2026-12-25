@@ -1,0 +1,31 @@
+Chalk: Cave Marks
+
+Leave a white arrow at the fork, a red X at the dead end, and a yellow house on the way back. This unofficial Bedrock port of Chalk lets you mark walls, floors, and ceilings in 16 colors. Add a soft glow with a Glow Ink Sac or Glowstone Dust.
+
+Getting started
+
+- Craft one Calcite into White Chalk. Combine it with dye for a different color. Each stick lasts 64 uses in Survival.
+
+- Use chalk near an edge or corner to point an arrow that way. Aim at the center to draw a dot.
+
+- Sneak and use chalk on a block to pick a symbol. Break the mark to erase it.
+
+- Creative gives you 21 standard symbols. In Survival, start with Arrow, Dot, Check and Cross. Pick up an Iron Pickaxe to learn five tool symbols.
+
+Chalk Box
+
+Carry up to nine sticks. At a crafting table, place Paper, a Slimeball, and Paper in one row; fill the row below with three pieces of Paper.
+
+Use the box while facing open air to load chalk or select a color. Sneak and use it in open air to cycle colors. Load one Glow Ink Sac or Glowstone Dust for eight glowing marks. Use the loaded box on a block to draw.
+
+Installation
+
+Open the .mcaddon file in Minecraft Bedrock. Activate Chalk Behavior in your world and check that Chalk Resources is active. No experimental toggles are required. Tested on Bedrock for Windows 1.26.70.3.
+
+About this port
+
+This Bedrock adaptation is based on Chalk 2.0.5 by mortuusars and uses the original artwork and sounds. Bedrock uses menus for the symbol picker and Chalk Box. Marks need a free space beside the surface; mixed colors use the nearest of the 16 chalk colors, and Survival unlocks use Bedrock events. This version leaves chest loot unchanged and excludes supporter-only symbols.
+
+Credits and license
+
+Original Java mod: Chalk by mortuusars. The original work is licensed under the MIT License. Copyright 2026 mortuusars. The original license and credit are included in the pack.

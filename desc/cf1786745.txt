@@ -1,0 +1,58 @@
+NATURAL EVENTS OVERHAUL [ YS ] The World Fights Back
+
+by YS Studio | Minecraft Bedrock 1.21.60+
+
+Your Overworld was never meant to be calm. Natural Events Overhaul [ YS ] rewrites how the world behaves: the ground splits, the sky burns, the wind turns into a living monster and the weather decides whether you get to keep your base. No spawn eggs, no setup, no mercy. You just play, and sooner or later something huge comes for you.
+
+Powered by Script API and a fully custom 3D tornado model, this overhaul is built around a single rule: the environment is the boss.
+
+Showcase :-
+
+NOTE : The tornado looks off-colour in the screenshots because of a capture glitch. In game it is a dark, stormy grey.
+
+SIX EVENTS, ZERO SAFE SPOTS
+
+Tornado a living 3D funnel
+
+Far on the horizon a small twister spins up and locks onto the closest player. For 50 seconds it chases you, growing steadily until it reaches full size, then it dies down. The larger it becomes, the stronger its pull and the harder it flings you. Players, mobs and dropped items all get sucked in and thrown around. On its way it tears off leaves, plants, glass and torches and scrapes the ground bare.
+
+Volcano a mountain that builds itself
+
+Between 36 and 52 blocks from you, the earth lifts and a volcano assembles itself layer by layer out of blackstone, basalt and magma, topped with a crater full of lava. A massive ash cloud drifts with the wind and the daylight fades. Every 5 seconds the crater erupts, shaking your screen and launching a barrage of lava bombs. Lava pours down the sides, bombs can leave molten pools behind, and standing near the rim sets you on fire.
+
+Meteor Shower the sky takes aim
+
+For 35 seconds, flaming rocks plunge down and they are aimed at the players, so plenty of them hit very close. Once in a while a giant meteor falls and leaves a far larger crater. Every impact releases a shockwave that hurls you across the ground.
+
+Earthquake the ground gives way
+
+Your view shakes for 20 seconds as a crack opens at the epicentre and spreads up to 50 blocks each way. Expect dizziness, knockback and damage. Nearby glass, torches and lanterns break apart and loose natural terrain caves in.
+
+Lightning Storm thunder with a target
+
+A fierce storm moves in for 45 seconds and bolts keep slamming down around you. Some land practically on your head. Standing in the open is a bad idea.
+
+Blizzard the cold that creeps in
+
+A brutal snowstorm covers the land for 45 seconds. The more time you spend outside, the worse it gets: you slow down first, then your mining speed drops, then you weaken and begin to take freezing damage, all while the wind shoves you around. Step under a roof and your body temperature recovers.
+
+THE OVERHAUL RUNS ITSELF
+
+Nothing to trigger. By default a fresh event strikes every 1 to 1.5 minutes, and the first one lands roughly 45 seconds after the world loads.
+You always get a heads-up. A title flashes on screen, the chat names the event and the direction it comes from, and a thunder sound rolls in.
+No back-to-back repeats. The same event will not fire twice in a row.
+Pile-ups can happen. Up to 2 events may be active together, though the weather-based ones (lightning, blizzard, volcano) will never stack on each other.
+Fair opening. The first event waits until someone is in the Overworld, and survival players are targeted before anyone else.
+
+CONTROL PANEL (COMMANDS)
+
+Cheats need to be on for these.
+
+/scriptevent ys:help lists every command
+/scriptevent ys:start <quake | meteor | lightning | tornado | volcano | blizzard | random | chaos> trigger an event immediately
+/scriptevent ys:stop end everything that is running
+/scriptevent ys:auto <on | off> switch the automatic events on or off
+/scriptevent ys:interval <min> [max] set the gap between events in minutes, e.g. 1 1.5
+/scriptevent ys:intensity <0.5 - 3> scale power and damage from gentle to extreme
+/scriptevent ys:damage <on | off> toggle terrain and block destruction
+/scriptevent ys:fire <on | off> toggle fires

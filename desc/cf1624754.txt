@@ -1,0 +1,33 @@
+Reverse Craft Table adds a workbench that undoes crafting put a crafted item in, get its materials back.
+
+Features
+
+- Reverse many vanilla crafting recipes (shaped and shapeless)
+
+- Preview materials in the original craft layout (33)
+
+- Optional catalyst mode: costs 1 amethyst shard per reverse (or free mode if cheats are on)
+
+- Auto-collect previous outputs when previewing the next item
+
+- Custom Chest UI and amethyst-themed block textures
+
+Crafting
+Surround a crafting table with amethyst shards:
+
+A A A
+
+A T A
+
+A A A
+
+A = Amethyst Shard 8
+T = Crafting Table 1
+
+Notes
+
+- Damaged or enchanted gear cannot be reversed
+
+- Multi-output crafts (e.g. sticks 4) require that many items to reverse
+
+- Enable Beta APIs and both behavior + resource packs

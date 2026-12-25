@@ -1,0 +1,107 @@
+Mob Health Bars
+
+Make every Minecraft battle easier to understand! Mob Health Bars adds an intuitive health display that lets you see exactly how much health your enemies have while fighting. No more guessing how many hits a zombie needs or whether a creeper is almost defeated. Simply attack an enemy and instantly see its remaining health, maximum health, and a visual health bar directly on your actionbar.
+
+Designed for everyday survival gameplay, this lightweight addon makes combat more informative without changing Minecraft's original progression, difficulty, or balance.
+
+At a Glance
+
+- Minecraft Version: Bedrock Edition 26.60+
+
+- Achievement-Friendly: Yes
+
+- Experimental Toggles Required: None
+
+- Cheats Required: No
+
+- Multiplayer Support: Yes
+
+- Realms Support: Yes, on compatible scripting-enabled Realms
+
+- Included Packs: Behavior Pack and Resource Pack
+
+- Difficulty: Easy
+
+- Version: 1.0.0
+
+Features
+
+- Instant Health Information: See enemy health immediately after landing a direct attack.
+
+- Live Health Values: Displays current health alongside maximum health.
+
+- Visual Health Bars: An easy-to-read ten-segment indicator represents remaining health.
+
+- Automatic Updates: Attack the same enemy again to refresh its health information.
+
+- Automatic Display Cleanup: Health information disappears after approximately two seconds without another attack.
+
+- Vanilla Compatibility: Supports standard living mobs with health components.
+
+- Lightweight Performance: Uses event-driven updates instead of continuously scanning nearby entities.
+
+- Multiplayer Friendly: Each attacking player receives their own combat information.
+
+How to Use
+
+- Download the addon and import it into Minecraft Bedrock Edition.
+
+- Open your preferred survival world or create a new one.
+
+- Activate both the Mob Health Bars Behavior Pack and its associated Resource Pack.
+
+- Enter the world with experimental gameplay options disabled.
+
+- Find a hostile mob or another living entity.
+
+- Hit the target with a weapon or your hand.
+
+- Look at your actionbar to see the enemy's remaining health and visual health bar.
+
+- Attack again to refresh the displayed information as the battle progresses.
+
+No crafting, commands, special equipment, or additional configuration is necessary.
+
+Crafting Recipes
+
+Mob Health Bars does not introduce craftable items, blocks, or equipment. Its combat information system activates automatically when you attack a supported entity. This keeps survival progression unchanged and makes the addon immediately useful in existing worlds.
+
+Installation
+
+Windows: Download mob-health-bars.mcaddon, open the file, and allow Minecraft to import both packs.
+
+Android: Download mob-health-bars.mcaddon using your browser or file manager. Open the downloaded file with Minecraft to import it.
+
+iOS: Download mob-health-bars.mcaddon through Safari or your preferred browser, open the file using the Share menu, and select Minecraft.
+
+After importing, activate both packs in your world's Behavior Packs and Resource Packs settings.
+
+Compatibility & FAQ
+
+Does this addon disable achievements?
+
+No. The addon uses stable scripting functionality and does not require cheats or experimental gameplay toggles.
+
+Does it work in existing survival worlds?
+
+Yes. Activate the packs in an existing world and the functionality becomes available without resetting your world.
+
+Does it work in multiplayer?
+
+Yes. Each player receives health information when they directly attack a supported entity.
+
+Does it work with custom mobs?
+
+It supports custom entities that expose a compatible standard health component. Custom entities with unusual health implementations may not display correctly.
+
+Does it change mob difficulty or damage?
+
+No. Mob health, attack damage, behavior, and vanilla combat progression remain unchanged.
+
+Do I need to craft anything?
+
+No. The system works automatically as soon as both packs are activated.
+
+Why do I only see health information after attacking?
+
+The addon is desig

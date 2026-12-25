@@ -1,0 +1,21 @@
+Are you using optimization packs to boost your FPS, but noticed that the Charged Creeper lost its iconic lightning aura? This resource pack fixes that!
+
+The Problem:
+
+Optimization addons (like OptiFine for Bedrock, Xedium Pack, and others) often remove or modify particle files to improve game performance. Unfortunately, this usually breaks the charged_creeper particles, leaving the mob looking weird or completely missing its blue aura.
+
+What I did to fix it:
+
+I created this patch to restore the exact particle files and textures needed for the Charged Creeper. By isolating just these specific files, the game is forced to render the aura correctly without ruining the FPS boost you get from your optimization packs.
+
+Features:
+
+Restores the Aura: Brings back the classic blue lightning around the Charged Creeper.
+
+No Lag: It only touches the creeper particles, keeping your game perfectly optimized.
+
+Achievement Friendly: This is a 100% Resource Pack. It does not require Behavior Packs, so you can still earn Xbox/PlayStation achievements!
+
+HOW TO INSTALL (IMPORTANT):
+
+For this fix to work, you MUST place this pack ABOVE your OptiFine / Xedium pack in the active Resource Packs list. This gives the fix priority over the broken particles.

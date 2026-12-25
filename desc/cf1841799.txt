@@ -1,0 +1,81 @@
+Prospector - Ore Detector
+
+A craftable Prospector's Detector that finds the ores you choose. Hold it, watch it change colour, hear it click, and see whole ore veins glow in the dark. No X-ray, no cheats.
+
+Description
+
+Prospector - Ore Detector
+
+Find ore the fun way, without X-ray.
+
+X-ray takes the soul out of Minecraft. The Prospector's Detector keeps it: you still have to explore, listen and dig, but now you get a hint when valuable ore is close, like a prospector's metal detector for miners.
+
+How it works
+
+- Craft it in a crafting table (shaped recipe):
+
+[ ] [ Copper Ingot ] [ ]
+[ Iron ] [ Redstone ] [ Iron ]
+[ Iron ] [ Gold Ingot ] [ Iron ]
+
+That is 1 Copper Ingot, 4 Iron Ingots, 1 Redstone and 1 Gold Ingot.
+
+- Hold it in either hand. It only works while you hold it.
+
+- Watch the colour. The item changes as you get closer to ore you enabled:
+
+- Red - ore is far away
+
+- Yellow - getting closer
+
+- Green - close
+
+- Bright green - right next to you
+
+- Listen. It clicks faster and higher the closer you get.
+
+- Get notified. When ore is detected a message appears: "Diamond vein (7) found near you!" with an achievement-style sound. Closer alerts follow ("is very close!" and "is right next to you!").
+
+- See the vein. The whole vein gets a glowing outline on every edge that touches open space. The glow is bright even in total darkness, so caves and tunnels light up with colour-coded outlines (cyan for diamond, gold for gold, red for redstone, and so on).
+
+Veins, not single blocks
+
+Ore blocks that touch each other count as one vein. You get one alert per vein, the vein size is shown, and the whole vein is outlined even where it extends past your detection range.
+
+Right-click menu
+
+Right-click the Prospector's Detector to open its settings (saved per player):
+
+- Enable or disable each ore: Coal, Copper, Iron, Gold, Redstone, Lapis, Diamond, Emerald, Nether Quartz and Ancient Debris
+
+- Detection range from 8 to 32 blocks
+
+- Detector clicks - the ticking sound that speeds up as you get closer (turn it off for a silent detector; colour and alerts keep working)
+
+- "Found near you" alerts - the text message and sound
+
+- Vein outline particles - the glowing outlines
+
+By default Gold, Diamond, Emerald and Ancient Debris are enabled.
+
+Fair by design
+
+The outline particles are drawn only on edges that touch air or liquid, so they never show through solid stone. Buried ore is still found by colour, sound and the alert text, and its outline appears as soon as you open a side of it. It is a detector, not X-ray.
+
+Works with other add-ons
+
+Add ores from other add-ons with a script event (operator only):
+/scriptevent pyroxz:prospector_add mymod:ruby_ore Ruby
+Remove one with /scriptevent pyroxz:prospector_remove mymod:ruby_ore. The ore then shows up in the menu. Only commands you run yourself affect achievements; normal play does not.
+
+Notes
+
+- Achievement friendly: no experimental toggles and no cheats required.
+
+- Scans whichever dimension you are in, so Nether Quartz and Ancient Debris can be tracked in the Nether.
+
+- The alert text uses the action bar, so it can overlap with other add-ons that also use the action bar.
+
+- Includes a behavior pack and a resource pack (both are needed).
+
+Created by PyroXZ

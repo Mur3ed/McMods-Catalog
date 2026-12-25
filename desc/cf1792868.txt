@@ -1,0 +1,37 @@
+Minecraft, but every jump changes the ground behind you.
+
+Jump Debt adds one simple rule to survival: when you complete a moving jump, one eligible terrain block along your path rises by one block.
+
+Keep using the same route and the terrain can grow up to three blocks above its original height. A flat path can become an obstacle course.
+
+Features
+
+-
+
+One terrain block grows per qualifying walking or sprint jump.
+
+-
+
+Up to three blocks of growth per location.
+
+-
+
+Works in the Overworld, Nether, and End.
+
+-
+
+Brief particles and sound accompany successful growth.
+
+-
+
+Supports single-player and multiplayer.
+
+-
+
+Automatic activation, with no commands, menus, or cheats.
+
+Growth is limited to eligible terrain block types with sufficient empty space. Player-placed blocks of those same terrain types may also be affected.
+
+The addon supports up to 32 actively processed players and tracks up to 16,384 terrain columns. Existing tracked columns can continue growing after the storage limit is reached.
+
+Terrain changes persist after the addon is removed. Back up important worlds before playing.

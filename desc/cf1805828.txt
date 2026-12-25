@@ -1,0 +1,39 @@
+Istanbul Plus adds a simple, self-contained Turkish lira economy to Minecraft Bedrock Edition. Craft coins, keep your money safe on a personal card, and use a working ATM to deposit and withdraw it. No commands, no extra setup.
+
+Features
+
+1 TL coin: a custom currency item. Craft 4 coins from a single gold nugget. Coins stack up to 64.
+
+Istanbul Plus Card: your personal bank card. It stores your balance directly on the item and shows it in the item's description (for example, "Bakiye: 25.00 TL"). The balance travels with the card, so you can trade it or lose it like any other item.
+
+ATM: a two-block-tall machine with its own custom model. Right-click it while holding your card to open the menu.
+
+How it works
+
+Craft some coins from gold nuggets.
+
+Craft an Istanbul Plus Card and hold it in your main hand.
+
+Right-click the ATM and choose Deposit to move every coin in your inventory onto the card, or Withdraw and type an amount to take coins back out.
+
+Recipes
+
+1 TL coin: 1 gold nugget 4 coins (shapeless).
+
+Istanbul Plus Card: 1 paper + 1 lapis lazuli + 1 iron nugget (shapeless).
+
+ATM: 7 iron ingots + 1 glass pane + 1 redstone, arranged as: iron / iron / iron, then iron / glass pane / iron, then iron / redstone / iron.
+
+Good to know
+
+The ATM needs two free blocks of height. If there is no room above, it is not placed and you get the item back.
+
+Breaking either half removes both halves and returns one ATM item (in Creative mode, nothing drops).
+
+If your inventory is full when you withdraw, the extra coins drop at your feet.
+
+You must hold the card in your hand to use the ATM.
+
+In-game messages and menus are in Turkish. Item names are available in Turkish and English.
+
+Install: Import the .mcaddon file, then enable both the behavior pack and the resource pack in your world.

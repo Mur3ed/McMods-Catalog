@@ -1,0 +1,29 @@
+ChatRanks is a fully customizable chat rank system designed for Minecraft Bedrock Edition.This addon allows you to assign visible chat prefixes to players, helping you organize your server or realm with clean and professional-looking ranks.
+
+Whether you are running an SMP, a Bedrock Dedicated Server, or a small world with friends, ChatRanks makes it easy to visually separate roles such as Owner, Admin, Moderator, Staff, VIP, Member, and anything else you want to create.
+
+Every player can have one or multiple ranks. If a player has more than one rank, all of those ranks will appear in their chat message. If a player has no ranks assigned, the addon automatically gives them the default golden Member rank so that every chat message shows a tag.
+
+How to Use?
+
+1. Enable BetaAPIs in Experimental settings
+
+2. ENJOY!
+
+Ranks are added using Minecrafts built-in tag system, so the pack requires no external tools or complicated setups. You can assign a rank to a player using one simple command:
+
+/tag <player> add "rank:YourRankHere"
+
+For example, if you want to give a player the Staff rank, you would use:
+
+/tag KRIFERx add "rank:Staff"
+
+This will make the players chat appear like this:
+
+[Staff] KRIFERx: your message here
+
+Because ChatRanks is script-based and lightweight, it runs smoothly even on servers with many players. It supports Realms, Dedicated Servers, Worlds, LAN, and all platforms that run Minecraft Bedrock Edition. The pack requires no behavior changes, no custom UI, and does not interfere with survival gameplay.
+
+This version of ChatRanks will updated and maintained by KRIFERx to work with newer versions of Minecraft Bedrock, while still keeping the original functionality and style. This updated version keeps all credits and simply improves compatibility for modern Bedrock versions.
+
+If you need a clean, reliable, and easy-to-use rank system for your world or server, ChatRanks is a perfect choice.

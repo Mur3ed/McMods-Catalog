@@ -1,0 +1,42 @@
+See enchantment descriptions right in item lore
+
+Remember the first time you picked up a Smite V book and had no idea what it actually did? Or had to Google every enchantment because Minecraft never bothered to explain them?
+
+Enchant Insight fixes exactly that. The addon automatically writes a description of each enchantment into the item's lore just long-press to read.
+
+FEATURES
+
+Descriptions injected directly into item lore
+No menus, no commands required. Hold the item, long-press, read on the spot.
+
+Smart update after anvil combining
+Combined Sharpness I + Sharpness I into Sharpness II? The lore rebuilds itself automatically no stale descriptions left behind.
+
+Color-coded by enchantment type
+Armor = aqua Weapon = red Tool = yellow Bow = gold Trident = blue Curse = dark red
+
+Full inventory coverage
+Main inventory (36 slots) + 4 armor slots + offhand all scanned automatically.
+
+All vanilla Bedrock enchantments supported
+Protection, Sharpness, Mending, Silk Touch, Channeling, Riptide, Wind Burst, Breach, Density... and both Curses.
+
+HOW IT WORKS
+
+A background script scans your inventory every 2 seconds. When it finds an enchanted item with no description or one whose enchantments have changed it automatically appends formatted lore:
+
+Sharpness V
+Adds bonus damage to every melee strike.
+Looting III
+Mobs drop more and rarer loot on death.
+
+The data is embedded into the item itself, so descriptions remain visible even when the addon isn't actively running.
+
+AUTHOR
+
+Author : YTAUN
+Zalo : 84+ 394798144
+Email : letu157751157@gmail.com
+
+Inspired by EnchantmentDescriptions (Fabric) by Darkhax
+Fully rewritten for Minecraft Bedrock Edition

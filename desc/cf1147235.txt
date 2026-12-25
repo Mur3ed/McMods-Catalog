@@ -1,0 +1,84 @@
+Better Enchanted Books... just as the name suggests, this resource pack gives enchanted books a fresh new look!
+
+Installation
+
+It's easyjust install it in Settings > Global Resources or in World Edit > Resource Packs. I recommend installing it in Global Resources.
+
+Subpacks
+
+Select the subpack that matches the language you are currently using in your Minecraft settings.
+
+Showcase Video
+
+watch if you don't understand or want to know how it works!
+(old video)
+
+Other Things
+
+Compatibility:
+
+Compatible with all enchanted books.
+
+Known issue:
+
+Texture changes only apply to the UI. Dropped items and held items will retain their original textures. This is simply a workaround for the current limitations, haha.
+
+Developer:
+
+Variables
+
+You can use this variable if needed.
+
+Creating Compatible Packs
+
+If you're interested in creating something similar to this add-on, you can follow this guide.
+
+1. Set Up Your Pack Structure
+
+Organize your pack like this:
+
+your pack/
+font/
+glyph_F6.png
+manifest.json
+pack_icon.png
+
+2. Edit the Enchanted Book Textures
+
+The enchanted book textures are stored in glyph_F6.png. You can edit them using this tool:
+
+https://minato.beyondbedrock.org/web-apps/textures-to-glyph/
+
+Use the glyph_F6.png file included in this folder(Better Enchanted Books/__FOR DEVELOPERS/glyph_F6.png) as a reference for your textures.
+
+Make sure your textures follow the enchanted book layout in glyph_F6.png to ensure everything appears in the correct order and doesn't get mixed up.
+
+3. Add the Dependency
+
+All set? You can now use Better Enchanted Books as a dependency to make your pack work!
+
+Active Resource Packs:
+
+1. Your Pack
+
+2. Better Enchanted Books
+
+Tip for CurseForge Uploads
+
+If you're uploading your pack to CurseForge, make sure to add **Better Enchanted Books** under the Relations Dependencies section. Also, mention in your pack description that Better Enchanted Books is required.
+
+Warning
+
+I've already provided an option for developers to use their own custom textures. Please use the provided method.
+
+Once again, do not overwrite the textures or reuse the code from this add-on. Any content that violates these terms will be subject to a takedown.
+
+Join Our Community
+
+discussions, submit suggestions, report bugs and more
+
+Discord Server | Telegram Group | Whatsapp Group(+62 only)
+
+Credits
+
+Original Texture from Beautiful Enchanted Books (Java) By Lupin

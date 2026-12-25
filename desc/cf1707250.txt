@@ -1,0 +1,82 @@
+Item Editor is an Add-On that lets you change items or blocks that already exist in your world. You can rename items, update their lore, adjust enchantments, set durability, write books, edit sign blocks, and give items their own abilities, such as calling lightning on hit or mining a whole ore vein at once. Everything happens in game, through menus or commands.
+
+Requires Bedrock 1.26.50 or newer. No experimental toggles needed, and since this is an Add-On, you are free to pair it with any other Add-Ons without worrying about breaking anything.
+
+New in 4.0
+
+- Attack and Protection stats for items that don't stack: more damage dealt (arrows included) or less damage taken, shown at the top of the lore
+
+- 5 new ability triggers, a lot more conditions (time of day, dimension, health, tags, scoreboards and more), and new steps like Smash, Safe fall and a Score bar for things like mana
+
+- 30 ability templates now, and you can save your own
+
+- Copy as command turns any item into a /jstash:grant line, so you can take it to another world or share it
+
+- Kits now keep everything about an item, and anything that doesn't fit drops at your feet instead of disappearing
+
+Installing
+
+- Download the .mcpack below and import it in Minecraft.
+
+- Apply the behavior pack to your world.
+
+- Activate cheats. You'll need operator.
+
+The editor
+
+Run /jstash:editor, here you can pick what to work on (your inventory, another player, or whatever you're looking at), then pick an item.
+
+- Rename items, edit lore line by line, set durability and stack size
+
+- Repair items, make them unbreakable, or give them attack and protection
+
+- Add, change or strip enchantments, including maxing out everything an item can take
+
+- Write books: pages, title and author
+
+- Edit sign text, color and wax, including unwaxing
+
+- Change block states without disturbing the rest of the block, so chests keep their items for example
+
+- Edit a whole set of gear at once: armor, hotbar, or everything you carry
+
+- Copy one item's setup onto another, or copy it as a command
+
+- Turn any item into a wand that opens the editor on whatever you point it at
+
+Editing several items at once, plus the sign editor:
+
+Abilities
+
+Items can do things by themselves, for example a sword that strikes lightning on whatever it hits, boots that give night vision while worn, a pickaxe that mines the whole ore vein at once, and many more.
+
+Every ability has a trigger (on hit, kill, shoot, hurt, use, eat, jump, sneak, held, worn, mine, break and more) and allows up to 8 steps behind it, with optional chance, cooldown, conditions and costs. There are 30 templates to start from if you don't want to build one from scratch, and you can save your own. Jump straight to them with:
+
+/jstash:editor @s mainhand abilities
+
+Abilities on stackable items (like food) are off by default, but you can turn them on under Abilities in /jstash:settings. The abilities guide covers everything.
+
+Commands
+
+Pick something once with /jstash:select, then edit it as many times as you like:
+
+/jstash:select @s head
+/jstash:set name "Nice Helmet"
+/jstash:ench protection 4
+/jstash:set unbreakable true
+
+Swap the slot for a group like equipment for example, and every command after it covers the whole set:
+
+There's also /jstash:grant to build an item in one line, /jstash:kit to save and hand out inventories, and /jstash:block for block states. If you'd rather not write a /jstash:grant line by hand, I have built a website called item builder for this.
+
+Settings
+
+/jstash:settings controls chat messages, sounds, translated item names, and many more. Check the full list here.
+
+Links
+
+This project is fully open source, so anyone is welcome to contribute.
+
+- GitHub Source code and issue tracker & if you have a suggestion, feel free to drop it here
+
+- Website Full documentation

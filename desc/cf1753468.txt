@@ -1,0 +1,57 @@
+RICK DIMENSIONS v3.2 ALL-IN-ONE ADDON (1 BP + 1 RP)
+
+Includes: Rick Dimensions, Portal Gun, Rick Weapons (Armament), Rick Prime Regen, and the Omega Machine.
+
+INSTALLATION
+
+1) Remove ALL previous versions: Rick Dimensions (any version), Rick Prime Regen, Rick Weapons/Armament, Portal Gun, and Machine_Omega.
+
+(Otherwise, items and elements will be duplicated, causing errors.)
+
+2) Open Rick_Dimensions_v3.2.mcaddon and activate Rick Dimensions v3.2 (BP + RP). Make sure to enable "Beta APIs." Create a backup of your world before testing it in-game.
+
+NOTICE: The Armament and Omega modules were designed for the stable version 2.10.0; if you encounter any issues while using a "beta" version, please let me know.
+
+WHATS NEW IN v3.2
+
+- All-in-one addon: Rick Prime Regen and the Omega Machine are now integrated (no additional packs required). The player entity for Armament and Prime is now unified.
+
+- OMEGA MACHINE (replaced by a single block): Omega Core (`ricks_stuff:nucleo_omega`). Recipe: 8 Netherite blocks surrounding a Nether Star.
+
+It is spawned via its structure/functions (`/function omega/spawn`, `arm`, `erase`, `remove`, `reset`). The wandering trader sells the item.
+
+Omega Machine credits: Miedo (Discord). Also includes all menu functions (`space_menu`).
+
+- Improved PHOENIX CINEMATIC: 5 shots without the HUD (wide shot, low-angle shot, explosion with screen shake, third-person view from behind the player, and a smooth transition back to first-person view).
+
+Once finished, the camera, HUD, movement, and effects are restored to their normal state. If something is not working correctly, please keep an eye out and report it. - Citadel Shop = trading interface (using emeralds). The new Meeseeks/Kirkland appearance is adopted by the "Carlos" units; command menu:
+
+(stay/follow, protect, collect, mine, build, dismiss). Laser ocular: size 0.15 to 7 (default 0.15).
+
+Contents: Includes the Rick Dimension, Portal Gun, Ricks weapons, Rick Primes regeneration, and the Omega Machine. Individual, standalone packs are no longer available.
+
+Before installing: Delete all previous versionsincluding Rick Primes regeneration, weapons, and the Omega Machineif you had them installed separately. Otherwise, items and entities will be duplicated and cause conflicts.
+
+Note: The "Armaments" and "Omega" components were originally designed for the stable 2.10.0 module, but here they run on the "beta" module. If any issues arise with them, please let me know which ones.
+
+Omega Machine
+
+Change: Ive kept the version from your addon and removed my own simple block. It is obtained using the "Omega Core"crafted by placing 8 netherite blocks around a Nether Star.
+
+How to spawn: Use the functions provided in that addon (`/function omega/spawn`, `arm`, `erase`, `remove`, and `reset`). I havent thoroughly verified the structures construction requirements; check the configuration within the script if you need to make adjustments.
+
+Extras and Shop: The addon includes menu utilities. The Citadel shop sells the Omega Core. Credit goes to Miedo (on Discord).
+
+Phoenix Cinematic
+
+There are now 5 camera shots, all without the HUD: a wide crane shot, a low-angle shot, an explosion sequence with camera shake, a third-person view from behind, and a smooth transition into a first-person perspective.
+
+Once finished, the camera returns to normal (with a double-clearance reset), and the HUD, player movement, and effects are restored. A time-based failsafe is included in case something goes wrong.
+
+Features carried over from previous versions:
+
+Shop: The Citadel shop now functions as a trading window, similar to those used by villagers.
+
+Assistants: Meeseeks and Kirkland (spawned via spawn eggs) can be tamed/adopted by interacting with them. Their command menu includes options to stay, follow, protect, collect items, mine, build, or be dismissed.
+
+Eye Laser: The size can be adjusted from 0.15 to 7, starting at 0.15 by default

@@ -1,0 +1,15 @@
+Features
+
+- Items are moved into a chest (two if needed) at your death location
+
+- A new Gravestone block marks the spot (breakable by hand or pickaxe)
+
+- Death coordinates and dimension are shown in chat after you respawn
+
+- Works in the Overworld, Nether and End
+
+- Safe fallback: if no space is found (for example, the void), items drop normally
+
+Notes
+
+- Does nothing if the keepInventory game rule is ON

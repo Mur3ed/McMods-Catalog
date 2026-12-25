@@ -1,0 +1,39 @@
+SYSTEM ASCENSION
+by JstGus
+
+Level up in Minecraft. Gain EXP from mining, fighting, farming and exploring, spend attribute points, unlock abilities, clear daily quests, open rifts and fight bosses. Choose how you want to play from four different Systems.
+
+CHOOSE YOUR SYSTEM (permanent)
+- ARTISAN: for builders and gatherers. +30% ore EXP, Woodcutting and Building skills, a chance of double ore and extra logs, blocks that sometimes aren't used up, tools that sometimes lose no durability, and the enchanting table opens at INT 10. Combat works like Normal.
+- NORMAL: the classic System. Every level gives attribute points, and stat milestones give perks.
+- PACT: power at a price. Every 10 levels you seal a pact, chosen from 3 random offers. Each pact has a boon and a curse. 16 pacts in 5 themes (Blood, Iron, Fortune, Arcane, Shadow), and 3 pacts of one theme give a set bonus. Don't like the offer? Reroll it by sacrificing 1 hotbar item. A rare Pact Breaker removes a pact so you can seal another.
+- GOD: attribute points raise your stats by a percent. Harder rifts, bigger rewards, dodge chance, and flight at max level.
+
+FEATURES
+- Levels, EXP and attribute points (STR, VIT, AGI, INT, SEN)
+- Abilities with mana, and a class system with a Job Change trial
+- Daily quests and skills (Mining, Combat, Farming, Exploring)
+- Rifts with waves and bosses, plus rare Rift Keys that open a rift with no penalties
+- Daily Mystery Crate with an opening animation
+- Player ranks (E to SS) and achievements with titles and rewards
+- Reset Core to refund your attribute points
+- A soulbound Guidebook for your System
+- A tabbed menu with a live status page, with a different colour for each System
+- Optional gear requirements, with soft or strict gating
+
+SETTINGS
+Most things can be toggled in the pack's settings screen: gear gating, enchant caps, mob EXP, XP bottles, quest penalty, sudden quests, flavour messages, toast style, guidebook, Rift Key drops and rank name tags.
+
+HOW TO PLAY
+Double-tap Sneak (or use a Clock) to open the menu. The first time, you choose your System.
+
+COMMANDS
+Use /system:<command> or /scriptevent system:<command>.
+Everyone: menu, hub, status, settings, help, guidebook, class, attune, crate
+Operators: rift [colour], addexp <amount>, setlevel <level>, points <amount>, reset
+Testing items (scriptevent only): riftkey <colour>, pactbreaker, resetcore, jobcore
+
+INSTALL
+Open the .mcaddon file to import both packs, then add both the behavior pack and the resource pack to your world.
+
+Feedback and bug reports are welcome in the comments.

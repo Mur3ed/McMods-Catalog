@@ -1,0 +1,112 @@
+Want to host a powerful and reliable Minecraft or Hytale server?
+Get started with Godlike [click here]
+
+If you ever switched from Java to Bedrock you probably noticed food feels kinda off. You eat a golden carrot and a melon slice and your health comes back just as slowly either way. Bedrock does track saturation under the hood, but it's missing the fast saturation-powered healing that Java has had since 1.9, so a good meal never really pays off.
+
+This add-on fixes that. It adds Java's saturation-powered fast regeneration on top of Bedrock's own saturation, matching Java's behavior as closely as the scripting API allows. Every food now has a purpose again.
+
+What Saturation Does
+
+Saturation is a hidden value that sits on top of your hunger bar. It drains before your actual hunger does, so high-saturation foods keep your hunger bar full way longer.
+
+When your hunger is completely full (20/20) and you still have saturation left, you regenerate 1 HP every half second. Same speed as Java. Each heal costs 1.5 saturation, so richer foods keep you healing longer.
+
+Saturation caps at 20, but can't go above your current hunger level
+
+Resets to 5 on death, new players also start with 5
+
+Only works in Survival and Adventure mode
+
+Respects /gamerule naturalRegeneration so UHC worlds work fine
+
+Per-Food Saturation Values
+
+Bedrock already gives vanilla foods the same saturation values as Java, and the add-on uses whatever the game grants. Here's how much each food gives, so you know what keeps you healing longest:
+
+Saturation
+Foods
+
+0.2
+Tropical Fish, Pufferfish
+
+0.4
+Sweet Berries, Glow Berries, Cookie, Raw Cod, Raw Salmon, Cake (per slice)
+
+0.6
+Dried Kelp, Raw Potato
+
+0.8
+Rotten Flesh
+
+1.2
+Raw Chicken, Raw Mutton, Melon Slice, Beetroot, Honey Bottle, Poisonous Potato
+
+1.8
+Raw Beef, Raw Porkchop, Raw Rabbit
+
+2.4
+Apple, Chorus Fruit
+
+3.2
+Spider Eye
+
+3.6
+Raw Carrot
+
+4.8
+Pumpkin Pie
+
+6.0
+Baked Potato, Bread, Cooked Cod, Cooked Rabbit
+
+7.2
+Cooked Chicken, Mushroom Stew, Beetroot Soup, Suspicious Stew
+
+9.6
+Golden Apple, Enchanted Golden Apple, Cooked Salmon, Cooked Mutton
+
+12.0
+Rabbit Stew
+
+12.8
+Cooked Beef, Cooked Porkchop
+
+14.4
+Golden Carrot (highest saturation in the game)
+
+Cake works too. Bedrock gives you saturation for every slice, and the add-on heals you with it like any other food.
+
+Works With Other Add-ons
+
+Custom foods from other add-ons work automatically. As long as they use the standard minecraft:food component, Bedrock grants their saturation and this add-on turns it into fast healing. No config needed.
+
+The Saturation status effect works too. Saturation from a Suspicious Stew, /effect commands or anything else counts, because the add-on reads the game's real saturation value.
+
+Check Your Saturation
+
+Type /jc:saturation in chat to see your current saturation, like Saturation: 5.4 / 20. This is totally optional, normal play doesn't need any commands. Works without cheats enabled.
+
+It shows a private chat message only to you. It doesn't touch the action bar or add any overlay, so it won't mess with other add-ons.
+
+Requirements
+
+Minecraft Bedrock Edition 26.10 or later (stable)
+Both Resource Pack and Behavior Pack need to be active
+Works in Singleplayer and Multiplayer
+No experimental toggles needed
+
+Installation
+
+- Download the .mcaddon file, open it and Minecraft imports both packs automatically
+
+- Apply both packs to your world
+
+- Done. No commands, no setup
+
+You can also grab the .mcpack files separately if you want. The resource pack just replaces the hunger effect icon textures (when you have the hunger status effect). It doesn't add any HUD or saturation bar overlay. The behavior pack handles all the actual logic.
+
+Good To Know
+
+Bedrock already handles saturation itself: eating fills it, sprinting and jumping drain it before your hunger bar, and it resets on death. The add-on only adds the fast healing, so there's nothing extra saved to your world.
+
+Bedrock's normal slow healing still runs alongside the fast regen, so healing a

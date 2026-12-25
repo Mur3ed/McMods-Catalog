@@ -1,0 +1,63 @@
+Mega Torch
+
+One torch that keeps hostile mobs from spawning around your base. Inspired by Torchmaster.
+
+Place a Mega Torch and no zombies, skeletons, creepers or spiders will spawn naturally within 64 blocks of it. Light up a whole base with one block.
+
+Blocks
+
+Mega Torch
+
+- No hostile mob spawns within 64 blocks.
+
+- Spawners, spawn eggs and bosses still work.
+
+- Raids, witches, shulkers and breezes are not blocked.
+
+Dread Lamp (new in 1.1.0)
+
+- No animal spawns within 64 blocks: cows, pigs, sheep, chickens, horses, bats, squid, fish and more.
+
+- Breeding, spawn eggs and spawners still work.
+
+- Villagers, cats and iron golems are not affected.
+
+- Stands on the ground or hangs from a ceiling on an iron chain.
+
+Feral Flare Lantern (new in 1.1.0)
+
+- Places invisible light sources on dark ground within 16 blocks.
+
+- Fills caves, mines and dark rooms with light, a few seconds after you place it.
+
+- Breaking the lantern removes all of its lights.
+
+- Already lit areas are skipped.
+
+- Stands on the ground or hangs from a ceiling on a gold chain.
+
+Crafting
+
+Mega Torch
+
+Dread Lamp
+
+Feral Flare Lantern
+
+Settings
+
+Open the behavior pack settings (gear icon) in your world:
+
+- Phantoms: Blocked (default): the Mega Torch also stops phantoms.
+
+- Phantoms: Allowed: phantoms can still spawn near a Mega Torch.
+
+Details
+
+- No experimental toggles. Works on Realms and servers.
+
+- Only natural spawns are blocked. Mob farms built on spawners keep working.
+
+- Feral Flare lights are vanilla light blocks. They are invisible unless you hold a light block in creative.
+
+By Devtay

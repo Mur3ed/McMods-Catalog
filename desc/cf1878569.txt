@@ -1,0 +1,35 @@
+Hotbar Note Never Forget Again
+
+Heading back to base for torches, then forgetting why you went? Hotbar Note pins your own reminder right above your hotbar, where you cannot miss it.
+
+Features
+
+- Your note, always in sight type /senjacraft:note get more torches and that line stays above your hotbar while you play. Type the command with no words to read your current note back.
+
+- Hide it, keep it /senjacraft:notehide hides or shows your note without deleting it, and /senjacraft:noteclear removes it for good.
+
+- Server-wide notice operators can post one line everyone sees with /senjacraft:noteall, perfect for event reminders, rules or a meeting point.
+
+- Saved per player notes and settings are stored in the world, so they survive relogs and restarts in single player, Realms and servers.
+
+- Operator settings in game tune refresh rate, note length limit and line order with /senjacraft:noteconfig and /senjacraft:noteconfigtext.
+
+- Achievement-friendly stable Script API only, no Beta APIs, no experimental toggles and no cheats required.
+
+How to use
+
+- Import Hotbar_Note_v1.0.0.mcaddon and activate both packs in your world.
+
+- Type /senjacraft:note followed by your reminder.
+
+- Glance above your hotbar whenever you forget what you were doing.
+
+Requirements
+
+- Minecraft Bedrock 26.50 / 26.60
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json.
+
+Not affiliated with Mojang or Microsoft.

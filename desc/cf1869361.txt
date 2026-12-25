@@ -1,0 +1,51 @@
+OreEsp: See Ores Through Walls, Without Losing the World through dying.
+
+Tired of x-ray packs that turn every block invisible and leave you stumbling around in the dark, one step from lava or a long drop? OreEsp takes a different approach. The terrain stays solid and looks completely normal, and every ore around you gets a glowing, color-coded marker you can see through the stone.
+
+What it does
+
+OreEsp places a glowing marker, the size of a full block, on every ore near you. Each marker has its own color and a floating name label that shows through walls, so you can tell a diamond from a coal vein at a glance and head straight for what you need.
+
+Features
+
+- Marks all the main ores: Coal, Iron, Copper, Gold (including Nether Gold), Redstone, Lapis, Diamond, Emerald, Nether Quartz and Ancient Debris, plus their deepslate versions
+
+- A unique color for each ore, so they're easy to tell apart even in dark caves
+
+- Colored name labels above every marker, visible through walls
+
+- Longer range for rare ores: Diamond and Ancient Debris are detected from up to 32 blocks sideways and 16 blocks up and down, while other ores are detected within 16 blocks
+
+- Markers disappear when you mine the ore or move out of range
+
+- Optimized to avoid lag: scanning is spread across ticks and the number of markers is capped, which helps on phones and lower-end devices
+
+- Doesn't replace any block textures, so the world looks vanilla and should work alongside your favorite texture packs
+
+Why it's better than texture-pack x-rays
+
+- You can still see the terrain, so lava, water, caves and drops stay visible while you dig
+
+- Ores are labeled and color-coded instead of being tiny pixels in an empty void
+
+- You can turn it on or off at any time without swapping packs
+
+- Everything cleans up after itself, with no leftover markers
+
+How to use
+
+1. Import `Outlined X-Rays.mcaddon`.
+
+2. Activate both packs, the resource pack and the behavior pack, on your world.
+
+3. Walk around or dig, and nearby ores light up.
+
+Commands
+
+- `/scriptevent ore:esp off` turns it off and removes all markers
+
+- `/scriptevent ore:esp on` turns it back on
+
+Compatibility: Minecraft Bedrock 1.21 and newer.
+
+Made by coolguy4six

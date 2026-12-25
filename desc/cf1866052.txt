@@ -1,0 +1,89 @@
+VANISHING CHUNKS
+
+Every minute, the world rolls the dice. With a 2 in 5 chance, an entire chunk near you is erased in an instant, from the sky all the way down to bedrock.
+
+How it works
+
+- Every 60 seconds there is a 40% chance (2/5) that a chunk disappears.
+
+- The chunk is always within 3 chunks of a random player. It can be the one right next to you.
+
+- It is NEVER a chunk where a player is standing.
+
+- No messages, no sounds, no warnings. It just happens.
+
+- Works in the Overworld and the Nether. Bedrock stays, so you can't fall out of the world.
+
+- Chunks that already vanished are remembered, so every roll hits fresh ground.
+
+Perfect for
+
+- "Minecraft, but chunks disappear" challenges and videos
+
+- Survival, speedruns and friends-vs-friends worlds
+
+- Bridging, parkour and "don't stand still" gameplay
+
+Tips
+
+- Admin commands (cheats on): /scriptevent dfox:ahora (erase a nearby chunk now), /scriptevent dfox:pausa (pause / resume).
+
+Installation
+
+1. Download and open the file (.mcaddon) or import both packs.
+
+2. Create a new world (or edit an existing one) and enable BOTH the Behavior Pack and the Resource Pack.
+
+3. No experimental toggles needed.
+
+Notes
+
+- Chunk removal is permanent for that world. Make a backup before using it in a world you care about.
+
+- Free to use in videos and streams. Credit D fox 27 and link this page, please!
+
+Espanol:
+
+VANISHING CHUNKS
+
+Cada minuto, el mundo tira los dados. Con una probabilidad de 2 entre 5, un chunk entero cercano a ti desaparece de golpe, desde el cielo hasta la bedrock.
+
+Como funciona
+
+- Cada 60 segundos hay un 40% (2/5) de probabilidad de que desaparezca un chunk.
+
+- El chunk siempre esta a un maximo de 3 chunks de un jugador al azar. Puede ser el de justo al lado.
+
+- NUNCA es un chunk en el que haya un jugador.
+
+- Sin mensajes, sin sonidos, sin avisos. Simplemente ocurre.
+
+- Funciona en el Overworld y en el Nether. La bedrock se mantiene, asi que no puedes caer fuera del mundo.
+
+- Los chunks ya desaparecidos se recuerdan, asi que cada vez se borra terreno nuevo.
+
+Ideal para
+
+- Retos y videos de "Minecraft, pero desaparecen los chunks"
+
+- Supervivencia, speedruns y mundos con amigos
+
+- Puentes, parkour y partidas de "no te quedes quieto"
+
+Consejos
+
+- Comandos de administrador (con trucos activados): /scriptevent dfox:ahora (borra un chunk cercano ya), /scriptevent dfox:pausa (pausa / reanuda).
+
+Instalacion
+
+1. Descarga y abre el archivo (.mcaddon) o importa ambos packs.
+
+2. Crea un mundo nuevo (o edita uno existente) y activa AMBOS packs: Behavior Pack y Resource Pack.
+
+3. No hace falta activar ningun experimento.
+
+Notas
+
+- El borrado de chunks es permanente en ese mundo. Haz una copia de seguridad antes de usarlo en un mundo importante.
+
+- Libre para usar en videos y directos. Da credito a D fox 27 y enlaza esta pagina, por favor!

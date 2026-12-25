@@ -1,0 +1,37 @@
+What is it?
+
+This addon simply adds a block that when placed initiates the start of an hourly 10-minute fishing competition for all online players to compete for set rewards.
+
+Features
+
+- 3 Fishing Competition Types (Longest fish, smallest fish & most fish)
+
+- Live Top 3 Leaderboard
+
+- 1st, 2nd & 3rd Place Rewards (Customisable item with placement & name)
+
+- Huge Range of Fish (Togglable categories)
+
+- Legendary Rare Fish (with customisable reward)
+
+- Ongoing Longest Fish Record
+
+- Automatic Competitions (10-minutes every 60 minutes, pauses if no active players)
+
+- Manual Competitions (1-60 minute long competitions)
+
+- Fully Customisable (For admins in creative mode)
+
+Creative mode needed to place, destroy and configure the block. Also a ticking area is recommended to keep the block loaded when no players are close by /tickingarea add circle ~ ~ ~ 4
+
+Search for Fishing Competition (in the equipment tab) or use
+
+/give @s com_diamond_lure_derby_b7qu7ztr:my_block
+
+Place the block in your world. and right click to configure your competitions.
+
+More information and instructions available at official website
+
+https://nostalgiceffect.com/bedrock-fishing-competition-block
+
+Mod created by NostalgicEffect & CreativeMode.NET

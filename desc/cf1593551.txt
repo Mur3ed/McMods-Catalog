@@ -1,0 +1,81 @@
+See any mob's health above its head, and keep every other addon you already have. Look at any mob to see a clean heart and HP counter above it, or turn on always-visible mode to see the health of every mob around you without aiming at them. It updates live as mobs take or recover damage, works on other players too, and needs no experiments.
+
+What's New in v1.5.0
+
+- Always-visible mode - see health above every nearby mob without looking at it, up to 64 blocks away
+
+- Works on mobs attacking you - bars now show on mobs chasing you too, and death messages stay clean
+
+- Mob names are never changed - health now floats above the mob instead of being written into its name, so nothing is left on your mobs
+
+- Smooth in busy worlds - always-visible mode only shows the 80 nearest mobs, so mob farms stay smooth
+
+About
+
+Dynamic Health Bar Indicator reads each mob's health directly and shows a tidy heart readout floating above its head. It never edits a single vanilla or addon entity file, which is what lets it sit on top of anything: shaders, overhaul packs, custom mob addons. It even shows health on custom mobs added by other addons, because if it has health, it gets a bar. This is a lightweight behavior + resource pack combo, and it needs no experimental toggles to run.
+
+Compatibility
+
+Built to work alongside everything. It doesn't override any existing entity, texture or model, so it layers cleanly on top of your setup:
+
+- Actions & Stuff - Fully compatible. Keep all the animations and visuals from Actions & Stuff and still see mob health on top.
+
+- Other resource packs - Shaders, texture packs, and model packs are unaffected; load order doesn't matter for this pack.
+
+- Other behavior addons & custom mobs - Health bars appear on custom entities other addons add, as long as they have health.
+
+Place it anywhere in your pack list, there's nothing for it to collide with.
+
+Features
+
+- Clean heart + HP readout - A crisp heart and health count above the mob, using a custom heart icon
+
+- Three ways to show health - above the mob you look at, above every nearby mob, or on your screen
+
+- Works on every mob - Vanilla and custom mobs from other addons are supported automatically
+
+- Players too - See other players' health in multiplayer
+
+- Real-time updates - The count changes the instant a mob takes damage or heals
+
+- Always readable - The readout faces you, stays bright at night, and keeps a steady size at any distance
+
+- In-game settings - Change everything from one menu, no commands or cheats needed
+
+- Performance-friendly - Only mobs near a player are processed, and a bar only updates when that mob's health actually changes
+
+- Names stay untouched - Custom name tags and death messages are never changed
+
+- No clutter - Armor stands, dropped items, projectiles and map-maker NPCs never get a bar
+
+- Zero conflicts by design - No vanilla entity edits and no experiments required
+
+Settings
+
+Craft a Health Bar Settings item from 1 Paper + 1 Red Dye, then use it to open the menu. Settings save to your world.
+
+- Show health - above mobs when you look at them (default), above every nearby mob, or on your screen
+
+- Bar distance - how far away a mob can be and still show its bar (4-64 blocks)
+
+- Bars on players - show or hide health above players
+
+- Only damaged mobs - hide bars on mobs at full health
+
+- Colour by health - colour the count by remaining health
+
+- Show mob names - show the mob's name next to its health in on-screen mode
+
+- Remove all bars - clears every health bar; use this before removing the addon
+
+Installation
+
+- Download the .mcaddon file
+
+- Double-tap/click the file to auto-import into Minecraft
+
+- Activate BOTH packs in your world: the [BP] behavior pack and the [RP] resource pack
+
+- No experiments needed, just load in and play
+
+Removing the addon: open the Settings item, turn on Remove all bars, and save before you disable the packs. Updating from an older version? Any leftover bars from before v1.5.0 are cleaned up automatically when 

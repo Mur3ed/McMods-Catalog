@@ -1,0 +1,57 @@
+Here's what's inside EpicOres3D.mcaddon (version 3.2). It's one file with two packs that you enable together on your world.
+
+1. Resource pack ("Models & Textures")
+
+- 19 custom 3D ore blocks. Eight ores in normal and deepslate versions (coal, iron, copper, gold, redstone, lapis, diamond, emerald), plus Nether gold, Nether quartz and Ancient Debris.
+
+- Real 3D models. Each block has about 60 to 85 small boxes forming crystals and nuggets. They stick out up to about 6 pixels past the block edge, so they poke into caves.
+
+- Ancient Debris is built from raised armor plates with glowing magma between them.
+
+- Textures. Each ore has its own 6464 crystal or metal texture. The rock has ore veins and specks painted into it, based on the vanilla stone, deepslate and netherrack textures.
+
+- Vibrant Visuals support. The textures come with emissive, metalness and roughness maps, so gems glow and metals shine when Vibrant Visuals is on. Without it, the 3D shapes still show.
+
+- Performance rules. Each face of a block is its own part, and a part is not drawn when solid rock covers that side. That is how I cut the lag.
+
+- Particles and sounds. Four particle effects (burst, chips, flash, sparkle) and five custom sounds that I synthesized. Gems use amethyst-style block sounds, and metals use metal, iron or copper sounds.
+
+- Names in en_US, such as "Diamond Ore" and "Deepslate Gold Ore".
+
+2. Behavior pack ("Blocks & Effects")
+
+- Block definitions with vanilla mining speed (3 for ores, 4.5 for deepslate ores, 30 for Ancient Debris), pickaxe-only mining, and explosion resistance.
+
+- Light. Some ores now glow: redstone gives off light level 5, diamond, emerald and Ancient Debris 3, Nether gold 2, lapis and quartz 1.
+
+- Vanilla-style drops. Loot tables give raw iron, raw copper, raw gold, diamonds, emeralds, redstone, lapis, quartz, coal, gold nuggets and debris. Wooden and golden pickaxes can't mine ores that need a better tool, just like vanilla.
+
+- Fortune and XP are handled by the script, using the vanilla Fortune formulas and XP ranges. Silk Touch should return the 3D block, but I haven't confirmed that in the game.
+
+- Auto-conversion. Vanilla ores near you are replaced by the 3D ones as you explore. It uses realistic height ranges per ore and one command every 2 ticks to avoid lag.
+
+3. Feedback effects (the "epic" part)
+
+- Mining: a flash, shards in the ore's color, sparkles and a sound. Valuable ores (gold, redstone, lapis, Nether gold, quartz) get a bigger burst. Diamond, emerald and Ancient Debris also get a camera shake and an on-screen title like "DIAMOND!".
+
+- Hitting with a pickaxe: small chips, sparkles and a "tink".
+
+- Walking or landing on an ore: a crystal sound and rising sparkles.
+
+- Looking at an ore: it sparkles, and valuable ones play a soft shimmer sound.
+
+Commands
+
+- /tag @s add epicores_off turns the effects off for you, and /tag @s remove epicores_off brings them back.
+
+- /scriptevent epicores:rescan makes it convert vanilla ores around you again.
+
+Limits to know
+
+- Explosions and commands don't drop loot from these ores. That is a Bedrock limit for custom blocks.
+
+- It needs Minecraft Bedrock 1.21.90 or newer, and the scripting API 2.0.0.
+
+- Vanilla ores far from you stay vanilla until you get close.
+
+- I could not run it in Minecraft myself, so everything is checked by file validation and my own preview renders, not by playing.

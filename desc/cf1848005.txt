@@ -1,0 +1,37 @@
+Survival Block Drops Randomizer A Bedrock add-on that randomizes what blocks drop in survival. Break a block and you get a different item instead of its normal drop. Each block type always gives the same random item within a world, so once you learn that dirt gives a diamond, it stays that way.
+
+Features
+
+Every block you break drops a random item instead of its usual one The mapping is random per world and stays fixed, so it's learnable
+
+Command
+
+/scriptevent random:reroll
+
+Shuffles all block block drops again if u want to reshuffle it.
+
+Here's updated list of commands
+
+Use these in chat with cheats on, or as an operator.
+
+/scriptevent random:survival switches to the survival loot table, which has survival items only. This is the default.
+
+/scriptevent random:creative switches to the creative loot table, which has survival items plus creative items like barriers, bedrock, structure blocks and spawn eggs.
+
+/scriptevent random:op
+
+switches to the OP loot table, a curated list of strong items such as netherite and diamond gear, ores and ingots, shulker boxes, special potions, enchanted books and name tags.
+
+/scriptevent random:multiplier
+
+. Use any whole number from 1 to 16. The default is 1.
+
+/scriptevent random:reroll
+
+rolls a brand-new random mapping of blocks to items.
+
+/scriptevent random:status
+
+shows the current loot table, multiplier and pool size.
+
+/scriptevent random:help lists the commands in chat.

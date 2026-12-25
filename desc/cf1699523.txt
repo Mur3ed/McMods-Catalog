@@ -1,0 +1,21 @@
+Player Heart Display
+
+A Minecraft Bedrock resource pack that shows a heart icon with your current health number floating above your character whenever you take damage. It disappears automatically once you're back to full health (20 HP), so it stays out of the way when you don't need it.
+
+Features:
+
+Heart icon + live HP number, rendered above the player's head
+
+Automatically hides at full health, shows below it
+
+Clean, readable pixel-art style number display
+
+Resource pack only no experimental toggles, no scripting, just enable and play
+
+Compatible with standard Bedrock worlds and realms (no special permissions required)
+
+Notes:
+
+Currently supports the player only
+
+Works in third-person view

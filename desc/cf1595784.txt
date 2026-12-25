@@ -1,0 +1,213 @@
+Offline Plant Growth
+
+What if your plants kept growing even when you weren't there?
+This addon lets player-planted plants continue growing while you're AFK, offline, or far away with unloaded chunks. When you return, the addon checks the time that has passed and updates each plant accordingly.
+
+Features
+
+Real-Time Tracking Growth is based on actual elapsed time.
+
+Offline Growth Plants continue growing even while you're offline.
+
+Unloaded Chunk Growth No chunks need to stay loaded.
+
+Automatic Maturation When you return, plants are updated or fully matured based on the time passed.
+
+Re-fruit Offline Melons, pumpkins, berries and other repeat-producing plants can produce fruit while you're away.
+
+Private Completion Message The player who planted them receives a message when all tracked plants are fully matured.
+
+Growth Timer Place a block above/touching a supported plant to see its remaining growth time.
+
+Achievement Friendly Designed to work without replacing normal achievement progression.
+
+Multi-Language support
+
+English (US), English (UK), German, Spanish (Spain), Spanish (Mexico), French (France), French (Canada), Italian (Italy), Japanese (Japan), Korean (South Korea), Portuguese (Brazil), Portuguese (Portugal), Russian (Russia), Chinese (Simplified), Chinese (Traditional), Dutch (Netherlands), Bulgarian, Czech, Danish, Greek, Finnish, Hungarian, Indonesian, Norwegian Bokmal, Polish, Slovak, Swedish, Turkish, Ukrainian.
+
+Completely Script-Based The system is handled through scripts rather than keeping chunks loaded.
+
+Plant VS Fruit Timing
+
+Plant
+Plant growth
+Fruit production
+
+Crops (wheat, carrot, potato, beetroot...)
+150s / stage
+
+Nether wart
+400s / stage (20 min total)
+
+Cocoa
+340s / stage (17 min total)
+
+Sugarcane / cactus
+18 min / block (54 min)
+
+Bamboo
+3.5 min / block 14 (49 min)
+
+Kelp
+8 min / block (till water surface)
+
+11 trees (saplings)
+30 min total
+
+22 trees (mega)
+30 min total
+
+Melon / pumpkin
+150s / stage (stem)
+540s / fruit
+
+Glow berries
+
+420s / re-fruit
+
+Sweet berries
+90s / stage
+360s / re-fruit
+
+Mushrooms / fungus / azalea
+30 min
+
+Glow lichen
+120s / spread (3 max)
+
+Budding amethyst
+90s / tick
+
+Chorus flower
+180s / level (max 5 high)
+
+How This Works?
+
+Normally, plants depend on the game being active around them. This addon instead remembers when you planted them and calculates how much real time has passed when you return.
+
+It doesn't keep chunks loaded. Even if you're offline, far away, or your phone is completely turned off, the addon checks the elapsed time when you come back and updates your plants accordingly.
+
+You can even turn your phone off, come back the next day, and find your plants grown.
+
+Amethyst Growth
+
+Amethyst growth is also tracked, including the budding amethyst block. If the budding amethyst is removed, nothing continues growing there, just like vanilla Minecraft.
+
+Now you don't need to worry about your amethyst shards anymore.
+
+Extra Information
+
+Growth Tracking Toggle
+
+Turn the system ON/OFF with:
+
+/scriptevent toggle on
+/scriptevent toggle off
+
+Players with command access can control the system. The status persists after restarts.
+
+Growth Tracking
+
+The addon does not keep chunks loaded. Instead, it records the relevant time and calculates plant growth when necessary.
+
+All Plants
+
+Crops
+
+- wheat
+
+- carrots
+
+- potatoes
+
+- beetroot
+
+- torchflower_crop
+
+- pitcher_crop
+
+- nether_wart
+
+- cocoa
+
+Saplings
+
+- poplar
+
+- oak
+
+- birch
+
+- spruce
+
+- jungle
+
+- acacia
+
+- cherry
+
+- mangrove
+
+- dark_oak
+
+- pale_oak
+
+- mega_spruce
+
+- mega_jungle
+
+- warped_fungus
+
+- crimson_fungus
+
+- red_mushroom
+
+- brown_mushroom
+
+- azalea
+
+- flowering_azalea
+
+Special
+
+- chorus_flower
+
+- Glow lichens
+
+- Amethyst shard
+
+Stackable plants: (grows again)
+
+- Sugarcane
+
+- Cactus
+
+- Bamboo
+
+- Kelp
+
+Refruit: (fruit grows again-again)
+
+- melon
+
+- pumpkin
+
+- Glow berries
+
+- Sweet berries
+
+.....
+
+Old Description:
+
+Bedrock Addon v1.0.0
+
+THIS IS CURRENTLY BETA EVERY DOESN'T WORK
+
+Video link here
+
+Story Time!
+
+A Note From the Creator
+
+I 

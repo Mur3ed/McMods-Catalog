@@ -1,0 +1,55 @@
+Save Your Loot [1.0]
+
+Save Your Loot is a Minecraft Bedrock add-on designed to provide a reliable way to recover your items and experience after death.
+
+Instead of scattering your belongings across the ground and risking losing them, the add-on securely stores eligible death drops inside a recovery chest, allowing you to return and retrieve your items!
+
+Loot Recovery
+
+- Automatically creates a recovery chest after a confirmed player death
+
+- Supports inventory items, armor, offhand items, and different stack configurations
+
+- Supports recovery across the Overworld, Nether, and The End.
+
+XP Bottle System
+
+- Preserves eligible experience through a dedicated XP Bottle
+
+- Each bottle is bound to its owner and recovery token to prevent duplicate claims
+
+Loot Key & Ownership Protection
+
+- Each recovery cache receives a unique Loot Key
+
+- Only the designated owner can unlock their recovery cache
+
+Death Location Menu
+
+- Use a Recovery Compass to access your personal recovery cache list
+
+- View death dimensions, coordinates, death causes, and remaining cache time
+
+- Manage multiple active recovery caches from one menu
+
+Floating Text
+
+- Displays information above recovery chests
+
+- Shows the remaining cache time
+
+Command
+Description
+Permission
+
+/setting-slds
+Opens the Save Your Loot configuration menu.
+Requires the admin tag
+
+- keepInventory must be OFF. Save Your Loot relies on vanilla death drops to perform safe loot recovery
+
+- Beta APIs must be enabled for the add-on to function
+
+Have questions, feedback, or ideas to share? Join our Discord community to connect with other members, get help with our projects, report issues, share suggestions, and stay updated on the latest news, releases, and improvements
+
+Discord Community: Zepai Community

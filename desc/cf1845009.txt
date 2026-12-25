@@ -1,0 +1,18 @@
+Cpvp bot
+A Minecraft Bedrock PvP practice bot for crystal and anchor fighting. Spawn it with its spawn egg and it fights you.
+
+What it does
+
+Fights with a sword and strafes around you while it attacks
+Uses anchor combos: places and charges respawn anchors with glowstone, then detonates them
+Uses crystal combos and places obsidian for cover
+Wears armor and keeps a totem in its offhand
+Respawns automatically after it dies
+
+Settings (type in chat)
+
+/scriptevent bot:aggro <0.1-1.0> sets how aggressive it is
+/scriptevent bot:set <obsidian|totems|gaps|anchors|glowstone|crystals> <amount> sets its gear limits
+/scriptevent bot:reset resets its state and gear
+
+Requirements: Minecraft Bedrock 1.21 or newer, with both the behavior pack and the resource pack enabled.

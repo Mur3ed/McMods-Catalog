@@ -1,0 +1,75 @@
+Editor Wands adds unique wands that will significantly speed up your building in Minecraft. All wands can be found in the "Construction" tab of the inventory.
+
+The area is selected by clicking on a block with a wand.
+
+1. Take the wand.
+
+2. Click on a block to set the starting point.
+
+3. Click on another block to set the ending point.
+
+Fill Wand
+
+Color: Yellow
+
+ID: we:fill_wand
+
+After selecting the area, click on a block the area will be filled with that block.
+
+Replace Wand
+
+Color: Red
+
+ID: we:replace_wand
+
+After selecting the area, first click on the block you want to replace, then click on the block you want to replace it with.
+
+Clone Wand
+
+Color: Lime
+
+ID: we:clone_wand
+
+After selecting the area, click where you want to paste the cloned selection.
+
+Move Wand
+
+Color: Green
+
+ID: we:move_wand
+
+Works like the Clone Wand, but it moves the area instead of copying it.
+
+: Do not move a build into itself, as the original will be deleted it will literally "eat" part of your structure.
+
+Hollow Wand
+
+Color: Purple
+
+ID: we:hollow_wand
+
+Works like the Fill Wand, but leaves the inside of the cube empty.
+
+Count Wand
+
+Color: White
+
+ID: we:count_wand
+
+Tells you how many blocks are in the selected area.
+
+Items:
+
+Air Activator
+
+ID: we:air
+
+Used with the Fill Wand and Replace Wand. Select an area and use this item the area will be cleared, or the selected blocks will be removed.
+
+Cancel
+
+ID: we:cancel
+
+If you selected the wrong area or the wrong block with the Replace Wand, use Cancel to reset your selection.
+
+: This is not "Undo". It does not revert a completed action. It only cancels the current selection process.

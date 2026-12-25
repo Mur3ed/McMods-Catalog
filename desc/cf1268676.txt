@@ -1,0 +1,69 @@
+Activation
+
+1. activate cheats in the world
+
+2. activate the addon in the world
+
+3. You are now ready and can now go into the world
+
+The add-on does not require beta APIs
+
+id ban
+
+If a player gets banned, there's the option to log into another account and unban themselves that way. The new ID ban feature is now available for this purpose. If the add-on detects that the same ID on the ban list is trying to join, the name will automatically be banned via the main account. This doesn't apply to admins.
+
+commands
+
+/ban <name> <reason> <sec> <min> <hours> <days>
+
+The player will be banned for 1 second, 2 minutes, 3 hours, and 4 days. If no time is specified, or if 0 seconds, 0 minutes, 0 hours, and 0 days are entered, the player will be permanently banned.
+
+/pardon <name>
+
+Upon execution, the player is automatically pardoned and can rejoin
+
+/c-kick <name> <reason>
+
+The command kicks a player from the server
+
+/id <name>
+
+displays the ID of a player
+
+settings
+
+1. Enter "/ban-control" in chat
+
+2. Click on the settings button
+
+3. Here you can adjust various settings, but don't forget to press save at the end.
+
+permissions
+
+To edit rights, you need permission to manage rights, or you need to be an operator.
+
+1. Enter "/ban-control" in chat
+
+2. Click on the permissions button
+
+3. Here, rights can now be managed and added.
+
+banlist
+
+To edit rights, you need permission to manage rights, or you need to be an operator.
+
+1. Enter "/ban-control" in chat
+
+2. Click on the banlist button
+
+3. Here, rights can now be managed and added.
+
+search function from the banlist
+
+1. Click on the search button
+
+2. Next, enter a term like "lio" that contains a name, and you will be shown all bans containing "lio". All terms containing this information are highlighted in yellow.
+
+banhammer
+
+If you hit an entity with the banhammer, it will be deletedno drops, no kills, just deleted. However, if you hit a player with it, they will be banned for 24 hours by default. You can adjust the ban reason and duration by right-clicking.

@@ -1,0 +1,81 @@
+The sky turns dark. A real air-raid siren starts. Then the weather-radio alert tone and the broadcast: "Tornado warning. A tornado is on the ground near you. Take cover now." You have 30 seconds.
+
+Ultimate Natural Disasters adds 26 disasters to Bedrock, each with its own effects, real recorded sounds and an emergency broadcast.
+
+New in 1.4
+
+- Every sound is a real recording now: air-raid sirens, a weather-radio alert tone, hail on glass, quakes, fire, explosions.
+
+- The robot announcer is gone: you hear the alert tone and read the emergency broadcast in chat.
+
+- /scriptevent und:showcase plays a hands-free cinematic of 8 disasters on a sky village, great for videos and screenshots (/scriptevent und:showcase clear removes it).
+
+The disasters
+
+- Storms: Tornado, Fire Tornado, Waterspout, EF5 Mega Tornado, Hurricane (with a real calm eye), Lightning Storm, Hailstorm, Blizzard, Sandstorm
+
+- Water: Small, Big and MEGA Tsunami, Flash Flood, Acid Rain
+
+- Earth & fire: Earthquake, Sinkhole, Volcano (grows out of the ground, then erupts), Wildfire, Ice Age, Solar Flare
+
+- Sky & space: Meteor Shower, Planet Killer Meteor, Black Hole, Alien Invasion
+
+- Creatures: Sandworm, Zombie Outbreak
+
+- NEW Chaos Events: Rising Lava, Glitch Floor, Gravity Flip, Laser Sweep, TNT Rain, Crumbling Edge. Not natural, not fair, great with friends. Find them in the remote under Chaos Events or as spawn eggs.
+
+What makes it different
+
+- Real air-raid sirens + emergency broadcasts for every disaster, plus a big warning on screen.
+
+- Random natural disasters that actually happen: Rare, Normal or Chaos. You get a 30 second countdown before each one. It picks disasters that fit where you are (tsunamis at the beach, sandstorms in the desert, blizzards in the snow).
+
+- Tornadoes wander. They don't lock onto you and chase you.
+
+- 3D animated models: tornado funnels, UFOs, a black hole, meteors and a giant sandworm.
+
+- Our own sound effects: tornado roar, quake rumble, meteor whoosh, impact booms, black hole hum and more.
+
+- Settings: turn block damage off to protect your builds, turn warnings or the siren off, Phone mode for less lag, and lock the remote so only the world owner can use it.
+
+- Survival Ark: a big drivable ship to ride out the flood.
+
+How to use (no commands)
+
+- Turn on both packs in your world. No experiments needed.
+
+- Join. You get a Disaster Remote. On phone: press and hold the screen with it. On PC: right-click.
+
+- Pick Spawn a Disaster, choose one, and run.
+
+- Or use the spawn eggs in the creative menu. They start the disaster where you use them.
+
+- Stop all in the remote (or the Calm Skies egg) ends everything.
+
+Lost the remote? Craft it: redstone on top, iron ingots on the sides and bottom, compass in the middle.
+
+Good to know
+
+- Random disasters start on Normal (every 8 to 14 minutes). Change it in the remote.
+
+- With block damage on, disasters really break things. Back up worlds you care about, or turn block damage off.
+
+- Map makers: /scriptevent und:<disaster> starts any disaster (for example und:tornado), und:calm stops all. Add a JSON message {"x":0,"y":64,"z":0,"r":24,"lvl":2} for arena mode: every disaster aims inside that circle and at the players in it, works over the void around floating maps, and lvl (1 to 3) sets how deadly it is. und:config changes settings from your own pack.
+
+- Want to play it as a minigame? Try Survive the Disasters, our multiplayer map built on this addon.
+
+Credits
+
+Addon, models and art by CrafterCreatives. Sounds are real CC0 recordings from freesound.org (air-raid sirens by nooly and JalynCatbtg, weather-radio alert tone by JumboSizedFish, and more) plus Kenney (CC0).
+
+More by CrafterCreatives
+
+- Builder Tools
+
+- Vein Miner + Tree Capitator
+
+- Snowball Brawl
+
+Changelog
+
+v1.2.0: 6 new Chaos Events with their own announcer lines. Arena mode for minigame maps (disasters aim at the map and its players, get deadlier over time). Fixed: acid rain and solar flare hurt players several times at once in multiplayer

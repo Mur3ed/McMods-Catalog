@@ -1,0 +1,134 @@
+RB Smart Harvest
+
+Harvest and replant entire crop fields with a single tap in Minecraft Bedrock Edition. Sneak to mass-harvest, use the interact button to harvest and replant instantly.
+
+Overview
+
+RB Smart Harvest is a lightweight farming quality-of-life addon. It lets you harvest mature crops in bulk, replant them automatically using the seeds you already have, and enjoy satisfying particle and sound feedback while you do it.
+
+It works on its own, and it can also signal the optional RB Crop XP companion addon to award experience for every crop harvested.
+
+Key Features
+
+- Mass Harvesting: Sneak and break a mature crop to harvest every connected crop of the same type, up to 512 at once.
+
+- One-Tap Harvest and Replant: Press the interact button on a mature crop to harvest it and replant it immediately.
+
+- Replant Field Mode: Sneak and press the interact button to harvest and replant the whole connected field in one go.
+
+- Smart Seed Handling: Replanting uses a seed from the crop's own drops first. If none dropped, it takes one from your inventory. If you have none, the crop is simply harvested.
+
+- Mature Crops Only: Immature crops are never harvested, so you never waste a half-grown field.
+
+- Fortune Support: Fortune on the item in your main hand increases drops, just like vanilla.
+
+- Creative Mode Friendly: Replanting is free and no items are dropped in Creative.
+
+- Visual and Audio Feedback: A particle effect plays on every harvested crop, with a harvest sound to match.
+
+- Lag-Friendly: Large harvests are spread across multiple ticks instead of running all at once, and they stop automatically if the player leaves.
+
+- Optional XP Integration: Sends a script event for each harvested crop so the RB Crop XP addon can award XP when installed.
+
+- Achievement Friendly: Does not mark your world as cheating.
+
+Supported Crops
+
+Crop
+Harvested Drops
+Replant Seed
+
+Wheat
+Wheat and wheat seeds
+Wheat seeds
+
+Carrots
+Carrots (2 to 5, plus Fortune bonus)
+Carrot
+
+Potatoes
+Potatoes (2 to 5, plus Fortune bonus), with a rare chance of a poisonous potato
+Potato
+
+Beetroot
+Beetroot and beetroot seeds
+Beetroot seeds
+
+Nether Wart
+Nether wart (2 to 4, plus Fortune bonus, max 7)
+Nether wart
+
+How It Works
+
+Action
+Result
+
+Interact with a crop
+Harvests that single mature crop and replants it
+
+Sneak + interact
+Harvests and replants all connected mature crops of the same type (up to 512)
+
+Sneak + break a crop
+Harvests all connected mature crops of the same type (up to 512) without replanting
+
+Break a crop (no sneak)
+Normal vanilla behavior
+
+Notes
+
+- "Connected" means crops of the same type touching each other on the same level, in the four horizontal directions. Diagonal crops and crops at other heights are not included.
+
+- Holding bone meal while pressing interact works as normal and will not trigger a harvest.
+
+- Only fully grown crops are harvested. Immature crops in the area are left in place.
+
+- Replanted crops start again at the first growth stage.
+
+Feature Comparison
+
+Feature
+Vanilla Minecraft
+RB Smart Harvest
+
+Harvesting
+One block at a time
+Single, or up to 512 crops per action
+
+Replanting
+Manual
+Automatic, using seeds from drops or inventory
+
+Maturity Check
+None
+Only mature crops are harvested
+
+Fortune
+Supported
+Supported
+
+Creative Mode
+Manual replant
+Free replant, no item drops
+
+Harvest Feedback
+Standard break effects
+Custom particles and sound
+
+Xbox Achievements
+Enabled
+Enabled
+
+RB Crop XP Integration (Optional)
+
+For every crop it harvests, RB Smart Harvest sends a script event containing the dimension, crop position, crop type, and maturity. If the RB Crop XP addon is installed, it picks up the event and awards experience. If it is not installed, nothing happens and Smart Harvest works exactly the same.
+
+Download on CurseForge
+
+Download on MCPEDL
+
+Compatibility and Technical Notes
+
+- Minecraft Bedrock Edition: Works in Single-Player, LAN worlds, and Bedrock Dedicated Servers (BDS).
+
+- Performance: Large harvests are processed in small batches across

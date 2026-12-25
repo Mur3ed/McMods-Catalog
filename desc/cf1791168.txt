@@ -1,0 +1,86 @@
+IMMORTAL DOGS [ YS ] Your Dog. Your Ultimate Guardian.
+
+by YS Studio | v1.1 | Minecraft Bedrock 1.21.60+
+
+What if your loyal Minecraft dog could never die? Immortal Dogs [ YS ] transforms every tamed wolf into an unstoppable super dog. Forget about losing your companion to lava, fire, drowning, dangerous mobs or even the void. Your dog becomes immortal, stronger, faster and capable of protecting you wherever you go.
+
+But that's not all. Your dog can fight back against enemies, burn anything that attacks it and even create a protective aura that helps keep nearby players alive. Built entirely with JavaScript scripts, without replacing Minecraft's original wolf entity files.
+
+Your dog is no longer just a pet. It's your immortal bodyguard.
+
+IMMORTAL SUPER DOG POWERS
+
+Complete Damage Protection
+
+Your tamed dog gets Resistance V, providing complete protection against damage. Enemies, falls and dangerous environments can no longer defeat your loyal companion.
+
+Fire & Lava Immunity
+
+Fire and lava are no longer a threat. Your dog gets permanent Fire Resistance, allowing it to survive even in the Nether.
+
+Underwater Survival
+
+No more worrying about your dog drowning. Water Breathing keeps your companion safe underwater.
+
+Automatic Regeneration
+
+Your dog continuously receives Regeneration II, helping it recover automatically.
+
+Super Strength III
+
+Your dog becomes a powerful fighter with Strength III, making its attacks much stronger against hostile mobs.
+
+Super Speed II
+
+Your companion gets Speed II to move faster and keep up with you during your adventures.
+
+Enhanced Jump II
+
+Jump Boost II helps your dog jump higher and follow you across difficult terrain.
+
+THORNS ATTACKERS GET PUNISHED
+
+Think enemies can attack your immortal dog without consequences? Think again. When hostile entities attack your dog, the Thorns system retaliates by dealing 4 damage and setting the attacker on fire for 4 seconds. Your dog fights back automatically!
+
+PROTECTIVE AURA
+
+Your dog doesn't just protect itself. Every player within an 8-block radius receives Regeneration I and Resistance I. Stay close to your loyal companion and benefit from its protective powers.
+
+VOID RESCUE SYSTEM
+
+Worried about your dog falling into the void? The addon remembers its last safe position on solid ground. If your dog falls below Y -70, it gets teleported back to its last safe position. If no saved position is available, it attempts to teleport to a nearby player.
+
+AUTOMATIC SUPER DOG SYSTEM
+
+Automatic Detection: Every second, the addon checks for tamed wolves and automatically upgrades them.
+All Dimensions: Works in the Overworld, Nether and End.
+No Manual Activation: Tame a wolf and the addon automatically makes it an immortal super dog.
+Persistent Settings: Your addon settings are saved in the world.
+No Entity Replacement: Uses JavaScript scripts instead of replacing Minecraft's original wolf entity files.
+
+COMMANDS
+
+Cheats must be enabled to use these commands.
+
+/scriptevent ys:dogs status Displays current settings and the number of immortal dogs.
+/scriptevent ys:dogs on Enables the immortal dog system.
+/scriptevent ys:dogs off Disables immortality and removes its effects.
+/scriptevent ys:dogs aura on Enables the protective aura.
+/scriptevent ys:dogs aura off Disables the protective aura.
+/scriptevent ys:dogs thorns on Enables retaliation against attackers.
+/scriptevent ys:dogs thorns off Disables retaliation.
+
+HOW IT WORKS
+
+1) Install the Addon: Import the addon and activate its Behavior Pack in your world.
+
+2) Enable Required Experiments: Enable the required scripting support/experiments if your Bedrock version requires them.
+
+3) Tame a Wolf: Find a wolf and tame it using bones. The addon automatically detects your tamed dog.
+
+4) Enjoy Immortality: Your dog automatically receives all super powers. No items, crafting or manual activation required.
+
+5) Customize: Use the script event commands to control immortality, protective aura and Thorns independently.
+
+COMPATIBILITY
+

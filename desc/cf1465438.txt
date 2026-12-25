@@ -1,0 +1,47 @@
+Jump higher, move faster, and explore with freedom!
+
+The Double Jump Addon brings a seamless and satisfying double jump mechanic to Minecraft Bedrock Edition. Powered by the latest Script API, this addon is lightweight, lag-free, and designed specifically for Survival gameplay.
+
+Features
+
+Double Jump: Press jump in mid-air to launch yourself upwards.
+
+Wind Effects: distinct "Wind/Cloud" particle effects and sound design (Phantom Flap) for immersive feedback.
+
+Fall Damage Protection: Automatically grants Resistance when you double jump, ensuring you land safely from great heights.
+
+Momentum Canceling: Instantly cancels your downward velocity for a snappy, responsive feel.
+
+Survival Friendly: Balanced height (approx. 5 blocks) to assist exploration without breaking the game.
+
+Script Powered: No player.json file needed! Compatible with almost all other addons.
+
+How to Use
+
+Jump once to leave the ground.
+
+Release the jump button (Spacebar / A Button) briefly while in the air.
+
+Press jump again to trigger the boost!
+
+Note: You cannot "spam" the jump button to fly. The script intelligently detects when you touch the ground to reset your jump ability.
+
+Faq
+
+Q: Does this work on Realms?
+
+A: Yes! Since it uses the Script API, it is fully compatible with Realms and dedicated servers.
+
+Q: Will this conflict with other addons?
+
+A: No. This addon does not edit the player.json file, so it is compatible with weapon mods, armor addons, and custom biomes.
+
+Q: Can I use this in my modpack?
+
+A: Absolutely! Feel free to include this in your modpacks. A link back to this page is appreciated but not required.
+
+Credits
+
+Scripting: Powered by Minecraft Bedrock Script API (@minecraft/server)
+
+Creator: Crownbossyt

@@ -1,0 +1,65 @@
+ACTIVATION
+
+To activate the system, the player must hold a valid in-game tool, crouch and interact as if they were about to break a block. After doing this, a message will appear above the action bar indicating that the system is active. An important detail is that, if the player changes tools while the system is active, it will be automatically deactivated.
+
+ADD-ON FEATURES
+
+Tree Cut:
+
+This feature allows the player to fell an entire tree regardless of its size. It is fully compatible with other add-ons that add new trees, provided that the tree structure uses _log at the end of its trunk identifier and _leaves at the end of its leaf identifier.
+
+Vein Miner
+
+This feature allows the player to collect a large number of blocks at once while respecting the enchantments applied to the tool. The configured blocks are those that reasonably make sense to be collected in large quantities.
+
+Log peeler:
+
+This feature allows the player to peel (strip) multiple trunks simultaneously. It is compatible with other add-ons that include trunks whose identifiers contain the term "log" and their corresponding stripped versions containing the term "stripped".
+
+Crop Harvester
+
+This feature allows the player to harvest large areas of mature crops with a single click and group them at the clicked block to facilitate collection. The supported crops are:
+
+Wheat, Carrot, Potato, Beetroot, and Nether Fungus.
+
+WARNINGS
+
+Some warnings are implemented to clearly inform the player about what is happening and to indicate that the system has not broken, but rather that a configuration is missing.
+
+Tool
+
+The message "The tool (%s) is not configured in this add-on." indicates that the tool the player is trying to use to activate the system is simply not configured. Once configured, the message will no longer appear.
+
+Block
+
+The message "The block (%s) is not configured in this Add-on." indicates that the block the player is trying to use the feature on is not configured, but it can be easily added.
+
+Block for Tool
+
+The message "The block (%s) is not configured for any tool." indicates that the block is configured only with a drop, but no tool has been granted permission to break it.
+
+Drop
+
+The message "The block (%s) does not have a drop configuration." indicates that the block has a permitted tool to break it, but no drop has been defined, which will result in the loss of the block.
+
+Tool for Block
+
+The message "The current tool cannot be used to break this block. The correct tool is" indicates that everything is properly configured, but the player is using the wrong tool for that block.
+
+YouTube Guide
+
+ATTENTION
+
+If you like the add-on and want to use it in your game along with another add-on that introduces new tools or blocks, you can contact me on Discord, and I will create a free, compatible version of this add-on, or you can simply share your suggestions.
+
+Discord:
+
+Norveth Page Discord
+
+LANGUAGES
+
+Portuguese (BR)
+
+Spanish (ES)
+
+English (US)

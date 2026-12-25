@@ -1,0 +1,35 @@
+Go AFK and let the camera do the talking. AFK Director automatically switches to a cinematic camera the moment you stop moving orbiting, craning, and gliding around your character and the world around you. It looks like a movie trailer, not an idle screen.
+
+Features
+
+- 6 cinematic shot types orbit, crane rise, low dolly, side pendulum, high angle, and forward sweep picked randomly and rotated automatically
+
+- Smooth camera transitions eased movement between shots for a cinematic, film-like feel
+
+- Adjustable idle time set exactly how many seconds of inactivity trigger the cinematic (2 to 30 seconds)
+
+- Auto or Manual mode Auto triggers after idle time; Manual lets you enter and exit cinematic mode yourself with commands
+
+- Hard cut option prefer instant cuts between shots instead of smooth easing? Toggle it off in settings
+
+- HUD hidden automatically hotbar, health, and all UI elements disappear during the cinematic for a clean look
+
+- Instant exit move, sneak, or type /voxen:afkout to instantly return to normal gameplay
+
+Commands
+
+- /voxen:afktime open the AFK Director settings menu
+
+- /voxen:afk manually enter cinematic mode
+
+- /voxen:afkout manually exit cinematic mode
+
+How to Use
+
+PC & Mobile: Just stand still the cinematic starts automatically after your set idle time. Type /voxen:afktime to adjust the idle delay, switch between Auto and Manual mode, or toggle smooth camera on or off.
+
+In Manual mode, use /voxen:afk to start the cinematic anytime and /voxen:afkout to exit.
+
+Achievement Friendly?
+
+Yes fully achievement friendly. Use it without any worries.

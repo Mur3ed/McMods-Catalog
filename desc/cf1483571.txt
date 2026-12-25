@@ -1,0 +1,87 @@
+Shared Inventory, Health & XP System
+
+An advanced multiplayer synchronization system for Minecraft Bedrock Edition that automatically shares inventory, equipment, health, experience and potion effects between all players in the world.
+
+This addon creates a Shared Life / Shared Inventory gameplay experience, where every player is connected. If one player gains items, takes damage, gains XP, or receives an effect, it is instantly synchronized with all other players.
+
+The system also includes an advanced death detection system, Totem of Undying synchronization, and automatic restoration mechanisms to keep the world stable and balanced.
+
+Features
+
+- Shared inventory between all players
+
+- Shared armor and equipment synchronization
+
+- Health synchronization in real time
+
+- Shared experience system
+
+- Potion effects synchronized across all players
+
+- Totem of Undying detection and synchronization
+
+- Smart change detection system
+
+- Automatic cache optimization
+
+- Fully automatic system (no commands required)
+
+Advanced Death System
+
+When a player dies:
+
+- The death location is automatically detected
+
+- Coordinates are broadcast to all players
+
+- Dimension detection included:
+
+- Overworld
+
+- Nether
+
+- The End
+
+- Warning messages if death occurs in lava or the void
+
+- Automatic state restoration system
+
+Totem of Undying Support
+
+- Automatic detection when a totem activates
+
+- Totem consumption synchronized between players
+
+- Smart protection to prevent duplication or bugs
+
+Performance
+
+The system is designed to be highly optimized and stable, featuring:
+
+- Fast synchronization loop
+
+- Internal caching system
+
+- Error protection
+
+- Automatic recovery after player death
+
+Perfect For
+
+- Multiplayer Challenges
+
+- Hardcore Worlds
+
+- Shared Life Challenges
+
+- Cooperative Survival
+
+Compatibility
+
+Minecraft Bedrock Edition
+
+Works on:
+
+- Multiplayer Worlds
+
+- Realms

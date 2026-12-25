@@ -1,0 +1,75 @@
+Zen's Java PvP Official Public Release Version 1
+
+Java Editionstyle combat for Minecraft Bedrock. Time your swings, disable shields with an axe, and use your offhand to heal, throw a pearl, or place a block.
+
+Melee Combat
+
+- Weapon cooldowns with an on-screen attack indicator.
+
+- Falling crits, sword sweeps, and Sweeping Edge.
+
+- Java-style damage, knockback, sprint hits, player pushing, armor, Protection, and armor durability.
+
+- Shield blocking and axe disables, with a shield cooldown indicator.
+
+- Mace smashes with area knockback, plus spear jabs and lunge swaps.
+
+Offhand and Controls
+
+- Swap hands with /offhand or a configurable crouch shortcut.
+
+- Use blocks, food, drinkable potions, tridents, ender pearls, wind charges, snowballs, eggs, bottles o' enchanting, and TNT minecarts from your offhand.
+
+- Play left-handed or use Side Shield to change where your shield rests in first person.
+
+- Turn on the melee reach readout to see the distance of hits against other players.
+
+Projectiles, Explosions, and Survival
+
+- Java-style arrows, tridents, pearls, wind charges, and thrown potions.
+
+- Java-style explosion damage and knockback for crystals, anchors, beds, TNT, TNT minecarts, and creepers.
+
+- Water and lava wash away cobwebs.
+
+- Java-style XP orbs from bottles o' enchanting and player deaths.
+
+- Hunger, saturation, and regeneration changes, plus UHC support and golden heads.
+
+- Java-style death messages and scattered drops, with optional death coordinates in chat.
+
+Practice Tools
+
+- Regular Dummy Practice combos, crits, and knockback with /summon jpvp:dummy.
+
+- Shield Dummy Practice against a raised shield and test axe disables with /summon jpvp:shield_dummy.
+
+- Both dummies show hit damage. Right-click either one to change its armor.
+
+- The PvP bot moves and fights back using the add-on's combat rules.
+
+HUD and Personal Settings
+
+Use /config to change your own settings.
+
+- Armor and offhand displays, adjustable armor HUD placement, and optional enchantment glint.
+
+- Java-style hearts, armor icons, and status effect icons.
+
+- AppleSkin-style food previews with saturation and exhaustion displays.
+
+- Crosshair styles and colors, coordinates, and a Java-style debug screen.
+
+- Toggles for combat particles, heart animations, fire glow, food previews, and the custom HUD.
+
+World Settings for Operators
+
+Use /config world to change settings for everyone.
+
+- PvP Crystal PvP, instant crystal explosions, anchor PvP, entity cramming, and the optional three-block melee reach checker.
+
+- Combat timing Attribute swaps, spear lunge swaps, and the optional pearl-to-wind-charge quick switch.
+
+- Items and dimensions Ender pearls, Harming II arrows, locator maps, and access to the Nether and End.
+
+- Visuals Death lightning, death coordinates, device icons, and custom shield banners. Banners are off by default. Turning them on keeps third-person arms right-handed for everyone. Players can still choose either hand in first person.

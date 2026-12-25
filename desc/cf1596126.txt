@@ -1,0 +1,40 @@
+Better XP-Bank v1 is a Minecraft Bedrock addon designed to safely and efficiently store and manage experience. With this system, you can build your own XP bank using an interface block and connected tanks, allowing you to store experience for later use.
+
+The addon operates in two main modes:
+
+Extraction Mode: Takes experience from the player and stores it in the connected tanks.
+
+Dispense Mode: Returns stored experience to the player.
+
+The interface block is the heart of the system. It changes appearance depending on the active mode, making it easier to identify its function. To change the mode, simply interact with the block. By crouching and interacting with it, you can change the experience transfer rate between its different levels. This allows you to adjust how quickly the system saves or delivers XP.
+
+You can also interact with the experience tanks to view useful information, such as their stored XP and other status data. The system is designed to be intuitive, useful in survival mode, and highly practical for bases, experience farms, and technical worlds.
+
+Main Features
+XP storage system using connected tanks
+Mode switching between extraction and dispensing
+Transfer speed adjustment
+
+Information on stored XP when interacting with tanks
+
+Visual system for better block status identification
+Ideal for survival, farming, and light automation
+
+How to Use
+Place the interface block
+Interact with it to switch between extraction and dispensing
+Crouch and use the block to change the transfer speed
+Connect nearby tanks to expand storage capacity
+Interact with tanks to view their information
+
+Crafteos
+
+Ideal for
+Survival worlds
+XP farms
+Technical servers and worlds
+Players who want to save XP without losing it upon death
+
+I will soon try to implement a system that allows connecting XP farms directly to experience banks
+
+You don't need to activate experimental options, and I think that since it's an add-on that's not from the marketplace, it does remove achievements, but I honestly don't know for sure.

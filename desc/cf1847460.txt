@@ -1,0 +1,79 @@
+Addon developed by ADERUONS
+
+ABOUT
+
+Vision Utilities is a simple addon that gives you better vision in Minecraft Bedrock.
+
+It adds three tools you can switch on and off: Night Vision, Sneak Zoom and X-Ray. Everything is optional, and nothing changes until you turn it on.
+
+This addon is achievement-friendly, so achievements stay enabled as long as you don't turn on cheats in your world.
+
+FEATURES
+
+NIGHT VISION
+
+- Permanent night vision without particles. It comes back automatically if the effect disappears.
+
+SNEAK ZOOM
+
+- Zooms in smoothly while you sneak, and returns to normal when you stop.
+
+- Choose 1.5x, 1.75x or 2x zoom.
+
+X-RAY
+
+- Shows blocks through walls with a colored outline and an icon.
+
+- Ores: Coal, Copper, Iron, Gold, Redstone, Lapis Lazuli, Diamond, Emerald, Ancient Debris, Nether Quartz and Nether Gold.
+
+- Also finds Chests and Spawners.
+
+HOW TO USE
+
+- Type /vu:vision to open the menu.
+
+- Pick Night Vision, Sneak Zoom or X-Ray.
+
+- For Sneak Zoom, open Settings to choose the zoom level.
+
+- For X-Ray, open Ores to choose which ores to show, or switch Chest and Spawner On / Off.
+
+COMMANDS
+
+- /vu:vision - Main menu
+
+- /vu:nv - Night Vision On / Off
+
+- /vu:night vision - Night Vision On / Off
+
+- /vu:zoom - Sneak Zoom menu
+
+- /vu:xray - X-Ray menu
+
+- /vu:xray ores - X-Ray Ores menu
+
+INSTALLATION
+
+Download the .mcaddon file and open it with Minecraft. Then enable the behavior pack and resource pack on your world.
+
+REQUIREMENTS
+
+- Minecraft Bedrock 1.26.50 or newer.
+
+- No cheat or experimental toggle required.
+
+COMPATIBILITY AND KNOWN ISSUES
+
+- Not yet tested with other addons. If you try it with one, please tell me in the Comments tab whether it works.
+
+- X-Ray searches up to 16 blocks around you. Its markers are hidden entities, so their number is limited to keep the game smooth.
+
+CREDITS
+
+Created by Aderuons.
+
+License: You may include this addon in modpacks and videos with credit. Do not re-upload it as your own.
+
+Tiktok: https://tiktok.com/@aderuons5
+
+How to report: Report bugs in the Comments. Please include your Minecraft version and what you were doing.

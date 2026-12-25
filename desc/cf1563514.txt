@@ -1,0 +1,37 @@
+About Custom Chat Rank
+
+Custom Chat Rank is a Minecraft Bedrock Add-On that adds a rank prefix system to your server's chat. Each player will automatically have their rank icon displayed before their name whenever they send a message, making it easy to identify roles at a glance.
+
+Make sure you have enabled the following experimental features:
+
+Important: Custom Chat Rank requires Beta APIs (experimental mode). It is not compatible with Realms due to Mojang's limitations. Works best on dedicated servers, VPS, and singleplayer worlds.
+
+Type this command to access the rank configuration menu!
+
+What's new in v0.2?
+
+1.) No longer using "Stick" to open the rank configuration, a new configuration item is now available!
+
+2.) A slight change to the appearance of the rank icon, and some new rank additions!
+
+See more in the video:
+
+v0.2.1 - Minor Fix Update
+
+Fixed an issue where the action bar appeared when using any item, now it only shows for the configuration item.
+
+Important Tips
+
+If your server experiences chaos such as rank abuse by a player you gave access to, you can also revoke that access with this command:
+
+Example:
+
+Credit
+
+This addon is a collaboration project.
+
+- Vairon JSON & JavaScript Coder
+
+- Darezk Rank Icon Designer
+
+Note: This addon requires experimental mode to work properly!

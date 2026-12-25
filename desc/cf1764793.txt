@@ -1,0 +1,29 @@
+What it does
+
+The debug stick from Java Edition, working in Minecraft: Bedrock Edition. One special stick lets you change the block states of almost any block in the game rotate stairs, power or unpower components, switch modes without commands, plus a Block Viewer that shows everything about the block you are looking at.
+
+Features
+
+- Tap a block to cycle through the values of the currently selected block state.
+
+- Long-press a block to choose which block-state property the stick edits.
+
+- Sneak + tap a block to open the Block Viewer: block ID, coordinates, matter state, redstone power level (015), all property states, and block tags.
+
+- Works on vanilla blocks with editable states no commands needed after you have the stick.
+
+- No experimental toggles required, and achievements stay enabled.
+
+How to use
+
+- Import the .mcpack and activate the behavior pack in your world.
+
+- Get the stick: /give @s sepworks:debug_stick
+
+- Tap blocks to cycle states, long-press to pick a property, sneak + tap to inspect a block.
+
+Compatibility
+
+- Minecraft: Bedrock Edition 1.26.50 or newer (game version 26.50).
+
+- Single player and multiplayer. No Beta APIs, no experimental features needed.

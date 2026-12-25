@@ -1,0 +1,83 @@
+# Heart Containers
+
+Expand your survival health bar from 10 hearts all the way up to **30 Hearts**! **Heart Containers** brings classic RPG Heart Containers, Bottled Heart sharing, Boss Heart Shard drops, and an optional **Lifesteal SMP Mode** to Minecraft Bedrock Editionbalanced for pure Survival and 100% achievement-friendly.
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+` (including `26.60+`)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **Permanent Max Health Expansion:** Craft and consume **Ruby Heart Containers** to gain **+2 Max Hearts** per container up to **20 Hearts**, then craft **Crystal Heart Containers** to unlock Mastery and push your health bar up to **30 Hearts (60 HP)**.
+
+- **Boss & Elite Drops:** Slaying major bosses rewards **Heart Shards** and bonus **Ruby Heart Containers** so exploration and boss fights directly power up your character.
+
+- **Bottled Heart Sharing:** Use the **Heart Extractor** to safely bottle **2 of your Max Hearts** into a **Bottled Heart** itemgift extra hearts to friends, store spares in chests, or trade them in multiplayer.
+
+- **Optional Lifesteal SMP Mode:** Keep all earned hearts on death by default, or toggle **Lifesteal SMP Mode** in the Heart Console (singleplayer or world operators) so PvP kills steal **+2 Max Hearts** and deaths drop a **Bottled Heart**.
+
+- **Heart Console UI:** **Sneak + Use** any Heart item (or Use a **Heart Shard**) to open the **Heart Containers Console** to view your stats, toggle ActionBar updates and particle effects, or configure Lifesteal rules.
+
+---
+
+## How to Use
+
+| Item | Action | Effect |
+
+| :--- | :--- | :--- |
+
+| **Ruby Heart Container** | **Use** (Right-Click / Tap) | Permanently adds **+2 Max Hearts** (up to **20 Hearts**) and heals 2 hearts |
+
+| **Crystal Heart Container** | **Use** (Right-Click / Tap) | Unlocks **30-Heart Mastery** and adds **+2 Max Hearts** (up to **30 Hearts**) |
+
+| **Heart Extractor** | **Use** (Right-Click / Tap) | Extracts **2 Max Hearts** into a **Bottled Heart** item (minimum 10 Hearts) |
+
+| **Bottled Heart** | **Use** (Right-Click / Tap) | Restores **+2 Max Hearts** up to your cap, or grants **Absorption II + Regen II** if at cap |
+
+| **Any Heart Item** | **Sneak + Use** | Opens the **Heart Containers Console** |
+
+---
+
+## Items, Boss Drops & Crafting
+
+| Item | Max Cap / Stack | How to Obtain |
+
+| :--- | :--- | :--- |
+
+| **Heart Shard** | Stack `64` | Crafted, or dropped by Ender Dragon (`4`), Wither (`3`), Warden (`3`), Elder Guardian (`2`), Evoker & Ravager (`1`, 50% chance) |
+
+| **Ruby Heart Container** | Up to `20` Hearts (`16` stack) | Crafted, or dropped by Ender Dragon (`1`) & Wither (`1`) |
+
+| **Crystal Heart Container** | Up to `30` Hearts (`16` stack) | Crafted using a Ruby Heart Container, Diamonds, Amethyst, Blaze Powder & Ghast Tear |
+
+| **Heart Extractor** | `64` Durability (Gold Ingot repair) | Crafted with Iron, Gold, Redstone, Glass Bottle & Heart Shard |
+
+| **Bottled Heart** | Stack `16` | Extracted with a Heart Extractor, or dropped on death in Lifesteal SMP Mode |
+
+![Heart Containers Crafting Recipes](recipes_preview/recipes_grid.png)
+
+---
+
+## Installation
+
+1. Download **`heart-containers.mcaddon`**.
+
+2. Open the `.mcaddon` file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+3. In **World Settings Add-Ons**, activate **both** **Heart Containers BP** and **Heart Containers RP**.
+
+4. Leave all **Experimental** toggles **OFF**no experiments or cheats are needed!
+
+---
+
+## Compatibility & FAQ
+
+- **Are Achievements preserved?** Yes! Heart Containers uses zero experimental toggles and works in pure Survival with Allow Cheats turned OFF.
+
+- **Do I lose my extra hearts when I die?** By default, **no**you keep all your earned Heart Containers on death. If you want Lifesteal SMP stakes, a world operator (or solo

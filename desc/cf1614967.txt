@@ -1,0 +1,51 @@
+Description
+
+Hardcore Cheat is a simple Minecraft Bedrock add-on that allows you to execute commands through an easy-to-use UI by using an Amethyst Shard.
+
+Simply hold an Amethyst Shard, use it, type your command, and execute it instantly without opening the chat.
+
+To prevent abuse, several dangerous commands are blocked by default.
+
+Features
+
+Simple command input UI
+
+Activated with a vanilla Amethyst Shard
+
+Supports commands with or without "/"
+
+Lightweight and easy to use
+
+No custom items required
+
+Multiplayer compatible
+
+Safe command restrictions
+
+Blocked Commands
+
+For safety reasons, the following commands are disabled:
+
+gamemode
+
+summon
+
+fill
+
+kill
+
+clone
+
+setblock
+
+tp
+
+teleport
+
+execute
+
+Requirements
+
+Minecraft Bedrock Edition 1.21.100+
+
+Enable Beta APIs / Script API when creating or editing your world.

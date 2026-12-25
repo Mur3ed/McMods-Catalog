@@ -1,0 +1,52 @@
+Throw a party in your world. See it in action on Instagram.
+
+Use a stick or music disc on a plushie to make mobs and players within 16 blocks dance. Disc music loops until the party stops. The remote adds bounce-only and circular movement modes.
+
+Crafting
+
+Craft the Creeper Plushie at a crafting table with seven Lime Wool and one Gunpowder.
+
+Can be crafted using Lime Wool and Gunpowder:
+
+Remote controls
+
+Craft a Plushie Party Remote with an iron ingot above redstone dust above a stone button in one vertical column at a crafting table. It is also in Creative under Items.
+
+Use it in the air to control the nearest plushie within 16 blocks, or directly on a plushie to select that one.
+
+Bounce: Bounce and squash in place, without rotation or circular movement.
+
+Spin + bounce: Bounce while circling the plushie. It does not pull mobs closer.
+
+Stop: End that plushie's party and music.
+
+To orbit with disc music, start with the disc, then choose Spin + bounce. Mode changes keep the current track playing. Players are not moved around the circle. Normal mob AI stays enabled, so hostile mobs can still attack.
+
+In-game guidebook
+
+Each player receives a Plushie Party Guidebook once per world on their first join with the add-on. Use it for crafting grids, controls, remote modes, music discs, and custom music instructions.
+
+Need a replacement? Craft one book with one lime dye at a crafting table, or find it in Creative under Items. Reading it on an active plushie does not stop the party.
+
+Add your own music
+
+A stick or the remote plays party_music.ogg from the pack. It ships silent, so you can replace it with your own song.
+
+- Get the song from example from this video and cut off the first 0:23, so the song starts at 0:23.
+
+- Convert it to .ogg. Minecraft Bedrock can't play .mp3 files.
+In Audacity (free): open the song, choose Tracks Mix Mix Stereo Down to Mono so the music fades with distance, then File Export Audio as Ogg Vorbis named party_music.ogg.
+
+- Rename plushie_party.mcaddon to plushie_party.zip, open it, and replace RP/sounds/re_plushie_party/party_music.ogg with your file.
+
+- Rename it back to .mcaddon and open it to import.
+
+- Fully restart Minecraft. New sounds only load after a restart, not a world reload.
+
+Have fun!
+
+*music is not included
+
+This feature is also coming soon to Red Eagle's Furniture in upcoming new year update:
+
+https://www.minecraft.net/en-us/marketplace/pdp?id=9148398a-a6e8-41c8-ad8d-5126c4d4ef78

@@ -1,0 +1,109 @@
+JavaCommands: World Border & Team System
+
+JavaCommands brings essential Java Edition utility commands to Minecraft Bedrock with 75% accuracy. This update introduces a fully functional World Border and a private Team Messaging system, all integrated into a powerful Team Management engine.
+
+Features:
+
+World Border
+
+A complete reproduction of the Java Edition world border, including smooth movement and dimension scaling.
+
+- Smooth Transitions: Set the border to shrink or grow over a specific amount of time.
+
+- Nether Scaling: The border automatically scales by 1/8th in the Nether, ensuring your portals always stay within safe bounds.
+
+- Proximity Warnings: Get action-bar alerts when you are near the edge.
+
+- Dynamic Damage: Configurable damage-per-second and "safe buffers" for players outside the boundary.
+
+- Visual Boundaries: Vertical particle walls appear as you approach the edge to guide your path.
+
+Team System
+
+Manage players and mobs with professional tools.
+
+- Friendly Fire: Toggle PVP protection and knockback nullification per team.
+
+- Global Chat: Automated formatting with Team Colors and Display Names.
+
+- Mob Integration: Add mobs to teams! They will ignore friendly targets.
+
+- Smart Creepers: Teammate Creepers will auto-cancel their explosion if you are in the blast zone.
+
+Team Communication & Chat
+
+Enhance your team-based gameplay with dedicated chat tools.
+
+- Team Messaging: Use /mc:teammsg <message> or the shortcut /mc:tm to speak privately to your teammates.
+
+- Global Formatting: Chat is automatically formatted to show your Team Display Name and custom Team Color.
+
+- Friendly Fire Logic: Advanced PVP protection that prevents teammates from hurting each other (including knockback nullification).
+
+Smart Team AI
+
+- Mob Teammates: Add mobs to teams! They will not target other teammates.
+
+- Creeper Safety: Team-affiliated Creepers will automatically "de-ignite" if they are about to blow up a teammate.
+
+- Auto-Cleanup: The system automatically removes mobs from team data when they die to keep your world lag-free.
+
+Guide & Commands:
+
+World Border Setup
+
+- Set the Center: Move to your desired center point and type:
+
+/mc:worldborder center n 0 0 ~ ~
+
+- Set the Size: To set a 100-block diameter immediately:
+
+/mc:worldborder set n 100
+
+- Timed Shrink: To shrink the border to 10 blocks over 60 seconds:
+
+/mc:worldborder set n 10 60
+
+Team Management
+
+Use these commands to organize your players and entities.
+
+- Create a Team: /mc:team add <name>
+
+- Join a Team: (Adds yourself or entities to a team)
+
+/mc:team join <teamName> n n <selector>
+
+(Example: /mc:team join Blue n n @p)
+
+- Modify Team Style:
+
+/mc:team modify <teamName> color <color>
+
+/mc:team modify <teamName> displayName <CustomName>
+
+- Toggle Friendly Fire:
+
+/mc:team modify <teamName> friendlyfire <true|false>
+
+Team Messaging
+
+Simply type /mc:tm Hello team! to send a message. Only players on your team will see the formatted prefix.
+
+[Knights] Steve: Hello team!"]
+
+Permissions & Terms of Use
+
+* PUBLIC SERVERS: You are allowed and encouraged to use this on public servers and realms!
+
+* MEDIA: You may showcase this in videos (please provide a link to this page).
+
+* RE-POSTING: Do not re-upload these files to other websites or "Addon Apps."
+
+* STEALING: Do not claim these scripts as your own or remove the internal credit console logs.
+
+REQUIREMENTS:
+
+- YOU MUST TURN ON BETA API IN ORDER FOR THE ADDON TO WORK!
+
+- Your Minecraft Version must be 1.21.100 and above.

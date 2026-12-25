@@ -1,0 +1,77 @@
+# Storage Drawers
+
+**Storage Drawers** brings clean, high-capacity bulk item storage to Minecraft Bedrock survival worlds. Replace massive walls of double chests with sleek, craftable **Storage Drawers** holding up to **131,072 items** in a single blockcomplete with 1-tap deposit and withdrawal, a **Drawer Controller** that auto-dumps your entire inventory into nearby drawers, a **Drawer Key** for locking filters, and a **Void Upgrade** to handle farm overflow.
+
+* **Minecraft Version:** Bedrock Edition `26.70+`
+
+* **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+* **Multiplayer & Realms:** Fully supported
+
+* **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+## Features
+
+* **4 Balanced Survival Tiers:**
+
+* **Oak Storage Drawer** Holds up to **2,048 items** (32 stacks). Crafts **2 drawers** per recipe so you can start organizing right away.
+
+* **Iron Storage Drawer** Holds up to **8,192 items** (128 stacks).
+
+* **Diamond Storage Drawer** Holds up to **32,768 items** (512 stacks).
+
+* **Netherite Storage Drawer** Holds up to **131,072 items** (2,048 stacks) and resists creeper and TNT explosions.
+
+* **Instant 1-Tap Deposit & Withdraw:**
+
+* **Interact holding an item** to deposit that stack into the drawer.
+
+* **Sneak + Interact holding an item** to deposit **every matching stack** from your entire inventory at once.
+
+* **Interact with an empty hand** to withdraw **1 full stack** directly into your inventory.
+
+* **Sneak + Interact with an empty hand** to open the **Drawer Management Console**, where you can view exact counts, withdraw custom amounts, deposit all matching items, or toggle Lock Mode.
+
+* **Drawer Controller Network (12-Block Radius):**
+
+* Place a **Drawer Controller** anywhere in your storage room to link every Storage Drawer within **12 blocks** in all directions.
+
+* **Sneak + Interact** the Controller to **auto-dump your entire inventory** into all matching linked drawers in a single tap.
+
+* **Interact with an empty hand** to open the **Drawer Controller Network** menu, browse every stored item type across your room, and withdraw stacks remotely.
+
+* **Drawer Key (Visual Lock Mode):**
+
+* Use the **Drawer Key** on any drawer to lock it to its current item type. Locked drawers display a **golden padlock icon** on their front face and remember their assigned item even when emptied to 0.
+
+* **Void Upgrade (Overflow Protection):**
+
+* Use a **Void Upgrade** on any drawer to install automatic overflow voidingideal for cobblestone generators, mob farms, and bulk mining where excess items should be safely destroyed once full.
+
+* **Built-In Item Safety:**
+
+* Automatically blocks enchanted gear, renamed items, damaged tools, and container items (like Shulker Boxes and Bundles) from being inserted so you never accidentally lose custom item data.
+
+## How to Use
+
+1. **Craft & Place:** Craft **Oak Storage Drawers** at a Crafting Table and place themthe drawer front automatically faces you.
+
+2. **Deposit Items:** Hold any stackable resource (like Cobblestone, Iron Ingots, or Coal) and interact with the drawer to store it. Sneak while interacting to dump all matching stacks from your inventory.
+
+3. **Withdraw Items:** Interact with an empty hand to pull out a full stack, or Sneak + Interact with an empty hand to withdraw a custom amount.
+
+4. **Lock & Upgrade:** Use a **Drawer Key** on a drawer to lock its item filter, or apply a **Void Upgrade** to destroy overflow once full.
+
+5. **Link with a Drawer Controller:** Place a **Drawer Controller** within 12 blocks of your drawers. Sneak + Interact it after a mining trip to sort your whole inventory in one click.
+
+## Items & Crafting Recipes
+
+| Block / Item | Capacity / Role | Key Ingredients |
+
+| ----- | ----- | ----- |
+
+| **Oak Storage Drawer (x2)** | 2,048 items (32 stacks) | 6 Oak Planks + 2 Sticks + 1 Chest |
+
+| **Iron Storage Drawer** | 8,192 items (128 stacks) | 4 Iron Ingots + 4 Oak Planks + 1 Oak Storage Drawer |
+
+| **Diamond Storage Drawer** | 32,76

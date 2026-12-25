@@ -1,0 +1,173 @@
+Does the constant horde of hostile mobs make exploring caves or building at night a stressful chore? If so, you'll love this addon!
+
+This addon significantly reduces the spawn rate of hostile mobs by giving them a chance to be instantly removed when they spawn. By default, Monster and Raid mobs have a 50% chance to despawn, effectively cutting their numbers in half. This means you can explore and build with far fewer interruptions from dangerous creatures.
+
+You can fine-tune every aspect of the experience. Use the in-game commands to set reduction chances from 0% to 100%, add custom mobs to categories like Animal or Creature, or blacklist specific mobs you never want to be affected. It's a perfect balance for players who want a more peaceful world without completely turning off the game's difficulty.
+
+Key Features
+
+Slash Commands (/mobreducer:help, /mobreducer:config, etc.) that work without enabling cheats
+
+Fully customizable reduction chances from 0% to 100%
+
+Five distinct mob categories: Monster, Raid, Animal, Creature, and Blacklist, each toggleable independently
+
+Multi-list protection ensures a mob can only belong to one category at a time
+
+Blacklist system to exclude specific mobs (slimes, magma cubes, and ALL bosses are excluded by default)
+
+Custom lists allowing any mob ID to be added to the Animal or Creature categories
+
+Multilanguage interface supporting English, Spanish, Portuguese, French, and Italian with per-player language persistence
+
+How It Works?
+
+When a mob spawns, the addon checks its category (Monster, Raid, Animal, or Creature). If the mob qualifies and is not on the blacklist, it has a configured chance to be instantly despawned and removed from the world. This check happens every 20 ticks.
+
+Blacklist Priority:
+
+- The blacklist has MAXIMUM PRIORITY. Any mob on the blacklist will NEVER be reduced.
+
+- Default blacklist includes slimes, magma cubes, slime variants from several addons, and ALL bosses (Wither, Ender Dragon, Warden, and many addon bosses).
+
+Customization & Extra Features:
+
+- Custom Animal/Creature Lists: Add any mob ID from other addons to be treated as an Animal or Creature.
+
+Command Overview
+
+Command
+Description
+Permission
+
+/mobreducer:help
+Shows all available commands
+Anyone
+
+/mobreducer:config
+Shows current configuration
+Anyone
+
+/mobreducer:monsterreduce <0-100>
+Set MONSTER reduce chance
+Admin
+
+/mobreducer:raidreduce <0-100>
+Set RAID reduce chance
+Admin
+
+/mobreducer:animalreduce <0-100>
+Set ANIMAL reduce chance
+Admin
+
+/mobreducer:creaturereduce <0-100>
+Set CREATURE reduce chance
+Admin
+
+/mobreducer:animaladd <id>
+Adds a custom mob to animal list
+Admin
+
+/mobreducer:animalremove <id>
+Removes a mob from animal list
+Admin
+
+/mobreducer:animallist
+Shows all animals
+Anyone
+
+/mobreducer:creatureadd <id>
+Adds a custom mob to creature list
+Admin
+
+/mobreducer:creatureremove <id>
+Removes a mob from creature list
+Admin
+
+/mobreducer:creaturelist
+Shows all creatures
+Anyone
+
+/mobreducer:blacklistadd <id>
+Adds a mob to blacklist
+Admin
+
+/mobreducer:blacklistremove <id>
+Removes a mob from blacklist
+Admin
+
+/mobreducer:blacklist
+Lists all blacklisted mobs
+Anyone
+
+/mobreducer:welcome <enable/disable>
+Toggles welcome message
+Admin
+
+/mobreducer:language <es/en/pt/fr/it>
+Changes display language
+Anyone
+
+/mobreducer:reset
+Resets to default settings
+Admin
+
+Mob Category Details
+
+Category
+Includes
+Default Rate
+
+Monster
+monster, infected, hoglin families (excludes illager, witch, ravager)
+50%
+
+Raid
+illager, ravager, witch families
+50%
+
+Animal
+animal family (cows, pigs, sheep, etc.) and custom IDs
+0%
+
+Creature
+villager, wandering_trader families, golems, allays, and custom IDs
+0%
+
+Blacklist
+Slimes, magma cubes, slime variants, and ALL bosses
+Maximum Priority
+
+Default Configuration
+
+Category
+Setting
+Value
+
+MONSTER
+Reduce Chance
+50%
+
+RAID
+Reduce Chance
+50%
+
+ANIMAL
+Reduce Chance
+0%
+
+CREATURE
+Reduce Chance
+0%
+
+GENERAL
+Welcome Message
+Enabled
+
+GENERAL
+Default Language
+English
+
+Compatibility
+
+Works with vanilla Minecraft mobs 

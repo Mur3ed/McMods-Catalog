@@ -1,0 +1,53 @@
+Evil Crawling Thing Bedrock Edition
+
+(Yes, THE crawling thing from Garry's Mod now on Bedrock)
+
+Something with too many legs is crawling in the dark. It sees you, hears you, and smells the trail you left. It closes the distance at 27 blocks a second, coils a leg around you, and drags you off somewhere quiet to eat you. A faithful port of the Garry's Mod addon Evil Crawling Thing by Xander P. (xandwrp), brought to Minecraft Bedrock Edition by iR3DN4X: the whole Java Edition mod, ported to Bedrock, everything included.
+
+A POWERFUL DEVICE IS NEEDED
+
+Evil Crawling Thing is heavy. Every one of a crawler's 8 to 12 legs is worked out live, many times a second, and drawn as its own piece, so a single crawler is far more work for your device than any vanilla mob.
+
+- Play it on a PC, a console, a good phone or a good tablet. Those handle it well.
+
+- It will lag heavily on slower devices (older or budget phones and tablets), especially with several crawlers at once.
+
+- At most 10 crawlers can exist at once by default, however they come (spawn items, commands, eggs, natural spawns). If your device struggles, lower it: /crawlerset max_crawlers 5. On a strong device you can raise it, at your own risk: more than 10 at once is heavy even for a good PC. 0 removes the limit.
+
+- One big crawler (/crawlersize 10) runs fine on its own; many big ones at once do not.
+
+HORROR & ARACHNOPHOBIA WARNING
+
+This add-on is built to scare you. Please read before installing. The crawler is not a blocky vanilla mob: its 8 to 12 legs are worked out by live inverse kinematics, so it twitches, scurries and plants every foot like something alive the exact kind of movement arachnophobia responds to. It also:
+
+- hunts you by sight, by sound and by scent; hiding behind a wall doesn't wipe your trail;
+
+- is fast it darts at up to ~27 blocks per second, faster than any sprint;
+
+- clings to walls and ceilings and drops on you from above;
+
+- grabs you you have a few seconds to fight free before it drags you off and eats you (with plenty of blood);
+
+- spawns in the dark everywhere caves, the Nether, the End and its eggs turn up in hidden corners.
+
+There is no "cute mode." If that's a problem for you or the people you play with, start with /crawlerset attack_players 0 (it leaves players alone), /crawlerset natural_spawns 0 (no wild spawns) or /crawlerset spawn_chance 25 (rarer). You have been warned.
+
+You hear it before you see it: a skittering, clicking rush somewhere in the dark. Then it's in front of you a knot of flesh-coloured legs, every one of them moving on its own.
+
+Evil Crawling Thing adds a procedurally animated predator that thinks. It roams, listens, sniffs out trails, stalks, hunts and chases with a real state machine; it remembers where it last saw you, routes around walls, forces doors, squeezes through vents, leaps gaps, and tears through glass and wood when it's after you. When it's hurt it runs and hides and comes back. Hurt it enough and it snaps into a burning rage. Beat it down in that rage and you can knock it out and finish it.
+
+It's the Garry's Mod crawler, line for line: the same legs grown from the same seeds, the same brain, the same numbers the same as the Java Edition mod.
+
+How it plays
+
+In survival, it's a predator. A crawler spawns in the dark (or hatches from an egg hidden in some corner) and goes hunting:
+
+- It finds you. It catches sight of you, hears your footsteps, doors and explosions, or picks up the scent trail you leave behind, and follows it.
+
+- It closes in. Darting and freezing, stopping to stare, then rushing: along floors, up walls, across ceilings, through vents and doors.
+
+- It grabs you. A wind-up, a lunge, and a leg coils around you. Mash JUMP (the jump button on a touch screen) to fight free before the bar runs out.
+
+- If it wins, it bites and carries you somewhere quiet to eat you, a bite at a time unless a friend hurts it first, which makes it drop you and run.
+
+- You fight back. Hit it and it runs and hides, then comes b

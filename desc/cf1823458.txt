@@ -1,0 +1,67 @@
+# Arcane Enchantments
+
+Enchant your gear with 43 new abilities using a craftable 3D Arcane Enchantment Table. Pay XP levels, pick an enchantment, and your item glows like any enchanted item.
+
+**Highlights**
+
+- Custom 3D Arcane Enchantment Table with a magical particle aura
+
+- 43 new enchantments for pickaxes, axes, shovels, hoes, shears, swords, bows, armor, boots, fishing rods, tridents, maces, elytra and shields
+
+- Vein Miner + Auto Smelting: the whole vein is smelted as it breaks (diamond ore drops diamonds, iron drops ingots)
+
+- Costs XP levels, deducted when you enchant, with your level shown at the bottom of the screen near a table
+
+- Enchanted items glow with the normal enchantment glint
+
+- Arcane Codex: a glowing guide book given when you join the world, with every enchantment listed under headings
+
+- Craftable in survival
+
+CRAFT THE TABLE (at a crafting table)
+
+Amethyst Shard | Book | Amethyst Shard
+
+Diamond | Obsidian | Diamond
+
+Obsidian | Obsidian | Obsidian
+
+ENCHANT AN ITEM
+
+1. Place the Arcane Enchantment Table.
+
+2. Hold the item you want to enchant.
+
+3. Right-click the table and choose an enchantment.
+
+4. The XP level cost is deducted and the item glows.
+
+Your XP level shows at the bottom of the screen near a table, and a red cost appears when you spend levels.
+
+HOW ENCHANTMENTS ACTIVATE
+
+- Passive (Night Sight, Vitality, Swiftstep, etc.): work while the item is held or worn.
+
+- Use (Recall, Summoner): right-click with the item.
+
+- Mining (Vein Miner, Lumberjack, Blast Mining, etc.): trigger when you break a block.
+
+VEIN MINER + AUTO SMELTING
+
+Put both on the same pickaxe and break an ore:
+
+- Iron, Gold, Copper ore -> ingots
+
+- Ancient Debris -> netherite scrap
+
+- Diamond, Emerald, Coal, Lapis, Redstone, Quartz ore -> the gem/item itself
+
+- Stone -> stone
+
+ARCANE CODEX Guide
+
+- You get one when you enter the game (if you don't already carry one).
+
+- Right-click it to open the guide and pick a heading.
+
+- Lost it? Run /scriptevent arcane:codex for a new one.

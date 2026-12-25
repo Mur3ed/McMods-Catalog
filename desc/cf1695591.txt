@@ -1,0 +1,142 @@
+This add-on requires Beta APIs to function.
+
+Good news!
+
+I originally thought my add-ons required the Beta APIs, but I recently discovered this while testing something else.
+I removed the Beta API dependency and re-tested all of my add-ons, and everything still works normally.
+So it looks like the Beta APIs aren't actually required after all!
+
+Guardian Gear
+
+A Minecraft Bedrock Edition addon that introduces four legendary armor pieces with powerful abilities focused on exploration, survival, and combat.
+
+Features
+
+Guardian Helmet
+
+The Guardian Helmet adapts to changing environments.
+
+- Grants Conduit Power while underwater
+
+- Grants Night Vision during nighttime
+
+- Functions as a normal helmet during the day
+
+Barrier Chestplate
+
+An advanced defensive chestplate designed to protect players from ranged threats and extreme heat.
+
+- Completely blocks projectile damage
+
+- Generates barrier effects when blocking projectiles
+
+- Activates a fire barrier when touching lava or fire
+
+- Grants temporary immunity to fire-related damage
+
+Soulguard Leggings
+
+A Nether-focused armor piece infused with soul energy.
+
+- Completely removes the Wither effect
+
+- Immune to damage from Withers
+
+- Immune to damage from Wither Skeletons
+
+- Negates Soul Sand slowdown
+
+- Generates soul-themed particle effects
+
+Rescue Boots
+
+A unique fall-protection system that automatically creates emergency platforms.
+
+- Activates when footing is lost
+
+- Will not activate when intentionally jumping
+
+- Creates temporary glass platforms beneath the player
+
+- Generates support blocks in front, below, and behind the player
+
+- Blocks automatically disappear after a few seconds
+
+- Completely negates fall damage
+
+Full Set Bonus
+
+Wearing all four Guardian Gear armor pieces grants:
+
+- Resistance I
+
+Armor Set
+
+Item
+Identifier
+
+Guardian Helmet
+guardian-gear:guardian_helmet
+
+Barrier Chestplate
+guardian-gear:barrier_chestplate
+
+Soulguard Leggings
+guardian-gear:soulguard_leggings
+
+Rescue Boots
+guardian-gear:rescue_boots
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21+
+
+- Script API enabled
+
+- Resource Pack
+
+- Behavior Pack
+
+Installation
+
+- Import the Resource Pack.
+
+- Import the Behavior Pack.
+
+- Enable both packs in your world.
+
+- Enable any required experimental options for your Minecraft version.
+
+- Start your adventure with Guardian Gear.
+
+Included Effects
+
+Barrier Chestplate
+
+- Projectile Shield
+
+- Fire Barrier
+
+- Electric Spark Effects
+
+Soulguard Leggings
+
+- Wither Purification
+
+- Soul Flame Effects
+
+- Soul Sand Mobility Enhancement
+
+Rescue Boots
+
+- Emergency Platform Generation
+
+- End Rod Visual Effects
+
+- Fall Damage Protection
+
+Guardian Helmet
+
+- Night Vision Support
+
+- Underwater Adaptation

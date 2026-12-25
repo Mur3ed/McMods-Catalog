@@ -1,0 +1,27 @@
+Killstreak Bounty
+A PvP progression addon for Minecraft Bedrock: track kills and deaths, build killstreaks, put bounties on players, and reward the ones who take them down.
+Features
+Live tracking of Kills, Deaths, and current Killstreak per player (via the Scoreboard)
+Server-wide alerts the moment a player's killstreak hits 10 or more - everyone sees who's on a rampage
+Steady rewards while a streak holds: 1 Netherite Ingot every minute, automatically, for as long as you stay alive
+Killstreak-ending bounty: whoever ends another player's active killstreak is rewarded with a random amount of Money (1009,800)
+Operator-placed bounties: mark any online player as a target with /killstreak:setbounty - when someone takes them out, the whole server finds out
+Commands
+|Command |Permission |What it does |
+|-----------------------|--------------|---------------------------------------------------|
+|/killstreak:setbounty|Operators only|Opens a menu to mark an online player with a bounty|
+In-game messages
+Reaching a killstreak (10+):
+[KILL STREAK ALERT] PlayerName has X Killstreak!
+Ending someone's active killstreak:
+KillerName ENDED VictimName'S KILLSTREAK
+Ending a bounty specifically:
+VictimName ENDED BOUNTY BY KillerName
+Requirements
+Minecraft Bedrock 1.21.120+
+No experimental toggles required
+Uses a scoreboard objective named Money - if you don't already have one, the addon creates it automatically
+Notes
+Behavior pack only - no resource pack or textures required
+Works great alongside other Scoreboard-based economy addons that also use the Money objective
+Made by HRCX Team.

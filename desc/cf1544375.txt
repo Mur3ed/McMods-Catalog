@@ -1,0 +1,116 @@
+Don't forget to checkout GU Official Site at gamingudu.org for older versions & more info regarding the add-on
+
+Adha Craft is a Minecraft Bedrock addon designed for players who want a butcher-style gameplay experience. It introduces realistic butchery features that make processing mobs more immersive and engaging. Equip your butcher knife, manage your own farm, and bring a new layer of survival gameplay into your world.
+
+Thanks for 100K downloads
+
+What's new in v5.0 Stable
+** No longer requires Experimental Toggles just enable the addon and play **
+
+Blocks:
+
+- Added an animal carcass block for decoration
+
+- Added a new tool icon on the Carcass Hanger to show which tool should be used
+
+- Hanged animal carcasses are now solid, so players can't walk through them
+
+- Blood now appears on hanged carcasses
+
+- Removing a carcass from the Carcass Hanger now plays a sound
+
+- Added Cold Cow and Warm Cow head blocks for decoration
+
+- Cold Cow and Warm Cow heads can now be hung on the Head Hanger
+
+- Animal heads are now wearable and behave like mob heads
+
+- Updated the head models of the Buffalo, Cow, Mooshroom, Surti Cow, and Camel AC
+
+- Adjusted the hit and selection boxes of all head blocks
+
+- Adjusted the size and position of animal heads in item frames
+
+- Added the ability to remove an accidentally placed extruder plate or sausage extruder from the Grinder
+
+- The Grill, Grinder, Butchering Table, Head Hanger, and Trough are now solid blocks
+
+- Improved the collision boxes of the Butchering Table and Head Hanger so players can stand on them
+
+- Improved the place and break sounds of the Grill and Grinder
+
+- Updated the Grinder's beef sound
+
+- The Basin now emits water particles on any interaction
+
+- Cleaning bloodied knives in the Basin now has a random chance to drain the water
+
+- Filling the trough with water using a Big Water Bucket now spawns the bucket instead of running a give @p command
+
+Items:
+
+- Added the Big Bucket and Big Water Bucket, used to fill Troughs
+
+- Added Goat Leather
+
+- Added Cold Cow and Warm Cow carcass items
+
+- Animal carcasses are now 3D models
+
+- Animal heads are now bigger when dropped on the ground
+
+- Interacting with water using a Big Water Bucket now spawns the bucket instead of running a give @p command
+
+- Rope is now stackable up to 64 per slot
+
+- Retextured the Rope so it isn't confused with the Lead
+
+- Removing a carcass or un-knocking an animal now drops the rope used to knock it down
+
+- Bloodied knives are now 3x less durable than regular ones
+
+- Knives now take durability damage again when attacking mobs and breaking blocks
+
+- Knives and the Spatula are now repaired with iron ingots and nuggets in the anvil
+
+- AC animal spawn eggs are now in the spawn egg catalog
+
+- Raw and cooked meat are now grouped with the Minecraft raw and cooked meats
+
+- Hamburger, Hot Dog, Fat, Burger Bread, and Tripe are now in the MiscFood group
+
+- Sheep carcasses and Sheep heads are now in the regular animals category
+
+- Reorganized the carcass sorting
+
+- Updated the spawn egg textures for animals and for the addon's Camel
+
+- Renamed Raw Tripe to Tripe
+
+- Removed the Wrench, as it is no longer used
+
+- Removed the colored Sheep spawn eggs from the creative inventory
+
+Entities:
+
+- Baby cows now follow any adult cow, including the Surti Cow and Mooshroom
+
+- Baby AC Camels now follow MC Camels, and baby MC Camels follow AC Camels
+
+- Animals now avoid the new carcass blocks
+
+- Fat animals now look for a Trough to drink from after 20 minutes (1 Minecraft day)
+
+- Expanded the Trough search range from 4 to 8 blocks
+
+- Fat animals can now be bred again, and regular animals can breed with Fat animals
+
+- Fat animals can now be butchered on the Carcass Hanger and drop more meat than regular animals when skinned
+
+- Cold Cows and Warm Cows can now be sacrificed
+
+- Updated the Buffalo, Surti Cow, Dexter Cattle, Cow, Camel, Goat, and Mooshroom with the latest Minecraft features
+
+- Adjusted the collision boxes of animals
+
+- The warning now

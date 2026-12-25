@@ -1,0 +1,57 @@
+Play superheroes in Minecraft Bedrock. Wear a suit, use its powers, level up and unlock skills. Six example heroes are included, and you can add your own.
+
+The add-on has no Marvel or DC content.
+
+Early build: expect bugs, and please report the ones you find. Multiplayer has not been tested much yet.
+
+The heroes
+
+Aegis Drone, Astral Weaver, Solar Sentinel, Storm Monk, Titan Vanguard and Volt Strider, each with a suit, powers and a skill tree.
+
+Get started
+
+You need Minecraft Bedrock 1.26.60 or newer.
+
+- Open the .mcaddon file. Minecraft imports both packs.
+
+- Activate Multiverse Heroes Core in your world's Behavior Packs.
+
+- Take a hero's suit from the creative inventory (search the hero's name, for example "monk").
+
+- Run /mvhc:menu, pick the hero and press Wear from inventory.
+
+Controls
+
+ActionHow
+
+Use the selected powerSwing with an empty hand, or double sneak
+
+Next powerSneak + swing
+
+Jump powerJump while in the air
+
+Use a power directly/mvhc:act p1 ... p9 (bind them to macro keys)
+
+Hero menu/mvhc:menu
+
+Skill tree/mvhc:skills
+
+Make your own heroes
+
+- With the Java mod: build the hero in MVHC Studio and press Export for Bedrock. Get the Java version.
+
+- Without Java: write the heropack as files. See Bedrock Heropacks.
+
+The in-game Studio is Java only, and some Java visuals are missing or simpler here. Full list: Bedrock Parity.
+
+Help and links
+
+- Hero Tutorial (pictures, 7 languages)
+
+- Wiki
+
+- Found a bug? Use the Issues link on this page. Add your Bedrock version, the hero and the power.
+
+- AI tools were used while making this add-on.
+
+- The hero skin in the pictures is from NameMC. It is not included in the add-on.

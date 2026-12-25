@@ -1,0 +1,21 @@
+Senja Loot Surge
+
+Senja Loot Surge makes breaking blocks pay out more. Every block you break can drop its loot several times over a random multiplier is rolled on each break, so an ordinary mining trip can turn into a multiplied haul.
+
+Features
+
+- Multiplied block drops every broken block with a loot table can yield multiple items.
+
+- Smart performance scaling the multiplier range adapts automatically to the server memory tier (up to 10x on SuperLow, 50x on Mid, 255x on SuperHigh).
+
+- Fully configurable set your own minimum and maximum multiplier in the config file.
+
+- Works in survival achievements stay enabled.
+
+- Nothing to configure just break blocks and watch the loot multiply.
+
+Requirements
+
+- Minecraft Bedrock 1.20.50 or higher.
+
+- Uses scripting, so experimental features must be enabled.

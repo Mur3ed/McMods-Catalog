@@ -1,0 +1,98 @@
+A Bedrock port of Minecraft: Ragebait Edition (AMTJMTGMA), the Java mod that exists to make the game more annoying.
+
+Beds might throw you into the Nether, your tools snap at random, and iron golems have opinions about where you should be standing (straight up).
+
+This pack only changes how the game behaves. There are no new textures, models, or sounds, so everything still looks vanilla. It just doesn't act like it.
+
+It's built for survival. Creative players skip most of the features.
+
+What's in it?
+
+75 features across four groups:
+
+Player (35)
+
+Sleep rules get weird: beds can teleport you to the Nether, you can only sleep late, and a water source can appear above your bed.
+
+Eating the same food three times in a day hurts. Tools break at random and enchantments wear off. Gravel and dripstone can fall on your head, one-wide bridges collapse, ice melts under you, and slime blocks bounce you ten times higher.
+
+Milk makes you sick, swimming goes the wrong way, and copper armor invites a thunderstorm.
+
+Mobs (29)
+
+Skeleton arrows home in on you, spiders leap at you from far away, and creepers are invisible until they start fusing.
+
+Iron golems launch you into the sky. Cats, foxes, and wolves turn hostile depending on what you're carrying, piglins can steal your armor, and phantoms pick you up.
+
+Some mobs also explode when they really shouldn't.
+
+World (8)
+
+Chests reshuffle every time you open them. Doors flip hinge, state, and direction on their own. Dropped items disappear faster the closer you stand. Beehives blow up when you get close.
+
+Portals (3)
+
+Nether portals send you to rotated coordinates, so you can't just divide by 8. End portals break if you build them wrong.
+
+The complete feature list, including which features are enabled and disabled by default, is shown in the image below.
+
+58 features are enabled by default and 17 are disabled. The disabled ones are the nastiest, so turn them on if you dare.
+
+Changing Features In-Game
+
+You need operator permissions to manage features.
+
+/rb:list - Shows the feature list, 8 per page.
+
+/rb:list 2 - Jumps to page 2.
+
+/rb:list 3 - Jumps to page 3, and so on.
+
+/rb:on <feature> - Turns a feature on.
+
+/rb:off <feature> - Turns a feature off.
+
+/rb:toggle <feature> - Toggles a feature on or off.
+
+Example:
+/rb:off skeleton_homing_arrows
+
+Your choices are saved with the world.
+
+Installation
+
+-
+
+Download the file and extract it.
+
+-
+
+Put the folder in your behavior_packs folder. You can also zip it back up and rename it to .mcpack.
+
+-
+
+Add the pack to your world under Behavior Packs.
+
+-
+
+Join the world and run /rb:list to make sure it loaded.
+
+Requirements: Minecraft Bedrock 1.26.60 or newer.
+
+Heads Up
+
+This pack is meant to be unfair. Make a backup before adding it to a world you care about.
+
+Some features are approximations of the Java version because Bedrock can't do everything Java can. quickgravel is the clearest example.
+
+If something behaves oddly, leave a comment and tell me what you were doing when it happened.
+
+Credits
+
+This is a Bedrock port of Minecraft: Ragebait Edition (AMTJMTGMA), a Java Fabric mod by 0x5Funderscore. The original ideas and mechanics are theirs. I only rebuilt them for Bedrock.
+
+Original mod: https://modrinth.com/mod/amtjmtgma
+
+The original mod is MIT licensed, copyright 0x5Funderscore.
+
+If you like this pack, check out the original and support its creator. This is an unofficial port.

@@ -1,0 +1,35 @@
+Keep Inventory Your Loot Stays Yours
+
+Keep Inventory lets you keep everything in your inventory when you die, with one simple command. Turn it on before a risky trip and your items stay with you after death instead of dropping on the ground. Turn it off again whenever you want normal death drops back.
+
+Features
+
+- Simple on/off toggle operators run /senjacraft:keepinventory on or /senjacraft:keepinventory off.
+
+- No vanilla cheats needed the command is registered with cheats not required, so it does not switch your world to cheat mode.
+
+- Achievement-friendly it only toggles the vanilla keepInventory game rule, so achievement progress is not disabled.
+
+- Lightweight, standalone script pack: one behaviour pack, one script, no extra packs or menus to install.
+
+- Singleplayer and multiplayer/server friendly.
+
+How to use
+
+- Import Keep_Inventory_v1.0.0.mcaddon.
+
+- Activate both the Behavior Pack and Resource Pack in the world.
+
+- Make sure you have operator (admin) permission in that world only an operator can run the toggle command.
+
+- Type /senjacraft:keepinventory on to keep your inventory after death, or /senjacraft:keepinventory off to go back to normal death drops.
+
+Requirements
+
+- Minecraft Bedrock 26.00+
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json. Needs Minecraft Bedrock 26.00 or newer.
+
+Not affiliated with Mojang or Microsoft.

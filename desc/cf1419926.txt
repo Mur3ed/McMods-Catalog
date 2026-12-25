@@ -1,0 +1,13 @@
+This add-on adds a new item called the Fill Wand. The Fill Wand makes world editing with /fill fast, simple, and accessible.
+
+To get started, grab a Fill Wand from the Creative Menu or by running this command in chat: /give @s fillwand:wand
+
+- Supports all fill modes: replace, destroy, hollow, outline, and keep.
+
+- Has Undo Last Fill, so you don't have to worry about mistakes.
+
+- Stores your Recent Fills so you can re-run them quickly.
+
+- Lets you pick block permutations/states (e.g., wool["color"="blue"] or cauldron["cauldron_liquid"="water"]) from a user-friendly GUI so you can place the exact variant you need.
+
+- Includes per-player customizable settings via /settings (or /fillwand:settings if the command is overwritten by another add-on).

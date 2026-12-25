@@ -1,0 +1,146 @@
+Pingmark
+
+Point at something. Your friends see it.
+
+Mark a spot in the world so your team can find it. No more typing coordinates in chat. Look at a block, use the Ping Tool, and everyone you choose sees where to go.
+
+What you get
+
+- Ping any block you look at
+
+- A marker on your Locator Bar that shows which way to go, even through walls
+
+- An arrow and distance on your screen, like [Danger] Alex 42 m
+
+- Sparkles at the spot when you get close
+
+- 6 kinds of ping, each with its own colour
+
+- Private or shared: just you, players nearby, or everyone
+
+- See who pinged: every ping shows the player's name
+
+- New players start with a Ping Tool, and you can craft another if you lose it
+
+- Achievements stay on
+
+- Works on phone, PC and controller
+
+How to use it
+
+- Get the Ping Tool. New players get one automatically when they first join, along with a short how-to in chat.
+
+- Look at a block and use the Ping Tool. A ping appears.
+
+- Aim at the sky and use it to switch the kind of ping.
+
+- Sneak and use it to remove your pings.
+
+Crafting recipe
+
+Lost your Ping Tool? Craft a new one.
+
+The recipe shows up in your recipe book once you pick up a compass. The Ping Tool never wears out.
+
+Kinds of ping
+
+Kind
+Good for
+
+General
+"Look here!"
+
+Danger
+Enemies and trouble
+
+Loot
+Chests and items
+
+Resource
+Ores, trees, farms
+
+Help
+"Come to me!"
+
+Custom
+Anything, with your own short label
+
+Commands
+
+Anyone can use these. You do not need to be an operator.
+
+Command
+What it does
+
+/ping:help
+Show the how-to again
+
+/ping:category danger
+Pick a kind of ping (general, danger, loot, resource, help, custom)
+
+/ping:label "Base"
+Name your Custom pings
+
+/ping:audience nearby
+Who sees your pings: self, nearby or everyone
+
+/ping:clear
+Remove your pings
+
+/ping:arrow
+Turn the arrow on or off
+
+Install
+
+- Download the .mcaddon file and open it. Minecraft adds it for you.
+
+- In your world's settings, open Behavior Packs and turn on Pingmark. Its resource pack comes along with it.
+
+- Join your world. New players get a Ping Tool right away.
+
+Hosting a server or Realm? Add both Pingmark packs (behavior and resource) to your world.
+
+Good to know
+
+- Needs Minecraft Bedrock 1.26.30 or newer (tested on 1.26.66).
+
+- Keep the Player Waypoints game rule on. It is on by default. If it is off, Minecraft hides the Locator Bar and Pingmark's markers with it.
+
+- After you pick up XP, Minecraft shows the XP bar instead of the Locator Bar for a few seconds. The arrow keeps pointing the way.
+
+- A ping lasts 60 seconds. You can place one every 2 seconds, and up to 3 at a time.
+
+- You only get one free Ping Tool, the first time you join. After that, craft a new one if you lose it.
+
+- Your chosen kind of ping and label reset when you leave the world.
+
+FAQ
+
+Do I need Experimental features?
+No.
+
+Does it turn off achievements?
+No. Pingmark needs no cheats and no Experimental features, so achievements stay enabled in your world.
+
+Does it work in multiplayer?
+Yes. Everyone in the world needs to be playing with Pingmark turned on.
+
+Can everyone see my pings?
+Only the players you choose with /ping:audience. The default is everyone.
+
+I missed the how-to message. Can I see it again?
+Yes. Type /ping:help.
+
+I lost my Ping Tool. Do I get another one?
+Not for free. Craft a new one with the recipe above.
+
+Do pings last forever?
+No. They disappear after a minute.
+
+Coming later
+
+Parties and teams, custom icons, and a settings menu. No dates promised.
+
+Feedback
+
+Found a bug or have an idea? Tell us in the comments. Please include your Minecraft version, the device you play on, and what happened.

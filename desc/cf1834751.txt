@@ -1,0 +1,125 @@
+This add-on adds a new bar to the game that you need to keep an eye on: Stamina.
+
+The UI is different from the common bars but the functionality is interesting.
+
+I tried to make the system realistic: All your actions consume energy, and having a low level of energy will give you diseases like weakness or slowness.
+
+DISCOVER WHAT IS STAMINA WITH THIS VIDEO!
+
+ACTIONS
+
+Here it is a list of actions that consume your energy during the day and night
+
+Movement Actions
+
+- Sprinting
+
+- Sneaking
+
+- Walking
+
+- Swimming
+
+Physical Actions
+
+- Jumping
+
+- Breaking Blocks
+
+- Placing Blocks
+
+- Using Items/Blocks
+
+Interaction Actions
+
+- Interacting with Blocks
+
+- Interacting with Entities
+
+Combat Actions
+
+- Hitting an Entity
+
+- Being Hurt
+
+There is a special consuming action that works only during night, if you stay awake during night you consume more energy, this brings you to sleep every night, and skipping a night of sleep or going to sleep late can have repercussions the following day in terms of fatigue.
+
+This is a list of actions that helps you to recover your energy
+
+- Sleeping
+
+- Sitting on a Cuscion
+
+- Riding an Entity
+
+NOTE: All these actions have different consuming/recovering levels, sleeping at night will not recover all the energy but only a part of it based on how late you go to sleep.
+
+TABLE OF FATIGUES
+
+This is a table of fatigue levels and the relative diseases that every level will bring to your playing experience
+
+STATERANGEDISEASES
+
+DEFAULT20-16
+
+- No effects
+
+JADED I15-11
+
+- Slowness I
+
+- Weakness I
+
+JADED II10-6
+
+- Slowness II
+
+- Weakness II
+
+- Mining Fatigue I
+
+- Hunger I
+
+JADED III5-0
+
+- Slowness III
+
+- Weakness III
+
+- Mining Fatigue II
+
+- Hunger II
+
+It's highly recommended to not reach the third state of JADED, you must strategically use your energy during the day and sleep at a reasonable time.
+
+NOTE: if you have a previous effect and this add-on overrides it with one of these deseases, it will be stored and retrieved at the end of the desease (if its duration is not finished)
+
+More items will be added in the future versions of this add-on.
+
+If you have any suggestions, feel free to leave me a comment :)
+
+Credits / Author Info
+
+- Author: NorStudio
+
+- Linktree: Explore my links
+
+NOTE
+
+- If you cannot see all the files on the MCPEDL page, please visit CurseForge to download them
+
+- This add-on is NOT using a 'player.json' file.
+
+- This add-on is mostly compatible with other add-ons.
+
+- This add-on will work on servers; just make sure you install the correct files.
+
+- This add-on is not tested yet on the beta and preview versions of Minecraft, so expect some bugs if you are using those versions.
+
+- Remove the old packs before installing the new version of the packs.
+
+- If you create a review, gameplay video, or showcase of this add-on, please remember to give credit and include the original link to this webpage.
+
+- Do not provide any other download links.
+
+- Do not re-upload or modify without permission

@@ -1,0 +1,171 @@
+This is a beta version and does not represent final quality!
+
+,!
+
+it may a joke?
+
+This add-on includes 12 firearms, 3 armor pieces, 1 chest rig, 100+ gun attachments, 50+ ammo types, and 15+ melee weapons.
+
+12,3,1,100+,50+,15+
+
+Firearms include:
+
+:
+
+Handguns: FN-57, M1911A1, M9A3, Glock-17
+
+:Fn-57M1911A1M9A3Glock-17
+
+Assault rifles: M4A1, AKM
+
+:M4A1AKM
+
+Submachine guns: MP5, P90, Vector45
+
+:MP5P90Vector45
+
+Shotguns: M870, Beneli M3
+
+:M870Beneli M3
+
+Bolt-action rifles: M700
+
+:M700
+
+I added many details and restrictions to the firearms to pursue a higher level of hardcore realism; you can even tell what type of rounds are currently in the magazine by looking at the bullet textures on the magazine. How to play is introduced belowplease read carefully to avoid confusion.
+
+,,,
+
+Firearms:
+
+:
+
+Operations:
+
+:
+
+Firearm controls are numerous and have many requirements, as follows.
+
+,,
+
+When the firearm has a magazine, sneaking + double-tap = detach the magazine.
+
+,+=
+
+When the firearm has a magazine and the offhand holds a magazine, sneaking + double-tap = quick-detach the magazine, but the magazine will randomly drop nearby.
+
+,+=,
+
+When the firearm has no magazine and there is a round in the chamber, or the firearm can only be loaded with rounds and there is only a round in the chamber, sneaking + double-tap = eject the round.
+
+,,+=
+
+When the offhand is empty, the firearm is not malfunctioning, and the firearm is loaded, Use Item = fire.
+
+,=
+
+When the offhand is empty and the firearm is malfunctioning, Use Item = clear the malfunction.
+
+,=
+
+When the firearm has no magazine and the offhand holds a magazine, Use Item = install the magazine.
+
+,=
+
+When the firearm has a magazine and the offhand holds a magazine, not sneaking + Use Item = detach the magazine + install the magazine.
+
+,+=+
+
+When the firearm has a magazine and the offhand holds a magazine, sneaking + Use Item = quick-detach the magazine + install the magazine.
+
+,+=+
+
+When the firearm has no rounds and the offhand holds rounds, or the firearm can only be loaded with rounds and the firearm is not full and the offhand has rounds, Use Item = insert one round into the chamber.
+
+,,=
+
+When the firearm has a magazine or the firearm can only be loaded with rounds, not sneaking + double-tap = inspect the magazine.
+
+,+=
+
+When a switchable sight is installed on the firearm, sneaking + single-tap = toggle sight magnification/reticle.
+
+,+=/
+
+When the firearm has a fire selector, not sneaking + single-tap = toggle the fire selector.
+
+,+=
+
+Sneaking = aim
+
+=
+
+When the offhand holds a screwdriver and the main hand holds a firearm, Use Item = open the gunsmith system.
+
+,=
+
+On PC, you can bind a command macro to enter the command /scriptevent ph:gun_inspect to trigger the inspect animation.
+
+pc/scriptevent ph:gun_inspect,
+
+Restrictions:
+
+:
+
+Firearms have a length limit; don't get too close to walls, or you cannot fire.
+
+,,
+
+Firearms have a durability limit; lower durability means a higher malfunction chance.
+
+,
+
+Firing is not allowed while sprinting, flying, jumping, swimming, etc.
+
+Firearms have two spread behaviors: one has recoil that is difficult to control, but its spread does not increase cumulatively with firing; the opposite also exists. Use the command /ph:optional_setting to open the interface and choose.
+
+,,,/ph:optional_setting
+
+Attachments may conflict with each other, preventing you from installing them.
+
+Some sights and tactical devices are "allergic" to water; don't let them get wet.
+
+,,
+
+Some sights and tactical devices have battery limits; battery-increasing functionality has not been implemented yet.
+
+,
+
+Melee weapons:
+
+:
+
+Operations:
+
+:
+
+When stamina is sufficient:
+
+:
+
+Use Item = block
+
+=
+
+Not sneaking + attack = light attack
+
++=
+
+Sneaking + attack = heavy attack
+
++=
+
+Restrictions:
+
+:
+
+Melee weapon attacks and blocks consume stamina; watch your stamina. They do not consume stamina in Creative mode.
+
+,,
+
+Melee weapons have attack range and hit-timing limits; don't expect to cli

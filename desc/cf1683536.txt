@@ -1,0 +1,73 @@
+Superhero Add-On
+
+Suit up and become a superhero in Minecraft Bedrock! This add-on brings a full hero armor set with flight-assist abilities, a cloak of invisibility, and a ranged energy blaster no commands required, everything is craft/give-able and works out of the box in survival or creative.
+
+Features
+
+Hero Armor Set
+
+Wear the full Helmet + Chestplate + Leggings + Boots set to unlock a passive super-suit bonus:
+
+Speed boost
+
+Enhanced jump height
+
+Slow falling (glide/flight-assist feel)
+
+Regeneration
+
+Fire resistance
+
+Armor renders with a custom red-and-blue hero look and has its own durability and enchantability, just like vanilla armor.
+
+Cloak of Invisibility
+
+Right-click to vanish for 45 seconds. Comes with its own cooldown so it can't be spammed.
+
+Energy Blaster
+
+A ranged weapon that fires a blazing energy bolt deals solid impact damage, sets targets on fire, and has a short cooldown between shots.
+
+How to Get the Items
+
+All items are available directly from the Creative inventory under the Equipment tab, or spawn them in with:
+
+Code
+
+Requirements
+
+Minecraft Bedrock Edition 1.21.0+ (tested on 1.26.40)
+
+Both the Behavior Pack and Resource Pack must be enabled on your world
+
+Experimental: Beta APIs must be turned ON when creating/editing the world (required for the scripting-powered abilities)
+
+Installation
+
+Download the .mcaddon file.
+
+Open it with Minecraft it will import automatically.
+
+Create a new world (or edit an existing one) and enable both packs plus the Beta APIs experimental toggle.
+
+Grab your gear and start playing!
+
+Compatibility
+
+Built with data-driven items, entities, and the @minecraft/server Scripting API should be compatible with most other add-ons that don't modify the same item/entity IDs (hero: namespace).
+
+Planned / Ideas for Future Updates
+
+More hero variants (different power themes)
+
+Additional gadgets and villain mobs
+
+Adjustable ability balance (damage, cooldowns, effect strength)
+
+Tags to use on CurseForge
+
+Addon, Fantasy, Adventure, Magic, Combat, Mobs, Tech
+
+Suggested Category
+
+Bedrock Mods / Add-Ons Fantasy & Adventure

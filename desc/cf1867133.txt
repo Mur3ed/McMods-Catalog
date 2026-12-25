@@ -1,0 +1,53 @@
+# Stand On Letter Minigame (bedrock edition)
+
+A fast, fun survival minigame for solo or multiplayer! Every round, a random letter pops up on your screenrun and stand on any block starting with that letter before the timer hits zero, or **every other block down to bedrock disappears for 5 seconds**!
+
+---
+
+### Features
+
+* **Any Word Counts:** Matches the first letter of any word in a block's name (for example, **Oak Planks** works for **O** or **P**, and **Grass Block** works for **G** or **B**).
+
+* **Smart & Challenging Letters:** Picks letters from nearby blocks while avoiding easy ground blocks so you always have to move.
+
+* **Full-Depth Vanish & Restore:** Clears non-matching blocks all the way down through bedrock for 5 seconds, then puts everything back cleanly.
+
+* **Multiplayer & Zero-Lag:** Works smoothly for all players in the world without freezing or crashing.
+
+* **Live Actionbar HUD:** Shows the countdown bar, the block under your feet, its valid letters, and ** / ** so you know if you're safe.
+
+* **Death Scoreboard & Random Loot:** Tracks player deaths on the sidebar and gives survivors a random item in chat after each round.
+
+* **2-Minute Break Between Rounds:** Gives you 2 minutes to regroup before the next letter starts.
+
+---
+
+### How to Install & Start
+
+1. Download **Stand_On_Letter_v1_0_0.mcpack** and open it with Minecraft to import.
+
+2. Edit your world **Behavior Packs** Activate **Stand On Letter Minigame v1.0.0** (make sure **Cheats** are turned ON).
+
+3. Join your world and type **/sol:solstart** or **!sol start** in chat to begin!
+
+(No Experimental toggles required works on Minecraft Bedrock 1.26.40 1.26.70+.)
+
+---
+
+### Commands
+
+* **/sol:solstart** or **!sol start** Start the game
+
+* **/sol:solstop** or **!sol stop** Stop the game and bring all blocks back
+
+* **/sol:soltime <3-60>** or **!sol time <3-60>** Change round timer seconds (default: 10)
+
+* **/sol:solcooldown <3-600>** or **!sol cooldown <3-600>** Change break time between rounds (default: 120)
+
+* **/sol:solresetdeaths** or **!sol resetdeaths** Reset the death scoreboard to 0
+
+---
+
+### Support & Feedback
+
+Found a bug, problem, or have an idea for an update? Leave a message in the **Comments** below or reach out on Discord: ****

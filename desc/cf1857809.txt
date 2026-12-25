@@ -1,0 +1,55 @@
+# Infinity Everything
+
+Give **any item** the power of Infinity: blocks, spawn eggs, food, armor, tools, and even items from other addons. Items with Infinity never run out and never break.
+
+## Features
+
+- **Infinite blocks:** placing a block doesn't use it up.
+
+- **Infinite spawn eggs:** spawn as many mobs as you want.
+
+- **Infinite food:** you still get the hunger and effects, but the item is never consumed.
+
+- **Infinite throwables:** ender pearls, snowballs, and more never run out.
+
+- **Infinite buckets and potions:** they never turn into empty containers.
+
+- **Unbreakable gear:** armor, tools, and weapons never lose durability.
+
+- **Works with other addons:** any item can receive Infinity.
+
+- **Native Infinity supported:** items that already have the real Infinity enchantment, like bows, are treated as infinite too.
+
+## How to use
+
+1. Get an **Infinity Book**. You receive one on your first join, or craft it with a book, a diamond, and an ender pearl.
+
+2. Hold the Infinity Book in your **main hand**.
+
+3. Put the item you want to enchant in your **offhand**.
+
+4. **Right-click.**
+
+The whole stack in your offhand becomes Infinity, and the book is used up (not in Creative mode). A vanilla enchanted book with Infinity also works.
+
+## Installation
+
+1. Download the `.mcaddon` file and open it to import it into Minecraft.
+
+2. Activate both the Behavior Pack and the Resource Pack in your world.
+
+3. The addon is designed to work without Experimental toggles.
+
+## Known limitations
+
+- Infinity items used as crafting ingredients are still consumed.
+
+- Dispensers and hoppers are not supported.
+
+- Dropped items can still burn, sink in lava, or be destroyed by explosions.
+
+- Infinity is marked with a lore line, so the item has no enchantment glint.
+
+- Infinity can't be removed from an item yet.
+
+This is an unofficial addon and is not affiliated with Mojang or Microsoft.

@@ -1,0 +1,139 @@
+Smartphone Craft adds a phone that looks like it belongs in vanilla Minecraft. You hold it in your hand and its screens show up in front of you. Take real photos of your world, post them on Pixelpost, a social network inside the game, and send messages to your friends.
+
+It's free and needs no experimental toggles.
+
+Features
+
+Camera
+
+The viewfinder is your real game view, at full screen, with a 4:3 frame.
+
+Zoom: 1x, 1.5x, 2x and 2.5x.
+
+Filters: Normal, B&W, Sepia and Vivid.
+
+Photos are 160120 pixels with 4096 colours, drawn from the real block textures.
+
+They include mobs with their real skins:
+
+variants (cow, pig and chicken climates, cats, wolves, rabbits, horses, axolotls, parrots...)
+
+babies
+
+sheared and dyed sheep
+
+villager professions and biomes
+
+Leaves, water, snow layers and carpets look as they do in the game. Distant terrain fades into the horizon.
+
+After each shot, the photo appears on the phone so you can review it.
+
+Gallery
+
+Every phone keeps an album of up to 30 photos.
+
+Browse them on the phone or open them at full screen.
+
+Delete the ones you don't want.
+
+Pixelpost (social network)
+
+Publish your photos with a caption.
+
+Scroll the feed of every player on the world.
+
+Like posts, comment on them and follow your friends.
+
+See each player's profile, with their posts, likes and followers.
+
+Messages
+
+Private chats between players, written with the game's text forms.
+
+Unread messages and a notice when someone writes to you.
+
+More apps
+
+| App | What it does |
+
+| | |
+
+| Map | Your coordinates, the direction you're facing and the biome you're in. |
+
+| Clock | The day number, the time of day, and whether it's sunrise, day, sunset or night. |
+
+| Compass | 8point heading and exact degrees. |
+
+| Light | A flashlight (night vision) for caves and night time. |
+
+| Settings | Turns the phone sounds on or off and shows the phone's owner. |
+
+How to use it
+
+1. Craft an Iron Phone (recipe below).
+
+2. Hold it and use it to turn it on.
+
+While the phone is on, you can't walk or jump.
+
+The vanilla HUD hides so the phone gets the whole screen.
+
+3. Controls with the phone on:
+
+| Input | Action |
+
+| | |
+
+| W / A / S / D | Move through the apps and menus. |
+
+| Jump | Select. |
+
+| Sneak | Go back, or turn the phone off from the home screen. |
+
+Camera controls
+
+| Input | Action |
+
+| | |
+
+| Jump | Take a photo. |
+
+| W / S | Zoom in or out. |
+
+| A / D | Change the filter. |
+
+| Sneak | Leave the camera. |
+
+> On touch screens and controllers, the same actions use your movement, jump and sneak buttons.
+
+Crafting recipe
+
+Make it on a crafting table. The recipe is unlocked from the start.
+
+You can also find the Iron Phone in the creative inventory, under Phones.
+
+Installation
+
+1. Download the .mcaddon file and open it. Minecraft imports both packs: the Behavior Pack and the Resource Pack.
+
+2. In your world settings, turn on both packs.
+
+3. You don't need any experimental toggles.
+
+Requirements: Minecraft Bedrock Edition 1.26.40 or newer.
+
+Multiplayer
+
+Every player has their own album, chats and profile.
+
+Pixelpost is shared by all the players on the world.
+
+Photos, posts and messages are saved in the world. They are still there after you leave and come back.
+
+Good to know
+
+The photo takes a moment to develop. The world is read one ray at a time, spread over a few seconds so the game doesn't lag. Faraway chunks are loaded briefly so they appear in the photo.
+
+Other addons that change the HUD (hud_screen.json) may conflict with this one, because the phone draws its screens on the HUD.
+
+Storage limits: 30 photos per phone, and the newest Pixelpost posts are kept.

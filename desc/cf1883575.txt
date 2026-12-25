@@ -1,0 +1,51 @@
+**Something in your world copies everything you do.**
+
+Your footsteps. What you build. What you type. Your friend. And in the end... you.
+
+ECO is a slow-burn horror add-on that gets worse the longer you play:
+
+- **It listens:** footsteps behind you that sound like the blocks you walk on, someone mining, chests and doors opening... the same things you did a while ago.
+
+- **It learns:** blocks you placed show up where you never placed them. Chat messages appear that "you" wrote.
+
+- **It copies:** far away you see your friend, with their name, armor and held item. But your friend is somewhere else. Playing alone? It copies you.
+
+- **It replaces:** it stops hiding. It shows up behind you. It hunts you.
+
+- **Two endings.** One day you get a message. You wrote it. You didn't write it.
+
+**Works solo or with friends.** If it catches you at the end, it might kick you out of the world... you can join again. But look closely at who else is there.
+
+## Install
+
+1. Download the `.mcaddon` and open it with Minecraft.
+
+2. In your world, enable **ECO (comportamiento)** (behavior) and **ECO (recursos)** (resources).
+
+3. When you join, pick the length: **Rapida** (~30 min, great for videos), **Normal** (~1 h 30 min) or **Lenta** (~3 h).
+
+- Minecraft Bedrock 1.26.71 (should work from 1.21.90). **No experiments needed.**
+
+- Optional: the **ECO (chat APIs Beta)** pack lets ECO learn what you type in chat. It needs the "Beta APIs" experiment and only works on 1.26.70 / 1.26.71. Back up your world first.
+
+- In-game text is in Spanish for now.
+
+## Options
+
+With cheats on: `/scriptevent eco:opciones` (speed, jumpscares on/off, fake messages on/off).
+
+To record scenes: `/scriptevent eco:probar final_rapido`
+
+ECO **never** breaks or locks your world: your progress stays safe.
+
+## Rules
+
+- You can make videos and streams with ECO. A link to this page is appreciated!
+
+- Don't reupload it to other sites or claim it as yours.
+
+## Credits
+
+Idea, design and testing: **Palmera_dde_coco**.
+
+Everything (models, textures, sounds and code) was made from scratch for this add-on.

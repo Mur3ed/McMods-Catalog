@@ -1,0 +1,29 @@
+Spawn Supply Chest is a Minecraft Bedrock add-on that gives every spawn point a small supply station. Shortly after you spawn, a chest appears a few blocks away, facing you, with lit candles around it. It's meant for survival worlds where you want a safe, ready-made start.
+
+Features
+
+A chest placed 3 blocks from your spawn point, facing it
+
+Lit white candles on the blocks around the chest
+
+Starter loot: oak logs, cobblestone, coal, iron ingots, cooked beef, bread, torches, and a stone pickaxe, axe, and sword
+
+Works with bed or respawn anchor spawn points, and with the world spawn
+
+One chest per spawn point, so it never spams chests
+
+How it works
+
+A couple of seconds after you spawn, the add-on picks a flat spot near your spawn point and builds the chest and candles.
+
+The chest is not refilled and not rebuilt if you break it.
+
+Limitations
+
+Candles are always white
+
+Loot is fixed (no config menu)
+
+If no flat spot is found near the spawn point, no chest is placed
+
+Uses the Script API stable module (@minecraft/server 1.14.0)

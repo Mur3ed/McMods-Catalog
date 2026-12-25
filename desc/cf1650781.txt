@@ -1,0 +1,41 @@
+YGP! Minecraft But Fishing Gives OP Items v5.3.1 | Minecraft Bedrock Fishing OP Addon
+
+Minecraft Bedrock Fishing OP Addon Turn ordinary fishing into a randomized treasure hunt! Discover rare resources, powerful YGP equipment, legendary catches, special fishing adventures, jungle-specific rewards, and unexpected encounters. Every successful catch could bring something valuable... or something dangerous!
+
+YGP! Minecraft But Fishing Gives OP Items transforms fishing in Minecraft Bedrock Edition with a randomized reward and adventure system. Instead of receiving only ordinary fishing loot, you can discover valuable survival resources, rare treasures, powerful equipment, YGP Signature Gear, legendary rewards, special events, and unexpected encounters. Whether you are fishing for diamonds, searching for Netherite, or hoping to obtain exclusive YGP equipment, there is always another surprise waiting at the end of your fishing line.
+
+The addon combines the original fishing loot tables with an additional Adventure System. It includes YGP V1 rewards, custom YGP V2 equipment, treasure discoveries, OP loot, enemy encounters, dangerous events, survival supplies, special weather-themed events, fishing streaks, and a separate jungle fishing reward system. The existing YGP Wiki Book also keeps important addon information organized inside Minecraft instead of relying on large addon-generated chat messages.
+
+The v5.3.1 update brings the package to Minecraft Bedrock 26.71 metadata while retaining a minimum engine version of 26.00. It also includes the Christmas 2026 equipment collection as additional custom items and resources.
+
+Created by Yojitgamingpro | YGP Studio
+
+1. Randomized Fishing Reward System
+
+Fishing is no longer just about collecting ordinary fish. The addon expands the fishing loot experience with two connected systems:
+
+- Base Fishing Loot: A custom loot table containing survival supplies, valuable resources, rare items, End-related discoveries, and YGP-themed equipment.
+
+- Adventure System: A special fishing outcome that can trigger treasure, OP loot, enemies, dangerous events, survival rewards, weather-themed events, a Loyal Wolf, legendary catches, or YGP rewards.
+
+A successful catch is processed through the addons catch-detection system. The Adventure System uses a special internal loot-table trigger that is intercepted by the script and replaced with an event.
+
+Main Reward Categories
+
+Category| What it can provide Base Fishing Loot| Resources, equipment, and rare discoveries Fishing Adventure| Pirate Treasure, Deep Sea Discovery, and other adventures Treasure| Common, Rare, Epic, and Legendary treasure OP Loot| Enchanted equipment and valuable materials YGP Reward| YGP V1 rewards and custom YGP V2 equipment Legendary Catch| Special enchanted equipment and a Totem Enemy Encounter| Hostile mob encounters Dangerous Event| Randomized negative effects and other surprises Survival Rewards| Food, arrows, torches, and useful supplies Special Weather| Lucky, Rainy, Night, and Deep Sea fishing events Loyal Pet| A player-associated Loyal Wolf
+
+The exact result is randomized. Ordinary fishing can provide useful resources, while special catches can lead to much more unusual outcomes.
+
+2. Fishing Loot Weights and Adventure Probabilities
+
+The addon uses weighted loot entries rather than assigning one universal percentage to every item.
+
+This distinction matters: an item's configured weight is a relative selection value, not automatically its individual percentage chance.
+
+Base Fishing Loot Table
+
+The current package contains 90 entries in its main fishing loot table.
+
+Entry group| Number of entries| Relative weight per entry| Combined table share Weight 65| 22| 65| 43.44% Weight 28| 28| 28| 23.82% Weight 20| 21| 20| 12.76% Weight 6| 14| 6| 2.55% Weight 1| 4| 1| 0.12% Adventure trigger| 1| 570| 17.31% Total| 90| | 100%
+
+The percentages are calculated from the current normal fishing loot-table weights. They describe the share of the complete 

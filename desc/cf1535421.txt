@@ -1,0 +1,21 @@
+ImageArt is a high-performance script that automates the creation of pixel art on Bedrock servers by fetching image data directly from the web.
+
+Key Features:
+
+- !image <url>: Instantly generates 128x128 pixel art from any direct image link.
+
+- !config: Opens a UI to set custom X/Z offsets for perfect placement.
+
+- Automatically teleports the player to a viewing platform during the build.
+
+- Runs a post-build verification to detect and repair missing blocks.
+
+- Provides a dedicated map item; sneak for 5 seconds to warp back to your original location.
+
+Attention: To use this mod, please enable the Beta API in your world settings.
+
+Note: This mod functions strictly on servers, as it requires external network communication.
+
+Be sure to check out my other modifications you might discover even more creations youll love!
+
+Join my Discord community to stay updated, get support, and connect with other players: https://discord.gg/UCrMnESjD

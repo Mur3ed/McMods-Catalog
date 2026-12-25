@@ -1,0 +1,51 @@
+Orvane Shader
+
+A cinematic shader for Minecraft Bedrock Edition, built around a soft, vivid sky, rich atmosphere and clean, natural lighting.
+
+This is the first release of Orvane. The project is still in early development, so some features are not complete yet, and some visuals are not fully polished. You may notice rough edges in places such as water, lighting and underwater effects. More features and refinements will be added in future updates.
+
+FEATURES
+
+Volumetric-style clouds with soft shading
+
+Sun rays that follow the sun, visible at any time of day
+
+Dynamic sunrise and sunset colors
+
+Improved water with natural depth and clear edges
+
+Underwater caustics and gentle light wobble
+
+Balanced lighting with improved shadows
+
+PERFORMANCE
+
+This shader is built for visuals first and is demanding on the GPU. It is recommended for mid-range and high-end devices. Low-end devices may see lower FPS, especially with clouds in view and while underwater. A lighter version for low-end devices is planned.
+
+REQUIREMENTS
+
+This shader requires MCPatch to run.
+
+SUPPORTED VERSION
+
+Minecraft Bedrock 1.21.50
+
+KNOWN ISSUES
+
+Some visuals are still being refined and may look imperfect in certain places
+
+Not tested on every device
+
+ROADMAP
+
+Support for more Minecraft versions
+
+A lighter version for low-end devices
+
+More visual features and improvements
+
+CREDITS
+
+Visual direction: CLDRA
+
+Development: Claude (Anthropic)

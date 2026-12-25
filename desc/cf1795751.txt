@@ -1,0 +1,77 @@
+Vein Miner
+
+Vein Miner makes resource gathering faster and more convenient without removing the survival feel of Minecraft Bedrock.
+
+Sneak while breaking a supported block and connected blocks of the same type are mined automatically. The addon also includes an in-game Guide that lets each player configure Vein Miner for themselves.
+
+Features
+
+Ore chain mining connected ores and Ancient Debris can be mined together with a pickaxe.
+
+Tree chain mining connected logs, wood, stems and hyphae can be cut together with an axe.
+
+Shovel chain mining dirt, grass blocks, podzol, mycelium, coarse dirt, rooted dirt, sand, red sand, gravel, clay, soul sand, soul soil and snow can be mined together with a shovel.
+
+Sneak activation chain mining is enabled while crouching by default.
+
+Per-player settings enable/disable Vein Miner, require sneaking, set the maximum number of blocks, and toggle ores/trees/dirt groups independently.
+
+Silk Touch & Fortune support drops are generated using the held tool.
+
+Tool safety the addon uses durability per extra block but will not break the players tool.
+
+Height safety connected blocks below the players feet are not chain-mined.
+
+Automatic Guide the Vein Miner Guide is given on a players first spawn and can be crafted again with 1 Book + 1 Iron Ingot.
+
+No experimental features are intended to be required.
+
+How to Use
+
+1. Import the .mcaddon file into Minecraft Bedrock Edition.
+
+2. Activate both the Behavior Pack and Resource Pack in your world.
+
+3. Join the world.
+
+4. Sneak while breaking a supported block.
+
+5. Use the Vein Miner Guide to open the settings menu and customize the behavior.
+
+Settings
+
+The Guide provides these options:
+
+Vein Miner ON/OFF
+
+Require sneaking
+
+Maximum blocks per break: 2256
+
+Ores (pickaxe) ON/OFF
+
+Trees (axe) ON/OFF
+
+Dirt, sand and gravel (shovel) ON/OFF
+
+Compatibility
+
+Minecraft: Bedrock Edition
+
+Minimum engine version in this release: 1.21.0
+
+Uses the Bedrock Script API.
+
+No separate addon dependency is included.
+
+Important Notes
+
+This is version 1.0.0.
+
+For important survival worlds, make a backup before installing or updating any addon.
+
+Credits & License
+
+Created by the project author.
+
+If you redistribute or modify this addon, follow the license selected for the CurseForge project.

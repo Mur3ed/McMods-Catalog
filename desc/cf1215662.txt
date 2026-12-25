@@ -1,0 +1,267 @@
+Cocoa's Monsters adds 22 new monsters to your world, 2 bosses, and an array of bombs and magic weapons
+
+Monsters List:
+
+#
+Creature
+Environment
+
+1
+Goblin
+[Night/Underground]
+
+2
+Ogre
+[Night/Underground]
+
+3
+Necromancer
+[Night/Underground]
+
+4
+Monster Bat
+[Night/Underground]
+
+5
+Vampire
+[Underground]
+
+6
+Web Spider
+[Underground]
+
+7
+Lizord
+[Underground/Deepslate]
+
+8
+Ghost
+[Underground/Deepslate]
+
+9
+Dire Wolf
+[Forest]
+
+10
+Scorpion
+[Desert]
+
+11
+Stomp
+[Desert]
+
+12
+Queen Bee
+[Jungle]
+
+13
+Yeti
+[Snow]
+
+14
+Freeze
+[Ice]
+
+15
+Biter
+[Ocean]
+
+16
+Demon
+[Nether]
+
+17
+Demon Skull
+[Nether]
+
+18
+Netherzord
+[Nether]
+
+19
+Walker
+[The End]
+
+20
+Cosmic Jelly
+[The End]
+
+21
+Ender Phantom
+[The End]
+
+22
+Gremlin
+[All Dimensions]
+
+23
+Glacier (BOSS)
+[Frozen Ocean]
+
+24
+Inferno (BOSS)
+[Nether Fortress]
+
+Monsters
+
+Gremlin
+
+- Simple creature that is usually neutral
+
+- Spawns in all dimensions
+
+- Drops coal (black), potatoes (cyan), beetroot (purple)
+
+- Spawns in 3 sizes with varying stats and drops
+
+- Big Gremlins are hostile
+
+- They have short sight range and follow range
+
+- Spawns in the deepslate layer, Warped Forest, and outer End islands
+
+- Health: 10 (small), 18 (medium), 32 (large)
+
+- Attack: 3-4 (small), 5-6 (medium), 6-7 (large)
+
+Goblin
+
+- Neutral mob that spawns in big groups, but somewhat rare
+
+- Can barter with Emeralds, Diamonds, or Blubber
+
+- Can spawn as a Goblin Trader with a chest on their back
+
+- Become hostile if you break valuable ores near them
+
+- Can carry melee weapons, bows, crossbows, and bombs
+
+- Can spawn with armor
+
+- Hunt Deer and Gremlins
+
+- Hostile to Ogres
+
+- Health: 14 (brown), 16 (blue, purple)
+
+- Attack: 1 + weapon damage
+
+Yeti
+
+- Spawns in cold, frozen, mountain, and taiga biomes at night
+
+- Hostile at night, but neutral during the day
+
+- Can go berserk when attacked. When berserk they run on four limbs.
+
+- Can climb walls
+
+- Launch target on attack
+
+- Scared of fire
+
+- Can be tamed with meat when neutral
+
+- Tamed yetis are friendly and attack monsters
+
+- Health: 100, Attack: 7
+
+Freeze
+
+- Spawns in cold and frozen biomes on ice, packed ice, or blue ice
+
+- Attacks using ice breath
+
+- Ice breath gives +2 slowness for each hit, capped at 8
+
+- Only receive +1 slowness if wearing Leather Chestplate
+
+- Ice breath can freeze player in a block of ice or place powdered snow on their location
+
+- Blocks created by freeze automatically cleanup
+
+- Takes damage when in sunlight or in a warm biome
+
+- Takes damage from water
+
+Health: 32
+
+Attack: 4, (+2 slowness/8s)
+
+Ogre
+
+- Spawns in all overworld biomes at night except desert and snow/cold/frozen biomes
+
+- Hostile at night and neutral during the day
+
+- Can berserk and start running faster for a short time
+
+- Attacks disable shields like Axe
+
+- Has an AOE roar attack
+
+- Hostile towards Goblins and Demons
+
+- Can spawn as a larger and stronger "Cave Ogre" variant deep underground
+
+- Health: 120 (green), 150 (cave ogre)
+
+- Attack: 7-10 (green), 8-12 (cave ogre)
+
+Dire Wolf
+
+- Fast, hostile mob that spawns in forest, taiga, and grove at night
+
+- Attacks players, wolves, villagers, and foxes
+
+- Alternates between running circles around the target and attacking
+
+- Digs into the ground and despawns in the sunlight
+
+- Health: 40, Attack: 6
+
+Lizord
+
+- Fireball shooting giant lizard that spawns deep underground
+
+- Will use a melee attack if player gets close
+
+- Takes extra damage from explosives
+
+- Health: 60
+
+- Attack: 7 (melee), 8 + power 1 explosion (fireball)
+
+Monster Bat
+
+- Hostile bat mob that spawns underground and at night
+
+- Turns into a regular bat if exposed to sunlight
+
+- Gives Hunger for 4s on attack
+
+- Can perch like vanilla bats
+
+- Health: 10
+
+- Attack: 2-3 + Hunger I (4s)
+
+Biter
+
+- Hostile fish mob that spawns at night
+
+- Spawns in 3 sizes with varying stats and drops
+
+- Health: 6 (small), 12 (medium), 18 (large)
+
+- Attack: 1-2 (small), 3-4 (medium), 5-6 (large)
+
+Web Spider
+
+- Large white spider that shoots webs when close
+
+- Spawns below Y=40
+
+- Gives weakness and has knockback resistance
+
+- He

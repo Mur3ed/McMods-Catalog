@@ -1,0 +1,32 @@
+What it does
+SepWorks Grave Keeper saves your items when you die instead of letting them scatter and despawn. A gravestone appears where you died, holding your dropped items, and you receive a SepWorks Grave Finder item showing the gravestone's location, dimension, distance and remaining time. Gravestones expire after 60 minutes, so you need to return in time to recover your loot.
+
+Features
+
+- Death recovery: dropped items are stored in a gravestone at your death location
+
+- SepWorks Grave Finder item with the gravestone's coordinates, dimension, distance and time remaining
+
+- Five gravestone models, with a random model by default
+
+- Safe placement for void, End and Nether deaths, falling back to your spawn point or world spawn
+
+- Works with stable script APIs, with no Beta APIs or experimental gameplay required
+
+How to use
+
+- Activate both the SepWorks Grave Keeper behaviour pack and resource pack in your world.
+
+- When you die, check the SepWorks Grave Finder item in your inventory for the gravestone's location and time remaining, and use it to view the gravestone details.
+
+- Return to the gravestone and interact with it while holding the matching SepWorks Grave Finder to recover your items.
+
+- To choose a gravestone model, run sepworks:config to open the model menu; no cheats are required for this command.
+
+Compatibility
+
+- Minecraft Bedrock 26.50 and 26.40
+
+- No Beta APIs or experimental gameplay required
+
+- Works in single-player worlds; the config command does not require cheats

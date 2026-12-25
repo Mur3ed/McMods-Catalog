@@ -1,0 +1,32 @@
+Timer Chest
+
+Create a chest that stays locked until a countdown ends. A floating timer above the chest shows how much time is left, and when it reaches zero the text changes to Open!.
+
+Features
+
+- /timer:set <minutes> spawns a chest in front of you with a floating countdown above it
+
+- Regular players cant open or break the chest until the timer ends
+
+- Operators can open it at any time, so you can fill it with items beforehand
+
+- Timers survive server restarts (they count in real time)
+
+- A chat message announces when a chest is unlocked
+
+- No experimental toggles required
+
+Commands
+
+- /timer:set <minutes> creates a timer chest (143200 minutes, operators only)
+
+Installation
+Import the .mcaddon file, then enable both the behavior pack and the resource pack in your world. On a server, upload TimerChest_BP and TimerChest_RP and enable both packs.
+
+Notes
+
+- Built for Minecraft Bedrock 26.60
+
+- Uses the stable Script API, no Beta APIs or experiments needed
+
+- Using behavior packs disables achievements in that world

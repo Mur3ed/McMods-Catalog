@@ -1,0 +1,91 @@
+TrueSight WAILA HUD
+
+Look at it. Know everything.
+
+TrueSight is a clean, Vanilla+ "What Am I Looking At" (WAILA) HUD for Minecraft Bedrock. Point your crosshair at a mob or a block and a small card at the top of your screen tells you what it is, how much health it has, which tool you need and much more. The mob you look at even appears in live 3D inside the card.
+
+See any mob in 3D
+
+- The real 3D model of the mob you look at, animated, right inside the card. It works on its own with vanilla mobs and with mobs from other add-ons.
+
+- Its name in your language, its health in vanilla hearts and in numbers (24 / 24 HP).
+
+- Hearts that react: they blink when the mob gets hurt and show the health it just lost; poison and wither hearts too.
+
+- Hostile, passive, tamed or boss badge, active effects, and which add-on the mob comes from.
+
+- Dropped items: name and stack size.
+
+Know the right tool
+
+- Every block shows the tool it needs and the minimum tier, like Pickaxe (Iron+).
+
+- A green check if the tool in your hand can harvest it, a red cross if it can't. No more breaking diamond ore with a copper pickaxe.
+
+Useful details at a glance
+
+- Crops: growth in percent, and a little sparkle when they are ready to harvest.
+
+- Containers: chests, barrels and more show how many slots are used (3/27).
+
+- Sweet berries, beehive honey, composter, cauldron, redstone power, repeater delay, comparator mode, respawn anchor charges, cake slices, wet or dry farmland, furnace burning or idle.
+
+Low durability alerts
+
+- The tool in your hand is about to break? TrueSight warns you in the card, with sparks and an anvil sound. The threshold is yours to set (10% by default).
+
+An animated settings menu
+
+- Type /truesight, or sneak and use a compass, to open the settings: a hand-made animated menu with a spinning cog, sparkles and sounds.
+
+- Card at the top or compact bar, range, blocks, mobs, details, add-on name, durability alerts, particles, sounds: every player picks their own settings, saved with their character.
+
+Works with Actions & Stuff
+
+Tested in a world with the Actions & Stuff resource pack: the HUD, the cards and the 3D mobs all work.
+
+Compatibility
+
+- Minecraft Bedrock 1.26.60 or newer. No experimental toggles (stable Script API only).
+
+- Made for multiplayer: every player has their own HUD and their own settings.
+
+- The restyled menu only changes TrueSight's own window, never the forms of other add-ons.
+
+- Languages: English, Francais, Espanol, Portugues (France and Canada, Spain and Mexico, Brazil and Portugal). TrueSight follows your game language.
+
+Installation
+
+- Download TrueSight_HUD.mcaddon and open it: Minecraft imports both packs.
+
+- In your world settings, activate the TrueSight HUD behavior pack (the resource pack comes with it).
+
+- Look at a mob or a block. Type /truesight for the settings.
+
+Perfect if you are looking for
+
+A WAILA / What Am I Looking At add-on for Bedrock, a mob health bar or HP display, a block info tooltip, a tool tier checker (which pickaxe do I need?), a crop growth indicator or a durability warning: TrueSight does all of it in one clean HUD.
+
+More by Blokapik
+
+- Defence: Missile Launcher & Turrets: missile launchers, turrets and a full defense system for your base.
+
+- MinerPlus: Vein Miner, 3x3 & Backpack: mine whole veins, dig 3x3 and carry more.
+
+- Wasteland Motors: drivable post-apocalyptic vehicles with fuel, paint and armor kits.
+
+- Toxic Fog: a deadly fog rolls over your world. Gas masks, filters and purifier domes.
+
+- Gravestones: your items wait in a grave when you die... for a while.
+
+- Block Cards: a color-matching card table game with cute Cardling bots.
+
+- Scout Minimap: a lightweight minimap in 3 hand-made styles.
+
+- Immersive Ragdolls: mobs crumple into physics ragdolls that react to every hit.
+
+Blokapik add-ons use separate identifiers and work together.
+
+By Blokapik. Please don't re-upload: share the link instead.
+
+FR : TrueSight est un HUD que suis-je en train de regarder ? pour Bedrock : le mob vi

@@ -1,0 +1,85 @@
+Subh Diwali: Fireworks & Firecracker Bombs Addon
+
+Celebrate the Festival of Lights in Minecraft: Bedrock Edition with Subh Diwali: Fireworks & Firecracker Bombs (v2.0)! Built for MCPE / Bedrock 1.21+, this addon introduces 8 custom-engineered Diwali fireworks and firecracker bombs featuring realistic ground fuse ignition, bespoke Bedrock custom particle emitters, 3D models, custom high-contrast HDR particle textures, and thunderous sky and ground explosionsall 100% non-destructive to your Survival builds.
+
+Key Features
+
+- Ignites with Real Ground Fuse & Fire: Every firework and bomb sits on the ground first when placed, catching fire with roaring orange-yellow flames, spitting hot fuse sparks, emitting smoke, and playing sizzling fuse audio before launching or blasting.
+
+- Renders Distinct Custom Particle Physics: Each firework uses its own custom emitter geometry (tangential spinning discs, chrysanthemum spheres, weeping willow canopies, and 3-axis tilted concentric rings) rather than recoloured vanilla fireworks.
+
+- Triggers Build-Safe Sky & Ground Explosions: Every blast pairs custom particle shockwaves with native Bedrock minecraft:explode components (breaks_blocks: false, causes_fire: false), delivering authentic explosion booms and camera shake without damaging blocks in Survival mode.
+
+- Runs Without Experimental Toggles: Works out of the box on Minecraft Bedrock 1.21.0+ across Android, iOS, Windows 10/11, Xbox, PlayStation, and Nintendo Switch, including Multiplayer and Realms.
+
+Included Fireworks & Firecracker Bombs (8 Items)
+
+Item Name
+Identifier
+Category
+Visual & Audio Effect
+
+Ground Firework (Chakri & Fountain)
+diwali:ground_chakri_item
+Ground Spinner & Fountain
+Ignites on the ground, spins rapidly throwing a golden tangential spark spiral that bounces across blocks, erupts a multi-colour upward fountain, and finishes with a cracker pop.
+
+Aerial Sky Shot
+diwali:aerial_firework_item
+Sky Rocket
+Burns its fuse on the ground for 1.8s, shoots into the night sky trailing golden fire, and detonates into a 320-particle multi-colour chrysanthemum flower dome with a twinkling strobe pistil core.
+
+Golden Rain Rocket
+diwali:golden_rain_item
+Willow Sky Rocket
+Ascends into the sky and explodes into a wide 24k gold willow canopy that arches outward and weeps 340+ shimmering vertical golden rain streaks for over 5 seconds.
+
+Rainbow Burst Shell
+diwali:rainbow_burst_item
+Prismatic Sky Shell
+Launches upward and erupts into 3 concentric, cross-tilted 7-colour rainbow particle rings wrapped inside a glowing prismatic sphere shell.
+
+Sutli Atom Bomb
+diwali:sutli_bomb_item
+Heavy Ground Bomb
+Swells and vibrates as its green twine-wrapped fuse burns, then blasts with a massive fiery shockwave, thick smoke cloud, flying red/green/gold paper shreds, and positional camera shake.
+
+Lakshmi Cracker Bomb
+diwali:lakshmi_bomb_item
+Classic Red Foil Bomb
+Catches fire on the ground and detonates with a sharp fiery flash, orange fireball, smoke puff, and scattered red paper confetti.
+
+1000-Wala Garland Ladi
+diwali:garland_ladi_item
+Rapid-Fire Chain Cracker
+Ignites at one end of the linked red firecracker mat and chains continuous rapid-fire explosions, fireballs, paper shreds, and camera shakes for over 4 seconds before a final double boom.
+
+Diwali Grand Finale Box
+diwali:grand_finale_box_item
+Automated Show Box
+Ignites Chakri fountains, detonates Sutli and Lakshmi bombs, chains a Garland Ladi, and launches waves of Aerial Sky Shots, Golden Rain, and Rainbow Bursts in a 10-second sequence.
+
+Survival Crafting Recipes:
+
+All 8 items are craftable at a standard Crafting Table in Survival mode and unlock automatically when you pick up Gunpowder or Gold Nuggets:
+
+Craftable Item
+Output
+Recipe Type
+Crafting Grid Pattern / Ingredients
+
+Ground Firework (Chakri & Fountain)
+4x
+Shaped (33)
+Top: Paper
+Middle: Gunpowder, Clay Ball, Gunpowder
+Bottom: Glowstone Dust
+
+Aerial Sky Shot
+4x
+Shaped (33)
+Top: Red Dye
+Middle: Paper, Gunpowder, Paper
+Bottom: Stick
+
+Golden Rain R

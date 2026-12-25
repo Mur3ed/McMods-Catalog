@@ -1,0 +1,99 @@
+Lasso
+
+Be the cowboy. Spin a real rope over your head, throw it, and use it to swing across gaps, whip enemies, or snare a mob and drag it in. It works on foot and from the saddle.
+
+The Lasso
+
+Hold the Lasso to spin the loop. The longer you spin, the faster it whirls and the farther it flies. Release to throw. Release right when the spin reaches full speed for a perfect throw with extra range and damage.
+
+There are three modes:
+
+- Grapple: the loop catches whatever it hits. Reel yourself in, swing from the rope, or hit a mount to ride it.
+
+- Strike: crack the rope like a whip for damage and knockback. The spinning weight also clips anything that gets too close.
+
+- Snare: bind a mob in place. Sneak to haul it toward you. Mounted, a galloping horse drags the target along.
+
+Controls
+
+- Hold use: spin the lasso
+
+- Release: throw
+
+- Sneak + use: change mode
+
+- Sneak while grappled: reel in
+
+- Jump at the end of a reel: pop up over the ledge
+
+- Sneak + look straight up + use: your personal settings
+
+The rope is drawn as a solid, braided line with a leather glove, a held coil on your hip, a hand-built loop, sparks, dust and sounds for every part of the throw. Your character has its own poses for spinning, throwing, swinging, reeling and hauling, on foot and mounted.
+
+Recipe
+
+Tripwire Hook
+
+Lead
+
+String
+String
+String
+
+The Lasso has 300 uses and is repaired with string.
+
+Cowboy Hats
+
+Four hand-modeled hats with a tall creased crown, a curled brim, a studded band and a buckle.
+
+- Brown hat: 5 leather (3 on top, 2 on the bottom corners)
+
+- Black hat: brown hat + black dye
+
+- White hat: brown hat + white dye
+
+- Sheriff's hat: brown hat + gold ingot, with a gold star on the front
+
+Every hat protects like an iron helmet (2 armor points), has 165 durability, can be enchanted, and is repaired with leather.
+
+Settings
+
+Operators can open the settings menu with /scriptevent lasso:menu. You can change:
+
+- Max rope length, reel speed and damage
+
+- Whether the Lasso hurts other players, and whether it uses up durability
+
+- Aim assist, perfect release timing, heavy throw timing and snare time
+
+- Rope style and detail, particles, sounds and camera shake
+
+- Protection for tamed pets, villagers and golems (tag any mob lasso_safe to protect it from every mode)
+
+Every player can also choose where the rope starts (first or third person) and their own camera shake strength.
+
+Operators receive a free Lasso the first time they join.
+
+Installation
+
+- Download the .mcaddon file and open it. Minecraft imports both packs.
+
+- Create or edit a world.
+
+- Under Add-ons, activate Lasso BP (behavior pack) and Lasso RP (resource pack).
+
+- Load the world and craft your Lasso.
+
+Requirements: Minecraft Bedrock Edition 1.21.100 or newer.
+
+Commands (operators)
+
+- /scriptevent lasso:menu: server settings
+
+- /scriptevent lasso:me: your personal settings
+
+- /scriptevent lasso:give: give yourself a Lasso
+
+- /scriptevent lasso:status: show version and settings
+
+- /scriptevent lasso:cleanup: remove stuck hooks

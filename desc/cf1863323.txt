@@ -1,0 +1,56 @@
+THIS IS THE ONLY OFFICIAL PORT OF STUPID BLOCK ANIMATIONS TO BEDROCK EDITION!
+
+Stupid Block Animations for Bedrock
+
+Stupid Block Animations: Bedrock Edition is a Bedrock add-on that adds smooth placement, mining and breaking animations to Minecraft blocks. When you place, mine or break blocks, they slightly tilt and wobble, giving interactions with the world a more dynamic and satisfying feel.
+
+Features
+
+Block Placement Animations
+
+When you place a block, it briefly wobbles and settles into place.
+This makes building feel more natural and visually satisfying.
+
+Block Mining Animations
+
+When you start mining a block, it begins to wobble slightly, providing visual feedback while you break it.
+The animation includes several stages:
+
+- a small delay before the motion begins
+
+- wobbling while the block is being mined
+
+- a smooth return to the original position when you stop mining or look away
+
+The mining animation is skipped in Creative mode.
+
+Support for Oriented Blocks
+
+The add-on keeps the correct orientation of blocks during the animation.
+Supported orientations include:
+
+- Logs and pillars (all three axes)
+
+- Slabs (top and bottom)
+
+- Chests, furnaces, smokers, blast furnaces and similar blocks (facing direction)
+
+- Droppers and dispensers
+
+Hundreds of blocks are supported, including stone, ores, wood, planks, wool, concrete, terracotta, glass, copper variants and more.
+
+Configurable In Game
+
+Each animation can be toggled at any time with a command:
+
+- /scriptevent sba_bedrock:place on|off
+
+- /scriptevent sba_bedrock:mine on|off
+
+Notes
+
+Grass-like surface blocks (grass block, podzol, mycelium, nylium) and snow are intentionally excluded, because the effect looks wrong on them.
+
+Credits
+
+Bedrock port of the Java mod Stupid Block Animations by fenny. Licensed under the Super Gay Mod License 1.0

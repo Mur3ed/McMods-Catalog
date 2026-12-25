@@ -1,0 +1,45 @@
+A custom material shader that projects block textures onto your screen instead of wrapping them around each block face (screen-space projected block textures). It can get trippy so use at your own risk.
+
+It modifies one vanilla material, so it will work with any custom blocks and textures. (NOT WITH ANY OTHER SHADER)
+
+Needs a material loader
+
+Works on windows and android
+
+This pack includes five subpacks with different pixel size.
+
+Images:
+
+Installation:
+
+Android/IOS:
+
+Using MB Loader
+
+- Download the pack and Install MB loader
+
+- Open MB Loader and launch Minecraft through it.
+
+- Import the pack (.mcpack).
+
+- Open Minecraft Settings Global Resources.
+
+- Activate the Projected blocks shader.
+
+- Select your preferred pixel size from subpack.
+
+Windows:
+
+(None of the loaders work, not that I know of, so you have to manually replace material files!)
+
+- Download and extract the windows version of the pack.
+
+- Choose your preferred pixel size from corresponding subpack.
+
+- Locate the corresponding RenderChunk.material.bin file.
+
+- Back up Minecraft's original material file!!
+
+- Replace the original material file with the pack's modified version in the following path: C:\XboxGames\Minecraft for Windows\Content\data\renderer\materials
+
+If you like cursed shaders, check out my other resource pack on my CurseForge/Mcpedl profile!

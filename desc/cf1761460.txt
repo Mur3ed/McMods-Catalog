@@ -1,0 +1,16 @@
+This add-on package includes an enchantment book, which can be found in all the naturally generated chests in the original version. When using it, right-click (long press the screen on mobile devices), and a selection interface will pop up (the interface cannot be opened if there are no enchanted items or all items are already enchanted, and a prompt will be displayed). Select the tool you want to enchant. The detection range is the armor slots, secondary weapons, and backpack. The principle is similar to experience-based repair, except that the triggering condition is changed to unconditional and the recovery amount is increased.
+
+,(),(),,,,,,
+
+Regarding the existing bugs: Sometimes, items after enchantment may fail to move. Opening two different containers (such as backpacks, chests, etc.) one after another should be able to resolve this issue.
+The enchantment book has no texture. It can only be determined in the backpack by observing the number in the lower right corner after stacking (the maximum stackable quantity is 64).
+
+bug:,(,)
+,()
+
+Compatible achievements, no need to enable cheats or experimental gameplay modes
+
+,
+
+Auxiliary Production: Doubao AI
+Translated by Youdao Dictionary.

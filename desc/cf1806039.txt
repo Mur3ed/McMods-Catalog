@@ -1,0 +1,26 @@
+Waystones - Survival Teleportation Addon
+
+Travel across your world with a balanced, survival-friendly teleportation system! Craft your own Travel Scroll, save your favorite bases and landmarks with custom colors and icons, and level up your Traveler Rank as you explore.
+
+---
+
+Features
+
+Craftable Travel Scroll: Craft your own scroll on a Crafting Table using 4 Paper, 4 Redstone Dust, and 1 Ender Pearl (no vanilla compasses overwritten!).
+Full Waypoint Customization:
+* Pin your most important locations to the top of the menu.
+* Rename any saved waypoint at any time.
+* Choose from **8 text colors** and **8 classic icons** (Base, Mine, Combat, End Portal, Stronghold, Storage, Farm, and Compass).
+Balanced for Survival:
+* Saving a new location costs XP Levels.
+* Teleporting requires a 3-second channeling countdown with spiral portal particles and progressive sound effectsmoving cancels the teleport so it cannot be abused to escape combat.
+* Includes a cooldown between teleports.
+Traveler Rank Progression:
+* Every teleport increases your total travel count and unlocks higher ranks with real gameplay perks:
+* Novice Traveler (0+ trips): 5 XP cost | 3s channel | 15s cooldown
+* Veteran Explorer (5+ trips): 5 XP cost | 3s channel | 10s cooldown
+* Dimensional Walker (15+ trips): 4 XP cost | 2s channel | 10s cooldown
+* Space Master (25+ trips): 3 XP cost | 2s channel | 5s cooldown
+* 100% Stable Script API: Built with official stable modules.
+
+No experimental toggles required!

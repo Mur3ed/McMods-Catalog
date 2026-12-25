@@ -1,0 +1,13 @@
+Warning: DOES NOT WORK SPECIFICALLY ON VERSION 26.50
+
+It started working again in version 26.52.
+
+Vitalli's Creative is a utility addon designed to streamline game mode switching in Minecraft Bedrock Edition. Upon generating a world for the first time, the addon automatically places custom command blocks at the host player's exact spawn position, granting immediate setup for toggling between Survival and Creative modes.
+
+Key Features:
+
+Automatic Initial Spawn: Places the structure instantly when the first player enters a new world.
+
+Smart Persistence: Prevents re-spawning the structure on player death, reconnects, or when additional players join.
+
+Manual Reload Command: Re-deploy the structure at your current location anytime using the custom command /vitalli:load.

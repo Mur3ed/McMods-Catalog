@@ -1,0 +1,21 @@
+Hold to fire. Pick the coordinates, choose a mode, and a giant orbital cannon in space fires a red laser at your target, with a cinematic view of the space scene.
+
+Modes:
+
+Normal: a laser strike with an explosion at the impact point.
+
+Destroy: after a confirmation, the blast carves a crater of about 20 chunks, with fire and smoke.
+
+Meteor: after the laser, a meteor shower falls around the target and a large meteorite lands on it. The impacts drop meteorite fragments.
+
+Details:
+
+Range: 400 blocks.
+
+3-second cooldown between shots.
+
+The crafting recipe uses iron, diamond, redstone, and an Eye of Ender.
+
+Requires the behavior pack and the resource pack, with the @minecraft/server and @minecraft/server-ui modules enabled.
+
+Created by Tomas.

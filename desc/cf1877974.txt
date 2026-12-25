@@ -1,0 +1,69 @@
+Imperium: Simple Shop
+
+A complete, customizable and lightweight shop system for Minecraft Bedrock Edition.
+
+Imperium Simple Shop is designed to provide server owners with a flexible and easy-to-manage shopping system. It allows players to buy and sell items through intuitive in-game menus, while administrators can manage the entire shop, customize its catalog, configure prices, control stock and manage player balances.
+
+Built with simplicity and customization in mind, Imperium Simple Shop integrates directly with Emerald Simple Economy, providing a complete shopping experience powered by your server's economy.
+
+Features
+
+Player Features
+
+- Buy Items: Browse the shop and purchase items using your account balance.
+- Sell Items: Sell available items from your inventory in exchange for money.
+- Category Navigation: Browse organized categories and subcategories.
+- Quantity Selection: Choose how many items to buy or sell, with convenient quantity adjustment buttons.
+- Purchase Confirmation: Review the selected item, quantity and total price before confirming a transaction.
+- Inventory Protection: Purchases consider available inventory space and item limits.
+- Stock Availability: Players cannot purchase more items than the available stock.
+- Custom Shop Interface: A clean and intuitive interface designed for easy navigation.
+- Paginated Menus: Browse large categories through multiple pages.
+
+Shop Management
+
+- Create Categories: Create custom categories to organize your shop.
+- Edit Categories: Change category names, icons and positions.
+- Delete Categories: Remove categories and their associated shop entries.
+- Subcategories: Create nested categories to organize items even further.
+- Category Ordering: Customize the order in which categories and subcategories appear.
+- Custom Category Icons: Assign icons to categories using item textures.
+- Item Management: Add, edit and remove items directly through the administration panel.
+- Custom Item Names: Give your shop items custom display names.
+- Custom Item Icons: Set individual icons for shop entries.
+- Custom Item IDs: Configure the Minecraft item identifier used by each entry.
+- Item Ordering: Choose where items appear inside their categories.
+- Item Visibility: Enable or disable individual items without removing them from the catalog.
+
+Economy & Pricing
+
+- Individual Buy Prices: Configure a purchase price for every item.
+- Individual Sell Prices: Configure a selling price for every item.
+- Custom Currency: Set your own currency symbol and currency name.
+- Balance Integration: Automatically charge players when purchasing and reward them when selling.
+- Maximum Balance: Set a maximum amount of money players can hold.
+- Initial Balance: Configure the starting money granted to new players.
+- Transaction Validation: Verify balances and transactions before processing purchases and sales.
+- Price Display: Show item prices and transaction totals directly in the shop interface.
+
+Stock & Purchase Limits
+
+- Custom Stock: Set the available quantity of each shop item.
+- Unlimited Stock: Leave stock unrestricted when no stock limit is configured.
+- Automatic Stock Updates: Available stock decreases after successful purchases.
+- Stock Restoration: Update stock when an item configuration is changed.
+- Maximum Purchase Amount: Set a maximum quantity players can purchase in a single transaction.
+- Inventory Capacity Checks: Prevent purchases that exceed the player's available inventory space.
+
+Player Administration
+
+- Player List: Browse players registered in the economy.
+- Player Search: Search for specific players by name.
+- Balance Management: Add or remove money from individual player accounts.
+- Player Transaction History: View transactions associated with individual players.
+- Administrative Controls: Access management features through a dedicated administration interface.
+
+Transaction Logs
+
+- Shop Activity Logs: Keep track of recorded economy transactions.
+- Purchase Records: Record purchases m

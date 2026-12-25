@@ -1,0 +1,133 @@
+Vital Embers
+
+Give your campfires a new purpose!
+
+Your campfire was always just a place to cook food... not anymore.
+
+Vital Embers turns the vanilla campfire into a healing and recovery station. Rest by the fire to recover your health, feed it a Gold Nugget for golden flames, or offer it a Diamond to awaken celestial flames that grant you bonus hearts.
+
+No new blocks, no weird items, no experiments, and your achievements stay enabled.
+
+Version 1.1.0: redrawn flames, soul campfires, the /rg42x:embers menu with operator settings, and achievements stay enabled.
+
+Three campfires, three powers
+
+Works with regular campfires and soul campfires.
+
+Normal Campfire
+
+Any lit campfire now heals you slowly.
+
+- 12 heart every 5 seconds
+
+- Range: 5 blocks
+
+Golden Campfire "The embers shine like gold"
+
+Use 1 Gold Nugget on a lit campfire.
+
+- 12 heart every 2.5 seconds (twice as fast)
+
+- Range: 8 blocks, so your whole base or team can heal at once
+
+- Animated golden pixel-art flames and golden sparks
+
+Celestial Campfire "The flames burn with starlight"
+
+Use 1 Diamond on a lit campfire (normal or golden).
+
+- 12 heart every 2 seconds
+
+- Range: 8 blocks
+
+- Animated starlight-blue flames
+
+- Resting bonus: rest nearby without getting hurt and earn yellow hearts:
+
+Resting time
+Reward
+
+50 seconds
++2 absorption hearts
+
+100 seconds
++4 absorption hearts
+
+A colored bar on screen shows your rest progress. Take damage and the rest is broken. Wander off for more than 30 seconds and the warmth fades. Stay close and rest well!
+
+Command: /rg42x:embers
+
+Works without cheats, for every player.
+
+- Shows the campfire near you: its level, how fast it heals and its range.
+
+- A quick guide to the upgrades.
+
+- Operators also get a Settings button:
+
+- Campfires heal (on/off)
+
+- Resting bonus at celestial campfires (on/off)
+
+- Golden and celestial flames (on/off)
+
+Settings are saved in the world.
+
+Features
+
+- Achievements stay enabled: no cheats, no experiments, no vanilla commands
+
+- Stable Script API only: no experimental toggles needed
+
+- Upgrades are permanent: saved in your world, they survive restarts
+
+- Cooking still works: every vanilla campfire feature is untouched
+
+- Multiplayer ready: every player has their own progress; many players can share one campfire
+
+- No stacking abuse: standing near several campfires counts only the best one
+
+- Fair absorption: uses Minecraft's real Absorption effect, max 4 hearts, and never replaces a stronger effect (like an Enchanted Golden Apple)
+
+- Lightweight: no extra entities, no lag-heavy loops
+
+- Works everywhere: Overworld, Nether and End
+
+- English & Spanish translations
+
+Installation
+
+- Download Vital-Embers-1.1.0.mcaddon.
+
+- Open it. Minecraft imports it automatically.
+
+- Edit your world Behavior Packs activate Vital Embers. The resource pack activates automatically.
+
+- Play! No experimental toggles needed.
+
+Requires Minecraft Bedrock 1.21.100 or newer.
+Supports single-player, LAN, Realms and Bedrock Dedicated Server.
+
+Updating from 1.0.0? Just open the new file: Minecraft replaces the old version. Your upgraded campfires are kept.
+
+Good to know
+
+- In Creative mode, the Gold Nugget / Diamond is not consumed (vanilla rule).
+
+- A world that already had achievements turned off (by cheats, experiments or an older add-on) stays that way: that's Minecraft's rule. Use a new world to earn achievements.
+
+More content and projects at www.rg42x.com
+
+If you enjoy Vital Embers, leave a comment and share your campfire builds!
+
+Vital Embers
+
+Dale un nuevo proposito a tus fogatas!
+
+Tu fogata siempre fue solo un sitio para cocinar... hasta ahora.
+
+Vital Embers convierte la fogata vanilla en una estacion de curacion y descanso. Descansa junto al fuego para recuperar vida, alimentala con una pepita de oro para encender llamas doradas, u ofrecele un diamante para despertar las llamas celestiales, que te dan corazones extra.
+
+Sin bloques nuevos, sin objetos raros, sin experimentos y con los logros activos.
+
+Version 1.1.0: llamas redisenadas,

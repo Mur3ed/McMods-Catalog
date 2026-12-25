@@ -1,0 +1,53 @@
+THE STALKER by Kreative Blocks
+
+Something is watching your house...
+
+A creepy new mob with a white mask, a black body and a bloody knife. It doesn't just run at you like a normal monster. It stalks you first.
+
+HOW IT BEHAVES
+
+Stalking: it walks slowly, stares at you and tilts its head.
+
+Windows: it walks up to your glass windows and stands there watching you.
+
+Doors: it walks to a wooden door and knocks three times.
+
+Crawling: sometimes it drops to the ground and crawls slowly toward you with the knife in front.
+
+Chasing: when it gets close, or you hit it, it jumps up and sprints at you and stabs you with the knife.
+
+Losing interest: if you get far away, it goes back to stalking you.
+
+You never know which one it will do next!
+
+DETAILS
+
+Spawns in the overworld at night and in dark places. It is rare.
+
+Stabs for about 3 hearts.
+
+40 health. It does not break doors.
+
+Includes a spawn egg, a custom title logo and a custom pack icon.
+
+TEST COMMANDS (cheats on)
+
+/summon kb:stalker ~ ~ ~3
+
+/event entity @e[type=kb:stalker,c=1] kb:to_chase
+
+/event entity @e[type=kb:stalker,c=1] kb:to_crawl
+
+/event entity @e[type=kb:stalker,c=1] kb:to_stalk
+
+/event entity @e[type=kb:stalker,c=1] kb:knock
+
+REQUIREMENTS
+
+Minecraft Bedrock 1.21.90 or newer
+
+Turn on both the Behavior Pack and the Resource Pack
+
+Works best at night. Turn the difficulty up for more scares!
+
+Made by Kreative Blocks. Tell me in the comments what scared you the most!

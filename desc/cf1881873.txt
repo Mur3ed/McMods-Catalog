@@ -1,0 +1,83 @@
+Copperline Item Network Automated Item Transportation
+
+Bring industrial-style item transportation to your Minecraft Bedrock world with Copperline Item Network!
+
+Copperline Item Network introduces a connected item transportation system that automatically transfers items between containers using custom-designed 3D machines and cables.
+
+Features
+
+- Import Node
+
+- Connects to a source chest or barrel.
+
+- Collects available item stacks for transportation.
+
+- Automatically registers when placed.
+
+- Export Node
+
+- Connects to a destination chest or barrel.
+
+- Receives items transported through the network.
+
+- Works with connected Transfer Cables.
+
+- Transfer Cable
+
+- Connects Import Nodes and Export Nodes.
+
+- Supports connected cable paths.
+
+- Allows automated transportation across your network.
+
+Automatic Item Transportation
+
+- Automatically checks connected networks.
+
+- Transfers available item stacks from source containers to destination containers.
+
+- Runs its transportation cycle every second.
+
+- Supports networks containing up to 512 inspected cable blocks per search.
+
+- Saves registered node locations in world data.
+
+Custom 3D Designs
+
+- Detailed industrial-style 3D block models.
+
+- Custom voxel-metal textures.
+
+- Unique visual designs for Import Nodes, Export Nodes and Transfer Cables.
+
+- Different colors to distinguish network components.
+
+Included Components
+
+- Import Node
+
+- Export Node
+
+- Transfer Cable
+
+- Custom 3D models
+
+- Custom textures
+
+- Behavior Pack
+
+- Resource Pack
+
+Requirements
+
+- Minecraft Bedrock Edition
+
+- Minecraft version 1.26.60 or later
+
+- Enable the required Script API / Beta APIs if required by your Minecraft version.
+
+Build Your Own Automation Network!
+
+Connect your storage systems, organize your item transportation and create an industrial automation network in your Minecraft world.
+
+Copperline Item Network Connect. Transfer. Automate.

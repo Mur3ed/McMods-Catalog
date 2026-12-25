@@ -1,0 +1,24 @@
+Anti Bundle Dupe Protection (Bedrock)
+This addon prevents players from using Bundles to duplicate items through Hoppers in Minecraft Bedrock servers.
+Features
+Automatically detects when a Bundle is inserted into a Hopper.
+Removes the Bundle instantly to prevent duplication exploits.
+Sends a warning message in chat.
+Logs the player name and unique ID.
+Supports normal bundles and custom colored bundles (if included).
+How it works
+The addon constantly scans nearby Hoppers around online players.
+If a Bundle item is found inside a Hopper container, it will be removed immediately.
+A chat message will appear:
+[AntiDupe] Player: | ID: attempted to insert Bundle into Hopper
+Why use this addon?
+Bundle duplication is a common exploit in Bedrock servers.
+This addon helps server owners:
+Prevent economy damage
+Stop unfair gameplay
+Automatically detect exploit attempts
+Maintain a balanced survival experience
+Compatibility
+Minecraft Bedrock Edition
+Works on Realms and Dedicated Servers
+Requires experimental scripting enabled

@@ -1,0 +1,100 @@
+Ocra's Bag
+
+An upgradable backpack for Minecraft Bedrock that grows with you: from a small leather briefcase to a huge 160-slot adventurer's pack with a rope coil, tin cup, bedroll, lantern, map tube and ice axe. Every level changes the model.
+
+Features
+
+- Leveled storage 10 20 40 80 160 slots, split into pages you flip with inside a custom leather interface.
+
+- Wear it or place it wear it on your back, or place it on the ground to open it.
+
+- Portable Furnace upgrade cook while you walk, with the bag worn or placed (Furnace tab).
+
+- Wings upgrade while wearing the bag, jump and jump again in mid-air: the bag turns into real elytra and you glide. When you land, it's your backpack again with everything inside.
+
+- Sleeping Bag upgrade a bedroll appears next to the placed bag; right-click it at night to sleep.
+
+- Auto-store upgrade picked-up items you already have in the bag go straight into it, and it refills the blocks in your hand.
+
+- Totem upgrade if you're about to die, it uses a totem from your inventory or the bag.
+
+- Ender Altar upgrade a big, menacing floating Eye of Ender watches over your bag, looking around and blinking. While you wear it:
+
+- endermen don't get angry when you look at them;
+
+- endermen within 30 blocks fight hostile mobs near you;
+
+- a calm enderman you look in the eyes waves at you.
+
+- Put an ender pearl in the golden slot to turn the placed bag into a travel altar.
+
+- Glow squid variant dye the bag with glow ink: teal leather with glowing cyan seams, and it gives light level 15 when placed, like a campfire. Other dyes recolor it too.
+
+- Guide book a beautiful leather-and-parchment guide with 7 spreads, given once on first join (currently in Spanish).
+
+Recipes
+
+Item
+Recipe
+
+Briefcase
+2 string + 3 leather (S S / LLL)
+
+Handles
+9 string use on the briefcase to make it a backpack
+
+Storage upgrade
+4 leather + 4 string around a chest raises the level
+
+Furnace / Sleeping Bag / Auto-store / Totem / Wings upgrade
+8 paper around a furnace / bed / hopper / totem of undying / elytra
+
+Ender Altar upgrade
+8 paper around a dragon egg (one per world!)
+
+Guide book
+book + leather (shapeless)
+
+The six special upgrades go on the 160-slot bag: place it and right-click it with the upgrade in hand. You can install all six.
+
+Controls
+
+- Open: crouch still on the ground until the bar fills, then right-click the bag that appears in front of you (or right-click a placed bag).
+
+- Inside: change page; Furnace and Upgrades tabs on the side.
+
+- Wings: jump, then jump again in the air.
+
+Details & compatibility
+
+- Minecraft Bedrock (tested on Windows 10/11). Stable Script API only no experimental toggles needed.
+
+- Includes a behavior pack and a resource pack: activate both (the .mcaddon imports them together).
+
+- Overrides the vanilla enderman (behavior + resource) for the Ender Altar features, so it may conflict with other addons that change endermen.
+
+- Updating: delete the old Ocra's Bag packs in Settings Storage before importing a new version.
+
+Installation
+
+- Download the .mcaddon and open it; Minecraft imports both packs.
+
+- In your world settings, activate Ocra's Bag BP under Behavior Packs (the RP is added automatically).
+
+- Enter the world you'll receive the guide book.
+
+Credits: made by Ocra. Unofficial addon, not affiliated with Mojang Studios or Microsoft.
+
+Ocra's Bag (Espanol)
+
+Una mochila mejorable para Minecraft Bedrock que crece contigo: de un pequeno maletin de cuero a una enorme mochila de aventurero de 160 huecos con cuerda, taza, saco de dormir, farol, tubo de mapas y piqueta. Cada nivel cambia el modelo.
+
+Caracteristicas
+
+- Almacen por niveles: 10 20 40 80 160 huecos, en paginas que pasas con en una interfaz de cuero propia.
+
+- Puesta o colocada: llevala a la espalda o colocala en el suelo para abrirla.
+
+- Mejora Horno portatil: cocina mientras andas, con la mochila puesta o colocada (pestana Horno).
+
+- Mejora Alas: con la mochila puesta, salta y vuelve a saltar en el aire: se convierte en elitros de verdad y pl

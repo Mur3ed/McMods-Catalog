@@ -1,0 +1,27 @@
+A rebel companion with a glowing Energy Blade
+
+Stand with Ani, a rebel with a glowing Energy Blade, against the illager council that rules the land. Craft an Oath Stone and he joins you: he follows, fights illagers and monsters at your side, and heals between fights. Defeat 10 council soldiers together and he teaches you telekinesis push, pull or lift a mob with your own Energy Blade.
+
+What it does
+
+- A companion who fights: Ani follows you, attacks illagers and monsters, and comes back after he falls use the Oath Stone again after he has healed.
+
+- Your own Energy Blade: craft one from 2 amethyst shards, 2 gold ingots and a blaze rod. A real sword: 9 damage, 1200 durability, enchantable.
+
+- Telekinesis: once Ani's kills for you reach 10, your Energy Blade can push, pull or lift a mob up to 16 blocks away. Sneak and use the blade to change mode between push, pull and lift.
+
+- Ani fights with you too: in a fight he uses telekinesis himself against nearby illagers and monsters.
+
+- Commands: /sepworks:ani tells Ani's story and your progress, /sepworks:anicall brings him to your side, /sepworks:aniconfig lists the settings (operators can change them in game: kills needed, reach, strength, cooldown, heal rate and more).
+
+- Crafting: Oath Stone 4 emeralds around 1 amethyst shard. Energy Blade 2 amethyst shards, 2 gold ingots, 1 blaze rod.
+
+How it is built
+
+Script API only: @minecraft/server 2.1.0, stable. No experiments, achievements stay on. Data is stored in the world, so it comes with the world when you move it.
+
+Install
+
+Open the .mcaddon, then add the behaviour pack to your world; the texture pack comes with it. Needs Minecraft 1.21.100 or newer.
+
+Not affiliated with Mojang or Microsoft.

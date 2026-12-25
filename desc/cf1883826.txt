@@ -1,0 +1,81 @@
+Lost your base again? Open the World Atlas and the whole world you have explored appears full screen: the land, your pins, your friends and the territories you have named.
+
+Features
+
+- Full-screen world map: scroll with WASD, zoom with Jump / Sneak or the mouse wheel.
+
+- Remembers what you explored: land you have seen stays on the map after you leave, saved in the world.
+
+- Overworld, Nether and End: the Nether is drawn with its roof removed, so you see the floor, lava seas and tunnels. Switch dimensions from the menu.
+
+- Pins and bases: name them, pick from 12 colours, keep them private or share them with everyone.
+
+- Territories: draw any shape corner by corner, name it and colour it. Players see "Entering / Leaving ..." as they cross the border.
+
+- Multiplayer: other players appear on the map; every player has their own settings.
+
+- Links with A-perion's Minimap: the two packs share one set of map data and pins. A pin can point the way from the minimap's rim.
+
+- Settings screen: map size, detail (Standard / High / Ultra), scroll speed, player markers, territory shading and announcements.
+
+- Operator settings: who may claim land, pins per player, and turning terrain reading off to keep things light.
+
+- Vibrant Visuals compatible: Vibrant Visuals stays available with the pack on.
+
+How to use
+
+- You get a World Atlas the first time you join. You can also craft one from a Compass + Book on a crafting table, in any arrangement.
+
+- Use the atlas to open the map:
+
+- WASD: scroll.
+
+- Jump / wheel up: zoom in.
+
+- Sneak / wheel down: zoom out.
+
+- Q: close.
+
+- Use the atlas while the map is open for the menu: place a pin, make this spot your base, draw a territory, switch dimension, or go back to your position.
+
+- Sneak + use the atlas when the map is closed for the main menu: pin list, settings and credits.
+
+- Draw a territory: choose "Draw a territory", move the cursor and use the atlas to add each corner. Use it on the first corner again to finish.
+
+- Commands work without the item.
+
+- /wm:map with open, close, toggle, menu, settings or status.
+
+- /wm:mapreset with terrain, marks or all (operators only).
+
+The map closes when you take damage, so you are never attacked while looking at it.
+
+Requirements & notes
+
+Minecraft versionBedrock 1.26.60 or newer (tested on 26.70)
+
+ExperimentsBeta APIs must be ON
+
+PacksBehavior Pack and Resource Pack are both required (the .mcaddon installs both)
+
+MultiplayerYes, with per-player settings and shared pins and territories
+
+Realms / BDSShould work with Beta APIs on; not fully tested yet
+
+AchievementsTurning on Beta APIs disables achievements in that world
+
+Vibrant VisualsCompatible
+
+Known conflictsPacks that replace hud_screen.json, or use font glyph pages F0F7, may break the map display. Load this pack above them.
+
+FAQ
+
+The atlas does nothing. Check that Beta APIs is ON in the world's Experiments, and that both the BP and the RP are active.
+
+Does it work on Realms or servers? It should work wherever Beta APIs can be enabled, but this has not been fully tested.
+
+Can I use it with A-perion's Minimap? Yes, and it is recommended. With both installed they share one set of land data and pins, and the minimap can point toward tracked pins.
+
+Will the map stop working after a Minecraft update? The Beta Script API can change in an update. If something breaks, an update will follow; check the file list for the newest version.
+
+The map is empty in places I have not been. That is intended: the map only shows land you have explored.

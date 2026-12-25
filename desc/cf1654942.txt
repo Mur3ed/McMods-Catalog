@@ -1,0 +1,13 @@
+Particles & Effects 1.0.0 Beta" a Bedrock addon (RP + BP) that bundles several unrelated visual-effect features:
+
+Sprint dust trail (script-driven): spawns a custom smoke/dust particle (se:smoke_zev) behind the player while sprinting on the ground.
+
+Boat wake effects: overrides the vanilla player entity to add splash/foam/wake-trail particle sequences via an animation controller, triggered by shallow/deep water detection.
+
+Glowing dropped items: an obfuscated background script scans the Overworld, Nether, and End every 2 ticks for dropped item entities and spawns a glow particle above each one.
+
+Elytra glow-wing recolor pack: replaces the vanilla elytra attachable with alternate geometry/texture variants and a custom particle trail, using scrambled internal identifiers.
+
+Vanilla particle overrides: replaces minecraft:basic_crit_particle, minecraft:critical_hit_emitter, and minecraft:water_splash_particle_manual.
+
+Misc unused/orphaned particle files (villager sleep zzz, generic smoke) included but not clearly wired to anything active.

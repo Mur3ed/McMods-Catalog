@@ -1,0 +1,57 @@
+About
+
+Automatically smelt ores and other block drops upon mining.
+
+Auto-Smelt Drops is a vanilla-friendly Bedrock survival add-on. When you mine ores (Iron, Gold, Copper) or other smeltable blocks, the raw resource drops are instantly converted into their smelted equivalents (ingots, stone, charcoal, etc.) on the ground.
+
+It is lightweight and designed to save you inventory space, fuel, and time spent waiting at a furnace during long mining trips.
+
+Features
+
+- Ore Smelting: Raw iron, gold, and copper drops are automatically converted to iron, gold, and copper ingots.
+
+- Stone & Cobble Smelting: Automatically smelt mined cobblestone and cobbled deepslate into stone and deepslate.
+
+- Wood to Charcoal: Smelt mined log and wood blocks directly into charcoal.
+
+- Sand & Clay Smelting: Mined sand drops as glass, and clay drops as bricks.
+
+- Fortune Compatible: Leverages vanilla drops, meaning your Fortune enchantment multiplies the smelted ingot output correctly!
+
+- Silk Touch Safe: If you mine an ore block with a Silk Touch tool, the block itself drops without being auto-smelted.
+
+- Visuals and Audio: Plays a satisfying sizzling sound and spawns basic flame particles upon automatic smelting.
+
+- Operator Settings (DDUI): Game Directors can open the configuration menu by running /autosmelt or /as to toggle specific smelting categories (Ores, Stone, Wood, Sand, Clay, Misc), sounds, particles, and global enable state.
+
+How to use
+
+- Activate the Auto-Smelt Drops Behavior Pack on your world.
+
+- Start the world and mine iron, gold, or copper ore in Survival mode.
+
+- Use the operator settings menu to enable any other smelting categories.
+
+Only ore smelting is enabled by default. Settings apply to the entire world, save automatically, and persist after restarting. Existing settings are preserved when updating.
+
+When survival players mine a supported block, the dropped item will sizzle and instantly smelt into its cooked counterpart.
+
+Operators can configure the add-on by typing /as or /autosmelt in the chat:
+
+- Toggle the global state of the add-on.
+
+- Toggle specific smelting categories: Ores, Stone, Wood/Logs, Sand, Clay, and Misc (cactus, kelp, potato).
+
+- Toggle sounds and particle effects.
+
+Keep raw drops
+
+A Game Director can open /as and enable Keep raw drops while sneaking. Sneak as the block breaks to keep raw iron, raw copper or any other normal drop. Stand up to smelt the next block. The option applies to all enabled categories and starts off. Each player controls their own drops by sneaking.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.50 or newer
+
+- No experiments or Beta APIs required
+
+- No additional behavior pack dependency required

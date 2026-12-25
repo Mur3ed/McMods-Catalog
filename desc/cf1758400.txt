@@ -1,0 +1,50 @@
+Mob Unlocker Challenge
+
+Kill every mob! Track every mob you kill, announce new unlocks to everyone, and complete the full mob collection in Minecraft Bedrock Edition.
+
+Author: PrimeStrat
+Recommended Version: v1.26.50+
+
+Commands
+
+- /muc:progress View your collection progress.
+
+- /muc:collection [filter] View collected and missing mobs.
+
+- all Show all mobs (default).
+
+- collected Show unlocked mobs.
+
+- missing Show mobs you still need to kill.
+
+- /muc:settings Open the settings menu.
+
+- /muc:reset Operators only. Reset all players' progress after confirmation.
+
+Settings
+
+- Global Counter: Share progress across all players (off by default).
+
+- Disable Unlock Sound: Turn off the unlock sound.
+
+- Disable Unlock Message: Turn off unlock announcements.
+
+How It Works
+
+- Hit a mob once before it dies for the kill to count, regardless of how it dies.
+
+- Multiple players who hit the same mob all receive credit.
+
+- To unlock the Creaking, break its Creaking Heart. The player who breaks it and all players within 48 blocks receive credit.
+
+- Each mob type counts only once. Variants share the same entry.
+
+Credits & License
+
+Created by PrimeStrat. Videos, streams, monetized content, servers, and modpacks are welcome with credit and a link back to the original add-on.
+
+Do not sell, reuse the code, or re-upload your own version.
+
+Thanks to EvidentP for the support!
+
+Copyright 2026 Prime Software Development. All rights reserved.

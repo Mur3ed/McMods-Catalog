@@ -1,0 +1,51 @@
+https://youtu.be/0R2tS97PagM?si=l0FrxUZCy-Mmmjui
+
+@SatyamMishra-p8t9u
+
+MinerBot AI adds a bot that plays Minecraft Bedrock survival on its own, following the same rules a normal player has.
+
+WHAT IT DOES
+
+Real inventory (36 slots): items live in the bot's actual inventory. When it fills up, it moves its junk (sand, gravel, flowers, extra cobblestone) into a chest, and crafts the chest itself if it needs one.
+
+Right tool for every job: axe for trees, pickaxe for stone and ores, shovel for dirt/sand/gravel, sword for mobs. Mining uses vanilla speeds for each tool tier.
+
+Block-breaking crack animation: the same 10 destroy stages you see when you mine.
+
+Tool and armor progression: wood stone iron diamond (pickaxe, sword, armor). It goes looking for diamonds when it needs them.
+
+Player-style combat: weapon cooldown, 3.3-block reach, sprint-hit knockback, sword sweep, vanilla knockback, armor damage formula, shield blocking.
+
+Hunger and saturation: food drains with movement and work, health regenerates from a full food bar, and it eats and hunts when hungry.
+
+Real death: death animation and a vanilla-style death message, then it respawns near you with its inventory and armor kept.
+
+Order system: ask it to bring you materials, including diamonds.
+
+Builds a house, farm and storage room once its basic gear is ready.
+
+COMMANDS
+
+/scriptevent miner:get diamond 5 - bring 5 diamonds
+
+/scriptevent miner:get wood 32 - bring 32 logs
+
+(also: stone, iron, planks, stick, wool)
+
+INSTALLATION
+
+1. Download the .mcaddon file and open it with Minecraft. The Behavior Pack and Resource Pack import automatically.
+
+2. Create or edit a world and activate BOTH MinerBot packs.
+
+3. Remove any older MinerBot version from the world first.
+
+4. Enter the world. The bot spawns next to you.
+
+REQUIREMENTS
+
+Minecraft Bedrock 1.21.90 or newer. Both packs must be active.
+
+CREDITS
+
+Author: Satyam Mishra. License: MIT.

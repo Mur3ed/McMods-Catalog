@@ -1,0 +1,59 @@
+# Echo Hunter (Ses Avcisi) V8
+
+**Echo Hunter (Ses Avcisi)** is an original Minecraft Bedrock Edition survival horror add-on built around **sound detection, light exposure, stealth, and escalating tension**. Every sprint, block break, opened chest, and light source can give your position away in the dark.
+
+---
+
+## Live Noise Bar & Sound Mechanics
+
+* **Real-Time Actionbar Meter (`0%100%`):** Monitor how loud you are right above your hotbar with clear visual stages (`SESSIZ` / quiet, `DIKKAT` / caution, and `COK YUKSEK` / very high).
+
+* **Movement & Actions Matter:** Sprinting and breaking blocks spike your noise level, while sneaking (`crouch`) reduces noise and lowers how much sound you generate.
+
+* **High-Noise Warning:** Pushing your noise level past `75%` triggers an urgent heartbeat warning pulse so you know danger is close.
+
+* **Night Sensitivity:** After nightfall (`1300023000` ticks), sound builds faster, hunter detection ranges expand, and threat pacing tightens.
+
+---
+
+## Time-Based Threat Escalation
+
+Survival tension ramps up the longer you stay alive in a session:
+
+* **Stage 1 (010 Minutes):** A tense opening phase with occasional distant atmospheric sounds and rare giant stalker encounters.
+
+* **Stage 2 (1020 Minutes):** Escalating dread with shorter sound intervals, wider trigger ranges, and additional hunters stalking the area.
+
+* **Stage 3 (20+ Minutes):** High-tension late survival with frequent cues, long detection reach, and relentless pressure.
+
+---
+
+## Five Original Hunters (`ses_avcisi`)
+
+* **Giant Hunter (`ses_avcisi:dev_avci`):** A massive 30-block tall pitch-black stalker with a blood-stained face and a terrifying eye that rushes toward loud noises.
+
+* **Shadow Hunter (`ses_avcisi:golge_avci`):** A tall, fast predator that joins the hunt as threat stages escalate.
+
+* **Blood Crawler (`ses_avcisi:cukur_surukleyicisi`):** A fast, low-crawling ambush horror with dark eyes and bloodstains across its torso and legs.
+
+* **Echo Mimic (`ses_avcisi:yanki_taklitcisi`):** A humanoid mimic that emits eerie decoy sounds nearby and turns aggressive when noise spikes.
+
+* **Lantern Hunter (`ses_avcisi:fener_avcisi`):** Added in **V8**, this hunter is drawn to light sourcesplacing or holding torches, lanterns, soul torches/lanterns, or campfires in the dark can alert it.
+
+---
+
+## Mortar Crafting, Repulsion & Survival Gear
+
+* **Plain Mortar (`ses_avcisi:tahta_harc`):** Ordinary, unenchanted mortar with no magic or active effect on its own.
+
+* **Enchanted Mortar (`ses_avcisi:buyulu_harc`):** Smelt **Plain Mortar** in a **Furnace** (`ses_avcisi:buyulu_harc_ocak`) to awaken its magic. When used, it releases a repelling pulse that pushes nearby hunters and monsters back, resets their pursuit state, and applies slowness to help you escape.
+
+* **Survival Items & Notes:** Explore rare surface structures and chests to find **Silence Notes**, **Torn Structure Notes**, **Echo Bombs**, **Silence Dust**, and **Sound Detectors**.
+
+---
+
+## World Generation & Requirements
+
+* Rare surface structures and discovery chests spawn across worlds via custom feature rules and loot tables.
+
+* **Important:** Enable **Beta APIs** in your world's **Experiments** settings before starting your world.

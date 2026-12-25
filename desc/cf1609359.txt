@@ -1,0 +1,17 @@
+Territory Sentinel is a powerful and highly customizable land-claiming addon designed for admins to create plots for their players to claim and protect their land. Place a Territory Sentinel and configure things like claim price, boundry widght and height, upkeep costs, and more. The Territory Sentinel doesn't have a crafting recipe and isn't naturally obtained in survival mode. This is because it is diesigned for admins and server owners. If you would like me to make a survival mode version please let me know in the comments!
+
+How It Works
+
+All sentinels without an owner will have an option to claim it. If a sentinel is claimed, and has required upkeep (if applicable) it will prevent unauthorized players from breaking, placing, or interacting with blocks inside the sentinel as well as push them away if they cross the boundry. As an owner of a sentinel, you will be given an option to to add or remove players from the authorization list via gamertag. You can also remove yourself, which promotes the next person down to be owner. As a world operator, you will see an "operator settings" menu, allowing you to change the behavior of individual sentinels or all sentinels globally.
+
+Upkeep System
+
+The upkeep system is a system that calculates how long a sentinel protects land based on required items. Operators can choose whether sentinels require upkeep or not, what specific items are required to maintain upkeep, whether or not upkeep is obsorbed over time, and more.
+
+Required World Settings
+
+- Beta APIs
+
+- Enabled Territory Sentinel RP
+
+- Enabled Territory Sentinel BP

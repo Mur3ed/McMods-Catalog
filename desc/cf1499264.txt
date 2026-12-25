@@ -1,0 +1,77 @@
+Pepes Void Totem Addon
+
+Stay alive even in the void.
+
+Overview
+
+Pepes Void Totem adds a simple survival mechanic to your world.
+
+Hold the Void Totem in your main hand or off-hand and avoid instant death when falling into the void.
+
+Features
+
+- Saves you from void death
+
+- Works in both main hand and off-hand
+
+- Lightweight behavior pack
+
+- Script-powered logic for reliable detection
+
+How It Works
+
+- Keep the Void Totem equipped
+
+- If you fall into the void, the totem activates
+
+- You get saved instead of dying
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21 or higher
+
+- Script API enabled
+
+Technical Details
+
+- Format Version: 2
+
+- Pack Version: 1.0.0
+
+Modules
+
+- Data Module
+
+- Script Module (JavaScript)
+
+Script Entry
+
+scripts/main.js
+
+Dependencies
+
+- @minecraft/server (1.9.0)
+
+Installation
+
+- Download the .mcpack or .mcaddon file
+
+- Open it with Minecraft
+
+- Activate the pack in your world settings
+
+i Notes
+
+- Ensure experimental features are disabled
+
+- Designed for survival gameplay
+
+Author
+
+Created by, me, Pepe
+
+Showcase
+
+YouTube Video: https://youtu.be/g2g7eUF0Auo
+
+Ingame

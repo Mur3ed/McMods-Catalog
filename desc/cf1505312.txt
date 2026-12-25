@@ -1,0 +1,25 @@
+Hey guys, Racing Raftaar here again. Today I am bringing you a very exciting add-on that will completely change how you play Minecraft survival. If you have been playing the game for a long time, you probably feel like survival mode gets a bit too predictable. You know exactly when mobs will spawn, you know how to build a safe base, and eventually, there is no real danger or surprise left in the game. I wanted to bring back that feeling of suspense and chaos, so I spent the last few days coding the RR Random Events add-on. This pack introduces a dynamic event system that triggers completely random scenarios while you are playing, making sure you are always kept on your toes.
+
+How the Event System Works
+
+The entire core of this add-on is powered by custom coding. I wrote a background timer inside the scripts folder, specifically utilizing the main script file to track gameplay time. Every five to ten minutes, the game will secretly roll a random number, and based on that number, a specific event will trigger in your world. You never know when it is going to happen, and you never know what the event will be. Sometimes it will save your life, and sometimes it will put you in the middle of a nightmare.
+
+The Good Events
+
+I made sure to balance the add-on so it is not just punishing you all the time. There are several positive events that can trigger. For example, you might get a sudden supply drop where a chest full of useful loot like iron, diamonds, or enchanted books spawns right next to you. Another event gives you a massive temporary speed and jump boost, allowing you to travel across the map incredibly fast. There is also an event that instantly heals you and gives you regeneration for a few minutes, which is a lifesaver if you are stuck deep in a cave with low health.
+
+The Bad Events
+
+But of course, the random events can also be incredibly dangerous. I programmed a few ambush events into the main script file. One minute you might be peacefully cutting down trees, and the next minute a horde of angry zombies with speed buffs could spawn in a circle right around you. There is another event that suddenly changes the weather to a severe thunderstorm, and lightning will start striking dangerously close to your position. I even added a gravity event where you randomly get the levitation effect for ten seconds, which means you have to quickly figure out how to survive the fall damage.
+
+Multiplayer Experience
+
+This behavior pack is absolutely perfect for SMPs and playing with your friends. Because the events are triggered globally, everyone in the server experiences the chaos at the same time. It is hilarious when you and your friends are trying to build a house and suddenly a random mob ambush interrupts everything. I made sure the code is optimized using a clean manifest file, so it will not cause any heavy lag on your realms or multiplayer worlds. It also comes with a custom pack icon so it looks fully professional in your resource settings.
+
+Beta APIs Setup
+
+Since the random timer and all the event triggers rely heavily on advanced background scripting, you absolutely must turn on the Beta APIs experiment in your world settings. Before you generate your new world or apply this to an existing one, scroll down to the experiments toggle and enable Beta APIs. If you forget to do this, the script will not load, and no random events will ever happen.
+
+AI Disclaimer
+
+I just want to give a quick heads up regarding the visual presentation on this page. The gallery screenshots and the main thumbnail you see above have been enhanced using AI image generators. I wanted the cover art to look high quality and cinematic for the CurseForge page layout.

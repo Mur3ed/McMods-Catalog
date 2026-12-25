@@ -1,0 +1,88 @@
+Collect Everything! - Bedrock Add-On
+
+Collect Everything! turns Minecraft Bedrock into a completionist's dream - a built-in compendium that automatically tracks every item, mob, biome, enchantment, effect, and unobtainable block you've ever touched. Browse your progress through a sleek tabbed UI with search, per-category completion stats, and session tracking. With support for entity variants (colors, professions, baby forms), all 60 biomes, and even cooperative Ender Dragon credit, it gives veteran players a brand-new reason to explore every corner of the world.
+
+How It Works
+
+Collect Everything! tracks six categories of discoveries:
+
+- Items - Pick up anything in survival, from diamond swords to suspicious stew, and watch everything get logged automatically.
+
+- Entities - Kill, tame, or name, or leash a mob to add it to your collection. Each variant counts separately - try tracking down all 35 horse color-and-marking combos, every villager profession, and all five axolotl colors.
+
+- Biomes - Just explore! Every new biome you set foot in is recorded. With over 60 biomes to discover, adventuring has never been more rewarding.
+
+- Effects - Drink a potion, catch a lingering arrow, or eat suspicious stew to log each status effect. On harder difficulty settings, even each amplifier level counts.
+
+- Enchantments - Enchant a tool, find an enchanted book, or trade with a villager to record the enchantment. Higher difficulties track each level separately.
+
+- Unobtainables - Break a spawner, mine reinforced deepslate, or crack open a vault - blocks you can't normally get in survival are tracked here as a badge of honor.
+
+- Death - Either die due to a cause or hit a mob that is about to die to that cause
+
+The Collection Browser
+
+The collection browser is the star of the show - a sleek, tabbed interface that displays everything you've found with per-category progress bars, search, and a session view showing what you've collected in your current play session.
+
+You can open it a few ways:
+
+- Hold the checklist item in your hand and use it.
+
+- Place the checklist on a block and interact with it.
+
+- Craft it yourself with planks, paper, and any metal nugget (iron, gold, or copper).
+
+- Or type /collecteverything:browse - no operator permissions required, and no cheats needed.
+
+Power user tip: bind /collecteverything:browse to a keyboard macro for one-button access to your collection.
+
+Difficulty Levels
+
+Configure your difficulty right from the collection browser's settings modal (or via /collecteverything:settings). This controls how granular entity variant tracking is:
+
+- Basic - One entry per entity type (e.g., just "horse"). Easiest to complete.
+
+- Committed - Each variant dimension tracked independently (e.g., "horse+color:brown" and "horse+pattern:spotted" as separate entries). A solid middle ground.
+
+- Insane - Every valid combination (e.g., 35 horse color/pattern combos, 2000+ tropical fish!). Only for the truly dedicated.
+
+Commands
+
+All commands use the collecteverything: namespace and are available to any player with no operator permissions required. Keep your friends on their toes by running them anytime.
+
+Command
+What it does
+
+/collecteverything:browse
+Open the collection browser UI
+
+/collecteverything:stats
+View per-category progress with counts and percentages
+
+/collecteverything:all [filter]
+List everything in the game, highlighting what you've found (optional text filter)
+
+/collecteverything:collected
+List only what you've collected so far
+
+/collecteverything:uncollected
+List what you still need to find
+
+/collecteverything:session
+Show a summary of what you collected this session
+
+/collecteverything:settings
+Change your difficulty level
+
+/collecteverything:extra
+Show items you've tracked that the add-on doesn't recognize (useful with other add-ons)
+
+Admin commands
+
+These require operator permissions:
+
+Command
+What it does
+
+/collecteverything:_admin_settings
+Open admin settings (world difficulty override, broadcast toggles, scor

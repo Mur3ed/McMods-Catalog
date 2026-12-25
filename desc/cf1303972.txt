@@ -1,0 +1,5 @@
+This add-on reworks Minecraft Bedrock's native knockback and PvP system, making it actually enjoyable by modifying how much knockback is applied (configurable by running the /settings chat command) and fixing several glitches that occur when spam clicking the attack button, such as knockback being applied even during hit cooldown, item durability decreasing drastically and hunger decreasing drastically.
+
+VERSION 1.0.0 OF THE ADD-ON REQUIRES THE "Beta APIs" EXPERIMENT ENABLED IN THE WORLD SETTINGS
+
+Known issue: After attacking an entity, the attacker won't be able to attack any other entity for 10 ticks (half a second). This is due to the weakness effect being applied to the attacker after attacking an entity, which is a needed feature to fix the knockback glitch that happens when spam clicking.

@@ -1,0 +1,47 @@
+Description Version 2.1
+
+This addon introduces magic books (enchantment books) with levels ranging from 1 to 20, plus a special maximum level for those seeking more options than the standard game provides.
+
+Feature: Adds Enchanted Books from level 1 to 20, including special "MAX" levels with enchantments up to level 32,767.
+
+Easy Setup: No need to enable experimental gameplay options.
+
+Compatibility: Supports Minecraft PE/Bedrock version 1.21 and above (including 1.21.132).
+
+Commands to use:
+
+Watch the tutorial: https://youtu.be/x57T5zXZf90?si=immhAtvR50la8vpf
+
+All commands in this addon follow the same structure:
+
+/function lv[x]
+
+Where [x] is a parameter and can be replaced with:
+
+A number from 1 to 20 Receive all enchanted books for that specific level.
+
+/function lv1 Get all Level I enchanted books
+
+/function lv5 Get all Level V enchanted books
+
+/function lv20 Get all Level XX enchanted books
+
+The word max Receive all max-level (32,767) enchanted books.
+
+/function lvmax
+
+When you run the function, two Shulker Boxes will be spawned. The blue Shulker Box contains enchanted books with popular and commonly used enchantment levels (such as Sharpness, Unbreaking, Efficiency, and more). The red Shulker Box contains enchanted books with the remaining enchantment levels (such as Quick Charge, Loyalty,...) along with books that carry levelless enchantments (such as Mending and Infinity,....).
+
+IMPORTANT WARNINGS:
+
+Cheats Must Be Enabled: You must turn on "Activate Cheats" to use the functions. This means you cannot earn achievements in your world.
+
+Creates Destructive Items: DO NOT use this command near your important builds. The function will spawn two Shulker Boxes at once, overwriting and destroying any blocks in that location. USE ONLY IN AN OPEN, CLEAR AREA!
+
+IMPORTANT NOTE: SAFE REMOVAL
+
+After obtaining the desired enchantment books, you can safely remove this Addon from your World/Server. These enchantment books and levels are native to vanilla Minecraft (normally hidden or restricted); this Addon simply provides a way to access them. The books you received and all items enchanted with them will remain intact and will NOT be lost. Note: After removing the Addon, you will no longer be able to use the /function or /structure commands to receive new books.
+
+END OF DESCRIPTION
+
+------------------------------------------

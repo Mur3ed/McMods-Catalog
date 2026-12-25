@@ -1,0 +1,87 @@
+VieTure Tech Factory Age
+
+An industrial tech add-on for Minecraft Bedrock Edition. Generators, cables, 49 working machines, conveyor belts, pipes and fluids, powered tools and armor, built on the Script API with no experimental toggles.
+
+It is the Bedrock side of the VieTure Tech mod for Java (Fabric): same machines, same recipes.
+
+Which file?
+
+- VieTureTech-x.y.z.mcaddon: Bedrock 1.21.110 through every 26.x release
+
+- VieTureTech-x.y.z-legacy-1.21.20.mcaddon: older games, 1.21.20 - 1.21.10x
+
+Open the .mcaddon to install, then turn on both packs for your world. Every player gets the in-game Guide Book on joining.
+
+Power
+
+- Generators: coal, generator, advanced, biomass, geothermal, solar, wind, water, steam turbine (water plus a heat source), hydrogen cell, nuclear and fusion
+
+- Batteries: Battery Box, Energy Storage, Advanced Battery, Machine Dock
+
+- Cables carry power between blocks: energy, insulated and advanced cable, junctions, power nodes, transformers, bridges, splitters, meters, switches and breakers
+
+- Cable loss over distance (bare 0.5 %, insulated 0.2 %, high-voltage 0.05 % per block); bare cables run over their rating smoke and then burn through; Circuit Breakers trip on overload (right-click to reset)
+
+- Power poles with sagging overhead wire (up to 24 blocks) and 48-block high-voltage towers; bare wires shock whoever touches them
+
+- Grid Monitor reports the whole network; Charge Controller switches the machines next to it by battery charge
+
+49 machines
+
+- Electric and industrial furnace, crusher, macerator, compressor, press, ore washer, recycler, alloy smelter, centrifuge, assembler, auto crafter, fabricator, chemical reactor, mixer, research station and more
+
+- How machines work on Bedrock: put a chest (or hopper, barrel) on top for inputs and fuel, and a chest below for products, or feed them by hand. Right-click a machine to see its energy, FE/t, progress and contents
+
+- Upgrade modules (Speed, Efficiency, Fortune, Energy; two of a kind stack), redstone mode with the Electric Screwdriver, Wrench pickup that keeps the stored power
+
+- Copper Coils and Radiators (+15 %), Cooling Units and Heat Exchangers (+40 %), Quantum Core (+100 %) speed up machines they touch
+
+- Electric Miner (1x1) and Drill Rig (5x5) dig straight down
+
+Logistics and fluids
+
+- Conveyor belts with real items riding on them, unloading from the chest behind into the chest in front; Robot Arm moves 16 items at a time
+
+- Item pipes (four kinds) and fluid pipes: Pump on water or lava, Fluid Tank (16,000 mB) with buckets
+
+- Storage Controller lists everything in the chests linked to it
+
+Farming and automation
+
+- Harvester, Fish Farm (fish, shrimp, crab), Animal Feeder, Ranch Machine, Sprinkler, Fertilizer machine
+
+Gear and devices
+
+- Mining Drill (3x3), Electric Axe (whole trees), electric armor (the chestplate flies like a jetpack), Ore Detector and Ore Scanner
+
+- Teleporters with Access Cards, Charging Station, Force Field, Beacon Core, wireless power, industrial doors with a Security Terminal and keycards, sensors, holograms
+
+- Backpacks (27 or 54 slots, upgrade in place) and a drivable Electric Truck with a 27-slot box and a rechargeable battery
+
+- Worker robots that oil worn machines, and night-time thieves that raid unguarded chests
+
+World
+
+- 13 new ores generate in the Overworld
+
+- Pollution: acid rain over heavily polluted land, polluted water that kills fish
+
+Easy to learn
+
+Hold the VieTure Tech Guide Book and right-click: an 11-chapter handbook (getting started, generators, cables and batteries, machines, upgrades, belts and pipes, fluids, mining and tools, devices, troubleshooting) plus every machine recipe.
+
+Playing with Java players
+
+The Java mod lets Bedrock players join a Java server through Geyser and Floodgate and see every VieTure block and item. Search for VieTure Tech Factory Age in the Minecraft Java mods section.
+
+Languages
+
+English and Vietnamese.
+
+License
+
+MIT
+
+VieTure Tech Factory Age (Tieng Viet)
+
+Add-on cong nghiep cho 

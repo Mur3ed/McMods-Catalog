@@ -1,0 +1,58 @@
+Advanced Redeem Code System (In-Game GUI)
+
+A lightweight, intuitive, and 100% GUI-based Redeem Code Add-on for Minecraft Bedrock Edition! Perfect for SMPs, Survival Realms, Events, and Multiplayer Serversallowing admins to create custom reward codes directly from their inventory without touching a single line of code.
+
+Key Features
+
+- 100% In-Game Management: Create, inspect, and delete redeem codes directly through a clean Admin UIno server restarts or file editing required.
+
+- Inventory & Held-Item Capture: Simply hold an item in your main hand or fill your inventory with rewards, and the add-on automatically saves everythingincluding custom item names, lore, and enchantments!
+
+- Claim Limits & Anti-Abuse:
+
+- Set a maximum number of total claims per code (or set to 0 for unlimited claims).
+
+- Automatically tracks players by their unique ID so each player can only claim a code once, even if they change their gamertag.
+
+- Overflow Protection: If a player's inventory is full when claiming a reward, leftover items are safely dropped at their feet instead of being deleted.
+
+- Persistent Storage: All active codes and claim histories are safely stored using Minecraft's native World Dynamic Properties.
+
+Commands & Permissions
+
+Command
+Description
+Requirement
+
+/redeem
+Opens the Redeem Code input menu to claim rewards
+Everyone
+
+/aredeem
+Opens the Redeem Admin Panel (Create, Inspect & Delete codes)
+Requires admin tag
+
+Setup & Usage Guide
+
+- Install the Behavior Pack and activate it in your world or server settings.
+
+- Enable Beta APIs in World Experiments.
+
+- Grant Admin Access: Run the following command in chat or console to access the Admin Panel:
+/tag @s add admin
+
+- Create a Redeem Code:
+
+- Hold your reward item (or place multiple reward items in your inventory).
+
+- Run /aredeem and select Create New Code.
+
+- Enter your desired code name, set the claim limit, and choose your reward source (Held Item or All Inventory Items).
+
+- Share & Redeem: Players can type /redeem, enter the code, and immediately receive their rewards!
+
+Technical Details
+
+- Supported API Version: @minecraft/server 2.6.0+ & @minecraft/server-ui 2.0.0+
+
+- Compatibility: Singleplayer, Realms, and Dedicated Servers (BDS).

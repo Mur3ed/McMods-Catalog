@@ -1,0 +1,35 @@
+# Flashlight
+
+Explore caves and dark nights with a handheld flashlight.
+
+It lights a beam in the direction you are looking, plus a small circle of light around you.
+
+## How to use
+
+1. Craft or give yourself the Flashlight.
+
+2. Hold it in your main hand and sneak 2 times: it moves to your offhand.
+
+3. Sneak 3 times: the flashlight turns ON or OFF.
+
+The light only works while the flashlight is in your offhand.
+
+## Recipe
+
+Crafting table, one row, left to right:
+
+Iron Ingot + Redstone + Glass Pane
+
+Or use the command: /give @s abdou:flashlight
+
+## Notes
+
+- The light is made with invisible light blocks that follow you and are removed when you turn it off.
+
+- Because of that, the light moves in block steps, not perfectly smooth.
+
+- Tested on Minecraft Bedrock 26.50 (Android).
+
+## Installation
+
+Open the .mcaddon file with Minecraft and enable both packs (Behavior + Resource) in your world.

@@ -1,0 +1,120 @@
+Throw it hard, bank it off a wall, watch it carve through a line of zombies, and catch it on the way back.
+
+Ricochet Rings adds a throwable bladed ring to Bedrock. It flies straight, bounces off blocks at the real mirrored angle, cuts through every mob in its path and then curves back to you. Aim the bounce and you can hit things around corners.
+
+How it works
+
+- Tap Use for a quick throw. Hold Use to wind up, then let go: a full 1-second charge throws almost twice as far and hits 50 % harder. A charge bar and a click tell you when it's ready.
+
+- Bank shots. Hard blocks reflect the ring at the mirrored angle, up to the material's bounce count. Leaves, wool, hay, slime and other soft blocks stop it instead.
+
+- Piercing hits. The ring cuts through several mobs per throw with knockback. Kills count as yours, so loot and XP drop as usual.
+
+- It always comes back. The ring homes back to you, slides along walls in the way, and drops into the same hotbar slot you threw it from.
+
+- Never lost. Log out mid-throw and you get it back when you rejoin. Die and it drops where you died. If it's ever stuck, it's handed straight back to you.
+
+Five materials, five play styles
+
+Damage
+Range (tap / charged)
+Bounces
+Mobs pierced
+Trait
+
+Copper
+4
+8 / 14
+1
+2
+Ricochet spark: every bounce adds +1 damage to the next hit
+
+Iron
+5
+10 / 18
+2
+3
+The reliable all-rounder
+
+Gold
+4
+12 / 22
+3
+3
+Swift: the fastest throw and return
+
+Diamond
+6
+11 / 20
+3
+4
+Keen: the first mob you hit takes +2
+
+Netherite
+7
+11 / 20
+4
+5
+Ember: sets mobs on fire; the item survives lava and fire
+
+Crafting
+
+Crafting table, 4 material + 1 stick:
+
+[Mat]
+[Mat][Stick][Mat]
+[Mat]
+
+- Copper ingots, iron ingots, gold ingots or diamonds.
+
+- Netherite: upgrade a diamond ring at a smithing table with a netherite ingot and the netherite upgrade template.
+
+- Repair at an anvil with a second ring or the ring's material.
+
+Enchantments
+
+Rings take sword enchantments at the enchanting table and anvil, and they work on thrown hits:
+
+- Sharpness: extra damage
+
+- Smite: extra damage to undead
+
+- Fire Aspect: sets mobs on fire, and stacks with netherite's Ember
+
+- Knockback: pushes mobs harder
+
+- Unbreaking and Mending work as on any tool
+
+Looks and sounds
+
+Each material has its own pixel-art icon and colour. In flight the ring spins and wobbles and leaves a coloured trail. It throws sparks off every bounce; copper throws a bigger shower, and netherite trails embers. Sounds change with what it hits: stone, wood, metal, sand or leaves.
+
+Settings
+
+Operators type /corvora:ricochet (then close the chat) to open the settings menu. Settings are saved per world:
+
+- Rings hurt players (PvP): off by default
+
+- Ring damage: Low / Normal / High
+
+- Rings shatter glass: off by default
+
+- Trail and spark effects: on / off
+
+Quick commands: /corvora:ricochet pvp|glass|trail|sparks true|false.
+
+Good to know
+
+- Rings never hit you, your own tamed pets, or creative and spectator players. Other players are only hit with PvP turned on.
+
+- Water slows a ring down and makes it turn back early.
+
+- Glass shattering covers plain and stained glass blocks and panes. Tinted glass never breaks, and broken glass drops nothing, the same as breaking it by hand.
+
+- Looting and Sweeping Edge can be applied to a ring but don't affect thrown hits.
+
+- Works in multiplayer. Uses the stable Script API only; no experimental toggles.
+
+- Requires Minecraft Bedrock 1.26.60 or newer. Enable both packs.
+
+Screenshots are taken in game with the add-on.

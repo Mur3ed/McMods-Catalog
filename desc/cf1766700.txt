@@ -1,0 +1,125 @@
+Update 2.12.0 Fixes:
+
+uniform Glitches
+
+Add gun mod compatiblity with aplok guns or
+
+TacZ (Tac Zero) 1.0 bedrock Port (Krep guns)
+
+Valmont Police System v2.10.2
+
+A full law-enforcement, corrections and courts roleplay system for Minecraft Bedrock. Citizens report crimes, officers investigate and arrest, corrections staff run the prison, and judges and attorneys handle cases. Everything runs through items and in-game menus. There are no chat commands to learn.
+
+Requires: Minecraft Bedrock 1.26.50+ with Beta APIs enabled (@minecraft/server 2.10.0, @minecraft/server-ui 2.2.0). Back up your world first. Both the behavior pack and the resource pack are required.
+
+Optional: Server Economy (Achievement Friendly) by JM_Addons (tested with Beta 0.0.19), for fine collection. This addon only reads balances and runs jm_eco:eco_take. It never creates its own currency. Full credit for the economy system goes to JM_Addons.
+
+Features
+
+- Citizen Phone: players file crime reports, which are allegations only and never auto-charge anyone.
+
+- Police Tablet: crime report queue, player records, wanted list, charges, arrests, and searching restrained players.
+
+- Handcuffs, Key, Escort: cuff a player, escort them, and release them with the key.
+
+- Baton and Taser: non-lethal slowness and weakness effects with range limits.
+
+- Corrections Division: inmate roster, custody files, corrections notes, timed sentences and early release.
+
+- Chain of command: inter-facility transfers need Warden, Senior Corrections Officer or Admin approval, and are logged.
+
+- Judiciary Tablet: case files, decisions, dismissals, bail records, probation/parole and transfer orders.
+
+- Attorney Tablet and Briefcase: legal cases, motions, plea agreements, private client notes, hearings.
+
+- Admin Tablet: set facility intake and release points in-game, rename facilities, edit offenses and fines, issue uniforms.
+
+- Uniforms: police officer, chief, correctional officer, warden and inmate sets. Inmates are dressed automatically on arrest.
+
+- Three facilities: City Jail, State Prison, Supermax. Each is configurable and has its own permissions.
+
+- VPS Player Guide: an in-game book explaining the workflows.
+
+- Console, controller and mobile friendly: button menus with minimal typing.
+
+Setup
+
+- Back up your world, then import the .mcaddon and activate both packs.
+
+- Enable the Beta API experimental toggle.
+
+- Give yourself admin: /tag @s add vps_admin
+
+- Open the Admin Tablet Facility list & setup and use Set intake here and Set release here for the State Prison and Supermax. They ship unconfigured on purpose.
+
+- Tag your players with the roles below.
+
+Tags
+
+Assign with /tag <player> add <tag>. Remove with /tag <player> remove <tag>. Changes take effect immediately.
+
+Role tags
+
+Tag
+
+What it does
+
+vps_admin
+
+Full access, including Supermax and the Admin Tablet
+
+vps_officer
+
+Police tools, records, arrests, City Jail sentences
+
+vps_on_duty
+
+Required for officers to use their tools (also toggled from the tablet)
+
+vps_corrections
+
+Corrections officer: State Prison, custody, transfers between facilities
+
+vps_senior_corrections
+
+Senior CO: can approve transfers when the warden is unavailable
+
+vps_warden
+
+Sentence changes, both facilities, transfer approval
+
+Legal and court tags
+
+Tag
+
+What it does
+
+vps_judge
+
+Hearings, rulings, plea review
+
+vps_court_clerk
+
+Court records, hearing scheduling
+
+vps_prosecutor
+
+Prosecution assignments and disclosures
+
+vps_attorney
+
+Defense attorney: assigned cases, filings, private client notes
+
+vps_public_defender
+
+Same legal workflow as an attorney
+
+Job tags: vps_job_<id>
+
+Jobs set the player's agency, equipment and court access. Example: /tag Steve add vps_job_detective
+
+- Police: city_police_officer, detective, police_chief, sheriff, deputy_sheriff, park_ranger
+
+- Federal and special agencies: fbi_agent, dea_agent, atf_agent, secret_service_agent, vss_agent, customs_officer, transit_officer
+
+- Interdimensional: interdim_police_officer, interdim_investigator, vipo_

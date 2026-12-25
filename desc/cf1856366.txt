@@ -1,0 +1,65 @@
+A health bar above every vanilla mob, and it reacts when the mob is hit. The bar shakes, flashes white, and the part that was lost stays pale for a moment before it drains away (a "ghost chip"). Each theme also has its own small hit effect: chips fly off the Classic bar, a heart breaks in two, the Gothic bar drips blood, the glass tube of the Liquid bar cracks.
+
+It is the Bedrock edition of my Java mod Mob Health Bars, with the same art and the same animations, rebuilt as a resource pack only.
+
+Achievements stay on
+
+This is only a resource pack: no behavior pack, no scripts, no experimental toggles. I checked it in game (26.65): in a normal survival world with only this pack, the world settings do not show the "achievements disabled" notice. Two honest notes: in my test a flat world showed achievements as off (a normal world with the same pack did not, so it looks like the world type), and any other add-on with a behavior pack in the same world turns them off.
+
+Seven themes
+
+- Classic (default): a thin bar that goes from green to red. Hit: tiny chip shards.
+
+- Hearts: heart-shaped health, at most 10 per row. Hit: the lost heart breaks into halves.
+
+- Minimal: just the number ("14/20") and a 1-pixel line. Hit: the number shakes, turns red and pops.
+
+- Liquid: a glass tube with a sloshing liquid and bubbles. Hit: the glass cracks and the liquid drips out.
+
+- Gothic / Blood: dark iron with spikes, a blood-red fill. Hit: blood droplets.
+
+- Arcane: gold rails with runes and a violet crystal with a running glint. Hit: magic motes and a rune spark.
+
+- Christmas: a candy cane frame with snow and holly. Hit: a snow puff and a candy shard.
+
+Mix the pieces
+
+A theme is a preset of six pieces, and you can change each one in the pack settings:
+
+- Frame: Classic, Gothic, Arcane, Glass tube, Candy cane, None
+
+- Fill: Flat, Liquid, Crystal, 1-pixel line, Hearts
+
+- Colors: by health (green to red), by mob type, Blood, Arcane, Holly, Water, Poison, Lava, Ender, Gold, Frost, Hearts red, Steel, Rot
+
+- Decoration: None, Snow, Spikes & drops, Runes, Fairy lights
+
+- Number: None, 14/20, 70%, 14
+
+- Hit effect: any of the seven, or none
+
+Category icons
+
+Turn on "Category icons" and a small icon sits at the left of the bar: a skull for undead, a spider for arthropods, a flame for the Nether, an eye for the End, a wave for water mobs, a banner for illagers, a leaf for passive mobs and a crown for bosses. You can tint the frame with the category colour, give each category its own theme (for example undead in Gothic, Nether mobs in Liquid), or hide the bars of a category.
+
+When bars show
+
+By default a bar shows over mobs that are hurt and over the mob you look at, up to 24 blocks away. You can pick Always, When hurt, A few seconds after a hit, or Only the mob I look at. Bars fade in and out, and they never show through walls (glass does not hide them).
+
+Settings
+
+Everything is in the pack's own settings: open Settings > Global Resources (or the world's Resource Packs), select the pack and press the gear button. Theme, size, when bars show, animations (full, light, off), category icons, the six pieces, a theme per category, fine scale, distance, height above the head, bosses, which mobs (hostile, neutral, passive, pets, ridden mobs), and every effect on or off.
+
+Known limits (please read)
+
+- Vanilla mobs only (88 of them). Mobs from other add-ons get no bar: a resource pack cannot attach to them.
+
+- The pack replaces the client files of those 88 mobs. Another pack that changes the same mobs (for example animation packs) will fight with it: the one higher in the list wins. If mobs lose animations, move this pack below the other one, or turn one of them off.
+
+- The bar lives in the world, facing you: solid blocks hide it, and it can poke into a low ceiling.
+
+- No bar over players. The "-6" damage pop shows one hit at a time.
+
+- No custom #RRGGBB colour and no automatic Christmas in December (a resource pack has no colour picker or date).
+
+- I tested it on Win

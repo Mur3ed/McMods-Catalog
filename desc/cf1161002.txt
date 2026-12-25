@@ -1,0 +1,177 @@
+Durability+ - The Most Advanced Durability Viewer!
+
+[ ! Achievements Friendly ! ]
+
+A modern, customizable durability viewer for Minecraft Bedrock Edition.
+
+Durability+ gives you a clean and convenient way to monitor the durability of your tools, weapons, armor, and other damageable items directly from their item information.
+
+Originally created under SasquatchStudios and now maintained by Nexium Labs, Durability+ v2.0 introduces a completely redesigned system focused on performance, customization, and ease of use.
+
+Configure exactly how durability is displayed, choose which items should be monitored, receive warnings before valuable equipment breaks, and customize everything through an easy-to-use in-game settings menu.
+
+Features
+
+Customizable Durability Viewer
+
+Durability+ can display the remaining durability of supported items directly in their lore.
+
+Choose from multiple display styles:
+
+- Progress Bar + Values
+
+- Progress Bar + Percentage
+
+- Progress Bar Only
+
+- Durability Values Only
+
+- Percentage Only
+
+- Compact Display
+
+Example:
+
+Durability 1487/2031
+
+You can also customize:
+
+- Progress bar style
+
+- Progress bar length
+
+- Durability label visibility
+
+- Adaptive durability colors
+
+Multiple Progress Bar Styles
+
+Choose the appearance that best fits your preference.
+
+Available styles include:
+
+||||||||||
+
+Progress bars can be configured between 5 and 15 segments.
+
+Adaptive Durability Colors
+
+Durability+ can automatically change the durability display color depending on the condition of your item.
+
+Items transition through different colors as their durability decreases, making damaged equipment much easier to notice at a glance.
+
+Adaptive colors can also be disabled if you prefer a more consistent appearance.
+
+Low Durability Alerts
+
+Never accidentally break an important tool again.
+
+Durability+ includes a configurable warning system that can notify you when an item's durability becomes low or critical.
+
+Alert options include:
+
+- Custom Low Durability threshold
+
+- Custom Critical Durability threshold
+
+- Action Bar warnings
+
+- Chat warnings
+
+- Action Bar + Chat warnings
+
+- Optional warning sounds
+
+- Repeating alerts
+
+- Configurable alert cooldowns
+
+Example:
+
+LOW DURABILITY Diamond Pickaxe is at 312/1561 (20%)
+
+Critical items receive a more noticeable warning before they break.
+
+Configurable Alert Scope
+
+Choose which items should be monitored for warnings.
+
+Available options:
+
+- Held Item Only
+
+- Held Item + Equipment
+
+- All Viewed Items
+
+This allows you to keep alerts minimal or monitor your entire loadout.
+
+Item Monitoring Options
+
+Durability+ can monitor much more than the item currently in your hand.
+
+Choose between:
+
+- Entire Inventory + Equipment
+
+- Hotbar + Equipment
+
+- Held Item + Equipment
+
+You can also independently enable or disable:
+
+- Equipped armor
+
+- Offhand items
+
+This means you can configure Durability+ for maximum information or keep it lightweight and minimal.
+
+Optimized Performance
+
+Durability+ v2.0 has been extensively redesigned with performance in mind.
+
+Instead of relying entirely on constant inventory scanning, the addon reacts immediately to common durability-related events such as:
+
+- Breaking blocks
+
+- Using items
+
+- Attacking entities
+
+- Taking damage
+
+- Changing hotbar slots
+
+- Inventory changes
+
+A lightweight fallback refresh system handles situations that do not provide a dedicated event.
+
+Available performance modes:
+
+- Responsive 0.25 seconds
+
+- Balanced 0.5 seconds
+
+- Efficient 1 second
+
+- Maximum Performance 2 seconds
+
+The default configuration uses the Efficient mode.
+
+Per-Player Settings
+
+Every player can configure Durability+ independently.
+
+Your settings are stored automatically, allowing different players on the same world or server to use completely different configurations.
+
+One player can use detailed progress bars while another can use a simple percentage display.
+
+Opening the Settings Menu
+
+Opening Durability+ settings is simple.
+
+1. Obtain a Clock
+
+Hold a normal Minecraft Clock.
+
+2

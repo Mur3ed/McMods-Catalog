@@ -1,0 +1,31 @@
+Turn every death into a movie moment. Instead of a boring respawn screen, your camera soars high into the sky, glides across the map, and dives back down into your characters eyes.
+
+Features
+
+- Instant Cinematic Respawn. Starts the moment you die, with no respawn button.
+
+- Slow Orbit at Your Death Spot. The camera pulls up and drifts while the YOU DIED title fades in.
+
+- Rocket Ascent. A spinning, accelerating launch 120 blocks into the sky.
+
+- Sky Glide. A smooth flight across to wherever you respawn.
+
+- Dive Back In. The camera settles exactly into your eyes, so the transition back to gameplay is seamless.
+
+- Cinematic Sound Design. Wither, riptide and phantom swoop sounds match each phase.
+
+Quality of Life
+
+- Sneak to Skip. Tap sneak to cut the cinematic short once the first second has passed.
+
+- Protected During the Shot. You cant be hurt or moved while the camera is flying.
+
+- Multiplayer Ready. Every player gets their own cinematic.
+
+- Auto Immediate Respawn. The addon turns on the gamerule for you.
+
+Details
+
+- Behavior pack addon built on the Script API (@minecraft/server 2.0.0).
+
+- Requires Minecraft Bedrock 1.21.100+.

@@ -1,0 +1,67 @@
+Invsee
+
+View and edit player inventories in Minecraft Bedrock. Run one command and manage another player's items on a custom screen.
+
+Features
+
+- Armor, offhand, 27 inventory slots and 9 hotbar slots on one screen
+
+- Take, give, move and split items, synced live
+
+- Several admins can view the same player at once
+
+- Items that do not fit an armor slot are dropped at your feet
+
+- Protect a player with the invsee_immune tag
+
+- English and Bahasa Indonesia
+
+How to use
+
+- Import Invsee.mcaddon.
+
+- Activate both the Behavior Pack and the Resource Pack on your world.
+
+- Turn on the Beta APIs experiment.
+
+- Run /invsee <player> (or /ess:invsee <player>).
+
+Requirements
+
+- Minecraft Bedrock 1.26.70 or newer
+
+- Operator permission (the cheats toggle is not required)
+
+- The target player must be online
+
+Protect a player
+
+/tag <player> add invsee_immune
+
+Configuration
+
+Edit BP/scripts/config.js:
+
+Option
+Default
+Description
+
+permissionLevel
+GameDirectors
+Who can run the command
+
+immuneTag
+invsee_immune
+Tag that blocks viewing
+
+notifyTarget
+false
+Tell the target their inventory was opened
+
+syncInterval
+1
+Sync delay in ticks
+
+allowSelf
+false
+Testing only. Can duplicate or lose items

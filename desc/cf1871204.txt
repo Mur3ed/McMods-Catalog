@@ -1,0 +1,59 @@
+Ore Magnet Add-On (Minecraft Bedrock)
+
+Pull buried veins straight out of the stone! The Ore Magnet is a custom 3D tool that extracts ores directly from walls, ceilings, and floors within your line of sighttunneling through rock and pulling the drops straight into your inventory.
+
+Built with balanced survival progression in mind, the Ore Magnet features a 4-tier upgrade system, per-magnet ore filtering
+
+, and full pickaxe enchantment compatibility.
+
+Core Features
+
+- Directional Cone Extraction: Hold Use (Right-Click / Long-Press) to project a magnetic field along your crosshair (12-block reach), breaking ore blocks out of the rock and pulling their drops directly to you.
+
+- Loose Ore Vacuum: Also attracts loose raw ores and ore blocks lying on the ground within rangegreat for sweeping up drops after mining or explosions.
+
+- 4-Tier Upgrade Progression: Upgrade your magnet directly inside its built-in menu to unlock higher-tier ores and boost durability efficiencyall while preserving your enchantments and current durability:
+
+- Tier I Iron Magnet (Base): Extracts Coal, Copper, Iron, and Redstone.
+
+- Tier II Gold Magnet (3 Gold Ingots): Unlocks Lapis Lazuli, Overworld Gold, Nether Gold, and Nether Quartz (+15% Durability Efficiency).
+
+- Tier III Diamond Magnet (3 Diamonds): Unlocks Diamond and Emerald (+35% Durability Efficiency).
+
+- Tier IV Netherite Magnet (1 Netherite Ingot): Unlocks Ancient Debris (+50% Durability Efficiency).
+
+- Per-Magnet Ore Filter UI: Sneak + Use while holding the magnet to toggle individual ore types on or off (for example, disabling Copper to save durability). Filter profiles are saved individually to each magnet, and the item's hover tooltip dynamically displays which ores are currently ignored.
+
+- Full Enchantment & Repair Support: Enchantable at an Enchanting Table or Anvil with Fortune, Silk Touch, Unbreaking, and Mending. Repairable on an Anvil using Iron Ingots.
+
+Crafting & Usage
+
+- Craft the Base Magnet: Arrange 3 Iron Ingots and 1 Redstone Block in a U-shape on a Crafting Table.
+
+- Extract Ores: Aim at a wall or vein and hold Use to pull matching ores straight to your inventory.
+
+- Configure & Upgrade: Sneak + Use to open the Ore Magnet Menu to toggle specific ores or upgrade to the next tier.
+
+Installation & Requirements
+
+- Minecraft Bedrock Edition 1.21.0+ (tested on 1.21 26.70).
+
+- Download and open OreMagnet.mcaddon to automatically import both the Behavior Pack and Resource Pack.
+
+- Activate Ore Magnet BP in your world's Behavior Pack settings (the Resource Pack will link automatically).
+
+- No experimental toggles required.
+
+Changelog Version 1.0.0
+
+- Added the Ore Magnet item with custom 3D model, animations, particle streaks, and sound effects.
+
+- Added base crafting recipe (3 Iron Ingots + 1 Redstone Block).
+
+- Implemented Sneak + Use UI for per-magnet ore filtering and tier upgrades.
+
+- Added dynamic item lore tooltips displaying active tier, durability bonus, and ignored ores.
+
+- Added full support for Fortune, Silk Touch, Unbreaking, and Mending.
+
+- Added loose ore item attraction and collision protection so Silk Touch pulls never shatter nearby ore blocks.

@@ -1,0 +1,37 @@
+NUCLEAR APOCALYPSE (Minecraft Bedrock Addon)
+
+The world ended in fire and fallout. Survive four escalating phases of radiation: build a shielded bunker, craft protective gear, arm yourself, and destroy the Hive Nexus.
+
+WHAT'S INCLUDED
+
+- 4-phase fallout cycle driven by the world day counter (days 1-10, 11-30, 31-65, 66+), with radiation, spores, and acid rain getting worse over time
+
+- Radiation system: body dose, Geiger Counter, shielding blocks (steel, lead-infused glass, bunker doors), and cures (Potassium Iodide, Rad-Away, Chelation Syringe)
+
+- 13 mutant monsters, including Rad-Mite, Irradiated Stalker, Bloated Walker, Spore Creeper, Juggernaut Behemoth, Hive Nexus, and Mimic Crate
+
+- Tiered armor and respirators: Hazmat Mk I/II, HEV Mk III, Exo, Ballistic Rad, Gas Mask, Rebreather
+
+- Weapons: 9mm pistol, assault rifle, flamethrower, crowbar
+
+- Bunker blocks: blast door, bulkhead door, air scrubber, decontamination nozzle, hydroponic planter, nuclear micro generator
+
+- Wasteland world: vanilla biomes are replaced, with dead trees, rubble, uranium and lead ore, and custom blocks (ash soil, scorched rock, irradiated flesh)
+
+- In-game guide (Survivor's Field Guide, crafted from Book + Coal)
+
+- About 22 blocks, 88 items, and 78 recipes
+
+HOW TO INSTALL
+
+1. Open the .mcaddon file. Minecraft will import the Behavior Pack and Resource Pack.
+
+2. Enable both packs when creating a world. A new world is recommended, since the addon changes world generation.
+
+REQUIREMENTS
+
+- Minecraft Bedrock 1.26.60 or newer
+
+- Uses the Script API (@minecraft/server and @minecraft/server-ui 2.0.0), no Beta APIs needed
+
+- No experimental toggles needed

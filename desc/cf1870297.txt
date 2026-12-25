@@ -1,0 +1,71 @@
+Tired of finishing the vanilla achievements and having nothing left to chase? WedRevv's Achievement Book adds over 1,000 brand-new achievements to Minecraft Bedrock, all inside a single book you carry in your hand.
+
+Every player gets the book the first time they join the world. Right-click it to open your achievements, sorted into categories and branches so they're easy to browse. If you lose it, craft a new one with 1 paper + 1 stick.
+
+## Features
+
+- 1,080 achievements in 16 categories: Exploration, Mining, Combat, Villagers, Structures, Colors, Nature, Gastronomy, Equipment, Building, Nether, The End, Survival, Treasures, Super Challenges and Mastery.
+
+- Sub-branches inside every category, so you never scroll through a wall of buttons.
+
+- Live progress: every achievement shows how far you are (for example 7/16). Collection achievements list exactly what you already have and what's still missing, like each wool color.
+
+- Pending achievements first, completed ones at the bottom.
+
+- Announcements in chat for everyone, with a short line explaining what the achievement is about.
+
+- Recent achievements: see the latest achievements anyone earned in the world and open them to read what they require.
+
+- See other players' progress: sneak + right-click the book to browse any player's achievements and statistics, even when they're offline.
+
+- Statistics page: blocks mined and placed, mobs defeated, distance walked, swum, glided and ridden, deaths, time played, biomes visited and much more.
+
+- XP rewards for every achievement.
+
+- 3 languages: English, Spanish and Japanese. Each player sees the add-on in their own game language. Item and block names use the official in-game names.
+
+- On-screen notice options: big title (default), a small line above the hotbar, or no on-screen notice. Each player chooses their own.
+
+## Super Challenges
+
+50 extreme goals for players who want a real challenge: obtain one of every block in the game, a full stack of every block, every item, defeat every mob with magic, with arrows, with your bare hands or without dying, visit every biome, play 250 hours, and more. The block and item lists are built automatically from your game version, leaving out impossible or absurd ones like bedrock, end portal frames, spawners or netherite blocks.
+
+## Unique achievements
+
+Some achievements ask for something very specific: put every mob that fits into a boat, make three parrots dance to a jukebox, name a sheep jeb_, defeat a creeper with TNT, ring a village bell at midnight, cure zombie villagers, build a full level 4 beacon, ride a strider over lava in the Overworld, and many more.
+
+## Fair play
+
+The Statistics page has a Fair Play section that any player can check: times in Creative and Spectator, blocks placed in Creative, distance flown, time with operator permissions and Achievement Book commands used. Players with records show a warning sign in the player list. Resetting your achievements does not erase this history.
+
+## Commands (optional)
+
+- /scriptevent logros:libro: gives you a new book.
+
+- /scriptevent logros:reset: resets your own achievements.
+
+- /scriptevent logros:excluir minecraft:block_id: removes a block or item from the "collect everything" Super Challenges if it can't be obtained in your version.
+
+No experimental toggles needed. Works in single player, LAN, Realms and servers that allow add-ons.
+
+## Installation
+
+1. Download the .mcaddon file and open it. Minecraft imports both packs automatically.
+
+2. Create a world or edit an existing one.
+
+3. Under Behavior Packs, activate "Achievement Book". The Resource Pack is applied with it.
+
+4. Join the world: the Achievement Book appears in your hand.
+
+## Requirements
+
+- Minecraft Bedrock 1.21.130 or newer.
+
+- No experimental toggles.
+
+- Like any add-on that is not from the Marketplace, it may disable vanilla Xbox achievements in that world.
+
+## Compatibility
+
+The add-on does not change any vanilla mob, block or item, so it works alongside most other add-ons. 

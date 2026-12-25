@@ -1,0 +1,78 @@
+IMMORTAL CATS [ YS ] Nine Lives, And Then Some
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21.60+
+
+Immortal Cats [ YS ] turns every cat you tame into an unbeatable companion. Creepers, lava, fire, drowning, falls and arrows can no longer hurt it, and it can never be lost in the void. Your cat also moves faster, jumps higher, scratches anything that attacks it and heals you with its purr.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: the pets you love should never be lost.
+
+WHAT'S INSIDE
+
+Truly Immortal
+
+Every tamed cat gets Resistance V, which cancels every kind of damage, plus Fire Resistance, Water Breathing and Regeneration II. It cannot burn, drown, starve of health or be killed by monsters, explosions, lava or falls. The effects are renewed automatically and show no particles.
+
+No Knockback
+
+When something hits your cat, its knockback is cancelled right away. It stays on its feet and keeps close to you instead of being thrown across the room.
+
+Cat Agility
+
+Immortal cats get Speed II and Jump Boost III, so they keep up with you and climb like real cats.
+
+Claws
+
+Any mob that attacks an immortal cat takes 4 damage and is set on fire for 4 seconds. Players and other cats are never scratched.
+
+Healing Purr
+
+Players standing within 8 blocks of an immortal cat feel its purr and get Regeneration, Resistance and Haste. Sit near your cat while you build, mine or fight.
+
+Never Lost In The Void
+
+If your cat falls out of the world, it is brought back to the last safe place it stood on. If there is no such place, it teleports to the nearest player.
+
+TAME IT, THEN IT'S IMMORTAL
+
+The moment a cat becomes tamed, hearts appear above it, a meow plays, and the nearest player sees the message "Your cat is now IMMORTAL!" on the action bar. Wild cats are not changed.
+
+COMMANDS
+
+Cheats must be enabled for these commands.
+
+/scriptevent ys:cats on immortality on (default)
+/scriptevent ys:cats off immortality off, and all the effects are removed from your cats
+/scriptevent ys:cats purr <on | off> healing purr on or off
+/scriptevent ys:cats claws <on | off> claws on or off
+/scriptevent ys:cats status shows the settings and how many immortal cats are loaded
+
+HOW IT WORKS
+
+1) Tamed Cats Only: Only tamed cats are protected. A new cat is protected within about one second of being tamed.
+
+2) Loaded Chunks: Cats are protected while their chunk is loaded. A cat in a faraway chunk is protected as soon as the chunk loads.
+
+3) Scripts, Not Replacements: The addon does not replace the cat entity, so it works with other addons that change cats.
+
+4) Zero Setup: No resource pack and no configuration needed. Add it to a world and tame a cat.
+
+5) Good To Know: The /kill command can still remove a cat. Works together with Immortal Dogs [ YS ] in the same world.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21.60+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+Cheats needed only for commands
+
+FUTURE UPDATES
+
+Immortal Cats [ YS ] is an evolving project. Future updates are planned to add more cat powers and more options.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Immortal Cats [ YS ] v1.0 Bedrock Edition

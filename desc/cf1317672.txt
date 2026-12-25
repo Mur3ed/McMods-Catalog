@@ -1,0 +1,82 @@
+TreeMiner Plus Auto Vein Miner & Tree Chopper Addon
+
+Minecraft Bedrock Edition
+
+Break entire ore veins and trees instantly with just one click!
+TreeMiner Plus makes resource gathering faster, smarter, and easier. Perfect for survival gameplay or large-scale building, this addon automates mining and logging while keeping your world lag-free.
+
+Key Features:
+
+- Auto Vein Mining
+Break full veins of ores like coal, iron, gold, diamond, etc. instantly!
+
+- Tree Chopping
+Chop down full trees (including logs and leaves) in one go.
+
+- Auto Pickup System
+All drops go directly to your inventory no items left behind.
+
+- Durability & Enchantments
+Fully respects tool durability and enchantments like Fortune and Unbreaking.
+
+- Custom Limits
+Admins can set block-break limits (default: up to 1024+ blocks).
+
+- Built-in Admin Controls
+Easy UI accessible via /bl4z3:config:treeminer command.
+
+- Performance Friendly
+Optimized code to prevent lag spikes during large operations.
+
+- Visual Progress Display
+Action bar shows progress and remaining tool durability live.
+
+How to Use:
+
+Hold Shift (sneak) and break any ore or log block to activate the system.
+
+Requirements:
+
+- Experimental Toggles must be enabled:
+
+- Beta APIs
+
+- Custom Commands
+
+- Molang Features
+
+- UI (server-ui)
+
+- Upcoming Creator Features
+
+Demo Video:
+
+Technical Info:
+
+- Platform: Minecraft Bedrock Edition
+
+- Type: Behavior Pack Addon
+
+- API Used: @minecraft/server, @minecraft/server-ui
+
+- Compatibility: Latest versions of Bedrock
+
+- Installation: Import .mcpack file directly into Minecraft
+
+Rules & Permissions:
+
+You Can:
+
+- Use this addon in personal projects or survival worlds.
+
+- Share with proper credit to the creator.
+
+- Suggest improvements or report bugs.
+
+You Can't:
+
+- Reupload or modify without permission.
+
+- Redistribute with altered links.
+
+- Claim as your own.

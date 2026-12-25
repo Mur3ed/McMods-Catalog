@@ -1,0 +1,55 @@
+RR Item Magnet
+
+You chop down a big tree and the logs and saplings land on every side of it. With a Magnet in your inventory you sneak for a moment and they come to you.
+
+The Magnet
+
+Every player finds a Magnet in his inventory the first time he joins. Keep it anywhere in your inventory or in your off-hand. Sneak, and item drops within 15 blocks fly to you. Stand up and they stay where they are.
+
+Lost it? Make a new one on a Crafting Table: Redstone Dust in the two top corners, an Iron Ingot under each, three Iron Ingots in the bottom row.
+
+Three modes
+
+Use the Magnet to change when it pulls. A short line above the hotbar names the new mode.
+
+- While you sneak: the mode it starts in.
+
+- All the time: for mining and farming.
+
+- Off: nothing is pulled.
+
+Settings
+
+Sneak and use the Magnet. One page opens with four controls: the mode, the reach (3 to 20 blocks), the speed (1 to 5) and a switch for the red dust on drops that are being pulled. Every player has his own settings, and the world keeps them.
+
+Sneaking and using an Iron Ingot opens the same page, as in version 2.
+
+How it behaves
+
+- No room, no pull. When your inventory is full, drops stay where they lie and a note above the hotbar tells you. A stack you can still top up keeps coming.
+
+- What you throw away stays away. Your own Magnet leaves it alone. Another player's Magnet picks it up, so you can still hand things over.
+
+- Two players, no tug of war. Every drop goes to the player who is nearer.
+
+- Steps, pits and low walls do not stop a drop. A high wall does: the drop tries three hops and then lies still. Nothing comes through walls.
+
+- Only item drops are pulled, not experience orbs.
+
+- When you die, the Magnet drops with your other items.
+
+Install
+
+- One .mcaddon file with two packs. Turn on both.
+
+- Minecraft Bedrock 1.21.130 or newer.
+
+- No experiments and no Beta APIs. The page of version 2 asked for Beta APIs; they are not needed.
+
+- Updating from version 2: your reach, speed and mode are kept. The item counter, its chat lines and the Compass leaderboard are gone, because the counter did not count what you picked up.
+
+AI Disclaimer
+
+The cover picture and the gallery screenshots of this page were enhanced with AI image tools.
+
+Made by Racing Raftaar.

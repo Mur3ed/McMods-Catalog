@@ -1,0 +1,53 @@
+Realm Rift: sleep. fight. wake up stronger.
+
+Get into a bed and sleep. Your first night is guaranteed to pull you into a dream. After that it happens every 26 nights, at random, and never the same realm twice in a row. Each dream is a 150150 boss arena with its own boss and its own theme.
+
+The five realms
+
+Ashen Wastes: the Ember Warden, a horned fire knight with a molten greatsword.
+
+Frozen Hollow: the Frost Revenant, an ice lich with a crystal antler crown and a scythe.
+
+Verdant Rot: the Rot Colossus, a fungal giant with a huge fist and mushroom caps.
+
+Sunken Court: the Drowned Sovereign, a crab king with a coiled tail, a pincer and a throwable giant trident.
+
+Skyshard Spire: the Storm Herald, a winged raptor knight with a lightning spear.
+
+Features
+
+Custom animated bosses, each with its own telegraphed attacks, a second phase and an enrage roar.
+
+Beating a boss, or dying, wakes you up in your bed.
+
+Each boss drops a relic. Leave one behind and that boss comes back first in a later dream.
+
+The arenas are sealed with barrier blocks, so you can't tunnel out.
+
+Relic weapons (hold or raise right-click)
+
+Ember Blade: hold for a flame jet.
+
+Frost Lance: hold for a trail of ice.
+
+Rot Cleaver: hold for a small jaw that bites and swallows weak mobs.
+
+Tidal Edge: raise and release for a tidal wave.
+
+Storm Staff: raise and release to call lightning.
+
+Install
+
+1. Open the .mcaddon file to import it.
+
+2. Create a new world and turn on both packs.
+
+3. Turn on Beta APIs (Script API).
+
+4. Go to sleep.
+
+Testing commands
+
+/scriptevent realm:go <ashen|frost|rot|drowned|storm> takes you straight to a realm.
+
+/give @s realm:ember_blade gives you a relic (the others are frost_lance, rot_cleaver, tidal_edge and storm_staff).

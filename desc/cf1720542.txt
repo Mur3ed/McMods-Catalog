@@ -1,0 +1,73 @@
+Sword of Dawn Light
+
+A sword forged from the first light of dawn, for Minecraft Bedrock.
+
+Lumina Blade adds a 3D sword of light with a complete, original skill kit built around the sun, stars and prisms: throw a ricocheting sun disc, drop a star that pulls enemies into a supernova, leap through the sky on a ribbon of aurora, gather Light Shards with every hit, and after holding the blade for 20 seconds unleash Heaven's Prism or Eclipse. Everything is made in a Minecraft pixel art style.
+
+Features
+
+- 3D sword in gold, sky azure and pearl white: a glowing gold core, winged crossguard and gem pommel, held like a real sword in first and third person
+
+- Smooth player animations for every skill, in both first and third person
+
+- 27 animated pixel art particles, all drawn on one texture: spinning sun discs, pulsing stars, aurora ribbons, chains of light, a floating prism crystal, a dark eclipse sun, blooming flowers of light, wings of light and more
+
+- Clean screen: no titles and no text over the hotbar. The blade tells you everything with light and sound
+
+- Every number (damage, cooldowns, radius, PvP on/off) can be changed in one config file
+
+Controls & Skills
+
+Input
+Skill
+Effect
+
+Right-click / tap
+Solar Disc
+Throw a spinning disc of sunlight. It hits the first enemy, bounces to 3 more (each bounce a little weaker), then flies back to your hand as a Light Shard. Cooldown 4 s.
+
+Sneak + right-click
+Star Seal
+Place a star where you look (up to 14 blocks). It pulls enemies in for 1.6 s, then goes supernova: damage, knock-up and blindness. Cooldown 12 s.
+
+Sneak + jump
+Aurora Veil
+Leap up and forward, leaving a ribbon of aurora in the sky. The ribbon then rains light on every enemy below it. Slow falling for a safe landing. Cooldown 8 s.
+
+Melee hits
+Prism Edge
+Every hit adds a Light Shard that circles you (up to 6). Every 4th hit refracts through the target into 3 rays that strike the nearest enemies.
+
+Sneak still for 2 s
+Dawn Bloom
+A ring of runes closes around your feet, then a flower of light blooms: heals you (more for each Light Shard), Regeneration II, removes poison, wither, slowness, weakness, blindness and more, and fires all your Light Shards at nearby enemies. Cooldown 10 s.
+
+Radiance: hold the blade for 20 seconds
+
+After 20 seconds in your hand the blade fills with light: a pillar of light, a bell chime, and a halo appears over your head. Then:
+
+Input
+Ultimate
+Effect
+
+Jump
+Heaven's Prism
+Rise on wings of light while a giant prism crystal appears in the sky and sweeps the land with 6 rotating sunbeams (12-block radius) for 4 s, burning everything they cross. Ends with the prism shattering.
+
+Sneak
+Eclipse
+A dark sun rises. Every enemy within 10 blocks is frozen in chains of light for 3 s, then the corona bursts for heavy damage, plus extra for every Light Shard you carry. You gain Absorption II and Strength for 10 s.
+
+Switching to another item empties the stored light. Holding the blade also gives a gentle Regeneration I.
+
+Type /function lumina/help to see the controls in chat.
+
+How to Get the Sword
+
+- Command: /give @s true:lumina (or /function lumina/give)
+
+- Crafting table:
+
+Glowstone
+Nether Star
+Glowstone

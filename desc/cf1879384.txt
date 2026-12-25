@@ -1,0 +1,41 @@
+Interest Vault Your Diamonds, Growing Daily
+
+Put diamonds in a barrel, sleep, and wake up to more diamonds. Interest Vault turns ordinary barrels into interest-bearing vaults that pay out every Minecraft day a playful way to learn saving, investing, and spotting a scam that is too good to be true.
+
+Three vault types
+
+- Savings (tap a barrel while holding any wooden slab) steady growth that never loses.
+
+- Stock (tap with a gold ingot) good days, bad days, and the odd crash.
+
+- Hot Tip (tap with a block of gold) amazing returns, right up until it collapses to nothing.
+
+How to use
+
+- Import Interest_Vault_v1.0.0.mcaddon and activate both packs in your world.
+
+- Place a barrel and tap it while holding the item that picks the vault type.
+
+- Put in one kind of valuable item, such as diamonds, emeralds or ingots. Deposits made by noon start earning from the next dawn.
+
+- Type /senjacraft:guide for the handbook and /senjacraft:info to see the vaults near you.
+
+Good to know
+
+- Balances are saved with the world and survive restarts, in single player, Realms and servers.
+
+- Explosions cannot destroy a vault, so your savings survive a creeper.
+
+- Operators can change the difficulty mode from the server console with scriptevent senjacraft:mode realistic, fun or crazy.
+
+- Stable Script API only no Beta APIs, no experimental toggles, achievements stay on, and the commands work with cheats off.
+
+Requirements
+
+- Minecraft Bedrock 26.63 / 26.70
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json.
+
+Not affiliated with Mojang or Microsoft.

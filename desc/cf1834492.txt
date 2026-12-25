@@ -1,0 +1,49 @@
+**Spore outbreak** adds a living fungal infection to Minecraft Bedrock Edition. Place a Mycelite mound and watch it take over the land around it.
+
+The Mycelite mound
+
+- It grows through 10 ages, and each age widens its reach by 5 blocks, up to a radius of 50.
+
+- It gains 10 health per age, from 10 hp at age 1 to 100 hp at age 10.
+
+- It falls to the ground if you place it in the air.
+
+- It spreads from the nearest block outward, infecting 6 blocks every second.
+
+- Use `/scriptevent mound:age <1-10>` to set the age of every mound.
+
+**What it infects**
+
+- Grass and dirt turn into mycelium. Plants on top are removed quietly, with no item drops.
+
+- Stone, cobblestone, deepslate, granite, diorite, andesite, tuff, calcite and dripstone turn into mycelite stone.
+
+- Any log or wood, including stripped ones, turns into mycelite log and keeps its direction.
+
+- 133 other solid blocks turn into infested versions, such as Infested Sand, Infested Oak Planks, Infested White Wool and Infested Diamond Ore. Each keeps its own texture with a thick mycelium overlay, and drops the original block when mined.
+
+**What grows on infected land**
+
+Every infected block can grow something on top of it, but only into empty air. Nothing is ever replaced.
+
+- Glowshroom: 20%
+
+- Bile lump: 20%
+
+- Mycelium grass: 20%
+
+- Bloomed mycelium: 30%
+
+- Spore stem: 5%, growing 3 to 6 blocks tall with a spore stem top
+
+- If several win at once, one is picked at random.
+
+- Fungal wall spores grow on the sides of infected blocks (20%) and face the side they sit on. The block under each one gets infected too.
+
+**Notes**
+
+- Requires Minecraft 1.21.110 or newer.
+
+- Turn on Vibrant Visuals to see the glowshroom's colors glow.
+
+- Delete any older Mycelite mound packs before importing.

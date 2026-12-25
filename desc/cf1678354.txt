@@ -1,0 +1,197 @@
+LAST HOPE: GRAVESTONE & DEATH COMPASS | EL SANDO
+
+Dying no longer means losing everything.
+
+Last Hope is a survival utility addon for Minecraft Bedrock that protects your inventory inside a personal gravestone whenever you die. After respawning, you receive a special Death Compass that guides you back using the graves dimension, exact coordinates, distance and direction.
+
+Your gravestone can even appear safely after dangerous deaths involving lava, water, the void or enclosed spaces.
+
+MAIN FEATURES
+
+-
+
+Automatic gravestone when a player dies.
+
+-
+
+Protects inventory items.
+
+-
+
+Protects equipped armor.
+
+-
+
+Protects the offhand item.
+
+-
+
+Stores part of the players experience.
+
+-
+
+Personal Death Compass after respawning.
+
+-
+
+Exact death coordinates.
+
+-
+
+Live distance indicator.
+
+-
+
+Directional arrows in the actionbar.
+
+-
+
+Interdimensional tracking.
+
+-
+
+Protected multiplayer ownership.
+
+-
+
+Safe recovery around lava and other dangerous locations.
+
+-
+
+Support for enchanted and damaged items.
+
+-
+
+Compatibility with items from other addons.
+
+-
+
+Overflow protection when the players inventory is full.
+
+-
+
+Visual particles and special recovery sounds.
+
+-
+
+English interface and messages.
+
+-
+
+No experiments required.
+
+HOW DOES THE GRAVESTONE WORK?
+
+When a player receives fatal damage, Last Hope detects the death before the inventory is dropped.
+
+The addon transfers the players inventory into a protected gravestone container. This includes regular inventory slots, armor and the offhand slot.
+
+The gravestone then appears close to the death location. If the original position is unsafe, the addon searches for a valid nearby space so the grave does not become inaccessible inside lava, blocks or the void.
+
+The gravestone displays the name of its owner and remains in the world until its contents are recovered.
+
+DEATH COMPASS
+
+After dying and respawning, the player automatically receives a Death Compass.
+
+The Death Compass cannot be crafted. It is only provided when the player respawns with an active gravestone.
+
+Hold the compass in your hand to activate its tracking information.
+
+The actionbar displays:
+
+-
+
+The direction of the gravestone.
+
+-
+
+The remaining distance in blocks.
+
+-
+
+The graves X, Y and Z coordinates.
+
+-
+
+The dimension containing the gravestone.
+
+-
+
+A portal warning when the grave is in another dimension.
+
+If you died in the Nether or the End, the compass tells you which dimension you must enter. After entering the correct dimension, the distance and directional arrows begin guiding you toward the gravestone.
+
+The compass prioritizes the players most recent active grave.
+
+RECOVERING YOUR ITEMS
+
+Reach the gravestone and interact with it to recover everything.
+
+Controls
+
+-
+
+Windows: Right-click the gravestone.
+
+-
+
+Mobile: Touch the gravestone or press the interaction button.
+
+-
+
+Xbox: Press LT.
+
+-
+
+PlayStation: Press L2.
+
+-
+
+Nintendo Switch: Press ZL.
+
+As an additional compatibility method, the owner can also hit the gravestone to activate recovery.
+
+All stored items are transferred directly into the players inventory. If there is not enough space, the remaining items are safely dropped beside the player instead of being deleted.
+
+After a successful recovery:
+
+-
+
+Stored items return to the player.
+
+-
+
+Preserved experience is restored.
+
+-
+
+A special sound is played.
+
+-
+
+Recovery particles appear.
+
+-
+
+The gravestone disappears.
+
+-
+
+Every Death Compass is removed from the inventory and offhand.
+
+The compass only exists while it is needed.
+
+EXPERIENCE PROTECTION
+
+By default, the gravestone preserves 50% of the players total experience.
+
+The preservation percentage can be changed in the addon configuration file. Creators and server administrators can increase or reduce this value depending on the difficulty desired for their world.
+
+This system keeps death meaningful without forcing the player to lose all accumulated progress.
+
+MULTIPLAYER PROTECTION
+
+Every gravestone records the identity of its owner.
+
+Other players cannot recover the prot

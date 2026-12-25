@@ -1,0 +1,21 @@
+What it does?
+
+This is the Core addon, Making all of my addons functional and compatible in a very good way!
+
+Instead of adding an Interval inside each addon that will have some lag or delay in the scripts, This addon adds one Interval to run all activated addons.
+
+- This addon system can detect if you have activated other addons or not! (TryAgain's addons only).
+
+- It won't turn off your Achievement's!!
+
+How it works?
+
+Using the Player.json, We can add Custom Properties to detect if the player is fully loaded into the world or if the other addons are activated or not, If the addon is activated, It will change the addon property inside the Player.json of xCore.
+
+Curious how its coded?
+
+Youre welcome to check out the addons code and learn from it!
+
+- Just keep in mind, you cant copy or reuse parts of it directly. Please write your own code and use mine as a Learning Reference.
+
+- Enjoy.

@@ -1,0 +1,43 @@
+Multiple Wither Storms - CWSM Bedrock
+
+The CWSM Bedrock Port normally prevents more than one Wither Storm from existing in the same world.
+
+If another Wither Storm is spawned, the add-on detects it and removes the extra Storm.
+
+This compatibility patch removes that restriction.
+
+WHAT IT DOES
+
+- Allows multiple regular CWSM Wither Storms to exist at the same time.
+- Stops newly spawned Wither Storms from automatically being removed.
+- Keeps the rest of the normal CWSM Wither Storm behavior intact.
+
+WHY?
+
+Because one Wither Storm is terrifying.
+
+Two Wither Storms are a terrible idea.
+
+So obviously I wanted more than one.
+
+REQUIRED ADD-ON
+
+- CWSM Bedrock Port
+
+LOAD ORDER
+
+Place Multiple Wither Storms ABOVE the CWSM Bedrock Port behavior pack.
+
+INSTALLATION
+
+1. Install the .mcaddon.
+2. Enable CWSM Bedrock Port.
+3. Enable Multiple Wither Storms.
+4. Make sure this patch has higher behavior-pack priority.
+5. Spawn as many Wither Storms as your device can regret.
+
+WARNING
+
+Multiple Wither Storms can be extremely demanding on your device, especially at later phases.
+
+https://www.curseforge.com/minecraft-bedrock/addons/crackers-wither-storm-bedrock-port

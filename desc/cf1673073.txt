@@ -1,0 +1,67 @@
+Economy System by Baku | Minecraft Bedrock v1.1.7
+
+Build a player economy in your Survival world, Realm or SMP. Every player gets a personal Bank Card and an account that holds in-game Dollars ($). Earn your first Dollars by completing a mission or selling items, then use your balance to buy supplies, pay another player or trade through the Auction House.
+
+Watch the official Economy System by Baku showcase
+
+Installation and First Use
+
+- Open the .mcaddon file with Minecraft Bedrock Edition and wait for the import to finish. The pack declares 1.26.60 as its minimum engine version.
+
+- Open your world's settings and activate the Economy System Behavior Pack and its Resource Pack.
+
+- Enter the world. Your new account starts at $0, and the addon places a Bank Card in your inventory. If your inventory is full, free one slot so the card can appear.
+
+- Hold the card and use it to open the bank. You can also type /baku:bank in chat. The card stays in your inventory after death.
+
+- To earn your first payment, open Missions Daily and choose a target, or collect sellable materials and open Sell.
+
+All 8 Player Commands
+
+Enter these commands in player chat, including the baku: prefix. The addon's player commands are registered for use without cheats.
+
+- /baku:bank Open the main bank menu for your balance, missions, shops, transfers, history, statistics, leaderboard, help and auctions.
+
+- /baku:shop Open the Buy Shop. Browse categories or search for an item.
+
+- /baku:sell Open the Sell menu for eligible items you are carrying.
+
+- /baku:sellgui An alternative command for the same inventory Sell menu.
+
+- /baku:auction Browse player listings, list your own items, cancel a listing or collect a payout.
+
+- /baku:baltop See the 10 players with the highest recorded bank balances.
+
+- /baku:playtime See tracked Survival and Adventure playtime, ranked by player, along with your own rank.
+
+- /baku:mineblock See tracked mining totals, ranked by player, along with your own rank. Use the page buttons to browse longer rankings.
+
+Buy Shop and Custom Quantity
+
+Open /baku:shop and choose a category, or select Search All Items and enter part of an item name, item ID or category. Select the item, type the whole-number quantity you want and review the confirmation. You can order multiple stacks or several unstackable items in one purchase if your inventory has enough room.
+
+Example purchase Search for Fortune, select Fortune III and enter 4. The confirmation shows Fortune III 4 = $120,000, the $30,000 unit price and your balance. Confirm to receive all four books. The shop checks the balance and inventory space before completing the order.
+
+Enchanted Books and Potions
+
+- Each enchantment offered in the Buy Shop appears at its maximum level. The listing shows its level, a Max level label and the price per book.
+
+- Mending I costs $50,000. Every other listed max-level enchanted book costs $30,000 each, including Fortune III, Protection IV and Unbreaking III.
+
+- Some enchantments reach their maximum at I or II. For example, Silk Touch I and Fire Aspect II are both max-level books.
+
+- Wind Burst and Swift Sneak are excluded from the Buy Shop. Players can obtain them through gameplay and offer eligible books through the Auction House.
+
+- The potion categories include drinkable and splash potions. Lingering, Mundane and Thick potions are excluded from the Buy Shop.
+
+Sell Items from Your Inventory
+
+- In Survival or Adventure, carry the items you want to sell and open /baku:sell or /baku:sellgui.
+
+- Select an item to see how many eligible units you own and what the shop pays per unit. Use Search Inventory to find a specific material.
+
+- Choose a quantity or Sell All. Sell All applies only to the selected item type.
+
+- Review the payout and confirm. The addon removes the sold quantity and credits your bank account.
+
+The Sell menu lists supported items at fixed prices. It protects named, enchanted, damaged and locked items from ordinary bulk sales. To set your own price fo

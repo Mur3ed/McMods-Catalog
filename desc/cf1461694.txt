@@ -1,0 +1,92 @@
+Bio-Tracker Addon Advanced Player Tracking System for Minecraft Bedrock 1.21+
+
+Bio-Tracker Addon is a high tech Minecraft Bedrock utility addon that introduces a smart tracking device capable of locating and monitoring other players in real time. By using a special Bio-Tracker item, players can lock onto a targets bio signal and receive live directional guidance, distance readouts, movement status, and environmental context directly on the action bar. This addon is designed for survival, SMP, and roleplay servers where tracking, hunting, or teamwork is part of gameplay.
+
+If you are looking for a Minecraft Bedrock player tracker addon, GPS style compass mod, bounty hunter system, or survival tracking utility, Bio-Tracker Addon provides an immersive and balanced solution without commands or cheats.
+
+What This Bio-Tracker Addon Does
+Players use a Bio-Tracker item to open a menu and select a nearby or online player to track.
+Once locked, the tracker continuously updates the targets position in real time.
+Directional arrows show where to go relative to your facing direction.
+Distance is displayed in meters or kilometers depending on range.
+Vertical difference arrows show whether the target is above or below you.
+
+Smart Target Selection System
+Interactive UI menu lists all available players.
+One click to lock onto a target signal.
+Stop tracking at any time with a single button.
+Target name is saved inside the item using dynamic properties.
+Tracker item becomes slot locked to prevent accidental dropping.
+
+Advanced Direction and Distance Logic
+Calculates real 3D distance using X, Y, and Z coordinates.
+Shows horizontal direction arrows for navigation.
+Shows vertical arrows for altitude difference.
+Color coded distance indicators change based on proximity.
+Automatically switches between meters and kilometers for readability.
+
+Movement and Status Detection
+Detects if the target is running, walking, sneaking, swimming, gliding, flying, or falling.
+Detects when the target is standing still.
+AFK detection triggers a warning after long inactivity.
+Displays live movement state next to the target name.
+
+Environment Awareness
+Detects the targets dimension (Overworld, Nether, or End).
+Shows biome context like surface, underground, deep caves, or sky height.
+Helps track players hiding in caves or different dimensions.
+Improves immersion and tactical tracking gameplay.
+
+Audio Guidance System
+Plays beeping sounds based on distance to the target.
+Beep speed increases as you get closer.
+Pitch changes dynamically depending on distance.
+Works like a real radar or proximity sensor.
+
+Visual and UI Feedback
+Clean action bar display with two lines of information.
+Shows target name, movement status, and direction.
+Displays coordinates and environment type.
+No chat spam and no intrusive HUD overlays.
+
+Survival Safe and Balanced
+Requires holding the tracker in main hand or offhand.
+Only tracks one player at a time.
+Stops working if the target goes offline.
+No teleportation or wall hack vision.
+Provides guidance only, not exact pathing.
+
+Performance Optimized and Server Safe
+Uses lightweight math calculations.
+Runs on a short tick interval without lag.
+No chunk scanning or block edits.
+No entity spam or unsafe loops.
+Safe for SMP servers and Realms.
+Script based addon with no resource pack dependency.
+
+How to Use
+Obtain the Bio-Tracker item.
+Use it to open the tracking menu.
+Select a player to lock onto their signal.
+Follow the arrows and distance display to find them.
+Stop tracking at any time from the menu.
+
+Best For
+Survival multiplayer worlds
+SMP and Realm servers
+Bounty hunter gameplay
+Manhunt challenges
+Faction wars
+Roleplay servers
+Team tracking systems
+PvP hunt modes
+
+Compatibility
+Minecraft Bedrock Edition
+Tested on version 1.21 and above
+Script based addon
+No resource pack required
+Works in singleplayer and multiplayer
+
+SEO Keywords Hidden but Ultra Powerful
+Minecraft Bedrock player tracker addon, GPS tracker mod Bedrock, player locator Minecraft Bed

@@ -1,0 +1,49 @@
+Lilium Packs - Bedrock Edition
+
+Lilium Packs is a vanilla-friendly backpack addon built from scratch for Minecraft Bedrock Edition. It is an original Lilium Studio project that brings tiered, upgradeable and dyeable backpacks with multi-page storage, so you can carry up to 162 extra items wherever your adventure takes you.
+
+Features
+
+- Six Backpack Tiers: Leather, Copper, Iron, Gold, Diamond and Netherite. Every tier adds one more page of 27 slots, from 27 slots (Leather) up to 162 slots across 6 pages (Netherite).
+
+- Upgrade Kits: Craft each upgrade kit by surrounding the previous kit with its material (the Copper kit uses 8 copper ingots around 1 leather, and the Netherite kit only needs 4 netherite ingots). Place it in the kit slot and close the backpack. It upgrades to the next tier and keeps all of your items, name and appearance.
+
+- 16 Colors: Put any vanilla dye in the skin slot to recolor your backpack. The dye is not consumed: remove it and the backpack returns to its base look. That's 102 backpack variants in total!
+
+- Multi-Page Storage: Navigate between pages with the / buttons on the side panels of the backpack screen.
+
+- One-Click Sorting: The Sort button gathers and sorts the contents of all pages at once, refilling them from page 1.
+
+- Hold or Wear It: Hold the backpack in your main hand and right-click it to open it, or put it in your off-hand to wear it on your back.
+
+- Carrier Protection: Only the player currently holding the backpack can open it. If someone else picks it up (for example, after you die), they become the new carrier.
+
+- Safe Storage: Backpacks cannot be stored inside other backpacks, and their contents have an automatic backup and recovery system to prevent item loss.
+
+- Vanilla Death Rules: Your backpack drops like any vanilla item and respects the keepInventory game rule.
+
+- Easy Crafting: Craft the Leather Pack with 8 leather around 1 chest in a crafting table.
+
+Feature Showcase
+
+Addon Specifications (Bedrock)
+
+This addon has been optimized to offer the best possible compatibility and performance:
+
+- No Experiments: It does not require any experimental toggles.
+
+- Compatible Version: Works on version 1.26.60 and above.
+
+- Maximum Compatibility: It does NOT modify player.json, and the backpack screen is added through UI modifications instead of replacing vanilla files, so it works alongside other addons.
+
+- Scripting: Powered by the stable @minecraft/server Script API, with no beta APIs.
+
+- Translations: Fully translated into 13 languages (English, Spanish (ES/MX), Portuguese, French, German, Italian, Polish, Russian, Turkish, Japanese, Korean and Chinese).
+
+Bedrock Limitations
+
+- Off-hand backpacks cannot be opened: To open your backpack, hold it in your main hand.
+
+- Upgrades apply on close: Kits and dyes take effect when you close the backpack, not instantly.
+
+Lilium Packs Bedrock Edition | Developed by Lilium Studio

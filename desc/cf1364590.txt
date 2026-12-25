@@ -1,0 +1,89 @@
+Welcome to StarmindFR Portals Teleporting networks
+
+Users could build obsidian portals like the currents vanilla obsidian portal
+
+Portals allow instant teleport between portals
+
+List of portals
+
+Links could be updated between portals
+
+Up to +-80 portals.
+
+Partial Mounts teleport support (portals are smalls)
+
+Note : Game will not "load" and update states of world outside of something like 250 blocs so the Portals values will be shown as "outdated" but the DB storage system of this addon show allow to still list theses portals and use them.
+
+You have 3 relases by now on the Files :
+
+- One with mandatory items (Lectern, Redstone) that will check and updated portals + Range by Redstones
+
+- One without Redstone mandatory block and not Verbose
+
+- One without Redstone mandatory block and Verbose
+
+Addon should be compatible with most of Bedrock releases, validated on 1.21.1xx
+
+- When they use the provided Flint the portal activate
+
+- When 2 portal at least are activated the user crossing them teleport to nearest portal.
+
+- Portal positions and activity are checked after re load so saved without external datas > Persistent
+
+- Multiplayer
+
+- Cross Platform
+
+PLEASE LEAVE FEEDBACK (this will allow to know if it's working and what to ADD to it)
+
+WIP so really basic by now (5*5 portals, few bugs could occurs like long detection time please provide feedbacks and logs)
+
+A new method is added : storage to a mandatory Lectern (no its not stargate - yet)
+
+Steps to get it working :
+
+- Build a 5*5 obsidian portal this will not works with others sizes (mandatory)
+
+- Add a Sign on one side of it, this is optionnal but will help you (with a text starting by portail: so something like portail:home)
+
+- Add a Lectern (mandaroty) an put it near the lectern (should touch it) + writable book on it
+
+- If you choose the full package with Redstone check then : Add a Restone block (mandatory)
+
+- craft the flint_and_teleport tool (mandatory)
+
+- use this flint on a portal it will open a simple menu to link / select portals / add to db lectern
+
+- at least 2 portals should be activated and linked (mandatory to teleport)
+
+- Names should not appears 2 times, some part of scripts will use portals names.
+
+In order to get the portal action use the Flint_and_teleport item with right click on the portal frame block
+
+>> Every portal need a Lectern to store datas & connect to network
+
+If all is working when you click with the Fint_and_teleport (craft) on a portal 5*5 with a lectern near and a Sign with inside "portail:home" you will get actions to :
+
+- Activate portal
+
+- List all portals from DB
+
+IF portals could not be linked check this :
+
+- Both target and destination should have X redstone bloc, so it range is 1200 you should have 3 redstone on EACH portal not just 1 or it will be shown as "too far"
+
+- Portals should be ACTIVATED (both portal) before to link
+
+Flint is provided with logs to console
+
+ISSUES :
+
+- IF portal is activated (you see the inside purple bloc) and linked but not teleporting you, just quit and reload.
+
+TO DO :
+
+- Add better textures for Inside of Portal
+
+- Add sounds / effets
+
+- Add Redstone block for Power and X block for x*1000 bloc range jump : 1 redstone =500 blocs, 2 = 1000 3=2000 etc...

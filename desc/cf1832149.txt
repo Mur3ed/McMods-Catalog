@@ -1,0 +1,11 @@
+Tree Capacitor makes wood gathering effortless in Minecraft Bedrock Edition. Mine any log block with an axe to automatically fell all connected logs and clear the surrounding leaf canopy at the same timedropping wood, saplings, sticks, and apples right where you stand.
+
+Features:
+
+- Full Tree Felling: Breaks all connected logs, wood blocks, and Nether stems/hyphae in one swing.
+
+- Automatic Leaf Clearing: Clears connected tree leaves within canopy range so floating treetops are never left behind.
+
+- Survival Balanced: Consumes proportional axe durability in Survival mode and fully respects the Unbreaking enchantment.
+
+- Lightweight Behavior Pack: Built with the Bedrock Script API (`@minecraft/server` 2.0.0) for smooth performance without lag.

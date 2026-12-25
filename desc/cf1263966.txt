@@ -1,0 +1,104 @@
+Overview
+
+This is an economy/currency system add-on for Minecraft Bedrock Edition.
+
+This add-on adds the following items and blocks.
+
+With the HARUPhone1 item, you can use features such as sending money to other players, a flea market, community management, social systems (territories/nations), creating homepages and ads, maps, and cash-in/purchase.
+
+This add-on lets you pick and use only the features you want. Admins can freely disable or hide any systems you don't need, so customize it to suit your world and enjoy!
+
+HARUPhone1 Menu
+
+Basic Features
+
+Opening "HARUPhone1" gives you access to a variety of features.
+
+HARUPAY
+
+- Sending money to players: Select "Send," then specify the recipient and the amount. Money is sent from your balance.
+
+- Charging: There are items called "Coin/Bill." Admins can set a value for each item and charge that amount. You can also choose to run the system without using these items.
+
+Quick (Flea Market)
+
+- Listing: Select "List," then enter and submit the name of the item you want to sell and your asking price. You can sell items you've obtained to other players.
+
+- Buying: Select "Buy" from "Quick" to see a list of currently listed items. Just pick the product you want to buy.
+
+Quick alone does not deliver items automatically. We recommend using the Post item, which enables delivery as well.
+
+Mail (Direct Messages)
+Select a player and send them a message.
+
+[Mail] Received from HARUGAMEs8 >>> Hello!
+
+[Mail] Coordinates received (HARUGAMEs8): X:100, Y:64, Z:-200
+
+Cash-in/Purchase
+The familiar economy-system features of cashing in and purchasing are also available. Admins can freely add items and more.
+
+If you'd rather energize the economy through player-to-player trading, you can also disable (hide) this feature.
+
+Browser
+You can build an internet within your world. For example, you can create shop homepages or blogs, and even post ads (HARUPhone1 buttons).
+
+Social System (Territories/Nations)
+You can create "nations" and "towns." You can purchase territory and manage members. Build a grand city with your friends, interact with other communities, and enjoy new possibilities for roleplay.
+
+Map
+A system for registering coordinates such as town centers or specific facilities. Navigation to your destination is available.
+
+Other Items and Block Features
+
+Vending Machine (Block)
+
+It works when you place the auto-purchase machine on top of a barrel.
+
+By placing collected items in the barrel below, you can automatically sell them to other players even when you're offline. Recommended for anyone who wants to easily open their own shop and sell items.
+
+Only the owner can collect sales proceeds, change prices, and access or break the barrel.
+
+Post (Item)
+
+A system that lets you send items from a distance to a chest or barrel each player has registered. The money required for sending can be set by the admin. Note that at least 2 free slots are required in the ticking area.
+
+Using the Post item lets you register a barrel or chest as a post box.
+
+Advance (Company Management)
+
+A system for creating a company and managing everything from sales to delivery and inventory with multiple players.
+
+This feature comes in two types. The one shown in the HARUPhone1 menu is the system for buyers.
+
+The Advance item is the system for sellers (company management).
+
+GAME (Gambling)
+
+You can enjoy gambling with the following four games:
+
+Admins can fine-tune settings such as probabilities.
+
+- Lucky Letter
+
+- High and Low
+
+- Slots
+
+- Blackjack (multiplayer supported)
+
+Integration with Other Add-ons (HARUApps)
+
+HARUApps-compatible add-ons are currently available in Japanese only, and no English version has been released yet. If there's enough demand in the comments, we'll consider it!
+
+Installation
+
+Be sure to complete the following settings when installing the add-on.
+
+1 World Settings
+Enable cheats.
+
+Enabling Beta APIs is currently optional, but it may become mandatory due to future specification changes.
+
+2 In-World Setup
+Run th

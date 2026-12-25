@@ -1,0 +1,53 @@
+Immersive Ragdolls
+
+Vanilla mobs crumple into physics bodies, react to every hit, bleed the way you hit them and, since 1.2, lose the limb you slash twice.
+
+Contains stylized blood, wounds, stumps and dismemberment, on living mobs too. Three levels in /blokapik:ragdoll_config: Off (dust only), Light, Full.
+
+Works on 84 vanilla mobs. Slimes, magma cubes, sulfur cubes, the ender dragon, the wither, the creaking and baby mobs keep their vanilla death.
+
+Watch the 1.2.1 trailer on YouTube: youtu.be/S9RdYpD3VOg
+
+New in 1.2: the Blood Update
+
+- Dismember living mobs (Full gore): two blade hits on the same limb cut it off. Swords, axes, spears, tridents and arrows count; picks, shovels and fists do not. The limb drops to the ground, the stump bleeds, and the mob keeps fighting.
+
+- A maimed mob is weaker: missing one arm, it hits at half strength and cannot shoot; with no arms it cannot attack; missing a leg, it is slow. When it dies, its body spawns without the missing limbs.
+
+- Beheading is a finishing blow: two blade hits to the head of a weakened two-legged mob (zombies, skeletons, illagers, piglins, creepers...; 35% health or less) take the head off. Animals and spiders keep their head while alive. Loot and XP stay vanilla.
+
+- Bodies for 84 mobs: wolves, horses, cats, chickens, parrots, fish, squids, dolphins, golems, hoglins, ghasts, the warden and more join the first 24. Blazes, breezes and snow golems fall apart in pieces.
+
+- Debris by material: feathers, metal with sparks, embers, snow, ink.
+
+- Three gore levels: Off (dust only), Light (softer blood, no dismemberment on hits) and Full. The default, Recommended, is Full on hostile mobs (illagers and witches included) and Light on villagers and animals.
+
+- New blood, drawn by us: sprays depend on your weapon and on where you hit: a fan of drops for swords, heavy chunks for axes, a ring and a crater for the mace, arrows and tridents that spray out the other side.
+
+- Wounds keep dripping on living mobs for a few seconds.
+
+- Dismemberment of bodies (Full): the arm or leg you strike, or the one you wore down, comes off. Stumps stay on the body and pump blood, then slow down. Heavy kills throw flesh chunks.
+
+- Walls and ceilings: blood splatters on the wall behind the mob and drips down; a hit that goes up stains the ceiling, and drops fall from it.
+
+- Underwater: a red cloud that spreads and fades.
+
+- More to hear and see: the thud of a body depends on the ground (stone, grass, wood); a splash and bubbles in water; sizzle and smoke for fire deaths; a small screen shake when a heavy body lands; flies on old bodies.
+
+- 26 sounds made for the add-on (82 variations): cuts, snaps, tears, gushes, splats, drips, falling limbs.
+
+- Mobile-friendly: effects lighten automatically for players on phones, tablets, low-memory devices or Simple graphics. A budget of drops per second, a cap on flowing stumps and a cap on stains around each player keep hordes smooth. /blokapik:ragdoll_stats shows the effect budget.
+
+- New settings: Blood effects quality, Large stains per area, Dismember living mobs, Blade hits to sever a limb (1 to 5), and three more mob families (water mobs, golems, bosses).
+
+Features
+
+- Our own physics engine, written from scratch: joints with limits, collisions with blocks; bodies settle on stairs.
+
+- Hits without knockback on the classic monsters (zombies, skeletons, illagers, witches, piglins, creepers, spiders): they take the hit (head, chest or legs), stagger, or are knocked down and get back up. Same health, loot and XP as vanilla.
+
+- Free fall: from 4 blocks or more, those mobs, villagers and farm animals tip over, flail and crash; if the fall kills them, their body spawns lying down.
+
+- Explosions burst bodies: head, limbs and torso fly away from the blast, bounce and settle. This happens in Light and Full; one switch in the settings turns it off.
+
+- Same look as the living mob: bodies use the game's own models and textures (your texture packs apply) and keep villager profe

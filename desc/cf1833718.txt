@@ -1,0 +1,70 @@
+Cajado Magico Complemento para Minecraft Bedrock
+
+Um cajado magico que dispara pocoes de veneno. Veneno que nunca mata, cegueira com zoom, Lentidao V, 100 usos e um antidoto de Leite Magico. Traduzido para todos os 29 idiomas do Bedrock.
+
+Descricao (em ingles)
+
+O Cajado Magico adiciona uma arma que dispara uma pocao verde em linha reta (100 blocos/segundo) e deixa um rastro de particulas verde-escuras.
+
+O que faz
+
+Jogadores: Veneno (rapido, nunca mata para em meio coracao), Nausea, Lentidao V, Cegueira (com zoom de tela de 2,5x), Fome e Fraqueza por 10 minutos.
+Criaturas: veneno ajustado a vida de cada criatura, sempre deixando exatamente meio coracao. Mortos-vivos (imunes a veneno) sofrem dano magico ao longo do tempo. O Ender Dragon fica com exatamente 1% da sua barra de vida.
+Slimes: o veneno e herdado pelos slimes menores, geracao apos geracao.
+A armadura de espinhos reflete a pocao de volta para onde foi lancada, a 200 blocos/segundo.
+A pocao atinge um bloco: ela simplesmente quebra, sem efeito.
+Durabilidade: 100 usos (tiros e golpes). Quando quebra, resta apenas o cabo do cajado.
+Leite Magico: a unica coisa que remove os efeitos do cajado. Leite normal nao remove.
+Mensagem de morte: se um jogador enfeiticado morrer, a mensagem de morte termina com "apos ser enfeiticado pelo Cajado Magico" (traduzido).
+Segurar o cajado desativa a quebra de blocos; ele apenas atira.
+
+Itens, IDs e comandos
+
+ID do item :
+Cajado Magico
+magicstaff:magic_staff
+Cabo do Cajado Magico
+magicstaff:staff_handle
+Leite Magico
+magicstaff:magic_milk
+
+/give @s magicstaff:magic_staff
+
+Receitas (mesa de artesanato)
+
+Cajado Magico: bastao (canto superior esquerdo), garrafa de vidro (centro esquerdo), bastao (centro), bastao (canto inferior direito).
+Cajado Magico (reparo): Cabo do Cajado + garrafa de vidro (sem formato definido).
+Leite Magico: balde de leite + balde de lava + balde de agua (sem formato definido).
+Eles tambem estao no inventario criativo, aba Equipamento, pasta "Cajado Magico".
+
+Controles
+
+Use o item: toque (touchdown), use o botao/gatilho (gamepad), botao direito do mouse (teclado).
+Ao tocar, ele mira no bloco ou criatura que voce tocou; no gamepad e no teclado, ele mira na mira. Agachado = atira exatamente atraves da mira.
+
+Instalacao
+
+1. Baixe o arquivo MagicStaff.mcaddon e abra-o com o Minecraft.
+2. Edite seu mundo ative o Pacote de Comportamento e o Pacote de Recursos.
+3. Se algo nao funcionar, ative as APIs Beta nos Experimentos do mundo e verifique Configuracoes Criador GUI de Registro de Conteudo.
+
+Requer Minecraft Bedrock 1.21.130 ou mais recente. O zoom da tela requer uma versao recente.
+
+Descricao (Portugues)
+
+Cajado Magico adiciona uma arma que tira uma pocao verde em linha reta (100 blocos/segundo) com rastro de particulas verdes-escuras.
+
+Jogadores: veneno rapido que nunca mata (para em meio coracao), nausea, lentidao V, cegueira com zoom de 2,5x, fome e fraqueza por 10 minutos.
+Mobs: veneno calculando pela vida de cada um, sempre deixando meio coracao. Mortos-vivos levam dano magico. O Ender Dragon fica com 1% da barra.
+Slimes: o veneno passa para os filhotes.
+Espinhos rebatem a pocao de volta ao ponto de lancamento a 200 blocos/s.
+Durabilidade: 100 usos; ao quebrar sobra o Cabo do Cajado Magico.
+Leite Magico: unico que remove os efeitos do cajado (o leite normal nao remove).
+Comando: /give @s magicstaff:magic_staff
+Receita do Leite Magico: balde de leite + balde de lava + balde de agua.
+
+Registro de alteracoes
+
+1.0.0 Primeira versao. Identificacoes em ingles, 29 idiomas.
+
+Nao e um produto oficial do Minecraft. Nao e aprovado nem associado a Mojang ou a Microsoft.

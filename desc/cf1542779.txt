@@ -1,0 +1,23 @@
+Beta Status: Active development. Breaking changes may occur until 1.0.0. Pin exact package versions for stability.
+
+This download contains the shared UI resource pack. It is intended for addon developers and does not add gameplay on its own. Install the TypeScript libraries and build tools separately through npm.
+
+Full documentation & guides: https://bedrock-core.drav.dev/
+
+@bedrock-core is a modular TypeScript toolkit for building connected Minecraft Bedrock addons. It provides shared server libraries, cross-addon communication, configuration, guides, catalogs, rich JSX-driven interfaces, build tools, and project scaffolding.
+
+What does the toolkit include?
+
+- Server libraries for addon registration, dependencies, RPC, shared state, synchronization, databases, observables, and translations.
+
+- UI framework with JSX components, flexbox layout, navigation, forms, container screens, and reusable Ore-styled components.
+
+- Addon applications for configuration screens, in-game guides, and addon catalogs.
+
+- Build tools powered by @bedrock-core/builder, including manifest generation, script bundling, UI compilation, guides, translations, validation, and Node plugins.
+
+- Developer tooling with interactive project scaffolding, release workflows, and Bedrock Dedicated Server automation.
+
+The easiest way to create a complete @bedrock-core project is:
+
+npx @bedrock-core/cli

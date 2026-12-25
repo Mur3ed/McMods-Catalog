@@ -1,0 +1,37 @@
+Immortal Mounts Your Mounts Can't Die
+
+Immortal Mounts makes your mounts unkillable. Tamed, saddled or ridden horses, camels, llamas and other mounts take no damage at all and a mount that falls into the void or lava comes back to where it last stood. One script, no experiments.
+
+Features
+
+- Mounts can't die protected horses, donkeys, mules, skeleton and zombie horses, camels, llamas, pigs, striders, nautiluses and happy ghasts take no damage at all.
+
+- Void rescue a mount that falls into the void teleports back to where it last stood.
+
+- Lava rescue a mount that falls into lava is pulled back to its last safe spot.
+
+- Per-mount settings choose which mount types are protected, with /senjacraft:mounts to see the current protection and /senjacraft:mountsconfig (operators) to change settings saved in the world.
+
+- Works everywhere singleplayer, multiplayer and Realms, with no Beta APIs or experimental toggles required.
+
+- Achievement-friendly it only cancels damage on mounts, so achievements stay enabled.
+
+How to use
+
+- Import Immortal_Mounts_v1.0.0.mcaddon.
+
+- Activate both the Behavior Pack and Resource Pack in the world.
+
+- Ride any mount it is protected automatically.
+
+- Type /senjacraft:mounts to see which mounts are protected.
+
+Requirements
+
+- Minecraft Bedrock 26.10+
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json. Needs Minecraft Bedrock 26.10 or newer.
+
+Not affiliated with Mojang or Microsoft.

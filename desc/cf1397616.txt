@@ -1,0 +1,104 @@
+Nametag Commands - Full Guide
+
+This guide explains how to change, gradient, rename, save, and reset nametags in the Minecraft Bedrock add-on.
+
+Command Prefix
+All commands work with or without the prefix:
+
+jc:<command>
+<command>
+
+/nametagcolor
+
+Changes a player's nametag color.
+
+/jc:nametagcolor <player> <color>
+
+Example:
+
+/jc:nametagcolor @s red
+
+/nametagname
+
+Changes a player's nametag text.
+
+/jc:nametagname <player> <text>
+
+Example:
+
+/jc:nametagname @s IreyHarpoona
+
+/nametaggradient
+Applies a gradient between two colors.
+
+/jc:nametaggradient <player> <startColor> <endColor> [text]
+
+Notes:
+
+- If [text] is not included, your saved clean name is used.
+
+- If [text] is included, the gradient applies to that text instead.
+
+Example:
+/jc:nametaggradient @s aqua purple
+Example with custom name:
+/jc:nametaggradient @s red yellow MyName
+
+/jc:nametagreset <player>
+
+Shows help information and the color list.
+
+/jc:nametaghelp <player>
+
+Valid Colors:
+black
+dark_blue
+dark_green
+dark_aqua
+dark_red
+dark_purple
+gold
+gray
+dark_gray
+blue
+green
+aqua
+red
+light_purple
+yellow
+white
+minecoin_gold
+quartz
+iron
+netherite
+redstone
+copper
+material_gold
+emerald
+diamond
+lapis
+amethyst
+
+Accepted Aliases:
+
+grey
+darkgrey
+pink
+cyan
+darkpurple
+darkred
+darkblue
+minecoin
+material_quartz
+material_iron
+material_netherite
+material_copper
+material_emerald
+material_diamond
+material_lapis
+material_amethyst
+
+Final Notes:
+Use @s to modify your own nametag.
+Gradient without custom text uses your clean saved name.
+Use /nametagreset if you want the original nametag back.

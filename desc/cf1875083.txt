@@ -1,0 +1,41 @@
+Turn an ordinary barrel into a vault that earns interest every Minecraft day. Put in diamonds, come back tomorrow and find more. It's a hands-on way to learn about saving, investing and spotting a scam.
+
+How to use it
+
+- Place a barrel.
+
+- Tap it while holding the item that picks the vault type.
+
+- Put in one kind of valuable item, such as diamonds, iron or gold.
+
+- Come back after dawn. Anything deposited by noon earns from the next dawn.
+
+Three vault types
+
+- Savings (tap with any wooden slab): steady growth that never loses.
+
+- Stock (tap with a gold ingot): good days, bad days and the odd crash.
+
+- Hot Tip (tap with a block of gold): amazing returns, until it collapses to nothing.
+
+Commands
+
+Everyone can use these, even with cheats off:
+
+- /iv:guide explains how vaults work
+
+- /iv:info shows the vaults near you
+
+- /iv:mode shows the current difficulty
+
+Operators can change the difficulty with /scriptevent iv:mode realistic, fun or crazy.
+
+Good to know
+
+- Balances are saved with the world and survive restarts.
+
+- Explosions can't destroy a vault.
+
+- It's a behavior pack only, with no textures to download.
+
+- Tested on Bedrock Dedicated Server 1.26.63 and 1.26.70.

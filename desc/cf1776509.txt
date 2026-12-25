@@ -1,0 +1,38 @@
+Chain Harvest
+
+Quickstart
+
+Equip any axe and break a tree log. Connected logs and leaves are harvested with it.
+Equip any pickaxe and break an ore block. Nearby connected blocks of the same ore are mined too.
+Break any supported crop to harvest matching crop blocks within 20 blocks, even if they are not directly connected. Crops do not require a particular tool.
+The first block is broken normally; additional blocks are cleared in a short chain. Chain Harvest uses existing Minecraft blocks and toolsthere are no new items or recipes.
+
+Overview
+
+Chain Harvest automates three kinds of harvesting: connected trees, connected ore veins, and nearby matching crops. The extra blocks are found by block type and proximity, so different ore types or crop types are not mixed together.
+
+What It Adds
+
+Tree harvesting: Breaking a log with an axe also removes connected logs and leaves. This includes wood, stems, hyphae, and bamboo blocks recognized as logs.
+Ore mining: Breaking an ore with a pickaxe also mines connected blocks of that exact ore type. Neighbors can touch on faces, edges, or corners.
+Crop harvesting: Breaking a supported crop also clears matching blocks within a 20-block radius in any direction. They do not need to be connected.
+How To Use
+
+Trees
+Break a log with any axe, including a wooden, stone, iron, gold, diamond, or netherite axe. Connected logs and leaves are included in the harvest. Nearby blocks that are not connected to the tree are left alone.
+
+Ores
+Use any pickaxe to start a chain. The chain only includes the same ore block type: for example, regular iron ore and deepslate iron ore are treated separately. Very large veins have a limit on how many extra blocks are chained.
+
+Supported ores include coal, diamond, emerald, lapis lazuli, redstone, copper, iron, gold, nether gold, quartz, and ancient debris, including deepslate variants where available.
+
+For these ores, the held pickaxes Silk Touch can drop ore blocks, and Fortune can increase eligible drops. Fortune does not increase ancient debris drops.
+
+Crops
+Break one of these blocks to trigger a nearby harvest:
+
+Wheat, carrots, potatoes, and beetroot
+Nether wart, sweet berry bushes, cocoa, and sugar cane
+Torchflower and pitcher crops
+Melon and pumpkin blocks, and their stems
+Only blocks of the same type as the one you broke are harvested. Crop maturity is not checked, so matching blocks are included even if they have not fully grown.

@@ -1,0 +1,75 @@
+Mirin Bingo explore, collect, and complete your card
+
+Turn your next Minecraft Bedrock session into a bingo game. Collect items and find mobs to complete the tasks on your card and make rows, columns, or diagonals. Select each square to see its exact requirement: food tasks require the item in your inventory, not eating it.
+
+A freshly generated Survival world becomes your bingo adventure! No fixed seed is required: explore different terrain and find your own routes to complete the card. Enable both packs when creating your world.
+
+Share one card with friends, compete in teams, or play solo. For your first game, try cooperative play with a 33 card, Easy difficulty, and a one-line goal.
+
+Quick start
+
+Clear inventory on start is ON by default. Store valuables before starting, or turn this setting OFF to keep inventories. Already-owned items may complete tasks immediately when inventories are kept.
+
+- Open the downloaded .mcaddon file with Minecraft and activate both the Behavior Pack and Resource Pack in your world.
+
+- Join with free inventory slots for the menu and guide items. Use the compass menu to choose how to play.
+
+- Check the participants and game settings. Store anything you want to keep before starting.
+
+- Use the bingo sheet to view your card. Select a square to read its completion requirements.
+
+Version 3.8.0
+
+Requires Bedrock 26.70 or later. Added 28 tasks, dimmed uncompleted card icons, and an option to keep inventories at the start. The 25 new block tasks use individual renders showing their shapes and patterns. Large-card borders, item detection, and duplicate shared-line notices were corrected. Screen opening/closing animations were shortened; end-to-end display latency improvement has not been measured. Checked on Windows 26.70 with keyboard/mouse in single-player; real multiplayer and other input devices were not tested for this release.
+
+Choose your kind of bingo
+
+- Cooperative play with a shared card and shared progress; team and individual competition are also available.
+
+- 33, 55, 77, and 1010 cards, with four difficulty levels.
+
+- Custom cards, task details, unfinished-task hints, and records grouped by game conditions.
+
+- Paper card visuals, a green-and-brass menu, and compact time/team information during play. The 33 and 55 layouts show the complete grid without scrolling; larger cards use scrolling.
+
+- Japanese and English in-game text.
+
+Help and replacement items
+
+Open the menu with /bingo:menu, view a card with /bingo:viewcard, or change language with /bingo:lang. The in-game Help page covers replacement items and other commands.
+
+Craft the menu item with one paper and one dirt, or the guide with one paper and one stick. Both recipes fit the inventory crafting grid.
+
+Installation and updates
+
+This is a Minecraft Bedrock addon. Check the selected file's supported game versions before downloading. Keep the Behavior Pack and Resource Pack on the same release. Back up an existing world before updating and follow the release's update instructions.
+
+Japanese blog and illustrated guides Terms of use
+
+MOB1
+
+!
+
+331MOB
+
+ONOFFOFF
+
+- .mcaddonMinecraft
+
+-
+
+-
+
+-
+
+v3.8.0
+
+26.7028OFF25
+
+Bedrock 26.70Windows 26.70/
+
+33101043355771010
+
+/bingo:menu1+11+1/bingo:lang
+
+BP/RP

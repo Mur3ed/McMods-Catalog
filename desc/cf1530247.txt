@@ -1,0 +1,157 @@
+Sacred Blessings Pack v2.0
+
+NEW: Passive Kill-Based Upgrade System
+
+- Every Blessing item now has 5 levels.
+
+- Get kills (mobs or players) while the item is equipped in your off-hand to earn EXP.
+
+- Every 10 kills = +1 level, up to level 5.
+
+- Higher level = stronger effect amplifier on all buffs granted by the item.
+
+- Level-up moment shows a title/subtitle announcement, a level-up sound, and a totem particle burst around the player.
+
+- From level 3 onward, an extra glowing end_rod particle appears above the player's head as a visual marker.
+
+- At max level (5), a denser rotating end_rod ring appears at the player's feet.
+
+Technical
+
+- New script module: upgrade_system.js tracks kills via world.afterEvents.entityDie, stores progress in per-player dynamic properties, exposes getItemLevel().
+
+- offhand_buff.js now scales each buff's amplifier by (level - 1).
+
+- All manifest UUIDs regenerated (BP header/data/script modules, RP header/resources module) and cross-references updated.
+
+- Bumped pack version to 2.0.0 in both Behavior Pack and Resource Pack.
+
+Notes
+
+- Progress is tracked per player, per item (independent leveling for each of the 4 Blessing items).
+
+- This update includes new UUIDs treat this as a fresh install. Old world data tied to the previous pack version will not carry over.
+
+Sacred Blessings Pack Elemental Relics for Minecraft Bedrock
+
+Wield the power of nature, fire, water, and the village in the palm of your hand.
+
+Sacred Blessings Pack adds 4 handcrafted relic items to Minecraft Bedrock. Equip any relic in your off-hand and receive powerful status effects automatically no commands, no clicking, no upkeep. Just hold it and feel the blessing flow.
+
+How It Works
+
+Place a relic in your off-hand slot. As long as it is there, you gain its effects continuously. The buff lasts 50 seconds and refreshes every 10 seconds so the icon never flickers and the effects never drop. A rotating ring of particles appears behind you so your view is always clear.
+
+Each relic has limited durability (2 uses) and can be repaired by combining two of the same relic in a crafting table.
+
+The Four Relics
+
+The Blessing of Food
+
+"The earth provides. You shall never hunger."
+
+Effect
+
+Level
+
+Saturation
+
+II
+
+Speed
+
+I
+
+Passive particle: golden happy-villager sparks spiral around your body rings at your feet, waist, and above your head.
+
+The Trust of the Villagers
+
+"Earn their trust, and the village opens its doors forever."
+
+Effect
+
+Level
+
+Hero of the Village
+
+I
+
+Haste
+
+I
+
+Passive particle: crop-growth emitters bloom outward from the ground, with cheerful green sparks floating above your head.
+
+Protection of the Sea
+
+"The ocean bows to those she has blessed."
+
+Effect
+
+Level
+
+Water Breathing
+
+I
+
+Conduit Power
+
+I
+
+Resistance
+
+I
+
+Passive particle: water evaporation bubbles spiral upward in three offset tiers, creating a rising oceanic vortex around your body.
+
+Blessing From the Hell
+
+"The fires of the Nether do not burn those they have chosen."
+
+Effect
+
+Level
+
+Fire Resistance
+
+I
+
+Strength
+
+I
+
+Passive particle: hellfire rings blaze at your feet, waist, and above your head, with a central pillar of flame rising through your core.
+
+Technical Details
+
+Platform: Minecraft Bedrock Edition
+
+Requires scripting: Yes uses @minecraft/server API (Script API v1.14.0)
+
+Min engine version: 1.21.0
+
+Off-hand activation: Automatic, no item use required
+
+Buff duration: 50 seconds, refreshed every 10 seconds
+
+Particles: Spawn behind the player never block your view
+
+Durability system: Custom script-driven durability tracking
+
+Enchantable: Yes (sword slot, enchantability 10)
+
+Installation
+
+Download the .mcaddon file
+
+Open it Minecraft will import both the Behavior Pack and Resource Pack automatically
+
+Create or load a world
+
+Enable both packs in the world settings
+
+Make sure Holiday Creator Features and Beta APIs are turned on under Experiments
+
+Crafting Recipes
+
+Crafting recipes are included in the pack. Open your crafting table in-game to discover them or use a reci

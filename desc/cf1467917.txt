@@ -1,0 +1,33 @@
+RR Jump Pro MAX v2.2.0 - The Ultimate Movement Overhaul
+
+Hey everyone! Moving around the vanilla Minecraft world can often feel incredibly slow and clunky. Scaling massive mountains requires awkwardly placing dirt blocks one by one, escaping a horde of Creepers is nearly impossible when you are stuck in a ravine, and PvP combat usually just comes down to who can spam their sword the fastest. The movement system lacks fluidity and speed.
+
+I decided to completely overhaul the physics engine and created the RR Jump Pro MAX Addon. This highly advanced script introduces a massive arcade-style movement system directly into Bedrock Edition. It grants you the ability to chain jumps while in mid-air, dash across ravines, and perform devastating ground slam attacks. Since Version 2.0.0, the core engine has been completely rewritten to support full physics customization. This is the Full Access Edition, meaning the insane Quad Jump, Air Dashing, Ground Slams, and all RPG leaderboards are 100% unlocked for you right out of the box!
+
+Advanced Aerial Acrobatics (NEW)
+
+You do not need to craft any special boots or hold any custom items to use this addon. The movement abilities are built directly into your character and trigger automatically based on your inputs.
+
+- Double & Triple Jumps (): While you are falling or already in the air, simply press your jump button again to get a massive secondary boost upward. Chaining a third jump gives you extreme altitude, allowing you to scale cliffs and walls instantly.
+
+- Quad & Ultra Jumps: We pushed past the vanilla limits! You can now configure the system to allow up to 4 or even 5 consecutive mid-air jumps for absolute maximum air control.
+
+- The Air Dash (): Need to cross a massive lava lake or dodge an incoming arrow? While airborne, simply hold Sneak (crouch) and press Jump. Instead of going up, your character will violently dash forward in the direction you are looking!
+
+- Ground Slam Attack (): Turn your downward momentum into a weapon! If you hold Sneak while falling from a high jump, your character will rapidly slam into the ground. Landing triggers an explosive shockwave that deals 6 area-of-effect damage to nearby monsters and knocks them up! Villagers, animals, pets and other players are not hurt.
+
+Fall Damage Safety & Custom Physics
+
+Jumping 50 blocks into the air is fun, until you realize you have to come back down. To ensure you never die from your own acrobatics, the addon features a built-in No Fall Damage Safety Net (). If you fall too fast after executing a combo, the system automatically applies a brief Slow Falling effect, completely negating lethal fall damage.
+
+Because every server has different balance needs, I built a deep customization menu. Every player can open the settings and completely tweak the physics engine for their own character. You can adjust the upward power of the jumps (from 0.5x gravity up to 2x power) and set the mid-air jump cooldown (from a rapid 0.25 seconds up to a punishing 2 seconds) to match your own play style.
+
+RPG Progression: Achievements & Titles
+
+Jumping is no longer just a utility; it is a highly rewarding RPG progression system. The script silently tracks your entire acrobatic history. It includes 19 custom unlockable achievements! Earn massive milestones like "Sky High" for jumping 50 blocks into the air, "Slam King" for using your Ground Slam attack 50 times, or "Combo Starter" for successfully chaining 5 consecutive jumps before touching the ground (set Max Jumps to 5 in the settings first).
+
+As your Total Jump count increases over the lifetime of your world, your character will rank up through dynamic Player Titles. Everyone starts as a Beginner, but through extensive parkour, you will upgrade to Hopper, Jumper, Air Master, Sky Legend, and finally, the legendary "Jump God". Your current rank is proudly displayed on your Action Bar while you are in the air or hold a Book or a Feather.
+
+Interactive GUI, Live Stats & Audio
+
+I completely elimi

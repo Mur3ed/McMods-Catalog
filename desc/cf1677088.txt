@@ -1,0 +1,93 @@
+Extended Essentials
+
+Extended Essentials is a standalone add-on built to run alongside any Bedrock "Essentials"-style server addon (Homes, Land Claims, Warps, Permissions, etc.) it doesn't replace one, it adds a bundle of extra commands, tools, and quality-of-life features on top of whatever else your server already runs.
+
+Everything is reachable from one central menu, opened with a custom wand item or the #eeui / /ee:eeui command. Every feature works two ways: a chat command (customizable prefix, # by default) and a native slash command (/ee:...) pick whichever you prefer.
+most command will work without the /ee: so for example /ee:heal will also work by just doing /heal.
+
+Game Play Tools
+
+- Fly toggle creative-style flight, even in Survival.
+
+- Speed set your walking speed (110) and a bonus sneak-speed on top of it, both from one screen, each capped per-rank.
+
+- Gamemode quick-switch between whichever gamemodes your rank allows.
+
+- Lightning Wand Mode right-click the wand to strike lightning instead of opening the menu.
+
+- Break Bedrock Mode a Netherite Pickaxe instantly breaks bedrock.
+
+Personal Tools
+
+- Heal / Feed restore health / max out hunger.
+
+- God Mode toggle near-invincibility.
+
+- Repair All repairs every damageable item you're carrying at once (inventory, armor, offhand) in one click.
+
+- Nickname set a custom name that shows in chat and above your head.
+
+- Playtime Action Bar a personal, always-on readout of your own lifetime playtime just above your hotbar.
+
+Personal UI Settings (cosmetic, affects only what you see)
+
+- Puppet Mode, Black and White Mode, NoSeeKaySee Mode recolor/strip color from text you view.
+
+- Chat Color pick from all 26 Minecraft text colors to recolor chat message text, just for you.
+
+Quick Crafts
+
+Instant, temporary (60-second, unbreakable) Anvil, Crafting Table, Stonecutter, and Ender Chest no need to build or carry one.
+
+Effects
+
+Self-toggleable Slow Falling and Shulker Effect (Levitation).
+
+Admin Tools
+
+- Server Tools live TPS/player count, a clickable online-player list (location, session time, lifetime playtime, edit playtime), full Experience (XP level) management, and admin nickname management.
+
+- Permissions the full custom rank system: create, edit, delete, and reorder ranks, each with fine-grained toggles for every feature above plus per-rank speed caps; assign/remove ranks per player; manage the Owner/Admin/Staff tag hierarchy.
+
+- Name Colors set any player's name color in chat, visible to everyone.
+
+- Change Prefix customize the chat command prefix server-wide.
+
+- Playtime Scoreboard a toggleable sidebar leaderboard of everyone's lifetime playtime.
+
+- Death Location look up any player's last death coordinates.
+
+Cross-addon friendly by design
+
+- Shares the same owner/admin/staff tags as Server Transfer List, so ranks carry over with zero setup.
+
+- Does not conflict with chat command with other addons. Best installed along side Spectral Essentials by GhostMcNuggets3, Admin Tools by JM_Addons and Essentia by Pao
+This addon has been made with Most "essential like" addon in mind.
+
+- Chat handling is built to not interfere with other addons' own chat commands it only ever acts on its own prefix.
+
+Requirements: Beta APIs experiment enabled (needed for chat commands and custom slash commands). Works on any world engine version 1.26.40+.
+
+Credits:
+Addon Creator and Designer
+CorruptedVariant
+
+Player Tool Wand Artist
+NoSeeKaySee
+
+- Join the discord if you need help and or you find bugs
+https://discord.gg/D3bcw5J9mm
+
+- DISCLAIMER!
+
+This addon was made with AI
+I am not a professional Developer
+I never claim to be good at making addons
+
+WHAT I ACTAULLY CLAIM TO BE
+
+Im just some guy that wanted these addons and made them and shared them here so maybe someone else can use them....
+I test these addons ALOT many many hours are spent testing them before posting
+I try my very best to make the best addon I can make...
+I use these addons I make on my own bedrock dedicated server
+I want nothing from any

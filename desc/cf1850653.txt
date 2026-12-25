@@ -1,0 +1,45 @@
+Tired of breaking wheat one block at a time and replanting every seed by hand?
+
+Auto Farm is a single block that runs your farm for you. Place it next to a chest at the edge of your field, and every ripe crop around it gets harvested, replanted and stored in the chest. Come back later and collect.
+
+How it works
+
+- Place the Auto Farm block right next to a chest (a double chest or barrel works too)
+
+- It works on a 9x9 area around itself
+
+- Ripe crops are harvested and replanted at once
+
+- The harvest goes straight into the chest
+
+- Put seeds in the chest and it plants empty farmland for you
+
+Crops
+
+Wheat, carrots, potatoes, beetroot, and nether wart on soul sand.
+
+Recipe
+
+On a crafting table:
+
+- Top row: Wheat, Iron Hoe, Wheat
+
+- Middle row: Wheat, Composter, Wheat
+
+- Bottom row: Wheat, Redstone, Wheat
+
+It is also in the creative inventory under Items.
+
+Good to know
+
+- No redstone, water or villagers needed
+
+- Works like vanilla crops: it farms while you are nearby, in loaded chunks
+
+- When the chest is full, ripe crops wait until you make room
+
+- Script add-on, no experimental toggles
+
+- Made for Bedrock 1.26.60 and newer
+
+Also known as: auto farm, automatic farm, auto harvest, auto replant, crop harvester, farm block, auto farmer, mcpe auto farm.

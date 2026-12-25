@@ -1,0 +1,73 @@
+Multi-Inventory System
+
+This addon provides a powerful inventory management system that allows players to save and switch between multiple inventory configurations.
+
+Features
+
+- Switch between multiple inventory slots seamlessly
+
+- Save entire inventory including armor and offhand items
+
+- Start with 5 inventory slots by default
+
+- Expand up to 20 inventory slots maximum
+
+- Purchase additional slots using levels
+
+- Persistent storage across world restarts
+
+- Simple and intuitive UI interface
+
+- No commands required, all through UI
+
+- Multiplayer compatible
+
+- Lightweight and optimized performance
+
+- And achievement friendly of course
+
+How It Works
+
+Players receive a special inventory selector item that opens a menu to switch between different inventory slots. Each slot stores a complete inventory snapshot including all items, armor pieces, and offhand equipment. When switching slots, the current inventory is automatically saved and the selected slot is loaded.
+
+Slot Pricing
+
+Additional inventory slots can be purchased using experience levels. The cost increases progressively from 1 level for the 6th slot up to 20 levels for the 20th slot. This creates a balanced progression system that rewards active gameplay.
+
+Technical Details
+
+- Uses Minecraft structure system for reliable data persistence
+
+- Stores inventory data in world structures for cross-session compatibility
+
+- Dynamic property system for player configuration
+
+- Efficient entity-based temporary storage
+
+- Compatible with Minecraft Bedrock 1.21.130 and above
+
+Installation
+
+- Download and install the behavior pack
+
+- Download and install the resource pack
+
+- Activate both packs in your world settings
+
+Usage
+
+Simply use the inventory selector item to open the slot selection menu. Choose a slot to switch to, or purchase additional slots when available. Your current inventory will be saved automatically when switching slots or leaving the world.
+
+Perfect For
+
+- RPG servers with class systems
+
+- Adventure maps with multiple loadouts
+
+- Survival servers with specialized tool sets
+
+- Creative builders who need organized inventories
+
+- Any world requiring inventory management
+
+This addon is ideal for players and server owners looking to enhance inventory management with a reliable, user-friendly system that integrates seamlessly with existing gameplay.

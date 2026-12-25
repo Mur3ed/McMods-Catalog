@@ -1,0 +1,291 @@
+What is Mob Far Scaling?
+
+If you enjoy exploring vast landscapes or digging deep into caves, you'll love this addon!
+
+The farther you travel from the world's origin (0,0), the stronger mobs become. Every 2,500 blocks you venture out, enemies gain permanent power-ups. The deeper you dig below Y=64, every 16 blocks adds another level of difficulty.
+
+You'll need to prepare carefully, as mobs deep in the wilderness or far from home will have significantly increased health, strength, and speed. What was once an easy enemy can become a deadly threat the farther you go!
+
+Even monsters added by other addons will gain these scaling effects when spawned far from the world's center!
+
+Key Features
+
+- Dual scaling system - Mobs get stronger based on horizontal distance from (0,0) and vertical depth below Y=64
+
+- Progressive difficulty - Higher levels require exponentially more distance
+
+- Customizable limits - Adjust max levels for Health Boost (1-251), Strength (1-20), and Speed (1-10)
+
+- Boss Resistance System - Bosses gain progressive damage reduction (5% per level, max 75%)
+
+- Special Ender Dragon Configuration - Fixed resistance (0-90%) with bonus XP equal to resistance percentage
+
+- Ore Drop System - Monsters and bosses drop valuable ores (Coal, Copper, Iron, Lapis Lazuli, Gold, Redstone, Emerald, Diamond)
+
+- Progressive XP rewards - +1 orb every 2 levels for monsters (max 18), faster scaling for bosses
+
+- Four mob categories - Monster, Animal, Creature, and Boss, each toggleable independently
+
+- Dynamic Mob Lists - Add/remove custom animals, creatures, and bosses with persistent lists
+
+- Blacklist System - Exclude specific mobs from scaling (empty by default)
+
+- Persistent Configuration - All settings save automatically and survive world reloads
+
+- Bilingual interface - Full support for English and Spanish with per-player language persistence
+
+- No cheats required - Works perfectly with achievements enabled
+
+How Scaling Works
+
+Every time a mob spawns, its level is determined by distance from the world center. The further you go, the higher the level!
+
+Effect
+Max Level
+How It Increases
+
+Health Boost
+252
+Increases every level (faster at low levels, slower at high levels)
+
+Strength
+7
+Increases every few levels (gets slower as you progress)
+
+Speed
+5
+Increases every few levels (gets slower as you progress)
+
+Boss Resistance
+85%
++5% per level up to level 17, then slower
+
+Bonus XP (Monsters)
+18 orbs
++1 orb every 2 levels
+
+Bonus XP (Bosses)
+~40 orbs
+1 orb per level up to 10, then slower
+
+Ore Drop (Monsters)
+50% chance
++1% base per level, drops 1-2 ores
+
+Ore Drop (Bosses)
+100% chance
++2% base per level, drops 2-4 ores
+
+Ore Drop System
+
+Monsters and bosses drop valuable ores when killed! Drop chance scales with their level.
+
+Ore
+Weight
+Chance
+
+Coal
+35
+38.9%
+
+Copper
+20
+22.2%
+
+Iron
+12
+13.3%
+
+Lapis Lazuli
+8
+8.9%
+
+Gold
+6
+6.7%
+
+Redstone
+5
+5.6%
+
+Emerald
+3
+3.3%
+
+Diamond
+1
+1.1%
+
+Scaling Examples
+
+Horizontal Distance
+
+Distance
+Level
+Health Boost
+Strength
+Speed
+Bonus XP
+
+2,500
+1
+1
+0
+0
+0
+
+12,500
+5
+5
+0
+0
+2
+
+25,000
+10
+10
+1
+0
+5
+
+50,000
+20
+15
+2
+1
+8
+
+125,000
+50
+22
+3
+2
+13
+
+250,000
+100
+27
+5
+3
+18
+
+Vertical Depth
+
+Depth (Y)
+Level
+Health Boost
+Strength
+Speed
+
+64+
+0
+0
+0
+0
+
+48
+1
+1
+0
+0
+
+32
+2
+2
+0
+0
+
+16
+3
+3
+0
+0
+
+0
+4
+4
+0
+0
+
+-16
+5
+5
+0
+0
+
+-32
+6
+6
+1
+0
+
+-48
+7
+7
+1
+0
+
+-64
+8
+8
+1
+0
+
+Boss Resistance
+
+Boss Level
+Resistance
+
+1
+5%
+
+5
+25%
+
+10
+50%
+
+15
+75%
+
+Ender Dragon: 75% resistance (configurable 0-90%), grants +75 XP orbs on death
+
+All Commands
+
+General Commands (Any Player)
+
+Command
+Description
+
+/mobfarscaling:help
+Show all available commands
+
+/mobfarscaling:config
+Display current configuration
+
+/mobfarscaling:level
+Show current scaling level in your area
+
+/mobfarscaling:language es/en
+Change display language
+
+System Control (Admin Only)
+
+Command
+Description
+
+/mobfarscaling:enable
+Activate the scaling system
+
+/mobfarscaling:disable
+Deactivate the scaling system
+
+/mobfarscaling:reset
+Restore default settings
+
+Scaling Configuration (Admin Only)
+
+Command
+Description
+
+/mobfarscaling:

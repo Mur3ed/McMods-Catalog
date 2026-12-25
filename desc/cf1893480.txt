@@ -1,0 +1,65 @@
+Chess Addon
+
+Features
+
+Gameplay
+
+- Real chess rules: castling, en passant, promotion, check, checkmate, stalemate and draws
+
+- Player vs Player and Player vs Bot (Novice, Club, Expert)
+
+- Time controls with a clock that starts after the first move
+
+- Premove while it is your opponent's turn
+
+- Tap the king and then the rook to castle
+
+- Offer draw, resign, rematch, and move hints
+
+- Rating system and a leaderboard
+
+Replays and lessons
+
+- Replay database with W / L / D badges and stats
+
+- Autoplay, speed control, step forward/back, flip board
+
+- Replay moves play sounds by move type (move, capture, check)
+
+- Export a game as PGN to chat
+
+- Gambit lessons: Alien Gambit, Halloween Gambit, Blackburne Shilling
+
+Interface
+
+- OreUI-style buttons and panels
+
+- One seamless container: switching screens does not close the UI
+
+- Normal and full-board modes
+
+- Hover hints on buttons
+
+- Board themes: Classic, Wood, Ice, Slate, Violet (saved per player, set in the main menu or Settings)
+
+- Checkmate and win banners, brilliant-move mark
+
+- English and Indonesian (en_US, id_ID)
+
+Settings
+
+- Sounds on/off, win effects on/off
+
+- Board theme
+
+- Language
+
+Installation
+
+- Import Chess_VirtualContainer_v1.12.0.mcaddon
+
+- Enable both the behavior pack and the resource pack on the world
+
+- Enable the Beta APIs / scripting options your game version requires (the pack uses @minecraft/server 2.13.0-beta)
+
+- Open the chess menu with /nperma:chess (the commands are registered under the nperma namespace)

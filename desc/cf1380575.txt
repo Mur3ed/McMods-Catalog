@@ -1,0 +1,115 @@
+Addon Introduction
+
+One-click mining or one-click tree cuttingno one is unfamiliar with this type of addon. I created it simply to provide everyone with more options. Of course, if it had no advantages, I naturally wouldn't have started this project.
+
+Screenshots
+
+Vein Mining Settings
+
+One-Click Vein Mining | Tree Cutting This is the most basic feature, and no one pays much attention to it. Vein Mining Settings In this interface, you can configure vein mining. Dont worryits a personal setting and wont affect other players on the server:
+
+- Vein Mining Toggle
+
+- Toggle Vein Mining Trigger Mode: Enable vein mining only when crouching (pressing Shift) or without needing to crouch as a trigger.
+
+- Durability Protection: If enabled, vein mining wont activate when your tools durability falls below the set threshold (Durability: 1%90%).
+
+- Max Vein Mining Count: If you feel like mining too many blocks at once, you can adjust the limit. Regular players can set it up to 999.
+
+- Drop Collection Method: Choose from Item Magnet, Command Give, or Item Matter Mass.
+
+- Vein Mining Doesnt Consume Durability (Due to code issues, no durability is consumed at all).
+
+Screenshots:
+
+Personalization Settings
+
+Are you annoyed by the mining sound effects? Or do you feel the displayed subtitle isnt cool enough, or its position isnt quite right?
+
+Your needs will be met in these settings. You can freely change the sound effect style (though theres currently only one option).
+
+You can customize the subtitle that appears after a successful vein mining action, such as A handsome wizard destroyed the blocks (It looks quite chuunibyou).
+
+Template Strings
+
+This setting utilizes the addons dedicated template string feature, where developers have built-in variables for players to use.
+
+Template strings must be wrapped in ${}, with the variable name inside the braces.
+
+Variable Name
+Purpose
+Description
+
+${author}
+Replaces with the author's name
+
+${name}
+Player's name
+
+${number}
+Number of items
+
+${depth}
+Depth
+Only valid for rectangle mode
+
+${width}
+Width
+Only valid for rectangle mode
+
+${blockName}
+Block name
+
+[c=color code]
+Color replacement
+Functions the same as vanilla ; [c=0] = 0
+
+Usage Example:
+
+${name} collected ${number} ${blockName}
+
+It will display as:
+
+YourName collected 10 Stone
+
+Auxiliary Function
+
+In the auxiliary function interface, you can perform the following two actions:
+
+- Get a Shulker Box
+
+- Return to Ground (Only works in the Overworld)
+
+Vein Block Configuration
+
+This is likely the main highlight. Ill explain it in parts.
+
+My configuration file already includes preset block properties. You can add or remove blocks as needed.
+
+If you need to add a block, you must modify the configuration file or use a command to add it.
+
+Adding Blocks
+
+Use /xxr:add_vein_block [block:Block] to add a block. If no block ID is specified, it defaults to the block youre pointing at. If the system prompts that it cannot be added, ensure the block is valid and youre not too far from it.
+
+If the block youre adding already exists, youll enter the editing interface.
+
+In the editing interface, you can configure block properties, such as whether mining it grants experience or if its affected by Fortune enchantment (though this option may not work in higher versions, as the API can automate this functionality).
+
+Server Configuration
+
+This configuration is for server settings. Once modified, it applies to all players.
+
+Automatic Block Recognition
+
+Auto-recognize Ores Auto-recognize Logs Auto-recognize Leaves Auto-recognize Wooden Planks
+
+Ive provided simple regular expressions to match blocks. In-game, these are toggles.
+
+You can enable or disable them. Theoretically, they should adapt to all blocks containing these IDs.
+
+Vein Performance Configuration
+
+This setting limits the vein mining functionality to reduce performance overhead on multiplayer servers.
+
+Limit Vein Mining Count for Regular Players: By default, regular players can mine up to 999 blocks in one vein. If you 

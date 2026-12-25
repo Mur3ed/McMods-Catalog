@@ -1,0 +1,380 @@
+Vendara - Vending Machines
+
+Premium item vending machines for your world. Build a marketplace of food, gear and rare finds.
+
+Vendara adds a tall, detailed vending machine to Minecraft Bedrock Edition. Walk up to it, open the shop, pick what you need and pay with Gold, Diamonds or Netherite. Machines appear across the world on their own, so you can stumble on one while exploring.
+
+Features
+
+- Premium 2-block-tall machine with a hand-painted 128x texture, glass front, stocked shelves, display screen and keypad.
+
+- Real currency: the price is taken from your inventory in Gold Ingots, Diamonds or Netherite Ingots. Nothing is spent unless the purchase works.
+
+- 7 shop categories: Food, Weapons, Armor, Tools, Enchanted Books, Potions and Special, over 200 items in total.
+
+- Safe purchases: the exact price is removed, a full inventory cancels the sale, and a failed purchase gives your currency back. Every player's purchase is separate, so it is safe on multiplayer worlds.
+
+- Real enchanted books and potions: books carry the actual enchantment and level, potions are the real vanilla potions.
+
+- Found in the world: machines generate by themselves on natural ground, each on a small stone-brick plaza with lanterns.
+
+- Permanent like bedrock: the machines cannot be broken, collected or crafted, so they stay where they were generated.
+
+- Lightweight: no entities and no constantly running scripts for the machine itself.
+
+How to use
+
+- Find a machine (or build the world in creative and use the test command below).
+
+- Right-click it to open the shop.
+
+- Choose a category, pick an item, check the price and press BUY.
+
+- Sneak while clicking if you want normal block behaviour instead of opening the shop.
+
+Currencies
+
+Currency
+Item used for payment
+
+Gold
+Gold Ingot
+
+Diamond
+Diamond
+
+Netherite
+Netherite Ingot
+
+Only normal, unmodified items count as payment (renamed or enchanted items are not accepted).
+
+Shop list
+
+All prices are for the amount shown in the Amount column.
+
+Food (23 items)
+
+Item
+Amount
+Price
+
+Apple
+8
+3 Gold
+
+Bread
+8
+3 Gold
+
+Baked Potato
+8
+3 Gold
+
+Carrot
+8
+2 Gold
+
+Melon Slice
+16
+2 Gold
+
+Sweet Berries
+16
+2 Gold
+
+Glow Berries
+16
+3 Gold
+
+Cookie
+16
+2 Gold
+
+Dried Kelp
+16
+2 Gold
+
+Pumpkin Pie
+4
+3 Gold
+
+Mushroom Stew
+1
+1 Gold
+
+Beetroot Soup
+1
+1 Gold
+
+Rabbit Stew
+1
+2 Gold
+
+Honey Bottle
+4
+4 Gold
+
+Cooked Cod
+8
+4 Gold
+
+Cooked Salmon
+8
+5 Gold
+
+Cooked Chicken
+8
+5 Gold
+
+Cooked Mutton
+8
+5 Gold
+
+Cooked Rabbit
+8
+5 Gold
+
+Cooked Porkchop
+8
+6 Gold
+
+Steak
+8
+6 Gold
+
+Golden Carrot
+8
+10 Gold
+
+Golden Apple
+1
+12 Gold
+
+Weapons (11 items)
+
+Item
+Amount
+Price
+
+Wooden Sword
+1
+2 Gold
+
+Stone Sword
+1
+3 Gold
+
+Golden Sword
+1
+4 Gold
+
+Iron Sword
+1
+8 Gold
+
+Diamond Sword
+1
+6 Diamond
+
+Netherite Sword
+1
+2 Netherite
+
+Bow
+1
+10 Gold
+
+Crossbow
+1
+12 Gold
+
+Arrows x32
+32
+8 Gold
+
+Arrows x64
+64
+14 Gold
+
+Spectral Arrows x16
+16
+10 Gold
+
+Armor (25 items)
+
+Item
+Amount
+Price
+
+Leather Helmet
+1
+3 Gold
+
+Leather Chestplate
+1
+5 Gold
+
+Leather Leggings
+1
+4 Gold
+
+Leather Boots
+1
+3 Gold
+
+Chainmail Helmet
+1
+6 Gold
+
+Chainmail Chestplate
+1
+10 Gold
+
+Chainmail Leggings
+1
+8 Gold
+
+Chainmail Boots
+1
+5 Gold
+
+Iron Helmet
+1
+10 Gold
+
+Iron Chestplate
+1
+16 Gold
+
+Iron Leggings
+1
+14 Gold
+
+Iron Boots
+1
+8 Gold
+
+Golden Helmet
+1
+8 Gold
+
+Golden Chestplate
+1
+12 Gold
+
+Golden Leggings
+1
+10 Gold
+
+Golden Boots
+1
+6 Gold
+
+Diamond Helmet
+1
+6 Diamond
+
+Diamond Chestplate
+1
+10 Diamond
+
+Diamond Leggings
+1
+8 Diamond
+
+Diamond Boots
+1
+5 Diamond
+
+Netherite Helmet
+1
+3 Netherite
+
+Netherite Chestplate
+1
+5 Netherite
+
+Netherite Leggings
+1
+4 Netherite
+
+Netherite Boots
+1
+3 Netherite
+
+Turtle Shell
+1
+12 Gold
+
+Tools (30 items)
+
+Item
+Amount
+Price
+
+Wooden Pickaxe
+1
+2 Gold
+
+Stone Pickaxe
+1
+3 Gold
+
+Golden Pickaxe
+1
+4 Gold
+
+Iron Pickaxe
+1
+6 Gold
+
+Diamond Pickaxe
+1
+5 Diamond
+
+Netherite Pickaxe
+1
+2 Netherite
+
+Wooden Axe
+1
+2 Gold
+
+Stone Axe
+1
+3 Gold
+
+Golden Axe
+1
+4 Gold
+
+Iron Axe
+1
+6 Gold
+
+Diamond Axe
+1
+5 Diamond
+
+Netherite Axe
+1
+2 Netherite
+
+Wooden Shovel
+1
+1 Gold
+
+Stone Shovel
+1
+2 Gold
+
+Golden Shovel
+1
+3 Gold
+
+Iron Shovel
+1
+3 Gold
+
+Diamond Shovel
+1

@@ -1,0 +1,34 @@
+Next-Gen Map-Making Tools for Bedrock
+
+A professional utility suite engineered for builders and creators. Inspired by Java's WorldEdit mechanics, built entirely to optimize your workflow.
+
+Join the Discord Server
+
+Track updates, report bugs, and post suggestions instantly.
+
+Addon Features
+
+The Respawn Setter
+
+Right-clicking updates your personal spawn point instantly. Features multiplayer isolation protocolsthe custom confirmation text and audio ding validation cue are entirely client-side, keeping the server chat perfectly clean for everyone else.
+
+The Death Block
+
+Absolute geometric lethality. If any living entity or active player makes structural contact with this node, they face instantaneous deletion. Perfect for setting world hazard borders, security traps, or dynamic minigame triggers.
+
+Dimensional Teleporter
+
+A lag-free, high-performance one-way quantum layout relay. Safely transports players, custom entities, and structural blocks from the starting point directly to the destination block anywhere within the same dimension.
+
+Crumbling Stone
+
+The ultimate tool for parkour development and environmental hazards. Once a player or entity steps on the surface, the block initiates an immediate destabilization sequence, shattering into nothingness after exactly 3 seconds.
+
+Builder's Wand
+
+Engineered to accelerate large-scale architecture projects instantly. For world protection and to prevent devastating misclicks from destroying your maps, the wand features a built-in safety cutoff capping edits at 50 blocks per operation.
+
+Critical Requirements
+
+Minecraft Version: Built strictly for version 1.21.90+ (or latest stable updates).
+World Configuration: You MUST enable the Beta API experiment in your world toggle panel or the backend scripts will fail to initialize.

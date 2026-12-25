@@ -1,0 +1,81 @@
+Vanilla Village Generator Superflat Edition
+
+Bring villages to your Minecraft Bedrock Superflat world!
+
+This add-on allows vanilla-style villages to generate automatically in Superflat worlds using the Minecraft Script API and custom structure loading.
+
+Features
+
+-
+
+Automatic Village Generation: Villages are generated automatically as players explore the world.
+
+-
+
+Dynamic Height Detection: Detects the surface height and adjusts village placement accordingly.
+
+-
+
+Structure Loading: Uses JavaScript and the Structure API to load village structures.
+
+-
+
+Manual Generation: Generate a village using a simple function command.
+
+-
+
+Superflat Support: Designed specifically for Minecraft Bedrock Superflat worlds.
+
+Commands
+
+Use the following command to manually generate a village:
+
+/function vanilla_village
+
+Compatibility
+
+-
+
+Minecraft Bedrock Edition
+
+-
+
+Target Version: 26.60
+
+-
+
+Requires Behavior Pack and Script API
+
+Credits
+
+Created by the add-on author.
+
+Enjoy generating villages in your Superflat world!
+
+Important: Experimental Features Required
+
+You must enable ALL Experimental Features in your Minecraft world settings before using this add-on.
+
+To use this add-on correctly:
+
+-
+
+Open your world settings.
+
+-
+
+Go to the Experiments section.
+
+-
+
+Enable all available Experimental Features.
+
+-
+
+Activate the Behavior Pack.
+
+-
+
+Enter your world and enjoy automatic village generation!
+
+Note: If Experimental Features are disabled, some add-on features may not work correctly.

@@ -1,0 +1,71 @@
+Oxygen FPS Optimizer
+
+Uncap Your Bedrock Engine: 60 600+ FPS with 100% Vanilla Textures
+
+About Oxygen
+
+Oxygen is a high-performance optimization mod and resource pack built specifically for Minecraft: Bedrock Edition.
+
+Most Bedrock players are trapped at a flat 60 FPS due to hardcoded engine vertical sync (V-Sync) limits, aggressive particle simulation loops, and heavy volumetric fog passes in RenderDragon.
+
+Oxygen removes these rendering bottlenecks from the ground up without altering a single block, item, or mob texture. Your game remains 100% authentic and vanillajust blindingly fast.
+
+How It Achieves 10x Performance
+
+1. Uncapping the 60 FPS V-Sync Engine Lock
+
+By default, Minecraft Bedrock hard-caps frame delivery to your display's 60Hz refresh rate (gfx_vsync: 1). Even on high-end GPUs, the game throttles itself. Oxygen unlocks the framerate pipeline (gfx_vsync: 0 and uncapped framerate ceiling), freeing your GPU and CPU to deliver 200, 400, or 600+ FPS.
+
+2. Zero-Overdraw Particle Throttling
+
+Vanilla Bedrock computes dynamic collision physics and alpha blending for hundreds of particles every second (rain splashes on blocks, campfire smoke columns, explosions, potion swirl loops, and redstone dust). Oxygen streamlines these particle emitter definitions:
+
+- Eliminates CPU collision checks for thousands of rain/water splash instances.
+
+- Cuts GPU draw calls during heavy explosions, wither fights, and mob farms.
+
+- Zero texture degradation: Blocks, swords, armor, and environments look completely untouched.
+
+3. RenderDragon Fog Distance Culling
+
+Standard biome and weather fog force the graphics engine to run heavy multi-pass alpha-blending across chunks. Oxygen pushes fog start limits cleanly to the horizon, stripping away volumetric fog overhead while providing crystal-clear PvP visibility.
+
+4. Instant UI Acceleration
+
+Removes sluggish screen wipe, push, and fade animations across menus and inventory containers for instantaneous, stutter-free UI interaction.
+
+Built-in Subpacks (In-Game Settings Gear)
+
+You can customize Oxygen directly inside Minecraft via the pack settings gear:
+
+- Ultra Performance (Default): Disables all heavy particle emitters, smoke columns, weather impacts, and fog passes. Engineered for maximum framerates (600+ FPS).
+
+- Balanced Performance: Keeps critical hits and enchantment stars visible for PvP and combat tracking while silencing all background environmental lag.
+
+Safe for Multiplayer & Servers
+
+- 100% Allowed on Featured Servers: Oxygen modifies only client-side visual calculation parameters and contains no gameplay exploits.
+
+- No Texture Changes: Keeps your default Minecraft look or stacks cleanly below custom PvP 16x/32x texture packs.
+
+Recommended In-Game Settings for Maximum FPS
+
+To reach the full 600+ FPS potential:
+| Setting | Recommended Value | Reason |
+| :--- | :--- | :--- |
+| Render Distance | 8 16 Chunks | Reduces background chunk generation |
+| Anti-Aliasing | 1 | Disables heavy MSAA edge calculations |
+| Fancy Graphics | OFF | Speeds up block face rendering |
+| Smooth Lighting | OFF or MINIMUM | Drastically speeds up light calculations |
+| Beautiful Skies | OFF | Removes dynamic sky dome passes |
+| Render Clouds | OFF | Eliminates volumetric cloud draw calls |
+
+How to Install
+
+- Double-Click the Oxygen-Optimizer.mcpack file on your PC or mobile device.
+
+- Minecraft will open and display: Import started... Successfully imported Oxygen FPS Optimizer.
+
+- Go to Settings > Global Resources > My Packs, click Oxygen, and hit Activate.
+
+- Set the subpack slider to your preferred mode and enjoy ultra-smooth, high-refresh gameplay!

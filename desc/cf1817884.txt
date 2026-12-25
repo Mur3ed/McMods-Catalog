@@ -1,0 +1,49 @@
+REAL MINIMAP: Fully Functional Live Map
+
+A round minimap in the top-right corner that shows the real terrain around you, live. Install, turn it on and play. No commands, no setup.
+
+Real terrain
+
+Every dot on the map is the colour of the block there: roads, sidewalks, grass, water, sand, buildings, trees and even flowers. It has relief shading, so you can see the heights.
+
+Turns with you
+
+The map rotates with your camera: what is in front of you is always up. The white arrow is you and the N, E, S, W letters show the directions (north in red).
+
+Icons on the map
+
+Players: see your friends nearby.
+
+Enemies: zombies, creepers, skeletons and other hostile mobs.
+
+Animals and villagers: cows, horses, golems and more.
+
+Boats and minecarts: shown as vehicles.
+
+Your home: your bed or spawn point; if it is far, it sits on the edge pointing the way.
+
+Auto zoom
+
+Walking shows a close view. In a vehicle the map zooms out a bit, and when flying (elytra or helicopter) it zooms out even more.
+
+Always up to date
+
+Place, break or blow up blocks and the map updates right away. Works in the Overworld and the Nether, and also with blocks from other add-ons like roads.
+
+Turn it on and off
+
+Each player can turn it on or off at any time with:
+
+/scriptevent minimap:toggle
+
+minimap:on and minimap:off also work.
+
+Extras
+
+Multiplayer: every player sees their own map.
+
+Lightweight: only reads loaded areas, built to keep lag low.
+
+Compatible: works with other maps and add-ons.
+
+Download it and never get lost again.

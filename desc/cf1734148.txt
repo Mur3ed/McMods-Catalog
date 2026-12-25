@@ -1,0 +1,103 @@
+HartMods Hart Logistics
+
+Compact sorting Persistent remote transport Redstone automation
+
+Build smarter storage systems without enormous redstone sorting machines. Hart Logistics adds three purpose-built blocks to Minecraft Bedrock: Hart Sorter, Hart Collector, and Hart Receiver. Use vanilla chests and hoppers to organize storage walls, collect farm output, and move eligible items across your world.
+
+NEW IN 1.4.0 Native Item Frame Sorters
+
+A major Sorter interface update, designed for existing worlds as well as new builds.
+
+- Native Item Frame filters: Accurate vanilla item visuals for supported blocks, equipment, enchanted items, and potions.
+
+- Single-click insertion: Right-click an empty native frame while holding an item.
+
+- Easy retrieval: Punch the frame to retrieve the original filter item.
+
+- Four sorting modes: Change modes with the colored indicator on the upper front edge of the Sorternot the physical top.
+
+- Precise potion matching: Route supported potions by effect and duration, including Night Vision 3:00 versus 8:00.
+
+- Gradual legacy migration: Existing Sorters continue operating and convert individually as their filters are removed or changed.
+
+- One-time upgrade notice: Returning players see the updated control instructions once per world.
+
+The Four Sorter Modes
+
+Indicator
+Mode
+Behavior
+
+Green
+FILTER
+Route items matching the assigned filter
+
+Amber
+WILDCARD
+Catch eligible items not claimed upstream
+
+Cyan
+AUTO
+Automatic filter-based routing
+
+Red
+BYPASS
+Let items continue downstream
+
+Quick controls: Right-click the frame center to insert a filter punch to retrieve right-click the upper front indicator to change modes.
+
+Upgrading Existing Storage Walls
+
+No rebuild and no mandatory bulk migration. Existing filtered Sorters retain their settings and keep working. When you remove an old filter, Hart Logistics can convert that Sorter to the native-frame interface when it is safe to do so; insert the filter again to resume normal operation.
+
+Some old flat item sprites may appear hidden behind the updated frame mask before conversion. That is a visual issue, not an indication that their saved filters are missing.
+
+Before upgrading: Back up the world, stop BDS, replace both the Behavior Pack and Resource Pack, and restart the server.
+
+Three Blocks, One Logistics Network
+
+Hart Sorter Compact Item Sorting
+
+Place a Hart Sorter beneath a vanilla hopper to inspect the hopper immediately above its sorting column. Matching items are directed into the connected chest or compatible output, while unmatched items continue along the hopper line.
+
+- Compact, vertically stacked storage walls
+
+- Native Item Frame filter display and retrieval
+
+- FILTER / WILDCARD / AUTO / BYPASS modes
+
+- Redstone-controlled pause for individual Sorters
+
+- Compatible with downstream Sorters and Collector outputs
+
+Hart Collector Remote Item Intake
+
+Send eligible items from directed adjacent hoppers, Sorter outputs, and supported actual Dropper/Dispenser ejections to a linked Receiver.
+
+- Multiple Collectors can feed one Receiver
+
+- Redstone-controlled ingress pause
+
+- No long-distance physical hopper line required
+
+- Does not silently siphon items from Dropper/Dispenser inventories
+
+Hart Receiver Persistent Delivery
+
+Store pending transport in a persistent asynchronous queue and deliver into the vanilla hopper directly below the Receiver.
+
+- Up to 250,000 queued items per Receiver
+
+- Paged, journaled persistent queue storage
+
+- Redstone pause/resume and downstream backpressure support
+
+- Survives ordinary BDS restarts
+
+- Collector and Receiver areas need not stay loaded simultaneously merely to retain queued records
+
+Remember: A remote farm still needs to be loaded and ticking to produce new items; a persistent queue does not keep source chunks running.
+
+Redstone Control
+
+Power a Sorter to pause sorting, a Collector to pause intake, or a Receiver to pause unloading. Vanilla hopper locks continue to matter. Avoid connecting a Receiver back to a Collector 

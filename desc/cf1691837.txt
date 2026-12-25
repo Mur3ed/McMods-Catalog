@@ -1,0 +1,73 @@
+About
+
+Clear unwanted items directly from your inventory without leaving dropped entities behind.
+
+Trash Slot adds a native-looking deletion slot to Minecraft Bedrock inventory screens. Pick up an unwanted stack with the cursor, click the trash slot, and the stack is permanently removed in Classic mode. An optional craftable item also provides a confirmation-based inventory menu for safer deletion.
+
+Features
+
+- Adds a compact trash slot that blends into supported inventory and container screens
+
+- Offers instant deletion in Classic mode and confirmed deletion through the crafted item in both modes
+
+- Supports blocks, resources, tools, weapons, armor, enchanted gear, books, potions, and other non-stackable items
+
+- Includes a craftable Trash Slot item with an inventory picker and confirmation step
+
+- Verifies the exact selected stack before deleting it from the menu
+
+- Keeps ordinary in-world Drop controls unchanged
+
+- Works independently for each player in multiplayer worlds
+
+- Includes a subtle centered deletion sound and clear visual feedback
+
+- Contains no delete-all action
+
+- Compatible with Vibrant Visuals
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate both the Trash Slot Behavior Pack and Resource Pack in your world.
+
+- Open a supported inventory or container screen.
+
+- In Classic mode, pick up an unwanted stack with the cursor and click the trash slot below the inventory panel. This permanently deletes the stack.
+
+For a confirmation-based alternative, craft the Trash Slot item from six Iron Ingots and one Redstone Dust. Use the item, select a stack, and confirm its deletion.
+
+Choose your deletion mode
+
+Use the crafted Trash Slot item and select the first button to switch modes. You can change modes even with an empty inventory.
+
+- Classic (default) instantly deletes cursor drops, including stacks dragged outside your inventory.
+
+- Item Only lets you drop stacks for another player. The trash button also drops the stack on the ground. To delete something, choose a stack in the item menu and confirm.
+
+Each player keeps their own setting. Near an Item Only player, cursor deletion pauses within three blocks of the dropped item to protect trades. You can still use the confirmation menu.
+
+Crafting
+
+Recipes use the ingredients and quantities shown below.
+
+Trash Slot
+
+Notes
+
+- Deleted items cannot be recovered. Store valuable items before using the trash slot.
+
+- In Classic, dragging an item out of the inventory can permanently delete it. Switch to Item Only before sharing items.
+
+- Both included packs are required: the Resource Pack adds the interface, while the Behavior Pack performs the deletion.
+
+- No experimental toggles are required.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.40 or newer
+
+- Trash Slot Behavior Pack and Resource Pack must both be active
+
+- No external add-ons required

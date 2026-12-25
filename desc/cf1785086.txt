@@ -1,0 +1,65 @@
+SPEED ROULETTE WORLD SPEED RANDOMIZER
+
+One World. One Minute. One Random Speed.
+
+A Minecraft Bedrock Edition add-on that randomly changes every player's movement speed every 60 seconds, ranging from extreme Slowness to THE FLASH.
+
+KEY FEATURES
+
+1. 21 Random Speed Presets
+
+Experience 21 different speed conditions, from Slowness IVII and Normal Speed to Speed 256 (THE FLASH). Every cycle selects a random preset instead of following a fixed sequence. Consecutive duplicate speeds are prevented.
+
+2. Global 60-Second Randomization
+
+Every 60 seconds, a new speed is randomly selected and applied to all online players. Everyone shares the same speed, regardless of whether they are in the Overworld, Nether, or The End.
+
+3. 10-Second Countdown System
+
+Before every speed change, a synchronized countdown appears on screen. Players receive a title announcement every second, accompanied by countdown sound effects with progressively increasing pitch.
+
+4. THE FLASH Extreme Speed
+
+Reach the highest configured speed preset: Speed 256 (Amplifier 255). Experience extraordinarily fast movement and unpredictable gameplay. Actual movement is subject to Minecraft's engine and physics limitations.
+
+5. Automatic Multiplayer Experience
+
+The system starts automatically when the Behavior Pack loads. New players and respawning players synchronize with the current world speed without restarting the global timer. No commands or manual activation are required.
+
+FREQUENTLY ASKED QUESTIONS
+
+Q: How often does the speed change?
+
+A: Every 60 seconds, with a 10-second countdown before each transition.
+
+Q: Are speeds selected in a fixed order?
+
+A: No. Every new speed is randomly selected. The previous speed cannot be selected twice consecutively.
+
+Q: Does everyone receive the same speed?
+
+A: Yes. All online players share the same global speed, including players in different dimensions.
+
+Q: Does the add-on support Minecraft Bedrock 1.21+?
+
+A: It targets Bedrock 1.21.0 and later versions that support its declared @minecraft/server API dependency. Compatibility should be verified on the installed game version.
+
+Q: Does it require a Resource Pack or experimental features?
+
+A: No Resource Pack, custom textures, or custom models are required. The add-on uses a JavaScript Behavior Pack.
+
+Q: Can I keep achievements enabled?
+
+A: Achievement eligibility is controlled by Minecraft. The product_type: "addon" manifest metadata does not bypass achievement restrictions. Achievement preservation cannot be guaranteed when using externally imported Behavior Packs.
+
+Q: What happens when a player joins or respawns?
+
+A: The player receives the currently active world speed. The shared timer continues without restarting.
+
+Q: Does THE FLASH provide flight or invulnerability?
+
+A: No. THE FLASH provides the highest configured Speed effect only. It does not grant flight, invulnerability, or additional superhero abilities.
+
+SPEED ROULETTE WORLD SPEED RANDOMIZER
+
+From Almost Frozen to THE FLASH. Every Minute Changes Everything.

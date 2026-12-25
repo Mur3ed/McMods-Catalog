@@ -1,0 +1,35 @@
+Senja Harvest Ledger
+
+A gathering checklist in the corner of your screen that ticks itself off as you collect. Make named lists of things to gather, then watch the list count what you carry and what sits in nearby chests, if you turn that on. Craft a Ledger from two paper and a string, use it to open your lists, or sneak while using it to show or hide the corner HUD.
+
+Features
+
+- Named lists keep a separate list for every build or trip, and switch between them any time.
+
+- Counts itself every line shows how much you have against how much you need, from your inventory and offhand.
+
+- Nearby chests optionally count what sits in chests, barrels, and other containers you have opened nearby.
+
+- Corner HUD your active list stays visible in a corner of the screen, with the position and number of lines you choose.
+
+- Add by name, search, or paste type an item name, pick from search results, or paste a whole list from your notes app.
+
+- Copy and share copy any list as text and paste it back later to rebuild the same list.
+
+- Commands /senjacraft:open and /senjacraft:toggle work for anyone, with cheats off too.
+
+- Multiplayer friendly every player keeps their own lists and settings.
+
+How to use
+
+- Craft a Ledger from two paper and a string, then use it to open your lists.
+
+- Add items by name, search, or pasting a list; tap a line to change how many you need.
+
+- Use the Ledger while sneaking to show or hide the corner HUD; open Settings to pick the corner, the number of lines, and whether nearby chests count.
+
+Requirements
+
+- Minecraft Bedrock 1.26.0 or higher.
+
+- Enable the Beta APIs experiment in your world settings (required for scripts). Note: enabling experiments disables achievements in that world.

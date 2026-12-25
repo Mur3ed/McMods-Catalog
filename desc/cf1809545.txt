@@ -1,0 +1,55 @@
+SimpleTreeCapitator
+
+SimpleTreeCapitator is a lightweight, smart, and server-friendly tree-felling script for Minecraft Bedrock. Chop down entire treesincluding branches and leavesin seconds without accidentally destroying your wooden builds or neighboring forests.
+
+How to Use
+
+- Hold any supported Axe in your main hand (supported axes will automatically display the [ SimpleTreeCapitator ] lore tag).
+
+- Sneak (Crouch) and break a single log block.
+
+- The entire tree and its leaves will be harvested automatically! (Breaking logs while standing works normally, keeping your wooden houses safe).
+
+Key Features
+
+- Smart Forest & Voronoi Leaf Protection: Scans logs within a 4-block horizontal radius and calculates leaf proximity to neighboring trees. Only the leaves belonging to the chopped tree are cleared, leaving adjacent trees untouched.
+
+- Universal Add-on Compatibility: Works seamlessly with both Vanilla axes and custom axes from other add-ons (supports tags, enchantable slots, and custom IDs like Battleaxe, Greataxe, Hatchet, Chainsaw, etc.), while strictly ignoring pickaxes and non-tool items.
+
+- Realistic Durability & Anti-Break Safety:
+
+- Consumes durability per log broken and fully respects the Unbreaking enchantment formula.
+
+- Anti-Break Protection: Automatically stops chopping when your axe reaches 1 durability remaining, saving your valuable tools from breaking.
+
+- Stops immediately if you switch to another hotbar slot mid-chop.
+
+- Instant Leaf Clearing: Clears leaves connected to the felled tree (dropping saplings, sticks, and apples normally) without draining your axe's durability.
+
+- Lag-Free Performance: Processes block destruction asynchronously (50 blocks per tick) with block-type caching, ensuring zero TPS drops even when chopping massive 2x2 Jungle trees or Mangroves.
+
+Supported Blocks
+
+- Logs: All Overworld Logs/Wood, Mangrove Roots, Nether Stems, and Hyphae.
+
+- Leaves: All Overworld Leaves, Nether Wart Blocks, and Warped Wart Blocks.
+
+Installation Requirements
+
+- Supported Version: Minecraft Bedrock 26.0+
+
+- Experiments: Beta APIs (Required for the script to function)
+
+How to Install
+
+- Download the .mcaddon file.
+
+- Open the file to import it into Minecraft.
+
+- Apply the Behavior Pack in your world settings (No Resource Pack required).
+
+- Enable Beta APIs in the Experiments tab.
+
+- Enjoy!
+
+If you encounter any bugs or have suggestions, please leave a comment below!

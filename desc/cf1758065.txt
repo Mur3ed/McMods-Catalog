@@ -1,0 +1,74 @@
+Changelog GaleFell 1.2.1 12 December 2026
+
+- Canopy contact. Leaves scatter, spin and bounce where the crown brushes a wall or hits the ground.
+
+- Bark lighting. The trunk keeps more of its original shading when it starts to fall.
+
+- Landing preview. Aim before you chop. A green ring marks the expected landing and an orange X warns of an obstacle.
+
+- Personal settings. Adjust particles and sounds, preview the fall or replant with harvested saplings.
+
+- Harvest recovery. If the world closes mid-fall, look for the remaining drops at the stump when you return.
+
+Realistic tree physics in your existing world
+
+Sneak with an axe and break the bottom log of a natural tree. The trunk pivots at the stump, picks up speed and carries its branches and leaves with it. Pick up the wood where it lands.
+
+GaleFell works on trees that grew before you installed it. You can keep playing your Survival world with experiments off.
+
+Canopy contact in GaleFell 1.2.1 Test build at 0.75 speed Bedrock 26.70 for Windows
+
+Leaves scatter where they touch
+
+Watch the edge of the pillar. A glancing hit sends leaves spinning along the stone. A direct hit throws them out in a wider spray. They tumble, drop and bounce while the trunk keeps moving. A wall that catches the wood can stop the fall halfway down.
+
+Watch the 1.2.1 gameplay video The pillar replay uses the test build. The low wall and open ground show the final release.
+
+Choose where the tree lands
+
+Turn on Preview the landing, sneak and aim your axe at the trunk. Walk around the tree to change the direction. The display estimates the log count, compass direction and distance from the stump.
+
+Orange X The stone wall catches the trunk about 2.8 blocks away.
+Green ring The tree has room to fall about 5.5 blocks.
+
+From the first chip to the splash
+
+Wood chips fly as you chop. The crown rocks back, then drops. Heavier trees have a deeper creak. Stone kicks up grit, snow throws up powder and water splashes around the landing.
+
+Landing preview and surface effects recorded in GaleFell 1.2.0 on Bedrock 26.70.
+
+Closer bark colors in 1.2.1
+
+GaleFell samples the shade on the standing tree before it moves. Compare the same birches from left to right. The bark stays closer to its original brightness as the fall begins. Leaf color can still vary with the light and your graphics settings.
+
+Ten wood types in Standard and Patreon
+
+Fell oak, birch, spruce, jungle, acacia, dark oak, mangrove, cherry, pale oak and poplar. Both editions support natural 22 trunks within their size limits.
+
+- Standard handles up to 64 logs per tree, including the base.
+
+- Patreon handles up to 192 logs including the base. Heavier branches influence the direction, and the falling trunk can damage and knock back mobs.
+
+Cherry in motion Earlier Full edition footage
+
+Compare editions on TDGL GaleFell 1.2.1 on Patreon
+
+Harvest and replant in Survival
+
+- Bring a good axe. Axe wear scales with the logs you cut and respects Unbreaking. Silk Touch collects leaf blocks and Fortune uses the usual leaf drops for each species.
+
+- Plant the next tree. Optional replanting uses matching saplings from the harvest if the soil is suitable and the stump is clear. A 22 trunk needs four.
+
+- Keep neighboring crowns intact. GaleFell skips player-placed leaves and shared foliage. It checks for nearby woodwork, bee nests, hives and creaking hearts. Handmade trees can look natural, so try felling near important builds on a copy of your world first.
+
+- Recover an interrupted harvest. If the world closes mid-fall, remaining drops can appear at the stump when the area loads again.
+
+Watch a birch replant and a spruce hit a wall Earlier Survival gameplay
+
+Choose your effects
+
+Use /galefell_standard:menu in Standard or /galefell:menu in the Patreon edition. Each player can set particles to Full, Reduced or Off and toggle tree sounds. Landing preview and replanting start off. Select Save to keep your choices.
+
+CurseForge download GaleFell Lite
+
+Check Files for the latest approv

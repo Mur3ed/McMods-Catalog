@@ -1,0 +1,139 @@
+ACHIEVEMENT FRIENDLY!!!
+
+Chunk Boost Optimizer
+
+less lag.. smoother explorin.. zero setup
+
+bruh i js cooked this up lol
+
+slap it on n forget it exists. no cmds no menus no configs. it js does its thing whenever it gotta. set n forget fr
+
+v2.1.0 for mc 26.60 bedrock behavior pack (script api) by ASOSOCER
+
+wat is it
+
+ya know when u sprint n the world still poppin in under ur feet.. or the game turns into a slideshow cuz theres like a mountain of droped items n hundereds of mobs js vibin in the dark
+
+ya thats wat this is for ngl
+
+it loads terrain ahead of u when ure goin fast n cleans up the laggy junk only when ur game actualy needs it. if everything chill it stays outta the way. if stuff gets rough it steps in. ion even think abt it once its on
+
+made it for low-end phones so it dont lag u itself lmao
+
+features
+
+chunk preloading
+
+- loads a lil area ahead of where ure goin when ure fast (sprint, fly, ride, boat, elytra)
+
+- new: works wen u ride stuff too. horse, boat, minecart, camel, happy ghast. follows ur rides speed so world keeps up
+
+- follows ur look direction while glidin
+
+- drops the area after a few secs, wen u stop, or wen u change dimension
+
+- uses only 2 ticking-area slots outta the 10 the game gives. cleans its own leftovers. no cap
+
+auto modes
+
+checks ur real tps n switches itself:
+
+mode
+when
+wat it does
+
+smooth
+game runnin fine
+preloads chunks, light item cleanup
+
+strained
+startin to chug
+no preload, tighter cleanup, mob limits
+
+laggy
+game dyin
+strongest cleanup, preload off
+
+waits a few secs b4 switchin so it dont flicker. also watches the trend so it switches b4 lag gets bad. kinda smart ngl
+
+light on itself
+
+checks its own script time n slows down if its usin too much. stays in the games script limits. not tryna be heavy
+
+device-aware
+
+reads ur memory n tunes itself. weak devices get tighter cleanup n shorter preload. weakest ones skip preload completely. never preloads farther than u can render. it adapts to u
+
+self-checking
+
+after preloadin it checks the chunks actualy loaded. skips stuff thats allready loaded. if preload keeps failin it backs off for a couple mins by itself. deadass self aware
+
+cleanup thats fair
+
+- only steps in wen theres realy too many entities
+
+- order: far hostile mobs first, then junk items (cobble, dirt, seeds etc), then other items n xp. always farthest from players first
+
+- caps crowded mobs per chunk, only far away, only wen world is over budget
+
+- spread over many ticks so no lag spikes fr
+
+ur stuff stays safe
+
+cleanup will never touch:
+
+- valuable items: ores, ingots, diamonds, netherite, tools, weapons, armor, enchanted / named stuff, n anything from other addons
+
+- new: maces, spears, music discs, spawn eggs, smithing templates, trial keys, wolf + nautilus armor, eggs, echo shards n other rare stuff
+
+- items within 24 blocks of a player
+
+mob cleanup will never touch:
+
+- named mobs
+
+- tagged mobs
+
+- tamed pets
+
+- leashed mobs
+
+- new: mobs thats ridin, saddled, got a chest, or got a rider
+
+- villagers / wandering traders
+
+- bosses (dragon, wither, warden, elder guardian)
+
+- happy ghasts, nautilus, golems, allays
+
+- modded mobs. only plain vanilla ones
+
+ur stuff safe. periodt
+
+install
+
+- download the .mcaddon
+
+- open it, mc imports it
+
+- world settings add-ons behavior packs
+
+- turn on chunk-booster [v2.1.0]
+
+- jump in. nothin to configure. we done
+
+needs mc bedrock 1.26.60 or newer. older version = game wont let u turn it on so update first
+
+faq
+
+does it make chunks generate 2x faster?
+
+nah. chunk gen is the game itself, no addon can speed that up. this js loads chunks b4 u get there n removes lag sources so explorin feels smoother. thats the whole point
+
+will it disable achievements?
+
+no. its declared as an add-on n uses stable apis. achievements stayed on in my testing. keep cheats n experiments off tho, those turn achievements off by themselfs. mojang says only marketplace addons fully qualify so if ur device acts diferent test on a copy of ur world first n lmk
+
+need cmds?
+
+nop

@@ -1,0 +1,38 @@
+VelocePvP 16x (Competitive PvP, BedWars & FPS Utility)
+
+VelocePvP 16x is a lightweight, 100% vanilla, server-legal competitive PvP and FPS utility Resource Pack built for Minecraft Bedrock 1.26.60 (26.60) and up. Designed for BedWars, SkyWars, Crystal/Sword duels, and survival UHC, it works on every device without requiring Vibrant Visuals or experimental toggles, keeping achievements enabled and servers (The Hive, CubeCraft, Zeqa, etc.) 100% safe.
+
+---
+
+Toggleable Dynamic Crosshair & Player Hitboxes (4 Gear-Icon Modes)
+Tactical PvP Crosshair & Red Reach Indicator: Replaces the default crosshair with a crisp, zero-outline bracketed plus crosshair that turns Bright Red the moment an attackable entity enters reach.
+Player-Only Wireframe Hitboxes (Flashes Red on Hit): Draws a clean Java-style wireframe hitbox around enemy players that flashes Bright Red when hitstrictly depth-tested so hitboxes NEVER show through walls or on invisible/spectator players (100% tournament and server legal).
+4 Toggleable Modes (Tap the Gear Icon):
+1. Crosshair Indicator + Player Hitboxes [Default]
+2. Crosshair Indicator Only (No Hitboxes)
+3. Player Hitboxes Only (Vanilla Crosshair)
+4. Clean PvP Textures & FPS Only
+
+---
+
+Custom 16x Competitive PvP Textures
+Authentic Short Swords: Wooden through Netherite swords shortened cleanly so blades never block your combat view.
+Standout Armor Sets & Icons: High-contrast edge highlights across Leather, Chainmail, Iron, Gold, Diamond, and Netherite armor models and inventory icons so enemy gear tiers stand out instantly.
+Color-Coded Bow Charge Indicator: Arrow tips shift Green -> Yellow -> Red at 100% critical bow charge.
+Compact Totem Pop & Low Shield: Scaled-down Totem of Undying sprite and lowered off-hand shield position so popping totems or blocking never blinds your screen.
+Bold Ore Borders & Outlined BedWars Wool: Crisp 1-pixel color-coded outlines on all stone/deepslate ores and Ancient Debris, plus contrasted edges on all 16 wool blocks for fast speed-bridging.
+Clear Water, Slightly Lowered Fire & Dark Hotbar: Cleaner river/ocean water visibility, 20%-lowered fire flames, transparent pumpkin overlay, low-overdraw enchantment glint, borderless-center glass, high-contrast critical/sharpness particles, and a sleek dark-slate hotbar.
+
+---
+
+Fast-Chunk Loading & FPS Optimizations
+Lean Minified Pack Architecture: Built with compact minified JSONs and zero bloated biome files for fast world/lobby loading and zero chunk-generation stutters on 4GB RAM devices.
+PvP-Safe Entity & Attachable Culling: Distance-culls dropped items, XP orbs, boats, minecarts, and passive farm animals while disabling unused attachable checks on 15 passive mobskeeping players, arrows, pearls, fireballs, and TNT 100% visible at full range.
+PvP-Safe Particle & UI Cleanup: Trims laggy rain, smoke, explosion, and portal particles while keeping critical-hit, sharpness, totem, and potion particles crystal clear, plus zero-blur menu transitions for instant BedWars shop and chest opening.
+
+---
+
+Installation & Load Order
+1. Import VelocePvP_16x_v1.0.mcpack into Minecraft Bedrock.
+2. Go to Settings -> Global Resources -> My Packs -> Activate VelocePvP 16x and place it at the top of your active packs.
+3. (Optional) Tap the gear icon on the pack to switch between the 4 Hitbox/Crosshair modes.

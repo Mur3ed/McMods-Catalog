@@ -1,0 +1,41 @@
+# Easy Mining Hammers
+
+Mine faster with hammers that break a **33 area** in one swing! Five hammers from copper to netherite, made for big mining projects, tunnels and quarries.
+
+## Features
+- **33 mining:** Breaks the block you hit plus the 8 blocks around it, one block deep. Works on walls, floors and ceilings and follows the side you hit.
+- **Sneak to mine a single block:** Perfect for stairs, details and precise work.
+- **Five hammers:** Copper, Iron, Gold, Diamond and Netherite.
+- **Fair tiers:** Each hammer only breaks what its matching pickaxe could break. A copper hammer leaves diamond ore alone, and obsidian needs diamond or netherite.
+- **Safe for your base:** Chests, furnaces and other blocks with inventories, spawners, vaults, portals and bedrock are never broken by the area effect.
+- **Works with other add-ons:** Ores from other add-ons are mined too.
+- **Durability:** Every block mined costs 1 durability, and Unbreaking works as usual. Hammers have double the durability of the matching pickaxe.
+- **Repair** at the anvil with the matching ingot or diamond.
+- **No experiments needed.**
+
+## Hammers
+| Hammer | Durability | Mines like |
+|---|---|---|
+| Copper Hammer | 380 | Stone pickaxe |
+| Iron Hammer | 500 | Iron pickaxe |
+| Gold Hammer | 64 | Wooden pickaxe (but very fast) |
+| Diamond Hammer | 3,122 | Diamond pickaxe |
+| Netherite Hammer | 4,062 | Netherite pickaxe |
+
+## Recipes
+**Copper, Iron, Gold and Diamond Hammer** (crafting table):
+
+I B I
+S
+S
+
+I = ingot (or diamond), B = matching block, S = stick
+
+**Netherite Hammer:** Smithing table with a Netherite Upgrade, the Diamond Hammer and a Netherite Ingot. It can also be crafted shapeless at the crafting table from the same three items.
+
+## Notes
+- Fortune and Silk Touch only apply to the center block. The surrounding blocks drop their normal items.
+- In Creative mode, the surrounding blocks are removed without drops.
+- Requires Minecraft Bedrock 1.21.90 or newer.
+
+Languages: English, German

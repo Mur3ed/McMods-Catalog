@@ -1,0 +1,88 @@
+This is an experimental add-on. Features, balance and UI may still change or break feedback is welcome!
+
+Six black-powder guns. One shot each. Make it count and when the powder runs out, fix bayonets.
+
+Features
+
+- Six flintlock firearms with 3D models, first- and third-person hold / fire animations
+
+- Full reload animations: tilt the gun, draw the ramrod, ram the charge, prime the pan with matching arm motion
+
+- Paper cartridges: hold use to reload, use again to fire
+
+Two-handed shouldered hold for the long guns. Sneak to aim along your view and tighten the FOV.
+
+- NEW Socket Bayonet:Fix it to the Infantry Musket for 9-damage stabs.Reloading is slower and shots spread a little while it's on.
+
+- NEW Bayonet charge:With an empty musket, sprint for 1.5 s and you charge with a battle cry.The first enemy you reach takes 20 damage and is thrown back.Miss, and you're winded.
+
+- NEW Brace:Sneak with the bayonet fixed to plant it.Anything running onto the blade takes 630 damage, more the faster it comes. Riders use their mount's speed.
+
+- NEW Pepperbox:Four shots before reloading. Your left hand turns the barrel cluster after each shot.Sneak + drop (Q) to top up only the empty barrels.
+
+- NEW Visible buckshot: the blunderbuss throws eight small lead pellets you can watch fly.
+
+- Ammo HUD: loaded / reserve at the bottom-left while holding a gun
+
+- Smoke, sparks and recoil on every shot (each can be turned off)
+
+- /flintlock:settings for operators:World settings: enable, sneak zoom, ammo HUD, smoke, recoil, reload slowdown, cooldown, bullet speed, damage, reload time, range, credits.
+
+- NEW: per-gun tuning (damage / reload / range %) with a reset button for each gun, plus Reset everything to defaults.
+
+Weapons (default settings)
+- Flintlock Musket: 24 damage, 5s reload, 128-block range, straight-flying ball, 96 durability
+- Flintlock Pistol (NEW): 18 damage, 3s reload, 64-block range, one-handed, light recoil, 128 durability
+- Blunderbuss (NEW): 8-pellet spread, up to 48 damage point-blank (falls off with distance), ~26-block range, 6s reload, heavy recoil, 80 durability
+Pistol and blunderbuss scale with the musket settings, so changing damage / reload / range in /flintlock:settings affects all three.
+
+Recipes
+
+- Hunting Musket: iron ingot x3, stick x2, flint x1 (unchanged)
+
+- Infantry Musket (NEW): iron ingot x4, stick x2, flint x1
+
+- Cavalry Carbine (NEW): iron ingot x3, stick x1, flint x1
+
+- Flintlock Pistol: iron ingot x2, flint x1, stick x1
+
+- Pepperbox (NEW): iron ingot x5, flint x1, stick x1
+
+- Blunderbuss: copper ingot x3, stick x2, flint x1
+
+- Socket Bayonet (NEW): iron ingot x2, iron nugget x1 (diagonal)
+
+- Paper Cartridges: paper + gunpowder + iron nugget 2
+
+How to use
+1. Turn on Beta APIs, then activate both the Behavior Pack and the Resource Pack
+2. Craft a gun and some paper cartridges
+3. Hold use to reload (needs a cartridge), use again to fire
+4. Sneak to aim; watch loaded / reserve at the bottom-left
+5. Operators: /flintlock:settings to tune balance or open Credits
+
+Required / Notes
+- Minecraft Bedrock 1.21.130+
+- Experiments: Beta APIs required
+- BP and RP are both required
+- Multiplayer / Realms / BDS: works when both packs are active
+- Script add-ons usually disable achievements
+- Adds a custom player.json (for animation states), so it may conflict with other packs that replace player.json
+- You cannot fire or reload underwater
+- SFX: commercial-use freepack (see in-pack credits)
+
+Changelog
+
+v1.2.0
+
+- NEW: Infantry Musket new model with fire, reload and fix / unfix bayonet animations; 30 damage
+
+- NEW: Cavalry Carbine short, quick to load, accurate from horseback
+
+- NEW: Four-Barrel Pepperbox 4 shots, left hand turns the barrels, sneak + drop to top up
+
+- NEW: Socket Bayonet with a slower-reload / wider-spread trade-off. The charge has a battle cry, 20 damage, and costs 3 durability and hunger. Brace hits 630 based on speed.
+
+- NEW: per-gun tuning and reset-to-defaults buttons in /flintlock:settings
+
+- CHANGE: Flintlo

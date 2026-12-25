@@ -1,0 +1,15 @@
+Hold a regular compass (main hand or offhand) to show the Locator Bar and your coordinates. Without it, the locator bar stays hidden and the HUD stays clean.
+
+How it works
+
+- With the compass in hand, the locator bar appears and your X Y Z coordinates show in the action bar.
+
+- Without the compass, the bar is hidden, but your XP level stays visible.
+
+- World coordinates (showCoordinates) are kept off, so the compass is the only way to see them.
+
+- It works per player, so everyone sees their own HUD.
+
+As seen without a compass
+
+As seen with the compass

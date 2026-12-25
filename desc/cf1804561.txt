@@ -1,0 +1,33 @@
+Every new world begins in a little round stone gazebo: a copper dome, lanterns, benches and a starter chest, built from the wood that grows nearest your spawn.
+
+This is the Bedrock Edition of the Spawn Gazebo mod for Java, by the same maker. It builds the very same gazebo, and the few differences are listed below.
+
+A round gazebo at the world spawn. Built once, when you first load a new world with the add-on on: a stepped plinth, pillars of stripped logs, arched openings on four sides and a weathered copper dome with a lightning rod. Inside, a spore blossom over a glowstone floor, two benches, potted saplings and four decorated pots with seeds and saplings to break open. You wake up inside it.
+
+Built from what's around it. The pillars and benches are the wood that grows nearest the spawn: oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak, bamboo or poplar. In deserts and badlands the stone is sandstone and the dome a browner copper; everywhere else it's grey stone with moss creeping in and azaleas growing over the dome.
+
+A starter chest, in the railing opposite the entrance: a bed, sixteen torches, six bread, four saplings and a bundle. The first player takes the chest; everyone who joins after them is handed their own kit.
+
+Lanterns hang under the eaves and stand either side of the steps, so the spawn is lit at night. Lava near the surface within 16 blocks is set to stone, so nobody's first steps outside are into lava.
+
+Protection. Outside creative, nobody can break or build within 12 blocks of the middle of the gazebo, and explosions leave it alone. The chest, benches and pots still work.
+
+A world you already have. An operator stands where they want it and types /spawn_gazebo:build, then taps Build here: the gazebo goes up there in the local wood, and the world spawn and the protection move to it.
+
+Settings. /spawn_gazebo:settings opens a form: the starter chest on or off, what it holds (the starter kit, the bonus chest's loot, or any loot table), protection on or off, and how far it reaches (7 to 64 blocks).
+
+How it differs from the Java mod:
+
+- Settings are a form in the world rather than a config file. A new world's gazebo is built as the world first loads, so the chest settings count for gazebos built with the command and for later players' kits.
+
+- Fire and pistons can reach the gazebo; Bedrock add-ons have no way to stop them.
+
+- No Lootr (a Java mod).
+
+Needs Minecraft Bedrock 1.26.60 or newer (Windows, Android, iOS), no experiments. Open the .mcaddon to import it, then turn on the Spawn Gazebo behaviour pack when you create the world. Turn cheats on to use the two commands. Works in single player, on Realms and on servers that carry the pack. Removing the add-on leaves the gazebo standing as ordinary blocks.
+
+Made by Gabby. MIT. Bugs and ideas: the GitHub issues.
+
+Playing Java? Spawn Gazebo for Fabric, NeoForge and Paper
+
+Source and issues: github.com/gabmaybelle/spawn-gazebo-bedrock

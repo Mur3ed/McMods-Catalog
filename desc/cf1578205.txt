@@ -1,0 +1,59 @@
+Mel's Tree Feller
+
+A high-performance Tree Capitator addon
+chop the base, and each hit shrinks the tree stage by stage until it crashes down.
+
+Achievement-friendly
+
+No experiments required
+
+In-Game Settings
+
+Command:
+
+/mtf
+
+Supports English and Thai
+
+Operators can adjust server-wide options Require Axe, Clear Leaves, Auto-Replant, and Durability Loss or disable the addon entirely.
+
+Every player can toggle Require Sneaking to suit their playstyle.
+
+Shrinking Stages
+
+Each chop causes the tree to visibly shrink, stage by stage, until the whole tree crashes down.
+
+Supports both single-trunk trees and 2x2 trees.
+Larger trees require more hits to fell.
+
+Structure-Safe Detection
+
+This addon distinguishes natural trees from structures,
+player-built or naturally generated, leaving them completely untouched.
+
+(Works best in newly created worlds)
+
+Auto-Heal
+
+If you stop chopping partway through,
+the tree will gradually heal itself back to normal.
+
+Silk Touch & Fortune
+
+Leaves cleared during tree felling respect your axe enchantments.
+
+Actions & Stuff Compatibility
+
+Actions & Stuff spawns a large number of particles for every broken block, which causes lag when clearing leaves.
+
+This pack gives you the option to switch back to Vanilla breaking particles.
+
+(Make sure to place this pack above Actions & Stuff in your Resource Pack list)
+
+Use the slider in the pack settings to switch between Default and Vanilla Breaking Particles.
+
+Thank You
+
+Thank you for downloading.
+
+Feel free to let me know if you have any feedback.

@@ -1,0 +1,27 @@
+Hello all!
+
+This is a small add-on that allows you to create teams for survival, creative, or themed worlds.
+
+The add-on was created by me, MikeyS, in response to a post by one of the teachers in the private Minecraft Teacher's Lounge social group, referring to educational content on the Minecraft Education platform.
+
+The add-on is fully compatible and tested on the latest version of MC Education, 1.21.91.
+
+It was made with use of Scripting API for version 2.0.0 server and server-ui (latest stable)
+
+INSTRUCTION
+
+As a host of world, type in chat command: /tag @s add Admin
+It will allow you to use minecraft Clock item, which after clicking on it with right mouse button should open
+menu with all options.
+
+FEATURES
+
+- Assign each player to the corresponding team (16 possible colors/teams)
+
+- Remove the selected player from the team
+
+- Adjust or remove points from each Team separately
+
+- Toggle Admin Scoreboard
+
+- Refresh Admin Scores for each team

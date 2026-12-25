@@ -1,0 +1,55 @@
+Install it and something slowly starts happening in your survival world: footsteps behind you, a door that wasn't open, a sign by your bed with your name on it. Made for Realms, dedicated servers and local worlds; tested on the dedicated server, not yet on a real Realm.
+
+No custom model, no setup guide, no experiments. It uses the stable Script API only, works in a world you already have, and nothing it does can hurt you or destroy anything you own.
+
+What happens
+
+Each player has their own clock, counted in in-game days from when they first join with the pack in place.
+
+- From the first day: cave sounds, and footsteps behind you that stop when they feel like it.
+
+- Day 2: doors and trapdoors open by themselves and shut again. A chest creaks somewhere near you.
+
+- Day 4: a torch in your base is gone. A stack of items has moved to another chest.
+
+- Day 6: a sign turns up by your bed, with your own name on it. Someone you've never heard of says something in chat, or joins and leaves.
+
+- Day 9: small things appear at the edge of your view, built by nobody. A dark shape stands out in the field. It is gone when you come back.
+
+Only you see the chat lines and hear the sounds meant for you.
+
+It is only a scare
+
+- It never damages you, never breaks a block other than a torch, and never deletes an item.
+
+- Doors shut again by themselves. Torches come back, and signs and structures go away, after two in-game days.
+
+- Items only ever move between chests near you, whole stacks to free slots, and they go back too.
+
+- Structures only go on natural ground and only into empty air, never on or in anything you built.
+
+- A taken torch can leave a dark spot for a while, and a mob can spawn in the dark, as with any missing torch.
+
+- Nothing outside the game is read or mentioned. The stranger is made up, and no existing character is used.
+
+Switches
+
+- /haunt shows whether it's on. /hauntme leaves you out of it; nothing touches the world near you after that, so a friend who hates it can opt out.
+
+- Operators: /hauntoff stops it and puts everything back. /haunton starts it again. /hauntpause and /hauntresume hold it where it is. /hauntundo puts everything back and carries on. /hauntintensity 1, 2 or 3 makes it slower or faster.
+
+- Each kind of event can be switched off with /hauntconfig, for example /hauntconfig torches 0. Operators can also see what happened with /hauntlog, which contains spoilers, and try any event with /hauntfire.
+
+- Run /hauntoff before removing the pack, so nothing is left behind.
+
+Creative and spectator players are left alone.
+
+Tested
+
+On the official Bedrock Dedicated Server 1.26.61, with a world that existed before the pack was added:
+
+- 60 checks with real network clients, no experiments, cheats off: the five stages walked by the game's own clock (each new event fired on its own, nothing from a later stage came early), sounds and chat lines arriving at the client, the operator commands refused for non-operators, opting out, pause, intensity, and settings surviving a restart. After the off switch every torch was back, doors were shut and nothing new happened, including after a restart. level.dat afterwards shows cheats off and no experiment ever used.
+
+- 47 checks with simulated players in a Beta-APIs test world on Peaceful (the add-on itself uses no beta API): doors and trapdoors opening and shutting, torches going and coming back facing the same way, a torch beside the player left alone, whole stacks moving with name and enchantment intact and returning to their own slot, a full chest losing nothing, the sign's text, structures only on natural ground, the figure gone when you walk up, a block you changed being left as you left it. Then 90 seconds of everything at top speed: no item lost at any moment, no damage to the player, and after the off switch the base matched its first snapshot block for block and slot for slot.
+
+- 6 checks on generated default terrain with a real client: structures on real ground, all taken away by 

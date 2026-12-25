@@ -1,0 +1,53 @@
+ZenXveda Utility Menu [Achievement Friendly Bedrock 1.26+]
+
+100% Achievement Friendly 39 Modular Utilities Live 6464 Minimap Vanilla-Styled UI Zero Cheats or Experiments
+
+ZenXveda Utility Menu is an Achievement-Friendly, vanilla-styled Bedrock utility suite built strictly on Minecraft's official stable Script API v2.5.0 and JSON UI. Toggle combat helpers, smooth Survival flight, particle ore scanners, world builders, waypoints, command loops, and a live 6464 terrain minimap all while keeping Xbox, PlayStation, Switch & Mobile Achievements active with zero Cheats toggle and zero Experimental features!
+
+100% Achievement Friendly on Bedrock 1.26+
+
+Unlike legacy toolboxes or experimental packs that lock your world out of Achievements, ZenXveda Utility Menu is engineered to work cleanly in pure Survival worlds:
+
+- Keep Earning Xbox, PlayStation, Switch & Mobile Achievements: No world-cheat requirement to install, spawn with the Utility Menu Controller, open /zxvtb:menu, or toggle utilities.
+
+- Zero Experimental Gameplay Toggles: Uses 100% official stable Script APIs (@minecraft/server 2.5.0 & @minecraft/server-ui 2.0.0) activate both packs and hit Play.
+
+- Achievement-Safe Survival Mode Ready: Core Survival utilities (Script-API 3D Flight, 6464 Minimap Radar, Telemetry HUD, X-Ray/Ore Scanner, Vein Nuke, Walk on Water, Waypoints, Combat & World Tools) run without turning on Cheats.
+
+- Honest Survival Note: Keep World Cheats, Creative Mode, and Spectator/Mayfly switches OFF in your world settings if a save has already disabled Achievements, no add-on can force them back on.
+
+At a Glance Pack Compatibility & Specs
+
+SpecificationDetails
+
+Achievements Status100% Achievement Friendly Safe for Survival Achievement worlds (no Cheats / no Creative needed)
+
+Minecraft VersionBedrock Edition 1.26.0+ (Windows, Android, iOS, Console)
+
+API & ExperimentsOfficial Stable @minecraft/server 2.5.0 & @minecraft/server-ui 2.0.0 No Experimental Toggles Required
+
+Total Utilities39 Toggleable Modules + Quick Hub, 4 Presets, Waypoint Manager, Command Loops & Item/Component Tools
+
+Default Screen StateClean HUD OFF by default toggle Telemetry HUD & 6464 Minimap anytime
+
+Multiplayer ScopeSingleplayer, LAN & Realms/BDS where installed (standard Script API host rules; no external server injection)
+
+Core Features & Systems
+
+SystemWhat It Does In-Game
+
+Live 6464 MinimapTop-right gapless terrain radar with blue depth-shaded water, crisp N / E / S / W framing, oriented center direction arrow, and color-coded legend dots for Players, Mobs, Animals, and Waypoints.
+
+Corner Telemetry HUDCompact cyan-accented card showing live XYZ + chunk coords, Nether / Overworld conversion, Facing & HP, optional armor durability %, target entity health bar, and up to 5 active module badges across 5 selectable color themes.
+
+Smooth Survival Flight & MovementShake-free Achievement-Safe Script-API 3D Flight (plus Education Mayfly option) with tunable speed, Walk on Water (Frost Ice pads or Smooth buoyancy), Air Jump, Elytra Boost, No-Clip Spectator, Blink Anchor, and Safe Fall Cushion.
+
+World, Vein Nuke & Rapid BuildSwitch between Nuke Miner (breaks configurable cubes) and Vein Nuke (breaks only matching blocks & ore variants), plus Bridge Builder, Rapid Build v2, Chest Loot, Enchantment UI, and Component/Item Presets.
+
+Scanners, Free-Cam & ZoomCustom particle beacons for Ores (X-Ray Scanner), Block Tracker, Chests/Shulkers, Players, Outlines & Tracers alongside smooth Camera FOV Zoom and detached WASD Free-Cam.
+
+Combat & Vanilla-Style Menu UIResponsive 2-column vanilla-themed form grid with unique pixel-art icons, search bar, 1-tap active filters, and 4 instant profile presets (All Off, Survival QoL, Builder Mode, Visual Scout).
+
+3D Utility Menu Controller & Crafting Recipe
+
+You automatically receive the Utility Menu Controller (zxvtb:utility_menu) on first spawn, or you can craft it in Achievement-enabled Survival on a Crafting Table or claim it anytime via /zxvtb:item. It renders as a 

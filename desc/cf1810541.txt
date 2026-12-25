@@ -1,0 +1,125 @@
+Arcanum - Bedrock Arcane Magic Add-on
+
+Arcanum is a complete, immersive arcane magic expansion for Minecraft Bedrock Edition (compatible with Bedrock Script API 1.21.90+ and @minecraft/server v2.8.0). It introduces a modular spellcrafting system via an interactive Grimoire, 6 magic schools with innate passives, a personal pocket-dimension Wizard Tower, custom 3D-modeled bosses and relics, autonomous companions, 20 off-hand Arcane Tomes, and villager professions.
+
+Table of Contents
+
+- Overview & Statistics
+
+- The Grimoire & Glyph System
+
+- Glyph Catalog & Breakdown
+
+- Parameter Engine & Mana Cost Scaling
+
+- Elemental Reactions & Combos
+
+- Combat Usability & Arcane Backfire
+
+- The Six Arcane Schools
+
+- Max Mana Expansion & Progression
+
+- Dimensional Tower, Annexes & Infinite Arena
+
+- Elite Mobs & Champion System
+
+- 3D Items, Companions & Relics
+
+- Native Commands (/arcanum)
+
+- Changelog
+
+- Installation & Requirements
+
+Overview & Statistics
+
+- Total Registered Glyphs: 226 functional glyphs (each with dedicated 16x16 normal & selected textures), split across Forms, Effects, and Augments.
+
+- Configurable Glyphs: All 208+ glyphs are configurable in the Grimoire UI (forms, augments, and effects) with bidirectional mana cost scaling (increasing above default adds cost; reducing below default saves mana).
+
+- Cosmetic Palette: 8 particle & rune color themes per spell slot.
+
+- Magic Schools: 6 specialized schools (Elemental, Abjuration, Manipulation, Conjuration, Demonic, and Terra) plus Neutral/Primordial glyphs.
+
+- 3D Models & Attachables: 33+ magical items, weapons, and relics rendered in native 3D.
+
+- Tower Floors: 12 upgradeable floors + 3 floating island annexes.
+
+- 100% Bilingual Localization: English (en_US) and Brazilian Portuguese (pt_BR).
+
+The Grimoire & Glyph System
+
+Players compose custom spells in the Arcane Grimoire (arcanum:grimoire) using a logical chain of up to 10 customizable spell slots:
+
+Spell = [Form] + [Form Augments] + [Effect 1] + [Effect 1 Augments] + ...
+
+- Form (Delivery): Defines spell geometry (Projectile, Touch, Self, Underfoot, Orbit, Beam, Cone, Rune Trap, Tornado, Arcane Obelisk, Black Hole).
+
+- Augments (Modifiers): Enhance power (Amplify), penetration (Pierce), splitting (Split), speed (Accelerate), range (Reach), homing (Homing), ricochet (Bounce), propagation (Chain), or emergency contingency (Panic Trigger).
+
+- Effects (Payloads): Physical/magic damage, frost, lightning, fire, healing, knockback, gravity, area mining, buffs, summons, and utility.
+
+- Grimoire QoL: Includes Spell Presets (6 ready-to-use templates), Copy to Slot (duplicates glyphs and parameters), Glossary Search, and full category browsing across all 9 schools/types.
+
+Glyph Catalog & Breakdown
+
+Arcanum features 226 registered glyphs:
+
+1. Forms (11 Delivery Forms)
+
+- projectile (Arcane Ballistic Projectile)
+
+- touch (Close-Range Touch)
+
+- self (Self-Cast on Caster)
+
+- underfoot (Underfoot Area Circle)
+
+- orbit (Protective Orbiting Spheres)
+
+- beam (Long-Range Piercing Beam)
+
+- cone (Frontal Conical Blast)
+
+- rune (Invisible Ground Trap Rune)
+
+- tornado (Moving Wind Cyclone)
+
+- obelisk (Area Arcane Obelisk)
+
+- black_hole (Gravitational Black Hole)
+
+2. Augments (14 Precision Modifiers)
+
+- amplify (Increases effect damage/tier)
+
+- dampen (Reduces effect intensity)
+
+- aoe (Expands impact radius)
+
+- pierce (Penetrates targets or blocks)
+
+- split (Splits spell into multiple projectiles)
+
+- accelerate (Increases projectile speed)
+
+- extend_time / duration_down (Adjusts effect duration)
+
+- reach (Extends maximum range)
+
+- homing (Curves projectiles toward nearby enemies)
+
+- fortune (Applies Fortune when breaking blocks)
+
+- extract (Silk-extracts blocks)
+
+- bounce (Ricochets projectiles off block faces)
+
+- chain (Propagates effects to nearby secondary targets)
+
+- panic_burst (Arms spell to auto-cast when HP drops to 3 hearts or less)
+
+3. Effects by School (169 Effects)
+
+- Elemental: flare, combustion, lightning, chain_lightning, frost_bite, fr

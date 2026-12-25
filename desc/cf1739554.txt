@@ -1,0 +1,93 @@
+The sky stops being scenery. Now it comes for you.
+
+You look up and the clouds are gone. In their place is a wall of black, a green-gray belly with a rotating mesocyclone, and a funnel dropping out of it. The siren is already screaming, and you have seconds.
+
+TORNADOES: EF0 TO EF5
+
+Seven funnel shapes: rope, cone, wedge, stovepipe, multi-vortex, funnel and elephant trunk. Plus landspouts and dust devils. The EF rating changes during the tornado's life. Entire blocks are ripped out, scaled by the EF, and thrown around. Flying blocks and hail hurt whatever they hit.
+
+SUPERCELLS AND CUMULONIMBUS
+
+Towering storms with anvils, wall clouds, lightning, hail and rotation. A thunderstorm can grow into a supercell, and a supercell can drop a tornado. Thunder arrives late, based on how far the lightning struck.
+
+HURRICANES: FROM A BLOB TO CATEGORY 5
+
+They are born over the ocean and grow from a Tropical Disturbance into a Category 5 with an eye, an eyewall and spiral arms, hundreds of blocks wide. They push players and mobs, destroy blocks and weaken over land.
+
+MORE WEATHER
+
+Squall lines and straight-line wind gusts
+
+Downbursts and microbursts
+
+Hail and snow
+
+Dynamic rain that follows the clouds and the wind
+
+A full sky of cloud types (cirrus, cumulus, altocumulus, stratocumulus, congestus, nimbostratus and more) that move with the wind
+
+GRAPHICS OPTIONS
+
+Realistic mode, volumetric (VMT) clouds and four quality levels (high, medium, low, potato) to fit your device. Change them from the in-game menu or with /scriptevent weather:quality.
+
+DOPPLER RADAR PRO
+
+A holographic radar with five modes: Reflectivity, Velocity, Hurricane Viewer, Satellite and Infrared. It detects tornadoes and shows the hurricane category with its own icons.
+
+WEATHER STATION (NEW)
+
+Build your own station, block by block:
+
+Antenna: has IN and OUT sides and two modes, SHORT (more detail) and LONG (farther than the Hurricane Viewer). Anything placed on top of it blocks detection.
+
+Wire: connects in every direction, like Create, and links the radar to the antenna and the antenna to the computer.
+
+Computer: powered by redstone, with a GUI to control the station. The radar screen is a big vertical Doppler Pro 1x1 next to it.
+
+Station Radar: the station's own radar block.
+
+Station Builder: a GUI with adjustable size and a particle preview. It outlines the station blocks and can hide the normal Minecraft blocks visually. When the station is built, it becomes "Undo Station".
+
+SIRENS, SENSORS AND ALERTS
+
+Tornado Siren: sounds only when it receives redstone. It plays the alarm once and, if the signal continues, two more times.
+
+Tornadic Windspeeds Sensor: outputs redstone when tornado-strength winds are present (tornadoes, hurricanes and supercells).
+
+Forecast: finds the nearest tornado and plays an EAS alarm three times, with a WARNING animation until that tornado dies.
+
+Probe: points at the nearest tornado and survives up to EF5 (hurricanes up to Category 4). Pick it back up for loot based on the strongest EF that hit it, from wood and doors (EF0) up to diamond (EF5), with a 1% chance of netherite.
+
+Anemometer and Sensor Remote for configuring and linking everything.
+
+NEW ITEM ICONS
+
+All 15 inventory icons were redrawn at higher resolution, with outlines, shading, highlights and glowing energy items.
+
+CRAFTING RECIPES
+
+Everything is craftable in survival. (I = Iron Ingot, R = Redstone, C = Copper Ingot, Q = Nether Quartz, G = Glass Pane, D = Diamond, A = Amethyst Shard, L = Lightning Rod, P = Ender Pearl)
+
+Components
+
+Circuit Board (x2): C R C / R gold nugget R / C R C
+
+Power Cell: C C C / R redstone block R / C C C
+
+Antenna: R / L / I (in a column)
+
+Radar Casing: I bars I / bars _ bars / I bars I
+
+Radar Dish: I _ I / I A I / I C I
+
+Signal Processor: Q R Q / R circuit R / Q R Q
+
+Display Screen: G G G / Q circuit Q / G G G
+
+Storm Core: A L A / P D P / A L A
+
+Radars
+
+Doppler Radar: Antenna Dish Antenna / Processor Casing Processor / _ Power Cell _
+
+Doppler Radar Pro: Screen Co

@@ -1,0 +1,23 @@
+TC Geppo adds a Geppo-style sky jump system inspired by Sky Walk from the anime One Piece. Players can repeatedly press the jump button while in the air to move through the sky, similar to characters using Geppo.
+
+The script automatically detects jump inputs and allows mid-air jumps with configurable power and horizontal movement. Each jump consumes hunger as stamina, preventing infinite flight and keeping gameplay balanced.
+
+A visual particle burst appears every time a Geppo jump is performed, creating a dynamic air-kick effect. Optional jump animations can also play to make the movement feel more alive.
+
+To prevent fall damage and improve mobility, the system also includes a slow falling safety mechanic that activates when players descend after multiple jumps.
+
+Players can open the TCJump settings menu to customize the behavior of the system, including:
+
+- Jump height
+
+- Horizontal boost strength
+
+- Hunger cost per jump
+
+- Slow fall trigger distance
+
+- Enable or disable jump animations
+
+The menu allows servers or maps to easily adjust the movement style to fit SkyWars, parkour maps, anime combat systems, or custom adventure worlds.
+
+TC Geppo is designed to be lightweight, configurable, and easy to integrate into Minecraft Bedrock worlds using the Script AP

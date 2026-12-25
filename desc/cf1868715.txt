@@ -1,0 +1,43 @@
+Titan Form Become the Titan
+
+Titan Form lets you craft a Titan Heart and transform for 60 seconds: strength, resistance, jump boost and speed, punches that throw mobs far, and no fall damage. One script, no experiments.
+
+Features
+
+- Titan Heart craft it with a golden apple in the middle, iron ingots on the sides and redstone in the corners, then use it to transform.
+
+- Leap use the heart while transformed to launch yourself forward.
+
+- Roar sneak and use the heart to roar, pushing nearby mobs back and weakening them.
+
+- Ground Slam sneak in the air to slam the ground; the higher you fall from, the harder it hits.
+
+- Titan punches your hits throw mobs far, and fall damage is cancelled while the form lasts.
+
+- Recharge after the form ends the heart recharges for 90 seconds; the action bar shows your timers.
+
+- Configurable /senjacraft:titan explains the form, /senjacraft:titanend ends it early, and operators can use /senjacraft:titangive, /senjacraft:titanconfig and /senjacraft:titanconfigtext settings are saved in the world.
+
+- Works everywhere singleplayer, multiplayer and Realms, with no Beta APIs or experimental toggles required.
+
+- Achievement-friendly achievements stay enabled.
+
+How to use
+
+- Import Titan_Form_v1.0.0.mcaddon.
+
+- Activate both the Behavior Pack and Resource Pack in the world.
+
+- Craft a Titan Heart and use it to transform.
+
+- Type /senjacraft:titan for a reminder of the moves.
+
+Requirements
+
+- Minecraft Bedrock 26.50 / 26.60
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json. Needs Minecraft Bedrock 26.50 or newer.
+
+Not affiliated with Mojang or Microsoft.

@@ -1,0 +1,51 @@
+Trail Totem
+
+A tiny charm of chorus fruit and emerald. While you hold it in your offhand, it hums with magic and leaves a soft, glowing trail of particles behind you as you walk. Each totem lasts 10 seconds, then quietly disappears from your hand.
+
+Crafting
+
+C E C
+E S E
+C E C
+
+- C = Chorus Fruit
+
+- E = Emerald
+
+- S = Stick
+
+Yields 1 Trail Totem per craft. Stack of up to 64.
+
+How to use
+
+- Craft a Trail Totem.
+
+- Place it in your offhand slot (the slot on the left side of the inventory).
+
+- Walk, run, ride a horse, fly with Elytra your trail follows you!
+
+- After 10 seconds, the totem vanishes with a small pop sound.
+
+Tips
+
+- Try it while sprinting, riding minecarts, or racing friends on a server.
+
+- Mix and match your favorite particles (the totem cycles through happy villager, totem, and enchanted-hit particles).
+
+- Stack up before a big adventure each totem is one 10-second burst.
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.20.0 and newer
+
+- Realms and multiplayer supported
+
+- Achievements remain enabled (no cheats or experimental flags required)
+
+- Does not conflict with other add-ons
+
+Notes
+
+- Items are not consumed by simply holding you only lose a totem after its full 10-second trail completes. Swap totems in and out freely between bursts.
+
+- Looking for the source, scripts, or want to tweak particle behavior? Inspect behavior_pack/scripts/main.js every tunable is at the top of the file.

@@ -1,0 +1,81 @@
+The Giant Alex Addon!
+
+Brings a slow, quiet creepypasta into Bedrock Edition. Something huge is walking the world, and you only ever see the damage it leaves behind. No boss bars, no HUD tricks, just fog, rain and a sound you start to feel in your chest.
+
+[GAMEPLAY]
+
+When you create a new world with this addon enabled, the world looks normal for about a second. Then the sky closes in and doesn't open again until it's over.
+
+From that point on, the haunting begins:
+
+- The Walk: The sky turns gray, the rain doesn't stop, and the fog sits low and heavy. Far off, something heavy keeps hitting the ground, and each thud gets a little louder than the last.
+
+- The Footprints: Sooner or later you'll find them, deep rectangular holes cut cleanly into the ground in a straight line. Don't ignore where they lead.
+
+- The Encounter: One day she's standing at the edge of the fog, staring at you. She never runs and never attacks. Look away, and she's closer when you look back.
+
+- The End: You won't see how it ends coming. You'll just hear the hum.
+
+- Afterwards: The sky comes back and the rain stops, but the world doesn't forget. She'll show up again, watching from far away, and sometimes she doesn't just watch. You'll also start finding black, corrupted structures, strange signs, and things in your own inventory that you didn't put there.
+
+[FEATURES]
+
+- 12-Block-Tall Giant Alex: A custom model with its own walk animation, camera shake on every step and a blood-stained look.
+
+- Weather & Fog Control: The addon takes over the weather, fog and time of day to build the atmosphere. Fog changes as the story moves along.
+
+- World Changes: Giant footprint trenches, snapped trees, frozen water, and corrupted patches of land with their own black blocks.
+
+- Corrupted Village: Whole villages can appear after the story, with locked, unobtainable corrupted items in their chests. One chest per village holds something you can actually use.
+
+- Corrupted Sword: A unique weapon with massive damage and a unique kill effect.
+
+- Jump Scares: Rare sightings that don't just stare. Approach and see what happens.
+
+- Corrupted Inventory: Part of your inventory gets taken over by glitched items that you can't move or drop.
+
+- Custom Sounds & Particles: Distant footsteps, a mechanical hum, screeches, glitch rain and corrupted pixel effects.
+
+- Multiplayer Support: Works with multiplayer worlds. She can kill every player in the world, so be careful who you play with.
+
+- Creative Tools: Includes a Giant Alex Spawn Egg for testing and custom builds.
+
+[INSTALLATION & NOTES]
+
+- Make sure both the Behavior Pack and Resource Pack are enabled in your world settings.
+
+- No Experimental Features need to be enabled.
+
+- Uses the stable @minecraft/server scripting module. If your game version doesn't support it, update the game.
+
+- The addon permanently changes the world's weather, daylight cycle and terrain. Use a fresh world, not one you care about.
+
+- Creative and spectator players are immune to the instant-kill and damage events.
+
+- You may also notice that the poison and hunger status effect icons look glitched while the addon is installed.
+
+[SPECIAL] (for addon testers)
+
+Following is the list for all the test commands for testing the entire addon (cheats must be enabled):
+
+- /scriptevent gax:status (shows the current phase and timers)
+
+- /scriptevent gax:reset (clears everything and resets the story, use it between tests)
+
+- /scriptevent gax:phase morning
+
+- /scriptevent gax:phase afternoon
+
+- /scriptevent gax:phase night
+
+- /scriptevent gax:phase encounter (she spawns 20 blocks away and the 5-minute timer starts)
+
+- /scriptevent gax:phase peak (final step happens 10 seconds later, you will die)
+
+- /scriptevent gax:phase aftermath (skips to after the story)
+
+- /scriptevent gax:spawn (spawns a static Giant Alex, good for arrow tests)
+
+- /scriptevent gax:sight (a random sighting, may be the jump-scare type)
+
+- /scriptevent gax:scare (guaranteed jump-scare sighting, walk within 10

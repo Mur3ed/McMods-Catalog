@@ -1,0 +1,41 @@
+# Random Leaf Drops
+
+Every time you break a tree's leaves, you get a random item! Could be a diamond, could be a dirt block. You never know what you'll get.
+
+## Features
+
+- Breaking any type of leaves drops a random item from the game
+
+- Works with all leaf types: Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Cherry, Mangrove, Pale Oak and Azalea (including Flowering Azalea)
+
+- Using Shears or a Silk Touch tool drops the normal leaves block instead
+
+- Dangerous and unobtainable items are excluded, such as command blocks, structure blocks, barriers, jigsaw blocks, light blocks, bedrock, debug sticks and spawn eggs
+
+- The normal leaf drops (saplings, apples, sticks) are replaced by the random item
+
+- No drops in Creative mode
+
+## Installation
+
+1. Download the .mcaddon file
+
+2. Open it and Minecraft will import it automatically
+
+3. Create a new world or edit an existing one
+
+4. Go to Behavior Packs and activate "Random Leaf Drops"
+
+5. Start the world and break some leaves!
+
+## Notes
+
+- Only works when a player breaks the leaves. Leaves that decay naturally after cutting down a tree drop normal items.
+
+- Experimental features are not required. If the addon does not work, try enabling "Beta APIs" in the world settings.
+
+- Made for Minecraft Bedrock Edition (Windows, Android, iOS, consoles).
+
+## Feedback
+
+Found a bug or have a suggestion? Leave a comment and I will look into it!

@@ -1,0 +1,99 @@
+Advanced ChestShop
+
+Turn any chest into a player shop in se Advanced conds. Hold the item you want to sell, look at a chest and run one command. The addon places the sign, floats the item above the chest and keeps everything updated in real time. Inspired by the QuickShop-Hikari plugin, built for Minecraft Bedrock Edition.
+
+Features
+
+- Floating item above the chest, lit in the dark and impossible to pick up
+
+- Sign on the front of the chest: owner, stock, item and price (name is green in stock, red when sold out)
+
+- Shop Information panel when you tap a shop, then buy with /qs buy <amount>
+
+- /qsfind <item> finds the nearest shop, with automatic typo correction
+
+- Owners are paid even while offline
+
+Protection
+
+- Shops cannot be broken, exploded or double-chested
+
+- No hoppers, droppers, dispensers or pistons next to a shop
+
+- Only the owner (or an admin) can change the price, transfer or remove a shop.
+
+/tag @s add shopadmin = gives you
+
+admin rights over all shops
+
+Commands
+
+- /qs create <price> Create a shop (hold the item, look at a chest)
+
+- ex. /qs create 6767
+
+- /qs price <price> Change the price
+
+- ex. /qs price 1000
+
+- /qs remove Remove the shop
+
+- ex. /qs remove
+
+- /qs info Show shop information
+
+- ex. /qs info
+
+- /qs buy <amount> Buy after tapping a shop
+
+- ex. /qs buy 3
+
+- from the owner's pov:
+
+- /qs buyall Buy everything you can afford
+
+- ex. /qs buyall
+
+- /qs cancel Cancel a purchase
+
+- ex. /qs cancel
+
+- /qs balance Show your money
+
+- ex. /qs balance
+
+- /qs help List all commands
+
+- ex. /qs help
+
+- /qsfind <item> Find the nearest shop selling an item
+
+- ex. /qsfind lamp
+
+- /qssetowner <player> Transfer a shop to another player
+
+- ex. /qssetowner Steve
+
+Installation
+
+- Download the .mcaddon file and open it with Minecraft.
+
+- Activate the pack as a Behavior Pack in your world.
+
+- Make sure to turn on Beta APIs.
+
+- Join the world and give players money, for example /scoreboard players add <player> money 1000000.
+
+- Optional: /tag @s add shopadmin makes you an admin of all shops.
+
+Notes
+
+- Requires a recent Minecraft Bedrock version (1.26.0 or newer). The addon uses the Script API.
+
+- Prices are whole numbers. Each player can own up to 10 shops.
+
+- Shops sell items by type, so enchantments and custom names are not preserved.
+
+- Slime or honey blocks attached to a shop are not specially handled.
+
+- Feedback and suggestions are welcome in the comments!

@@ -1,0 +1,51 @@
+Shrink yourself up to 2048x and enter the smallest house in Minecraft Bedrock
+
+When you shrink, the camera drops to your new eye height, so table becomes a roof you can walk under. This addon also has 100+ tiny blocks that you can actually walk into - mouse holes, pipes, mini houses and furniture
+
+How to play
+
+- Quantum Core: one step smaller (2x, 4x, 8x ... 2048x)
+- Titan Core: one step bigger, up to 8x
+- To get back to normal, use the other core.
+- You get the Unshrinkable Lab when you first join - it has the settings. Sneak + use changes the view between 1st and 3rd person
+
+Crafting
+
+Quantum Core:
+
+Titan Core: same, with gold ingots instead of copper
+
+Lab: glass bottle + redstone dust
+
+Blocks (in a stonecutter): from stone bricks, bricks / deepslate bricks / sandstone or oak / spruce / birch / dark oak planks
+
+Blocks
+
+- Passages: Mouse Hole, Wall Crack, Pinhole Wall, Pipes, Floor Vent, Grate
+- Buildings: Mini House, Mini Tower, Arch Gate, Arch Bridge, Well, Battlement
+- Furniture: Table, Stool, Desk, Chair, Bench, Shelf
+- Parkour: Fine Stairs, Step Ramp, Stepping Posts, Tall Platform, Balance Beam
+
+Commands (operators)
+
+/unshrinkable:shrink <2..2048>
+
+/unshrinkable:grow <2|4|8>
+
+/unshrinkable:normal
+
+/unshrinkable:core
+
+/unshrinkable:lab
+
+Good to know / limitations
+
+- Mining still aims from your normal eye height (it's impossible to change that mechanic)
+- Starting from 256x, you can see through blocks right next to you
+- It won't work properly together with other addons that change the player
+
+Installation
+
+Open the .mcaddon and turn on the Unshrinkable behavior pack in your world. Needs Minecraft Bedrock 1.26.40+
+
+All rights reserved. Please share this page instead of re-uploading the file

@@ -1,0 +1,29 @@
+SepWorks Natural Disasters
+
+Meteors, earthquakes and tornadoes strike your world each one announced 10 seconds ahead, so you always get a warning. Block damage is capped, only natural ground and plants are ever changed, and it can all be turned off. One script, no experiments, achievements stay on.
+
+What it does
+
+- Meteors: a flaming rock falls from the sky, carves a small crater and can leave iron, gold or (rarely) diamond ore behind.
+
+- Earthquakes: the ground shakes and cracks open along a line, knocking players off balance.
+
+- Tornadoes: a funnel cloud wanders across the land, pulling in mobs, items and players and tearing up soft blocks.
+
+- Fair by default: every disaster is announced 10 seconds before it hits, at most 60 blocks change per disaster, and only natural ground, stone, sand, gravel and plants are ever touched builds, containers, beds, signs and spawners are never changed.
+
+- Your world, your rules: check the status with /sepworks:disasters, start one right now with /sepworks:disasternow (meteor, earthquake, tornado or random), or stop everything with /sepworks:disasterstop.
+
+- Operators: tune every setting in-game with /sepworks:disastersconfig and /sepworks:disastersconfigtext how often disasters come (every 2040 minutes by default), warning time, which kinds can happen, block damage on/off, crater size, quake length and more. Settings are saved in the world.
+
+Compatibility
+
+- Minecraft Bedrock 1.21.100+ (game versions 26.50 and 26.60).
+
+- Script API only no Beta APIs, no experiments, achievements stay on.
+
+- Works in single player, Realms and servers.
+
+Changelog v1.0.0
+
+- First SepWorks release: random meteors, earthquakes and tornadoes with a 10-second warning, capped block damage limited to natural ground and plants, manual trigger and stop commands, and full in-game settings (/sepworks:disastersconfig). No experiments, achievements stay on.

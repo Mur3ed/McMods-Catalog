@@ -1,0 +1,41 @@
+NOT AFFILIATED WITH MOJANG AB AND/OR MICROSOFT!
+
+The style that mojang has for their new Ore UI looks a lot better than vanilla bedrock. Sure, the performance needs to get ironed out, but I like how it looks. This is why I mainly use Ore UI packs.
+
+However, most packs that tries to emulate said style weren't my cup of tea. Enchanted Games's pack hasn't been updated in more than 2 years, leading it to be innacurate, Goldenfrog's pack is not meant for Aton of ui packs and Tuff Golem's pack is fine. So, currently, as an resource pack creator who wanted to try out making something in JSON UI, I took matters in my own hands.
+
+Cake's Ore UI (previously Ore UI-Styled Buttons & Toggles) is a pack that tries to emulate the Ore UI Style seen in certain menus, such as the create new world screen and the play screen, while keeping accuracy and compatibility from other most UI packs. The goal is to affect all UI with a style that matches Ore UI before JSON UI gets phased out.
+
+Oh, and if that happens and Ore UI become customizable, I'll turn this into a tweak packs that changes certain Ore UI elements that I and most people don't like.
+
+If you wish to use part of or the entire pack along with adding a feature of your own that could fit onto the pack, contact me via discord (cakeofcraft4414).
+
+Headlining Features
+
+- Ore UI-Styled Button Border's for most Buttons
+
+- Tabs and Ingame UI based on Ore UI Leaks
+
+- Fallback features for when Ore UI-Styled Button Borders aren't available or break in the future
+
+Screenshots
+
+Known issues
+
+This pack is still a work in progress, so certain things may be missing or broken in the moment and might get fixed later. Here are a list of known Issues:
+
+-- Not all buttons uses the Ore UI-Styled Button Border as it requires code tweak/a rewrite to certain buttons. Fall backs are added when that happens. Here are a list of known border inconsistencies:
+
+- Settings categories
+
+- Dropdown
+
+- Dressing Room button (Start screen)
+
+- Misellaneous buttons for other resource packs
+
+-- Certain Glyphs have the Ore UI Styled Button Border due to resource pack buttons.
+
+-- Marketplace dialogs uses vanilla texture and i dont know why.
+
+-- Dressing room button no longer shrink when pressed and Profile button is offsetting itself when hovered or pressed. (the variables to fixes it somehow only affects the Y axis)

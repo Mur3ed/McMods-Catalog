@@ -1,0 +1,199 @@
+Simple Hammers
+
+Mine faster, collect more, and customize your hammer with special enchantments!
+
+Simple Hammers adds six hammers to Bedrock Edition. Each hammer can mine a 331 area with a single swing, making resource gathering and cave exploration more convenient. The addon keeps a familiar vanilla game style and includes custom textures, crafting recipes, vanilla enchantment support, and eight unique custom enchantments.
+
+What's New in Version 1.1.8
+
+Added direct application of custom enchantments from special books: hold the book, sneak, and press the item-use button.
+
+Books automatically search for eligible hammers in the hotbar; a selection menu appears when more than one hammer is eligible.
+
+Added protection against applying the same or a lower enchantment level over an existing one.
+
+The regular enchanting table remains vanilla and is no longer replaced by the custom-enchantment menu.
+
+Added special books to the loot tables for dungeons, abandoned mineshafts, and stronghold libraries.
+
+Features
+
+331 Mining break the blocks around your target block according to the direction of the mining hit.
+
+Single Block Mining sneak while mining to break only the targeted block.
+
+Six Hammer Materials Stone, Copper, Iron, Golden, Diamond, and Netherite.
+
+Vanilla Enchantments supports Efficiency, Fortune, Silk Touch, Unbreaking, and Mending.
+
+Custom Enchantments eight special abilities that improve mining and add combat effects.
+
+Crafting craft the hammers at a crafting table; upgrade the Netherite Hammer at a smithing table.
+
+Special Books custom enchanted books can be crafted and found in selected generated structures.
+
+Hammers
+
+Hammer
+
+Durability
+
+Stone Hammer
+
+330
+
+Copper Hammer
+
+474
+
+Iron Hammer
+
+624
+
+Golden Hammer
+
+79
+
+Diamond Hammer
+
+2601
+
+Netherite Hammer
+
+3385
+
+Each hammer has its own mining tier. Whether a specific block can be mined depends on the tool tier and the game's block-breaking rules.
+
+Custom Enchantments
+
+There are 8 custom enchantments and 17 special book variants across their available levels.
+
+Enchantment
+
+Levels
+
+Effect
+
+Vein Miner
+
+IIII
+
+Also mines connected blocks of the same ore type: up to 8, 16, or 24 additional blocks, depending on the level.
+
+Auto Smelt
+
+I
+
+Turns mined raw iron, copper, and gold into ingots. It does not work together with Silk Touch.
+
+Magnet
+
+IIII
+
+I sends mined drops directly into your inventory when space is available. II also collects nearby dropped items within 3.5 blocks. III collects them within 6 blocks.
+
+Geologist
+
+III
+
+Increases experience gained from ores by approximately 25% or 50%.
+
+Seismic Strike
+
+III
+
+Hitting an entity creates a knockback pulse that pushes nearby creatures away from the target. Radius and force depend on the level.
+
+Deep Bore
+
+III
+
+Extends the hammer's 33 mining pattern from one layer to two or three layers in the mining direction.
+
+Momentum
+
+III
+
+Mining at least 5 blocks in one swing grants Haste I or Haste II for a short time.
+
+Crippling Blow
+
+III
+
+Hitting a target applies Slowness I or Slowness II for a short time.
+
+Getting Special Enchanted Books
+
+Special enchanted books have their own crafting recipes. A level I book is crafted using a regular book, three lapis lazuli, and a themed material. Higher-level books are crafted from the previous book level with lapis lazuli and an upgrade ingredient.
+
+Book
+
+Level I ingredient
+
+Upgrade ingredient
+
+Vein Miner
+
+Amethyst Shard
+
+Diamond (II), Echo Shard (III)
+
+Auto Smelt
+
+Copper Ingot
+
+Magnet
+
+Iron Ingot
+
+Gold Ingot (II), Netherite Ingot (III)
+
+Geologist
+
+Gold Nugget
+
+Emerald (II)
+
+Seismic Strike
+
+Echo Shard
+
+Echo Shard (II)
+
+Deep Bore
+
+Flint
+
+Diamond (II)
+
+Momentum
+
+Feather
+
+Wind Charge (II)
+
+Crippling Blow
+
+Ender Pearl
+
+Fermented Spider Eye (II)
+
+Custom books have also been added to the loot tables of these structures:
+
+Structure
+
+Approximate chance per added book-pool roll*
+
+Dungeon
+
+13.33%
+
+Abandoned Mineshaft
+
+11.76%
+
+Stronghold Library
+
+26.67%
+
+*These values describe the probability within the added loot po

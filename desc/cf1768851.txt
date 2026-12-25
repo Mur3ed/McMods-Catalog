@@ -1,0 +1,69 @@
+Better Falling Leaves adds animated falling leaves to every tree in Minecraft Bedrock. Walk through a forest and leaves drift down from the canopy, flutter in the wind, crunch under your feet, react to mobs, wind charges, explosions, and fire, and settle on the ground or on the surface of a pond.
+
+What's new in 1.7
+
+-Zephyr Fan & in-game settings menu. Added the craftable Zephyr Fan (1 stick, 1 paper, and 1 feather; also given once on first join or via /leaf item). Use it to open the live settings menu with one-tap Cinematic Presets (Balanced Default, Ghibli Breeze, Sakura Storm, Subtle Vanilla, and Low-End Performance), or Sneak + Use to summon a directional wind gust on demand.
+
+-Traveling wind gust waves & wind streaks. Periodic wind fronts sweep across forests with visible wind streaks, cascading canopy leaves in sequence, lifting fallen ground leaves, and swelling wind rustle audio.
+
+-Time-of-day moods. Forests shift naturally throughout the day with sunlit pollen motes at dawn and dusk, richer evening breezes, and calm nights lit by biome-tinted fireflies and forest wisps.
+
+-Tree-chopping shudder. Hitting or chopping tree trunks shakes loose showers of leaves from the canopy overhead, with a stronger burst when using an axe.
+
+-2D swaying leaf animation. Falling leaves flutter and turn smoothly using animated sprites across both classic and realistic styles.
+
+Features
+
+-Works on all trees. Oak, spruce, birch, jungle, acacia, dark oak, mangrove, azalea, cherry, pale oak, and the new Dappled Forest poplar trees (yellow, orange, and red).
+
+-Biome-tinted leaves. Oak, jungle, acacia, dark oak, and mangrove leaves change colour with the biome: swamp, jungle, desert and savanna, cold and snowy, and dark forest.
+
+-Realistic landing. A leaf that reaches the ground lies flat for a few seconds, then fades out. A leaf that lands on water floats on the surface, makes a soft ripple, then disappears.
+
+-Pushable leaves. Walk or sprint over leaves lying on the ground and they kick up and scatter with a soft crunch (2x leaf bursts per step in 1.6).
+
+-Wind. Leaves drift on a wandering wind, or you can fix the direction. Thunderstorms add strong gusts, and rain makes leaves fewer and heavier.
+
+-Wind rustle. A quiet rustle plays while you stand near tree canopy, louder with more leaves and stronger wind.
+
+-Leaf reactions. Breaking or punching leaves, hitting them with arrows, tridents, or snowballs, and sprinting or gliding through them shakes more leaves loose.
+
+-Wind charge & explosion shockwaves. Wind charges pull nearby canopy and ground leaves into a swirling vortex, while TNT and other explosions blast destroyed and surrounding leaves outward based on blast size.
+
+-Mob reactions. Mobs kick up fallen leaves as they walk, stomp leaves outward when landing (slimes, horses, heavy and hopping mobs), brush low branches, and scatter nearby leaves when hit.
+
+-Fire reactions & burned black leaves. Campfires, fire, lava, magma, fireballs, flaming arrows, and burning entities lift leaves on rising thermal updrafts with embers and smoke. Leaves caught in fire char into black burned leaves (in both classic and realistic styles) that keep shedding briefly in scorched areas and can be kicked up on the ground.
+
+-Two particle styles. Classic pixel leaves or realistic high-res leaves.
+
+-Keeps achievements.
+
+Settings
+
+-Open the world's edit screen and tap the gear next to each pack.
+
+Behavior pack
+
+-Realistic particles (on/off)
+
+-Leaf amount (4 to 20) and Leaf fall speed (1 to 20)
+
+-Wind strength (0 = calm, up to 10) and Wind direction (0 = wandering, 1 = N, 2 = E, 3 = S, 4 = W)
+
+-Leaf reactions (0 = off, up to 10). Also sets how loud the crunch is.
+
+-Pushable leaves (on/off)
+
+-Shockwaves: wind charges & explosions (on/off)
+
+-Mob reactions (on/off)
+
+-Fire reactions: updrafts, embers & burned leaves (on/off)
+
+-Biome-tinted leaves (on/off)
+
+-Wind rustle volume (0 = off, up to 10)
+
+-Leaf types. Turn falling leaves on or off for each tree type separately.
+
+Re

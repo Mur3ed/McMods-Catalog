@@ -1,0 +1,155 @@
+Crafting Recipes (Crafting Table)
+
+undefined
+
+- Wire: Place 3 Copper Ingots in a horizontal row. Produces 12 Wires.
+
+- Meter: 7 Iron Ingots, 1 Redstone Dust and 1 Copper Ingot. Place Redstone in the center and Copper directly below it.
+
+- Switch: Place a Lever, Iron Ingot and Copper Ingot vertically, one below another.
+
+- Lamp: 7 Iron Nuggets, Glowstone Dust in the center and 1 Iron Ingot at the bottom. Produces 2 Lamps.
+
+- Generator: 5 Iron Ingots, 2 Copper Ingots, 1 Furnace and 1 Redstone Dust.
+
+- Wrench: 4 Iron Ingots arranged in the shape of a key.
+
+undefined
+
+---
+
+undefined
+
+How to Set Up the Network
+
+undefined
+
+1. Place the Meter
+
+undefined
+
+The Meter acts as your connection to the city power grid. Right-click it to open the menu and pay 20 Emeralds for 60 minutes of electricity.
+
+undefined
+
+You will receive a warning 5 minutes before the time runs out.
+
+undefined
+
+Only the owner can make payments by default, but you can allow other players to pay through the menu.
+
+undefined
+
+2. Connect the Wires
+
+undefined
+
+Run wires from the Meter to the Switch. Wires can pass through walls and connect across distances of up to 3 blocks.
+
+undefined
+
+3. Place the Switch
+
+undefined
+
+Place the Switch at the end of the wire. Right-click it to turn it on or off.
+
+undefined
+
+4. Connect the Switch to the Lamps
+
+undefined
+
+Give the Switch and the Lamps the same name.
+
+undefined
+
+To rename a device, click it with a Wrench to open the naming window.
+
+undefined
+
+Lamps do not need wires. They will light up automatically when a connected Switch with the matching name is turned on.
+
+---
+
+undefined
+
+Generator
+
+undefined
+
+- The Generator requires an open space 3 blocks wide and 2 blocks high.
+
+- Connect the wire to the socket on the side of the Generator, near ground level.
+
+- Right-click the Generator to open its menu. You can add 1 or up to 16 pieces of Coal, turn it on or turn it off.
+
+- Each piece of Coal provides 120 seconds of power.
+
+- One Generator can power a maximum of 5 Lamps.
+
+- When the Coal runs out, the Generator automatically shuts down and sends a notification in chat.
+
+undefined
+
+Troubleshooting
+
+undefined
+
+If your Lamps are not working, check the bottom of the Generator menu. It will display a hint explaining what is missing:
+
+undefined
+
+- A wire connection
+
+- An activated Switch
+
+- A matching device name
+
+- Coal
+
+- The Turn On button
+
+undefined
+
+---
+
+undefined
+
+Important Information
+
+undefined
+
+- You cannot break or modify devices belonging to other players.
+
+- Other players' Meters and Generators cannot supply electricity to your network.
+
+- If you break a Switch, a connector cap will remain on the wire. You can place a new Switch on top of it.
+
+- To place a block next to a device without opening its menu, sneak while placing the block.
+
+- Admin settings become available in the menu after using the following command:
+
+undefined
+
+"/tag @s add elec_admin"
+
+undefined
+
+Available admin settings include:
+
+undefined
+
+- Electricity price
+
+- Electricity duration
+
+- How many seconds of power each Coal provides
+
+- Maximum number of Lamps per Generator
+
+Tutorial
+
+Into English
+
+In Russian

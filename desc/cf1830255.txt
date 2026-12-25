@@ -1,0 +1,33 @@
+UltraFPS Smart Performance & Anti-Lag Optimizer for Minecraft Bedrock
+
+UltraFPS is a lightweight, shader-friendly performance add-on built for Minecraft Bedrock 1.26.60+ (mobile & PC). Unlike basic packs that freeze animations or break gameplay, UltraFPS preserves natural vanilla visuals while eliminating lag spikes at the engine level.
+
+Key Features
+
+- Live Top-Center Telemetry HUD: Real-time performance bar displaying TPS, tick budget status, Frame Stability %, active vs. frozen living mob count, and optimizer state (ON / OFF).
+
+- In-World /fps Control Dashboard: Customize everything live in-world without editing filesincluding an independent Master Switch (ON/OFF) for instant A/B benchmarking.
+
+- Predictive Anti-Drop Governor: Uses dual Exponential Moving Average (EMA) tracking and player movement velocity to pre-emptively relieve lag spikes before frame drops happen.
+
+- Smart Entity & Distance Culling:
+
+- Protects a configurable Safe Combat Zone (default 18 blocks) around all playersnearby mobs are never slowed or removed.
+
+- Freezes distant/off-screen mob AI and hides distant vanilla mob models beyond 24 blocks (Ultra FPS subpack) while keeping drop shadows, armor, and named entities intact.
+
+- Safely trims excess off-screen hostile mobs when the active cap is exceeded, while never deleting livestock, villagers, pets, bosses, or custom add-on entities.
+
+- Explosion Anti-Lag Engine: Merges scattered explosion block drops into full 64-item stacks and caps overlapping smoke emitters while keeping explosion flashes natural.
+
+- Heavy Shader & Add-on Compatible: Contains zero lighting, biome, or PBR overrides so shaders work cleanly. Includes a Shader Safe Mode toggle inside /fps.
+
+- 100% Stable APIs: Requires no Experimental Toggles and works in singleplayer, multiplayer, Realms, and dedicated servers.
+
+How to Install & Use
+
+- Download UltraFPS.mcaddon and open it with Minecraft (on Android, tap the file in ZArchiver and select Open with Minecraft).
+
+- Activate both UltraFPS Resource Pack and Behavior Pack in your world settings (place shaders above UltraFPS in Resource Packs).
+
+- Type /fps in chat anytime in-world to open the settings menu.

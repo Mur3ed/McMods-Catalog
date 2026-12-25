@@ -1,0 +1,31 @@
+Lunarica: Architect Block is a Creative-mode utility add-on built to cut out repetitive block placement. Place the Architect Block, configure a shape and material, and print a reusable 3D Blueprint Cube to build with a single tap.
+
+Build Modes
+
+- Line: Straight row, 2 to 64 blocks.
+
+- Pillar: Vertical column, 2 to 64 blocks tall, 11 up to 77 footprint.
+
+- Wall: Vertical wall, 264 long by 232 high.
+
+- Floor: Flat horizontal slab, 264 by 264.
+
+Features
+
+- Reusable 3D Blueprint Cubes: Each cube stores its own block, shape, and dimensions, so you can keep multiple presets on your hotbar.
+
+- Block Search & Slot Pick: Search 180+ vanilla building blocks, enter any custom add-on block ID, or pull directly from Hotbar Slot 1.
+
+- Safe Mode: Only fills air and replaceable blocks without overwriting existing builds.
+
+- 12-Step Undo: Revert recent placements directly from the Architect Block menu.
+
+- Batched Placement: Places blocks at 64 blocks per tick to keep frame rates steady on mobile and mid-range devices.
+
+Usage & Requirements
+
+- Creative mode only.
+
+- Find the Architect Block in the Creative inventory or run /function larch/table.
+
+- Requires Minecraft Bedrock 1.26.70+. No experimental toggles required.

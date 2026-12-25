@@ -1,0 +1,62 @@
+# Pro Hunters
+
+**You are being hunted.** A smart Hunter has your scent, and it plays like a real pro.
+
+It doesn't just walk at you like a zombie. It sprints. It pillars up when you climb. It bridges over gaps. It digs through walls when you hide. Can you survive?
+
+---
+
+## Meet the Tracker
+- Spawns about 50 blocks away, 1 minute after you join
+- Has its own gamer name, like **Tracker_Zayn**
+- Every 15 seconds you hear a ping: *"Footsteps... Tracker_Zayn is about 40 blocks away"*
+- If you run far away, it catches up
+- It even follows you through Nether portals!
+
+## It Plays Like a Pro
+- **Sprints** when you are far away
+- **Pillars up** with blocks if you climb
+- **Bridges** across gaps and water
+- **Digs** through dirt, stone and wood if you wall yourself in
+- **Eats** to heal when it is low on health
+
+It will **never** break chests, beds or obsidian.
+
+## Hide or Fight
+- Hide in **water** or a **cave**, out of sight, for 20 seconds and it loses your trail
+- Come out in the open for too long and it picks up your trail again
+- You **can't sleep** while it's within 48 blocks
+- Kill it and it drops loot... but it comes back **2 days later**
+
+## Commands (for operators)
+| Command | What it does |
+|---|---|
+| `/scriptevent ph:spawn` | Spawn your Hunter close by (great for testing and videos) |
+| `/scriptevent ph:status` | See where everyone's Hunter is |
+| `/scriptevent ph:grief off` | Stop Hunters from digging |
+| `/scriptevent ph:off` / `ph:on` | Turn the add-on off or on |
+| `/scriptevent ph:reset` | Start over |
+
+## How to Install
+1. Download the **.mcaddon** file
+2. Double-click it to import it into Minecraft
+3. Turn on **both** packs (Behavior + Resource) in your world settings
+4. Needs Minecraft Bedrock **1.21.90 or newer**
+
+## Coming Soon
+- A **new Hunter every 10 days** (all 10 by day 91, perfect for 100 Days videos!)
+- 10 Hunter types: Builder, Archer, Trapper, Miner, Rider, Swimmer, Pearler, Brewer and Leader
+- Ranks: Hunters come back stronger every time you kill them
+- Hunter Tags, Hunter Compass, Decoy Dummy, Scent Potion and a Panic Room block
+- **The Apex**: a final boss that uses every Hunter's skills
+- Multiplayer Manhunt mode
+
+---
+
+This is an early version (v0.1). If you find a bug or have an idea, leave a comment!
+
+Credits
+
+Created by Roaround.
+
+https://www.youtube.com/@Roaround

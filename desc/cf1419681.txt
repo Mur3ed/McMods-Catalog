@@ -1,0 +1,17 @@
+This addon enhances vanilla raids by increasing raid mob spawns and significantly boosting Evoker spawn rates, making raids more challenging and more rewarding. It is especially useful for Totem of Undying farms, allowing players to obtain approximately 4 to 13 totems per raid, depending on difficulty and luck.
+
+The addon preserves normal vanilla raid behavior while spawning additional raid mobs gradually (one mob per second) to reduce sudden lag spikes and prevent game freezing. It is designed to work in singleplayer, multiplayer, and server environments without requiring any commands.
+
+Please note: due to the increased number of mobs, this addon may cause lag on low-end devices, large worlds, or busy servers. It is recommended to adjust spawn values carefully and test performance before using it on public servers.
+
+Requirements
+
+Behavior Pack only
+
+Experimental Features required:
+
+Beta API
+
+Important:
+
+Beta API and Experimental Features must be enabled, or the addon will not function.

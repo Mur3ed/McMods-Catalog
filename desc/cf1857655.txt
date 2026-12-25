@@ -1,0 +1,15 @@
+Bedrock Mocap brings a full multi-clone motion capture studio directly into Minecraft Bedrock no external mods or servers required. Record solo takes or layer multiple clones acting together in the same scene, complete with combat, block placing/breaking, water/lava MLG, projectiles, and timeline controls.
+
+Key Features
+
+- Multi-Clone Studio & Solo Takes: Record at 20Hz and layer multiple clones into a single synchronized scene.
+
+- 24 Skins & 32 3D Capes: Swap per-clone skins (Slim 3px / Wide 4px arms), 3D capes, held items, offhand gear, and full armor sets live.
+
+- Static NPCs & AI-Free Villager Actors: Summon persistent Static NPC props that stay across world reloads, plus AI-free mocap:villager_actor playback that follows exact recorded paths without wandering.
+
+- World Block Restoration: Blocks placed, broken, or exploded during a take automatically restore when playback stops.
+
+- Combat & Movement Capture: Captures swings (including air hits), Mace smash particles & sound, Spear charges, bows/tridents, water/lava/powder snow bucket MLGs, and Survival hurt flashes.
+
+- Flarial Replay Ready: Syncs clone equipment & offhand packets cleanly and includes an Eye (Hide/Show) toggle to suppress hidden clones and their projectiles from replays.

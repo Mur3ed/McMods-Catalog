@@ -1,0 +1,35 @@
+This pack allows you to display a working cape, which other players can see. All players will require the resource pack
+
+All you need to do is edit your skin file!
+
+Support me: https://coff.ee/ponky
+
+Tutorial:
+
+First, create your cape. I recommend a sizing of 10x16, but if you wish to, a 20x32 cape can be used with a 128x skin (this is not recommended and can lead to visual issues).
+
+You can now have two layers on your cape! The main layer, and the over layer. Either can be left blank if you want to.
+
+Any design will work, but only fully opaque or fully transparent pixels will display correctly (for now). Due to the new modeling logic, the cape can be any shape you like and will still display as 3D!
+
+Next, place your cape into your skin file, moving the relevant sections to their place, as detailed below. Use the key as a reference:
+
+Finally, import your skin, activate the resource pack and enjoy your fancy new cape!! (Note: the cape won't show up in the dressing room)
+
+Changes in V1.1:
+
+- Decreased overall pack size
+
+- Cleaned up messy, redundant code
+
+- Changed manifest
+
+Changes in V1.2:
+
+- Improved model to allow for any shape
+
+- Added 2nd layer for cape
+
+- Optimized code
+
+- Changed manifest

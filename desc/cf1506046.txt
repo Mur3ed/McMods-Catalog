@@ -1,0 +1,59 @@
+RR Mob Ping
+
+A radar above the hotbar tells you which mob is nearest, how far it is and on which side. A ping marks the mob you look at, so your friends see it too.
+
+The Mob Radar
+
+Every player gets a Mob Radar the first time he joins. Lost it? Crafting Table: Iron Ingot, Redstone Dust and Glass.
+
+- Use it while you look at a mob to ping that mob. Up close, a tap on a villager pings him too; put the Radar away to trade.
+
+- Sneak and use it to open the settings.
+
+The radar line itself needs no item in your hand.
+
+The radar line
+
+[squares] Zombie - 6 blocks [RIGHT]
+
+- More filled squares mean a closer mob. AHEAD, LEFT, RIGHT and BEHIND are seen from where you look.
+
+- 6 down or 4 up is added when the mob is 3 or more blocks below or above you. +2 means two more are in range.
+
+- A creeper gets its own line: CREEPER! 7 blocks [BEHIND]
+
+- One low note when a monster comes into range, one high note when it is within 5 blocks (a creeper: 8).
+
+The ping
+
+Look at any mob up to 48 blocks away and use the Mob Radar. For 60 seconds white sparks rise above it, and every player near it sees them. Your own line follows it: PING Cow - 23 blocks [AHEAD]
+
+Players within 64 blocks of the mob read in chat who pinged what, with their own distance and side. Use the Radar on the same mob again to take the ping off. Each player has one ping at a time, and a mob behind a wall cannot be pinged.
+
+Settings
+
+- Radar on the action bar: on or off. The ping works either way.
+
+- Radar shows: Monsters, Monsters and animals, or Tamed pets. With animals, a monster still comes first and tamed mobs are left out. Tamed pets shows only tamed mobs.
+
+- Radar range: 5 to 40 blocks.
+
+- Warning sounds and Tell nearby players when I ping: on or off.
+
+Every player has his own settings, and the world keeps them.
+
+Install
+
+- One .mcaddon file with two packs. Turn on both.
+
+- Minecraft Bedrock 1.21.130 or newer.
+
+- No experiments and no Beta APIs.
+
+- Updating from version 2: your range and the on / off switch are kept. The changelog lists what was removed.
+
+AI Disclaimer
+
+The thumbnail and the gallery screenshots of this page were upscaled and enhanced with AI image tools.
+
+Made by Racing Raftaar.

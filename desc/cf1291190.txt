@@ -1,0 +1,103 @@
+-
+
+-
+
+Project Summary: Custom Button System for Minecraft Bedrock
+
+This project is a powerful Add-on for Minecraft Bedrock Edition that enhances in-game buttons with advanced functionalities, allowing players to create automated command executors and interactive shop systems with ease.
+
+Key Features:
+
+Command Buttons:
+
+Buttons can be configured to execute one or multiple console commands when pressed by a player.
+
+Supports standard Minecraft commands like give, teleport, or effect.
+
+Provides an in-game GUI for administrators to add, edit, or remove commands linked to a button.
+
+Sell Buttons (Shop Buttons):
+
+Buttons can be set up to function as shop fronts, selling specific items for a defined price.
+
+Uses a customizable scoreboard objective (e.g., "money," "coins") as the currency for transactions.
+
+Checks the player's balance before allowing a purchase and provides feedback if funds are insufficient.
+
+Offers an in-game GUI for administrators to set the Item ID, quantity, price, and display name for items being sold.
+
+Admin-Friendly Management:
+
+Players with the admin tag (or a specified equivalent) can manage buttons by sneaking (crouching) and pressing the desired button.
+
+A GUI menu will pop up, offering options to manage Command Buttons, Sell Buttons, or configure the Scoreboard Objective used for currency.
+
+Automatic Data Persistence:
+
+All button configurations for both command and sell buttons, as well as the chosen scoreboard objective name, are automatically saved and loaded using the world's Dynamic Properties. This ensures that your settings persist across server restarts.
+
+How to Use:
+
+For Regular Players: Simply press a configured button. It will execute the associated commands or initiate an item purchase as set up by the administrator.
+
+For Administrators (Admins):
+
+Ensure your character has the admin tag (e.g., by using the command /tag @s add admin).
+
+Sneak (crouch) and then press the button you wish to manage.
+
+An in-game GUI menu will appear, giving you options to:
+
+"Manage Command Buttons": Add, edit, or remove commands associated with the button.
+
+"Manage Sell Buttons": Configure the item, quantity, price, and display name for a shop button.
+
+"Set Score Objective": Define the name of the scoreboard objective to be used as currency for the shop system.
+
+: Minecraft Bedrock
+
+Add-on Minecraft Bedrock Edition
+
+:
+
+Command (Command Buttons):
+
+(Command)
+
+Minecraft give, teleport effect
+
+GUI (Admin) , ,
+
+(Sell Buttons / Shop Buttons):
+
+Objective Scoreboard ( "money" "coin")
+
+GUI (Admin) Item ID, ,
+
+(Admin-Friendly Management):
+
+admin () (sneak)
+
+GUI Command, Objective Scoreboard
+
+(Automatic Data Persistence):
+
+Command Objective Scoreboard Dynamic Property
+
+:
+
+: Command
+
+(Admin):
+
+admin ( /tag @s add admin)
+
+( Shift crouch/sneak)
+
+GUI :
+
+" Command": //
+
+" ": //
+
+" Score Objective": Objective Scoreboard

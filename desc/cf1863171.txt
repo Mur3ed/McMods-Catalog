@@ -1,0 +1,119 @@
+(Based on Desert Behemoths: Sandworms! by JellyCarbonara (LGPLv3) Original mod - https://www.curseforge.com/minecraft/mc-mods/desert-behemoths-sandworms
+
+|Ported to Bedrock Edition, with changes|
+
+#Desert Behemoths: Sandworms! (Bedrock Edition)|(Unofficial bedrock port)
+
+A Bedrock Edition port of Desert Behemoths: Sandworms! by JellyCarbonara. A huge segmented sandworm lives under the desert. It hears you, hunts you, bursts out of the sand and dives back under.
+
+#Features
+
+A worm that behaves like the original
+
+About 110 segments, with body, head and tapered tail, moving through the sand with the original's speed and diving arcs.
+
+It surfaces, leaps and dives back into the ground. Landing shakes the screen and throws sand particles. The shake gets weaker with distance.
+
+It targets players and mobs, crushes player-made blocks, plants and trees along its path, and damages things it touches. The head hits harder than the body.
+
+There is only ever one worm in the world. It roams around players but never follows them out of range. If you are far away it keeps travelling and comes back when you return.
+
+Wormsign: the noise meter
+
+Sprinting, jumping and mining in the desert build up "wormsign".
+
+A sandworm spawns when the wormsign gets high enough.
+
+A rumble in the ground warns you before it arrives.
+
+#Thumper
+
+Craft it with a Piston above a Repeater.
+
+Place it in the desert and activate it. Its vibrations lure the worm to it.
+
+The worm eats the Thumper when it reaches it.
+
+Surround a Thumper with TNT and the worm's meal sets off a chain of explosions at its head.
+
+#Killing the worm
+
+Only blasts at the head count. Body blasts do nothing.
+
+One TNT set-up counts as one hit, however many TNT go off.
+
+3 separate hits to the head kill it by default.
+
+It drops a Sandworm Tooth.
+
+After the worm dies, a new natural worm appears after a short delay (30 seconds by default).
+
+#Sandworm Tooth and elixirs
+
+Brew with the tooth to make strong versions of vanilla potions: healing, harming, leaping, poison, regeneration, slowness, strength, swiftness and the turtle master.
+
+#Other
+
+A Sandworm Spawn Egg (creative inventory). It can only be used in a desert, and only one worm can exist.
+
+Original textures, sounds and particles.
+
+Advancements (see below).
+
+#Advancements
+
+Granted at the same moments as in the original mod:
+
+Shai Hulud: a sandworm is called up by your wormsign.
+
+Thumper: a thumper's vibrations spawn a sandworm.
+
+Cracking the Carapace: a head hit by an explosion.
+
+Tooth and Tail: your hits kill the worm.
+
+#Installation
+
+1. Download Sandworm_Bedrock.mcaddon and open it. Minecraft imports both packs.
+
+2. Create a new world, or edit an existing one, and turn on both packs: Desert Behemoths: Sandworms! (Behavior) and (Resources).
+
+3. Enter a desert and make some noise.
+
+#Commands and settings
+
+Bedrock has no config files, so settings are changed in game (cheats on):
+
+/scriptevent sandworm:config <key> <value> changes a setting, for example /scriptevent sandworm:config HEALTH 5.</value></key>
+
+/scriptevent sandworm:spawn spawns a worm at your position (testing).
+
+/scriptevent sandworm:kill removes the worm.
+
+Key Default What it does
+
+SPAWNWORM_WORMSIGN 4000 Wormsign needed to spawn a worm
+
+HEALTH 3 Head hits needed to kill the worm
+
+DAMAGE_SCALE 1.0 Damage multiplier
+
+HEAD_MULTIPLIER 2.0 Extra damage from the head
+
+DESTROY_STRUCTURES true Whether the worm crushes blocks
+
+NATURAL_WORM true Keep one natural worm in the world
+
+NATURAL_RESPAWN 30 Seconds until a new natural worm after one dies
+
+JUMP_BOOST 1 Strength of the worm's launch before it dives
+
+#Notes
+
+This is a port of a Forge mod, rebuilt on Bedrock's Script API. A few behaviours differ because Bedrock works differently.
+
+The worm is 110 entities moving every tick, so it is heavy on low-end devices.
+
+The "Elixir of the Dune" advancement can't be earned. Bedrock has no brewing event to trigger it.
+
+Bug reports are welcome. Please include your content log (Settings Creator Content Log) and

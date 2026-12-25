@@ -1,0 +1,15 @@
+Adds a little good idle animation that plays when you stay AFK.
+
+By default, the idle animation will start after 15 seconds of inactivity. The cinematic camera will also activate at the same time.
+
+You can change the idle time using the \`/set\_idle\_time \` command.
+
+Commands
+
+- /set_idle_time <seconds> - Changes the amount of time before the idle animation starts.
+
+- /set_warning_text - Opens a form that allows you to change the warning text. You must include {time} in the text.
+
+- /good_animation <yes/no> - Enables or disables the idle animation. The cinematic camera will still work even when the animation is disabled.
+
+- /sb:scratching_hand <left/right> - Choose you want to scratch with your left or right hand (i'm right-handed btw)

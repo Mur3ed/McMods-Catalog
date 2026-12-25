@@ -1,0 +1,89 @@
+Sasuke Powers: Anime Edition is an unofficial fan-made add-on for Minecraft Bedrock that brings the Uchiha's most iconic jutsu to the game. It is not affiliated with or endorsed by Mojang, Microsoft, or the creators or owners of Naruto.
+
+Every power has a charge-up, an on-screen name shout, particle effects and screen flashes, so it feels like the anime and not just potion effects.
+
+Features
+
+9 Sasuke abilities, each with its own hand-drawn anime-style item icon
+
+A chakra bar at the top of the screen that shows your current and max chakra
+
+Charge-ups, title shouts, particle effects and screen flashes for every jutsu
+
+Chakra costs and cooldowns to keep fights balanced
+
+Max chakra grows as you play, from 100 up to 500
+
+Crouch to charge chakra, kill monsters to grow it, and eat Chakra Pills to raise your max
+
+Your max chakra is saved when you leave the world
+
+Uses only stable Script API features, so no Beta APIs or experiments are needed
+
+Abilities
+
+Sharingan: toggle, drains 1 chakra/sec. Spinning red tomoe appear in front of your eyes. You get night vision and speed, and nearby enemies slow down heavily.
+
+Chidori: costs 25 chakra. Lightning gathers in your hand, then you dash forward and pierce the first enemy you hit with a thunder strike.
+
+Great Fireball Jutsu: costs 30 chakra. You breathe out a huge fireball that explodes into an expanding fire shockwave and sets the ground ablaze.
+
+Amaterasu: costs 40 chakra. Look at an enemy to set it on black flames that burn for a long time and spread to mobs nearby.
+
+Kirin: costs 70 chakra. Look at a spot and storm clouds gather above it. Then a giant bolt of lightning strikes, surrounded by a ring of more bolts.
+
+Susanoo: toggle, drains 5 chakra/sec. A giant skeleton warrior made of particles surrounds you. You get strong defense and strength, and each hit smashes everything around the target.
+
+Kamui: costs 25 chakra. Look at a spot and your body twists into a vortex, then you reappear at that spot.
+
+Curse Mark: toggle, drains 3 chakra/sec. Dark smoke wings appear behind you, and you get strength, speed, jump boost and regeneration.
+
+Indra's Arrow: costs 100 chakra. A giant lightning arrow forms in front of you, then fires as a huge beam that causes a massive explosion.
+
+Chakra System
+
+You start with 100 chakra, and your max can grow up to 500
+
+Chakra refills on its own, and the refill speed scales with your max
+
+Crouch: crouch and stand still to charge chakra about 3x faster, with a blue aura around you
+
+Kills: every monster you kill gives +10 chakra and +1 max chakra. Bosses (Wither, Ender Dragon, Warden) give +40 chakra and +10 max.
+
+Chakra Pills: eat one to fill your bar completely and add +10 max chakra. You get 3 when you first join, and monsters have a 5% chance to drop one.
+
+Crafting: 1 gold nugget, 1 nether wart and 1 lapis lazuli make 2 Chakra Pills
+
+Passive mobs only give a little chakra and no max, so farming animals won't raise your max
+
+Transformations (Sharingan, Susanoo, Curse Mark) drain chakra every second and turn off when you run out
+
+How to Play
+
+Hold a jutsu item and tap or right-click to use it
+
+Toggle abilities (Sharingan, Susanoo, Curse Mark) turn on and off with the same item
+
+Get the full kit back anytime with /tag @s add sasuke_kit
+
+Installation (Minecraft Bedrock / Pocket Edition)
+
+Download the .mcaddon file
+
+Open the file, and Minecraft will import both packs automatically
+
+If you have an older version of this add-on, remove it from your world first
+
+Create a new world, or edit an existing one
+
+Under Behavior Packs, activate Sasuke Powers. The resource pack with the textures and the top chakra bar turns on with it.
+
+Enter the world. The jutsu items are added to your inventory a few seconds after you spawn.
+
+Notes
+
+Great Fireball Jutsu can start fires, so be careful near wooden builds
+
+Indra's Arrow destroys blocks where it lands, so don't fire it near anything you want to keep
+
+Susanoo and Indra's Arrow have the most particles, so older devices may lag a li

@@ -1,0 +1,57 @@
+Fishing Overhaul turns fishing in Minecraft Bedrock into its own adventure. It has 24 custom fish, rods that get stronger as you upgrade them, and fishermen who buy your catch.
+
+Fish
+
+- 24 custom fish across 5 rarities: Common, Uncommon, Rare, Epic and Legendary.
+
+- What bites depends on the biome, the time of day and the weather.
+
+- Every fish has its own weight in kg. Rare trophy fish come out heavier than normal.
+
+- The bigger the fish, the bigger it looks in your hand.
+
+- Fish of 20 kg or more are carried overhead with both hands. Very heavy ones slow you down.
+
+Fishing
+
+- A fish shadow shows up in the water, and a mini-game card appears when you hook one.
+
+- A sound and a bobber warn you when something is biting.
+
+- Rods use their own fishing line.
+
+Rods and upgrades
+
+- 4 rods: Wooden, Angler's, Master and Abyssal.
+
+- Each rod can only land fish up to a certain weight: 15, 40, 100 and 400 kg.
+
+- Better rods also add luck and enchantments.
+
+- Upgrade at the Angler's Bench with reels and materials. Your rod's enchantments and durability carry over.
+
+Fishermen and coins
+
+- Fishermen run stalls and sell for Fish Coins.
+
+- Prices depend on rarity, weight, trophy size, and how many of that fish you've already sold.
+
+- Fishermen go fishing at night and have their own dialogue.
+
+Collection
+
+- The Fish Book logs every species you catch and your best weight for each.
+
+- Completing a whole rarity gives a one-time reward.
+
+- The Angler's Guide explains how everything works.
+
+Notes
+
+- Made for Minecraft Bedrock 1.21.100 or newer.
+
+- It uses the Script API, so make sure both the behavior pack and the resource pack are turned on in your world.
+
+- Operators have debug commands that start with /scriptevent.
+
+- Available in English.

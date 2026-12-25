@@ -1,0 +1,68 @@
+Ultimate Vein Miner Universal
+
+Tired of mining ores block by block? Looking for a vein miner that actually works with your other custom addons without disabling your Xbox achievements?
+
+Ultimate Vein Miner Universal is the smartest, most optimized vein-mining behavior pack available. Simply crouch with any pickaxe to instantly mine connected ore veins. Built with custom dynamic ID detection, it perfectly supports vanilla ores, custom addon ores, and vanilla enchantments with zero lag!
+
+Key Features
+
+1. Universal Addon & Custom Ore Support
+
+- Dynamic ID Detection: No hardcoded lists! The script automatically detects blocks and tools ending in _ore, _debris, or _pickaxe.
+
+- Mod Compatibility: Works instantly with custom ores (like Ruby, Titanium, etc.) from other 3rd-party addons without needing any extra setup.
+
+- Variant Connectivity: Seamlessly mines connected normal, deepslate_, nether_, or lit_ ore variants together.
+
+2. Smart Ore Isolation (Zero Cross-Mining)
+
+- Safe Vein Separation: Connected coal and diamond ores? Mining the coal will only break the coal. Your high-tier ores are completely protected from accidental mining.
+
+- No Accidental Loss: Only identical base ores are chained, ensuring you never destroy valuable blocks with a low-tier pickaxe.
+
+3. Chest-Level Auto Pickup (Anti-Lava)
+
+- Safe Teleportation: All mined drops are instantly teleported to your chest level (y + 1.2) instead of dropping on the ground.
+
+- Lava & Void Protection: Never lose your precious diamonds to lava pools or deep ravines again!
+
+4. 100% Vanilla Enchantment Support
+
+- Perfect Fortune Scaling: Completely obeys vanilla formulas for Fortune I, II, and III (works on Diamond, Coal, Emerald, Lapis, Redstone, Copper, Iron, and Gold).
+
+- Silk Touch Engine: Drops the exact ore blocks if your pickaxe has Silk Touch.
+
+- Ancient Debris Rules: Respects vanilla mechanics (Fortune does not affect Ancient Debris).
+
+- Instant XP: Experience points are delivered directly to your XP bar instantly.
+
+5. Fair Durability & Tool Safety
+
+- True Durability Loss: Your tool takes fair damage corresponding to the exact number of chained blocks broken.
+
+- Unbreaking Math: Perfectly calculates the 1 / (Level + 1) official Unbreaking enchantment chance.
+
+- Tool Breaking Safety: If your tool reaches zero durability mid-mining, it breaks safely with a vanilla sound, immediately stopping the chain to prevent glitches.
+
+6. Complete 26-Directional 3D Scanning
+
+- 360 Diagonal Detection: Scans a 1-block radius in all 26 possible directions (Up, Down, North, South, East, West, and all Diagonals).
+
+- Clears Twisted Veins: No ore is left behind, regardless of how weirdly the vein generated.
+
+7. Anti-Lag & Crash Protection
+
+- Tick-Based Batching: To preserve your FPS/TPS, the addon processes exactly 3 blocks per tick instead of breaking everything in a single frame.
+
+- Overload Guard: Capped at a maximum of 64 blocks per vein to prevent memory crashes on low-end devices.
+
+8. Clean UI & Non-Spamming Controls
+
+- Sneak to Activate: The system only engages when you are holding a Pickaxe and Crouching (Sneaking). Stand up to mine normally.
+
+- Clean Action Bar: Features anti-spam alerts (Vein Miner: Activated / Disabled) that only appear once when you toggle your crouch or switch slots.
+
+Installation Note: This is a behavior-only pack that does NOT require experimental toggles, making it incredibly safe for your survival worlds!
+
+Related Searches:-
+vein miner, ore excavator, custom ores, survival addon, utility, fortune support, treecapitator, achievements on

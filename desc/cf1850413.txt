@@ -1,0 +1,195 @@
+Toxic Rain
+
+The rain never stopsand the world is filled with poison!
+
+Toxic Rain is a free survival challenge addon for Minecraft Bedrock Edition that transforms your world into a dangerous environment.
+
+Endless toxic rain poisons exposed players, water becomes dangerous, and certain raw foods inflict poison when eaten.
+
+Even the Nether isn't safe! Toxic fumes rise from nearby lava, and poisonous geysers can suddenly erupt from the ground.
+
+Can you survive in a world where even the environment is against you?
+
+Features
+
+1. Endless Toxic Rain
+
+The Overworld is constantly forced into rainy weather.
+
+- Players exposed to the sky receive Poison I.
+
+- Poison is continuously refreshed while exposure continues.
+
+- The addon checks both vertical and angled paths to the sky.
+
+- Small roofs and overhangs may not provide sufficient protection.
+
+- Properly enclosed shelters can prevent further poison exposure.
+
+- Once sheltered, the remaining poison duration expires naturally.
+
+Build a safe shelter before the toxic weather overwhelms you!
+
+2. Poisonous Water
+
+Water is no longer safe!
+
+- Entering water applies Poison I.
+
+- Water poisoning works independently of the rain.
+
+- Even sheltered water can poison players.
+
+- The addon changes the appearance of water with a green surface tint.
+
+- Water exposure affects players rather than all entities.
+
+Swimming, diving, and crossing rivers become much more dangerous.
+
+3. Toxic Raw Food
+
+Certain raw and unprocessed foods now cause poisoning.
+
+Affected Foods:
+
+- Apple
+
+- Beetroot
+
+- Carrot
+
+- Chorus Fruit
+
+- Glow Berries
+
+- Melon Slice
+
+- Potato
+
+- Poisonous Potato
+
+- Sweet Berries
+
+- Spider Eye
+
+- Raw Beef
+
+- Raw Chicken
+
+- Raw Mutton
+
+- Raw Porkchop
+
+- Raw Rabbit
+
+- Raw Cod
+
+- Raw Salmon
+
+- Tropical Fish
+
+- Pufferfish
+
+- Rotten Flesh
+
+Eating these foods applies Poison I.
+
+Safe Prepared Foods
+
+Prepared foods do not receive the addon's additional poison effect.
+
+Examples include:
+
+- Cooked meat and fish
+
+- Baked Potatoes
+
+- Bread
+
+- Dried Kelp
+
+- Cookies
+
+- Soups and stews
+
+- Pumpkin Pie
+
+- Golden Carrots
+
+- Golden Apples
+
+- Enchanted Golden Apples
+
+- Cake
+
+- Honey Bottles
+
+Some foods may still have their original vanilla effects.
+
+4. Poison Remedies
+
+Two vanilla items retain their normal poison-cleansing behavior.
+
+Honey Bottle
+
+- Removes poison through its normal Minecraft behavior.
+
+- Does not receive additional poison from this addon.
+
+Milk Bucket
+
+- Retains its vanilla effect-removal behavior.
+
+- Can be used to remove poison and other status effects.
+
+Important: If you remain exposed to toxic rain, water, or other hazards, poison can be applied again.
+
+5. Toxic Lava Fumes in the Nether
+
+Lava creates another environmental hazard in the Nether.
+
+- Nearby lava causes Poison I.
+
+- The addon checks an area extending 3 blocks in each horizontal coordinate direction and 2 blocks vertically around the player.
+
+- Poison is applied when lava is detected within the checked area.
+
+- The check runs periodically while players are in the Nether.
+
+Even without touching lava, getting too close can be dangerous!
+
+6. Erupting Toxic Geysers
+
+Poisonous geysers can appear around players exploring the Nether.
+
+Geyser Features:
+
+- Eruption scheduling occurs at randomized intervals of 510 seconds.
+
+- Potential eruption sites are searched approximately 512 blocks from the player.
+
+- Multiple geysers can be generated during an event.
+
+- A warning effect appears before an eruption.
+
+- Eruptions produce custom particle effects and sounds.
+
+- Players caught near an active geyser receive Poison I.
+
+- Eruptions can also create a lingering area-effect cloud.
+
+Geysers require suitable terrain and loaded chunks, so the actual number of eruptions depends on the available locations.
+
+Watch the ground carefully!
+
+7. Environmental Visual Changes
+
+Toxic Rain also includes resource-pack changes that support its poisonous-world theme.
+
+- Green-tinted water appearance
+
+- Modified water bucket textures
+
+- Modified lava textures
+
+- Modifi

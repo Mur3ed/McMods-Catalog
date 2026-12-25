@@ -1,0 +1,91 @@
+Dark Mode UI is a resource pack that gives Minecraft Bedrock's interface a clean dark theme. It redraws the inventory, chests, furnaces, brewing stands, menus, buttons, tabs, slots and touch controls for playing at night. Nothing about how the game plays is changed.
+
+Open a chest in a cave at midnight and vanilla Minecraft answers with a bright grey panel. This pack fixes that one thing, everywhere a resource pack can reach.
+
+Before and after
+
+Same game, same layout, kinder on your eyes. All 318 interface textures are remapped on one curve, so every bevel keeps its depth and every label stays readable.
+
+What it changes
+
+- Containers. Inventory, chests, furnaces, brewing stands and every other container share the same dark panels and recessed slots.
+
+- Buttons and tabs. Default, hover, pressed and locked states are all redrawn. Hover keeps the game's own green.
+
+- Slots and guides. Empty armour, fuel, bottle, loom and smithing outlines turn into soft grey guides that stay visible.
+
+- Touch controls. Jump, sneak, sprint, attack, fly, swim and mount become dark buttons with light glyphs.
+
+- Readable text. Titles and button labels flip to light, so nothing sinks into the panel behind it.
+
+- Add-on forms. Script forms and NPC dialogs are built from the same textures, so they follow the theme.
+
+A closer look
+
+Dark, without losing the depth
+
+A dark theme goes flat when highlights and shadows are simply inverted. Here the order of light and shadow never flips, so raised things still look raised and carved things still look carved.
+
+Role
+Vanilla
+Dark Mode UI
+
+Panel
+#C6C6C6
+#383838
+
+Highlight
+#FFFFFF
+#606060
+
+Shadow
+#555555
+#1B1B1B
+
+Slot
+#8B8B8B
+#262626
+
+Label
+#4C4C4C
+#E0E0E0
+
+Hover
+#3C8527
+#3C8527 (kept)
+
+What stays vanilla
+
+The HUD, hotbar, hearts, item icons, mob-effect icons, gamepad prompts and the world itself are untouched. Checkboxes, toggles and sliders already read well on dark and are left alone. The book keeps its paper.
+
+Installation
+
+- Download the newest file from the Files tab.
+
+- Open the .mcpack file. Minecraft imports it by itself.
+
+- In Minecraft, go to Settings Global Resources My Packs, select Dark Mode UI and press Activate.
+
+To remove it, deactivate it in the same place. The pack changes textures and text colours only, so your worlds and saves are never touched.
+
+Compatibility
+
+- Game version: Minecraft Bedrock 1.21 and newer.
+
+- Devices: anything that can open .mcpack files, such as Windows, Android and iOS.
+
+- Worlds, Realms and servers: it is a global resource pack, so it applies in every world you join.
+
+- Other resource packs: fine alongside packs that leave the interface alone. Put Dark Mode UI above them in Global Resources. Packs that restyle the interface themselves will clash with it.
+
+- Achievements: unaffected. Resource packs do not turn them off.
+
+Good to know
+
+- Some newer screens, such as Create New World, are drawn by the game's built-in interface and cannot be changed by any resource pack. They keep their own look.
+
+- Add-ons that bring their own interface textures keep their own look too.
+
+- Found a screen that is still bright? Leave a comment with a screenshot and your game version.
+
+Dark Mode UI by Mr.Claw.

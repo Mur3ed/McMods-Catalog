@@ -1,0 +1,123 @@
+HandcuffsP Police Roleplay Add-On
+
+Build your own police department with friends. One officer calls for backup, another checks a case file on a tablet, and a civilian posts bail for a friend.
+
+You decide who runs the department, where prisoners serve their sentences, and how much a fine costs. Create your own rules and bring a new level of roleplay to your Minecraft world.
+
+Minecraft Bedrock Edition Multiplayer 7 interface languages No experiments required
+
+Set up your world
+
+Before installing, make a backup of your world.
+
+- Import both the HandcuffsP Behavior Pack and Resource Pack.
+
+- Activate both packs in the same world and rejoin.
+
+- Open the bundled .mcaddon with Minecraft, or import both .mcpack files if provided separately.
+
+No experimental features required!
+
+Leave every Experiments toggle disabled, including Beta APIs. The first Director setup was tested in a new Creative world with both packs enabled and cheats disabled.
+
+Type /wp and close the chat. If the short command is unavailable, try /wp:wp or !wp.
+
+The quick menu automatically adapts to your role and status. To try an arrest, invite a second player to join as a civilian.
+
+Language support
+
+Open /wp Language and select Auto to follow Minecraft's language, or choose:
+
+- English
+
+- Spanish
+
+- Portuguese
+
+- French
+
+- German
+
+- Italian
+
+- Russian
+
+Menus and notifications remember each player's preference in the world. Inventory items follow Minecraft's language, while command names remain unchanged.
+
+Screenshots and button examples in this guide use Spanish. Search for Police Uniform in an English inventory.
+
+Become the first Director without cheats
+
+- In a world with no registered Director, open the Creative inventory and search for uniforme. Equip Uniforme de Policia [HP] in the helmet slot. Holding it in your hand is insufficient.
+
+- Leave four inventory slots free, type /wp and close the chat. Check for Auxiliar En servicio (on duty). Scroll down and select Asumir primera direccion Confirmar.
+
+- When you see Sos director, open the tablet and navigate to Central policial Administracion.
+
+You will receive your starter equipment:
+
+- Handcuffs
+
+- Police tablet
+
+- Radio
+
+- Escort clip
+
+If you already have a key, the kit skips the handcuffs.
+
+If a Director is already registered, the initial leadership option disappears, even when they are offline. An existing Director can promote another player through Administracion Contratar y gestionar roles Ascender a Director.
+
+Server recommendation: Restrict who can obtain or craft police uniforms, since wearing one grants operational access.
+
+Hire, promote and dismiss officers
+
+As Director, manage your own police department and establish its hierarchy.
+
+- While on duty, open Administracion Contratar y gestionar roles. Select an online player and choose Contratar como policia. They automatically go on duty and receive their equipment. Cuffed or jailed players cannot be hired.
+
+- Use Asignar rangos to assign a rank to an online officer. The default rank is Agente.
+
+- Select Ascender a Director to grant management rights, or Despedir to remove an officer's role.
+
+Available ranks:
+
+- Cadete Cadet
+
+- Agente Officer
+
+- Sargento Sergeant
+
+- Inspector Inspector
+
+- Director Director
+
+Officers can enter or leave duty through the /wp menu.
+
+Automatic uniforms and rank insignia keep armor slots available. Remove any physical police uniform to go fully off duty.
+
+Uncontracted auxiliary staff do not receive wages.
+
+Police tablet and case files
+
+Use the tablet in the air to access Central policial, or interact with a civilian within three blocks to open their case file directly.
+
+You can also select an online civilian under Expedientes. Use Volver to return to previous menus where available.
+
+Criminal charges
+
+Assign charges through Aplicar cargo:
+
+- Theft
+
+- Assault
+
+- Illegal possession
+
+- Contempt
+
+- Police evasion
+
+Each player can have one active charge. Assigning another replaces the previous one.
+
+Use Quitar cargo to clear a charge 

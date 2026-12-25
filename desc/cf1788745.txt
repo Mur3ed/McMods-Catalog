@@ -1,0 +1,85 @@
+Viostt.jar BE - Fan-made Port!
+
+Hey Bedrock players! TheRealNev here. This is my fan-made Bedrock port of the Java horror mod Viostt.jar by Nex0riz0n.
+
+THEY WERE NEVER GONE. YOU JUST STOPPED LOOKING.
+
+Something has been watching your world for a long time. Strange creatures may appear, unusual things can happen around you, and not every encounter will be what it seems. Some will watch from a distance, while others won't hesitate to chase you.
+
+This isn't a 1:1 copy of the Java mod. Some things had to be adapted for Bedrock, and all animations were recreated from scratch.
+
+The Creatures (Scary guys)
+
+There are 12 entities to encounter, including Viost, Lookloid, Paradox, Oculus, Riomb, Solips, The Blocked, The Fracturer, The Splitter ,and The Gazer.
+
+Each creature has its own appearance and behavior. Some have custom models and animations, while others bring their own strange abilities and encounters.
+
+Viost is the main threat. He can appear during your world, find you, and start chasing you. He's difficult to deal with, and wherever he walks, water freezes into obsidian.
+
+Events and Encounters (Self explanatory I think).
+
+Things can happen while you're playing, even when you're not expecting them.
+
+- Viost can hunt you roughly every 15 minutes.
+
+- Lookloid can appear around once every hour.
+
+- Paradox, The Fracturer and Solips have much longer arrival timers.
+
+- The Splitter, and The Oculus appear on random timers.
+
+- Abandoned houses can occasionally appear near you.
+
+- The End event brings its own strange messages and effects.
+
+There are also plenty of smaller things that can happen throughout your world. Fires near your bed, disappearing torches, strange sounds, fake system messages, flickering skies, cursed beds, and more.
+
+You can even try saying "hello" in chat. You might get an answer (not too sure if it works).
+
+A Few Things to Know
+
+- Includes 12 entities, with a spawn egg for each.
+
+- Ten entities have full custom models and animations.
+
+- Custom creature behaviors and abilities.
+
+- Random events and unusual encounters.
+
+- Seven abandoned house structures.
+
+- Multiplayer support.
+
+- Requires Minecraft Bedrock Edition 1.26.0 or newer.
+
+- No experimental toggles required.
+
+Commands
+
+Cheats or operator permissions are required for commands.
+
+Type !viost help in chat to see the available commands, or use /scriptevent nev:viost <name> to trigger specific events.
+
+You can also change event timers and other settings through the CFG section at the top of scripts/main.js in the behavior pack.
+
+Installation (100% works, maybe.)
+
+1. Download and open the .mcaddon file.
+
+2. Create or edit a world and activate both the behavior and resource packs.
+
+3. Load into your world and see what happens!
+
+If you're updating from an older version, remove the old packs from your world first.
+
+Credits
+
+Nex0riz0n Original creator of Viostt.jar. Original models, textures, sounds, and structures.
+
+TheRealNev Bedrock port, scripting, rebuilt animations, and additional implementation.
+
+This is a fan-made Bedrock port made with the original creator's permission. It is not an official release and is not affiliated with or endorsed by the original author.
+
+Original Java mod: [Viostt.jar](https://www.curseforge.com/minecraft/mc-mods/viostt-jar-horror-horror-event)
+
+Enjoy, and keep looking.

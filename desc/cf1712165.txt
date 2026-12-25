@@ -1,0 +1,105 @@
+**More Simple Capitator**
+
+More Simple Capitator is a lightweight Minecraft Bedrock addon that makes mining and harvesting large groups of blocks faster while keeping the vanilla gameplay style.
+
+### **Features**
+
+#### Pickaxe
+
+- Vein Miner Mine connected ore veins.
+
+- Block Miner Mine groups of blocks using:
+
+- Tunnel
+
+- Area
+
+- Staircase
+
+#### Axe
+
+- Tree Capitator Chop connected logs.
+
+- Optional leaf harvesting.
+
+#### Shovel
+
+- Gravel Capitator
+
+- Clay Capitator
+
+#### Hoe
+
+- Crop Capitator Harvest mature connected crops and automatically replant them.
+
+- Hay Bale Capitator
+
+#### Shears
+
+- Leaf Capitator Harvest connected leaves.
+
+### **How to Activate**
+
+For all Capitator features:
+
+**1. Hold the appropriate tool.**
+
+**2. Sneak.**
+
+**3. Break the target block.**
+
+The addon will automatically detect the block and tool and activate the corresponding feature.
+
+### **Configuration**
+
+More Simple Capitator provides several configuration options through the Behavior Pack settings.
+
+- **Mining Mode**
+
+- Vein Miner
+
+- Vein Miner + Block Miner
+
+- **Tree Mode**
+
+- Tree Capitator
+
+- Tree Capitator + Leaves
+
+- **Crop Capitator**
+
+- Enable or disable Crop Capitator.
+
+- **Max Block**
+
+- Set the maximum number of blocks that can be processed at once.
+
+### **Beta**
+
+**More Simple Capitator is currently in beta.**
+
+This version is still being tested, so you may encounter errors, unexpected behavior, or other bugs.
+
+If you find any **error or bug**, please leave a comment on this project and describe what happened. If possible, include the steps needed to reproduce the issue.
+
+Your feedback will help improve future versions of More Simple Capitator
+
+# __**Installation**__
+
+1. Download the latest `.mcpack` file.
+
+2. Open the file with Minecraft Bedrock Edition.
+
+3. Wait for Minecraft to finish importing the pack.
+
+4. Create or edit a world.
+
+5. Activate the **More Simple Capitator** Behavior Pack.
+
+6. Open the Behavior Pack settings and configure the available options.
+
+7. Enter the world and use the appropriate tool to activate the desired feature.
+
+Compatible
+
+Minecraft Bedrock edition v. 1.26.0 ++

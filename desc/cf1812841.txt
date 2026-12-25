@@ -1,0 +1,97 @@
+# Finance Bank
+
+**A complete economy for Minecraft Bedrock: a bank account for every player, cash, ATMs, cheques, savings, loans and a working phone with messages and a photo network. Everything is configurable for servers.**
+
+Every player gets a bank account the first time they join. Deposit and withdraw cash at the Bank Branch, pay with your card at the ATM, write cheques, earn interest in savings, take a loan, and chat with friends on your phone. Admins set every price, fee and rate from an in-game panel, and no experimental toggles are needed.
+
+## Features
+
+### The bank
+
+- **Bank Branch:** a 3D teller counter with a banker behind the glass. Deposit, withdraw, transfer, check your statement, save, borrow, buy cheque books and bank cards, and raise your account level.
+
+- **ATM:** a 3D street ATM, 2 blocks tall. Withdraw and deposit cash, cash cheques, transfer and check your statement. You need your own bank card to use it.
+
+- **Cash:** banknotes from $1 to $1000. They are real items: you can hand them to a friend, and they drop when you die. On a deposit, the change comes back in notes.
+
+- **Bank card:** opens ATMs and shows your balance when used. A new card cancels the old one, in case yours is lost or stolen.
+
+- **Cheques:** write a cheque to a player or to the bearer.
+
+- A cheque without funds bounces, and the writer pays a fine.
+
+- You can stop a cheque you wrote.
+
+- A copied cheque is never paid twice.
+
+- **Savings:** interest every game day. Players who are offline get up to 30 days of interest when they come back.
+
+- **Loans:** daily installments are taken from your balance, and a missed installment adds a fine.
+
+- **Account levels:** Basic, Silver, Gold and Black. Each level raises the daily transfer limit, the biggest loan and the savings bonus.
+
+- **Statement:** your last 40 transactions, with the day and what each one was.
+
+### The phone
+
+A real phone screen with a clock, a status bar and a home screen of apps:
+
+- **Bank:** transfer, statement, savings, loans and account level from anywhere.
+
+- **Messages:** chats in bubbles with a "Message..." bar, groups, unread badges and notifications. Send money, your location or a photo right in the chat.
+
+- **Mural:** a photo network with a For you feed, Explore, posts with photos, likes, comments, follow and profiles.
+
+- **Camera (experimental):**
+
+- Take a photo of a place and add a caption.
+
+- Viewing a photo flies your camera to that exact spot.
+
+- Every photo has a thumbnail of its biome, by day or by night.
+
+- **Gallery, Contacts and Settings:** notifications, who can message you, and your bio.
+
+### For servers and admins
+
+- **Banker's Tablet** or `/fbank:admin`: an admin panel for operators and players with the tag `fbank.admin`. It lets you:
+
+- turn each feature on or off;
+
+- set the currency symbol and the opening balance;
+
+- set every fee, price, interest rate and fine, and the 4 account levels.
+
+- **Accounts:** give, take or set a balance, change a player's level, forgive a loan, block an account, view a statement, or delete an account.
+
+- **Economy:** stats with a richest players list, print cash, and reset the settings or the whole economy.
+
+- **Scoreboard:** balances can be copied to a scoreboard for your commands and plugins.
+
+- **Commands:**
+
+- `/fbank:money` shows your balance;
+
+- `/fbank:pay <player> <amount>` sends money;
+
+- `/fbank:bank` opens mobile banking;
+
+- `/fbank:eco <give|take|set> <player> <amount>` is for admins.
+
+- **For other add-ons:** other add-ons can check, charge and pay balances through the `fbank:api` script event.
+
+## Compatible
+
+- The custom screens only apply to Finance Bank's own forms. Other add-ons' forms and every vanilla screen stay untouched.
+
+- No experimental toggles.
+
+- Lag friendly. Interest and installments are worked out when an account is used, and nothing scans the world or the accounts.
+
+- Languages: English, Portugues and Espanol.
+
+- Requires Minecraft Bedrock **1.26.60 or newer**.
+
+## Quick start
+
+1. Craft a **Ban

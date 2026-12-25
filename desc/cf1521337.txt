@@ -1,0 +1,149 @@
+Death Coords Broadcast v2.0.0
+
+Death Coords Broadcast is a lightweight and powerful Minecraft Bedrock script addon that automatically announces player death locations in chat and server logs. When a player dies, their exact coordinates (X, Y, Z), current dimension, and cause of death can be displayed using fully customizable messages.
+
+Since v1.0.0, the addon has evolved into a complete configurable death message system with graphical menus, per-player settings, custom placeholders, advanced formatting support, visibility controls, and persistent saved preferences.
+
+This pack is designed to remain lightweight, multiplayer-friendly, server-safe, and highly compatible with almost all other addons without modifying player.json or core gameplay files.
+
+GRAPHICAL CONFIGURATION MENUS
+
+The addon now includes fully graphical configuration menus for easier setup and customization.
+
+MESSAGE BUILDER
+
+Create fully customized death messages using the graphical Message Builder system.
+
+MESSAGE PRESETS
+
+Select from predefined death message templates for quick setup.
+
+ADVANCED TEXT EDITOR
+
+Use placeholders, color codes, and advanced formatting inside the Advanced Text Editor.
+
+PRIVATE MESSAGE PREVIEW
+
+The new preview system privately sends the formatted message only to the player who changed it.
+
+CUSTOM PLACEHOLDERS & FORMATTING
+
+The addon supports custom placeholders, advanced formatting, and Minecraft style & color codes.
+
+Usage & License
+
+This addon is free to use and free to make personal edits. However, you may not republish or redistribute modified versions of this pack on other platforms or marketplaces without the author's permission. Credit must be given to the original author when sharing or modifying this addon.
+
+WHAT'S NEW IN v2.0.0
+
+Added per-player death message settings!
+
+Added per-player broadcast visibility settings!
+
+Added dynamic property storage so player settings persist between sessions.
+
+Added /dcb:config command.
+
+Added /dcb:visible on command.
+
+Added /dcb:visible off command.
+
+Added /dcb:help command.
+
+Added /dcb:reset command.
+
+Added fallback /scriptevent dcb:config support.
+
+Added graphical configuration menu.
+
+Added graphical Message Builder.
+
+Added Message Presets menu.
+
+Added Advanced Text Editor.
+
+Added private preview after saving or changing death messages.
+
+Preview is now sent only to the player who changed the message.
+
+Added one centralized broadcast visibility toggle inside the main config menu.
+
+Removed duplicate visibility toggles from submenus.
+
+Added support for custom placeholders:
+
+PLAYER, X, Y, Z, DIMENSION, CAUSE, ATTACKER, PROJECTILE
+
+Added compatibility support for older placeholder styles:
+
+{player}, [player], %player%
+
+Added & color code support such as &c, &e, &7, and &r.
+
+Added private death coordinate behavior when visibility is disabled.
+
+Added fallback private message delivery after death.
+
+Added @minecraft/server-ui dependency.
+
+Reworked config system to avoid Minecraft command parser issues.
+
+Added delayed UI opening after /dcb:config.
+
+Updated addon metadata and versions to v2.0.0.
+
+JavaScript syntax validation passed.
+
+Manifest JSON validation passed.
+
+LIST OF FEATURES
+
+Fully compatible with almost all addons!
+
+Automatic death coordinate broadcasting.
+
+Cause-of-death detection.
+
+Attacker and projectile detection.
+
+Per-player custom messages.
+
+Per-player visibility settings.
+
+Graphical configuration menus.
+
+Message Builder.
+
+Message Presets.
+
+Advanced Text Editor.
+
+Private message preview system.
+
+Dynamic property persistence.
+
+Custom placeholders.
+
+Minecraft & color code support.
+
+Private coordinate delivery mode.
+
+Console logging.
+
+Smart fallback tracking.
+
+Realm and server compatibility.
+
+Lightweight performance-friendly scripting.
+
+INSTALLATION
+
+Download the .mcpack or .mcaddon file from the Files tab on this page.
+
+Import it into Minecraft Bedrock.
+
+Activate Death Coords Broadcast in Behavior Packs.
+
+Enable Script API / Beta APIs in Experiments.
+
+Use /dcb:config in-game to open the

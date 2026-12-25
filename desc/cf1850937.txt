@@ -1,0 +1,87 @@
+Warp Elevators
+
+Warp Elevators adds sleek, craftable vertical teleportation pads for survival bases, underground mines, sky islands, and multi-story builds. Stand on any aligned elevator pad and Jump to warp up, Sneak to warp down, or Interact to open the Elevator Console and jump straight to any named floor in your shaft.
+
+- Minecraft Version: Bedrock Edition 1.21.50+ (including 26.60+)
+
+- Experimental Toggles: None required (Achievement-Friendly)
+
+- Multiplayer & Realms: Supported (with Owner-Only floor locks)
+
+- Included Packs: Behavior Pack (BP) + Resource Pack (RP)
+
+Features
+
+- Instant Vertical Warping: Place two or more Elevator Pads directly above or below each other on the same X/Z column. Jump to warp up to the next floor, or Sneak to warp downno redstone wiring, ladders, or water streams needed.
+
+- 3 Balanced Survival Tiers:
+
+- Copper Elevator Links floors up to 32 blocks apart (crafts 2 pads per recipe so you can connect two floors right away).
+
+- Iron Elevator Links floors up to 64 blocks apart.
+
+- Amethyst Elevator Links floors up to 128 blocks apart, ideal for deep deepslate mines and tall towers.
+
+- Direct Floor Selector Console: Interact with any Elevator Pad to view every floor in the vertical shaft sorted from top to bottom and teleport directly to any floor with one tap.
+
+- Custom Floor Naming: Rename each pad (up to 28 characters, e.g., Storage Room, Strip Mine, Roof Garden) so you always know where you are warping.
+
+- Owner-Only Privacy Locks: Lock sensitive floors (like vault rooms or private quarters) to Owner-Only. Locked pads display an amber lock ring on their texture and block unauthorized players from using or modifying them.
+
+- Safe-Arrival Headroom Check: Automatically verifies that there are 2 clear blocks above the destination pad before teleporting, preventing accidental suffocation if a floor is blocked.
+
+- Per-Pad Control Toggles: Independently enable or disable Jump-Up and Sneak-Down on any pad from the console.
+
+How to Use
+
+- Craft & Place: Craft a pair of Copper Elevators and place them at the same X and Z coordinates on different floors (with at least 2 blocks of headroom above each pad).
+
+- Jump to Go Up: Stand on a pad and press Jump to teleport smoothly to the next aligned pad above.
+
+- Sneak to Go Down: Stand on a pad and press Sneak to teleport smoothly to the next aligned pad below.
+
+- Interact for Console: Right-click (or tap/use) a pad to open the Warp Elevator Console, where you can jump directly to any floor in the shaft, rename the current floor, toggle Owner-Only lock, or customize Jump/Sneak controls.
+
+Elevator Tiers & Crafting Recipes
+
+Tier
+Max Vertical Range
+Light Level
+Main Material
+
+Copper Elevator
+32 blocks
+4
+Copper Ingots + Smooth Stone + Ender Pearl
+
+Iron Elevator
+64 blocks
+7
+Iron Ingots + Copper Elevator + Ender Pearl
+
+Amethyst Elevator
+128 blocks
+10
+Amethyst Shards + Gold Ingots + Iron Elevator
+
+All crafting recipes automatically unlock in your Recipe Book as soon as you collect the required materials.
+
+Installation
+
+- Download warp-elevators.mcaddon.
+
+- Open warp-elevators.mcaddon with Minecraft Bedrock Edition (Windows, Android, or iOS) to automatically import both packs.
+
+- In your world's Settings Add-Ons, activate both Warp Elevators BP and Warp Elevators RP.
+
+- Ensure Experimental Gameplay toggles remain OFF (none are required), then load your world!
+
+Compatibility & FAQ
+
+- Are Achievements still enabled? Yes! No experimental toggles are used, so Survival Achievements remain fully active.
+
+- Can I add this to an existing world? Yes. It does not modify terrain generation or vanilla player behavior, so it is safe to add to existing single-player worlds and Realms.
+
+- Do different tiers work together in the same shaft? Yes! Any aligned Copper, Iron, or Amethyst Elevator in the same vertical column can connect, as long as the distance between consecutive pads is within the starting pad's vertical range.
+
+- What happens if a destination floor is blocked? The elevato

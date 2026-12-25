@@ -1,0 +1,27 @@
+Adds several optimizations to your game, resulting in a genuinely massive FPS boost (record: ~32 to ~60 stable FPS in servers)
+
+Unlike other FPS packs, this pack also adds core optimizations rather than simple GPU cuts:
+
+- Entity Culling, does not render all players that aren't visible on screen. Reducing workload on your device.
+
+- Item Culling, dropped items do not render if they are offscree, reducing workload massively.
+
+- XP Orb Optimizations, disables XP orb's complicated color changing calculations an adds culling to reduce workload.
+
+- Player Model Optimization, makes it so the game does not render the inside faces of the player model, in player-count-heavy servers this will matter significantly.
+
+- No Fogs, removes all fog effects so your game doesn't have to render them. This also makes your vision clearer in water and lava.
+
+- Renderer Modifications, changes some things of how Minecraft renders things to squeeze extra FPS, especially terrain rendering.
+
+- Removes Shadows and Particles, this is toggleable using subpacks if you prefer having them on.
+
+- And so much more!
+
+Best part? This is a texture pack. You can use it everywhere. You can also use it along with other packs as it is compatible.
+
+Make sure to reorder this pack's priority to the lowest IF it were to have some compatibility issues with other packs.
+
+Recommended Version: 26.52
+
+ALL RIGHTS RESERVED Yoshihide. You may not allow to use any parts of this pack in your pack without my permit. Personal edits are allowed as long as it is not distributed.

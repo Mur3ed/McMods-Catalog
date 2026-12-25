@@ -1,0 +1,64 @@
+Tired of placing blocks one by one? Builder Tools gives you WorldEdit-style building in Bedrock with one wand and zero commands.
+
+New in 1.2
+
+- Ghost preview: see an outline of the build before a single block is placed. Build it, move it to where you look, or cancel.
+
+- One-tap blueprints: cabin, watchtower, bridge with pillars, and a farm.
+
+- Fair survival: builds use real blocks from your inventory, and Undo gives them back.
+
+- New shapes and tools: tube, cone, pyramid, Line, Stack, Mirror. Undo and Redo up to 20 edits.
+
+- Type /scriptevent bt:showcase to watch a cinematic build demo.
+
+How it works
+
+- Join your world. You get a Builder Wand automatically (or craft one: gold ingot on top of a stick).
+
+- Hit a block with the wand: corner 1.
+
+- Tap another block: corner 2. A green outline shows your area and the menu opens.
+
+- Pick a tool, then pick a block from your own inventory. Done.
+
+Sneak + tap with the wand opens the menu any time (on PC you can also right-click the air).
+
+Tools
+
+- Fill: the whole area with one block
+
+- Walls: four walls around the area
+
+- Hollow box: walls, floor and roof
+
+- Replace: pick a block in the area, then what to swap it for
+
+- Clear: delete everything in the area
+
+- Copy / Paste / Rotate: copy a build, hit a block somewhere else, paste it there
+
+- Sphere / dome and Cylinder / tower: centered on corner 1, with a radius slider and a hollow option
+
+- Undo: take back your last 20 edits, and Redo brings them back
+
+Good to know
+
+- Up to 250,000 blocks per edit. Big edits build over a few seconds so your game doesn't freeze.
+
+- Works in survival and creative. In survival it uses blocks from your inventory (you can turn that off in Settings).
+
+- Each player has their own wand area, copy and undo, so it works in multiplayer.
+
+Changelog
+
+v1.2.0: ghost preview, blueprints, survival block cost, new shapes and tools, 20-step undo/redo, own sounds, showcase command.
+
+v1.1.0: first release.
+
+More from CrafterCreatives
+YouTube: @CrafterCreativesMC | TikTok: @craftercreatives | All our addons and maps: craftercreatives.com
+
+Got an addon idea? We build paid custom addons and credit you: craftercreatives.com/create. Custom maps, from $25: craftercreatives.com/minecraft
+
+Enjoying it? You can support us on Ko-fi. Totally optional, everything stays free.

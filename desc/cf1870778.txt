@@ -1,0 +1,91 @@
+DupeGuard V Advanced Anti-Duplication System
+
+DupeGuard V is a lightweight, script-based anti-duplication add-on for Minecraft Bedrock Edition 1.26+. Designed to help server administrators prevent common item duplication exploits and maintain a fair multiplayer environment.
+
+Features
+
+- Reconnect Dupe Protection
+
+- Tracks player inventory before disconnecting.
+
+- Detects suspicious duplicated items after reconnecting.
+
+- Removes detected excess items when supporting evidence is available.
+
+- Includes protection against rapid disconnect and reconnect exploits.
+
+- Bundle Blocker
+
+- Prevents bundles from being stored in tracked containers.
+
+- Supports regular bundles and colored bundle variants.
+
+- Automatically removes detected bundles.
+
+- Hopper Loop Protection
+
+- Detects suspicious hopper-to-hopper loops.
+
+- Monitors item increases inside connected hopper systems.
+
+- Removes suspicious excess items when no legitimate source is detected.
+
+- Dispenser & Dropper Protection
+
+- Detects connected dispenser and dropper loops.
+
+- Monitors suspicious item generation.
+
+- Removes detected excess items.
+
+- Piston Exploit Protection
+
+- Detects hopper and dispenser loops created through piston activity.
+
+- Detects lecterns moved by pistons.
+
+- Automatically removes detected exploit setups.
+
+- Administrator Alerts
+
+- Sends notifications when suspicious activity is detected.
+
+- Alerts server operators and players with the "dupeguard" tag.
+
+- Provides in-game status information.
+
+- Configuration Commands
+
+Use the following commands to manage protection features:
+
+- /dupe:status View protection status and statistics.
+
+- /dupe:reconnect Toggle reconnect protection.
+
+- /dupe:bundles Toggle bundle blocker.
+
+- /dupe:hoppers Toggle hopper protection.
+
+- /dupe:dispensers Toggle dispenser/dropper protection.
+
+- /dupe:watchLoops Toggle loop monitoring.
+
+- /dupe:lectern Toggle lectern protection.
+
+- /dupe:alerts Toggle administrator alerts.
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.26+
+
+- Minecraft Script API 2.x
+
+- Behavior Pack required
+
+- No Resource Pack required
+
+Developer
+
+Created and maintained by Stiviy.
+
+DupeGuard V Helping keep Minecraft multiplayer environments fair and secure.

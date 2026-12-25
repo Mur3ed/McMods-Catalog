@@ -1,0 +1,7 @@
+This addon adds a new type of tool class item, like Paxels, which is not a fusion of a pickaxe, axe, and shovel into a single item.
+
+Therefore, it does what each of those items does, including creating dirt paths like a shovel and peeling tree trunks like a normal axe.
+
+A paxel has the same efficiency as the material it is made from. It also has the damage of an axe so as not to replace the sword.
+
+The durability is also adapted; in this case, the durability of the paxel is the particularity of the durability of the three items, and the value is fixed afterward: if the axe, pickaxe, and shovel each have 43 durability, the value is multiplied by 3, that is, 129, and then I change the value to 130 or 150, so as not to eliminate the original durability of the items.

@@ -1,0 +1,35 @@
+Colossus Craft V1
+
+Based on the classic PlayStation 2 game Shadow of the Colossus, Colossus Craft brings giant, block-built colossi to your Minecraft Bedrock Overworld. Track down hidden ancient sanctuaries, scale massive moving stone bodies, and strike their glowing weak points in vertical boss battles.
+
+V1 introduces the first Colossus and its hidden Sanctuary with more colossi planned for future updates.
+
+How to Play
+
+1. Forge the Ancient Sword: Craft the Ancient Sword on a Crafting Table using the recipe shown in the image.
+
+2. Track the Sanctuary: Once the Ancient Sword is in your inventory, the Colossus Sanctuary will generate naturally on the horizon in an open biome. Use the sword to fire a blue light beam showing the direction and distance.
+
+3. Awaken the Colossus: Approach the Sanctuary while holding the Ancient Sword to bring the dormant giant to life. Watch out for heavy club slams and crushing footsteps.
+
+4. Climb and Strike: Scale the green moss blocks on the Colossus's body it slows down as you climb until you reach its glowing blue vital point, then attack it with the Ancient Sword to defeat it.
+
+Key Features
+
+Animated Block-Built Colossus: Fully constructed out of blocks with walking animations, heavy club slam attacks, shockwaves, and dynamic terrain awareness.
+
+Natural Sanctuary Generation: Automatically spawns at a distance in open biomes once you craft the Ancient Sword, clearing space around the arena.
+
+Ancient Sword Mechanics: Fires a tracking light beam, awakens dormant colossi, breaks vital points, and grants mild regeneration and fall protection while held.
+
+Custom Battle Soundtrack: Looping orchestral battle music that plays dynamically while fighting nearby and stops automatically if you leave or defeat the Colossus.
+
+Progression Reset: Use /scriptevent colosso:reset if you want to restart the hunt in the same world.
+
+Installation & Requirements
+
+Minecraft Bedrock Edition 1.21.40+
+
+Activate both the Behavior Pack and the Resource Pack in your world settings (required for custom textures, translations, and battle music).
+
+No Experimental Toggles required.

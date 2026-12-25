@@ -1,0 +1,43 @@
+# OreLocater for MCBE
+
+**By ambush sans**
+
+Stop strip-mining in the dark! **OreLocater** adds a balanced, survival-friendly handheld scanner to Minecraft Bedrock Edition that locates nearby ores and custom modded blocks using a clickable UI menu, 3D positional audio chimes, and through-wall glowing beacon beams.
+
+### Key Features
+
+* **Clickable Ore Selection UI:** Right-click (or use) any Ore Locater to open a clean selection menu featuring **Coal, Copper, Iron, Gold, Redstone, Lapis Lazuli, Diamond, Emerald, Nether Quartz, Nether Gold, and Ancient Debris**.
+
+* **Through-Wall Block Glow & Beacon Beams:** Once you pick a target, every matching block within a **30-block radius** is wrapped in a **color-matched glowing shell** with a **vertical beacon beam** shining straight through solid stone, deepslate, and netherrack for 8 seconds.
+
+* **3D Directional Audio Pings:** Each detected vein emits spatial sound chimes directly from its hidden coordinates so you can track ores by ear.
+
+* **12 Wood Variants:** Craft your Ore Locater using **any of the 12 Minecraft wood types** (Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Bamboo, Crimson, Warped, and Pale Oak), each with its own custom wood-handled pixel-art texture!
+
+* **Full Modded Ore & Block Compatibility:** Works out of the box with other add-ons using built-in slash commands.
+
+### Crafting Recipe
+
+Craft any wood variant on a standard **33 Crafting Table**:
+
+* **Top Row:** Iron Ingot | Glass Pane | Iron Ingot
+
+* **Middle Row:** Redstone Dust | Redstone Dust | Redstone Dust
+
+* **Bottom Row:** Wooden Planks *(any type)* | Iron Ingot | Wooden Planks *(any type)*
+
+### In-Game Commands
+
+* `/orelocater:add <namespace:block_id>` Register any vanilla or custom modded ore/block into the Ore Locater menu with full block autocomplete.
+
+* `/orelocater:remove <namespace:block_id>` Remove a custom target from the menu.
+
+* `/orelocater:list` View the current scan range and all active vanilla and custom targets.
+
+* `/orelocater:range <1-64>` Adjust the scan radius in blocks (default: **30 blocks**).
+
+### Installation
+
+1. Download and open **OreLocater_v1.1.2.mcaddon** to automatically import both the Behavior Pack and Resource Pack.
+
+2. Activate both **OreLocater BP** and **OreLocater RP** in your world settings (Minecraft Bedrock **1.21.50+** supported, no Experimental toggles needed)

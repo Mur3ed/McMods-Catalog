@@ -1,0 +1,41 @@
+What it does
+SepWorks Ragdoll adds fake players to your world lifelike stand-in dummies with a name, a Steve or Alex skin, and a full inventory you can fill. Summon one with a chat command, give it orders, and it will walk, jump, crouch, look, attack, and use items for you. It is perfect for testing farms and traps, staging scenes and screenshots, keeping a friend's spot warm in multiplayer, or just having a companion that follows your orders.
+Features
+
+- Summon fake players with any name and a Steve or Alex skin, with a spawn egg included.
+
+- Simple chat commands: type !player in chat to see every command, or use /player the same way.
+
+- Full action set: move (forward, back, left, right, follow, or walk to coordinates), jump, crouch/sneak, look at you or at coordinates, hit/attack once or continuously, and right-click/use items.
+
+- Management UI: sneak and interact with a fake player to open its menu manage its inventory and equipment, toggle crouch, jump, attack, use, look, stop all actions, or despawn it.
+
+- Fake players carry a real 36-slot inventory with equipment slots: give them armour, tools, and blocks, and take items back with the drop command.
+
+- Native command support: /scriptevent sepworks:player works the same as the chat commands.
+
+- No Beta APIs or experimental toggles required; runs on stable Script APIs.
+How to use
+
+- Enable the addon in your world (behaviour pack and resource pack together).
+
+- Type !player spawn Alex in chat to summon a fake player named Alex (or !player spawn to get a random name). Add steve or alex after the name to pick the skin.
+
+- Type !player list to see every active fake player.
+
+- Order it around: !player Alex move forward, !player Alex jump, !player Alex crouch, !player Alex look me, !player Alex hit, !player Alex use.
+
+- Sneak and tap a fake player to open its management menu, equip it from your inventory, or despawn it.
+
+- Remove it when done: !player Alex despawn, or !player Alex drop to make it drop everything it carries first.
+Compatibility
+
+- Works on Minecraft Bedrock 26.50 and 26.40.
+
+- No Beta APIs, experimental toggles, or cheats required for the chat commands.
+
+- Works in single-player and multiplayer; fake players exist in the Overworld, Nether, and The End.
+
+- Pairs well with any survival world it adds no new blocks or items to your inventory.
+
+- License: MIT. Distribution: Allow distribution to 3rd party.

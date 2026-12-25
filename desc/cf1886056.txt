@@ -1,0 +1,43 @@
+GunScripts - Bedrock Gun System
+
+A complete firearms system for Minecraft Bedrock 1.21, built with behavior pack scripts and a resource pack. No vanilla item is replaced.
+
+Features
+
+- 132 custom items - 44 weapons in 3 quality tiers, each with its own icon and 3D first person model
+
+- Quality tiers - Common, Advanced and Elite scale damage x1.00 / x1.25 / x1.55 and fire rate
+
+- Ammo system - iron nuggets for standard rounds, gold nuggets for premium rounds with bonus damage
+
+- Full auto toggle - tap once to spray, tap again to stop
+
+- Charge shot - crouch up to 2 seconds to build up to x2.5 damage, with an on screen charge bar
+
+- Particle scope - press the aim key to aim, the scope is drawn entirely out of particles
+
+- Layered audio - per weapon class gunshot, metal tail, shell casing ping, headshot and kill stingers, rising hit pitch on combos
+
+- Rich particles - muzzle bloom, spark burst, impact ring, colored tracers and a colored headshot burst
+
+- Burn damage over time - the flamethrower ignites targets for 8 seconds with per second damage and continuous flame and smoke
+
+- Distance falloff, headshot multiplier, burst fire and a HUD ammo counter
+
+Requirements
+
+Minecraft Bedrock 1.21.x, tested on 1.21.130 on Windows. Beta APIs must be enabled in the world settings, otherwise the scripts will not load and the guns will do nothing.
+
+Installation
+
+- Download the .mcaddon file and open it. The game imports both the behavior pack and the resource pack.
+
+- Create or edit a world, then enable the behavior pack GunScripts and the resource pack GunScripts Particles.
+
+- Turn on Beta APIs in the Experiments section of the world settings.
+
+- Join the world. The chat shows a load message and all 132 guns are given to you automatically.
+
+How to play
+
+Right click to fire. Full auto weapons are toggle based: click once to start spraying, click again to stop. Crouch to build charge damage. Press the aim key for the particle scope. Iron nuggets are standard ammo, gold nuggets are premium ammo. Every player in a multiplayer world needs this same pack installed on their own client.

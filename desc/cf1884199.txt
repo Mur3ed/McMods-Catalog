@@ -1,0 +1,115 @@
+iNova: a working phone for Minecraft Bedrock
+
+Version 1.0.0 Minecraft Bedrock 1.21.80+ Behavior pack + Resource pack Singleplayer & multiplayer
+
+iNova adds a working smartphone to Minecraft. Right-click the phone and a full home screen opens with ten apps: messaging, a social network, GPS, a calculator, notes, music and more. The whole thing runs on Bedrock's built-in scripting, so you need no experimental toggles and no extra downloads.
+
+Getting the phone
+
+- You get one automatically the first time you join a world.
+
+- You can also craft it in a crafting table: iron ingots around the edge, a glass pane in the center, and redstone in the bottom middle (33 grid).
+
+- Commands work too: /give @s nova:phone or /scriptevent nova:give.
+
+- Hold the phone and right-click to open it. A hint on your screen reminds you.
+
+Controls
+
+While the phone is open, your mouse cursor is free, so you just click apps. The keyboard works too: Arrow keys / Tab to move, Enter to open, Esc to lock the phone. The home screen also shows these controls.
+
+Apps
+
+Messages
+
+- Send messages to any online player: pick New message, choose a player, type your text.
+
+- Add an emoji from a built-in dropdown, or type shortcodes like :fire: or :sob:.
+
+- Inbox with unread markers, a red badge on the home screen, reply, delete and clear all.
+
+- A chat alert and sound tell you when a message arrives (the sound can be turned off).
+
+- The built-in Emoji codes page lists every shortcode.
+
+Contacts
+
+- See who's online and message them, or share your coordinates in one tap.
+
+Snapgram (social media)
+
+- A shared feed for everyone on the world, newest posts first. Scroll with the mouse wheel or Down arrow.
+
+- Tap + New post to add a title and caption.
+
+- Attach a photo card: a snapshot of your surroundings with a picture thumbnail (day, night, cave, storm, Nether or End). The details are dimension, time, weather, nearby players and mobs, and the item you're holding.
+
+- Coordinates on the photo are off by default, so you can protect your base location.
+
+- Like posts, comment, jump to the next/previous post, and delete your own posts.
+
+- Other players get alerts when someone posts, likes or comments. The feed keeps the latest 60 posts.
+
+Maps & GPS
+
+- See your current coordinates and dimension.
+
+- Save up to 30 named waypoints.
+
+- Track a waypoint: an on-screen arrow, distance and compass direction guide you there, and tracking stops when you arrive.
+
+Weather
+
+- Shows clear, rain or thunderstorm in the Overworld, and tells you when a dimension has no weather.
+
+- It starts as "Unknown" and learns the weather the next time it changes.
+
+Clock
+
+- In-game time, day count, moon phase, and whether it's night (monster time).
+
+Calculator
+
+- A tap-button keypad with digits, decimal point, + ^, toggle, backspace, clear and equals. Chained calculations work.
+
+Notes
+
+- Up to 20 notes, each with a title and text.
+
+- Edit them, add a line to build longer notes, or delete them.
+
+Music
+
+- Plays 12 music discs just for you, with a stop button.
+
+Flashlight
+
+- Toggles night vision so you can see in caves and at night.
+
+Settings
+
+- 6 colour themes, notification sound on/off, an on-screen coordinates display, and an About page.
+
+Emoji support
+
+100 shortcodes turn into emojis in messages, Snapgram posts and comments, and notes. For example :sob: , :fire: , :skull: , :100: , :clown: , :tnt: , :gem: , :zombie: . Codes the phone doesn't know stay as plain text.
+
+Multiplayer & saving
+
+- Messages and Snapgram posts work between players on the same world.
+
+- Your notes, waypoints, inbox and settings save with the world and belong to you.
+
+Installation
+
+- Open the .mcaddon file and Minecraft imports both packs.
+
+- Create or edit a world and turn on both the behavior pack and the resource pack.
+
+- Load in, grab your phone and right-click it.
+
+Good to know
+
+- Emojis use your device's font, so a few may look different or show as a box.
+
+- Photos are snapshot cards, not real screenshots. Add-ons can't capture the sc

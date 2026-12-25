@@ -1,0 +1,23 @@
+showcase:
+
+note: it may not work on servers that has a block other than vanilla blocks.
+
+basically custom block wont work unless you add it yourself on 'blocks.json'
+
+id suggest that you should use simple graphic to make the entity shades matches the block shades.
+
+options ( subpacks ):
+
+1.0 = fully block shades
+
+0.9
+
+0.1
+
+0.0 = no block shades
+
+comparison
+
+1.0:
+
+0.0:

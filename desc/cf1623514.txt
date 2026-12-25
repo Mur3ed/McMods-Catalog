@@ -1,0 +1,131 @@
+Bedrock Performance Suite
+
+Bedrock Performance Suite is an all-in-one performance and server management toolkit for Minecraft Bedrock Edition.
+
+It is designed to help server owners reduce unnecessary entity load, monitor server performance, automate cleanup tasks, and diagnose possible sources of lag all directly from an in-game operator panel.
+
+Main Features
+
+Performance Monitoring
+
+- Approximate TPS monitoring
+
+- Adaptive monitoring frequency
+
+- Entity accumulation detection
+
+- Per-player area scanning
+
+- Recent performance samples
+
+- Full diagnostic mode for loaded dimensions
+
+Automatic Mob Control
+
+- Automatically reduces excessive hostile mob accumulation
+
+- Progressive cleanup to avoid sudden performance spikes
+
+- Configurable mob limits
+
+- Event Mode allows administrators to temporarily disable automatic mob cleanup
+
+- Optional farm-animal control
+
+Smart ClearLag
+
+- Automatic dropped-item cleanup
+
+- Smart mode: cleans only when the configured item threshold is exceeded
+
+- Timed mode: performs cleanup at configurable intervals
+
+- Countdown warnings before cleanup
+
+- Manual cleanup option
+
+- Cleanup statistics
+
+Protected Items
+
+Server administrators can create their own protected-item list.
+
+Protected items are never removed by Smart ClearLag.
+
+Items can be added:
+
+- Directly from the item held by an operator
+
+- Manually using an item identifier
+
+Automatic protection options are also available for important items, custom-named items, equipment and other valuable items.
+
+XP & Projectile Cleanup
+
+- Automatic XP orb cleanup
+
+- Automatic abandoned projectile cleanup
+
+- Independent on/off controls
+
+- Safe limits and progressive processing
+
+Entity Protection
+
+The optimizer is designed to avoid removing important entities such as:
+
+- Players
+
+- Tamed pets
+
+- Named entities
+
+- Villagers
+
+- Golems
+
+- Armor stands
+
+- Bosses
+
+- Protected entities
+
+- Custom add-on entities
+
+Operator Control Panel
+
+Administrators can access the complete configuration panel in-game using a clock while sneaking.
+
+The panel includes:
+
+- Automation settings
+
+- Smart ClearLag settings
+
+- Monitoring and alerts
+
+- Recent samples
+
+- Full diagnostics
+
+- Entity protection
+
+- Cache management
+
+- Cleanup statistics
+
+Designed for Servers
+
+Bedrock Performance Suite distributes heavier operations across multiple ticks instead of processing everything at once.
+
+Its monitoring system automatically reduces its own workload when server performance decreases, helping prevent the optimizer itself from becoming another source of lag.
+
+Every automatic system can be enabled or disabled independently, making it suitable for survival servers, SMPs, events and heavily customized Bedrock worlds.
+
+Important
+
+This add-on uses only a Behavior Pack.
+
+No Resource Pack is required.
+
+Automatic cleanup features are configurable. Server owners should review the default settings before using the add-on on an existing production world.

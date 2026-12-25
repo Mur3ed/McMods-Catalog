@@ -1,0 +1,33 @@
+Your villagers and wandering traders can't die
+
+Villagers and wandering traders take no damage at all: no zombies, no skeletons, no fire, no lava, no falls, no drowning, no TNT, no stray arrows. A zombie can't kill a villager, so it can't turn one into a zombie villager either your trading hall stays alive through every night and every raid. That's the whole add-on: one small script, no experiments. Achievements stay on: stable Script API only. Made for Realms, dedicated servers and local worlds.
+
+What it does
+
+- Villagers take no damage from any source: mobs, fire, lava, falls, drowning, TNT, arrows.
+
+- Wandering traders are protected the same way.
+
+- Everything else is untouched, and it doesn't change the mobs' files, so other add-ons that change villagers still work.
+
+- /kill still clears one, so an operator can remove a villager when needed.
+
+- Lightning still turns a villager into a witch, as in the normal game: that is a change of mob, not damage, so the stable API can't stop it.
+
+Commands
+
+- /sepworks:villagers shows who is protected right now.
+
+- /sepworks:villagersconfig lists the settings, or changes one to a number (operators). Settings are saved in the world: villagers, traders, allowKillCommand (booleans as 1 or 0).
+
+- /sepworks:villagersconfigtext changes a setting to a word, like on or off (operators).
+
+How it is built
+
+Script API only: @minecraft/server 2.6.0, stable. Commands are real slash commands, so they show in the chat's command list. Data is stored in the world, so it moves with the world.
+
+Install
+
+Open the .mcaddon, then add the behaviour pack to your world, or put it in your server's behavior_packs folder and list it in world_behavior_packs.json. Needs Minecraft 1.26.10 or newer.
+
+Not affiliated with Mojang or Microsoft.

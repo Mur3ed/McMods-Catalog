@@ -1,0 +1,23 @@
+Senja InvSee lets server operators view and manage any player's inventory in multiplayer right from inside the game.
+
+Features
+
+- View another player's full inventory: main inventory, hotbar, armor and shield
+
+- Move items around in real time changes apply instantly
+
+- Player search by name, with match highlighting
+
+- Works in multiplayer, on servers and Realms
+
+- No experimental features required
+
+- Supports custom items, custom names and enchantments
+
+How to use
+
+Give yourself the Inventory Viewer item (operator only):
+/give @s senjacraft:inventory
+Then use the item. Or run the command:
+/invsee [player]
+A menu opens showing the target player's inventory.

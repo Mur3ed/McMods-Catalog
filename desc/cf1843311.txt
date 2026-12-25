@@ -1,0 +1,93 @@
+Mystical Addon
+
+Grow your resources. Plant seeds of iron, diamond, netherite, blazes, endermen and many more, and harvest their essences to craft the real thing.
+
+About this project
+
+Mystical Addon is an unofficial Bedrock port of the Java mods Mystical Agriculture and Mystical Agradditions by BlakeBr0. Both mods are open source under the MIT License, which allows this port.
+
+DiomarBR made it independently. BlakeBr0 has no part in it and has not endorsed it. If something breaks, post it in the comments here, not on the original mod's pages.
+
+Features
+
+- Essences in 6 tiers: Inferium, Prudentium, Tertium, Imperium, Supremium and Insanium, from ores found in the Overworld, the Nether and the End.
+
+- 65 seeds for ores, gems, mobs and the elements. 10 of them use Meka Addon materials.
+
+- Infusion Altar with 8 pedestals, where seeds are made.
+
+- Essence Farmland, which gives extra seeds and essence, plus Growth Accelerators and fertilizers.
+
+- Soul Jars and the Soulium Dagger for mob seeds, and Experience Capsules.
+
+- Machines, all with upgrades: Essence Furnace, Seed Reprocessor, Soul Extractor, Harvester, Soulium Spawner, Enchanter (with an XP bar) and Tinkering Table.
+
+- Essence gear in 6 tiers: swords, pickaxes, axes, shovels, hoes, sickles, scythes, paxels, staffs, bows, crossbows and armor.
+
+- 52 augments: flight, step assist, area mining, speed, strength, night vision and more.
+
+- Awakening Altar and Essence Vessels for awakened supremium gear.
+
+- Garden Pots with their own screen. Put the soil and the seed in and they harvest by themselves. The hopper version sends the harvest down.
+
+- In-game manual with a full recipe book, search and every enchantment recipe.
+
+How this port differs from the original
+
+This is not a copy of the Java code. Every system was rewritten from scratch for Bedrock with the Script API. Some things are different because Bedrock works in another way, and some are new.
+
+New in this port
+
+- Garden Pots: in the Java version, pots come from a separate mod. Here they are built in, with their own model, recipe and a chest-style screen with a 3x3 output.
+
+- Meka Addon compatibility: 10 extra seeds give Meka Addon materials. Machines also accept energy and items from other Bedrock tech addons.
+
+- Recipe book inside the manual, with search, "how to make" and "used in" for every item, plus a chapter that lists every enchantment and how to get it.
+
+- Enchanter XP bar that shows how much experience is stored.
+
+Not included
+
+- Seeds and cruxes for materials from other Java mods.
+
+- Molten buckets and other items that only work with other Java mods.
+
+- The Mystical Customization config mod.
+
+- Essence fishing rods, because Bedrock items can't cast a fishing line.
+
+- The 3 Luck augments, because Bedrock has no Luck effect.
+
+- The Sweeping Edge enchantment, because it doesn't exist on Bedrock.
+
+Works differently
+
+- Flight and step assist are done by script, not by the game's own flight.
+
+- Mystical Enlightenment and Soul Siphoner are stored on the item and shown in its tooltip, because Bedrock has no custom enchantments.
+
+- Fortune on the addon's ores is added by script, using the same formula as vanilla.
+
+- The Infusion Crystal is returned whole after crafting.
+
+- Essence Farmland doesn't dry out or get trampled.
+
+- Animated flowers (Coral, Dye) animate on the crop block but not in pots or item icons.
+
+- Armor has no extra toughness, because custom Bedrock items don't support it.
+
+- Crafting a higher-tier tool keeps the wear, augments and enchantments of the old one. Bedrock has no crafting event, so they move over when the new item reaches your inventory.
+
+Getting started
+
+- Mine Inferium ore and collect Inferium Essence.
+
+- Open the manual (book + Inferium Essence), or use /mysticb:receitas to look up any recipe.
+
+- Craft an Infusion Altar and 8 pedestals, then infuse your first resource seeds.
+
+Compatible
+
+- No experimental toggles.
+
+- Machine screens use modifications only and are routed by their own titles. Oth

@@ -1,0 +1,52 @@
+PPR Mob Stacker & Drop Optimizer reduces entity clutter and improves world performance while preserving normal gameplay. Auto Collection Of Broken Blocks And Mob Stacking To Reduce Lag.
+
+FEATURES
+
+Automatically combines compatible nearby mobs into stacks
+Supports base-game mobs
+Keeps babies and adults in separate stacks
+Excludes tamed and leashed mobs from automatic stacking
+Displays clean holograms showing the mob type and stack amount
+Configurable mob-stacking radius
+Configurable mob hologram text
+Configurable stacked-mob death behavior
+Custom merge animation with a bubble-pop sound
+Crouch and interact with a stacked mob to open the Stack Manager
+Split a chosen amount into a new separate stack to allow breeding
+Splitting 1 releases an individual mob
+Split stacks remain separated for 30 seconds to prevent immediate remerging
+Merge Nearby option instantly recombines compatible mobs
+Breeding support by splitting individual animals from a stack
+
+ITEM AND DROP OPTIMIZATION
+
+Automatically combines matching dropped items
+Reduces loose item entities and world clutter
+Automatically collects supported mined drops when inventory space is available
+Configurable item combination and display ranges
+Customizable item holograms
+Add, remove, and view items excluded from stacking
+Fast stacking mode for improved performance
+
+XP OPTIMIZATION
+
+Merges and batches XP orbs
+Preserves earned XP while reducing the number of active orb entities
+Optimizes XP produced by stacked mobs
+
+SETTINGS AND INTERFACE
+
+Custom Ace of Spades settings card
+Settings card is given only on a players first join
+Separate controls for the Item Stacker and Mob Stacker systems
+Enable or disable individual systems
+Built-in add-on guide with controls, feature explanations, and breeding instructions
+Custom behavior-pack and resource-pack icons
+
+QUICK CONTROLS
+
+Use the Ace settings card to open the control center
+Crouch and interact with a stacked mob to open its Stack Manager
+Select Split Stack and enter an amount to create a separate stack
+Split 1 twice when you need two individual animals for breeding
+Select Merge Nearby to recombine compatible mobs immediately

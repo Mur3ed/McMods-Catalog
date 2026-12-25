@@ -1,0 +1,39 @@
+Senja Realm Radar
+
+A live radar-style minimap for Minecraft Bedrock. It shows the terrain, entities and your surroundings in real time, right on your screen so you always know what is around you, even before you can see it.
+
+Features
+
+- Live minimap a real-time, responsive minimap that renders the world around you as you move.
+
+- Rotating display the map can rotate with your view, with a compass for orientation.
+
+- Multiple styles several rendering styles, circular or rectangular views, and extensive customization: zoom, render distance, frame rate, entity rendering and more.
+
+- Entity tracking nearby players and mobs show up as indicators on the map.
+
+- Realm Atlas craft a Realm Atlas (8 empty maps around a writable book) to open a large full-screen map of the Overworld, the Nether and the End.
+
+- Bad Apple easter egg run /function start_bad_apple to play the classic animation on your map (/function stop_bad_apple to stop it).
+
+How to use
+
+- Mobile: sneak and tap the X button to hide the minimap.
+
+- PC: sneak and press F8 to toggle the minimap.
+
+- Console: not available yet.
+
+- Open the settings with the /configuration command (needs Kamii's Script Configuration, see Requirements).
+
+Requirements
+
+- Minecraft Bedrock 1.21.0 or newer (Windows, Android, iOS).
+
+- UI Queue and Kamii's Script Configuration are required for the minimap to display and for the settings menu to work.
+
+- Enable the Beta APIs experimental toggle when you create the world.
+
+Disclaimer
+
+This add-on is experimental and can use a lot of RAM on some devices; it has not been tested on low-end devices. If the world becomes unplayable, close and reopen it.

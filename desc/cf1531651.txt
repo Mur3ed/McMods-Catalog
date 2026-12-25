@@ -1,0 +1,151 @@
+New in version 2.0:
+
+PASSIVE UPGRADES
+
+- Soul Drain (P1): now leaves a wisp trail on the target on every hit.
+
+The visual sells the soul-leech concept dark endrod + wax particle.
+
+- Void Slash (P2): added a localized portal sound at the strike point
+
+when lightning triggers. The crack of the void now has a sound cue.
+
+- Ender Pulse (P3): kill now triggers an ascending wisp particle
+
+(soul departing upward) + action bar confirmation message.
+
+Previously silent now you know you healed.
+
+SKILL IMPROVEMENTS
+
+Void Burst (right-click):
+
+- Action bar now says "void finds no prey in range" instead of generic
+
+"no mobs" message when nothing is in range.
+
+- Added stare sound mid-burst for a second audio layer.
+
+Void Collapse (S1):
+
+- Added a second endermen.portal sound at frame 6 for layered audio.
+
+- Action bar now uses "crushed" phrasing for flavor.
+
+Void Dash (S2):
+
+- Added wax_particle to the rift trail (previously only endrod).
+
+- Added endermen.portal sound at landing for audio completeness.
+
+- Added burstBWT at landing point for visual impact.
+
+Void Blink (S1b):
+
+- Added landing sound: endermen.portal at 0.8 pitch for depth.
+
+- Action bar now says "Ripped X blocks through the void".
+
+Awakening (H0):
+
+- Each affected mob now gets a ringBWT on impact (was missing).
+
+- Action bar message now reads "The blade stirs with ancient fury".
+
+- Window expiry message updated: "the blade sleeps again".
+
+Ender Cataclysm (H1):
+
+- Added endermen.stare sound at t=8 for ominous pre-flash audio.
+
+- Added particleSphere at detonation for visual finale.
+
+- Added second explosion sound at detonation.
+
+- Action bar now says "Judgment struck X mobs".
+
+Phantom Shroud (H2):
+
+- Fade-out message added: "Phantom Shroud faded shadow returns"
+
+so the player knows exactly when it ends.
+
+- Action bar activation message now reads "Body dissolves into shadow".
+
+> *A blade forged from the darkest energy of The End. Wield it, and the void answers.*
+
+About
+
+The **Endbringer Sword** is a custom weapon addon that adds a powerful, skill-based sword with passive abilities, cooldown-driven active skills, and a hold-charge Awakening system all built entirely in script without any third-party mod framework.
+
+Featuring **8 unique abilities**, particle effects in blue/white/purple void tones, and a 20-second charge ultimate with branching window skills, this sword is designed for players who want depth and spectacle in combat.
+
+2.0:
+
+I APOLOGIZE TO EVERYONE FOR THE ERRORS IN PREVIOUS VERSIONS THAT MADE IT UNUSABLE. BUT I GUARANTEE THAT THIS PROBLEM WILL NO LONGER OCCUR WITH THIS 2.0 UPDATE.
+
+In game:
+
+1.0.2:
+
+## v1.0.2 Java PvP Integration
+
+Endbringer v1.0.2 adds full compatibility with **Java PvP Core** (by YT/PA).
+
+The Endbringer Sword now registers with the Java PvP system via item tags,
+
+enabling a proper attack cooldown and damage value in PvP combat.
+
+endbringer_sword 1.05s
+
+Requirements
+
+- **Java PvP Core v1.1** must be installed and loaded **before** this addon.
+
+- Load order: Java PvP Core BP Endbringer BP (resource packs)
+
+- If Java PvP Core is **not** installed, this addon runs as standard
+
+Bedrock Edition combat with no cooldown system
+
+Link: DOWNLOAD JAVA PVP CORE
+
+## Stats
+
+| Damage | **+9** |
+
+| Durability | **2500** |
+
+| Enchantable | (Sword slot) |
+
+| Repairable | (with another Endbringer Sword) |
+
+| Glint | |
+
+Skills Overview
+
+Passives trigger on every hit
+
+| Skill | Effect |
+
+| **Soul Drain** | Applies Wither II (3s) to the target on every hit |
+
+| **Void Slash** | 30% chance to strike the target with lightning |
+
+| **Ender Pulse** | Killing a mob restores 1.5 hearts |
+
+Right-Click Void Burst *(CD: 8s)*
+
+Detonates a 3-layer particle sphere of blue/white/purple void energy around the player.
+
+Deals **8 magic damage** to all mobs within **5 blocks**.
+
+Sneak Skills *(Hold Shift)*
+
+S1 Void Collapse *(Hold Shift 3s, CD: 10s)*
+
+Release Shift after 3 seconds to trigger a void shockwave:
+
+- **AoE 10 magic damage** to all mobs in 8 blocks
+
+- Applies **Blindness** a

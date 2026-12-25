@@ -1,0 +1,31 @@
+Feather Lifesteal
+
+A lightweight, simple, easy to use Lifesteal addon for your Lifesteal server.
+
+BETA APIS IS REQUIRED TO USE THE ADDON!
+
+Configuration
+
+Do /lifestealconfig in chat to open the configuration menu
+
+Max hearts
+
+Set the maximum amount of hearts people can gain
+
+Hearts after Revive
+
+Set the hearts players get after getting revived
+
+Commands
+
+/withdraw: Withdraw hearts
+
+/revive (OPERATOR): Revive players
+
+/lifestealconfig: Open configuration menu
+
+Apple of Life
+
+Players can revive other players using this
+
+Change the recipe in recipes/apple_of_life.json

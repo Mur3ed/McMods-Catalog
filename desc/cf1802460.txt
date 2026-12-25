@@ -1,0 +1,125 @@
+# Don't Press The Button
+
+**A big red button. Place it. Press it. Regret it.**
+
+Press the button and a random, completely harmless chaos event runs for 20-30 seconds: cows fall from the sky, a UFO abducts a cow, penguins start a flash mob, meteors streak down. The more you press, the more worked up the button gets - **until press 40, when it has a big, harmless meltdown and falls asleep.**
+
+Built for short, clip-worthy moments in **singleplayer, multiplayer and Realms** on **Windows, Android and iOS**. Uses only stable scripting APIs - **no experimental toggles, no Beta APIs**.
+
+## How to play
+
+- Every player gets a **Button** item on first join. Craft more: **stone button + red dye**.
+
+- Right-click / tap with the item to place the button. Right-click / tap the button to **press** it (punching works too).
+
+- Each press: a click, a squash animation, and one random event a second later (max 2 events at once, 3-second cooldown).
+
+- A sidebar scoreboard, **Button Pressers**, counts presses per player.
+
+- The button is invulnerable, never moves, never despawns. Several buttons work independently.
+
+## Moods
+
+| Presses | Mood | Look |
+
+|---|---|---|
+
+| 1-5 | Smug | bright red, slow bob |
+
+| 6-15 | Nervous | paler, fast shake |
+
+| 16-24 | Begging | pink and wet, trembling, squashed |
+
+| 25-39 | Furious | dark red, puffed up, steam puffs |
+
+| 40 | Finale | countdown, rises, spins, pops - then sleeps with "Zzz" for 60 s and resets |
+
+Press 25 always triggers the **Meteor Shower**.
+
+## The 20 events
+
+1. **Cow Rain** (tier 1)
+
+2. **Item Roulette** (tier 1)
+
+3. **Creeper Hiss Prank** (tier 1)
+
+4. **Confetti Blast** (tier 1)
+
+5. **Moon Gravity** (tier 1)
+
+6. **Swap Places** (tier 2)
+
+7. **Sudden Midnight** (tier 2)
+
+8. **Speed Zoomies** (tier 2)
+
+9. **Chicken Disco** (tier 2)
+
+10. **Fake Update Prank** (tier 2)
+
+11. **TNT Chickens** (tier 3)
+
+12. **Meteor Shower** (tier 3)
+
+13. **Mob Selfie** (tier 3)
+
+14. **Big Bounce** (tier 3)
+
+15. **Everyone Floats** (tier 3)
+
+16. **Rubber Duck Parade** (tier 1)
+
+17. **Special Delivery** (tier 1)
+
+18. **Penguin Flash Mob** (tier 2)
+
+19. **UFO Abduction** (tier 2)
+
+20. **Jelly Jamboree** (tier 3)
+
+Tier 1 = cute, tier 2 = silly, tier 3 = dramatic. The button picks from higher tiers as it gets angrier.
+
+## Six custom animated entities
+
+Rubber Duck, Disco Penguin (party hat + sunglasses), Tiny UFO (glass bubble, chasing lights), Delivery Drone, Jelly (4 flavours) and the **Meteor** (a big tumbling rock with glowing cracks, a flame trail, a ground warning ring and a title announcement).
+
+## Harmless by design
+
+- Explosions never break blocks (and nearby players, pets and mobs get brief damage protection).
+
+- Nothing edits the world. Every spawned entity is tagged and removed when its event ends; leftovers are swept on world load.
+
+- Meteors never land within 5 blocks of a player; TNT Chickens spawn at least 6 blocks away.
+
+- Time of day, effects and items given are all temporary or harmless.
+
+## Install
+
+1. Download **DontPressTheButton-1.2.0.mcaddon**.
+
+2. Open it with Minecraft: **Windows** - double-click it. **Android** - tap it in Files/Downloads and choose Minecraft. **iOS/iPadOS** - tap it in Files, then Share -> Minecraft.
+
+3. Create or edit a world -> **Add-ons** -> switch on **both** "Don't Press The Button" packs (the behavior pack pulls in the resource pack automatically).
+
+4. Turn **Cheats** on only if you want the test commands. No Experiments are needed.
+
+5. Multiplayer / Realms: add the packs to the world on the host or Realm; players download the resource pack automatically.
+
+## Requirements
+
+- Minecraft **Bedrock Edition 26.60 or newer** (uses `@minecraft/server` 2.11.0, stable).
+
+- Works with all Experiments switched **off**.
+
+## Test commands (cheats on)
+
+`/scriptevent dpb:presses <0-39>` - set the nearest button's count/mood
+
+`/scriptevent dpb:event <1-20>` - run one event
+
+`/scriptevent dpb:finale` - trigger the finale
+
+`/scriptevent dpb:reset` - reset the button
+
+`/scriptevent dpb:give

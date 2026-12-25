@@ -1,0 +1,125 @@
+This gives new experience For people don't Know how to do Scoreboard or Give ranks this addon Gives you what you need to create or do maps for your servers and people and Use /tag @s add admin to get the menu settings And also this brings
+
+------------------------------------------------------------------------------
+
+Admin Menu & Multi Scoreboard v1.1.0 (by ziquex3578)
+
+Installation
+
+- Open the .mcaddon file with Minecraft Bedrock to import it.
+
+- Create or edit a world and add the behavior pack to it.
+
+- Join the world. The pack needs the Script API, which is on by default in recent versions (1.21.50 or newer).
+
+First join: the chat message
+
+When you join, the chat explains how the menu works:
+
+- You need the admin tag to use the menu.
+
+- To get it, enable cheats (or be an operator) and type: /tag @s add admin
+
+- Once you have the tag, you receive an Admin Menu clock. Use it (right click) to open the menu.
+
+The Admin Menu clock
+
+- It is given automatically to anyone with the admin tag.
+
+- It can be moved around your inventory but not dropped, and you keep it when you die.
+
+- If you have no free inventory slot, it warns you to free one.
+
+- If the admin tag is removed, the clock is removed too.
+
+- Non-admins can't open the menu. They get a message explaining how to get the tag.
+
+- Backup: you can also open the menu with /scriptevent zq:menu.
+
+Sidebar and action bar start hidden
+
+The sidebar and the action-bar HUD stay off until the first admin receives the clock. After that they turn on and follow your settings.
+
+What's in the menu
+
+1. Scoreboard Settings
+
+- Custom title for the sidebar (use & for colors, e.g. &l&6MY SERVER)
+
+- Turn the sidebar on or off
+
+- Turn the HUD (action bar) on or off
+
+- Top players per stat on the sidebar (1 to 5)
+
+- Show or hide your rank in the HUD
+
+- Money earned per kill
+
+- Choose whether mob kills count, not only player kills
+
+2. Stats (create / edit / delete)
+
+- Built-in stats: Money, Kills, Deaths (these can't be deleted).
+
+- Create your own stats (Gems, Coins, Level...), each with a name and one of 16 colors.
+
+- Edit any stat: name, color, and whether it shows on the sidebar and/or the HUD.
+
+- Delete custom stats.
+
+3. Edit Player Stats
+
+- Pick an online player, a stat, and an action (Set / Add / Remove), then enter an amount.
+
+4. Rank Manager
+
+- Create ranks with a name and one of 16 colors.
+
+- Edit a rank's name and color. Players who have it are updated automatically.
+
+- Delete ranks, with a confirmation.
+
+- Assign a rank to a player, or remove it.
+
+- Ranks appear above the player's name as [Rank] Name. They also show in the chat if your game version supports that API.
+
+5. Credits shows the credit to ziquex3578. The credit also appears in the welcome message and the pack name.
+
+How the scoreboard displays work
+
+Sidebar: all enabled stats appear together in one list. Each stat has a colored header and its top players, for example:
+
+MY SERVER
+Money
+1. Steve 500
+2. Alex 300
+
+Kills
+1. Alex 5
+...
+
+It is global, so everyone sees the same leaderboard. Minecraft shows a maximum of 15 lines, so with many stats, lower the top-players setting.
+
+Action bar HUD: each player sees their own rank and stats in one line, each in its own color:
+Rank | Money: 500 | Kills: 3 | Deaths: 1
+
+Automatic tracking:
+
+- Deaths: +1 when a player dies.
+
+- Kills: +1 when a player kills another player (or a mob, if enabled).
+
+- Money: you earn the "money per kill" amount on each counted kill.
+
+Saving
+
+Everything is saved in the world: settings, stats, colors, ranks and player ranks. It persists after you close and reopen it.
+
+Notes
+
+- The addon is untested in-game on my end, so tell me if anything misbehaves.
+
+- The pack has its own icon (a scoreboard with "ADMIN MENU" and "by ziquex3578").
+
+- All in-game text is in English.

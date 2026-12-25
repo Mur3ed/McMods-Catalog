@@ -1,0 +1,25 @@
+Items Magnet
+
+Minecraft Bedrock add-on to attract items towards players with a configurable distance between 1x and 20x.
+
+i Commands
+
+- /scriptevent pj:magnet_status
+
+- /scriptevent pj:magnet_switch
+
+Configuration
+
+The distance is changed from the add-on settings when editing the world:
+
+- Activate both the behavior pack and the resource pack.
+
+- In the behavior pack settings you will see:
+
+- Enable item magnet
+
+- Distance multiplier
+
+- Adjust the multiplier between 1 and 20.
+
+The addon uses a simulated base distance of 2 blocks, so 20x equals a 40 block radius.

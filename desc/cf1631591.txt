@@ -1,0 +1,28 @@
+This pack is heavily inspired by the Chunky java edition mod.
+
+Loads chunks in a specified area, to reduce lag while exploring your world later.
+
+This is setup to load chunks as fast as possible on your device.
+
+For my device, it is able to load 16384 chunks in 2 minutes and 5 seconds.
+
+I made this specificly because my BDS server was lagging, and i will see if
+
+pre-generating the chunks will make it better.
+
+This addon is very simple, and it adds 3 commands.
+The main command is /ae_cg:generate.
+
+This is an example of how to use it
+
+Once you type this in your chat and send it,
+
+it will start to load every chunk in the coordinates that you put.
+
+There are two other commands, /ae_cg:stop which stops the generation, and ae_cg:debug which toggles debug messages.
+
+You can put true at the end of the command like i did, to show debug information
+
+like what's shown in the thumbnail.
+
+Have any questions, suggestions, or need any help? Join the discord!

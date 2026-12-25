@@ -1,0 +1,128 @@
+LyricGlyph
+
+Turn music into a visual experience in Minecraft Bedrock Edition!
+
+LyricGlyph is a music and visual effects addon that brings music playback, synchronized floating lyrics, and custom 3D text into your Minecraft world.
+
+Listen to music while watching lyrics appear around you as animated particle-based glyphs. You can also create your own floating text and customize your music player experience.
+
+Features
+
+Built-in Music Player
+
+Play music directly inside Minecraft.
+
+Browse and select songs from the in-game song list.
+
+Play, stop, skip, and switch between tracks.
+
+Previous and next song controls.
+
+Shuffle and repeat settings.
+
+Synchronized Lyrics
+
+Watch lyrics appear in your Minecraft world while music plays.
+
+Lyrics are displayed using custom particle-based glyphs.
+
+Words dynamically appear around your character.
+
+Toggle lyrics on or off through player settings.
+
+Custom 3D Text
+
+Create floating text directly in your world.
+
+Supports AZ, 09, and spaces.
+
+Text appears in front of the direction you're facing.
+
+Great for cinematic scenes, screenshots, and creative builds.
+
+Customization
+
+Adjustable music volume.
+
+Toggle the now-playing HUD.Enable or disable synchronized lyrics.
+
+Shuffle and repeat controls.
+
+Custom menu-opening item support.
+
+Commands
+
+Use /lyricglyph to open the main music player.
+
+Command
+Description
+
+/lyricglyph
+Open the music player
+
+/lyricglyph play
+Open the song list
+
+/lyricglyph play <name>
+Play a specific song
+
+/lyricglyph spawn "Hello World"
+Create floating 3D text
+
+/lyricglyph list
+View available songs
+
+/lyricglyph stop
+Stop playback
+
+/lyricglyph next
+Play the next song
+
+/lyricglyph prev
+Play the previous song
+
+/lyricglyph tools
+Open glyph tools
+
+/lyricglyph help
+Display all commands
+
+Installation
+
+-
+
+Download the .mcaddon file.
+
+-
+
+Open it with Minecraft Bedrock Edition.
+
+-
+
+Wait for both Behavior Pack and Resource Pack to import.
+
+-
+
+Activate both packs in your world settings.
+
+-
+
+Enter your world and use /lyricglyph.
+
+Important: Both the Behavior Pack and Resource Pack are required for the addon to work correctly.
+
+Compatibility
+
+Edition: Minecraft Bedrock Edition
+
+Minimum Minecraft Version: 1.26.50
+
+Required Script APIs: @minecraft/server 2.10.0 and @minecraft/server-ui 2.0.0
+
+Credits
+
+Created by: @BladeLow
+
+LyricGlyph is made to bring music, lyrics, and creative visual experiences together in Minecraft.
+
+Enjoy the music. See the lyrics. Create your own world with LyricGlyph!

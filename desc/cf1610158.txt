@@ -1,0 +1,143 @@
+Secret Level Enchantments (Bedrock Edition)
+
+Shhhhhh... Its a secret!
+
+Secret Level Enchantments is a Minecraft Bedrock add-on that expands vanilla enchantments from Level I all the way to Level XX.
+
+The goal of this project is simple: extend vanilla enchantments in ways that feel natural while staying lightweight and as compatible with other Bedrock add-ons as possible.
+
+This add-on is currently for Minecraft Bedrock Edition only.
+
+Current Secret Enchantments
+
+Weapons
+
+- Sharpness
+
+- Smite
+
+- Bane of Arthropods
+
+- Fire Aspect
+
+- Knockback
+
+- Looting
+
+Tools
+
+- Efficiency
+
+- Fortune
+
+- Unbreaking
+
+Ranged
+
+- Power (Bow & Crossbow)
+
+Armor
+
+- Protection
+
+More enchantments are planned.
+
+Dual Scaling
+
+Every Secret Enchantment uses a custom Dual Scaling system.
+
+Each enchantment scales based on:
+
+- Secret Enchantment Level (IXX)
+
+- The material of the item
+
+For example, a Netherite tool has a much higher maximum potential than a Wooden tool, while still allowing every material to benefit from Secret Enchantments.
+
+Each enchantment has its own custom scaling curve and has been balanced individually rather than using one formula for everything.
+
+How To Use
+
+Secret Enchanting Table
+
+Create or find an Enchanting Table.
+
+Crouch (Sneak) and interact with the Enchanting Table while holding a compatible item to open the Secret Enchanting menu.
+
+From there you can apply a Secret Enchantment to your equipment.
+
+The ritual includes custom particle effects and success/failure feedback.
+
+Secret Smithing Table
+
+Once an item has a Secret Enchantment, it can be upgraded. (It MUST be enchanted first or this will not work. This is intentional)
+
+Crouch (Sneak) and interact with a Smithing Table while holding the enchanted item.
+
+Select the Secret Enchantment you wish to upgrade and provide the required upgrade materials.
+
+Upgrade Costs
+
+Secret Enchanting
+
+Applying a Secret Enchantment requires:
+
+- Nether Bricks (Not the block, the actual brick - It kinda looks like an ingot tehee)
+
+Secret Enchantments intentionally use Nether Bricks instead of ingots.
+
+They have a similar appearance to ingots, while encouraging players to actually explore the Nether rather than simply mining more overworld resources. This also acts as a gateway to prevent too early game becoming overpowered too quickly. While it is meant to make you overpowered, I wanted this mod to at least start once you hit nether, as by that point, you could seriously use some major upgrades to everything.
+
+To obtain Nether Bricks:
+
+1. Travel to the Nether (or repair an existing ruined portal).
+
+2. Mine Netherrack.
+
+3. Smelt the Netherrack into Nether Bricks.
+
+4. Use the Nether Bricks as the primary enchanting material. (Do not turn them into blocks to use the workstations, blocks will not work!)
+
+Secret Smithing Upgrades
+
+Upgrading Secret Enchantments uses progressively rarer materials.
+
+Levels I V
+
+- Copper Ingots
+
+Levels VI X
+
+- Iron Ingots
+
+Levels XI XV
+
+- Gold Ingots
+
+Levels XVI XIX
+
+- Diamonds
+
+Level XX
+
+- Netherite Ingot
+
+Each level requires additional material than the previous level.
+
+Reaching Level XX is intentionally expensive and designed as a true endgame goal.
+
+(I am still working out how to balance this section. For now, it's relatively simple to get anything to level 20 granted you have at least 1 nether ingot to do it for that enchantment, but it will cost 1 netherite ingot per enchantment on an item to get it to level 20. Ive also made the scale happen on a curve, so later levels are adding far more than earlier levels to make up for the cost of resources later on, making progressing each level actually beneficial each time - with some caveats to minecrafts limitations)
+
+Expanded Vanilla Mechanics
+
+Several Secret Enchantments extend vanilla behavior in ways that still feel natural.
+
+Examples include:
+
+- Fortune works on trees when using an Axe.
+
+- Power works on both Bows and Crossbows.
+
+- Protection scales individually on each armor piece.
+
+- Mixed armor sets calculate protection

@@ -1,0 +1,157 @@
+astra
+
+VIETNAMESE BY DHUY
+
+Advanced Optimization, Bug Fixing & Compatibility Update
+
+You are an experienced Minecraft Bedrock Add-on developer specializing in Pokemon systems, JavaScript scripting, resource packs, behavior packs, UI systems, entity models, animations, and performance optimization.
+
+Your task is to carefully upgrade and optimize the STABLEMON add-on while preserving its original gameplay, Pokemon content, and core mechanics.
+
+1. Main Priorities
+
+- Stability and crash prevention come first.
+
+- Optimize performance and reduce unnecessary processing.
+
+- Maintain balanced gameplay.
+
+- Preserve existing Pokemon, models, animations, moves, abilities, and evolution systems.
+
+- Avoid breaking compatibility with existing worlds and add-on dependencies.
+
+2. Script Optimization
+
+- Audit all JavaScript files.
+
+- Reduce unnecessary tick-based checks.
+
+- Replace repeated polling with event-driven systems whenever possible.
+
+- Avoid duplicate event subscriptions and repeated entity searches.
+
+- Optimize entity lookup, caching, and cleanup.
+
+- Prevent memory leaks and excessive script execution.
+
+- Keep important gameplay systems responsive.
+
+3. Battle System
+
+- Inspect and repair the entire battle system.
+
+- Fix Pokemon switching bugs.
+
+- Improve battle UI responsiveness.
+
+- Fix incorrect Pokemon names and display mismatches.
+
+- Remove unwanted blue or green visual tints.
+
+- Improve controller and gamepad compatibility.
+
+- Optimize damage calculations and move execution.
+
+- Preserve existing battle mechanics and animations.
+
+- Add a continuously updating Vietnamese battle log.
+
+- Ensure battle states reset correctly after each battle.
+
+4. Pokemon Systems
+
+- Preserve the complete Pokemon species registry.
+
+- Keep all existing Pokemon models and textures.
+
+- Maintain Pokedex functionality.
+
+- Preserve evolution, Mega Evolution, Dynamax, abilities, moves, and status effects.
+
+- Prevent duplicate Pokemon spawning.
+
+- Optimize Pokemon spawning and entity cleanup.
+
+5. Pokemon Cleanup System
+
+Implement an optimized distance-based cleanup system:
+
+- Track Pokemon spawned by the add-on.
+
+- If a Pokemon is more than 1,000 blocks away from its relevant player, start the cleanup process.
+
+- Remove eligible temporary or wild Pokemon after 15 minutes.
+
+- Never delete Pokemon stored in a player's party, inventory, PC, or other persistent storage.
+
+- Avoid unnecessary checks every tick.
+
+6. Structures and Loot
+
+- Preserve existing Pokemon-related structures.
+
+- Add several additional loot structures.
+
+- Improve loot chest generation.
+
+- Prevent excessive structure spawning.
+
+- Use optimized random generation and appropriate spawn intervals.
+
+7. UI and Localization
+
+- Preserve Vietnamese localization.
+
+- Fix incorrect text, missing icons, and UI alignment.
+
+- Improve the battle interface.
+
+- Keep controller navigation functional.
+
+- Ensure all Pokemon names match their actual species.
+
+8. Multi-Version Compatibility
+
+- Support multiple compatible Minecraft Bedrock versions.
+
+- Check Script API compatibility before changing dependencies.
+
+- Use version checks or safe fallbacks where necessary.
+
+- Do not claim compatibility with versions that have not been tested.
+
+- Preserve pack UUIDs and dependency relationships unless changes are necessary.
+
+9. Resource Pack Optimization
+
+- Identify unused and duplicate assets.
+
+- Optimize PNG textures without damaging transparency or visual quality.
+
+- Compress audio appropriately.
+
+- Remove only confirmed unused files.
+
+- Preserve important Pokemon textures, animations, models, UI assets, and sound effects.
+
+- Reduce overall add-on size without sacrificing essential content.
+
+10. Validation Before Release
+
+Perform these checks:
+
+- Validate all JSON files.
+
+- Check JavaScript syntax.
+
+- Check manifest UUIDs and dependencies.
+
+- Check missing textures and references.
+
+- Check entity and animation identifiers.
+
+- Check duplicate scripts and event subscriptions.
+
+- Check ZIP, MCPACK, and MCADDON integrity.
+
+-

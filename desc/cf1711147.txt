@@ -1,0 +1,7 @@
+Disclaimer: the image was created by AI
+
+Mob Leveling is an addon that allows mobs around you to level up automatically over time. As mobs gain experience and reach higher levels, they become stronger and more difficult to defeat. This makes mobs progressively more challenging the longer they remain in your world, giving you a more dynamic and challenging survival experience.
+
+Note: Mobs will not level up if you are not near them. They will only level up while you are in the same area, because the leveling system relies on detecting mobs around the player.
+
+This limitation exists because of how Minecraft Bedrock handles entity detection. The addon can only detect and process mobs within the player's loaded area, so it is not possible for all mobs in the world to level up simultaneously.

@@ -1,0 +1,91 @@
+Bounty Book
+
+Turn every Minecraft day into a quest. Craft a Bounty Book, open it, and get 3 new bounties every in-game day. The harder the quest, the better the pay: iron, gold, diamonds and netherite!
+
+How to start
+
+- Craft a Bounty Book from 1 Book + 1 Iron Ingot.
+
+- New players get one for free when they first join.
+
+- Right-click the book to see your quests.
+
+250 quests
+
+- 236 daily bounties: kill mobs, mine ores, farm crops, breed animals, build, eat food, explore and bring items back.
+
+- 14 milestones based on Java advancements, like Diamonds!, We Need to Go Deeper, Cover Me in Debris and Free the End. Each one can be done once and pays double.
+
+Five quest tiers
+
+Tier
+Pays
+
+Common
+Iron
+
+Uncommon
+Gold + iron
+
+Rare
+Diamonds + gold
+
+Epic
+Diamonds + netherite scrap
+
+Legendary
+Netherite ingots + diamonds
+
+Each quest can also roll bonus loot, like enchanted books, golden apples, mob heads, Totems and a special Bounty Trophy.
+
+Extra features
+
+- Daily streak: finish a bounty every day for up to +50% more metal.
+
+- Levels 15: the more quests you finish, the better your chance at bonus loot.
+
+- Swap a bounty: dont like a quest? Swap it for 1 Gold Ingot.
+
+- Per player: everyone has their own quests, streak and level. It works great in multiplayer.
+
+- Boss teamwork: killing the Wither, Ender Dragon, Warden or Elder Guardian counts for everyone within 64 blocks.
+
+- Turn in items: for quests that ask you to bring something, press Turn In in the book. You can hand items in a few at a time.
+
+Operator commands
+
+Command
+What it does
+
+/scriptevent bb:book [player]
+Give a Bounty Book
+
+/scriptevent bb:reroll [player]
+Give a player new bounties for free
+
+/scriptevent bb:reset [player]
+Reset a players progress
+
+/scriptevent bb:give <questId> [player]
+Mark a quest as done
+
+/scriptevent bb:starterbook on/off
+Turn the free starter book on or off
+
+/scriptevent bb:rerollcost <number>
+Change the swap cost (0 turns swapping off)
+
+Requirements
+
+- Minecraft Bedrock 1.21.90 or newer
+
+- No experimental toggles needed
+
+Found a problem?
+
+If a quest wont finish or something looks wrong, leave a comment with the quest name and Ill fix it!
+
+Credits
+
+Created by Roaround.
+https://www.youtube.com/@Roaround

@@ -1,0 +1,103 @@
+by ALNStudios
+
+One Tool Hub item, three toggles: switch tools, fell trees and mine ore veins.
+
+The Tool Hub item opens a toggle menu for Auto Switch, Tree Capitator and Domino Ore Miner. Auto Switch only runs while the Tool Hub is in your offhand.
+
+Bedrock: 1.21+
+
+Experimental: No
+
+Achievements: Yes, achievement-friendly
+
+Smart Tool Hub combines Passive Auto-Switch Tools with Smart Tree Capitator and Domino Ore Miner. A single custom item, the Tool Hub, controls all three features. Auto Switch is no longer tied to hotbar slot 1: it works on whichever slot is selected, as long as the Tool Hub is in the offhand.
+
+Tool Hub Item
+
+Use the Tool Hub (aln:tool_hub) in your main hand to open a settings menu with toggles and two sliders. Craft it with a diamond in the center, iron ingots in the corners and redstone on the sides.
+
+Offhand Slot
+
+The Tool Hub can be equipped in the offhand slot.
+
+Auto Switch on Any Hotbar Slot
+
+While the Tool Hub is in your offhand and Auto Switch is on, hitting a block or a mob swaps the best tool or weapon into the hotbar slot you have selected, and while you keep mining it re-checks the block every tick.
+
+Tree Capitator
+
+Sneak and break a log with an axe to fell the whole tree. It needs natural leaves nearby, so wooden builds stay safe.
+
+Domino Ore Miner
+
+Sneak and break an ore with a pickaxe to mine the connected vein of the same ore type.
+
+Tool Protection
+
+Chain actions stop when the held tool is close to breaking, with a sound and an action bar warning.
+
+Smarter Switching
+
+Turn on "Keep my current tool" to stop swaps when the tool in your hand already works. Turn on "Never switch to a sword while mining" to keep swords out of block breaking. After a swap, the same tool type waits 5 ticks before it can swap again.
+
+Safer Tree Capitator
+
+"Natural trees only" skips stripped logs and wood blocks and needs at least 4 natural leaves near the top of the tree. You can also set the maximum number of blocks it breaks.
+
+Offhand Requirement for Chain Mining
+
+Turn on "Capitator and Miner need Hub in offhand" so tree felling and ore mining only work while the Tool Hub is in your offhand.
+
+Status Message
+
+An action bar message shows your Auto Switch, Tree and Ore status when the Tool Hub enters your offhand, and a pause notice when it leaves.
+
+Saved Settings
+
+Each player keeps their own settings. Auto Switch, Tree Capitator, Domino Ore Miner and Natural trees only start on.
+
+1
+Craft the Tool Hub at a crafting table (diamond in the center, iron ingots in the corners, redstone on the sides), or use /give @s aln:tool_hub.
+
+2
+Hold the Tool Hub in your main hand and use it to open the menu.
+
+3
+Adjust the toggles and sliders, then submit.
+
+4
+Move the Tool Hub to your offhand to use Auto Switch.
+
+5
+Sneak while breaking a log with an axe, or an ore with a pickaxe, to use Tree Capitator or Domino Ore Miner.
+
+1
+Download the file from this page and open it with Minecraft.
+
+2
+Create or edit a world and turn on the new pack(s) in its settings.
+
+3
+Play. No Experimental toggles needed.
+
+Found a Bug or Have a Suggestion?
+
+Please leave a comment on this project page! All bug reports, gameplay feedback, and pack suggestions are welcome and appreciated.
+
+CurseForge | MCPEDL | Ko-fi
+
+By ALNStudios
+
+Permissions and credits
+
+- Rights: All rights reserved for ALNStudios.
+
+- Content creators: You may feature this creation in videos and streams with credit to ALNStudios.
+
+- Redistribution: Do not re-upload this pack or provide direct monetized download bypasses. Link to this page.
+
+- Visual: Promotional/cover imagery used on this page is AI-generated to illustrate the concept and purpose of the pack.
+
+- Unofficial community creation. Not an official Minecraft product and not approved by or associated with Mojang or Microsoft.
+
+Minecraft Bedrock add-on, Smart Tool Hub Bedrock mod, auto switch tools offhand, tree capitator, ore miner, MCPEDL add-on, CurseForge Bedrock, ALNStudios.

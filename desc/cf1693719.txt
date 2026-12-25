@@ -1,0 +1,83 @@
+Efficient Addon (earlier versions were called "Addon Mempermudah", Indonesian for "make it easier") takes the boring, repetitive parts of survival (clearing a forest, digging out a vein, replanting a wheat field) and lets you do them with one break while sneaking.
+
+It is a single behavior pack. No resource pack, no commands, no experimental toggles, no Beta APIs. It uses the stable @minecraft/server 2.10.0 module only.
+
+Needs Minecraft Bedrock 26.50 or newer.
+
+How it works
+
+Everything is triggered by sneaking while using the right tool. If you are not sneaking, the game behaves like vanilla.
+
+Mass Plant
+
+Hold seeds (or a plantable crop item) and sneak while looking at farmland. Every connected empty farmland block gets planted, as long as you have enough items. Works with wheat seeds, carrots, potatoes, beetroot seeds, torchflower seeds, pitcher pods and nether wart.
+
+Harvest and Replant
+
+Sneak and break a mature crop. All connected mature crops of the same type are harvested, and each one is replanted using a seed from your inventory. Crops that are not fully grown are never touched, and one replant costs one real seed, so there is no free seed duplication.
+
+Tree Capitator
+
+Sneak with any axe and break a log. The whole tree comes down, leaves included. Logs use normal axe durability. Leaves cost no durability, so a big oak does not eat your axe. Leaves still roll saplings, apples and sticks like normal.
+
+Supports oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak and poplar (all three poplar leaf colors), plus crimson and warped stems.
+
+Vein Miner
+
+Sneak with a pickaxe that is strong enough for the ore, and break one block. The connected vein goes with it, diagonals included. Fortune and Silk Touch are respected. If your pickaxe is too weak for the ore, nothing special happens and vanilla rules apply.
+
+3x3 Mining
+
+Sneak with a pickaxe and break a stone-type block to mine a 3x3 area on the face you are hitting. It works across mixed stone, so stone sitting next to diorite or andesite breaks together instead of leaving holes. Covers stone, cobblestone, granite, diorite, andesite, deepslate, tuff, calcite, basalt, blackstone, netherrack, end stone, sandstone and their common variants.
+
+Sand, Gravel and Clay
+
+Sneak with any shovel and break sand, red sand, gravel or clay. The connected pile clears from the top down. Gravel still has its flint chance (Fortune helps), clay gives its 4 clay balls, and Silk Touch keeps the blocks.
+
+What you see and hear
+
+Drops spawn on you. Items do not teleport into your inventory. They appear at your feet and you pick them up like any other item. They are merged per item type and spawned once per tick, so a 300-log tree does not create 300 item entities.
+
+XP is real XP orbs. Ore XP spawns as orbs on you instead of being added silently. It is paid out in small batches per tick so a huge vein does not lag the game.
+
+Every block sounds like itself. Logs sound like wood, leaves like grass, stone like stone, deepslate and tuff and basalt have their own sounds, nether ores and ancient debris sound like themselves, sand and gravel sound like sand and gravel. Pitch is varied slightly so a long chain does not sound like one clip on loop. Headphones recommended.
+
+Ore XP
+
+Vein Miner pays more XP than vanilla on purpose. Silk Touch gives no XP, same as vanilla.
+
+Ore
+
+XP per block
+
+Coal
+
+10
+
+Copper, Iron, Nether Gold
+
+12
+
+Lapis, Gold, Redstone, Nether Quartz
+
+20
+
+Diamond, Ancient Debris
+
+50
+
+Emerald
+
+60
+
+Good to know
+
+A job locks in when it starts. You can stop sneaking and it keeps going.
+
+It stops if the tool breaks or you switch to another hotbar slot.
+
+Safety caps so a server does not freeze: 384 logs, 1200 leaves, 256 ore blocks, 1024 farmland blocks, 2048 crops, 2048 sand/gravel/clay per action.
+
+Tool durability is used per block (except leaves), so a long chain can break a tool. Bring a spare.
+
+Achievements: the pack uses no commands and no experimental features and declares product

@@ -1,0 +1,22 @@
+Ever wanted a Piston that pushes both ways from the same block? That's all this add-on does.
+
+Double Piston adds two new blocks that you craft from regular pistons:
+
+Vertical: put one piston in the top-middle slot and one in the bottom-middle slot. One head goes up, the other goes down.
+
+Horizontal: put one piston in the middle-left slot and one in the middle-right slot. The heads go out left and right, and the block turns to face you when you place it.
+
+How it works
+- Power it with anything you'd use on a normal piston (lever, button, redstone block, dust).
+- Both heads push at the same time and pull back when the power stops.
+- Each side can push up to 12 blocks.
+- It plays the normal piston sound and has a small extend/retract animation.
+- Break any part of it while it's out and the whole thing breaks together.
+
+Things to know
+- Blocks with inventories (chests, furnaces, etc.) and unmovable blocks like bedrock and obsidian can't be pushed.
+- Blocks get moved instantly, only the piston heads are animated.
+
+Works on Minecraft Bedrock 1.21.100 and above. Just open the .mcaddon file, then turn on both the behavior pack and the resource pack in your world.
+
+Made by Khalifa Hawill. If you find a bug, leave a comment and I'll take a look.

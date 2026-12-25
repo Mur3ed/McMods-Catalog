@@ -1,0 +1,67 @@
+Modular Expedition Cart (v1.0.0)
+
+Created by hount3r
+
+Turn your donkey, mule, or horse into a true mobile base for long journeys! Modular Expedition Cart adds a physics-driven, dyeable carriage with multi-page storage, custom UI menus, Vibrant Visuals (PBR) support, and 10 functional modules unlocked strictly through Survival progression.
+
+Key Features
+
+- Smart Hitching & Smooth Physics: Automatically hitches to nearby donkeys, mules, horses, skeleton horses, or zombie horses (or toggle manually by Crouching + Interacting or using the Cart Journal). Features smooth turning up to 34, automatic catch-up teleportation if separated by more than 6 blocks, and deployable support legs when unhitched.
+
+- 17 Color Variants with PBR: Craft the base wooden cart and combine it with any of the 16 Minecraft dyes to match your style. Fully compatible with Vibrant Visuals / PBR (_mers maps for metallic hardware, glowing lanterns, and wood roughness).
+
+- Multi-Page Storage (Up to 110 Slots): Starts with 2 storage pages (22 usable slots each) and expands up to 5 pages with storage upgrades. Includes built-in Auto-Sort / Stack and a Trash Can deletion slot.
+
+- Multiplayer Passenger Seat: While the driver controls the mount, a second player can ride comfortably on the front bench.
+
+- Optional Dynamic Lighting: Server admins can toggle real-time dynamic lighting for both the cart and its mount.
+
+- 14 Languages Supported: Per-player language selection (en_US, en_GB, es_MX, es_ES, pt_BR, fr_FR, de_DE, ja_JP, ko_KR, zh_CN, zh_TW, ru_RU, id_ID, da_DK).
+
+Craftable Items & Controls
+
+- Expedition Cart: Craft with 5 Oak Planks + 1 Chest + 2 Sticks (Top: 3 Planks | Middle: Plank, Chest, Plank | Bottom: Stick, Empty, Stick). Dye shapelessly with any dye.
+
+- Cart Journal (Control Panel): Craft with 1 Book + 1 Oak Plank (shapeless). Right-click / use, Crouch + Punch air, or run /scriptevent hount3r:menu to open the custom tabbed interface (Cart, Modules, Quests, Settings, Language, Guide, and Admin).
+
+- Player Guide: Automatically granted once to new players with full illustrated instructions (can also be reopened anytime from the Cart Journal).
+
+The 10 Unlockable Modules
+
+No freebiescomplete each survival quest to earn its Blueprint, then craft the module and apply it to an unhitched cart (Crouch + Use an Axe to remove a module):
+
+- Hammock (Quest: Kill 40 Sheep) Deploys between the cart and a hitching post when unhitched. Lets you sleep to advance the time of day without overwriting your respawn point.
+
+- Passenger Seat (Quest: Place 50 Wool Blocks Requires Hammock) Adds a front bench for a second player to ride along.
+
+- Cooking Campfire (Quest: Place 25 Campfires) Cooks up to 8 raw meats, fish, potatoes, or kelp in ~5 seconds.
+
+- Water Barrel (Quest: Place 40 Barrels Requires Campfire) Refills empty buckets into water buckets on the go.
+
+- Provisions Barrel (Quest: Harvest 250 Mature Wheat Requires Water Barrel) Fills empty bowls with hearty stew.
+
+- Portable Smithy (Quest: Mine 120 Iron Ore Requires Campfire) Hold a damaged tool and use 1 Iron Ingot to repair 30% durability.
+
+- Forage Trough (Quest: Place 40 Hay Bales Requires Provisions Barrel) Passively generates wheat (up to 64) and automatically heals your hitched mount.
+
+- Saddlebags (Quest: Kill 60 Cows) Adds +1 storage page (+22 slots).
+
+- Storage Hold (Quest: Break 300 Logs Requires Saddlebags) Adds +1 storage page (+22 slots).
+
+- Grand Hold (Quest: Kill 200 Zombies Requires Storage Hold) Adds +1 storage page (+22 slots).
+
+Requirements & Compatibility
+
+- Minecraft Bedrock Edition: 1.26.0 or higher.
+
+- Achievement Friendly: Does NOT disable achievements in your Survival worlds!
+
+- No Experimental Toggles Required: Built with stable Script API (@minecraft/server 2.11.0 & @minecraft/server-ui 2.0.0).
+
+- Make sure to activate both the Behavior Pack and Resource Pack in your world settings.
+
+Carreta Modular de Expedicion (v1.0.0)
+
+Creado por hount3r
+
+Convierte tu burro, mula o caballo en una base movi

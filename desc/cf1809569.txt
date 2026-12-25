@@ -1,0 +1,77 @@
+Quick Vein Miner
+
+Quick Vein Miner makes underground mining faster, cleaner, and completely fair for Survival gameplay. Simply crouch (sneak) while mining any ore block to harvest the entire connected veincomplete with automatic chest-level loot collection, full enchantment mechanics, and built-in tool protection.
+
+Key Features
+
+- Crouch-Only Activation: Sneak while mining to clear connected ore veins up to 64 blocks, or mine normally while standing.
+
+- Chest-Level Loot & XP Teleport: Instantly teleports all mined items and XP orbs straight to your chest with zero scatterkeeping drops safe from lava and steep drops.
+
+- Balanced Survival Durability: Deducts durability fairly for every block mined in the vein, following vanilla Unbreaking formulas.
+
+- Low-Durability Auto-Stop & Alert: Automatically halts vein mining when your pickaxe reaches 3 durability remaining, playing a warning sound and alert so your valuable tools never break accidentally.
+
+- Pickaxe Tier Progression: Enforces vanilla mining tiers so lower-tier pickaxes cannot vein-mine high-tier ores like Diamond or Ancient Debris.
+
+- Full Enchantment Support: Works seamlessly with Fortune (IIII), Silk Touch, Unbreaking (IIII), Mending, and Efficiency.
+
+- Dynamic Actionbar Status: Displays a clean [VEIN MINER] Active indicator while crouching and automatically fades out after releasing sneak.
+
+- Zero-Lag Multiplayer Engine: Uses tick-split processing (@minecraft/server 2.11.0) to prevent frame drops and server TPS spikes, even when multiple players mine simultaneously.
+
+- 100% Achievement Friendly: Requires zero Experimental Toggles and works out of the box on Minecraft 1.26.60+.
+
+Pickaxe Tier Compatibility
+
+Pickaxe Tier
+Supported Ores for Vein Mining
+
+Wooden / Golden
+Coal, Copper, Nether Quartz, Nether Gold
+
+Stone / Copper
+All above + Iron, Lapis Lazuli
+
+Iron
+All above + Gold, Redstone, Diamond, Emerald
+
+Diamond / Netherite
+All above + Ancient Debris
+
+(Custom add-on pickaxes ending in _pickaxe are also supported!)
+
+Supported Ores
+
+- Overworld Ores: Coal, Copper, Iron, Gold, Redstone (including Lit state), Lapis Lazuli, Diamond, Emerald plus all Deepslate variants.
+
+- Nether Ores: Nether Quartz Ore, Nether Gold Ore, and Ancient Debris.
+
+How to Use
+
+- Equip any pickaxe in your main hand.
+
+- Hold Crouch (Sneak) until [VEIN MINER] Active appears above your hotbar.
+
+- Break one block of an ore veinthe connected vein will automatically mine and teleport all items and XP straight to you.
+
+Technical Details
+
+- Supported Version: Minecraft 1.26.60 and above
+
+- Experimental Toggles: None required
+
+- Multiplayer & Realms: Fully supported
+
+- Author: PlayZerMc(PawanBhai333519)
+
+Related Tags & Keywords
+
+Core Mod Terms:
+vein miner, quick vein miner, ore excavator, veinminer, instant ore mining, chain ore miner, fast mining addon, mass ore mining, survival mining utility
+
+Gameplay & Mechanics:
+crouch vein miner, sneak to vein mine, auto ore pickup, chest level loot teleport, xp orb magnet, fortune vein miner, silk touch vein miner, durability guard, low durability protection, pickaxe tier progression
+
+Version & Compatibility:
+minecraft bedrock 1.26, minecraft 1.26.60, mcpe vein miner, achievement friendly addon, no experimental toggles, lag free multiplayer, realms compatible, script api behavior pack, custom pickaxe support

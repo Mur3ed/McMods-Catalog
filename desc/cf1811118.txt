@@ -1,0 +1,15 @@
+Odyssey is an RPG-style progression system. Players earn Ether, which is XP shown as orbs that fly toward their owner, by killing hostile mobs and completing quests. There are 310 levels and 32 ranks, from Novato to Eterno. Every 4 ranks the player moves up a tier: Wood, Stone, Iron, Gold, Emerald, Diamond, Netherite and Ether. A new tier unlocks a new emblem and harder content, and the player's rank and level show above their head.
+
+Quest log and quest board: there's a daily quest, a weekly quest, and four rotating contracts on a craftable quest-board block. Contracts are generated from mobs, items, blocks, biomes and conditions, so the possible combinations run into the thousands. Completing daily quests in a row raises the payout by 5% a day, up to 50%.
+
+Feats: handcrafted one-time challenges that unlock by rank.
+
+The Bounty Hunter: a traveling NPC with special higher-tier contracts. Payment can be mob loot, and some rewards are potion effects.
+
+Combat bonuses: kill combos, fighting at a disadvantage (for example with no armor), world difficulty, a rare 3 lucky hit, and boss kills with diminishing returns when the same boss is farmed.
+
+Anti-farm system: a kill doesn't count if the player dealt less than half the damage. It also doesn't count if the mob was killed near a spawner or trapped in a small space. Killing too many mobs in one area or of one type causes fatigue, and there are hourly and daily Ether caps from kills.
+
+Rewards: item packs for each new rank, larger kits for each new tier, and rewards for feats. They're claimed from the quest log and also apply retroactively to earlier progress.
+
+Admin panel: players with the admin tag can change world settings, such as the radius around spawners where kills don't count.

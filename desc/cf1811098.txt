@@ -1,0 +1,11 @@
+Shoppier adds a server shop with four separate currencies: bronze, silver, gold and platinum. Players open it with the Shoppier Catalog, which is crafted from a book and a gold nugget and given to each player on first join. They can buy, sell, quick-sell and search across the whole vanilla item list.
+
+Supply and demand pricing: prices go up with bulk purchases, and inflation can be adjusted. The shop pays back 40% of the current buy price when players sell.
+
+The Collector: a traveling NPC who exchanges coins, but only downward (1 platinum 15 gold, 1 gold 10 silver, 1 silver 2 bronze). These rates were checked against all 1,761 crafting recipes so players can't make money by crafting and reselling.
+
+Player trades: a player lists an item and asks for another in return. The shop holds the item until someone pays, and the seller collects from their trade log.
+
+Progression locks: the admin can lock items by dimension (Overworld, Nether or End). The admin can also make players only buy things they've already obtained or could craft themselves.
+
+Admin panel: players with the admin tag can edit prices, currencies, sell rates and restrictions in-game, and view players and transaction history. Items that would lose their data, like potions, enchanted books and shulker boxes, are blocked from the shop.

@@ -1,0 +1,17 @@
+Senja Pitch Display
+
+Senja Pitch Display turns an ordinary note block into a readable instrument. Its side faces show the current pitch 00 to 24, with the note name on recessed 3D displays, so you can see exactly what note you are playing without opening any debug screen.
+
+Features
+
+- Visible pitch every pitch from 00 to 24 is shown on all four side faces, with the note name (F#, G, A, and so on).
+
+- Fully vanilla behaviour 18 instruments chosen by the block below, redstone plays on the rising edge, click to tune, vanilla note particles and sounds.
+
+- Craftable in survival 6 planks, 2 glass panes and 1 redstone at a crafting table.
+
+- No experiments needed built on stable Script API only, and achievements stay enabled.
+
+Requirements
+
+- Minecraft Bedrock 26.0 or higher.

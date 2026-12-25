@@ -1,0 +1,31 @@
+Senja Gravekeeper
+
+Never lose your items to death again. When you die, a gravestone appears where you fell and guards all your gear. You receive a Gravekeeper Key with your death details: use the key on the gravestone, or break it, to take everything back - automatically re-equipped into the same slots it was in before you died.
+
+Features
+
+- Gravestone on death stores your full inventory, armor, off-hand items, and experience.
+
+- Auto Equip collected items return to the exact slots they were in, including armor and off-hand.
+
+- Gravekeeper Key given on death, with your death count and coordinates. Use it on the ground to summon a Reaper that shows you the path back to where you died.
+
+- Safe gravestones if you die in lava or the void, the gravestone is moved to a safe spot nearby.
+
+- 72 variants gravestones with mob heads, Nether and End versions, plus secret ones to discover.
+
+- Teleport option spend an Ender Pearl to teleport to your gravestone (can be disabled with /function disableTp).
+
+How to use
+
+- Die, then follow your Gravekeeper Key back to the gravestone.
+
+- Use the key on the gravestone, or break the gravestone, to collect your items.
+
+- Use the key on the ground to summon the Reaper path guide.
+
+Requirements
+
+- Minecraft Bedrock 1.21.60 or higher.
+
+- Enable the Beta APIs experiment in your world settings (required for scripts). Note: enabling experiments disables achievements in that world.

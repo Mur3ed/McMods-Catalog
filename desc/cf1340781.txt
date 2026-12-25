@@ -1,0 +1,57 @@
+If you want your Minecraft gameplay to feel more like an RPG, I think you really should download this, you have to, seriously you have toee, so yeah this addon will display biome or dimension titles directly on your HUD!
+
+So how do you use it? Its easy, just install the addon and enter a world, then try changing dimensions or crossing into another biome.
+
+Showcase Video
+
+watch if you don't understand or want to know how it works!
+
+Then does this support other biome addons? Yep, Ive added support and there are also a few contributors, you can check the compatibility list below.
+
+So what if you want to add more compatibility? You can request it to me, edit it yourself, or even contribute to this addon (sorry Im broke so theres no reward, hehe), but how do you add it? Okay okay its simple, you just need the biome identifier name, for example minecraft:river, then you take the name part which is river.
+
+Easy right? Then you create a .lang folder and add entries using this format:
+
+dimz-ext.biome.<identifier>=<text>
+
+or if its a dimension:
+
+dimz-ext.dimension.<identifier>=<text>
+
+Example:
+
+dimz-ext.biome.river=River
+
+Thats it, you can check more examples inside the texts folder of this addon.
+
+Compatibility List:
+
+BioScape
+
+Biome & Beyond
+
+Wild Expansion
+
+Seasons biome
+
+Biomes O' Plenty
+
+Simple Biome Expansion
+
+Contributor:
+
+chinesezzy_87140
+Azzy YT
+tpsrvnhuutinvietnam0941
+
+priscilasfantasy
+
+IsraOrbit
+
+Join Our Community
+
+discussions, submit suggestions, report bugs and more
+
+Discord Server | Telegram Group | Whatsapp Group(+62 only)
+
+Reference: Traveler's Title Mod

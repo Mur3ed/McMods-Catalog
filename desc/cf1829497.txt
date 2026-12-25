@@ -1,0 +1,119 @@
+EchoLoop Advanced
+
+EchoLoop Advanced is a Minecraft Bedrock add-on that records your actions during a loop and replays them through Echoes copies of your character that repeat what you did.
+
+Create multiple Echoes and watch them repeat your movements, combat, mining, building, item interactions, and more!
+
+Feature Overview
+
+Feature
+Description
+
+Action Recording
+Records player movements and actions during a time loop.
+
+Echo Replay
+Creates Echoes that replay your recorded actions.
+
+Multiple Echoes
+Save and run multiple Echoes at the same time.
+
+Animations
+Walking, sprinting, sneaking, swimming, climbing, attacking, mining, eating, using bows, shields, and more.
+
+Real Item Drops
+Echoes can drop actual Minecraft items that players can pick up.
+
+Item Pickup
+Echoes can pick up items using a separate virtual inventory.
+
+Combat System
+Echoes can attack mobs and other Echoes, take damage, and be defeated.
+
+Ranged Combat
+Supports recorded bow, crossbow, snowball, and egg attacks.
+
+Mob Targeting
+Mobs can recognize and attack Echoes while retaining their vanilla AI behavior.
+
+Chest Interaction
+Echoes can replay item transfers involving chests.
+
+Block Interaction
+Echoes can place and break blocks.
+
+Nickname Skins
+Supports custom skins registered to Minecraft nicknames.
+
+Echo Management
+Rename, mute, unmute, teleport to, and delete individual Echoes.
+
+Replay Settings
+Customize loop duration, replay speed, Echo limits, and other settings.
+
+Bilingual Interface
+Supports English and Vietnamese.
+
+Low-End Mode
+Includes performance settings for lower-end devices.
+
+Chest Modes
+
+Mode
+Description
+
+Real
+Replays actual item transfers. May duplicate items.
+
+Safe
+Uses a virtual inventory to avoid intentional item duplication.
+
+Visual
+Plays chest animations and sounds without transferring items.
+
+Off
+Disables chest interactions.
+
+How to Use
+
+- Import and activate both the Behavior Pack and Resource Pack.
+
+- Enter your world.
+
+- Hold the Echo Remote and use it to open the menu.
+
+- Start recording a loop.
+
+- Perform your actions.
+
+- Wait for the loop to finish, or end it manually.
+
+- Your Echo will replay the recorded actions.
+
+You can also open the menu using:
+
+/uia:echo menu
+
+Requirements
+
+Requirement
+Version
+
+Minecraft Bedrock Edition
+1.26.30 or newer
+
+@minecraft/server
+2.8.0
+
+@minecraft/server-ui
+2.0.0
+
+Both packs are required.
+
+Credits
+
+Author: King Cat Uia
+
+The mechanics were inspired by the Java mods Time Loop and Motion Capture. See the included NOTICE.md files for references and license information.
+
+EchoLoop Advanced Your actions. Replayed as Echoes.

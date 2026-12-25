@@ -1,0 +1,139 @@
+DreadMind AI Hostile Evolution v1.0
+
+The hunters are evolving. Survival will never be the same.
+
+DreadMind AI is a Minecraft Bedrock addon that transforms hostile mob behavior by introducing advanced AI-inspired systems.
+
+Enemies can observe their surroundings, hear nearby sounds, remember player activity, coordinate with allies, and use different combat strategies.
+
+Every encounter becomes less predictable. Enemies are no longer just creatures that blindly chase the player.
+
+Features
+
+Advanced Perception
+
+- Vision system with viewing angles and detection range.
+
+- Obstacle-aware vision.
+
+- Hearing system that detects running, block destruction, explosions, and nearby ally deaths.
+
+- Memory system with limited information retention.
+
+Intelligent Behavior
+
+- Multiple AI states: Idle, Investigation, Chase, Attack, Retreat, Search, Lost Target, and Regroup.
+
+- Enemies investigate the player's last known position.
+
+- Mobs can react to situations instead of constantly chasing.
+
+- Obstacle avoidance when getting stuck.
+
+Group Tactics
+
+- Zombies, Spiders, Illagers, Hoglins, and Piglin Brutes can alert nearby allies.
+
+- Zombies and Vindicators can perform flanking maneuvers.
+
+- Spiders can approach players from the side.
+
+- Skeletons and Pillagers reposition themselves to avoid blocking allied attacks.
+
+- Ranged mobs can provide support for frontline allies.
+
+Unique Mob Behaviors
+
+- Witches retreat toward allies when their health becomes low.
+
+- Creepers slow down when observed by the player.
+
+- Endermen can teleport behind the player after being provoked, provided a safe location is available.
+
+Adaptive Intelligence
+
+- Enemies can recognize certain observed player behaviors.
+
+- Detects ranged combat habits.
+
+- Observes player retreat behavior.
+
+- Remembers frequently encountered locations.
+
+Difficulty System
+
+Choose how intelligent your enemies become:
+
+- Normal
+
+- Smart
+
+- Dangerous
+
+Difficulty changes AI behavior and intelligence, not mob health or damage.
+
+Commands
+
+Operator permissions are required.
+
+- "/scriptevent dreadmind:status" Displays addon status.
+
+- "/scriptevent dreadmind:debug" Displays debug particles.
+
+- "/scriptevent dreadmind:profile" Shows information remembered by mobs.
+
+- "/scriptevent dreadmind:difficulty normal"
+
+- "/scriptevent dreadmind:difficulty smart"
+
+- "/scriptevent dreadmind:difficulty dangerous"
+
+Installation
+
+1. Open the ".mcaddon" file with Minecraft Bedrock.
+
+2. Create a new world or open an existing one.
+
+3. Activate the Behavior Pack and Resource Pack.
+
+4. Enable the required experimental features if prompted.
+
+Available Builds
+
+- "DreadMind_AI_v1.0.mcaddon" Main build using "@minecraft/server 1.x".
+
+- "DreadMind_AI_v1.0_API2.mcaddon" Alternative build using "@minecraft/server 2.0.0".
+
+Important: Install only one build. Both builds share the same UUIDs.
+
+Compatibility
+
+The main build has a minimum engine version of 1.21.0. The API 2 build requires 1.21.100 or newer.
+
+Compatibility with newer Minecraft versions is based on API documentation and has not been verified through in-game testing on every version.
+
+Known Limitations
+
+- No direct access to the full Pathfinding API.
+
+- Mob target selection remains controlled by vanilla Minecraft.
+
+- Ranged attacks remain vanilla.
+
+- Witches cannot heal allies.
+
+- Spiders cannot perform new climbing mechanics.
+
+- Mobs cannot open doors.
+
+- Reactions to illuminated areas are not implemented.
+
+- Some vanilla mobs currently use only the basic memory system.
+
+Development Notice
+
+Version 1.0 has been tested using an API mock environment, not through full in-game testing.
+
+DreadMind AI is an evolving project. More intelligent behaviors, improved combat tactics, and additional mob-specific mechanics are planned for future updates.
+
+Think carefully. Stay alert. They are watching.

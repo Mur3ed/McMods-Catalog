@@ -1,0 +1,111 @@
+Pet Eggs Minecraft Bedrock Addon
+
+Bring your world to life with Pet Eggs, an addon that introduces 12 unique companion pets, each with special abilities, different rarity tiers, and useful tasks to help you survive and explore.
+
+Craft special eggs, hatch your own pets, feed them, build friendship, and let them help you with farming, gathering resources, and fighting monsters!
+
+Features
+
+- 12 Unique Pets Discover and collect 12 different pets, each with its own appearance and special ability.
+- 5 Rarity Tiers Common, Uncommon, Rare, Epic, and Legendary.
+- Special Abilities Pets provide useful effects such as Regeneration, Speed, Night Vision, Fire Resistance, Strength, and more.
+- Pet Farming Pets can harvest crops, replant crops, and collect seeds.
+- Item Gathering Pets collect nearby dropped items and deliver them to nearby chests, trapped chests, or barrels.
+- Combat Support Pets can follow you and help fight hostile mobs.
+- Pet Food System Feed your pets with different foods and 5 tiers of special pet food.
+- Affinity System Build your relationship with pets from Stranger to Partner for Life.
+- Pet Scanner Check pet information, health, hunger, affinity, abilities, inventory, and work mode.
+- Pet Inventory Store collected items and transfer items between you and your pets.
+- Multiple Pet Modes Switch between farming, gathering, and combat modes.
+- Teleport Support Call your pets back to you and recover them after death.
+
+Meet the Pets
+
+Common
+
+- Sprouty Regeneration
+- Mossqui Plants poppies on nearby grass
+- Bunnyroot Jump Boost
+
+Uncommon
+
+- Cloudpuff Slow Falling
+- Shadecat Speed
+- Owlet Luck
+
+Rare
+
+- Glimmoth Night Vision
+- Bumblet Absorption and faster crop growth
+- Embercub Fire Resistance
+
+Epic
+
+- Crystalpup Resistance
+- Ironpaw Strength
+
+Legendary
+
+- Dragonling Haste
+
+Pet Modes
+
+Switch modes by holding a Stick and tapping your pet.
+
+1. Farm + Gather Harvest crops, replant, and collect nearby items.
+2. Gather + Deliver Collect dropped items and deliver them to nearby storage.
+3. Fight + Follow Follow the player and assist in combat.
+
+Tap a pet normally to make it sit or stand.
+
+Food & Affinity System
+
+Feed your pets to restore hunger and health while increasing affinity.
+
+Five Pet Food tiers are available:
+
+- Common
+- Uncommon
+- Rare
+- Epic
+- Legendary
+
+Build affinity through feeding and spending time near your pets.
+
+Getting Started
+
+1. Craft a regular Egg with a specific ingredient to create a Pet Spawn Egg.
+2. Use the Spawn Egg to hatch your pet.
+3. Feed your pet to restore hunger and build affinity.
+4. Use a Stick to change its work mode.
+5. Craft a Pet Scanner to inspect and manage your pets.
+
+Commands
+
+Get Pet Spawn Eggs (Admin)
+"/scriptevent mcpet:egg <pet name>"
+
+Get Pet Food
+"/scriptevent mcpet:food <0-4>"
+
+Get Guide Book
+"/scriptevent mcpet:guide"
+
+Get Pet Scanner
+"/scriptevent mcpet:scanner"
+
+Enable or Disable Crafting Recipes (OP)
+"/scriptevent mcpet:recipes <on|off>"
+
+Get One-Time Admin Card (OP)
+"/scriptevent mcpet:admincard"
+
+Pet names in commands must be in English, for example: "owlet", "dragonling", "sprouty".
+
+Compatibility
+
+- Minecraft Bedrock Edition
+- Behavior Pack + Resource Pack
+- Script-based gameplay features
+
+Make your adventure better with your own loyal companions. Hatch, raise, and explore with Pet Eggs!

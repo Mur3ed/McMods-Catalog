@@ -1,0 +1,11 @@
+KrispyBRN's Dynamic Lights
+
+Holding a torch, lantern, glowstone, etc. now actually lights up around you as you move. No placing needed, light follows you and disappears when you switch items.
+
+Triggers on: Beacon, Campfire, Soul Campfire, Copper Lantern (+ all oxidation/waxed variants), Sea Pickle, Ochre/Verdant/Pearlescent Froglight, Glowstone, Jack o'Lantern, Lantern, Lava Bucket, Sea Lantern, Shroomlight, Light Block, Copper Torch, End Rod, Torch, Glowing Obsidian, Crying Obsidian, Soul Lantern, Soul Torch, Enchanting Table, Ender Chest, Glow Lichen, Redstone Torch, Sculk Catalyst, Amethyst Cluster, Magma Block, Firefly Bush, Brewing Stand, Brown Mushroom, Calibrated Sculk Sensor, Dragon Egg, Sculk Sensor.
+
+(item list and light level taken from the Minecraft Wiki)
+
+Needs Beta APIs enabled in world settings, or it won't work. This also disables achievements for that world (Minecraft's limitation, not this addon's).
+
+Tested on 26.1026.40. Made by KrispyBRN.

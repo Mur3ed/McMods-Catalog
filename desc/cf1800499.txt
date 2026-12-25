@@ -1,0 +1,107 @@
+# Addon Description: Lorebun Boss
+
+**Lorebun Boss** is an extremely powerful time-themed boss addon for Minecraft Bedrock Edition. Lorebun uses time manipulation, teleportation, gravity control, magical projectiles, clones, protective shields, healing abilities, and deadly arena mechanics.
+
+The boss is designed as an endgame challenge for advanced players and supports intense solo or multiplayer battles.
+
+## Boss Stats
+
+Lorebun has **30,000 maximum health** and a boss health bar visible within **64 blocks**. His normal movement speed is set to **0**, but he can move quickly through scripted movement, dashes, teleportation, time-walking abilities, and aerial attacks.
+
+Lorebun can target players within **64 blocks** and usually fights within a combat range of approximately **40 blocks**. He has **100% knockback resistance**, making normal knockback attacks ineffective.
+
+Lorebun receives reduced damage from certain sources:
+
+- Melee and entity attacks deal approximately **50% damage**.
+
+- Projectile attacks deal approximately **25% damage**.
+
+- Fall damage is reduced to approximately **1% damage**.
+
+When defeated, Lorebun creates a large purple explosion effect and rewards the players with approximately **60 experience orbs**.
+
+## Awakening Phase
+
+Lorebun begins in a sleeping or inactive state. When a player approaches, he starts a long awakening animation that lasts approximately **7 seconds**.
+
+During the awakening sequence, Lorebun creates purple energy, magical bursts, sound effects, and screen-shaking effects. After awakening, his name appears as **Lorebun** and he begins selecting skills according to the players distance, his current rage level, and the available cooldowns.
+
+## Rage System
+
+Lorebun becomes stronger as his health decreases.
+
+Every time Lorebun loses another **10% of his maximum health**, he gains a new rage level. He can reach up to **9 rage levels**.
+
+At each rage level:
+
+- All of his attacks receive additional flat damage.
+
+- His attacks become more dangerous as the battle continues.
+
+- Stronger skills become available.
+
+- Several high-level abilities only become possible during later rage stages.
+
+At maximum rage, Lorebun can add up to approximately **270 extra damage** to certain attacks before other damage limits are applied.
+
+## Damage System
+
+Lorebuns attacks use several damage categories:
+
+- Light attacks usually deal approximately **23 damage**, with additional damage based on the targets current health.
+
+- Medium attacks usually deal approximately **36 damage**.
+
+- Heavy attacks usually deal approximately **510 damage**, with additional damage based on current, missing, or maximum health.
+
+- Ultimate attacks usually deal approximately **818 damage**, with a maximum damage limit of up to **90% of the targets maximum health** for certain abilities.
+
+The actual damage can become higher when Lorebuns rage level increases.
+
+## Basic Melee Combo
+
+Lorebun can perform a three-stage melee combo when players are nearby.
+
+The first strike deals:
+
+> **5 damage**
+
+The second strike deals:
+
+> **7 damage**
+
+The final strike deals:
+
+> **10 damage**
+
+The final hit also creates a strong impact, applies knockback, and can shake the screen.
+
+## Dash Combo
+
+Lorebun can rapidly chase the target and attack from multiple positions.
+
+During the dash combo, he can:
+
+- Dash directly toward the player.
+
+- Teleport to the side or behind the target.
+
+- Create purple afterimages.
+
+- Attack from different angles.
+
+- Finish with a powerful final strike.
+
+The combo can hit several times for approximately **5 damage per hit**. The final attack can slow the player for several seconds and briefly stun them.
+
+## Time Manipulation Skills
+
+### Time Stop
+
+Lorebun temporarily freezes nearby players by applying an extremely strong Slowness effect.
+
+After the players are immobilized, several magical bolts strike their positions. Each bolt deals light magical damage and creates purple energy effects.
+
+### Rewind
+
+Lorebun records his current p

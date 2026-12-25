@@ -1,0 +1,121 @@
+Mining Quarries
+
+Automate your survival mining with 5 tiered world-excavating quarry machines that dig real terrain beneath them, collect ores and blocks straight into adjacent chests, and run smoothly in pure Survival with zero experimental toggles!
+
+Upgrade your quarries with Speed, Fortune, and Silk Touch modules, switch between Excavate All and Ores Only modes, filter out trash blocks, and preview your exact digging footprint before pressing start.
+
+At a Glance
+
+- Minecraft Version: Bedrock Edition 1.21.90+ / 26.60+
+
+- Achievement-Friendly: Yes (No Experimental Toggles Required, Works with Cheats Off)
+
+- Multiplayer & Realms: Supported (chunk-safe, auto-pauses when unloaded or full)
+
+- Included Packs: Behavior Pack + Resource Pack (single .mcaddon import)
+
+Features
+
+- 5 Tiered Quarry Machines: Progress from Copper (33) all the way up to Netherite (1111) with faster digging cycles and deeper max reach.
+
+- Automatic Chest Output: Place any Chest, Barrel, Hopper, or Shulker Box above or beside a quarrymined items are inserted automatically. If no space is available, the quarry safely pauses so items never lag the ground.
+
+- Ores Only Mode: Toggle Ores Only to extract only ore veins inside the quarry's footprint while leaving surrounding stone and terrain untouched.
+
+- Void Trash Filter: Optionally destroy filler blocks (stone, cobblestone, deepslate, dirt, gravel, sand, tuff, netherrack, basalt, blackstone, and end stone) while keeping everything valuable.
+
+- Border Particle Preview: Visualize the exact mining footprint and vertical corners before excavating.
+
+- Interactive Quarry Console: Use the Quarry Wrench on any quarry to Start/Pause, view live mining coordinates and progress percentage, configure Max Dig Depth, toggle filters, or reset the cursor to the top.
+
+- Safe & Lossless: Protects bedrock, portals, spawners, chests, barrels, furnaces, hoppers, shulker boxes, and other quarries. Breaking a quarry drops the machine and refunds all installed upgrades.
+
+- Active Glow State: Running quarries emit a subtle light level of 9 and light up their side energy lens so you can tell at a glance which machines are running.
+
+Quarry Tiers
+
+Quarry
+Area
+Base Speed
+Max Depth
+Blast Resistance
+
+Copper Quarry
+33
+1 block / 2.0s
+64 blocks
+Standard
+
+Iron Quarry
+55
+1 block / 1.5s
+96 blocks
+Reinforced
+
+Gold Quarry
+77
+1 block / 1.0s
+128 blocks
+Reinforced
+
+Diamond Quarry
+99
+1 block / 0.5s
+160 blocks
+Heavy
+
+Netherite Quarry
+1111
+2 blocks / 0.5s
+World Bottom
+Blast-Proof
+
+Utility Items & Upgrades
+
+Item
+Max Per Quarry
+Effect
+
+Quarry Wrench
+
+Interact with a quarry to open the Console. Sneak + Interact to quickly Start or Pause.
+
+Speed Upgrade
+3
+Reduces mining delay (30% / 55% / 75% faster) and grants +1 bonus block per cycle at level 3.
+
+Fortune Upgrade
+3
+Adds Fortune-style bonus drops when mining ores (Coal, Copper, Iron, Gold, Redstone, Lapis, Diamond, Emerald, and Quartz).
+
+Silk Touch Module
+1
+Harvests ores, stone, deepslate, glass, ice, and similar blocks in their intact block form.
+
+How to Use
+
+- Craft a Copper Quarry (or higher tier) and a Quarry Wrench.
+
+- Place the quarry block above the area you want to excavate.
+
+- Place a Chest or Barrel directly above or next to the quarry (north, south, east, or west) to receive mined drops.
+
+- Hold an upgrade (Speed, Fortune, or Silk Touch) and interact with the quarry to install it directly.
+
+- Interact with the quarry (or use the Quarry Wrench) to open the Quarry Console, optionally preview the mining border, adjust settings, and press Start Quarry.
+
+Crafting Recipes
+
+All 5 quarries, the Quarry Wrench, and all 3 Upgrades are craftable in Survival at a Crafting Table. Each higher quarry upgrades directly from the previous tier. See the Recipes image on the project page for every visual crafting grid.
+
+Recipe
+Key Ingredients
+
+Copper Quarry
+Copper Blocks, Redstone, Iron Pickaxe, Chest
+
+Iron Quarry
+Iron Blocks, Redstone Block, Diamond Pickaxe, Copper Quarry
+
+Gold Quarry
+Gold Blocks, Redstone Block, Hopp

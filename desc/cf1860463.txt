@@ -1,0 +1,97 @@
+A Minecraft Bedrock resource pack that adds FPS and CPS counters to the HUD, lets you move and resize chat and captions, and puts a HUD Editor on the pause menu. It works alongside UI Utils and Deesse UI. It is resource packs only, so it works in your worlds, on servers and on Realms.
+
+Download: the Files tab
+
+File
+What it is
+
+HUDSuite_v3_8.mcaddon
+HUD Suite and the 8 chat and caption setting packs. Minecraft 1.21.130 and newer.
+
+HUDSuite_v3_8_legacy.mcaddon
+The same for Minecraft 1.21.100 1.21.120.
+
+Features
+
+FPS and CPS counters
+
+- FPS comes from the game's frame time, smoothed and updated 4 times a second.
+
+- CPS counts your arm swings in the last second, hits and air clicks alike: one per click, up to about 5 clicks a second. Faster than that the game restarts the swing only partway through, so the count stays around 5. The game gives resource packs the arm swing, not the mouse button, so a pack that works on servers reads clicks this way.
+
+- Both sit at the top right of the screen, FPS above CPS. They are part of the HUD, so they stay in the same place in first person and both third-person views, and hide with the rest of the HUD (F1).
+
+- Each counter can be turned off, resized and moved on its own: Settings Global Resources HUD Suite gear icon. The game saves these settings.
+
+Chat and captions
+
+Each chat and caption setting has its own slider: Settings Global Resources the setting's pack gear icon. Each pack is named for what it does, with CHAT in blue and CAPTION in orange, and the game saves every slider.
+
+Pack
+Steps
+
+CHAT RIGHT
+0, 25, 50, 75, 100 (% of the way from its spot to the right wall)
+
+CHAT UP/DOWN
+up 100, 75, 50, 25, 0, down 25, 50, 75, 100 (% of the way to the top or bottom wall)
+
+CHAT WIDTH
+10, 20, 30, 40, 50, 60, 80, 95 (% of the screen; the game's is 40)
+
+CHAT HEIGHT
+10, 20, 30, 40, 50, 60, 80, 95 (% of the screen; the game's is 50)
+
+CAPTION LEFT
+0, 25, 50, 75, 100 (% of the way from their spot to the left wall)
+
+CAPTION UP/DOWN
+up 100, 75, 50, 25, 0, down 25, 50, 75, 100
+
+CAPTION WIDTH
+10, 15, 20, 25, 30, 40, 50 (% of the screen; the game's is 30)
+
+CAPTION HEIGHT
+10, 15, 20, 30, 40, 50, 60 (% of the screen; the game's is 30)
+
+Up/down 0 is the game's own height. The last step of every slider is Game default. A chat moved down sits at the bottom of its area, so new lines appear just above where it ends.
+
+Each setting is a separate small pack because a resource pack's gear menu can't move HUD elements: chat and captions only read the pack's chosen slider step, and a pack has one such slider. The .mcaddon imports all of them at once; activate the ones you want.
+
+The chat text size follows the game's Chat Settings Font Size.
+
+HUD Editor
+
+Press Esc and click HUD Editor (top left). It has every setting on four tabs (Chat, Captions, FPS, CPS), as rows of buttons with the same steps as the sliders, and draws where each thing goes: the chat box (blue), the captions box (gold) and the two counters.
+
+- The Chat tab also previews chat text sizes (0.5x to 2x) in the chat box.
+
+- Default shows the game's own layout, with every setting on its default step. Click it again to go back to your preview.
+
+The editor is a preview and resets when the menu closes. To keep a change, set the same step on that setting's gear icon. The chat and captions rows start at the steps the setting packs are on; the FPS and CPS rows start at the defaults.
+
+Install
+
+- Open the .mcaddon to import it.
+
+- Go to Settings Global Resources and activate HUD Suite and the setting packs you want (CHAT RIGHT, CAPTION LEFT and so on). Keep them above UI Utils / Deesse UI.
+
+The gear icons only appear in Global Resources from the main menu, not inside a world.
+
+Config file
+
+%appdata%\Minecraft Bedrock\users\shared\games\com.mojang\resource_packs\<HUD Suite folder>\ui\_global_variables.json
+
+Key
+Meaning
+Default
+
+$g_chat_text_custom
+true = use $g_chat_text instead of the game's font size
+false
+
+$g_chat_text
+chat text size
+1.0
+
+Restart the game (or re-enter t

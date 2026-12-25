@@ -1,0 +1,9 @@
+The health of the players is displayed below the name of them. This is very useful ! You have not to do anything. This script will add a new line under the username of players, with their current health and their maximum health !
+
+And the health of the entities is also displayed :
+
+If a player/entity has the absorption effect, his current health will be displayed in yellow :
+
+If a player/entity has the regeneration effect, his HP amount will be displayed in pink :
+
+You can set the health visibility of entities with /displayhealth command !

@@ -1,0 +1,63 @@
+Solarite
+
+An amber gem for Bedrock. I made this because I wanted one more thing to mine for after diamond not a huge tech mod, just a nice ore, a full gear set and some blocks to build with.
+
+Requires Minecraft Bedrock 1.26.60 or newer. Works on phone, Windows, console and dedicated servers.
+
+THE GEAR
+
+Tools mine at speed 9 (slightly faster than diamond) and sit between diamond and netherite overall:
+
+Sword 8 damage, 1750 durability
+
+Pickaxe 5 damage, 1900 durability
+
+Axe 7 damage, 1750 durability
+
+Shovel 5 damage, 1750 durability
+
+Hoe 2 damage, 1750 durability (yes, the hoe too)
+
+Armor gives the same total protection as diamond (20), enchantability 12, supports trims, and has its own amber layer visible on the player. Repair it with gems in an anvil.
+
+BLOCKS (8)
+
+Solarite Ore + Deepslate Solarite Ore both generate naturally
+
+Block of Solarite 9 gems, crafts both ways
+
+Bricks, Pillar, Tiles and Chiseled for building
+
+Solarite Lamp light level 15
+
+The pillar has its own carved top, and there are stonecutter recipes for all the decorative variants.
+
+All textures are vanilla textures, recolored only nothing looks out of place next to the rest of the game.
+
+GETTING STARTED
+
+Ores generate from y=-64 to y=16 (deepslate version below y=0). Roughly diamond rarity, about 5 blocks per vein.
+
+You need an iron pickaxe or better. Silk touch gives you the ore block itself.
+
+Smelt the ore into gems (furnace or blast furnace), then craft the same way you would with diamond.
+
+INSTALLING
+
+1. Open the .mcaddon file with Minecraft both packs import on their own.
+
+2. Enable the Solarite behavior pack in your world settings (the resource pack comes with it).
+
+3. One experiment needed: turn on "Creation of Custom Biomes" if you want the ores to generate. That's just how custom ore gen works on Bedrock right now everything else runs with zero experiments.
+
+Ores only generate in chunks that load after you enable the pack. In an old world, go explore new areas or just /give yourself the ore.
+
+SMALL DETAILS
+
+Item and block names are localized in English and Arabic.
+
+Tested on a real Bedrock Dedicated Server (1.26.x). An install script for BDS servers is included in the download.
+
+Safe to update over older versions same IDs, your worlds keep everything.
+
+v1.2.0 color pass redone so the shading reads right (bright highlights, darker edges).

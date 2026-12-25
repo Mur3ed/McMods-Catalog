@@ -1,0 +1,53 @@
+Description:
+AFK Camera turns standing still into a show. When you stop moving for a set time (30 seconds by default), the camera switches to a cinematic view of your character and the world around you. Move, jump or tap, and you're instantly back in control.
+
+Features
+
+- 29 camera shots: drone-style moves (orbits, crane up/down, bird's-eye, fly-by) and film/cartoon-style shots (anime close-up, low-angle hero, slow zooms, dolly zoom, tilt-down reveal)
+
+- Smooth, spring-based camera motion with no sudden jerks
+
+- Collision-aware: it avoids clipping through terrain and walls, and picks shots that fit your surroundings (tighter shots indoors and in caves)
+
+- Choose how scenes change: smooth glide, hard cut, dip to black, or a random mix
+
+- Clean picture: on-screen icons are hidden during AFK
+
+- Your settings are saved per player
+
+Settings (type in chat)
+/scriptevent afkcam:set <setting> <value>
+
+- transition smooth / cut / fade / mix
+
+- style all / film / drone
+
+- pace slow / normal / fast
+
+- time 45 seconds of standing still before AFK starts
+
+- hud on / off, label on / off, enabled on / off
+
+- /scriptevent afkcam:help show your current settings
+
+Mobile shortcut: hold a Clock and use it to switch the transition style. Sneak and use it to switch the shot style.
+
+Installation
+
+- Download and open AFK_Camera.mcpack with Minecraft.
+
+- Create or edit a world and enable the pack under Behavior Packs.
+
+- Join the world, stand still and enjoy the view.
+
+Notes
+
+- Requires Minecraft Bedrock with Script API support (built for @minecraft/server 1.16.0, Minecraft 1.21.50+). Tested on: [your version]
+
+- If the script doesn't run, try enabling Beta APIs in the world settings.
+
+- Zoom shots use the FOV setting. If your version doesn't support it, those shots stay still without zooming.
+
+- On servers, scripting must be enabled server-side.
+
+- Found a bug or want more shots? Leave a comment and tell me where you were standing.

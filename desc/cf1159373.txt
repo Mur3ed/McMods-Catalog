@@ -1,0 +1,56 @@
+A small terminal that allows you to manage, search, sort and save items in a large number of chests at once.The main functionality of the addon is to manage a large number of chests from a single block, from the storage management terminal you can save, obtain, sort and search for items.
+
+# How does it work?
+
+To start managing your chests you must first place a terminal where you want, then place cables from the terminal to all the chests you want to connect, and then you simply have to interact with the terminal.
+
+When the terminal menu is displayed, the first thing you will see is a list of all the chests you have connected, the search button and the more options button.
+
+# How to save items:
+
+To save an item to a specific chest, select the chest, go to container options and select one of the three options available for saving items.
+
+- Save items: In this option you can open your inventory and select an item
+
+- Quick save: In this option you can quickly save the item you have in your hand.
+
+- Save inventory: With this option you can save all your inventory or just part of it such as your hotbar or equipment.
+
+After selecting an item, simply choose the quantity you want to store in the chest, and you're done.
+
+You can also save items without having to select a chest, you just have to select the first button in the main menu and then select one of the three options to save items.
+
+You can also choose if you want the items to be saved in the first chest, in the last, in one with similar items or in a random one.
+
+# How to get items:
+
+To obtain an item from a chest, you must select a chest, then the item you want, and finally the quantity you wish to obtain.
+
+You can also get all the items from a chest in the "take all the items" option in container options.
+
+If you want to see all the items in the chests connected to the terminal you must select the more options button in the main menu and then the all containers option, this will give you a list of all the items in the chests.
+
+Only a maximum of two chests will be displayed per page, you can increase the number of maximum chests per page in the terminal settings.
+
+# How to search for items:
+
+To search for items, simply select the second button in the main menu and then enter a word that matches the items you are looking for, after that you will get a list of all the chests that contain items that match your search.
+
+After selecting the chest that contains the items you are looking for you will be able to see all the items that match your search highlighted in red and all the other items that are in that chest will also be shown, this can be configured in terminal settings.
+
+You can also search for items inside a chest or in the all containers option in more options in the main menu.
+
+You can also search for enchantments on items:
+
+When you search for an item, the terminal will search the item identifiers for a word that matches what you are searching for, which means that you are not looking for the name of the item but rather its identifier, for example the name of the redstone block in English es-US is " Block of Redstone" but its identifier is "minecraft:redstone_block" unfortunately this means that you can only search for items with words in English and not in other languages.
+
+# Remotely connect to the terminal
+
+Connecting remotely to the terminal can be very useful for saving items when your inventory is full or for grabbing items like tools or food.
+(The texture of this item has been changed to a simpler one due to limitations of Minecraft 1.21.20+)
+
+To remotely connect to a terminal, you must first add it to the device's list of terminals. To do this, interact with the terminal while holding the device in your hand, and press the add button. After that, the terminal will be added to the device with the name you have chosen.
+
+You can also manually add terminals to the remote device
+
+After having added the terminal to the device, you must interact with the item (right c

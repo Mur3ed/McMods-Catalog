@@ -1,0 +1,187 @@
+BetterScoreboard
+
+BetterScoreboard is a Minecraft Bedrock behavior pack that adds new automatic scoreboard criteria through simple custom commands.
+
+Vanilla Bedrock scoreboards are powerful, but most objectives only work as dummy, meaning you have to update them yourself with commands. BetterScoreboard fixes that by adding custom criteria such as player kills, deaths, health, hunger, XP level, jumps, block stats, gamerules, and world counters.
+
+Create an objective once, and BetterScoreboard will keep it updated automatically.
+
+Features
+
+-
+
+Adds a custom /betterscoreboard command
+
+-
+
+Adds a /helpscoreboard command to explain criteria
+
+-
+
+Automatically tracks player kills and deaths
+
+-
+
+Tracks player health, food, and XP level
+
+-
+
+Tracks jumps, chat messages, item uses, sleep, fishing, projectile hits, blocks broken, and blocks placed
+
+-
+
+Tracks world-wide block break/place totals
+
+-
+
+Tracks world time of day
+
+-
+
+Tracks many gamerules as scoreboard values
+
+-
+
+Uses fake player scores like world for world-based criteria
+
+-
+
+Works with normal Minecraft scoreboard displays after creating the objective
+
+Commands
+
+Create a BetterScoreboard objective
+
+/betterscoreboard objective create <objectiveName> <criteria>
+
+Example:
+
+/betterscoreboard objective create deaths player.death.any
+
+This creates a scoreboard objective named deaths that automatically counts every player death.
+
+Another example:
+
+/betterscoreboard objective create hp player.health
+
+This creates a scoreboard objective named hp that stays set to each players current health.
+
+Help command
+
+Show the main help page:
+
+/helpscoreboard
+
+Show a specific help page:
+
+/helpscoreboard 2
+
+Explain one specific criterion:
+
+/helpscoreboard player.kill.any
+
+Fallback Commands
+
+Depending on your Minecraft version, custom command aliases may not always appear without the namespace. If /betterscoreboard or /helpscoreboard does not work, use:
+
+/lilyscore:betterscoreboard objective create <objectiveName> <criteria>
+
+/lilyscore:helpscoreboard <page>
+
+/lilyscore:helpscoreboard <criteria>
+
+Player Criteria
+
+Basic
+
+Criteria
+What it does
+
+dummy
+Does not update automatically. You control it with normal scoreboard commands.
+
+Kills
+
+Criteria
+What it does
+
+player.kill.player
+Counts up every time a player kills another player.
+
+player.kill.mob
+Counts up every time a player kills a mob, but not another player.
+
+player.kill.any
+Counts up every time a player kills any entity.
+
+Deaths
+
+Criteria
+What it does
+
+player.death.any
+Counts up every time a player dies from any cause.
+
+player.death.player
+Counts up every time a player is killed by another player.
+
+player.death.mob
+Counts up every time a player is killed by a mob.
+
+player.death.natural
+Counts up when a player dies from something that is not counted as a player or mob kill, such as fall damage, drowning, starvation, lava, fire, void damage, or /kill.
+
+Player Actions
+
+Criteria
+What it does
+
+player.join
+Counts up every time a player joins the world.
+
+player.leave
+Counts up every time a player leaves the world.
+
+player.jump
+Counts up every time a player jumps.
+
+player.break_block.any
+Counts up every time a player breaks any block.
+
+player.place_block.any
+Counts up every time a player places any block.
+
+player.item.use
+Counts up every time a player uses an item.
+
+player.chat.send
+Counts up every time a player sends a chat message.
+
+player.sleep
+Counts up every time a player enters a bed to sleep.
+
+player.fish.caught
+Counts up when a player catches fish items after using a fishing rod.
+
+player.projectile.hit
+Counts up every time a players projectile hits an entity.
+
+Player Values
+
+These criteria do not count upward. Instead, they keep the players score set to the current value.
+
+Criteria
+What it does
+
+player.health
+Sets the score to the players current health, from 0 to 20.
+
+player.xp_level
+Sets the score to the players current XP level.
+
+player.food
+Sets the score to the players current food/hunger points, from 0 to 20.
+
+World Criteria
+
+World criteria use the

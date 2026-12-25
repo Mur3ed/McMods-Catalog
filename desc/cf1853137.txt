@@ -1,0 +1,40 @@
+style="background-color:#120808; padding:20px; border:2px solid #e02020; border-radius:12px; color:#ffffff;">
+
+HEART STEAL ADDON
+
+Steal Hearts. Become Stronger. Survive!
+
+Welcome to Heart Steal! A unique Minecraft Bedrock addon that turns PvP battles into an exciting heart-stealing survival challenge.
+
+FEATURES
+
+- Every player starts with 10 hearts.
+
+- Kill another player to steal 1 heart.
+
+- Maximum health limit: 30 hearts.
+
+- Players who lose all their hearts are permanently moved to Spectator Mode.
+
+- Your hearts increase or decrease based on PvP battles.
+
+- Perfect for Multiplayer Survival and PvP Challenges.
+
+ADMIN COMMANDS
+
+Use cheats or operator permissions:
+/scriptevent fs:reset
+/scriptevent fs:sethearts 15
+
+Reset your hearts to 10 or set your heart count between 1 and 30.
+
+IMPORTANT NOTE
+
+This addon replaces the Minecraft player entity. Do not use it together with another addon that also modifies the player entity.
+
+CREDITS & COPYRIGHT
+
+Created by FS Sasuke
+All Rights Reserved FS Sasuke
+
+Thank you for downloading Heart Steal!

@@ -1,0 +1,73 @@
+Dynamic World Events
+
+Bring your Minecraft Bedrock survival world to life! This addon introduces a highly customizable ambient random encounter system that triggers unpredictable events naturally as you explore. Experience everything from sudden monster ambushes and dangerous environmental hazards to rare meteor strikes and divine blessings. With a sleek in-game Admin UI, server owners have complete control over the chaos!
+
+please subscribe we are trying to reach 500 subs all support is appreciated :)
+
+You May Also Enjoy The Addons Below!!
+[Realm Compatible] RPG Skills & Prestige: Evolved - Minecraft Bedrock Addons - CurseForge
+
+How to Get Started
+
+Getting started is completely seamless! Events will automatically begin happening around players based on their location, biome, and time of day. For Server Owners: To access the configuration settings, give yourself the admin tag by typing /tag @s add admin. Once you have the tag, simply hold a Stick (default) and use it (right-click/long-press) to open the Admin Dashboard!
+
+Prefer commands? You can also open the admin menu anywhere, anytime by typing /scriptevent nasa:events in the chat!
+
+Key Features
+
+Immersive & Smart Triggers
+
+Events aren't just completely random; they react to your environment! The system intelligently reads the player's surroundings to spawn context-appropriate encounters:
+
+- Depth-Based Events: Trigger deep-dark rumbles, toxic cave fumes, or massive diamond jackpots only when mining deep underground.
+
+- Biome-Specific Encounters: Experience Slime Outbreaks in the swamps, Plague Winds in the mangrove, or Lumberjack Dreams in the dense forests.
+
+- Time-Based Dangers: Face terrifying Zombie Sieges, Phantom Swarms, and Creeper Ambushes only under the cover of night.
+
+70+ Pre-Configured Encounters
+
+The addon comes completely loaded with 70+ unique world events out of the box, including:
+
+- Fallen Stars: A meteor crashes nearby, leaving a crater filled with Obsidian, Crying Obsidian, and rare Ancient Debris.
+
+- Magma Eruptions & Cave-ins: The earth splits open or the ceiling collapses on unsuspecting miners!
+
+- Sunken Treasure & Totems: Find washed-up loot on beaches or experience an ultra-rare Totem Discovery deep underground.
+
+- Bandit Ambushes: Pillagers and Vindicators leap from the shadows to attack you when you least expect it!
+
+In-Game Admin GUI & Control
+
+- Live Editing: No need to write code to tweak your server. Open the Admin UI to toggle specific events ON or OFF instantly.
+
+- Adjustable Chaos: Edit the exact Activation Chance (e.g., 1% vs 10%) and the Cooldown timer (e.g., once an hour vs once a minute) for every single event live in-game!
+
+- Custom Trigger Items: Don't want to use a stick to open the menu? Change the required item to literally anything else right from the dashboard!
+
+Safe & Anti-Griefing Logic
+
+- Worried about a meteor destroying your massive base? Don't be!
+
+- The spawn_blocks logic features a strict Anti-Grief Protection System. Events will easily overwrite dirt, stone, and sand, but are hard-coded to never overwrite player blocks like Chests, Beds, Furnaces, Shulker Boxes, Beacons, or Crafting Tables.
+
+Infinite Customization (Future-Proof)
+
+- Want to make your own events? Easily add them inside the config.js file using simple templates!
+
+- The moment you add a new custom event to the config, the addon automatically detects it and generates a brand new editable button for it in your Admin UI!
+
+Important Requirements & Realms Setup
+
+For this massive addon to function without errors, you MUST enable Cheats and the following experimental world setting:
+
+- Beta APIs
+
+Playing on a Server or Realm?
+Because Bedrock does not allow direct activation of script experiments on active Realms, follow this specific deployment process:
+
+- Create a new world (or download your current active Realm) to your local device.
+
+- Navigate to World Settings, and toggle on Cheats and Beta APIs.
+
+- Activate the Addon Behavior Pack and Resource Pack under your

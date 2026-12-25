@@ -1,0 +1,67 @@
+Add four guns to your world: a Colt pistol, a sniper rifle with a zoom scope, a pump shotgun and a rapid-fire Kalash rifle. Shots are instant, and a hit on any part of a mob's body counts. Bullets leave holes on blocks.
+
+Each gun has its own magazine with a different look and name, and reloads automatically when you tap on an empty gun.
+
+COLT PISTOL
+
+- 1,000 damage, 11-round magazine, very long range
+
+- Hold your finger to aim (small white crosshair), release to fire
+
+SNIPER RIFLE
+
+- 1,000 damage, 5-round magazine, 300 block range
+
+- Hold to zoom in with a round scope view, release to fire
+
+SHOTGUN
+
+- 500 damage per pellet, 5 pellets per shot, 6 shells, 20 block range
+
+- Each pellet leaves its own hole on blocks
+
+- Hold to aim, release to fire
+
+KALASH
+
+- 50 damage per bullet, 100-round magazine, 150 block range
+
+- No aiming: hold your finger on the screen to fire a rapid burst, lift it to stop
+
+- Small white crosshair is always shown while you hold it
+
+CRAFTING
+
+- Colt Pistol: 5 iron ingots + 1 redstone
+
+- Colt Magazine: 8 iron ingots + 1 gunpowder
+
+- Sniper Rifle: 1 glass pane + 4 iron ingots + 1 redstone
+
+- Sniper Magazine: 8 iron ingots + 1 gunpowder
+
+- Shotgun: 3 iron ingots + 1 redstone + 2 planks
+
+- Shotgun Shells (x4): 1 iron nugget + 1 gunpowder
+
+- Kalash: 4 iron ingots + 2 planks + 1 redstone
+
+- Kalash Magazine: 6 iron ingots + 1 gunpowder
+
+COMMANDS
+
+/give @s colt:pistol /give @s colt:magazine 5
+
+/give @s sniper:rifle /give @s sniper:magazine 5
+
+/give @s shotgun:shotgun /give @s shotgun:shells 5
+
+/give @s kalash:rifle /give @s kalash:magazine 5
+
+INSTALL
+
+Open the .mcaddon file with Minecraft, then activate both packs (Behavior Pack and Resource Pack) in your world.
+
+NOTE
+
+Range depends on what the game keeps loaded. Mobs beyond your Simulation Distance cannot be hit. Remove older versions of this add-on from your world before activating this one.

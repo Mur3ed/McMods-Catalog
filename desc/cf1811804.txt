@@ -1,0 +1,51 @@
+Introduction
+
+This weapon is a recreation and isn't the actually throwing discs.
+
+The crafting recipe to craft a throwing disc is a diamond shape. For netherite, it's the same way for netherite tools and armor.
+
+For balance purposes, the throwing discs have the same axe attack damage as their material tier.
+
+Golden Disc: 3 Attack Damage
+
+Copper Disc: 4 Attack Damage
+
+Iron Disc: 5 Attack Damage
+
+Diamond Disc: 6 Attack Damage
+
+Netherite Disc: 7 Attack Damage
+
+The ricochet has a maximum amount of times it can ricochet. Based on the attack damage will be the amount of times it ricochets. Diamond Throwing Disc has an attack damage of 6, so it can ricochet 6 times.
+
+Throwing the disc causes it to return back to you if it doesn't hit a block. The disc returns back in the same slot that you had selected when throwing it, unless the slot is occupied.
+
+The Throwin Disc resets its air time everytime it ricochets off of a block, allowing it to travel further.
+
+For offhand, you must be holding an item with one of these tags to just use to make it where you can throw the disc in your offhand:
+
+- minecraft:is_tool
+
+- minecraft:is_sword
+
+- minecraft:is_axe
+
+- custom:offhand_use
+
+Version 1.0.1
+
+A command to change the behavior of the disc. /custom:disc_customize
+
+Added Enchants
+
+Piercing: Increases damage 1.5x per level
+
+Loyalty: Increases return speed
+
+Mending, Unbreaking, and Vanishing
+
+Added breaking particles when it breaks
+
+The disc is balanced too for fun testing purposes and will be updated and improved on to make it feel more vanilla. You are able to make your own custom disc and make a better and stronger one without needing to touch the script to do so, just the item and projectile that follows the necessary code.
+
+If you are gonna use the code, just make sure to credit me :]

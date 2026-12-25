@@ -1,0 +1,65 @@
+Cakes Cosmetic Pack is a one of a kind pack that adds 5 new cosmetics along with support for your own cosmetics. There are 5 slots included in the main pack as well.
+Here is a preview of the available cosmetics.
+
+How does this work?
+
+This pack changes the capes model to the desired cosmetic. It also heavely uses the render controller for certain cosmetics. Not only that, the pack is made with compatibility in mind, allowing many packs to work natively with little to now issues whatsoever. Examples include animation packs and other packs that depend on the player's entity file.
+
+The pack also fixes the noticeable problems of MCPE-126660, a bug affecting data-driven items on certain devices.
+
+You can also have cosmetics from other packs dependent on the base pack with full compatibility, so long as you make sure to have the bare minimum.
+
+Changing cosmetics
+
+To change cosmetics, press the subpack button (gears icon) after selecting the pack to choose a cosmetic. Choosing is as simple as moving the slider. On the base pack, 5 slots are dedicated to custom cosmetics and aren't intended for regular gameplay if there is no new cosmetics.
+
+Companion packs
+
+Companion packs are a way to support updates to the pack without updating the main pack. To use one, activate the pack above the main pack for the cosmetic to properly appear in-game. All other packs should be below other packs. Here is an example as to how to order the packs.
+
+Live Download Count
+
+Tutorials
+
+Below is a list of all Tutorials provided in the pack. These can also be found at Tutorials.txt inside of the packs documents.
+
+1st Tutorial: Creating Custom Cosmetics
+
+Creating a custom model may seem daunting, but it isnt so bad once you figure it out. For this tutorial, I will be using Blockbench to create the model on iOS, which means that im on mobile. If your curious, the whole pack is made on mobile. Impressive, i know.
+
+What you'll need:
+-- Blockbench (recommended)
+-- A file manager (defaults are recommended)
+
+1. Locate the CakeCosm folder in the resource_packs directory. Use the following file path to find it with a file editor: (screenshot only shows iOS filepath)
+
+-- iOS: On My iDevice/Minecraft/games/com.mojang/resource_packs/Cake'sCosm
+
+-- Android: Android/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/CakeCosm
+
+-- Windows: C:/Users/(your pc username)/AppData/Local/Packages/Microsoft.MinecraftUWP_8wekyb3d8bbwe/LocalState/games/com.mojang/resource_packs/CakesCosm
+
+-- Console: Good luck
+
+-- No coding experience is needed for this tutorial. Use a text editor or a trustworthy alternative file manager if necessary.
+
+2. Inside the packs contents, select a custom slot inside the subpack folder. These slots are numbered from 1 to 6. For this tutorial, I will use slot 1.
+
+-- If you want to, you can create a pack to have your custom cosmetic on. Just make sure that you have the minimum for a pack.
+
+3. Import the model to Blockbench. On all platforms, you can drag and drop the "mobs.json" file. It is contained inside the models folder and has the placeholder model.
+
+4. View the model. The first thing youll notice is that the model resembles the default player model. This is just a placeholder for creators.
+
+Important Notes:
+
+-- Do not remove any of the bones as this can cause issues. Bones are marked as folders inside Blockbench.
+
+-- When making anything for the chest, ensure it is inside the cape bone and positioned in front. This is because the model cant be rotated 180. Instead, a animation will handle the rotation. You can verify the orientation by checking the XYZ arrows, which should appear like this when facing north:
+
+At any point in the tutorial, you can undo mistakes by pressing this icon:
+
+5. Prepare the model. Remove any unnecessary cubes and make sure to remove them (unless needed) after the model is done if they are being used as a base. For this tutorial, ill keep the chest.
+
+6. Now its time to model it!
+-- To add a cube: Press the three-lines me

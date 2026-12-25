@@ -1,0 +1,35 @@
+"Dynamic Light"
+
+After finally deciding to start learning Minecraft add-on creation, somebody suggested I work on a dynamic light solution. As such, I over-engineered this masterpiece of a dynamic lighting solution. All so you can walk into a cave and just place the torches anyway. Enjoy my very first Minecraft add-on.
+
+- All vanilla light source blocks are supported
+
+- Amount of light emitted from holding a light source corresponds with the amount normally emitted by the placed block.
+
+- /settings command to adjust your preferences
+
+- Open flame light sources (such as the torch) are extinguished in water (optional)
+
+- The sea pickle emits light only in water (optional)
+
+- Preferential light placement (optional)
+
+- Setting slider to determine the refresh frequency of light placement
+
+Licensing
+
+All rights reserved unless otherwise explicitly stated. I, the developer and publisher of this software, am not liable in any way for any harm or damage caused to any person or property resulting from the use of this software.
+Below is a brief illustration of permissions granted to you.
+
+As an individual acquiring a copy of this software, you may:
+
+- Download a copy of this software for use in your Minecraft worlds or multiplayer instances (including non-commercial realms and servers).
+
+You must NOT:
+
+- Redistribute any copies of this software, or derivative works, by any means, regardless of commercial or non-commercial intents and purposes.
+
+- Sell, license, or otherwise make available this software to others.
+
+If you wish to organize a special license grant to you or your organization, you may contact me via email:
+caracal [at] caracal.bio

@@ -1,0 +1,189 @@
+Minecraft Essentials REMAKE
+
+Minecraft Essentials REMAKE is a powerful Essentials addon for Minecraft Bedrock Edition. It provides server management, economy, teleportation, homes, warps, land protection, ranks, moderation tools, floating text, and many quality-of-life features for survival worlds and multiplayer servers.
+
+Features
+
+Teleportation
+
+- TPA Requests
+
+- TPA Accept & Deny
+
+- Random Teleport (RTP)
+
+- Spawn Command
+
+- Back Command
+
+Homes & Warps
+
+- Multiple Homes
+
+- Home List
+
+- Warp System
+
+- Public Warps
+
+- Warp Management
+
+Economy
+
+- Money System
+
+- Pay Players
+
+- Shop
+
+- Sell System
+
+- Withdraw Money
+
+- Auction House
+
+- Money Leaderboard
+
+Land Protection
+
+- Land Claim System
+
+- Land Settings
+
+- Protected Areas
+
+Rank System
+
+- Create Ranks
+
+- Edit Ranks
+
+- Delete Ranks
+
+- Assign Ranks
+
+Administration
+
+- Admin Panel
+
+- Ban
+
+- TempBan
+
+- Unban
+
+- Kick
+
+- Mute
+
+- Unmute
+
+- Broadcast
+
+- Inventory See
+
+- Gamemode Commands
+
+- Reset Player Data
+
+- Logs
+
+Floating Text
+
+- Create Floating Text
+
+- Edit Floating Text
+
+- Duplicate Floating Text
+
+- Remove Floating Text
+
+- Clear Floating Text
+
+Utilities
+
+- Calculator
+
+- Player List
+
+- Report System
+
+- Server TPS
+
+- Credits
+
+- Information Command
+
+Commands
+
+General
+
+.help .info .credit .back .spawn .rtp .playerlist .report .calculate .tps
+
+Teleport
+
+.tpa <player> .tpaccept .tpdeny .tpacancel .tpahere <player> .tpasetting
+
+Homes
+
+.sethome <name> .home <name> .delhome <name> .listhome
+
+Warps
+
+.setwarp <name> .warp <name> .delwarp <name> .listwarp
+
+Economy
+
+.money .pay <player> <amount> .shop .sell .withdraw <amount> .auctionhouse .topmoney
+
+Land
+
+.land .landsetting
+
+Ranks
+
+.createranks <name> .addranks <player> <rank> .editranks <rank> .removeranks <player> .deleteranks <name>
+
+Admin
+
+.adminpanel .ban <player> .tempban <player> <time> .unban <player> .kick <player> .mute <player> .unmute <player> .broadcast <message> .teleport <player> .inventorysee <player> .setting .economy .shopsetting .sellsetting .log .resetdata .gamemodes
+
+Floating Text
+
+.floatingtext-add .floatingtext-edit .floatingtext-duplicate .floatingtext-remove .floatingtext-clear
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft Bedrock Edition.
+
+- Import the addon.
+
+- Enable the Behavior Pack in your world.
+
+- Enable any required experimental features (if needed).
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.26.x+
+
+- Singleplayer
+
+- Multiplayer
+
+- Dedicated Server
+
+- Realms (if supported)
+
+Credits
+
+Original Addon: Minecraft Essentials
+
+Original Developer: Paoo
+
+Original Project: https://mcpedl.com/minecraft-essentials/
+
+Minecraft Essentials REMAKE is an unofficial remake created for Minecraft Bedrock Edition. All rights to the original project belong to the original developer. This remake aims to improve compatibility, fix bugs, and add new features while respecting the original creator's work.
+
+Thank you for downloading Minecraft Essentials REMAKE!

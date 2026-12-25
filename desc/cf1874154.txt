@@ -1,0 +1,59 @@
+# Mystic Totems
+
+**Mystic Totems** expands survival gameplay with **6 craftable, elemental and utility Totems** that protect you from the Void, lava, lethal falls, and deadly ambusheswhile also granting reusable active abilities on demand. Designed for pure Survival, every totem works in your **Offhand or Mainhand** (with an optional Full Inventory mode) and preserves **Achievements** with zero experimental toggles required.
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+`
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **6 Unique Survival Totems:** Upgrade a vanilla Totem of Undying into specialized relics for Void exploration, Nether survival, combat, healing, mobility, and mining wealth.
+
+- **Automatic Emergency Rescues:** When a dangerous situation hits (falling into the Void, burning in lava at low health, plunging from a cliff, or dropping to critical hearts), the matching totem triggers automatically with classic totem particles and soundconsuming one totem to save your life.
+
+- **Reusable Active Abilities:** Press **Use** while holding any Mystic Totem to unleash its active skill on a cooldown **without** consuming the totem.
+
+- **Totem Console Menu:** **Sneak + Use** any Mystic Totem to open the in-game Console, switch between **Offhand & Mainhand** or **Full Inventory** auto-triggering, toggle individual auto-rescues ON/OFF, and view your lifetime rescue stats.
+
+- **Multiplayer & Pet Safe:** Area abilities only target hostile mobs and never harm other players or tamed pets.
+
+---
+
+## Totem Overview & Stats
+
+| Totem | Auto-Rescue Trigger | Active Ability (`Use`) | Cooldown |
+
+| :--- | :--- | :--- | :--- |
+
+| **Totem of Void Rescue** | Triggers in the Void (below Y=-64 Overworld / Y=-4 Nether & End) or on void damage; teleports you back to your last safe ground with Slow Falling (10s) & Resistance II (5s) | **Void Anchor:** Teleports you back to your last saved safe ground position | `30s` |
+
+| **Totem of Flame** | Triggers on Fire/Lava damage at 4 hearts or less; extinguishes fire, heals 4 hearts, grants Fire Resistance (45s) & Absorption II (20s), and knocks back nearby hostiles | **Flame Surge:** Grants Fire Resistance (20s) and ignites nearby hostile mobs within 5 blocks | `45s` |
+
+| **Totem of Vitality** | Triggers at 3 hearts or less; heals 6 hearts, grants Regeneration III (10s) & Absorption II (30s), and cures Poison & Wither | **Vitality Pulse:** Heals 3 hearts and grants Regeneration I (8s) to you and nearby allies/pets within 6 blocks | `35s` |
+
+| **Totem of the Gale** | Triggers during a dangerous high-speed fall or fall damage at 4 hearts or less; cushions your landing with Slow Falling (12s) & Absorption I (15s) | **Wind Leap:** Launches you forward and upward with Slow Falling (6s) | `18s` |
+
+| **Totem of Wealth** | **Passive:** 25% chance for bonus gold/emeralds & XP when mining ores or slaying hostiles while held. **Auto-Rescue** at 2 hearts or less: heals 4 hearts, grants Absorption II, and showers 10 XP orbs | **Midas Surge:** Grants Haste II (25s) & Speed I (25s) | `50s` |
+
+| **Totem of the Warrior** | Triggers at 3 hearts or less; heals 4 hearts, grants Strength II (20s) & Resistance II (15s), and knocks back + weakens nearby hostiles | **War Cry:** Grants Strength I & Speed I (15s) and weakens nearby hostile mobs within 5 blocks | `40s` |
+
+---
+
+## How to Use
+
+- **Equip for Auto-Rescue:** Hold any Mystic Totem in your **Offhand** or **Mainhand** for automatic emergency protection. (You can also enable **Full Inventory** mode in the Totem Console so totems trigger from anywhere in your inventory.)
+
+- **Use (Right-Click / Tap):** Activates the held totem's reusable active skill without consuming the item.
+
+- **Sneak + Use:** Opens the **Mystic Totems Console** to view lifetime stats, toggle individual auto-rescues, and switch trigger slot modes.
+
+---
+
+## 

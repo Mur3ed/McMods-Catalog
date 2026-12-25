@@ -1,0 +1,107 @@
+Hzoom Lenz
+
+A zoom addon that provides a variety of configurations to give you more freedom over your zoom experience, especially for mobile players.
+
+Features
+
+1. Classic Zoom
+
+A straightforward zoom experience with three adjustable FOV levels:
+
+- FOV 30 Level 1
+
+- FOV 40 Level 2
+
+- FOV 45 Level 3
+
+Choose the zoom level that suits your preference.
+
+2. Multi Zoom
+
+A sequential zoom system that allows you to cycle through multiple FOV levels.
+
+- Customize the zoom sequence using levels 1, 2, and 3.
+
+- Create sequences containing 23 different levels.
+
+- Example: "31", "13", "312", or "231".
+
+Each activation advances to the next zoom level until the sequence is completed, then returns to the normal camera view.
+
+3. Hold & Toggle Modes
+
+Choose how you want to control your zoom.
+
+- Hold: Activate zoom through sneak-based controls. In Classic mode, standing up ends the zoom. In Multi mode, sneak and stand transitions advance the sequence.
+
+- Toggle: Each valid sneak activation advances or toggles the zoom without requiring you to keep sneaking.
+
+4. Adjustable Transition Time
+
+Customize how long the zoom transition takes.
+
+- Set your preferred transition duration.
+
+- Supports values greater than 0 up to 60 seconds.
+
+- Uses smooth "in_out_cubic" easing for zoom-in and zoom-out transitions.
+
+5. Custom Trigger Item
+
+Choose which item allows you to activate zoom.
+
+- Default: Allows zoom activation with any held item.
+
+- Custom: Specify an item ID to use as your zoom trigger.
+
+e.g - diamond_sword - dirt - gold - etc.
+
+This gives you more control over when and how you activate zoom. - if you fill in the item id correctly, then anything sneaks without you holding the item will not happen.
+
+6. Keyboard Macro Support
+
+Hzoom Lenz now supports Minecraft's built-in keyboard macros, allowing keyboard players to activate zoom using their own shortcuts.
+
+- First, select Keyboard as your Hzoom Method in Hzoom Settings.
+
+- Enter "/scriptevent hzoom:input" in your in-game keyboard macro command field.
+
+- Assign your preferred "Alt + Key" combination to activate Hzoom Lenz.
+
+- When Keyboard is selected, sneak-based inputs will be ignored.
+
+- When Sneak is selected, keyboard macro inputs will be ignored.
+
+Note: Only the selected Hzoom Method will respond to its corresponding input. Switching methods can be done through Hzoom Settings.
+
+This allows both mobile and keyboard players to enjoy their preferred zoom controls.
+
+7. In-game Settings
+
+Configure your zoom experience directly inside Minecraft.
+
+- Open the settings using a Stick while sneaking.
+
+- Change your zoom configuration through an in-game UI.
+
+- Enable or disable Hzoom Lenz whenever you want.
+
+- Your individual settings are saved using player dynamic properties.
+
+---
+
+Why Hzoom Lenz?
+
+Keyboard players can already achieve similar zoom functionality without Hzoom Lenz. By using Minecraft's built-in camera commands through a keyboard macro, they can create smooth zoom-in and zoom-out transitions without installing this addon.
+
+However, mobile players don't have the same convenient access to physical keyboard macros.
+
+That's where Hzoom Lenz comes in. It brings a similar Java-style zoom experience to Minecraft Bedrock Edition, with sneak-based controls designed for mobile players. Instead of relying on external keyboard macros, you can activate zoom directly through the in-game sneak button.
+
+Hzoom Lenz doesn't introduce an entirely new camera capability. It makes existing camera functionality more accessible, especially for players who primarily play on mobile devices.
+
+Keyboard players can also recreate the same zoom behavior using their own shortcuts, although this requires cheats and a compatible macro setup.
+
+Created by HazzMCx. (Just one z for CurseForge.)
+
+Thank you to everyone who tries Hzoom Lenz. I hope Minecraft continues improving its camera features and makes zoom controls more accessible for mobile players like us.

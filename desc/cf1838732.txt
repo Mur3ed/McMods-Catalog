@@ -1,0 +1,67 @@
+More Vanilla Foods (v2.0.1)
+
+Expand Minecraft Bedrock's culinary options while preserving the game's original aesthetic, balance, and progression.
+
+About the Add-on
+
+More Vanilla Foods is a Vanilla+ expansion pack built for Minecraft Bedrock (1.26.60+). The project aims to give new uses to leftover inventory ingredientssuch as eggs, milk, cocoa beans, and various fruitsby introducing intuitive recipes, authentic vanilla-style textures, and balanced mechanics that respect Survival mode progression.
+
+Key Features
+
+- 15 Balanced New Foods: 7 refreshing beverages (already available in v2.0.1) and 8 baked goods and complete meals (planned for the next update).
+
+- Container Return Mechanics: Consuming juices or bowl-based dishes automatically returns the empty glass bottle or wooden bowl to your inventory.
+
+- Script-Powered Special Effects: Advanced beverages grant helpful abilities such as poison removal, glowing particle auras, short-range teleportation, and combat buffs.
+
+- Multilingual Support: Fully localized in English (en_US), Brazilian Portuguese (pt_BR), Spanish (es_ES), and Simplified Chinese (zh_CN).
+
+Part 1: Juices & Beverages (Implemented)
+
+All beverages are crafted at a Crafting Table and feature a dedicated drinking animation:
+
+BeverageRecipe (Crafting)Hunger / SaturationSpecial Effect
+
+Watermelon Juice2x Melon Slice + 1x Glass Bottle (yields 2)2 shanks (2.4 sat.)None (ideal for early-game healing)
+
+Apple Juice1x Apple + 1x Sugar + 1x Glass Bottle2.5 shanks (4.0 sat.)None
+
+Sweet Berry Juice3x Sweet Berries + 1x Glass Bottle2.5 shanks (3.0 sat.)None
+
+Honey Carrot Juice1x Carrot + 1x Honey Bottle3.5 shanks (8.4 sat.)Clears the Poison effect
+
+Glow Berry Juice2x Glow Berries + 1x Glass Bottle3 shanks (6.0 sat.)Sparkling particle aura for 10s
+
+Chorus Fruit Juice1x Chorus Fruit + 1x Glass Bottle3 shanks (4.8 sat.)Drinkable at full hunger; short-range teleport (up to 8 blocks)
+
+Golden Nectar1x Glistering Melon Slice + 1x Golden Apple + 1x Glass Bottle5 shanks (14.4 sat.)Regeneration I (5s) & Absorption I (30s)
+
+Part 2: Baked Foods & Meals (In Development)
+
+Upcoming recipes designed to expand the utility of furnaces, campfires, and farming ingredients:
+
+Food ItemPreparation / RecipeHunger / SaturationHighlight
+
+Baked AppleSmelt/cook 1x Apple in a Furnace or Campfire3 shanks (6.0 sat.)Restores +1 hunger shank over a raw apple
+
+Fried EggSmelt/cook 1x Egg in a Furnace or Campfire2.5 shanks (5.0 sat.)Quick early-game food source
+
+Simple CheeseSmelt 1x Milk Bucket in a Furnace (returns empty bucket)3 shanks (6.0 sat.)Base ingredient for advanced recipes
+
+Cheese Sandwich2x Bread + 1x Simple Cheese5 shanks (12.0 sat.)Great mid-game travel food with high saturation
+
+Fruit Salad1x Bowl + 1x Apple + 1x Melon Slice + 1x Sweet Berries4.5 shanks (10.8 sat.)Combines fruits from multiple biomes
+
+Sweet Berry Pie3x Sweet Berries + 1x Sugar + 1x Egg + 1x Wheat4 shanks (4.8 sat.)Cold-biome alternative to Pumpkin Pie
+
+Meat & Veggie Skewer1x Stick + 1x Cooked Beef (or Porkchop) + 1x Carrot + 1x Baked Potato6.5 shanks (15.6 sat.)One of the most filling meals in the game
+
+Royal Honey Bread1x Bread + 1x Honey Bottle + 1x Cocoa Beans4.5 shanks (11.0 sat.)Grants Speed I for 8 seconds
+
+Installation & Requirements
+
+- Compatible Version: Minecraft Bedrock Edition 1.26.60 or higher.
+
+- How to Install: Download the More Vanilla Foods.mcaddon file and open it to import automatically into the game.
+
+- World Setup: Enable both the Behavior Pack and the Resource Pack in your world settings (both packs depend on each other).

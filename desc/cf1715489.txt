@@ -1,0 +1,57 @@
+I put a name and a count over every item on the ground, coloured by rarity, so you can see your loot at a glance instead of walking over every drop.
+
+What it does
+
+- Name and count over dropped items: "Diamond 3", "Iron Ingot 33".
+
+- Coloured by rarity: white common, green useful, aqua rare, pink epic, gold legendary, with a small rarity icon. Enchanted items are at least rare.
+
+- One label per pile: stacks of the same item lying together share one label with the total, so a mob farm is not a tower of text.
+
+- Junk stays quiet: stone, cobblestone, dirt, netherrack, deepslate and other mined-in-bulk blocks get no label. Add or remove any item from the menu.
+
+- Loot beams (optional, per player): a soft column of light over valuable drops, from "valuable" to "epic and up", or off.
+
+- Time until it vanishes (off by default): "4:12", turning red under 30 seconds.
+
+Settings
+
+Type /itemlabels for the menu. Everything can also be set in one line, which is handy on servers (put numbers in quotes): /itemlabels group "3", /itemlabels distance "24", /itemlabels timer on, /itemlabels hide hand, /itemlabels beams rare. No cheats needed. /lootbeams still turns your beams off and on.
+
+- Labels: on/off, colour (by rarity, white, or only rare and up), icon, piles (off, 1, 2 or 3 blocks), junk filter, timer, distance (8, 16, 24 or 32 blocks).
+
+- Beams: off, valuable, rare and up, epic and up. These are yours alone.
+
+Works on phone, tablet and PC
+
+It uses only the stable Script API: no experiments, no Beta APIs. One .mcaddon file holds both packs, so phones import everything in one tap.
+
+How to install
+
+- Download the .mcaddon file and open it. Minecraft imports both packs by itself.
+
+- Edit your world (or create one), open Behavior Packs and activate Dropped Item Names & Loot Beams. The resource pack comes with it.
+
+- Play, drop something, and type /itemlabels to change the settings.
+
+Achievements
+
+It has a behavior pack with a script and one invisible entity for the labels, so Minecraft may turn achievements off in the world you use it in. I do not promise achievements.
+
+Good to know
+
+- Each label is a small invisible entity of its own that floats over the item and follows it. It cannot be hit or pushed, and I remove it the moment the item is picked up, despawns or is out of reach. The item itself is never renamed, so what you pick up has no extra text.
+
+- Labels are the same for every player, so label settings are for the whole world and only operators can change them on a server (in a single-player world, you can). Beams are per player.
+
+- Commands that target every entity, like /kill @e, also hit the labels; they come back on the next refresh.
+
+- Names are in English for now. Items from other add-ons get a name from their id, and a colour only when enchanted: the game does not tell scripts an item's rarity.
+
+- The timer counts from when the add-on first saw the item, so drops that were already on the ground when you installed it can vanish a little sooner than shown.
+
+- Add-ons that replace dropped items with their own entities (item physics) will not get labels.
+
+- To repaint the rarity icons, a resource pack can replace font/glyph_E9.png; the beams use textures/vitral/loot_beam*.png.
+
+More from Vitral: Loot Beams also exists as a Java Edition mod. If you like it, you can support new add-ons on Ko-fi. Optional, everything stays free.

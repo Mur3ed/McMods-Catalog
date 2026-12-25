@@ -1,0 +1,61 @@
+Drawerly
+
+Drawers for Minecraft Bedrock. Each drawer holds a lot of a few item types and shows the item and the amount right on the front, so you always know what is inside.
+
+Features
+
+- Drawers in 1x1, 1x2 and 2x2 for all 12 wood types: oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak, bamboo, crimson and warped. 32, 16 and 8 stacks per slot.
+
+- Easy to use: use the front to store the item in your hand, use it twice to store every matching item from your inventory, and hit the front to take items out. Hitting the front never breaks the drawer.
+
+- Keeps its contents when broken: the drawer drops as a filled drawer and gives everything back when placed again.
+
+- Compacting Drawer and Simple Compacting Drawer: put in ingots and take out nuggets or blocks. 22 vanilla chains (iron, gold, copper, diamond, emerald, redstone, lapis, coal, ice and more).
+
+- Ender Drawer: every drawer on the same frequency shares the same contents.
+
+- Fluid Drawers: water, lava, milk and powder snow, stored by the bucket.
+
+- Storage Controller and Controller Access Point: link your drawers and store into all of them from one block.
+
+- Storage upgrades: copper, gold, diamond and netherite (they multiply), the iron downgrade, and max storage and creative vending for creative mode.
+
+- Utility upgrades: void, pusher, puller, collector, redstone signal, and water, lava and obsidian generators.
+
+- Tools: Linking Tool, Configuration Tool (lock a slot, hide the amount or the item, fine-tune how the item sits on the front) and an in-game manual.
+
+- Tools and weapons: swords, axes, pickaxes, spears and more can be stored when they are new, without enchantments or a custom name.
+
+- Frame click: use the drawer frame or the dividers to open the upgrade screen.
+
+Compatibility
+
+Works on its own. With Network Storage installed, the Storage Controller connects to the network through the Storage Link, so your drawers show up in the network terminal.
+
+Languages: English, Portuguese and Spanish.
+
+Requirements
+
+Minecraft Bedrock 26.60 or newer.
+
+Credits
+
+Drawerly is an original Bedrock addon inspired by Functional Storage by Buuz135 and Rid, used under the MIT License. Drawer sizes, upgrade multipliers and recipes follow the original's design.
+
+How Drawerly differs from the original:
+
+- Written from scratch for Bedrock with the Script API. No code from the original.
+
+- Its own textures, models and icons.
+
+- Fluids are stored by the bucket (water, lava, milk and powder snow), because Bedrock has no fluid system for addons.
+
+- Extra drawers in pale oak and bamboo.
+
+- Storage Controller connects to Network Storage through the Storage Link.
+
+- In-game manual and a tool to fine-tune how the item sits on the drawer front.
+
+- Not included: framed drawers, the armory cabinet and editable priority.
+
+Drawerly is not affiliated with Functional Storage or its authors.

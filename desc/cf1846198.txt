@@ -1,0 +1,97 @@
+Ember Crucibles
+
+Smelt ores, stone, glass, clay, and food anywhere underground without stopping to place a furnace. Ember Crucibles adds three tiered portable smelting relics powered by real survival fuels, featuring passive auto-smelting while you mine, automatic meat cooking on hunts, bonus ore refining yields, and fire hazard protection.
+
+- Minecraft Version: Bedrock Edition 1.21.50+ (tested for 26.60 / 26.63+)
+
+- Experimental Toggles: None required (Achievement-Friendly)
+
+- Multiplayer & Realms: Supported
+
+- Included Packs: Behavior Pack (BP) + Resource Pack (RP)
+
+Features
+
+- Portable Batch Smelting: Smelt raw ores, cobblestone, sand, clay, logs, and raw food straight from your inventory using Coal, Charcoal, Blaze Powder, Blaze Rods, Dried Kelp Blocks, Coal Blocks, or Lava Buckets (empty buckets are safely returned).
+
+- Tiered Progression & Fuel Efficiency:
+
+- Copper Crucible: Holds up to 128 fuel charges (1x fuel efficiency) with passive Auto-Smelt.
+
+- Blaze Crucible: Holds up to 384 fuel charges (2x fuel efficiency), +25% chance for bonus ingots on raw ores, and unlocks Flash-Cook.
+
+- Netherite Crucible: Holds up to 1,024 fuel charges (4x fuel efficiency), +50% chance for bonus ingots on raw ores, and unlocks Thermal Shield.
+
+- Auto-Smelt Ores (All Tiers): When carried in your inventory and toggled ON, mined raw ores (Raw Iron, Raw Copper, Raw Gold, Ancient Debris) and stone (Cobblestone, Cobbled Deepslate) are automatically smelted as they dropfully compatible with Fortune and Silk Touch.
+
+- Flash-Cook Drops (Blaze & Netherite): When toggled ON, raw meat and fish dropped by mobs you defeat are cooked instantly.
+
+- Thermal Shield (Netherite): When toggled ON, taking fire, lava, or magma damage automatically consumes 2 fuel charges to grant Fire Resistance II for 6 seconds (4-second cooldown).
+
+- Custom Crucible Console: Manage batch smelting (All or 16 items), refuel from your inventory, and toggle passive modes inside a custom-themed forge console.
+
+How to Use
+
+- Use (Right-Click / Tap): Opens the Crucible Console to smelt items, refuel, toggle passive modes, or check the fuel guide.
+
+- Sneak + Use: Triggers an instant Smelt All on every smeltable item in your inventory (up to your remaining fuel).
+
+- Passive Inventory Modes: Simply keep a fueled crucible anywhere in your inventory with Auto-Smelt, Flash-Cook, or Thermal Shield enabled.
+
+- Visual & Audio Cues: Action bar readouts, ember particles, and forge sounds confirm every smelt, refuel, and shield activation.
+
+Items & Crafting Recipes
+
+Tier Comparison
+
+Tier
+Max Fuel
+Fuel Efficiency
+Ore Bonus Yield
+Passive Abilities
+Main Material
+
+Copper Crucible
+128
+1x
+Standard
+Auto-Smelt
+Copper Ingots + Furnace
+
+Blaze Crucible
+384
+2x
++25%
+Auto-Smelt, Flash-Cook
+Blaze Rod + Magma Cream
+
+Netherite Crucible
+1,024
+4x
++50%
+Auto-Smelt, Flash-Cook, Thermal Shield
+Netherite Ingots + Lava Bucket
+
+Crafting Recipes
+
+All recipes auto-unlock in the Recipe Book once you obtain their key material.
+
+Installation
+
+- Download ember-crucibles.mcaddon.
+
+- Open the .mcaddon file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+- Open your World Settings Add-Ons and activate both Ember Crucibles BP and Ember Crucibles RP.
+
+- Leave all Experimental Toggles OFFnone are required.
+
+Compatibility & FAQ
+
+- Are Achievements still enabled? Yes! No experimental toggles are used, so Survival Achievements remain enabled.
+
+- Can I add this to an existing world? Yes. It does not modify vanilla terrain, mobs, or player.json, and stacks cleanly with other add-ons and texture packs.
+
+- Does Auto-Smelt work with Fortune and Silk Touch? Yes. Fortune multiplies raw ore drops before Auto-Smelt refines them, and Silk Touch preserves ore blocks untouched.
+
+- Why isn't my crucible smelting? Make sure it has fuel charges (Use the crucible and select Refuel Crucible while carrying Coal, Charcoal, Blaze Powder, Blaze Rods, Dried Kelp Blocks, Coal Blocks, or a Lava Bucket).

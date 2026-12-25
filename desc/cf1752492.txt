@@ -1,0 +1,47 @@
+CustomItemNames!
+
+You know that you cant get Items with Custom Names with Commands in Minecraft Bedrock.
+
+BUT WITH THIS ADDON YOU CAN!
+
+CustomItemNames is a powerful utility addon for Minecraft Bedrock Edition that adds a simple yet highly useful custom command:
+
+/givecustom <player> <item> <name> [amount]
+
+With this command you can give any item to one or more players and assign it a custom name in a single step. No anvil required. No complicated workarounds. Just a clean and reliable way to create named items on the fly.
+
+Features
+
+- Give any vanilla item with a custom display name
+
+- Works with all player selectors (@a, @s, @p, @r, etc.)
+
+- Fully functional in chat and command blocks
+
+- Optional amount parameter (164)
+
+- Supports Minecraft color and formatting codes (a, l, r, etc.)
+
+- Clean and lightweight no unnecessary systems or resource pack required
+
+- Works With Command Blocks
+
+Command Syntax
+
+text
+
+/givecustom <player> <item> <name> [amount]
+
+Examples
+
+- /givecustom @s diamond_sword Legendary Blade
+
+- /givecustom @a stick Builders Tool
+
+- /givecustom @p golden_apple Healing Fruit 5
+
+- /givecustom @a iron_pickaxe bSuper Pickaxe
+
+Whether youre building adventure maps, running a server, creating custom kits, or just want more control over item naming, CustomItemNames provides a fast and practical solution that fits seamlessly into your workflow.
+
+Simple. Reliable. Essential.

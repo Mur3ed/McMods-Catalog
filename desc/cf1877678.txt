@@ -1,0 +1,55 @@
+Danno Strike Remote by Hamzah
+
+Adds one item, the Danno Strike Remote. Right-click it and your whole screen turns into a 36-second cinematic with sound.
+
+The cutscene
+
+- Starts on a 3D Earth and its moon, then zooms out through the solar system and the universe.
+
+- Zooms in on a glowing purple planet, where Danno stands with Earth in the sky behind him.
+
+- The "DANNO STRIKE" title hits.
+
+- Danno charges and fires a Kamehameha across space at Earth.
+
+The beam in your world
+
+- When the cutscene ends, a Kamehameha beam crashes into Minecraft where you were looking.
+
+- A charging orb pulls in streams of energy.
+
+- A glowing white and blue beam drops from the sky with a helix of light around it.
+
+- The impact has shockwave rings, flying sparks, a screen flash and camera shake.
+
+- It damages everything near the impact and ends in a big explosion.
+
+- Edit one line in scripts/main.js to stop it breaking blocks.
+
+Features
+
+- Full-screen video made of 360 frames with synced sound.
+
+- You can't move or take damage during the cutscene.
+
+- No double-play: right-clicking again while it runs does nothing.
+
+- A 15-second recharge after the beam, with a countdown on the actionbar.
+
+- Custom beam particles and a custom item icon.
+
+How to use
+
+- Import the .mcaddon and add both the Behavior Pack and the Resource Pack to your world.
+
+- Get the item with /give @s hamzah:danno_strike_remote, or find it in the creative Equipment tab.
+
+- Right-click the remote.
+
+Requirements
+
+- Minecraft Bedrock 1.21.60 or newer (made for 1.26.70).
+
+- Both packs enabled.
+
+- The cutscene uses two large images, so very low-memory phones may struggle.

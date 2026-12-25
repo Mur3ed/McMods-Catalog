@@ -1,0 +1,32 @@
+Wind Charge Knockback Bypass (Full Mobility with Netherite & Shield Trinkets)
+Overview
+In Minecraft Bedrock Edition, Wind Charges rely entirely on standard knockback physics to launch players into the air. Because of this, equipping gear with Knockback Resistancesuch as full Netherite Armor in vanilla survival or high-tier defensive trinkets like the Great Shield and Great Horn Shield in RLCraft Bedrock 1.3severely reduces or completely cancels out your Wind Charge jump height.
+
+This Behavior Pack fixes that limitation by restoring full, consistent Wind Charge launch physics regardless of how much knockback resistance your character has equipped.
+
+Key Features
+100% Knockback Resistance Bypass: Detects when a player detonates a Wind Charge nearby and restores the exact vertical and horizontal launch impulse that would normally be blocked by knockback resistance.
+
+Full Netherite Armor Compatibility: Wear a complete set of Netherite Armor without sacrificing your vertical mobilityperform full-height Wind Charge jumps, wall climbs, and Mace smash setups just like an unarmored player.
+
+RLCraft Bedrock 1.3 Trinket Support: Built specifically to work alongside knockback-immune trinkets such as the Great Shield and Great Horn Shield, allowing tank builds to retain full Wind Charge movement.
+
+Smart Scaling (No Double-Launching): Automatically reads your player's active minecraft:knockback_resistance attribute and only supplies the missing launch force. If you aren't wearing knockback-resistant gear, vanilla physics handle the jump untouched.
+
+Vanilla-Safe & Non-Invasive: Powered purely by the @minecraft/server Script API without modifying player.json or overwriting vanilla entity files, ensuring maximum compatibility with other add-ons and modpacks.
+
+How This Changes Your Gameplay Experience
+Endgame Gear Without Trade-Offs: In the base game, upgrading to Netherite forces you to choose between knockback immunity in combat and fluid vertical traversal with Wind Charges. With this pack installed, you keep both.
+
+Seamless RLCraft Exploration & Combat: Previously, equipping a Great Shield or Great Horn Shield trinket forced you to open your Trinket Bag and unequip your shield every time you wanted to scale a tower, cross a ravine, or escape a mob swarm with a Wind Charge. Now you can leave your defensive trinkets equipped at all times and launch instantly on demand.
+
+Consistent Mace & PvP Combos: Because Wind Charge launch height stays identical whether you are wearing leather, diamond, full Netherite, or modded trinkets, your timing for Mace aerial attacks and rapid repositioning never changes.
+
+Installation & Load Order
+Download and import the .mcpack file into Minecraft Bedrock Edition.
+
+Open your world settings, go to Behavior Packs, and activate Wind Charge Knockback Bypass.
+
+Important for Modpacks (e.g., RLCraft Bedrock): Place this pack above other Behavior Packs in the active list so its script events register cleanly alongside your existing add-ons.
+
+No Experimental toggles are required on Minecraft Bedrock 1.21+.

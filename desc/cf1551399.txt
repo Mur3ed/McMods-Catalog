@@ -1,0 +1,79 @@
+Ultimate Command Book Addon (Achievement Friendly)
+
+The ultimate administration tool for Minecraft Bedrock Edition
+
+Description
+
+Welcome to the Ultimate Command Book! This is a powerful, high-utility administration tool designed for Minecraft Bedrock Edition. It features an instant, completely silent UI layout that opens without a single lag, allowing you to control your world, test features, or unleash chaos.
+
+The addon is achievement friendly and uses a balanced crafting system to obtain the book in survival mode.
+
+Credits
+
+AI-Assisted Development: The entire codebase was generated and optimized using advanced Artificial Intelligence to bypass mobile formatting limits and engine bugs
+Built with MAM: Main structural components created using MAM v3.8.12
+Texture Credits: Visual texture of the Command Book taken from the Wither Storm Mod. Special thanks to the original creators!
+
+Custom Recipes (Survival-Friendly)
+
+Command Block Heart A new item required to craft the Command Book. Obtainable through a special crafting recipe designed for survival balance with Xbox Achievements enabled.
+
+Command Book Shapeless Recipe: Combine 1x Book + 1x Command Block Heart anywhere on your crafting table.
+
+Features
+
+Main Controller (Page 1)
+
+Absolute Erase Removes all entities within a 10-block radius. Zero lag, zero drops, players are completely safe.
+Weather Control Manage weather with lock/unlock toggles for the game cycle.
+Time Control Instantly change time with lock/unlock toggles for daylight cycle.
+Mass Teleport Forcefully pulls every loaded mob in your dimension straight to your feet.
+Orbital Jump Teleports you 25,000 blocks straight up into space.
+TNT Spawner Deploy up to 500 TNT blocks at once.
+Wind Charge Spawner Deploy up to 1000 Wind Charges at once.
+Chunk Borders Visualize chunk borders with smoke particles.
+Bedrock Platform Generate instant bedrock safety platforms.
+Mob Radar Live mob radar reports in chat.
+
+Advanced Killer (Page 2)
+Precision liquidation system! Lock onto players or specific mobs using Game IDs or Custom Names. Choose between Instant Remove or precise Custom Damage with configurable delay timer.
+
+Precise Summoner (Page 3)
+Manual text-field entry for exact mob spawn numbers. Skip the sliders and spawn the precise army size you need.
+
+Buff System (Page 4) - NEW!
+Activate powerful buffs for all players: Keep Inventory, Speed, Haste, Night Vision, Resistance, Regeneration. Auto-Consume System automatically consumes resources from a chest to extend buffs. Configurable resource values (e.g., 1 diamond = 10 minutes of buff).
+
+Item Giver (Page 5)
+Instantly spawn any item from vanilla Minecraft or external custom mods in stacks from 1 to 128. Enhanced security protocols permanently block spawning the Command Book or Command Block Heart on this page.
+
+Secret Panel (Page 6)
+Password protected with SHA-256 hashing! Features: Game mode switching (Survival, Creative, Adventure), 9 gamerule controls, teleport to player / teleport player to you, command book delivery.
+
+Chat Manager (Page 7) - NEW!
+Full-featured chat room system: Create public and private rooms with passwords, roles (Owner, Moderator, Member), ban and kick system, room ownership transfer, full chat history (up to 50 messages).
+
+Permissions System - NEW!
+Grant or revoke admin access to other players (world creator only). Dynamic menu that adapts to player permissions.
+
+Important Change
+
+Raid Director (Page 4) has been removed due to critical bugs and instability in the BETA version. It has been replaced with the Buff System a fully functional and stable feature!
+
+Getting Started
+
+- First Spawn: The world creator receives a Command Block Heart + bonus items.
+
+- Crafting: Combine the heart with a regular book.
+
+- Use: Right-click the book to open the menu.
+
+- Enjoy: Navigate through pages and unleash the power!
+
+Requirements & Compatibility
+
+Minecraft Bedrock Edition
+Script API support enabled
+Tested on version 26.20
+Should work on version 26.13 and newer (26.20+)
+I

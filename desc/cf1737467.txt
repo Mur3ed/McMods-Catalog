@@ -1,0 +1,79 @@
+# E-Commerce Market & Economy Addon
+
+Bring modern finance, digital commerce, roleplay professions, and automated industrial production to your Minecraft Bedrock realm or server!
+
+Powered by the latest Minecraft Bedrock Script API (1.21+), this addon delivers a clean, responsive, and lag-free economic experience right inside the game.
+
+---
+
+## Key Features
+
+### PIN-Protected Smart Phone
+- **Never Lost on Death:** Every player automatically receives a dedicated smartphone when joining or respawning. It is securely anchored in the hotbar and locked in inventory.
+- **Personalized PIN Security:** Set up a 4-digit PIN code on first startup. Lock your phone anytime to protect your balance and virtual storage from unwanted access.
+- **Pocket Multi-Tool:** Access the Global Market, P2P Marketplace, Factories, Wallet, Bounties, and Career Center on the go!
+
+---
+
+### Careers & Professions (7 Unique Roles)
+Choose your career path or switch roles to fit your playstyle:
+- **Police Officer (Law Enforcement):** Inspect suspect records, issue official crime warnings, receive periodic patrol salary, and claim a **+25% bonus** on bounty eliminations!
+- **Lawyer (Legal Counsel):** Represent clients, draft legal mediation agreements, provide legal defense, and earn regular consultation fees.
+- **Judge (Chief Magistrate):** Preside over server courtrooms, issue binding judicial verdicts (Acquittal, Warnings, Fines), deliver server-wide decrees, and receive top judicial salaries.
+- **Miner:** Earn **+15% extra bonus** selling ores and minerals to the system.
+- **Farmer:** Earn **+15% extra bonus** selling agriculture and timber.
+- **Industrialist / Engineer:** Boost all factory production speeds by **+20%**.
+- **Merchant:** Enjoy **0% commission** on P2P listings and player cash registers, with an expanded listing limit of 25 items.
+
+---
+
+### Automated Factories with FREE Mining Upgrades
+- Place down automated factory blocks:
+- **Mining Factory** (Produces Iron & Rare Ores)
+- **Farm Factory** (Produces Wheat & Crops)
+- **Lumber Factory** (Produces Oak Logs & Timber)
+- **Lazy Offline Production:** Never burdens server tick rates; production seamlessly accrues over time and deposits into your virtual depot!
+- **Free Level-Up Through Mining:** Upgrade factories up to Level 10 without spending coins:
+- Play the interactive mining minigame in your phone (Coal, Iron, Gold, Diamond veins).
+- Break survival ores in caves to automatically earn factory upgrade XP!
+
+---
+
+### P2P Marketplace & Player Shop Cash Registers
+- **Player-to-Player Trading:** List your items for cash or swap for requested commodities with escrow protection.
+- **Physical Cash Registers:** Turn any barrel or chest into a functioning storefront with item pricing and automated customer checkouts.
+- **Dynamic System Market:** Real-time supply & demand economy with price recovery algorithms.
+
+---
+
+### Head Bounties & BelowName Scoreboard
+- Place bounties on wanted outlaws or contract collection requests.
+- **BelowName Display:** Active bounty rewards display right under the player's nametag for everyone to see in-world!
+- When a target is eliminated in PvP, the killer automatically claims the bounty pool.
+
+---
+
+### Bank ATMs & Physical Cash Money
+- Deposit and withdraw physical banknotes ($1, $10, $100, $1000) and coins.
+- Apply for a personalized credit card at the bank ATM for fast card payments.
+
+---
+
+## Multilingual Releases
+
+This addon is released with separate dedicated packages for each language:
+- **English** (`ECommerce_English_v1.0.mcaddon`)
+- **Turkce** (`ETicaret_Turkish_v1.0.mcaddon`)
+- **Espanol** (`Comercio_Spanish_v1.0.mcaddon`)
+- **** (`ECommerce_Russian_v1.0.mcaddon`)
+
+---
+
+## Installation Instructions
+
+1. Download the `.mcaddon` file for your preferred language.
+2. Double-click the file to automatically import it into Minecraft Bedrock.
+3. In your World Settings:
+- Activate both the **Resource Pack** and **Behavior Pack**.
+- Under **Experiments**, enable **Beta APIs**.
+4. 

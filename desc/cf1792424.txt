@@ -1,0 +1,17 @@
+This addon adds a heavy fishing rod item to the game
+
+This fishing rod has its own craft: 3 windy rods, 1 iron chain and 1 heavy core
+
+You can also cast enchantments such as: density, penetration, gust of wind, The Thunderer
+
+There is also a custom enchantment called "attraction", which is made from 1 book, 1 pearl of the edge and 1 wind rods, its task is that after hitting the target, the heavy core bounces into the nearest mob or player
+
+The fishing rod works as follows, you throw the core, the addon calculates the distance traveled by the core, 1 block passed = 1 damage (by default, damage is reduced by 75%) enchantments such as density and penetration are also added.
+
+you can also configure the fishing rod through the command "hf:config", you can change the damage, set the Crafting limit, as well as view the damage log. If you take a fishing rod from a creative with the crafting limit enabled, it will automatically be marked as crafted. (the command is only available for operators)
+
+A heavy core has the property of bouncing off a target, the maximum number is 3 bounces, and after each bounce, exactly 50% of the speed is lost.
+
+When thrown at a mob or player, the core bounces at high speed in the opposite direction and may hit the player who throws it, causing full damage over the distance traveled.
+
+After the shot is thrown, a delay of 12 ticks is imposed.

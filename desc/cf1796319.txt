@@ -1,0 +1,21 @@
+A Bedrock add-on that turns a village into a self-governing town: once three villagers are near you, they become president, minister and councillor, and the town starts building itself one structure at a time until eight detailed buildings are standing.
+
+What it does
+
+Politics: election, bribery (3 emeralds), investigation and dialogue with the president. Government re-forms itself if a member dies.
+
+Buildings (8, ~10,600 blocks, ~30 s with 200 blocks/tick): Government House (151313, colonnade, pediment, gold-crowned tower, terrace and flagpole), a 1915 Cathedral with twin bell towers, stained glass, rose window and a fully furnished interior (pews, red carpet, raised chancel, gold tabernacle, hanging lanterns), four houses in four styles (half-timbered, brick, wood, stone), a two-storey Market and a two-storey Library.
+
+Streets: after each building, a gravel-and-stone road with lantern posts is laid to the Government House door.
+
+Smart terrain: the site is tested first (firm ground, limited slope, no trees or builds harmed, no entities nearby); foundations fill the gaps, facades turn toward the Government House, and used plots are recorded so nothing overlaps. A missing block never cancels a build it swaps to an equivalent and warns in chat.
+
+Security: two villager bodyguards per president, armed with a pistol and a carbine, who react to anyone nearby carrying a sword or one of the add-on's guns. They move by physics nudges, not pathfinding.
+
+Commands: /presidentes:politica help, obras, cargos, falar, investigar, subornar, eleicao, arma, atirar, telhado, testar.
+
+Icon: hand-drawn Brazilian flag with the add-on name in pixel lettering.
+
+Not yet tested inside Minecraft visuals, collisions, stair orientation, guard movement and arrow accuracy still need an in-game check.
+
+Want this as a README_EN.txt inside the packs, or as the store description (shorter, up to ~350 characters)? I can also save it to your Drive just say where.

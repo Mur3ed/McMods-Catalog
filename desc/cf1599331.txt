@@ -1,0 +1,61 @@
+About
+
+Automatically replants harvested crops.
+
+Replanting Crops is a lightweight, vanilla-friendly Minecraft Bedrock add-on that automates the replanting process when you harvest fully-grown crops.
+
+Instead of breaking crops and manually replanting seeds, this add-on automatically handles replanting on harvest using either the seeds dropped by the block or seeds from your inventory. It is designed to save you time and effort while managing large-scale farms in survival mode.
+
+Features
+
+- Automatic Replanting: Harvesting fully grown crops automatically plants them back at growth stage 0.
+
+- Hoe Requirement: By default, you must hold a hoe (any type) to trigger replanting. This can be toggled off in settings.
+
+- Manual Override (Crouch): Hold sneak (crouch) while harvesting to override the replanting mechanism (useful when you want to clear a farm completely).
+
+- Supported Crops:
+
+- Wheat (requires Wheat Seeds)
+
+- Carrots (requires Carrot)
+
+- Potatoes (requires Potato)
+
+- Beetroots (requires Beetroot Seeds)
+
+- Nether Wart (requires Nether Wart)
+
+- Cocoa Beans (requires Cocoa Beans, preserves placement direction on Jungle Logs)
+
+- Sound and Particles: Plays plant placement sounds and shows growth particles on successful replant.
+
+- Operator Menu: New DDUI settings menu to toggle replanting, hoe requirement, sounds, and particles. Changes save automatically for the entire world and remain after restarting.
+
+How to use
+
+- Import the .mcaddon file and activate the Replanting Crops Behavior Pack on your world.
+
+- Harvest a fully grown supported crop while holding a hoe and not sneaking.
+
+- The crop replants at growth stage 0, consuming one matching seed or crop item from nearby drops first, or from your inventory if needed.
+
+- Hold sneak (crouch) while harvesting to clear crops without replanting.
+
+In Creative mode, replanting does not consume seeds. Existing world settings are preserved when updating.
+
+Operators can configure the add-on by typing /rp or /replant in the chat:
+
+- Enable/disable the replanting mechanism globally.
+
+- Toggle whether holding a hoe is required (default: true).
+
+- Toggle sound effects and particle effects.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.50 or newer
+
+- No experiments or Beta APIs required
+
+- No additional behavior pack dependency required

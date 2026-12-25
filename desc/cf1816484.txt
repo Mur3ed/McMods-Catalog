@@ -1,0 +1,89 @@
+# CurseForge Release Kit War Simulator: Tactical 4-Faction Add-on
+
+War simulator teaser v3
+
+All release files are packed inside this folder (`WarSimulator_CurseForge_Release/`):
+
+- **Add-on File to Upload:** `WarSimulator_v1.0.0.mcaddon`
+
+- **Project Logo (Avatar 1:1):** `curseforge_logo_512x512.png`
+
+- **Hero Cover Banner (16:9):** `curseforge_cover_banner_16x9.png` (and `.jpg`)
+
+---
+
+## 1. Basic Project Info (Copy & Paste into CurseForge Create Project Form)
+
+- **Project Name (frontlinebot):**
+
+`War Simulator Tactical 4-Faction Battlefield Add-on`
+
+*(Alternative shorter name: `War Simulator: 4-Faction AI Warfare`)*
+
+- **Summary (warsim):**
+
+Command 24 AI factions with Cover & Crouch AI, 3D Capture Flags, Squad Presets, Map-Wide Ticking Areas & External Gun/Armor Support!
+
+- **Primary Category:** `Addons` (Minecraft Bedrock -> Addons)
+
+- **Additional Categories / Tags:** `Combat`, `Mobs`, `Adventure and RPG`, `Utility & QoL`, `Multiplayer`, `Military`, `War`, `AI`, `NPC`
+
+- **License:** `All Rights Reserved` (or `MIT License` if you want others to modify it)
+
+- **File Release Type:** `Release` (`v1.0.0`)
+
+- **Supported Minecraft Bedrock Versions:** `1.21.100+` (Bedrock Edition)
+
+- **Required World Toggle:** **Beta APIs** (ON in World Settings -> Experiments)
+
+---
+
+## 2. Full CurseForge Project Description (Copy & Paste into CurseForge Description Box)
+
+> Copy everything between the lines below directly into the CurseForge **Description** editor (supports Markdown / HTML):
+
+```markdown
+
+# War Simulator 4-Faction Tactical Battlefield Add-on
+
+Turn any Minecraft Bedrock map into a full-scale, automated **tactical warfare sandbox**!
+
+Command **2, 3, or 4 warring AI factions** (** Team Red**, ** Team Blue**, ** Team Green**, ** Team Yellow**) through an intuitive **Commander Tablet UI** featuring realistic **Cover & Crouch Peek-Firing AI**, **3D Strategic Capture Flag Beacons**, **Multi-Soldier Squad Formation Presets**, **Anti-Lag Reinforcement Pools**, **Map-Wide Ticking Areas**, **24 Customizable Skins + Player Skin Sync**, and **Universal External Gun, Armor & Vehicle Add-on Support**!
+
+---
+
+## Key Features
+
+### 1. Multi-Faction Warfare (2, 3, or 4 Teams)
+
+- Freely switch between **2 Teams** (Red vs Blue), **3 Teams** (+Green), or **4 Teams** (Red vs Blue vs Green vs Yellow).
+
+- Smart multi-faction targeting AI: every faction engages all opposing teams without friendly fire.
+
+- **1-Click Squad & Base Creator:** Spawn a fully armed squad and automatically register your location as that team's Base & Reinforcement Spawn Point in a single click.
+
+"My official MCPEDL username is: [note11092554]"
+
+### 2. Tactical Cover, Crouching & Terrain Adaptation AI
+
+- **Smart Cover Seeking & Peek-Firing:** Soldiers recognize 1-block low cover (walls, sandbags, fences, slabs, bunkers), **crouch behind cover** to block incoming fire (**55% bullet deflection** with impact sparks!), briefly **peek up to fire bursts**, and duck right back down.
+
+- **Terrain Adaptation:** Automatically adapts posture to your battlefield crouches inside sunken **sand bunkers** (45% protection), conceals inside **tall grass & bushes** (35% protection), and uses smooth **native ground pathfinding** (zero teleporting, zero endless jumping!).
+
+- **Automatic Primary Secondary Weapon Switching:** Configure both a Primary Rifle/Sniper/LMG and a Secondary Sidearm/Shotgun/Melee weapon soldiers automatically swap to their secondary when enemies close within **6.5 blocks**!
+
+Tutorial
+
+### 3. 3D Strategic Capture Point Flag Beacons
+
+- Place **1 to 16 Strategic Capture Points** anywhere on your map.
+
+- Every point spawns a **3D Tactical Flag Beacon** (`war_sim:point_beacon`) with:
+
+- Dynamic flag color (** Neutral, Red, Blue, Green, Yellow**)
+
+- Live floating 2-line holographic scoreboard & progress bar (`[] 60%`)
+
+- 12-point circular perimeter boundary particles, vertical beacon beam, contested smoke flares, and audio capture chimes.
+
+- Choose **Sequential** (`Point 1 8` frontlin

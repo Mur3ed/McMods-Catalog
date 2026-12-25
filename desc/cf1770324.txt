@@ -1,0 +1,136 @@
+THE HOLLOW WATCHER V2
+
+A Minecraft Bedrock Horror Add-On
+
+Something is watching you.
+
+The Hollow Watcher V2 brings horror and suspense into your Minecraft world. A terrifying, towering creature lurks in the darkness, turning your ordinary survival experience into a nightmare.
+
+WHAT TO EXPECT
+
+- A mysterious horror creature
+
+- A dark, creepy atmosphere
+
+- Terrifying encounters and suspense
+
+- A horror-themed survival experience
+
+SURVIVAL TIPS
+
+- Stay alert while exploring.
+
+- Never assume youre alone.
+
+- Be prepared for unexpected encounters.
+
+INSTALLATION
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft Bedrock Edition.
+
+- Import the add-on and activate its packs in your world settings.
+
+- Enter your world... if you dare.
+
+CREDITS
+
+Created by: Vyxniene
+
+The darkness is watching. Will you survive?
+
+Commands
+
+You need cheats or operator rights. Type them in chat as /scriptevent hollow:<command>. Add the options after the command name, for example /scriptevent hollow:level 3.
+
+Monsters
+
+Command
+What it does
+
+hollow:hunt
+The Stillwalker starts hunting you. Add quick to skip the intro.
+
+hollow:rage
+It chases and attacks you right now.
+
+hollow:shadow (or hollow:stalk)
+The Stillwalker stalks you: it appears far away, follows you, circles you, then creeps in. Add chase or leave to pick the ending.
+
+hollow:unfolded (or hollow:crawl)
+The Unfolded starts hunting you by sound. Add ground to skip the ceiling start.
+
+hollow:seek
+The Stillwalker plays hide and seek. Add find (it hides) or hide (you hide).
+
+hollow:visit
+It shows itself at a window, door or bed. Add window, door, bed or sleep.
+
+hollow:choir
+Tall silent statues ring you in and creep closer.
+
+hollow:bloodhour
+The Red Hour starts. Add stop to end it.
+
+Scares and jumpscares
+
+Command
+What it does
+
+hollow:jump <type>
+A full jumpscare right now. Types: face, body, eyes, glitch, unfolded.
+
+hollow:scare <name>
+Runs one scare. Names: whisper, steps, knocks, slam, bell, musicbox, drone, scratch, wail, neck, blackout, eyes, heart, chat, static, watcher, peek, call, snuff, tunnel, echo, fakejoin, mimic, behind, popup, face, eyesbig, glitch, body
+
+hollow:dread
+Shows your hidden fear meter. Add a number from 0 to 100 to set it.
+
+Structures and items
+
+Command
+What it does
+
+hollow:structure <name>
+Builds a haunted place in front of you. Names: cabin, chapel, graveyard, well, scarecrows, watchtower, asylum, crypt, circle, grove
+
+hollow:give
+Gives you every Hollow Hours item.
+
+hollow:codex
+Gives you the Hollow Codex (the lore book).
+
+Settings and safety
+
+Command
+What it does
+
+hollow:level <0-3>
+Scare level for you: 0 off, 1 gentle, 2 normal, 3 nightmare.
+
+hollow:flashes <on/off>
+Turns flashing images on or off for you.
+
+hollow:lethal <on/off>
+Lets the monsters kill you. It is off by default, and they leave you at 1 heart.
+
+hollow:off / hollow:on
+Switches the whole add-on off or on for the world.
+
+Helpers
+
+Command
+What it does
+
+hollow:end
+Stops every hunt, stalking and scare.
+
+hollow:clear
+Removes a stuck jumpscare image.
+
+hollow:status
+Shows what is going on.
+
+hollow:help
+Lists all commands in the game.

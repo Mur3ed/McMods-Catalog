@@ -1,0 +1,21 @@
+# Dream Lurkers (by xix_ai)
+
+Dream Lurkers brings two immortal, tall, gaunt liminal nightmare entities into Minecraft Bedrock with realistic walking, stalking, sprinting, and stun animations, house-based 5-day dream progression, face-to-face jumpscares, wall-climbing & terrain adaptation, block-breaking breaching, and an in-game configuration menu.
+
+## Immortal Entities & Stun Mechanic
+
+- True Immortality: Both The Pale Dreamer and The Threshold Stalker cannot be killed by weapons, arrows, fire, or fall damage.
+
+- Tactical Stun System: Striking either creature with a weapon or projectile staggers them into a full Stun Animation (buckling knees, drooping head, twitching jaw and claws, with electric static smoke and impact audio) for a configurable duration (default: 4 seconds), giving you a window to escape!
+
+## House Progression: First 5 Days of Dreams -> Under-Bed Emergence
+
+- Automatic House Detection: Once you establish a shelter with a bed and door/roof, a 5-day countdown begins.
+
+- First 5 Days in Your House: When you sleep, The Pale Dreamer appears inside your dreams, watching closer each night.
+
+- After Day 5: The Pale Dreamer emerges from beneath your bed at night to hunt you, while The Threshold Stalker knocks outside your door every night.
+
+## Working In-Game Configuration
+
+Use the Dream Lurkers Configurator item (given on first spawn or in the Creative menu) or run /scriptevent dream_lurkers:config to adjust Stun Duration, Dream Days After Getting House, Jumpscares, Door Wait Timer, Wall Climbing, and Block Destruction.

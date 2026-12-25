@@ -1,0 +1,55 @@
+UMT Light
+
+UMT Light is a tech and automation addon for Minecraft Bedrock. It adds new ores, power generation, machines, item pipes, and an in-game guide book.
+
+Getting Started
+
+- UMT Light Guide Book: Craft with a Book and Redstone. Use it to open a menu with categories for Ores, Machines, Pipes, Machine Recipes, Ingots, and a Search option.
+
+- Tin Ore & Osmium Ore: Found underground in the Overworld (both normal and deepslate) at similar levels to Iron Ore. Smelt the raw ores to get Tin Ingot and Osmium Ingot.
+
+- Bronze Ingot & Steel Ingot: Craft Bronze Ingots from Copper and Tin, and Steel Ingots from Iron and Coal.
+
+- Induction Casing: Used as the main frame for crafting machines.
+
+Machines & Power
+
+Solar Panel & Battery
+
+- Solar Panel: Generates power during the day and sends it to connected Energy Cables. Interact with it to check the energy bar.
+
+- Battery: Stores power and shares it across connected cables.
+
+Crusher
+
+Crushes Stone into Cobblestone, Cobblestone into Gravel, Gravel into Sand, and turns blocks like Sandstone, Quartz Blocks, Bricks, and Bones into materials. Place items in the top input slot and collect results from the output slot.
+
+Auto Sieve
+
+Sieves Dirt, Sand, Gravel, Red Sand, Soul Sand, and Clay into seeds, nuggets, flint, coal, copper, redstone, lapis, diamonds, and emeralds. Place blocks in the top slot and take drops from the 6 output slots below. Supports 4 Speed Upgrade slots on the right.
+
+Harvester
+
+Interact with it to open the Harvester menu with Settings (choose area size: 2x2, 4x4, 6x6, or 8x8). Place a Hoe in the slots to till Dirt or Grass into Farmland, or Bone Meal to speed up crop growth. Ripe crops are harvested and replanted automatically. Supports 4 Speed Upgrade slots on the right.
+
+Miner
+
+Interact with it to open the Miner menu with Process, Filter, Height (Y-Level), and Mine buttons. Scans and mines selected ores in a 16x16 area into its output slots. Supports 4 Speed Upgrade slots on the right.
+
+Speed Upgrade
+
+Place in a machine's upgrade slots (up to 4 slots) to make the Auto Sieve, Harvester, and Miner run faster.
+
+Pipes & Transport
+
+- Energy Cable: Connects Solar Panels and Batteries to machines to deliver power.
+
+- Item Pipe: Moves items between chests and machines.
+
+- Item Pipe Dropper: Drops items coming through an Item Pipe into the world.
+
+- Chest Coupler: Connects Item Pipes to chests and machines and opens the item filter menu.
+
+- Wrench: Used to disconnect or adjust Item Pipes.
+
+- Conveyor Belt: Moves dropped items and mobs along the belt direction, including corners and slopes.

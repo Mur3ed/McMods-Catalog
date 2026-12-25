@@ -1,0 +1,74 @@
+Bring your server chat to life. Every few minutes a trivia question appears for everyone math, Minecraft mobs, items and general knowledge. The first player to answer correctly wins a random reward and gets a shout-out in chat.
+
+Lightweight, fully automatic, and built on the stable Script API for Minecraft Bedrock 1.26.60+ no Beta APIs or experiments.
+
+What's New in v1.0.6
+
+- Fixed: questions and messages showed raw text keys (like quiz.q.math.1). All texts are back in English and Ukrainian.
+
+- Fixed: the winner announcement was always in Ukrainian it now follows each player's game language.
+
+- 12 new questions (26 in total): the Wither, End portals, obsidian, villagers and more.
+
+- The same question is never asked twice in a row.
+
+- The first question appears right after the world loads.
+
+Features
+
+- Automated events a new question roughly every 4 minutes. No commands, no setup.
+
+- Answer with Paper take a Paper in your hand and use it to open the answer box. No chat spam, and nobody can copy your answer.
+
+- Random rewards diamonds, emeralds, iron, gold, steak, golden apples, TNT or bottles o' enchanting.
+
+- Two languages every player sees questions in their own game language (English or Ukrainian), and answers are accepted in both (diamond or ).
+
+- Global winner announcement with the correct answer and the reward.
+
+How it Works
+
+- A question appears in chat: "Which mob shoots arrows?"
+
+- Take a Paper and use it (right-click / long press), type your answer.
+
+- The first correct answer wins the reward everyone sees who won.
+
+If nobody answers in time, the next question simply replaces it.
+
+Server owners: questions, rewards and the interval are at the top of scripts/main.js; texts are in texts/*.lang.
+
+Installation
+
+- Open the .mcaddon Minecraft imports both packs.
+
+- Enable the Behavior Pack and the Resource Pack in your world.
+
+- Done. No experiments needed.
+
+Requirement
+Details
+
+Game version
+Minecraft Bedrock 1.26.60 or newer
+
+Experiments
+None
+
+Multiplayer
+Realms, dedicated servers, LAN
+
+Vibrant Visuals
+Compatible
+
+FAQ
+
+Why can't I answer in chat anymore? Reading chat needs a Beta-only game API. To keep the add-on working without experiments, answers are typed in a small form opened with Paper.
+
+***
+
+Community
+
+Beta builds, bug reports and voting on new features:
+
+Found a bug or have an idea? Leave a comment updates are driven by your feedback.

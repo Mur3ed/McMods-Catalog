@@ -1,0 +1,110 @@
+YGP Christmas Gifts Give OP Loot | Minecraft Bedrock Addon 1.1.0
+
+Discover Christmas Gifts, collect randomized OP loot, find rare treasures, unlock the exclusive V2 Christmas equipment collection, and craft the powerful signature YGP Sword! Upgrade your Minecraft Bedrock survival adventure with this festive loot addon from YGP Studio.
+
+YGP Christmas Gifts Give OP Loot is a Christmas-themed Minecraft Bedrock addon that introduces custom gift blocks, randomized loot rewards, natural world generation, mob drops, crafting recipes, powerful weapons, custom armor, and an exclusive equipment collection.
+
+Explore the Overworld to discover naturally generated Christmas Gifts, defeat certain mobs for additional gifts, or craft your own using a crafting table. Place a gift, interact with it, and receive two rewards: one primary reward from the Common, Rare, or Legendary loot tiers and one additional Common survival supply reward.
+
+Version 1.1.0 introduces the signature YGP Sword, a new upgrade with 16 attack damage and 4,200 durability. Craft it by combining your V2 Christmas Sword with valuable materials. Your original Christmas Gift loot probabilities and nine V2 Christmas equipment rewards remain unchanged.
+
+Whether you enjoy Minecraft survival, collecting powerful equipment, exploring snowy biomes, or opening randomized loot, this addon brings a festive reward experience to your Bedrock world.
+
+Created by Yojitgamingpro | YGP Studio
+
+1. Christmas Gift System
+
+Christmas Gifts are the main feature of this addon. Discover them in your world, obtain them from certain mobs, or craft them yourself.
+
+Natural Overworld Generation
+
+Explore the Overworld and discover Christmas Gifts naturally generated on suitable surfaces.
+
+The addon includes two separate world-generation rules:
+
+- General Overworld generation: Uses a feature rule for eligible Overworld biomes, excluding ocean, frozen, and cold biome tags.
+
+- Snowy and cold biome generation: Uses a separate feature rule for biomes tagged as frozen, cold, or taiga.
+
+World-generation rule| Configured scatter chance
+General Overworld| 7
+Snowy and cold biomes| 28
+
+These values are the configured "scatter_chance" settings in the feature rules. They are not advertised as guaranteed percentages of finding a gift in a chunk.
+
+Mob Drops
+
+Certain mobs have a chance to drop a Christmas Gift when defeated.
+
+Mob| Gift drop chance
+Stray| 15%
+Polar Bear| 10%
+Witch| 10%
+
+The addon uses event-driven entity-death handling for these drops rather than continuously scanning entities.
+
+Craft Your Own Christmas Gifts
+
+You don't have to rely on exploration or mob drops. You can craft Christmas Gifts using a crafting table.
+
+Required ingredients:
+
+- Red Wool
+
+- Gold Ingots
+
+- Diamond
+
+- Chest
+
+33 crafting recipe:
+
+Red Wool| Gold Ingot| Red Wool
+Gold Ingot| Diamond| Gold Ingot
+Red Wool| Chest| Red Wool
+
+Output: 1 Christmas Gift.
+
+2. Place and Open Christmas Gifts
+
+Christmas Gifts are custom placeable blocks.
+
+Follow these steps:
+
+- Find or craft a Christmas Gift.
+
+- Place it on a suitable surface.
+
+- Interact with the placed gift.
+
+- The gift block is consumed.
+
+- The addon generates randomized rewards.
+
+- Receive your primary reward and additional Common reward.
+
+Opening a gift also triggers visual particles and reward sounds.
+
+Reward Feedback
+
+Reward tier| Feedback
+Common| Reward message and experience-orb sound
+Rare| Reward message and level-up sound
+Legendary| Totem sound and server-wide announcement
+
+Legendary rewards receive special attention because other players can see who unboxed a Legendary item.
+
+3. Complete Randomized Reward System
+
+Every opened Christmas Gift provides:
+
+- 1 primary reward: Selected through the Common, Rare, or Legendary tier system.
+
+- 1 bonus Common reward: A separate survival supply reward selected from the Common loot pool.
+
+Primary Reward Tier Probabilities
+
+Rarity| Probability| Description
+Common| 62%| Useful survival resources
+Rare| 28%| Valuable and powerful loot
+Legendary| 10%| V

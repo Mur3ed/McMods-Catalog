@@ -1,0 +1,26 @@
+Life Steal turns survival into a real fight for every heart. In this add-on, any damage you take does not just hurt you for a moment. It permanently lowers your maximum hearts. Food and natural healing will not bring them back. The only way to grow stronger again is to fight.
+
+Every mob you kill gives you one full heart, so the more you hunt, the stronger you become. Be careful though, because if you die you come back with only half a heart and have to earn everything again from the start.
+
+How it works
+1. You start the world with 10 hearts.
+2. Any damage you take permanently removes hearts from your maximum health.
+3. Eating food and natural healing do not restore lost hearts.
+4. Every mob you kill adds one full heart, up to the maximum set in the settings.
+5. When you die, you come back with half a heart.
+6. A small message above your hotbar shows you every time you lose or gain a heart.
+
+Settings
+Operators can open a simple settings menu by typing /lifesteal setting in chat. From there you can:
+1. Choose the maximum number of hearts a player can reach, anywhere from 20 to 100. The default is 30.
+2. Turn on or off whether hostile mobs give hearts, such as zombies, skeletons and creepers.
+3. Turn on or off whether passive mobs and animals give hearts.
+Killing other players always gives a heart. Settings are saved for the whole world.
+
+Commands
+1. /hearts lets any player check their current maximum hearts.
+2. /lifesteal setting opens the settings menu.
+3. /lifesteal hearts shows the maximum hearts of yourself or another player.
+4. /lifesteal reset sets a player back to 10 hearts.
+
+Note that this add-on changes how player health works, so it may not work together with other add-ons that also change the player.

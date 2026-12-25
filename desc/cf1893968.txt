@@ -1,0 +1,241 @@
+Quick Build Addon V1.0.6
+
+Build faster. Create bigger. Bring your imagination to life!
+
+Quick Build is a structure-building addon for Minecraft Bedrock Edition that allows you to generate a wide variety of pre-designed structures directly inside your Minecraft world.
+
+Whether you want a beautiful survival house, a medieval kingdom, a modern city, a fantasy castle, or an entire village, Quick Build gives you 62 different building options to explore.
+
+Main Features
+
+- 62 Unique Builds: A large collection of pre-designed structures.
+
+- Custom Building Menu: Browse and select structures through an in-game menu.
+
+- Automatic Construction: Structures are generated automatically around your location.
+
+- Cinematic Building: Some builds feature staged construction, camera movements, building animations, and sound effects.
+
+- Custom Build Items: 62 numbered building items with individual icons and names.
+
+- Multiple Building Categories: Houses, castles, villages, cities, fantasy structures, and more.
+
+- Cherry Grove Arena: Generate a flat grass building area surrounded by cherry trees.
+
+- Build Control: Stop an ongoing construction process using a command.
+
+- Survival-Friendly Designs: Many structures include furniture, decorations, and useful interior details.
+
+Complete Build Collection
+
+Quick Build includes 62 numbered structures:
+
+Special Builds
+
+1. Heart Fireworks
+
+2. Survival House
+
+3. Villager Imperial Palace
+
+4. Hyrule Castle
+
+5. Village Redesign
+
+6. Sunken Village
+
+7. Underground City
+
+Buildings, Houses & Castles
+
+8. Medieval City
+
+9. Cozy Oak Cottage
+
+10. Spruce Cabin
+
+11. Cherry Blossom House
+
+12. Desert House
+
+13. Snow Igloo
+
+14. Big Oak Mansion
+
+15. Modern Villa with Pool
+
+16. Dark Oak Manor
+
+17. Japanese Pagoda
+
+18. Small Stone Castle
+
+19. Small Desert Castle
+
+20. Big Royal Castle
+
+21. Big Nether Fortress
+
+22. Ice Castle
+
+Villages & Cities
+
+23. Small Farm Village
+
+24. Big Village
+
+25. Cherry Village
+
+26. Small City
+
+27. Big City
+
+28. Wizard Tower
+
+29. Lighthouse
+
+30. Windmill Farm
+
+31. Treehouse
+
+32. Pirate Ship
+
+Advanced Structures
+
+33. Small Watchtower Fort
+
+34. Moated Swamp Castle
+
+35. Cliffside Castle
+
+36. Royal Mega Citadel
+
+37. Cozy Starter Cabin
+
+38. Timber Townhouse
+
+39. Nobleman's Mansion
+
+40. Alchemist Manor
+
+41. Tiny Fishing Hamlet
+
+42. Lumberjack Village
+
+43. Coastal Trading Village
+
+44. Farming Valley Village
+
+45. Walled Market Town
+
+46. Canal City
+
+47. Harbor City
+
+48. Cliffside Tiered City
+
+49. Stone Cathedral
+
+50. Grand Bridge
+
+51. Ancient Library
+
+52. Gladiator Colosseum
+
+53. Sky Island Citadel
+
+54. Dwarven City
+
+55. Pagoda and Garden
+
+56. Airship Dock
+
+57. Grand Museum
+
+Additional Builds
+
+58. Desert Pyramid
+
+59. Underwater Dome Base
+
+60. Ferris Wheel Park
+
+61. Football Stadium
+
+62. Skyscraper
+
+Commands & Controls
+
+Quick Build includes custom commands for controlling the addon.
+
+1. Open the building menu
+
+"/qb:menu"
+
+2. Start a build
+
+"/b:start <buildNumber>"
+
+Example:
+
+"/b:start 2"
+
+3. Alternative build command
+
+"/qb:build <buildNumber>"
+
+4. Create a cherry grove building arena
+
+"/b:loadhere"
+
+5. Stop an ongoing build
+
+"/b:stop"
+
+6. Get a build picture card
+
+"/qb:card <buildNumber>"
+
+7. Start without flattening the ground
+
+"/b:start 1 false"
+
+The build number corresponds to the numbered structure collection above.
+
+Cherry Grove Arena
+
+The addon includes a special environment-generation feature.
+
+Using "/b:loadhere", you can generate:
+
+- A large flat grass building arena.
+
+- A surrounding cherry grove.
+
+- Terraced terrain around the arena.
+
+- Approximately 60 generated cherry trees.
+
+This creates a dedicated environment for showcasing your builds.
+
+Heart Fireworks Show
+
+The Heart Fireworks build includes:
+
+- A heart-shaped dispenser arrangement.
+
+- Coloured fireworks.
+
+- Redstone wiring.
+
+- A central lever.
+
+- Cinematic camera sequences.
+
+- Repeated fireworks activation.
+
+The central lever can trigger the fireworks again after construction.
+
+Cinematic Construction
+
+Selected structures feature a staged build

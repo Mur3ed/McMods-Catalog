@@ -1,0 +1,103 @@
+MCPEDL Video Tutorial link https://youtu.be/a4d5FylmGso
+
+Simple Ziplines
+
+Build ziplines in Minecraft Bedrock Edition. Set up two points, then just interact to be carried across.
+
+Features
+
+- Two-click setup: place anchor A, go anywhere, place anchor B. The line builds itself.
+
+- Smooth ride: ease in, cruise, ease out, and a safe landing. Sneak to let go (you get slow falling).
+
+- Very long lines: up to 50,000 blocks. Long lines speed up so a ride goes up to 30 blocks per second.
+
+- Vertical Zipline Kit: ride up a cliff to a ledge, or down it.
+
+- Chained networks: use a kit on an existing anchor to branch off it. Ride through junctions without stopping and choose the branch by where you look.
+
+- Safety checks: the ride looks ahead, stops before solid blocks, and slows to a stop if the terrain ahead hasn't loaded.
+
+- Lightweight: hitboxes and rope particles only exist near players, so cost doesn't grow with length.
+
+- Easy to remove: sneak and interact on an anchor to take a line down and get your kit back.
+
+Installation
+
+- Download Simple Ziplines.mcaddon and open it. Minecraft imports both packs.
+
+- Create or edit a world and turn on both packs (behavior pack and resource pack).
+
+- No experimental toggles are needed.
+
+Requires Minecraft Bedrock 1.21.100 or newer.
+
+Updating: import the new file over the old one and make sure your world uses the new version in its pack settings.
+
+How to use
+
+Basic zipline
+
+- Right-click the top of a block. Anchor A appears.
+
+- Walk, fly or glide anywhere and right-click the top of another block. Anchor B appears and the line is built. The kit is used up.
+
+- Interact with the rope or an anchor to ride. Boarding mid-rope takes you the way you're looking.
+
+- Sneak to let go.
+
+- Sneak and interact on an anchor to take the line down and get the kit back.
+
+Clicking anchor A's block again cancels a line you haven't finished.
+
+Tips:
+
+- The rope must clear the terrain along its whole length, so choose high ground or build towers.
+
+- Both anchors must be in the same dimension.
+
+- The shortest line is 6 blocks.
+
+Vertical zipline
+
+Use it to climb to a ledge, or to ride down from one.
+
+- Click the top of a block on the ledge. That is anchor A, the higher end.
+
+- Click the top of a block on the ground. That is anchor B. It must be exactly 1 block over from A (diagonals count) and at least 4 blocks lower, up to 300.
+
+- The rope leaves A, runs 1 block out, then drops straight down to B.
+
+Ride from the bottom to go up, or from the top to go down. The column beside A has to be clear all the way down. If a tree or overhang is in the way, you get a message with the block's position.
+
+Chained lines (junctions)
+
+There are no extra items for this.
+
+- Hold a kit and use it on an existing anchor (or on the rope within 6 blocks of one). That anchor becomes A of a new line.
+
+- Click the top of a block for the new anchor B, as usual.
+
+- Any mix works: a basic line can lead into a vertical lift, and the other way round. For a vertical branch, the anchor you clicked is the top.
+
+Choosing a branch: you ride through the junction without stopping and take the branch you are looking toward when you arrive. As you approach, the action bar shows "Junction ahead" and the direction you'd take. Your speed carries over.
+
+At a junction anchor, boarding and sneak-interact work on the line you're looking along. Taking down a line keeps any anchor that other lines still use. Loops are allowed. You ride until you sneak to let go.
+
+Commands (operators)
+
+CommandWhat it does
+
+/scriptevent zipline:listLists all lines (unfinished ones are marked)
+
+/scriptevent zipline:clearRemoves every line
+
+/scriptevent zipline:cancelCancels your own unfinished line, even if its anchor is far away
+
+/scriptevent zipline:debugPrints details of the nearest finished line, for bug reports
+
+Known limitations
+
+- Placement checks clearance only where blocks are loaded. The ride checks the rest as it goes.
+
+- If the terrain ahead hasn't loaded, the ride slows to a st

@@ -1,0 +1,34 @@
+Similar to the Java mods Towny and Factions. This addon allows you to set up your own Kingdom. It is still early days and the Mincraft Bedrock API is still evolving so not everything i want to do can be done right now. That being said there is still some good basics in here.
+
+Notable things (Everything is configurable by the Kingdom Owner):
+- No Hostile Mobs in Kingdom
+- Only Kingdom members can break blocks
+- Only Kingdom members can place blocks
+- Only Kingdom members can interact with blocks (Chests, Furnaces, etc)
+- Explosion protection in the Kingdom
+- PVP and Entity protection (As best as possible due to API limitations)
+
+Kingdom owners can:
+- Invite members
+- Kick members
+- Disband Kingdom
+- Alter Kingdom settings
+
+Kingdom owners and members can:
+- View Member List
+- View Kingdom Info
+- Leave Kingdom
+
+Kingdom data is persistent over server restarts, and currently gives you a territory of 7x7 Chunks (112x112 blocks). In future there will be things you can do to increase your radius.
+
+To Begin:
+
+Craft your Kingdom home block:
+
+Place this down in the world and give your Kingdom a name:
+
+After this simply right click on the block to open the management settings:
+
+Feedback and Suggestions:
+
+Feedback and/or suggestions are always welcome. Obviously i'm limited by what minecraft allows me to do but will always try and do whatever is possible.

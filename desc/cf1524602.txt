@@ -1,0 +1,17 @@
+Project Description:
+
+A lightweight performance optimizer that periodically runs every 5 minutes to sweep and clear dropped items from the ground. Designed to prevent entity buildup and memory bloat, it actively reduces lag spikes during heavy multiplayer sessions or large-scale automation farms, ensuring your world maintains a stable, high-performance tick rate without impacting active gameplay.
+
+Important Information:
+
+- This Project is 100% achievement compatible.
+
+- No Experiments will need to be activated to play.
+
+- No Player files are used in this project.
+
+- 5 minute warning before clearing.
+
+- Have something to say? Join the Discord.
+
+The Script will run in the background clearing all dropped items every 5 minutes, you will get a 20 second warning before the countdown starts.

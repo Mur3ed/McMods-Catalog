@@ -1,0 +1,275 @@
+This is a pretty extensive Goku addon with a large collection of combat abilities and transformation effects.
+
+### The Saiyan Goku Addon
+
+### 1\. Goku's statistics
+
+Added CC Goku, USV Goku, and Zeno Goku.
+
+Goku's base statistics
+
+Configured
+
+MAXIMUM HEALTH
+
+### 100,000
+
+ATTACK DAMAGE
+
+### 1,000
+
+MOVEMENT SPEED
+
+0.45
+
+COLLISION BOX
+
+0.6 1.8
+
+Goku also has:
+
+* Fire immunity.
+
+* Knockback resistance.
+
+* Health regeneration abilities.
+
+* Automatic combat targeting.
+
+* Melee attacks.
+
+* Dodge and defensive abilities.
+
+### 2\. Transformations
+
+The addon contains 12 named transformation event families, plus the default form.
+
+Super Saiyan variants
+
+G1, G2, G3, G4, SSJ2 and SSJ3.
+
+Super Saiyan 4
+
+SSJ4 transformation.
+
+Super Saiyan God
+
+SSG transformation.
+
+Super Saiyan Blue
+
+SSB transformation.
+
+Ultra Instinct
+
+UI transformation.
+
+Ultra Instinct Sign
+
+UI Sign transformation.
+
+True Ultra Instinct
+
+True UI transformation.
+
+The transformations include visual effects, particle bursts, camera shaking, aura effects and sound effects.
+
+### 3\. Combat abilities and special attacks
+
+| Ability | Description |
+
+| -------------------- | --------------------------------- |
+
+| Kamehameha | Energy beam attack |
+
+| Flare | Energy-based attack |
+
+| Kaioken | Power-up ability |
+
+| Spirit Bomb | Large energy attack |
+
+| Destructo Disc | Disc-shaped energy attack |
+
+| Dragon Fist | Dragon-themed attack |
+
+| Mafuba | Sealing technique |
+
+| Blitz | Fast combat attack |
+
+| Guard | Defensive ability |
+
+| Telekinesis | Object or enemy control effects |
+
+| Sense | Detection ability |
+
+| Telepathy | Special ability |
+
+| Zenkai | Power-growth mechanic |
+
+| Godly | Godly energy ability |
+
+| Regeneration | Health recovery |
+
+| Nullify | Defensive or cancellation ability |
+
+| Instant Transmission | Teleportation |
+
+There are also advanced attack variations:
+
+* Super Kamehameha.
+
+* Kamehameha x10.
+
+* Supreme Kamehameha.
+
+* God Bind.
+
+* Soaring Fist.
+
+* Godly Strike.
+
+* Transcendence.
+
+* Guiding attack.
+
+* Rising Heat.
+
+* Point Blank.
+
+* Unrestrained.
+
+* Evasion and reflex abilities.
+
+These names come from the actual event definitions in the addon.
+
+### 4\. Animations
+
+* Idle animation.
+
+* Walking animation.
+
+* Looking at targets.
+
+* Attack animation.
+
+* Death animation.
+
+* Flying animation.
+
+* Punching with the right hand.
+
+* Punching with the left hand.
+
+* Kicking.
+
+* Melee combos.
+
+* Spinning attacks.
+
+* Kamehameha charging.
+
+* Kamehameha firing.
+
+* Transformation animations.
+
+* Special ability animations.
+
+* Multiple aura animations.
+
+There are also three animation controllers for skills, transformation effects and auras.
+
+### 5\. Visual effects and particles
+
+Some examples include:
+
+* Energy explosions.
+
+* Golden, red, blue and violet auras.
+
+* Lightning effects.
+
+* Shockwave rings.
+
+* Energy beams.
+
+* Spirit Bomb effects.
+
+* Dragon effects.
+
+* Teleportation effects.
+
+* Transformation flashes.
+
+* Floating rocks.
+
+* Energy sparks.
+
+### 6\. Textures and models
+
+Includes different Goku appearances, transformation textures and UI-related textures.
+
+* `goku.geo`
+
+* `goku_long.geo`
+
+* `goku_ssj4.geo`
+
+### 7\. Sounds and audio
+
+9 audio files
+
+The addon includes these sound files:
+
+* Spirit Bomb.
+
+* Super Saiyan transformation.
+
+* Ultra Instinct transformation.
+
+* God transformation.
+
+* Dragon Fist.
+
+* Kaioken.
+
+* Teleportation.
+
+* Kamehameha.
+
+* Kamehameha variant.
+
+It also includes a sound definitions file.
+
+### 8\. Technical inspection
+
+I found some important technical details:
+
+| Component | Inspection result |
+
+| ------------------------- | ----------------- |
+
+| Behavior Pack | Present |
+
+| Resource Pack | Present |
+
+| Entity definition | Present |
+
+| Client entity definition | Present |
+
+| Entity textures | Present |
+
+| Geometry models | Present |
+
+| Animations | Present |
+
+| Animation controllers | Present |
+
+| Particle effects | Present |
+
+| Audio files | Present |
+
+| Spawn egg localization | Present |
+
+| Entity spawnable setting | Enabled |
+
+| Entity summonabl

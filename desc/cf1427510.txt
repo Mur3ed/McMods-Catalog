@@ -1,0 +1,27 @@
+What is M risk?
+
+M Risk is a Minecraft project where different kingdoms compete against each other. Each kingdom has subjects and kings. The difference between kings and subjects is that a subject has 1 heart, while kings have 2. The add-on only has a German version.
+
+Kings:
+
+A king typically has two hearts. The first heart can be lost through any death. The second heart, however, can only be lost through an enemy king.
+
+Subject:
+
+Subjects can only lose their hearts to an enemy fighter.
+
+Dummys and Combatlog
+
+If a player logs out during a battle, a dummy is summoned to automatically take over their items and hearts. If this dummy dies, the actual player will also die when they log back in. If the dummy is not attacked and the combat log expires, the dummy will disappear automatically.
+
+Nether/End
+
+The Nether and End are locked by default. If you enter the Nether or End anyway, you will be teleported back to your spawn point. Other settings can be made under /risiko-settings and then under settings.
+
+Create kingdom
+
+To create a kingdom, first run the command /risiko-settings and then click on Kingdom. Here you can press the Add button to add a kingdom.
+
+Manage kingdom
+
+Once the kingdom has been created, you can add kings or subjects by clicking on the corresponding kingdom. Added members are displayed under "Members".

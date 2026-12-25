@@ -1,0 +1,19 @@
+Keys o algo is an add-on for Minecraft Bedrock Edition that adds a custom entity (keys_o_algo) featuring a 3D model, textures, animations, a custom spawn sound, and script-backed mechanics.
+
+Key Features:
+
+- Custom entity with animations and an animation controller.
+
+- Custom spawn sound effect included in the resource pack.
+
+- Behaviors and logic combining entity definitions and scripts (main.js).
+
+- Language files included for Spanish (es_ES and es_MX) and English (en_US).
+
+Installation:
+
+- Download the add-on file.
+
+- Open it with Minecraft Bedrock Edition to import both the Behavior Pack (BP) and Resource Pack (RP).
+
+- Enable both packs in your world (and turn on any required experimental toggles if your script uses them).

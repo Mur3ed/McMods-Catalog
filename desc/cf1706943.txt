@@ -1,0 +1,109 @@
+Smart Villager Addon
+
+Vanilla villagers just stand around. Smart Villager gives every profession a real job. Farmers farm, fishermen fish, masons rebuild, miners dig and defenders protect the village day and night. Give them workstations and a few chests, and your village grows, works and defends itself while you play.
+
+What's New in v1.0.27
+
+- 3 new professions: Lumberjack, Miner and Gardener, each with its own workstation, recipe, trades and guidebook page
+
+- Craftable Guidebook: lost it? Make a new one from a Book and an Emerald
+
+- Smarter Mason: repairs whole buildings (terracotta included), reuses blocks dropped by explosions and builds paths to house doors with slabs on steps and lanterns along the way
+
+- Better routines: farmers plant biome saplings, shepherds lead loose sheep into pens, the armorer builds golems when the village needs them, and the weaponsmith's alarm sends everyone home
+
+- Lots of fixes, including villagers no longer staring straight up at targets they can't reach
+
+Every Villager Can
+
+- Pick up dropped items and store them in nearby chests and barrels
+
+- Take what they need from village chests and put back what they make
+
+- Build storage when the village doesn't have any
+
+- Help the village grow by placing beds and workstations where there's room
+
+- Switch behavior and gear automatically when they change profession
+
+- Run from monsters and head to bed at night
+
+New Professions
+
+Lumberjack
+
+Fells natural trees, replants saplings and stores the logs in a chest. The Mason uses those logs for repairs.
+
+Workstation: Chopping Block (2 Logs + any Axe)
+
+Miner
+
+Digs a staircase mine with side tunnels, mines the ore it finds and stores it in a chest. The Armorer smelts it and the Toolsmith turns it into tools.
+
+Workstation: Mining Station (4 Cobblestone + any Pickaxe)
+
+Gardener
+
+Plants flowerbeds that match the biome beside houses and paths, and trees around the edge of the village.
+
+Workstation: Potting Bench (3 Planks + a Flower Pot)
+
+Place a new workstation near an adult villager without a job and it takes the profession.
+
+Professions
+
+Farmer
+
+Harvests and replants crops, uses bone meal, plants biome trees where they fit, feeds animals and shares food. Builds hay piles beside fields.
+
+Fisherman
+
+Finds open surface water, casts a real bobber, catches fish, feeds stray cats and cooks at campfires. Ignores water in caves.
+
+Butcher
+
+Cooks meat at the smoker, hunts loose adult cows and pigs, and works inside pens without letting animals escape. Named and leashed animals are always safe. Helps defend at night.
+
+Shepherd
+
+Starts with two sheep, then shears, dyes and feeds them, protects them from predators and leads loose sheep into pens.
+
+Mason
+
+Remembers every village building and rebuilds broken blocks, fills holes and craters open to the sky, and builds paths to workstations and house doors with slabs and lanterns.
+
+Armorer
+
+Smelts raw ore, repairs iron golems and builds new ones when the village needs them, keeping 1 to 3 golems depending on how many villagers live there.
+
+Toolsmith
+
+Makes and upgrades tools from the materials in village chests.
+
+Leatherworker
+
+Makes leather armor and dyes it.
+
+Weaponsmith
+
+Carries a weapon, sharpens it at the grindstone, fights with swords and axes, and rings the bell to send civilians home.
+
+Fletcher
+
+Defends the village with bows and crossbows, practices on target blocks and keeps watch at night.
+
+Cleric
+
+Heals injured allies, throws combat potions and cures zombie villagers with weakness and a golden apple, then steps back to let the cure work.
+
+Librarian
+
+Reads at the lectern and keeps the village library.
+
+Cartographer
+
+Explores 128 to 192 blocks away during the day and comes back to make village survey maps and treasure maps from paper and a compass.
+
+Village Defense
+
+Ring the bell to warn the village. Civilians run home to their beds while weaponsmiths, fletchers and butchers fight back. Clerics wake up when threats are nearby. Iron golems stay focused on real threats 

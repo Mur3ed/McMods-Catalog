@@ -1,0 +1,67 @@
+Gravel's Vein Miner Vein Miner Add-On
+
+Lightweight and powerful tool designed to enhance your mining experience.
+
+Enchantment Support
+
+- Unbreaking (1.21+)
+
+- Silk Touch (yes!)
+
+- Fortune (1.21+)
+
+Key Features
+
+Dynamic Durability System
+
+- Dynamic Durability system that deducts durability based on the amount of blocks mined.
+
+- Vein Miner disables itself if the pickaxe durability drops below 10 to prevent your pickaxe from being broken.
+
+Tier-Based Vein Mining
+
+- Features tier-based vein mining to ensure balanced progression. (e.g wooden pickaxe cannot mine diamond ore)
+
+Tags
+
+- Compatible with custom items from other Add-Ons that add tags to their items.
+
+- Future update planned to use a custom component system.
+
+Choose from the following tags to decide the types of blocks the custom item can break depending on the tier:
+
+- ihg:wood_vein_mine
+
+- ihg:stone_vein_mine
+
+- ihg:gold_vein_mine
+
+- ihg:iron_vein_mine
+
+- ihg:diamond_vein_mine
+
+- ihg:netherite_vein_mine
+
+User Experience and Stability
+
+- Features Spanish translations for pack name, description, and actionbar elements.
+
+- Does not use experimental features, ensuring stability across updates.
+
+- Uses a scripting-based recursion system without function files to minimize lag.
+
+Creative Mode Safety
+
+- Disabled in creative mode to prevent accidental alterations to worlds.
+
+PAY ATTENTION TO THIS!!
+
+Toggle Functionality
+
+Can be toggled on and off per individual pickaxe.
+
+To toggle, face into an empty space while sneaking and interact (right-click).
+
+Usage
+
+As the license states, I retain all rights provided by copyright law. As such, another person cannot reproduce, distribute and/or adapt any part of the work without my permission.

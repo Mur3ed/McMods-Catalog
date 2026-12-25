@@ -1,0 +1,54 @@
+Say goodbye to flat, plain grass. Lawn Green gives your world a thick, lush lawn full of tiny leaves, with colorful wildflowers and soft 3D grass tufts growing on top.
+
+Features
+
+Detailed grass blocks
+Grass blocks are covered in tiny overlapping leaves and little flowers. A gentle raised look gives them depth, and the rich greens look great even without a shader.
+
+Wildflowers in many colors
+Pink, lavender, yellow, cream, orange and rose flowers grow in your lawn, some on thin stems above the grass.
+
+Soft 3D grass tufts
+Small 3D tufts in different sizes grow on top of the lawn, some with golden seed heads. They stay compact, so your builds stay easy to see.
+
+32x and 64x in one add-on
+Pick your resolution in the Resource Pack settings. Use 32x for smooth play on phones, or 64x for finer detail.
+
+No shader included
+It looks great on its own, and even better with the shader you already use.
+
+Installation
+
+- Open Lawn_Green.mcaddon with Minecraft.
+
+- Activate the Resource Pack and choose 32x or 64x.
+
+- Activate the Behavior Pack. It grows the tufts and flowers.
+
+- Enter your world. New grass fills in after a few seconds.
+
+Optional commands
+
+- /scriptevent lg:density <0-100> sets how much grass grows.
+
+- /scriptevent lg:radius <8-48> sets how far from you it grows.
+
+Tip for phones: if the game feels slow, try /scriptevent lg:density 30.
+
+Good to know
+
+- Requires Minecraft Bedrock 1.21.80 or newer.
+
+- Tufts grow in the Overworld.
+
+- A few special biomes may tint grass slightly differently.
+
+- Wind animation is not included yet.
+
+Author
+
+lifeigniter
+
+Created entirely by lifeigniter. All textures, models and scripts were made from scratch.
+
+Found a bug or have an idea? Leave a comment. If you enjoy Lawn Green, please like and rate it.

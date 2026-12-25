@@ -1,0 +1,46 @@
+Comabt Manager
+
+inspired by PVPmanager plugin
+
+BisectHosting is an awesome Minecraft Server host for both Bedrock and Java editions!
+
+Their top-tier features include, but are not limited to:
+
+- Multi-Game Hosting: Server hosting for 110+ games with BisectOne.
+
+- One-Click Modpacks: Pre-install 2,300+ Minecraft modpacks automatically.
+
+- 24/7/365 Support: Round-the-clock troubleshooting for your server and mods.
+
+- Premium Performance: Powered by the latest Ryzen hardware.
+
+- Global Network: 21 locations across the globe for low latency.
+
+- Advanced Security: Built-in DDoS protection.
+
+- https://www.bisecthosting.com/Sisso
+
+Starting from just $5.99! Click the link below or use code "sisso" at checkout for 25% off your first month!
+
+Anti combat log system pvp tracking system customizable tp the point of non-recognition
+
+tagged players are given the tag "skcbtagged"
+commands:
+
+- /cmconfig | /cmgui | /combatsettings : opens a mini configuration GUI
+
+- /cmreload : reloads config
+
+actual config:
+you can use /cmconfig to edit settings but its only surface level stuff, to actually edit the config you need to edit /scripts/config.js, there you can truly make this yours.
+
+This baicly works completly, no caveats, it just does.
+There are 3 diffrent punishment types, kill, ban, and both
+bans can be permenant or temporary
+
+you can restrict enderpearls, elytras, commands, portals while in pvp (off by default)
+pvp duration is customizable
+pvp dration bar is customizable
+you actually have free will
+
+yeah thats it yall enjoy

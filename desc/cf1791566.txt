@@ -1,0 +1,41 @@
+A Addon that has a 1/10000 chance of Withered Foxy jumpscare from FNAF2 every second.
+
+IMPORTANT NOTE:
+
+PLAY AT YOUR OWN RISK. I WONT HELD RESPONSIBLE FOR ANYTHING DUE TO THIS
+
+What it Does.
+
+Every second, each player has a 1 in 10,000 chance of triggering a full-screen Withered Foxy jumpscare with sound.
+
+At the default settings, a jumpscare happens on average once every 2 hours 46 minutes of play (10,000 checks at one per second).
+
+The odds, the check interval and an on/off switch can be changed in-game from a settings menu. The settings are saved per world.
+
+Requirements
+
+Minecraft Bedrock Edition 1.26.60 or newer.
+
+Both packs from the addon file must be active. The behavior pack runs the logic and needs the resource pack for the image and sound. Activating the behavior pack adds the resource pack automatically.
+
+Settings menu
+
+Open it with this command (it needs operator or cheats on):
+
+/scriptevent foxy:config.
+
+The menu has four options:
+
+Jumpscares enabled: turns the jumpscare on or off.
+
+Odds (1 in N): the chance on each check. Smaller numbers mean more frequent scares.
+
+Interval (seconds): how often the game checks. The default is 1 second.
+
+Trigger a test jumpscare after saving: plays one right away so you can see the result.
+
+The odds must be a whole number of 1 or more, and the interval must be at least 0.05 seconds. If a value is invalid, nothing is saved and you get a red message in chat.
+
+Credits
+
+Addon made by Rowhajn. Heavily inspired from a Mod from Terraria 1/10000 Chance For Withered Foxy Jumpscare Every Second by YMY.

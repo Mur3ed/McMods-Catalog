@@ -1,0 +1,101 @@
+HartBots Autonomous Workers for Minecraft Bedrock
+
+Build smarter. Mine deeper. Farm automatically. Let your bots handle the work.
+
+HartBots brings autonomous robotic workers to Minecraft Bedrock Edition, helping you automate mining, farming, lumber harvesting, combat protection, fishing, renewable-resource collection, and resource transportation without complicated redstone machinery.
+
+Deploy specialized bots, configure their jobs through intuitive in-game menus, and let them work while you focus on building, exploring, and expanding your world.
+
+Designed for survival gameplay and multiplayer Bedrock Dedicated Servers, HartBots combines intelligent automation, configurable behavior, persistent job management, and built-in safeguards for established worlds.
+
+New in 1.8.0: Two new bot types Fishing Bot and Collector Bot bring the family to seven. This update also introduces the unified HartBots Control Panel, matching inventory icons, and metadata-safe fishing storage.
+
+Meet the HartBots
+
+Overworld Miner Intelligent Mining & Vein Following
+
+Put your mining operation on autopilot with systematic excavation and intelligent ore collection.
+
+- Configure mining shafts with adjustable spacing and depth.
+
+- Automatic ore vein following: Detect and pursue connected ore deposits beyond the main excavation path.
+
+- Configurable vein limits: Control how far miners follow connected ore deposits, up to 512 blocks per vein.
+
+- Enable or disable adjacent ore harvesting.
+
+- Optionally scan one block below your configured mining depth.
+
+- Automatically collect mined resources and return for unloading.
+
+- Preserve mining progress across server restarts.
+
+Whether you're gathering everyday building materials or searching for valuable ores, the Overworld Miner helps turn repetitive underground excavation into a managed automation operation.
+
+Nether Miner Selective Vein Mining
+
+Bring automated mining to the Nether with specialized excavation and resource targeting.
+
+- Create systematic Nether strip mines with configurable spacing and depth.
+
+- Selective vein following: Independently enable or disable vein following for Ancient Debris, Nether Quartz, and Nether Gold.
+
+- Configure connected vein limits, up to 512 blocks.
+
+- Enable or disable adjacent resource harvesting.
+
+- Optionally scan one block below the final mining depth.
+
+- Automatically collect resources and return for unloading.
+
+The Nether Miner is designed for the unique environment of the Nether, with specialized mining rules and safeguards to help protect nearby infrastructure.
+
+Farmer Automated Crop Management
+
+Spend less time harvesting and more time building.
+
+- Automatically harvest supported crops.
+
+- Replant crops to maintain production.
+
+- Collect harvested resources.
+
+- Deliver produce to your configured unloading system.
+
+- Continue working through repeated harvesting cycles.
+
+From small survival gardens to larger agricultural operations, the Farmer helps keep your food and material production moving.
+
+Lumber Bot Automated Wood Harvesting
+
+Keep your wood supplies stocked without constantly chopping trees.
+
+- Locate and harvest supported trees.
+
+- Collect logs and other supported drops.
+
+- Return harvested materials for unloading.
+
+- Reduce repetitive manual lumber gathering.
+
+Use Lumber Bots to support construction projects, crafting operations, and long-term resource production.
+
+Attack Bot Automated Area Defense
+
+Add robotic protection to your automated operations.
+
+- Deploy autonomous combat bots.
+
+- Configure their behavior through the in-game interface.
+
+- Engage supported hostile targets.
+
+- Help defend work areas and nearby infrastructure.
+
+Attack Bots complement your resource-gathering workers by providing automated protection where it's needed.
+
+Fishing Bot Automated Fish, Treasure & Junk Collection (NEW IN 1.8.0)
+
+Build a sustainable fishing operation next to suitable water, with the flexibility to separate everyday fish from valuable equipment and other loot.
+
+- Catch 

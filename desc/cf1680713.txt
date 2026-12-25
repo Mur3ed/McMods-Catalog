@@ -1,0 +1,65 @@
+Chest Sorter
+
+With A Empty Hand Sneak Interact On Containers To Sort Them
+
+If you sneak interact on a container it will sort instead of opening it.
+
+Once a container is sorted there will be a quite sound indicator so the player knows the container has been sorted.
+
+Sort mechanic compares the following to determent the order items are sorted
+
+Amount
+Name
+Category:
+Nature, Construction, Item, Equipment
+Enchantments
+Durability
+Custom Item Data:
+Properties, KeepOnDeath, Place/Break, Lore, Tags
+
+Valid Container Types
+
+All Vanilla Chest
+Shulkers
+Barrels
+Blocks or Entities Tagged: "custom:ChestSort"
+
+Version
+
+1.9
+
+New & Fixed Features in Version 1.9
+
+Sort Logic works on any entity or block tagged with "custom:ChestSort"
+
+Better Sort Logic
+
+Faster Sort Times No longer replaces storage containers with a new one when sorting
+
+Container Ui No Longer Flicker when sorting
+
+Added Support for Custom Containers
+
+Compatible with Ender Chests
+
+Large Chests are treated as a single container instead of two separate containers
+
+More complex sorting logic for all types of item Data
+
+Enhanced Sorting Logic
+
+Durability Sorting Logic
+
+Custom Item Data Logic
+
+Updated Category Sorting Logic
+
+Custom Item Category Support Logic
+
+Fixed Amount Sorting Logic
+
+Planned Update For Version 2.0
+
+Players can customize how containers are sorted by typing "/settings:chestsort" in chat
+
+Change from Sneak Interact to a custom button to sort containers

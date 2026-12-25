@@ -1,0 +1,133 @@
+Beta APIs Required Logistics Node requires Beta APIs to function. Make sure the required experiments are enabled for the world before using the add-on.
+
+No Experimental Features Required
+
+Logistics Node now works without Beta APIs and without Experimental Features.
+
+The addon is designed to run on normal worlds, Realms, and long-term survival environments.
+
+Logistics Node
+
+Build it. Route it. Store it. Craft it. Automate it.
+
+Logistics Node is a storage, item transport, and automation add-on for Minecraft Bedrock Edition. It is designed to grow from a simple container transport system into a large logistics network with centralized storage access, searching, crafting, sorting, remote access, redstone control, cross-dimensional links, and automated collection and processing.
+
+Connect containers and specialized nodes, then manage the network through the Network Controller. Browse items across connected storage, search the network, extract and deposit items, craft using network resources, connect remote storage, and expand the system with dedicated transport and automation nodes.
+
+Quick Start
+
+A basic storage network can be built like this:
+
+[Network Controller] -> [Storage Node] -> [Chest]
+
+- The Network Controller must be directly connected to a Storage Node.
+
+- The container must be directly connected to the Storage Node for network storage detection.
+
+- Side Nodes and Center Nodes are transport nodes. Do not place them between the Network Controller and Storage Node, or between the Storage Node and its storage container, when building this basic storage connection.
+
+Once connected, open the Network Controller to access the combined network inventory.
+
+Core Features
+
+Storage Networks
+
+Build expandable networks from Logistics Nodes and containers.
+
+The storage system can discover connected storage and present multiple inventories as a unified network.
+
+- Connected container discovery
+
+- Network-wide item aggregation
+
+- Multiple containers combined into a single accessible inventory
+
+- Automatic topology updates when the network changes
+
+- Duplicate-container protection
+
+- Branched network support
+
+- Loop-safe storage discovery
+
+- Local and remote storage integration
+
+- Safe handling when containers or network paths are disconnected
+
+Network Controller
+
+The Network Controller is the main storage terminal for a Logistics Node network.
+
+Use the Network Controller to:
+
+- Browse items across the storage network
+
+- View total stored quantities
+
+- Search for items
+
+- Navigate large inventories through multiple pages
+
+- Extract items directly into the player inventory
+
+- Deposit items into network storage
+
+- Open the Crafting Terminal
+
+- Access both local and remote storage
+
+The terminal supports English and Japanese item names according to the selected client language.
+
+Crafting Terminal
+
+Craft through the Logistics Node network without manually gathering every ingredient from individual containers.
+
+The Crafting Terminal integrates crafting with network storage and includes safety handling around crafting output and inventory capacity.
+
+Remote Order
+
+The Remote Order provides portable access to Logistics Node storage functions.
+
+- Browse network inventory
+
+- Search stored items
+
+- Extract items remotely
+
+- Access the Crafting Terminal
+
+This allows a connected storage system to remain useful away from the Network Controller itself.
+
+Transport and Routing Nodes
+
+Storage Node
+
+The Storage Node connects compatible containers to the logistics network and participates in item transport.
+
+- Container connection
+
+- Item input and output
+
+- Node-to-Node transport
+
+- Network storage discovery integration
+
+Side Node
+
+A directional transport node for organized item routes.
+
+- One configurable INPUT side
+
+- Five OUTPUT sides
+
+- North, South, East, West, Up, and Down direction support
+
+- Visual connection corresponding to the configured direction
+
+- Node-to-Node item transfer
+
+Center Node
+
+A flexible six-sided routing junction.
+
+Each side can inde

@@ -1,0 +1,31 @@
+Do you have what it takes to face your fears?
+
+PHOBIA is a psychological survival add-on. As you play, you randomly develop real phobias - from Arachnophobia (spiders) to Nyctophobia (darkness) to Thanatophobia (death). When you encounter what you're afraid of, the game fights back with heartbeat sounds, blurred vision, nausea, slowness, darkness, panic knockback, and a live fear meter HUD.
+
+No other mob add-on does this - fear never damages you directly, but it breaks you.
+
+You spawn with a Phobia Journal phobia:journal. Right-click to open the full UI:
+
+My Fears: See your active phobias, their level (Mild / Strong / Severe), and exposure progress Encyclopedia: 3 Chapters - Creatures, Environment, Mind & Body - All 62 phobias, locked until discovered Rank & Stats: Rank up from Fearless > Uneasy > Nervous > Anxious > Haunted > Tormented > Terrified > Fear Incarnate based on how many you've discovered Guide & Settings: Toggle HUD meter, particles, sounds, jump-scares, panic push, and intensity 1-5
+
+How Fear Works:
+
+1. Develop: Every 10 minutes of playtime (per player, configurable), you have a chance to gain a new phobia. 2. Trigger: Each phobia has a real check. Example: Acrophobia checks your drop distance, Claustrophobia checks enclosure, Belonephobia checks for pointed dripstone/arrows. 3. Suffer: Fear applies effects like freeze, dizzy, dark, panic, smother, glare, scare - slowness, weakness, nausea, darkness, blindness + heartbeat SFX. 4. Overcome or Worsen: Stay exposed to your fear for 90 seconds and it weakens by 1 level. Weaken Mild and it's gone forever + you get a relief celebration. But take 3 hits while afraid and it LEVELS UP to Severe. 5. The Endgame: After 20 phobias you can develop Pantophobia - Fear of Everything which is always 50% active.
+
+All 62 Phobias Included:
+
+Creatures (28): Arachnophobia, Ophidiophobia, Entomophobia, Apiphobia, Cynophobia, Ailurophobia, Equinophobia, Alektorophobia, Ornithophobia, Chiroptophobia, Batrachophobia, Ichthyophobia, Bovinophobia, Porcophobia, Zoophobia, Cetaphobia, Necrophobia, Phasmophobia, Demonophobia, Teratophobia, Ommetaphobia, Pediophobia, Automatonophobia, Anthropophobia, Haphephobia, Siderodromophobia, Ballistophobia, Belonephobia
+
+Environment (22): Acrophobia, Nyctophobia, Speleophobia, Claustrophobia, Agoraphobia, Pyrophobia, Aquaphobia, Thalassophobia, Heliophobia, Selenophobia, Astraphobia, Ombrophobia, Cryophobia, Dendrophobia, Anthophobia, Mycophobia, Samhainophobia, Trypophobia, Hadephobia, Kenophobia, Ligyrophobia, Triskaidekaphobia
+
+Mind & Body (12): Thanatophobia, Hematophobia, Hypnophobia, Aviophobia, Amaxophobia, Tachophobia, Hoplophobia, Cibophobia, Chorophobia, Monophobia, Phobophobia, Pantophobia
+
+Admin Features:
+
+/scriptevent phobia:interval <minutes> and /scriptevent phobia:chance <percent>, pause system, roll a phobia instantly, cure all. All world settings.
+
+Pack Includes:
+
+BP + RP (need both) Custom sounds: phobia.heartbeat, sting, relief, scare, page Custom UI icons and fear-meter glyphs (eye icon) No experimental needed, just Script API
+
+This is pure psychological horror. Perfect for Hardcore, SMPs, and horror maps.

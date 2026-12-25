@@ -1,0 +1,75 @@
+Sweeping Attack
+
+Adds a sweeping attack mechanic similar to Minecraft Java Editionbut better! Players can now attack continuously without resetting the sweeping attack cooldown. The attack area and damage scale based on the remaining cooldown. Players can perform a sweeping attack when the cooldown reaches 50%. When the cooldown reaches 200%, swords can also apply a powerful critical hit to the target.
+
+Pierce Attack
+
+Attacking with a sword while sprinting will deal pierce damage to mobs behind the main target. The pierce damage is equal to half of the damage dealt to the main target.
+
+Strong Critical Hit
+
+When players hit their target, a strong critical hit is dealt, inflicting 1/2/3/4/5 extra attack damage. However, a cooldown is applied after the hit2.5 seconds if the cooldown fills from 0% to 100%, or 5 seconds from 0% to 200%. If players attack with an axe during this cooldown, it will not reset. Once the cooldown reaches 150%, axes can also perform a sweeping attack on the target.
+
+Anti-Block Attack
+
+Attacking a mob that is using a shield with an axe while sprinting allows the player to deal 2 anti-blocking damage. This damage is increased by 1 for each level of the Strength effect the player has.
+
+Bleeding Attack
+
+Hoes now inflict the Bleeding effect on targets when used to attack. This effect deals damage to affected mobs once every second. The tier of the hoe determines the level of the Bleeding effect. For example, a Netherite hoe inflicts Bleeding V (1/1/1/2/2/3 bleed damage), while a Stone hoe only inflicts Bleeding II (1/1/1 bleed damage).
+
+Sweeping Attack
+
+Hoes can perform a sweeping attack when their ability cooldown reaches 100 or higher. At charge levels 100/125/150/175/200, the sweeping attack area and damage will be 1.80/1.85/1.90/1.95/2.00 blocks and 1/2/2/3/3 sweeping damage.
+
+Agility
+
+After a player shoots someone with a bow or crossbow, they will gain the Speed effect for 2 seconds.
+
+Block
+
+When a shield is equipped in the player's main hand, it will start charging after being used to defend against an attack. After the shield is hit 5 times, it will deal 5 attack damage to the mob that hit the shield. After dealing damage, the shield's ability will be disabled for 5 seconds.
+
+Parry
+
+When a mob deals damage to a player using a shield, the player can perform a parry attack with their main hand weapon. The parry attack deals 2 damage to the mob.
+
+Dash-and-Stun
+
+Using a shield while sprinting will stun mobs in front of the shield user. Slowness and Weakness effects will be applied to the mobs, and the ability will then enter a 5-second cooldown.
+
+Fireballs
+
+When a fireball is flying, it will deal 2 fire damage to mobs within 3 blocks. If the fireball is a small fireball, it will deal 1 fire damage to mobs within 3 blocks. Additionally, players can now right-click or long-press to shoot a fireball when fire charges are in their main hand. This feature can be toggled on or off using the commands "/function fireball/on" and "/function fireball/off" (Default: on).
+
+Ender Pearls
+
+Players no longer take teleportation damage when using an Ender Pearl. Additionally, the maximum stack size of Ender Pearls has been increased from 16 to 64, and their flying speed is now three times faster than before.
+
+Eggs & Snowballs
+
+Eggs and snowballs now deal 1 projectile damage.
+
+Wind Charges
+
+Players can now equip Wind Charges in their off hand. Wind Charges can be fired while the player is holding any item in their main hand.
+
+Projectile Particle
+
+Most vanilla projectiles now have custom flying trails.
+
+Netherite Armour
+
+When a player wears a full set of Netherite armor, they gain the Fire Resistance effect.
+
+Elytra
+
+If a player wears an Elytra, they will gain the Resistance effect.
+
+Fishing Rod
+
+When a player hooks a mob with a fishing rod, the mob has a 20% chance to be stunned for 1 second. It can be toggled using "/function fishing_rod/on" and "/function fishing_rod/off" (Default: on).
+
+Pumpkin Head
+
+Players can now see cl

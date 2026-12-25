@@ -1,0 +1,110 @@
+Lilium Iron Chests - Bedrock Edition (V2.0.0)
+
+Lilium Iron Chests is a standalone addon for Minecraft Bedrock Edition that adds six bigger chests, from a one-slot dirt chest up to 108-slot diamond and obsidian chests, with animated lids, material-themed interfaces and upgrade kits that turn a placed chest into the next tier without emptying it.
+
+Features
+
+- Six Chest Tiers: Copper, Iron, Gold, Diamond, Obsidian and Dirt, each with its own texture, storage size and interface.
+
+- In-Place Upgrades: Sneak and right-click a placed chest with an upgrade kit to turn it into the next tier. The chest keeps every item in its slot, and a plain vanilla chest can be upgraded the same way.
+
+- Animated Lids: Chests open and close with an eased lid animation and the vanilla chest sounds, and stay open while anyone is looking inside.
+
+- Material-Themed Interface: Every tier opens its own screen sized to its storage, with a background and slot colors that match its material, in the same style as Lilium Backpacks. The pocket layout uses the vanilla container panel at the matching size.
+
+- Safe Breaking: Breaking a chest, or blowing it up, drops everything inside. A chest is never removed while any of its items are still waiting to drop.
+
+- Lightweight: No script runs on a timer. Chests only use script time when someone places, opens, breaks, upgrades or loads them.
+
+- Automatic Update From 1.4.x: Chests from older versions are updated automatically as they load. Back up your world before updating anyway.
+
+- Piston-Proof: Pistons cannot move a chest away from its contents.
+
+- No Experiments Required: Works in standard Survival worlds, Multiplayer and Realms.
+
+Chest Tiers
+
+Chest
+Storage
+Item Identifier
+Recipe
+
+Dirt Chest
+1 slot
+lic:dirt_chest
+8x Dirt around a Chest
+
+Copper Chest
+45 slots
+lic:copper_chest
+4x Copper Ingot on the sides of a Chest
+
+Iron Chest
+54 slots
+lic:iron_chest
+8x Iron Ingot around a Chest
+
+Gold Chest
+81 slots
+lic:gold_chest
+8x Gold Ingot around an Iron Chest
+
+Diamond Chest
+108 slots
+lic:diamond_chest
+8x Diamond around a Gold Chest
+
+Obsidian Chest
+108 slots
+lic:obsidian_chest
+8x Obsidian around a Diamond Chest. Immune to explosions.
+
+Upgrade Kits
+
+Upgrade Kit
+Recipe
+Upgrade
+
+Wood to Copper
+8x Copper Ingot around any Planks
+Chest Copper Chest
+
+Wood to Iron
+8x Iron Ingot around any Planks
+Chest Iron Chest
+
+Copper to Iron
+8x Iron Ingot around a Wood to Copper kit
+Copper Chest Iron Chest
+
+Iron to Gold
+8x Gold Ingot around a Wood to Iron kit
+Iron Chest Gold Chest
+
+Gold to Diamond
+8x Diamond around an Iron to Gold kit
+Gold Chest Diamond Chest
+
+Diamond to Obsidian
+8x Obsidian around a Gold to Diamond kit
+Diamond Chest Obsidian Chest
+
+Addon Specifications (Bedrock)
+
+- Compatible Version: Minecraft Bedrock 1.26.60 and above.
+
+- Script Engine: @minecraft/server 2.11.0, written in TypeScript with unit tests.
+
+- Localization: 16 languages (de_DE, en_US, es_ES, es_MX, fr_FR, it_IT, ja_JP, ko_KR, nl_NL, pl_PL, pt_BR, ru_RU, tr_TR, uk_UA, zh_CN, zh_TW).
+
+- Lilium Collection: Works alongside Lilium Backpacks in any pack order. Both add-ons ship the same ui/chest_screen.json, kept identical through docs/shared-chest_screen.json.
+
+Bedrock Usage Notes
+
+- Opening a Chest: Right-click it.
+
+- Upgrading: Hold the matching upgrade kit, sneak and use it on the chest. It is refused while someone has the chest open. The kit is consumed only when the upgrade succeeds, and never in Creative.
+
+- Double Chests: A vanilla chest that is part of a double chest cannot be upgraded. Separate the two halves first.
+
+Lilium Iron Chests Bedrock Edition | Developed by Lilium Studio

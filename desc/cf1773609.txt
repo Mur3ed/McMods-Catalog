@@ -1,0 +1,55 @@
+How to get one Recipe: surround a Bundle with **8 Leather in a crafting table. Crouch then right click to use it.
+
+- **Plain (undyed) bundle:** gives you the regular brown backpack.
+- **Dyed bundle:** gives you the backpack in the same color. A gray bundle makes a gray backpack, a red bundle a red one, and so on for all 16 colors.
+- **Change the color later:** put any backpack and a dye in the crafting grid, with the two in any order.
+
+## How to open it
+
+1. **Put it on.** Equip the backpack in your **chest armor slot**.
+2. **Crouch.**
+3. **Right-click** with an empty hand, a weapon, or any item that does nothing when right-clicked.
+
+A chest window opens with 25 slots. Close it and everything is saved on the backpack itself.
+
+If you are holding something that reacts to right-click, such as food, a block, a bow or a tool you can use, put it away first or switch to an empty hand.
+
+---
+
+## Features
+
+**25 slots of storage**
+The contents are saved on the backpack item, so they travel with it. If you take it off, drop it or give it to a friend, the items stay inside. If you die, it drops like any other item.
+
+**16 dye colors**
+White, light gray, gray, black, brown, red, orange, yellow, lime, green, cyan, light blue, blue, purple, magenta and pink, plus the regular backpack. Each color has its own icon and its own look on your back.
+
+**Wearable**
+It sits on your back as a 3D model and counts as chest armor (3 armor points). It has 120 durability, can be enchanted, and can be repaired with leather. Since it uses the chest slot, you can't wear a chestplate at the same time.
+
+**Weight and hunger**
+The fuller your backpack, the faster you get hungry while you are:
+- sprinting (the biggest drain),
+- swimming,
+- walking (the smallest drain).
+
+An empty backpack costs nothing, and the drain grows as you fill more slots. There is no extra hunger in creative or spectator mode, or while flying or gliding.
+
+**Holds almost anything**
+Anything can go inside except another backpack, which is handed back to you.
+
+---
+
+## Good to know
+
+- **Dyeing with a backpack in the crafting grid empties it.** Take your items out first.
+- **Some items lose their extra data when stored.** The backpack saves names, lore, enchantments, durability and stack size. It cannot save what is inside shulker boxes and bundles, potion and tipped arrow types, or the contents of maps, written books, banners and fireworks. Don't store these if you care about that data.
+- **Right-clicking with something in your hand** that reacts to clicks stops the backpack from opening.
+
+## Installing
+
+The download includes both a behavior pack and a resource pack. Open the `.mcaddon` file and Minecraft imports both. Turn them both on for your world.
+
+## Feedback
+
+If you find a bug or have an idea, leave a comment on the project page.

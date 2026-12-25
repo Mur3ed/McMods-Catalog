@@ -1,0 +1,83 @@
+# Quarry Hammers
+
+Mine whole 33 tunnels, rooms, and quarries in a single swing! Craft five balanced survival tiers of **Quarry Hammers**from early-game Stone and Copper up to Netheritefeaturing directional **33 Plane**, **12 Tunnel**, and **332 Deep-Bore** excavation, full **Fortune**, **Silk Touch**, **Efficiency**, and **Unbreaking** support, **Sneak-for-11** precision, and optional **Auto-Pickup**.
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+` (including `26.60+`)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **5 Balanced Survival Tiers:** Progress from **Stone** and **Copper** Quarry Hammers to **Iron**, **Diamond**, and **Netherite**each with matching mining speed, durability, attack damage, and repair materials.
+
+- **Smart Directional 33 Mining:** Automatically detects whether you are mining a wall, floor, or ceiling and excavates a clean **33** plane perpendicular to your view.
+
+- **Multiple Excavation Modes:** Switch anytime between **33 Plane**, **12 Tunnel** (fast branch mining), **332 Deep-Bore** (exclusive to Netherite), and **11 Single**.
+
+- **Sneak-Safe Precision:** Hold **Sneak** while mining to break just **11** blocknever accidentally smash your base walls or storage rooms.
+
+- **Container & Base Protection:** Quarry Hammers automatically skip chests, barrels, shulker boxes, furnaces, hoppers, doors, beds, spawners, and unbreakable blocks.
+
+- **Full Enchantment Parity:** Enchant your Quarry Hammer on an Enchanting Table or Anvil with **Efficiency**, **Fortune IIII**, **Silk Touch**, **Unbreaking IIII**, and **Mending**.
+
+- **Auto-Pickup & Quarry Console:** Toggle **Auto-Pickup** to send mined blocks straight to your inventory (ideal for mining near lava), toggle the Action Bar HUD, and track your lifetime blocks and ores excavated.
+
+---
+
+## How to Use & Controls
+
+- **Mine (`Break Block`):** Mines a 33 area (or your selected mode) in the direction you are facing.
+
+- **Precision Mine (`Sneak + Break Block`):** Mines only a single 11 block.
+
+- **Open Quarry Console (`Use` / Right-Click / Tap):** Opens the Quarry Hammer Console to switch modes, toggle Auto-Pickup, and view mining statistics.
+
+- **Quick-Cycle Mode (`Sneak + Use`):** Instantly cycles between **33 Plane**, **12 Tunnel**, **332 Deep-Bore** (Netherite), and **11 Single** with an Action Bar confirmation.
+
+---
+
+## Items & Crafting Recipes
+
+| Hammer Tier | Excavation Modes | Attack Damage | Durability | Repair Material |
+
+| :--- | :--- | :--- | :--- | :--- |
+
+| **Stone Quarry Hammer** | 33, 12, 11 | 5 | 280 | Cobblestone |
+
+| **Copper Quarry Hammer** | 33, 12, 11 | 6 | 480 | Copper Ingot |
+
+| **Iron Quarry Hammer** | 33, 12, 11 | 7 | 900 | Iron Ingot |
+
+| **Diamond Quarry Hammer** | 33, 12, 11 | 8 | 2,400 | Diamond |
+
+| **Netherite Quarry Hammer** | 33, 12, **332**, 11 | 9 | 4,096 | Netherite Ingot |
+
+All crafting recipes automatically unlock in your Recipe Book when you pick up Cobblestone, Copper Ingots, Iron Ingots, Diamonds, or Netherite Ingots.
+
+---
+
+## Installation
+
+1. Download `quarry-hammers.mcaddon`.
+
+2. Open the `.mcaddon` file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+3. In **World Settings Add-Ons**, activate **both** **Quarry Hammers BP** and **Quarry Hammers RP**.
+
+4. Leave all **Experimental** toggles **OFF**no experiments are required.
+
+---
+
+## Compatibility & FAQ
+
+- **Are Achievements still enabled?** Yes! Zero experimental toggles are needed, so Survival Achievements remain enabled.
+
+- **Can I add this to an existing world?** Yes. It does not modify vanilla player behaviors or vanilla UI screens, so it stacks cleanly with other add-ons and texture packs.
+
+- **Why didn't my Stone Hammer break Diamond Ore or Obsidian?** Each Quarry Hammer respects vanilla pickaxe mining tiersupgrade to Iron for Diamond/Gold/Redstone/Emerald ores, and Dia

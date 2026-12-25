@@ -1,0 +1,119 @@
+Addon developed by ADERUONS
+
+DESCRIPTION
+
+Hammer Tools adds seven hammers that break a whole area of blocks with a single swing. You choose the size of the area yourself, so you can dig tunnels, clear walls and mine faster without changing the core Minecraft experience.
+
+This addon is achievement-friendly, so achievements stay enabled as long as you don't turn on cheats or other experimental toggles in your world.
+
+HAMMER RECIPES
+
+- Wooden Hammer: 2 Stick + 5 any Planks (can be mixed)
+
+- Stone Hammer: 2 Stick + 5 Cobblestone or Cobbled Deepslate (can be mixed)
+
+- Copper Hammer: 2 Stick + 5 Copper Ingot
+
+- Iron Hammer: 2 Stick + 5 Iron Ingot
+
+- Golden Hammer: 2 Stick + 5 Gold Ingot
+
+- Diamond Hammer: 2 Stick + 5 Diamond
+
+- Netherite Hammer: 1 Netherite Upgrade + 1 Diamond Hammer + 1 Netherite Ingot
+
+AREA MINING
+
+Break a block while standing and the blocks around it break too.
+
+- Width: 1 to 5
+
+- Height: 1 to 5
+
+- Depth: 1 to 10
+
+- Default size: 331
+
+- The area is centered on the block you break, and depth goes into the wall.
+
+- Even width (2 or 4): the game asks whether the extra column goes Left or Right.
+
+- Even height (2 or 4): the game asks whether the extra row goes Up or Down.
+
+- Sneak while mining: the hammer breaks a single block only.
+
+- Area Mining can be switched on or off at any time.
+
+GENERAL FEATURES
+
+- Hammer Area Settings: use the hammer in the air, or sneak and use it on a block, to open the settings form.
+
+- Edge Preview: while you hold a hammer, an outline shows which blocks the area will break. Each hammer tier has its own color. You can turn it off or change its thickness in the settings form. It hides while you sneak.
+
+- Only blocks a pickaxe can mine are broken by the area.
+
+- Safe blocks: Bedrock, spawners, vaults, command blocks, structure blocks, end portal frames and reinforced deepslate are never broken.
+
+- Containers (chests, barrels, furnaces, etc.) are skipped, so their contents are never lost.
+
+- Item Gathering: all drops and XP from the area are moved to the first block you broke.
+
+- Vanilla Enchantments: Efficiency, Fortune, Silk Touch, Unbreaking and Mending work on hammers.
+
+- Repair: use an anvil with the matching material or combine two hammers.
+
+SURVIVAL-FRIENDLY
+
+- Same mining tiers as vanilla pickaxes: a hammer that is too weak will not break hard blocks in the area, and the first block gives no drops.
+
+- 1 durability per block, and Unbreaking applies.
+
+- The area never breaks your hammer: it stops at the last use and warns you.
+
+- A hammer on its last use no longer triggers the area.
+
+- The area stops if you switch items or hotbar slots.
+
+- Netherite Hammer is fire resistant.
+
+HOW TO USE
+
+- Craft a hammer.
+
+- Use the hammer in the air (or sneak and use it on a block) to open the settings form.
+
+- Choose your area size and save.
+
+- Stand and break a block. The area breaks around it.
+
+- Sneak while mining to break a single block.
+
+LANGUAGES
+
+English, Bahasa Indonesia. Chosen automatically from your game language.
+
+INSTALLATION
+
+Download the .mcaddon file and open it with Minecraft. Then enable both the Behavior Pack and the Resource Pack on your world.
+
+REQUIREMENTS
+
+- Minecraft Bedrock 1.26.50 or newer.
+
+- No additional Experimental Toggles required.
+
+COMPATIBILITY AND KNOWN ISSUES
+
+- Not yet tested with other addons. If you try it with one, please tell me in the Comments tab whether it works.
+
+- This is an early release. Please report anything strange.
+
+CREDITS
+
+Created by Aderuons.
+
+License: You may include this addon in modpacks and videos with credit. Do not re-upload it as your own.
+
+Tiktok: https://tiktok.com/@aderuons5
+
+How to report: Report bugs in the Comments. Please include your Minecraft version and what you were doing.

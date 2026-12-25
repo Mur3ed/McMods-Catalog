@@ -1,0 +1,85 @@
+Chaos Core
+
+Chaos Core turns your Minecraft Bedrock world into an unpredictable survival challenge. Every 1540 seconds, something happens a blessing, a threat, or something just plain strange. You never know which, and you never see it coming. Stay alert, adapt, and keep playing.
+
+What's New in v2
+
+- 20 total events now (10 new ones added: Random Loot, Mob Invasion, Darkness, Chaos Teleport, Ground Hazard, Inventory Chaos, Falling Debris, Fragile Moment, Risky Reward, Chaos Swap).
+
+- Full rebalance events are now split into 4 weighted categories (Helpful / Dangerous / Neutral-Chaotic / Special) instead of one flat random pool, so helpful events are intentionally rarer and dangerous ones are only slightly more common not overwhelming.
+
+- No more countdown spoiler v1 showed a running "Next Event in Xs" warning. In v2 that's gone; instead, the event's name flashes on screen for a second right after it happens, so you're never pre-warned.
+
+- Weird Luck reworked now has its own independent on-screen timer (30s3min, 20% fizzle chance) that never gets overwritten by other messages, and it actually changes gameplay while active: Weird Luck shifts future events and loot toward the better side; Weird Curse shifts everything toward the worse side.
+
+- New Random Loot system a dedicated 60-second event with its own timer: every mob kill and block break drops from a special random table instead of normal loot.
+
+- General stability pass safer multiplayer handling, cleanup on player disconnect/death, and no more events that felt weak or repetitive from v1.
+
+Design Philosophy
+
+Chaos should be fun, tense, and fair never cheap or impossible:
+
+- No guaranteed deaths every event is survivable if you're paying attention
+
+- No large-scale world destruction
+
+- No unfair item loss
+
+- No deadly teleports (into lava, void, or walls)
+
+- No mob-spawn floods
+
+- No guaranteed rare-resource farming
+
+- Stable in multiplayer safely handles multiple players, deaths, and disconnects
+
+How It Works
+
+A random event fires every 1540 seconds. There's no countdown warning instead, the event's name briefly flashes on screen the moment it happens, then disappears.
+
+Events are split into four categories so the game never feels like just punishment:
+
+Helpful (rare)
+
+- Lucky Surge everyone online gets a random positive effect (Speed, Jump Boost, Strength, or Regeneration).
+
+- Treasure Drop valuable items drop near a random player.
+
+- Risky Reward a tempting loot bundle appears, but grabbing it may trigger a side effect. Worth the risk?
+
+Dangerous (most common, but escapable)
+
+- Chaos Storm everyone gets a random negative effect (Slowness, Nausea, Weakness, Blindness, or Hunger).
+
+- Hostile Swarm / Mob Invasion a small group of hostile mobs spawns nearby, sometimes slightly buffed.
+
+- Meteor Shower a short sequence of safe-terrain explosions rains down near you.
+
+- Startle Blast a sudden, block-safe explosion nearby.
+
+- Ground Hazard nearby blocks temporarily turn into magma, powder snow, or campfires, then revert.
+
+- Falling Debris sand/gravel drops from above after a brief warning move!
+
+- Fragile Moment a short Weakness or Slowness debuff hits a random player.
+
+Neutral / Chaotic (a solid chunk of the pool)
+
+- Sky Strike lightning crashes down near a random player.
+
+- Block Shuffle ground blocks near a player turn into random fun blocks.
+
+- Sky Launch a player gets briefly yanked into the air (with a safe landing).
+
+- Darkness a short Darkness effect hits a random player.
+
+- Chaos Teleport a player is teleported a short, safe distance away.
+
+- Inventory Chaos a player's inventory items get shuffled around (nothing is lost).
+
+- Chaos Swap two random players swap positions (or get a safe solo teleport in single-player).
+
+Special (rarer, changes the game for a while)
+
+- Weird Luck / Weird Curse gives a player Luck or Bad Luck for 30s3min (20% chance it fizzles). While active, it reshapes the chaos around it: Weird Luck pushes future events and loot toward the better side; We

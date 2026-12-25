@@ -1,0 +1,24 @@
+Auto Tool Switcher is a Minecraft Bedrock addon that automatically equips the best tool (pickaxe, axe, or shovel) from your hotbar when you start breaking a block.
+
+No more wasting time switching tools manually this addon helps you mine, dig, and chop faster and more efficiently.
+
+Every player on the world, realm, or server can configure their own preferences independently. Your settings are saved specifically to your player profile!
+
+Simply type the custom command in chat:
+/config (or douarmc_auto_tool_switcher:config)
+
+What you can customize:
+
+- Enable / Disable : Toggle the system on or off anytime.
+
+- Harvest Modes : Choose how the addon handles Fortune, Silk Touch, or Smart ore detection.
+
+- Efficiency Priority : Always favor tools with higher Efficiency levels.
+
+- Switch-Back : Return to your previous slot once you're done mining.
+
+- Durability Safeguard : Set a custom durability limit so your favorite tools never break by accident.
+
+- Search Scope : Switch between Hotbar only or Full Inventory scan.
+
+- Sneak Behavior : Choose whether the switcher stays active while crouching.

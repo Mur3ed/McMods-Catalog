@@ -1,0 +1,129 @@
+PvP Kit Ultimate PvP Kit Management Addon
+
+PvP Kit is a feature-rich Minecraft Bedrock addon designed to make PvP kit management easier and more convenient. Whether you're running a PvP Practice Server, KitPvP, Lifesteal SMP, or hosting PvP events, this addon provides everything you need in one simple GUI.
+
+With 11 pre-built PvP kits, custom kit creation, armor trim customization, and a dedicated admin panel, managing your PvP experience has never been easier!
+
+Features
+
+Interactive Clock Menu
+
+- Get a Clock and right-click it to open the main PvP Kit GUI.
+
+- Access available kits and management options directly from the menu.
+
+- Admins get additional management options.
+
+11 Pre-Built PvP Kits
+
+Choose from a variety of ready-to-use PvP loadouts:
+
+- Sword Kit
+
+- Axe Kit
+
+- Mace Kit
+
+- UHC Kit
+
+- Diamond Pot Kit
+
+- Netherite Pot Kit
+
+- Diamond SMP Kit
+
+- Netherite SMP Kit
+
+- Mace SMP Kit
+
+- Crystal PvP Kit
+
+- Cart PvP Kit
+
+Custom Kit System
+
+- Save your current inventory as a custom kit.
+
+- Create your own personalized PvP loadouts.
+
+- Update existing saved kits.
+
+- Delete custom kits whenever needed.
+
+- Regular players can save up to 10 custom kits.
+
+- Admins have unlimited custom kit slots.
+
+Armor Trim Customization
+
+- Customize armor using different trim patterns and materials.
+
+- Supports 18 armor trim patterns.
+
+- Supports 11 trim materials.
+
+- Apply armor trims to players and mobs.
+
+Admin Panel
+
+A dedicated GUI panel for server administrators.
+
+- Give kits to individual players.
+
+- Distribute kits to all online players.
+
+- Manage kit distribution.
+
+- Apply armor trims.
+
+- Access additional admin-only options.
+
+How to Enable Admin Access:
+
+Use the following command:
+
+"/tag @s add kitadmin"
+
+OP players automatically receive admin access.
+
+Commands
+
+Command| Description
+"/kit"| Open the main GUI
+"/kit menu"| Open kit menu
+"/kit sword"| Get a specific kit
+"/kit save <name>"| Save a custom kit
+"/kit delete <name>"| Delete a custom kit
+"/kit list"| View available kits
+"/kit admin"| Open admin panel
+"/kit help"| View commands
+
+Additional trim command:
+
+"/kit trim <pattern> <material> [player]"
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.90 or higher.
+
+- Enable the required Beta APIs / Script API support if requested by your Minecraft version.
+
+- Keep the Behavior Pack activated in your world.
+
+Recommended For
+
+- PvP Practice Servers
+
+- KitPvP Servers
+
+- Lifesteal SMP
+
+- Crystal PvP
+
+- Survival Multiplayer
+
+- PvP Events
+
+Created by MrXycho
+
+Thanks for checking out PvP Kit! Enjoy a better and more convenient PvP experience.

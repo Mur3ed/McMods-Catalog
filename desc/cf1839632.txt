@@ -1,0 +1,57 @@
+Twelve survival tweaks in one pack each with its own switch
+
+Graves, harvest and replant, sleep vote, pets that can't die, no phantoms, fast leaf decay, death location note, keep inventory, Java combat, always day, unbreakable tools and richer ores all in one pack, all switchable in your world without editing files or reloading. Achievements stay on: stable Script API only, no experiments, no custom blocks, items or entities, cheats stay off. Made for Realms, dedicated servers and local worlds.
+
+Features
+
+On when you add the pack:
+
+- Graves your items and XP wait in a chest at the death spot until you tap it; nobody else can open or break it. /grave, operators /graves, /gravedrop, /graveconfig.
+
+- Harvest and Replant tap or break a ripe crop and it plants itself again. /harvest turns it off for yourself; operators /harvestconfig.
+
+- Sleep Vote skip the night when enough players are in bed or vote. /sleepvote, /sleepno, /sleepstatus; operators /sleepconfig.
+
+- Pets Can't Die tamed wolves, cats, parrots and horses take no damage, and are lifted back out of the void. /safepets; operators /safepetsconfig.
+
+- No Phantoms phantoms never come. /nophantoms; operators /nophantomsconfig.
+
+- Fast Leaf Decay chop a tree and its leaves fall in seconds, with the usual drops. Operators /leafdecayconfig.
+
+- Death Location Note tells you where you died, keeps the distance on screen, remembers your last five. /lastdeath; operators /deathnoteconfig.
+
+Off until an operator turns them on:
+
+- Keep Inventory Plus keep everything, gear only or the hotbar on death, per player. /keepinv; operators /keepinvfor, /keepinvconfig.
+
+- Java Combat Java's attack cooldown and sweep, with a charge bar. /combat; operators /combatconfig.
+
+- Always Day holds the clock at midday. /dayclock; operators /dayclockconfig.
+
+- Unbreakable Tools tools and armour never wear out. /unbreakable; operators /unbreakableconfig.
+
+A pack setting, not a switch:
+
+- Richer Ore Generation more ore in new chunks. Choose Off, Light, Medium or Heavy in the pack's settings (the gear icon) when you add the pack to a world. Off is the default. It only affects chunks generated after that.
+
+Switches
+
+- /tweaks lists every feature, on or off, with its commands. Anyone can use it.
+
+- /tweaks graves off, /tweaks keepinventory on and so on change one feature. Operators only, and it works from the server console too.
+
+- An operator who types /tweaks alone also gets a menu: tap a feature to switch it.
+
+- A switch works at once, no /reload needed. A switched-off feature stops reacting straight away, and its commands answer that it is off.
+
+- Every feature's own settings work as in the single packs (/graveconfig keepXpPercent 50 and so on), saved in the world.
+
+Install
+
+Open the .mcaddon, then add the behaviour pack to your world, or put it in your server's behavior_packs folder and list it in world_behavior_packs.json (add "subpack": "light", "medium" or "heavy" there for richer ores). Needs Minecraft 1.26.10 or newer.
+
+Not affiliated with Mojang or Microsoft.
+
+Changelog v1.0.0
+
+- First release: 12 survival tweaks in one pack, each switchable with /tweaks.

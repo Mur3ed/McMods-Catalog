@@ -1,0 +1,57 @@
+Couples Mod Official Bedrock & MCPE Edition
+
+Official Port by Original Author: I am Linceros, the original creator of Couples Mod (Java Edition), porting my own mod officially to Minecraft Bedrock Edition & MCPE.
+
+Couples Mod (Bedrock & MCPE Edition) is the official port of Couples Mod designed to enhance your multiplayer survival experience by adding meaningful relationships, romantic interactions, custom UI menus, and shared progression between players. Whether you want to casually date a friend or propose marriage, this add-on brings cozy mechanics and rewarding co-op buffs to celebrate your bond.
+
+Note: This add-on is designed for multiplayer worlds, Realms, and servers.
+
+Zero Experimental Toggles Required! Built on stable @minecraft/server & @minecraft/server-ui APIs (Minecraft Bedrock 1.21.50+). Works out of the box on Windows PC, Android, iOS, Consoles, Realms, and BDS.
+
+Features
+
+- Dating & Marriage Systems: Start a relationship with any of the 15 craftable flower bouquets and eventually propose marriage with 4 engagement ring tiers.
+
+- Custom Floral & Open-Book UI: Custom pink floral menu hub, themed popups, and an open-book Anniversary Journal built with Bedrock JSON UI (does not break vanilla or other add-ons).
+
+- Interactive Mechanics: Kiss your partner, share warm healing hugs, send cross-dimension Heart Pings, and teleport to each other.
+
+- Shared Progression: Earn Couple XP together to level up and unlock powerful proximity and shared-bed buffs.
+
+- Partner Heart Indicator & Compass HUD: Show a above your partner's NameTag (or as a floating heart particle) and track their direction and distance live on your ActionBar.
+
+- 8 Relationship Milestones: Unlock progression milestones as you craft, kiss, gift, sleep together, and get married.
+
+- Immersive Effects: Custom heart particles, wedding heart vortex, heart trails, and romantic sound effects.
+
+Differences from Java Edition
+
+While keeping full gameplay parity with Couples Mod (Java Edition), this Bedrock & MCPE Edition was rebuilt from scratch using stable @minecraft/server & @minecraft/server-ui Script APIs plus custom Bedrock JSON UI (with zero experimental toggles):
+
+- No Keybinds Needed (Mobile & Controller Friendly): Replaces the Java G keybind with item-driven menus (Anniversary Journal / Rings), interactive Accept/Decline popups, and double-tap Sneak kissing for touchscreens and controllers.
+
+- Custom Bedrock JSON UI: Restores the floral pink hub and open-book Anniversary Journal using server_form.json title routing instead of Java client Screen rendering.
+
+- Partner Heart Indicator: Uses a configurable NameTag badge or floating heart particle instead of a Java client entity-renderer mixin.
+
+- Bedrock-Exclusive Additions: Adds the live Partner Compass ActionBar HUD, Warm Hugs, cross-dimension Heart Pings, Partner Teleportation (with optional confirmation), 8 Couple Milestones, an In-Game Admin / Host Panel, and a built-in English / Espanol switcher.
+
+Getting Started
+
+1. Dating
+
+To start dating someone, craft any Flower Bouquet (9 matching vanilla flowers).
+
+- Proposing a Date: Interact/Use the Bouquet while looking at a single player (or use it anywhere to pick from nearby single players within 16 blocks).
+
+- Accepting: Your partner receives an instant Accept / Decline popup, or they can Sneak + Interact on you with an empty hand within 60 seconds. Accepting consumes the bouquet!
+
+2. Interactions & Leveling
+
+Once dating, interact with your partner to grow your bond:
+
+- Kissing: Sneak + Interact on your partner with an empty hand, double-tap Sneak while facing them up close (mobile-friendly!), or select Kiss from the Anniversary Journal. Grants +5 Couple XP (3s XP cooldown), heart particles, and a cute sound.
+
+- Warm Hugs & Heart Pings: Open Romantic Actions in the Anniversary Journal to give a healing hug up close or send a Heart Ping sharing your coordinates and dimension from anywhere in the world.
+
+- Leveling Up: Accumulating XP automatically levels up y

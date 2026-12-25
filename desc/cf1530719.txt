@@ -1,0 +1,181 @@
+Physics Glue
+
+[THIS ADDON IS STILL IN BETA AND MAY CONTAIN BUGS. FEEDBACK, BUG REPORTS, AND SUGGESTIONS ARE ALWAYS WELCOME IN THE COMMENTS.]
+
+What is Physics Glue?
+
+Physics Glue is a Minecraft Bedrock addon that introduces a custom rigid-body physics engine inspired by mods such as Create, Clockwork, Valkyrien Skies, and Create Aeronautics.
+
+It allows you to weld ordinary Minecraft blocks into dynamic physics objects that can move, rotate, float, fly, collide, and interact with the environment.
+
+Instead of being limited to ordinary Minecraft structures, you can build creations that physically behave like real objects.
+
+Build things such as:
+
+- Cars and trucks
+
+- Boats and submarines
+
+- Airships and airplanes
+
+- Helicopters
+
+- Trains and railways
+
+- Windmills and mechanical contraptions
+
+- Moving doors, elevators, and bridges
+
+- Walking machines
+
+- Entire movable structures
+
+If you can build it, you can bring it to life!
+
+Main Features
+
+1. Custom Physics System
+
+Turn ordinary Minecraft blocks into physical objects using the Glue system.
+
+- Blocks have individual mass and density.
+
+- Creations can move, rotate, roll, tip, fall, and collide.
+
+- Different materials affect the weight and balance of your creations.
+
+- Center of gravity affects how vehicles and structures behave.
+
+- Modify your creations by placing and breaking blocks while they are moving.
+
+- Walk around on moving vehicles and structures without slipping off.
+
+2. Mechanical Systems
+
+Build interactive mechanisms using different components.
+
+- Motors
+
+- Gears
+
+- Rotate Toggles
+
+- Extended Pistons
+
+- Winches and Pulleys
+
+- Brakes and Clamps
+
+- Counterweights
+
+- Pivot Anchors
+
+- Spring Pads
+
+- Hinges
+
+- Shock Absorbers
+
+- Universal Joints
+
+- Ropes and Springs
+
+- Docking Ports
+
+These components allow you to create everything from simple rotating mechanisms to cranes, drawbridges, suspension systems, and more complicated contraptions.
+
+3. Vehicles and Transportation
+
+Build your own vehicles using physical propulsion and movement systems.
+
+- Dynamic Wheels with built-in suspension
+
+- Standard Wheels with traction
+
+- Propellers
+
+- Thrusters
+
+- Helium Balloons
+
+- Balloon Burners
+
+- Floaters
+
+- Sails
+
+- Gyroscopes
+
+- Parachutes
+
+- Seats and Passenger Seats
+
+You can also construct trains using Train Anchors, Train Wheels, and Railroad Tracks.
+
+4. Industrial Sensors and Controls
+
+Create interactive systems that respond to their surroundings and your creations.
+
+Sensors:
+
+- Distance Sensor
+
+- Tilt Sensor
+
+- Speedometer
+
+- Weight Sensor
+
+- Scanner
+
+Controls:
+
+- Steering Wheel
+
+- Joystick
+
+- Foot Pedal
+
+- Hand Crank
+
+Sensors and controls produce signals that can be used with redstone, machines, and other components.
+
+Configure sensors, set detection conditions, and connect them through wireless channels to build automated systems.
+
+5. Redstone and Electricity
+
+Bring Minecraft's redstone functionality into your physics creations.
+
+- Use redstone components on moving structures.
+
+- Connect machines through the Current System using copper, iron, and gold blocks.
+
+- Operate motors, wheels, thrusters, clamps, brakes, winches, and other components.
+
+- Use Signal Receivers and Signal Remotes for wireless activation.
+
+- Build self-driving vehicles and automated contraptions.
+
+6. Space Exploration
+
+Go beyond the Overworld and explore an entire generated galaxy.
+
+- Travel between planets and moons.
+
+- Discover thousands of generated star systems.
+
+- Explore asteroid belts containing mineable ores.
+
+- Encounter glowing space clouds and rare black holes.
+
+- Experience different environments, gravity, wind, and atmospheric conditions.
+
+- Use the Space Navigator to locate and travel between celestial bodies.
+
+Space travel requires a properly equipped spacecraft. Use Void's Core as a fuel source for space propulsion and long-distance travel.
+
+7. Crimson Realms
+
+Discover mysterious dimensions through the Crimson Table and Scarlet Gem.
+
+The Crimson Table analyzes the surrounding blocks to determin

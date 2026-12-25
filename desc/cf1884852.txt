@@ -1,0 +1,75 @@
+Setup
+
+https://vm.tiktok.com/ZGdVRm9ak/
+
+Hi, I'm PTL and I'm the developer of this addon. These are the steps to get it working. It works on a Bedrock Dedicated Server (BDS) only.
+
+You need three things: this addon (the Behavior Pack and the Resource Pack, both required), a Bedrock Dedicated Server with Beta APIs enabled, and the voice server that hosts the website. The files for the voice server and the config files are in our Discord.
+
+1. Open the file manager of your Dedicated Server.
+
+2. Download all codes and files from the download channels in our Discord Server (https://discord.gg/MkBQNmyD4n).
+
+3. Open the folder "behavior_packs" and upload the Behavior Pack (ProximityVC_BP). If you downloaded it here on CurseForge, rename the file ending from .mcpack to .zip (ProximityVC_BP.mcpack -> ProximityVC_BP.zip), then unarchive it into a folder named ProximityVC_BP. Some servers can read .mcpack files directly, some can't.
+
+4. Do the same with the Resource Pack (ProximityVC_RP) in the folder "resource_packs".
+
+5. Open the folder "config", then "default". Upload our permissions.json and variables.json there. Open variables.json and enter your own server address and secret key.
+
+6. Stop the server first. Go back to the main folder, open "worlds" and then your world folder (for example "Bedrock level"). Delete the file "level.dat" and upload our own level.dat. This turns on the Beta APIs, which the addon needs. Also upload world_behavior_packs.json and world_resource_packs.json there. Important: do this while the server is offline, otherwise the server overwrites the files when it stops.
+
+Note: our level.dat replaces the settings of your world (seed, game rules, spawn). Use it on a new world, or make a backup of your own level.dat before you replace it.
+
+7. Turn on cheats.
+
+8. Start the server. You are ready!
+
+Need help? Watch the tutorial video or open a ticket in our Discord: https://discord.gg/QxjRTAefrG
+
+What is Proximity Voice Chat?
+
+Real proximity voice chat for Minecraft Bedrock. Players talk through a website that opens on a phone or PC. Nobody has to install a client mod.
+
+Features
+
+- Proximity voice: players hear each other with full volume up to 8 blocks, then quieter with distance, and not at all beyond 23 blocks
+
+- Whisper: sneaking halves your range
+
+- Players in other dimensions do not hear each other
+
+- Groups: create or join with a code, or make them public
+
+- Mute and Full Mute (hear nobody, talk to nobody)
+
+- Pick your microphone and headphones, also on mobile
+
+- Mic icons next to player names and in the bottom-left HUD: small mic when speaking quietly, big mic when speaking louder, plus muted states
+
+- Group members list in the top-left corner of the screen
+
+- In-game panel with /vc: settings, volume, groups, your link and code
+
+- Join message with your link, code and our Discord link
+
+- Website in a dark modern style
+
+How it works
+
+When you join, the addon shows a link with your personal code in chat. Open it on your phone or PC, allow the microphone, and you are connected. Keep the website open and your screen on while you play. Otherwise your microphone can stop.
+
+Requirements
+
+- Bedrock Dedicated Server with the Beta APIs experiment enabled
+
+- Both packs from this page (Behavior Pack and Resource Pack)
+
+- The voice server and website from our Discord
+
+- Players need a phone or PC with a browser and a microphone
+
+Support
+
+Discord and tutorials: https://discord.gg/QxjRTAefrG
+
+Author: PTL. License: MIT.

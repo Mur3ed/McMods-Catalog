@@ -1,0 +1,355 @@
+TechTools V3.0.0
+
+Advanced Bedrock Utilities
+
+Created by ShoniV
+
+Take your Minecraft Bedrock experience to the next level with TechTools!
+
+TechTools is an addon that brings together a wide collection of technical tools, automation systems, world analysis features, building assistance, mining utilities and advanced gameplay features. It is designed to simplify tasks, improve world management and provide new possibilities for technical players, builders and survival enthusiasts.
+
+From analyzing chunks and locating entities to automating tasks, managing storage, using specialized tools and creating massive excavations with custom TNT, TechTools brings everything together in one addon.
+
+ADDON CONTENTS
+
+1. VISUAL TOOLS
+
+A collection of tools for visualizing important information about your world.
+
+Area Selection
+
+-
+
+Select rectangular regions using two points (A and B).
+
+-
+
+Display selected areas using cubes and particles.
+
+-
+
+Customize selection particles.
+
+-
+
+Use the Technical Wand to mark positions.
+
+HUD & Inspector
+
+Display information about blocks, entities and your world directly on screen:
+
+-
+
+Block name and ID.
+
+-
+
+Block and player coordinates.
+
+-
+
+Redstone signals.
+
+-
+
+Block delay information when available.
+
+-
+
+Block light and sky light levels.
+
+-
+
+Current biome.
+
+-
+
+Facing direction.
+
+-
+
+Entity information.
+
+-
+
+Compatible container information.
+
+-
+
+TPS and nearby entities.
+
+-
+
+World day and time.
+
+-
+
+Simulation distance.
+
+-
+
+Customizable HUD position and size.
+
+-
+
+Color and language settings.
+
+TPS / MSPT Control
+
+-
+
+View TPS and MSPT information.
+
+-
+
+Configure different update speeds.
+
+-
+
+Preset speeds of 20, 10, 5 and 2 TPS.
+
+-
+
+Custom MSPT or TPS settings.
+
+-
+
+Tick slow-down, reset and step controls.
+
+-
+
+Crop and baby-animal growth boost.
+
+-
+
+Adjustable radius and intensity.
+
+-
+
+Optional beta growth support for trees and additional plants.
+
+Spawn Monitor
+
+-
+
+Records nearby entity spawns.
+
+-
+
+Filter hostile, passive, popular or custom-ID entities.
+
+-
+
+Select surface, caves or all available areas.
+
+-
+
+Display visual spawn markers.
+
+-
+
+Use additional markers to identify spawn locations.
+
+-
+
+Save sessions for later review.
+
+Chunk Visualization
+
+-
+
+Chunk border lines.
+
+-
+
+Nearby slime chunk locator.
+
+-
+
+Optimized slime chunk processing.
+
+-
+
+Ocean monument locator and marker.
+
+-
+
+-
+
+-
+
+-
+
+2. ANALYSIS TOOLS
+
+Tools for studying and retrieving detailed information about your world.
+
+Block Analyzer
+
+-
+
+Analyzes regions selected using points A and B.
+
+-
+
+Counts blocks inside the selected area.
+
+-
+
+Excludes air blocks.
+
+-
+
+Displays individual block counts and stack equivalents.
+
+-
+
+Allows saving results.
+
+Nearby Entity Analyzer
+
+-
+
+Counts entities around the player.
+
+-
+
+Groups results by entity type.
+
+-
+
+Adjustable search distance.
+
+-
+
+Saves analysis results.
+
+Entity Finder
+
+-
+
+Searches for specific entities.
+
+-
+
+Supports custom entity IDs.
+
+-
+
+Includes a list of popular entities.
+
+-
+
+Displays found entities using visual beams.
+
+-
+
+Allows individual marker management.
+
+Chunk Analyzer
+
+-
+
+Displays current chunk coordinates.
+
+-
+
+Shows chunk reference points A and B.
+
+-
+
+Counts detected entities.
+
+-
+
+Displays slime-related information.
+
+-
+
+Allows chunk marking and saving.
+
+Biome Finder
+
+-
+
+Searches for biomes within the simulation area.
+
+-
+
+Select biomes from a list.
+
+-
+
+Supports custom biome IDs.
+
+-
+
+Displays coordinates when a biome is found.
+
+World Information
+
+-
+
+Current dimension.
+
+-
+
+Player coordinates.
+
+-
+
+World day and time.
+
+-
+
+Player count.
+
+-
+
+Nearby entities.
+
+-
+
+Simulation distance.
+
+Advanced Spawn Analyzer
+
+-
+
+Counts entities within the selected distance.
+
+-
+
+Filters hostile and non-hostile entities.
+
+-
+
+Searches popular entities or custom IDs.
+
+-
+
+Displays total entities and individual counts.
+
+-
+
+Saves analysis results.
+
+Spawn Monitor Replay
+
+-
+
+Reviews previously saved spawn sessions.
+
+-
+
+Browses recorded spawn events.
+
+-
+
+Revisits previous tests without waiting for new spawns.
+
+Coordinate Converter
+
+-
+
+Converts curr

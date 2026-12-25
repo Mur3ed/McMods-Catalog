@@ -1,0 +1,65 @@
+**Vilbox** turns your villagers into compact, portable workers. Pick them up, carry them in your inventory and place them inside small blocks that trade, farm, breed and produce resources for you no more giant villager halls.
+
+### Pick up villagers
+
+- **Sneak + right-click** a villager with an empty hand to pick it up as an item.
+
+- The item keeps everything: **trades, level, profession and name**.
+
+- Right-click a block to place the villager back in the world.
+
+- Works with baby villagers and zombie villagers too.
+
+### The blocks
+
+- **Trader** trade with a villager stored inside the block. Add a workstation to give it a profession (or change it), and it restocks on its own. A villager that has **never traded** gets brand-new trades every time you take it out and put it back.
+
+- **Farmer** a villager plants and harvests wheat, carrots, potatoes or beetroots. You can **watch the crop grow** inside the block.
+
+- **Breeder** two villagers plus food (bread, carrots, potatoes or beetroots) make baby villagers.
+
+- **Incubator** baby villagers grow up faster.
+
+- **Iron Farm** villagers produce iron ingots and poppies.
+
+- **Converter** turns villagers into zombie villagers and cures them, for the classic trade discount.
+
+### Automation
+
+- **Hoppers** work with every block: hoppers on top or on the sides insert items (food, seeds, babies...), a hopper below pulls the results.
+
+- Every block has its own chest-style interface with status and progress.
+
+- **Sneak** to break a block; otherwise every face is clickable.
+
+### Crafting
+
+All blocks use the same shape: glass on top and sides, planks at the bottom corners and a center item:
+
+- Trader: Emerald
+
+- Farmer: Iron Hoe
+
+- Breeder: Hay Bale
+
+- Incubator: Egg
+
+- Iron Farm: Block of Iron
+
+- Converter: Golden Apple
+
+### Settings
+
+Operators can change times and speeds with **/vilbox:config** (breeding time, conversion time, farm speed, iron production, trader restock, incubator speed and villager sounds).
+
+### Requirements
+
+- Minecraft Bedrock **1.21.100 or newer**.
+
+- No experimental toggles needed.
+
+- Languages: English and Portugues (Brasil).
+
+### Credits
+
+Made by **DiomarBR [TEK]** and **Unknown Maker [TEK]**.

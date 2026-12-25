@@ -1,0 +1,83 @@
+Here is a detailed breakdown of Nexus Shaders v2.5.1:
+
+Overview
+
+Created by nexus975 under NEXUS Studio, Nexus Shaders v2.5.1 is a complete, ground-up overhaul built on top of the RG Shader v3.7 base. Unlike typical Java ports, this project is engineered from scratch specifically as a Bedrock-native visual modification, taking full advantage of Bedrocks rendering pipeline to deliver high-end, immersive graphics.
+
+Visual & Atmospheric Systems
+
+-
+
+Dynamic Biomes & Skyboxes: Covers over 70+ unique biomes, each featuring tailored color grading, distinct sky shifts (zenith and horizon color blending), and realistic atmospheric fading.
+
+-
+
+Volumetric Fog: Powered by format 1.21.90, it incorporates 35 distinct volumetric fog tiers to create realistic density across different environments.
+
+-
+
+Sun & Local Lighting: Features a custom day/night keyframe curve with boosted solar illuminance. Over 24+ local light sourcessuch as torches, lava, sculk blocks, and lanternsemit realistic dynamic block glow.
+
+-
+
+Water & Ice FX: Water includes realistic sky reflections, dynamic caustics, wave motion, and depth transparency. Under RTX, Ice, Packed Ice, and Blue Ice display full mirror reflections.
+
+-
+
+Clouds: Naturally dynamicbright and defined during the day, dimming softly at night.
+
+Textures, Mobs, & PBR Engine
+
+-
+
+High-Definition PBR: Packed with 3,000+ block PBR textures featuring full normal, height, and MER (Metallic, Emissive, Roughness) maps. Includes full PBR support for all armor tiers (including Copper) and custom pickaxe models across all 7 materials.
+
+-
+
+Celestials & Effects: Features a 10241024 high-res sun and 40002000 multi-phase moon textures. Ancient Cities feature animated sculk patterns and subtle glow bloom effects.
+
+-
+
+Redesigned Mobs & Items: Over 385 item textures and updated mob models, including a special aurora-themed Ender Dragon, Creeper, Enderman, Iron Golem, Ghast, Blaze, Warden, Elder Guardian, Spider, Slime, Cow, and Pig.
+
+Behavior Pack & Features
+
+-
+
+Cinematic AFK Mode: Automatically switches to cinematic camera angles and shuffles through 8 curated soundtrack items (including Aria Math, Tanjiro no Uta, Suzume Lofi 1 & 2, Blue Bird, Akuma no Ko, Koko de Iki wo Shite, and Bargad - Sufr).
+
+-
+
+Quality of Life: Built-in Simple Zoom (no spyglass required) and dynamic Weather Particles for rain, blizzards, and sandstorms.
+
+Dimensional Breakdown
+
+-
+
+Overworld: Fully customized across all biomes.
+
+-
+
+The Nether: Deep, moody shadows and high contrast.
+
+-
+
+Ancient City: Dark, eerie, and atmospheric.
+
+-
+
+The End: Retains the vanilla look by design to keep its iconic alien feel.
+
+Requirements:
+
+-
+
+Vibrant Visuals ON: Required for color grading, local block lighting, and water caustics.
+
+-
+
+RTX ON: Required for mirror reflections on ice and water.
+
+-
+
+Active Behavior Pack (BP): Required for AFK mode, weather particles, and zoom functionality.

@@ -1,0 +1,91 @@
+# Omni Paxels
+
+Combine your **Pickaxe, Axe, and Shovel** into a single survival-balanced multi-tool! **Omni Paxels** adds 5 craftable tiered Paxelsfrom early-game Copper to endgame Netheritewith built-in **Smart Torch Placement**, toggleable **Auto-Smelt**, and **Auto-Pickup** so you can explore caves and build faster without cluttering your hotbar.
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+` (tested for `26.60+`)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **5 Tiered All-in-One Multi-Tools:** Mine stone, ores, deepslate, logs, planks, dirt, sand, and gravel at full speed with one toolfully enchantable (Efficiency, Fortune, Silk Touch, Unbreaking, Mending) and anvil-repairable.
+
+- **Smart Torch Placer:** Tap/Use any solid block face while standing to place a **Torch** (or **Soul Torch**) directly from your survival inventory without switching hotbar slots.
+
+- **Toggleable Auto-Smelt:** Automatically smelts Raw Iron, Raw Gold, Raw Copper, Cobblestone, Cobbled Deepslate, Sand, Clay Balls, and Logs into ingots, stone, glass, bricks, and charcoal as you minecomplete with flame particles and Fortune compatibility.
+
+- **Toggleable Auto-Pickup:** Pulls mined block drops straight into your inventory while leaving any overflow safely on the ground.
+
+- **Paxel Utility Console:** `Sneak + Use` with any Paxel to open a clean in-game menu showing your tool's remaining durability, lifetime blocks mined, and individual ON/OFF toggles for Auto-Smelt, Auto-Pickup, and Smart Torch Placer.
+
+---
+
+## How to Use
+
+- **Mine Anything:** Break stone, ores, wood, or soil normallythe Paxel automatically matches the right tool speed and mining tier.
+
+- **Place a Torch (`Use` on a block):** Tap or right-click a block face while standing to place a Torch from your inventory.
+
+- **Open Utility Console (`Sneak + Use`):** Sneak and tap/right-click to toggle **Auto-Smelt**, **Auto-Pickup**, and **Smart Torch Placer**, or check your mining stats.
+
+---
+
+## Paxel Tiers & Stats
+
+| Tier | Mining Level | Attack Damage | Durability | Repair Material |
+
+| :--- | :--- | :--- | :--- | :--- |
+
+| **Copper Paxel** | Stone / Copper | 5 | 380 | Copper Ingot |
+
+| **Iron Paxel** | Iron | 6 | 750 | Iron Ingot |
+
+| **Diamond Paxel** | Diamond / Obsidian | 7 | 3,200 | Diamond |
+
+| **Emerald Paxel** | Diamond / Obsidian (Faster) | 7 | 3,600 | Emerald |
+
+| **Netherite Paxel** | Netherite (Fastest) | 9 | 5,500 | Netherite Ingot |
+
+---
+
+## Crafting Recipes
+
+All 5 recipes unlock automatically in your Crafting Table Recipe Book as soon as you obtain the tier's main material:
+
+- **Copper Paxel:** Stone Pickaxe + Stone Axe + Stone Shovel + 2 Copper Ingots + 2 Sticks
+
+- **Iron Paxel:** Iron Pickaxe + Iron Axe + Iron Shovel + 2 Iron Ingots + 2 Sticks
+
+- **Diamond Paxel:** Diamond Pickaxe + Diamond Axe + Diamond Shovel + 2 Diamonds + 2 Sticks
+
+- **Emerald Paxel:** Diamond Paxel + 5 Emeralds + 1 Stick
+
+- **Netherite Paxel:** Netherite Pickaxe + Netherite Axe + Netherite Shovel + 2 Netherite Ingots + 2 Sticks
+
+---
+
+## Installation
+
+1. Download `omni-paxels.mcaddon`.
+
+2. Open `omni-paxels.mcaddon` with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+3. In **World Settings Add-Ons**, activate **both** `Omni Paxels BP` and `Omni Paxels RP`.
+
+4. Leave all Experimental Toggles **OFF** and load your world.
+
+---
+
+## Compatibility & FAQ
+
+- **Does this disable Achievements?** No! Omni Paxels uses zero experimental toggles, so Achievements stay enabled in Survival.
+
+- **Can I add it to an existing world?** Yes. Existing worlds can enable both packs immediately and craft Paxels right away.
+
+- **Does it conflict with other addons?** No. It does not override vanilla player files or vanilla UI screens, so it stacks cleanly with other survival addons and texture packs.

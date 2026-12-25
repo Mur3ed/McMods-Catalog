@@ -1,0 +1,65 @@
+Unstable Weaponry is a Minecraft Bedrock addon that introduces heavy artillery, volatile firearms, and tactical siege mechanics to your world. designed to pair with Sieged!, where acquiring firearms requires progression, rare materials, and careful resource management.
+
+What's new in Unstable Weaponry V1.1
+
+Hwacha
+
+- Firing & reload: Fires 9 flaming arrows in a 33 arc; reload with 9 arrows.
+
+- Fire Staff boost: Loaded Hwachas in a 16-block cone fire all 9 arrows at once.
+
+- Stress & misfires: Shots add stress (20 normal, 40 via Fire Staff). Above 60 stress, misfire chance reaches up to 90%, triggering a fire blast with no block damage. Use a Cleaning Rag (up to 4 times per Hwacha) to reduce stress.
+
+- NPC crews & aim assist: Nearby villagers and illagers auto-mount and fire within 40 blocks (villagers target hostiles/undead; illagers target villagers/iron golems). Player shots get light aim assist within 25 blocks.
+
+- Crafting: Craft the Hwacha placer at a crafting table with 4 arrows, 2 iron ingots, 1 black powder, 2 heavy rope, and 1 wooden stand; places 2 blocks ahead.
+
+- Firearms & Ammo
+
+- Durability: Up 50% across the board (Hand Cannon, Matchlock, Musket, Fire Staff: 10 15; Flintlock, Blunderbuss: 8 12).
+
+- Crouch-to-aim: Crouch to aim with all firearms and the Fire Staff, cutting spread by 30%.
+
+- Hitscan & accuracy: Instant raycast hit detection blocked by solid walls, with projectiles and flyby audio intact. Blunderbuss fires spread pellets and scales with multishot.
+
+- Damage balance: Scaled for clear progression from Hand Cannon (12) and Matchlock/Flintlock (16) up to Musket (22) and Blunderbuss (7 per pellet, up to 28 max).
+
+- Recipes & stations: Firearms Table uses a native 33 grid with updated Hand Cannon and Matchlock recipes, plus 16 ammo and cannon recipes moved over.
+
+- Firearms skill: Gain 5 XP per shot across levels 06 (Matchlock at Lv. 2, Flintlock at Lv. 4, Musket/Blunderbuss at Lv. 6), or run /scriptevent unstable:firearms_max for Lv. 6.
+
+- Fixes & audio: Fixed cannonball block-impact explosions, added monster targeting to Rangers, and updated Hand Cannon firing audio.
+
+Fire Lance & Marching Orders
+
+- Fire Lance: Spear with 3 charges and 6 melee damage. Hits set off a firework burst, a small fire blast (no block damage), and 10 seconds of burn (10-second charge cooldown in Survival). Repair on an anvil with a Firework Rocket to recharge.
+
+- Crafting: Craft at a Firearms Table with 1 firework rocket, 1 black powder, and 1 stick.
+
+- Marching Orders bugle: Craft at a Firearms Table with 3 gold ingots and 1 red wool in a diagonal shape.
+
+Firearm Progression: Craft weapons through a tiered upgrade path from hand cannons to muskets and blunderbusses.
+
+Artillery Mechanics: Deploy Field Cannons and Great Bombards featuring variable powder charges, stress buildup, misfires, and horse-towing.
+
+Tactical Mercenaries: Recruitable Rangers and Cannoneers to hold choke points, defend bases, or automate artillery fire.
+
+Specialized Ammunition & Explosives: Multi-purpose cannon rounds (Chain, Grapeshot, Sticky, Bouncy, Fiery) and chain-detonating Powder Kegs.
+
+World Generation: Explore naturally spawning Cannonforts guarded by hostile Sharpshooters and stocked with rare loot.
+
+Firearms cannot be crafted directly. You must acquire a Firearm Blueprint (10% drop from exploding Firework Rockets) and combine it with Netherite and Diamonds to craft Firearm Templates.
+
+Sulfur: Detonate TNT on Sulfur Ore, or collect it as a random drop from TNT explosions.
+
+Black Powder: Crafted shapelessly with Sulfur, Coal, and Sand.
+
+Ammunition: Combine Iron Ingots and Black Powder for Musket Balls and Cannonballs.
+
+Artillery Components: Assemble Cannon Barrels, Heavy Ropes, and Wooden Stands to construct heavy siege machinery.
+
+Firearms
+
+Hand Cannon: Heavy sidearm delivering extreme close-range damage and knockback.
+
+Matchlock: Upgraded at a Smithing Table using a Hand Cannon, Firearm Template, and Netherite Ingot. Long-range, but carries a m

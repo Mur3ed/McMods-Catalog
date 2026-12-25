@@ -1,0 +1,23 @@
+ACHIEVEMENT COMPATIBLE | NO player.json | NO EXPERIMENTAL FEATURES
+
+Important Notice
+
+To ensure the speed boost functions correctly, players must fully dismount and wait for the entity to exit its "platform mode" before mounting again. Attempting to mount while the mob is still in platform mode will result in the speed remaining at its default value.
+
+Transform the mobility of your Happy Ghast companions by significantly increasing their flight velocity and reinforcing their physical stability. This addon provides a specialized movement system designed for rapid traversal across your world while ensuring your connection to the creature remains secure.
+
+Speed Configuration
+
+You can customize the intensity of the speed boost through the addon settings. Options include 200%, 300%, 400%, and 500% increases. For those seeking maximum velocity, a specialized The Flash mode is available, pushing the entity to its absolute speed limit.
+
+Enhanced Lead Durability
+
+The durability of the lead has been significantly improved to handle high-velocity travel. This reinforcement prevents the lead from snapping under the pressure of increased speeds, allowing you to transport your Happy Ghast safely even when using the highest multipliers.
+
+Default Mode
+
+When the addon is set to "Default," the Happy Ghast will move at its original base speed. However, the enhanced lead durability remains active, providing the benefit of a stronger connection without the increased movement rate.
+
+Automatic Activation and Reset
+
+The speed boost is applied automatically the moment a player mounts the Happy Ghast. Once the player dismounts, the entity's speed immediately returns to normal. As noted in the usage warning, the entity must fully reset from its platform state before a new speed boost can be triggered by a subsequent mount.

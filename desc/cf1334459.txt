@@ -1,0 +1,53 @@
+Geode+
+
+Geode+ adds resource geodes and simple machines to grow and harvest them automatically.
+
+Resource Geodes
+
+Find underground geodes or craft budding blocks on the Amethyst Table to grow resource crystals and shards:
+
+- Coal Amethyst
+
+- Copper Amethyst
+
+- Iron Amethyst
+
+- Gold Amethyst
+
+- Lapis Amethyst
+
+- Redstone Amethyst
+
+- Emerald Amethyst
+
+- Diamond Amethyst
+
+- Quartz Amethyst
+
+- Netherite Amethyst
+
+- Echo Amethyst
+
+- Steel Amethyst & Energized Iron Amethyst (UtilityCraft support)
+
+Machines
+
+- Heat Generator: Generates energy from fuel items or nearby heat sources like lava.
+
+- Power Hub: Stores up to 50,000 UE and transfers power wirelessly (up to 500 UE per cycle) between linked generators and machines within 24 blocks. Interacting with it opens a menu showing the energy buffer, linked generators, linked machines, a button to turn flow particles ON or OFF, and a button to clear all links.
+
+- Growth Booster: Uses energy to speed up crystal growth on adjacent budding blocks.
+
+- Geode Breaker: Uses energy and a pickaxe placed inside it to automatically break grown clusters and drop or output shards below.
+
+- Amethyst Table: Used to craft budding geode blocks and process shards.
+
+Tools & Upgrades
+
+- Link Drive: Use on a Power Hub to bind it, then use on Heat Generators, Growth Boosters, or Geode Breakers to link or unlink them.
+
+- Crystal Wrench: Safely picks up any budding amethyst or geode budding block without destroying it. Using it on a machine shows its current energy and upgrade tier.
+
+- Speed Upgrade Module: Use on a Growth Booster or Geode Breaker (up to 2 times) to increase its speed to Tier 2 (2x) and Tier 3 (3x).
+
+- Efficiency Upgrade Module: Use on a Growth Booster or Geode Breaker (up to 2 times) to lower energy cost per operation and add +5,000 UE capacity per module.

@@ -1,0 +1,15 @@
+What it adds
+
+Overworld: coal, copper, iron, gold, redstone, lapis lazuli, diamond, and emerald.
+
+Nether: quartz ore, Nether gold ore, and ancient debris.
+
+Keeps familiar height bands and distribution shapes, stone/deepslate ore variants, the larger Dripstone Caves copper veins, Badlands gold, and mountain-biome emerald restrictions.
+
+Ancient debris uses small scattered placements, is restricted to netherrack, and is rejected when exposed to air.
+
+About the 85% more target
+
+The pack adds an expected extra feature-attempt budget of about 85% per vanilla ore batch, with small integer/probability rounding where needed. It does not guarantee 85% more mined blocks: placement failures, exposed-air checks, overlaps, terrain, and random seeds affect the final result. Vanilla generation remains enabled; this pack adds extra placement rules rather than replacing vanilla rules.
+
+Ore-generation features only affect newly generated chunks. Previously explored terrain is not retroactively filled with ores.

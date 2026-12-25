@@ -1,0 +1,67 @@
+ANCIENT DEBRIS FORTUNE: AUTO-SMELT
+
+Fortune finally works on Ancient Debris! Mine it with a Fortune pickaxe and get smelted Netherite Scrap directly. No furnace, no waiting.
+
+HOW IT WORKS
+
+- Fortune pickaxe: the block drops Netherite Scrap instead of raw Ancient Debris.
+
+- No Fortune or Silk Touch: the block drops 1 Ancient Debris, as usual.
+
+- Fortune and Silk Touch together: Silk Touch wins and you get the block.
+
+- No double drops: you never get both the raw block and the scrap.
+
+FORTUNE DROP RATES
+
+- Fortune I: 1 scrap (67%), 2 scraps (33%)
+
+- Fortune II: 1 scrap (50%), 2 scraps (25%), 3 scraps (25%)
+
+- Fortune III: 1 scrap (40%), 2 scraps (20%), 3 scraps (20%), 4 scraps (20%)
+
+FEATURES
+
+- Works with diamond and netherite pickaxes in Survival and Adventure mode.
+
+- Creative mode keeps the normal behavior.
+
+- Natural and player-placed Ancient Debris behave the same.
+
+- Less than 3 blocks away: the drop goes straight into your inventory.
+
+- Full inventory: the rest drops on the ground and you get a message.
+
+- Pickaxe durability and Unbreaking work as usual.
+
+- Smelting effect with flame particles and a soft sound.
+
+- If something fails to deliver, an error message appears in chat.
+
+COMPATIBILITY
+
+- Made for Minecraft Bedrock 1.26.70 using only the stable Script API.
+
+- No experimental toggles needed.
+
+- Works in singleplayer worlds and on servers that support behavior packs.
+
+INSTALLATION
+
+1. Download and open the .mcpack file.
+
+2. Open your world settings and go to Behavior Packs.
+
+3. Activate "Ancient Debris Fortune: Auto-Smelt".
+
+4. When you join, a confirmation message appears in chat.
+
+UPDATING
+
+Worlds keep the pack version they were set up with. Remove the old pack from the world, then add the new one.
+
+NOTES
+
+- If another add-on also changes Ancient Debris drops, disable it to avoid conflicts.
+
+- Feedback and bug reports are welcome!

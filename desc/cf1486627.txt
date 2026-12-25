@@ -1,0 +1,35 @@
+The Ultimate Bedrock Manhunt Experience!
+
+Grab your friends and see who can survive the chase! This addon brings the popular "Minecraft Manhunt" gamemode directly to Bedrock Edition using the newest Scripting APIs. Built from the ground up for smooth multiplayer gameplay, it takes care of all the complex commands so you can focus purely on the chase.
+
+Key Features:
+
+Fully Automated UI Setup: No messy command blocks! Just type !manhunt setup or use the Setup Stick to open a clean UI where you can assign roles and tweak game settings in seconds.
+
+Flawless Tracking Compass: The physical red needle on the compass actually spins and points directly at the Speedrunner! Plus, an action-bar constantly displays the runner's distance and current dimension.
+
+Customizable Match Rules: Tweak the Grace Period duration, give Hunters a 30-second starting speed boost, toggle friendly fire, and more!
+
+Immobilizing Grace Period: Hunters are completely frozen in place with Slowness and Jump Boost 255 while the Speedrunner gets their headstart. No cheating allowed!
+
+Smart Respawns & Spectator: Hunters have infinite lives and automatically receive a new tracking compass when they respawn. If a Speedrunner dies, they are permanently eliminated and put into Spectator Mode!
+
+Quality of Life: Automatically clears inventories on game start, locks personal spawnpoints so Hunters don't spawn on the runner, tracks Hunter Kills on a custom scoreboard, and broadcasts alerts when the runner enters the Nether or The End!
+
+Solo Testing Mode: No friends online? Click "Spawn Test Dummy" in the setup menu to spawn a custom Zombie Speedrunner that will sprint away so you can test the chase mechanics by yourself!
+
+How to Play:
+
+Apply the Addon to your world and turn on the Beta APIs experiment.
+
+Once in the world, type /tag @s add admin in the chat to give yourself host permissions.
+
+Type !manhunt setup in the chat (or rename a Stick to "Manhunt Setup" in an anvil and right-click the air).
+
+Click Assign Roles to choose who is a Hunter and who is a Speedrunner.
+
+Click Set Options to change the Grace Period or Compass settings.
+
+Click Start Game.
+
+The Goal: The Speedrunners must defeat the Ender Dragon to win. The Hunters must kill all the Speedrunners before that happens!

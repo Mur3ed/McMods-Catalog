@@ -1,0 +1,59 @@
+# Spring Lock Suits
+
+Wear animatronic suits with a dangerous spring lock mechanism... or play it safe with the springless versions. Dress up a stage robot and watch your suits perform as a band!
+
+All characters and designs are original.
+
+## Suits
+
+- **5 spring lock suits:** Owl, Deer, Wolf, Raccoon and Crocodile. Each one has its own colors and texture.
+
+- **3 springless suits:** Owl, Deer and Wolf. Safe to wear, no spring lock damage.
+
+- **5 worn versions:** the suits break down when the spring lock fails.
+
+## Spring lock failure
+
+- Wearing a suit gives you Slowness and Strength III.
+
+- Entering water makes the spring lock fail. You can also trigger it early with the Fuses item.
+
+- When it fails, an animation plays, the suit turns into its worn version and you take damage.
+
+- Afterwards you are stuck at 4 hearts and can't heal above them until you die.
+
+- Equipping a spring lock suit gives you a pair of Fuses. Use them to speed up the failure.
+
+## Stage robot
+
+- Spawn it with its spawn egg, or craft a Stage Robot Kit.
+
+- Right-click the robot with a suit in your hand to dress it and start the show.
+
+- Each animal plays its own instrument (flute, guitar, bass, chimes and drums). Several robots play together as a band.
+
+- Worn suits play out of tune and spark.
+
+- Right-click with an empty hand to stop or restart the show. Sneak + right-click with an empty hand to take the suit off.
+
+- If the robot is destroyed, it drops its suit.
+
+## Crafting
+
+- **Spring lock suit:** 6 iron ingots + 1 colored wool + 1 piston.
+
+- **Springless suit:** 6 leather + 1 colored wool + 1 iron ingot.
+
+- **Stage Robot Kit:** 6 iron ingots + 1 redstone lamp + 1 redstone.
+
+## Commands for testing
+
+- `/scriptevent cr:probar` forces the spring lock failure.
+
+- `/scriptevent cr:reset` removes the 4-heart limit.
+
+- `/scriptevent cr:estado` shows what the script detects.
+
+## Installation
+
+Import the add-on and activate both the Behavior Pack and the Resource Pack in your world. Test in Survival mode.

@@ -1,0 +1,73 @@
+Master Miner Core.
+
+Take your Minecraft Bedrock mining experience to the next level! This addon transforms the endless grind for ores into a high-stakes RPG adventure. Introducing a robust infinite leveling system, a momentum-based Ore Rush combo meter, powerful mining abilities, and highly competitive server-wide tournaments. With interactive live menus and dynamic action-bar notifications, your world's caves will become the ultimate proving ground.
+
+Subscribe it helps alot trying to reach 1000 subs :)
+
+You May Also Enjoy The Addon Below!!
+[Realm Compatible] RPG Skills & Prestige: Evolved - Minecraft Bedrock Addons - CurseForge
+
+How to Get Started
+
+Getting started is simple! To access all the features, you just need a Wooden Pickaxe. Simply use (right-click/long-press) the pickaxe to open the Master Miner Hub and track your journey! For advanced users or NPCs, you can also trigger the menu using a chat or command block.
+
+You can use the command /scriptevent nasa:miner to open the menu instantly from anywhere!
+
+Key Features
+
+RPG Leveling & Combos
+
+Turn every block broken into a step toward mastery! The core engine tracks your progress and rewards you for speed and dedication.
+
+- Infinite Progression: Earn XP for every naturally generated ore you mine. As your level increases, you gain a permanent +1% XP boost for every single level you reach!
+
+- Ore Rush (Combo System): Momentum is everything! Mine ores back-to-back within 4 seconds to build your combo meter. Maxing out at a 50x combo grants a massive +50% XP Multiplier.
+
+- Smart Anti-Exploit: You cannot cheat the system! Placing ores and breaking them won't grant XP. The engine tracks player-placed blocks to ensure only natural generation counts.
+
+Abilities & Milestones
+
+- Passive Mastery: Reach Level 10 and 25 to permanently unlock Haste I & II while playing. Reach Level 50 to conquer the darkness with permanent Night Vision!
+
+- Deep Scanner (Level 15): Unlock your first active ability! Sneak and mine an ore to send out a sonar ping. All hidden ores within a 5-block radius will light up with Soul Particles for a few seconds!
+
+- Lucky Drops: Every ore you mine has a rare chance to trigger a Lucky Drop, bursting with extra Diamonds, Emeralds, Gold, or Enchanted Golden Apples!
+
+Global Server Events
+
+The world is alive and unpredictable! Experience dynamic events that bring your server together.
+
+- Automated Tournaments: Every 30 to 60 minutes, a 5-minute global tournament begins! Compete against everyone online to mine the most ores. Winners are announced globally and rewarded with Diamond Blocks.
+
+- Random XP Surges: Every minute, there is a chance for the mines to become supercharged. This triggers a server-wide 2x to 5x XP Event lasting anywhere from 1 to 30 minutes!
+
+Interactive Menus & UI
+
+The Master Miner Hub
+
+Access a beautifully structured UI to track everything about your journey.
+
+- Personal Stats: View your exact XP progress, total lifetime blocks mined, lucky drops found, and check which passive abilities you have unlocked.
+
+- Live Leaderboards: Instantly scan the server to see the Top 10 Miners currently online, ranked by Level and XP!
+
+- Miner's Grimoire: An in-game guide explaining combos, lucky drops, abilities, and events so your players never feel lost.
+
+Admin Controls & Server Management
+
+For server owners, a dedicated Admin Panel is accessible directly from the Miner Hub. (Requires the player to have the 'admin' tag). This menu allows you to:
+
+- Manually force-start a Global Mining Tournament for community events!
+
+- Instantly trigger a Global XP Surge to reward your players during peak hours.
+
+Important Requirements & Realms Setup
+
+For this massive addon to function without errors, you MUST enable Cheats and the following experimental world setting:
+
+- Beta APIs
+
+Playing on a Server or Realm?
+Because Bedrock does not allow direct activation of script experiments on active Realms, follow this specific deployment process:
+
+- Create a new world (or download yo

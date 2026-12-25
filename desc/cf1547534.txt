@@ -1,0 +1,129 @@
+Description
+
+Survival Utilities Addon is a quality-of-life addon for Minecraft Bedrock Edition that enhances vanilla survival gameplay with useful multiplayer and utility systems while keeping the original Minecraft feeling.
+
+The addon includes many features such as:
+
+- TPA System
+
+- Player Shop & Market
+
+- House Protection / Claim System
+
+- Dash Ability
+
+- Tree Capitator
+
+- Vein Miner
+
+- Multi Farming
+
+- Backpack System
+
+- Light Checker
+
+- Home System
+
+- PVP Toggle
+
+- Admin Ban System
+
+Every feature is designed to make survival gameplay more convenient, faster, and more enjoyable without changing the core vanilla experience.
+
+How To Use
+
+Commands
+
+!help
+
+Open the addon help menu and view all available systems and commands.
+
+!shop
+
+Open the Shop UI. After typing the command, exit the Chat and Commands screen for the UI to appear.
+
+!tpa
+
+Open the teleport request menu and send teleport requests to other players.
+
+!protect
+
+Manage your protected area settings. You must stand inside your own protected area before using this command.
+
+!sethome
+
+Set your home location.
+
+!home
+
+Teleport back to your saved home.
+
+!pvp
+
+Enable or disable PVP mode. Both players must have PVP enabled to fight each other.
+
+!ban (Admin Only)
+
+Open the Ban Manager UI to ban or unban players.
+
+Passive Features
+
+Dash
+
+Sprint and double jump to dash forward.
+
+Tree Capitator
+
+Hold an axe and sneak 5 times rapidly to enable or disable the feature. Break one log to chop down the entire tree automatically.
+
+Vein Miner
+
+Hold a pickaxe and sneak 5 times rapidly to enable or disable the feature. Mine one ore block to mine the entire ore vein.
+
+Right-click while holding a pickaxe to switch between:
+
+- Vein Miner Mode
+
+- 3x3 Mining Mode
+
+Multi Farming
+
+Hold a hoe and sneak 5 times rapidly to enable or disable the feature. Harvest connected fully-grown crops instantly.
+
+Light Checker
+
+Hold a torch and sneak 5 times rapidly to enable or disable the feature. Displays light levels on the action bar:
+
+- Red = Hostile mobs can spawn
+
+- Green = Safe area
+
+Backpack
+
+Use the Backpack item to open portable extra storage. Move the arrow item to switch backpack pages.
+
+Restrictions:
+
+- Only 1 backpack per player
+
+- Cannot store backpacks inside backpacks
+
+- Cannot store shulker boxes inside backpacks
+
+House Protection
+
+Craft and place a Protect Block to create your protected area. Protection settings allow you to:
+
+- Add trusted players
+
+- Control building permissions
+
+- Toggle border particles
+
+- Prevent unauthorized access
+
+The first player who joins the world is automatically assigned as Admin.
+
+If you find bugs or have ideas for new features, feel free to comment below.
+
+YT : https://youtu.be/aZEpwZ_XZuM?si=FQt4FnGB25WFnUPY

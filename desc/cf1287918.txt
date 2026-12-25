@@ -1,0 +1,125 @@
+Want your own Minecraft server? Get one from Godlike and use code MODMCPE40 for 40% off.
+
+Easy Cinematic
+
+VERSION 4.0 BEDROCK & POCKET EDITION SINGLEPLAYER & SERVERS
+
+Make smooth camera shots and cutscenes right inside your world. Stand where you want the camera, look where it should point, save the spot, and press Play.
+
+Everything is done from simple menus, so you don't need to know any commands. Great for videos, trailers, adventure maps and server intros.
+
+Features
+
+Keyframes
+Set speed, easing and a pause on each point
+Smooth curved paths
+Glide through points instead of straight lines
+
+Live path preview
+See the camera's route in the world, in 5 colors
+Point info
+Look at a marker to see its details
+
+Tracking camera
+A live camera that follows a mob, player or you
+Hide the player
+You, your armor and items vanish for a clean shot
+
+Play for everyone
+Just you, or every player at the same time
+Command block ready
+Start cinematics with commands or tags
+
+Built-in guide
+Help inside the game, in 12 languages
+Two menu styles
+Pick "Better JSON UI" or vanilla in pack settings
+
+Three Camera Modes
+
+Normal The camera looks wherever you looked when you saved each point.
+
+Single Focus The camera keeps staring at one spot the whole time. Perfect for circling a build.
+
+Fixed Direction The camera never turns, it just slides along the path.
+
+How To Use
+
+1. Turn on both the Behavior Pack and the Resource Pack in your world
+
+2. Get the Cinematic Controller from the creative menu, or craft it
+
+3. Hold it and right-click (or tap and hold) to open the menu
+
+4. Create a cinematic, then add keyframes: stand where the camera should be, look the way it should face, and add
+
+5. Press Play
+
+Crafting: Redstone Dust, Iron Ingot and Stick, top to bottom in the middle column.
+
+Tracking camera: look at a mob or player when you open the menu and it's picked for you.
+
+Cutscenes for Servers & Maps
+
+Build the shot with the Controller, then run it with the Cutscene Director (operators only, found in the creative menu). It lets you:
+
+Play a cutscene for everyone, players within 32 blocks of you, or one player
+Hide cutscenes so players can't find or replay them
+Run commands when it ends, like tp @s 0 64 0; tag @s add intro_done
+Copy ready-made command block commands for each cutscene
+See who is watching right now, and stop it for them
+Choose if viewers can skip, if they're safe from damage, and if regular players can use the Controller at all
+
+Let a friend help build without making them operator: /tag &lt;player&gt; add cinematic:editor, then allow trusted editors in Server Settings.
+
+Coming later: a separate add-on just for big, detailed cutscenes. What would you like in it? Tell me on Discord!
+
+Commands
+
+You don't need these, the menus do it all. They're here for command blocks and quick edits. Type /cinematic:help in game for the full list.
+
+/cinematic:play <name> [players]
+Play for yourself or chosen players
+
+/cinematic:stop [players]
+Stop a cinematic that's playing
+
+/cinematic:menu
+Open the menu without the Controller
+
+/cinematic:director
+Open the Cutscene Director
+
+/cinematic:list
+Show all cinematics and their length
+
+/cinematic:settings
+View or change settings
+
+Tag trigger: give a player this tag and the cinematic plays for them:
+
+/tag @p add "cinematic:play_Intro"
+
+Good To Know
+
+Each cinematic belongs to the dimension it was made in. Play it from that dimension.
+
+Cutscenes can't be skipped by default. You can change this in the Director's Server Settings.
+
+Updating from 3.x? Your old ayush_easy_cinematic:play_cinematic_... tags still work.
+
+Showcase
+
+i This video is from an older version, so it doesn't show many of the new 4.0 features.
+
+Please Read
+
+Making a video? Go for it! Just credit and link this page in the description.
+Want to use it in your own project? Ask me first on Discord: grumm7613
+Please don't reupload this add-on or its textures anywhere else.
+
+Stuck or found a bug? Ask on Discord: discord.gg/Wvst4znsgk
+
+Lights, camera, action!
+
+Download the n

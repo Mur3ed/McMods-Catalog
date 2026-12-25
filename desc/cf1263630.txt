@@ -1,0 +1,99 @@
+MQ's Decrafting Table
+
+Turn spare crafted items back into useful materials. MQ's Decrafting Table adds a workstation for Minecraft Bedrock Edition with a simple two-slot interface: put items in on the left and collect the result on the right.
+
+Current release: 1.1.1
+
+- Minecraft Bedrock 26.50 / 26.52
+
+- 901 decrafting rules, generated from Mojang's official stable crafting recipes
+
+- Both the behavior pack and resource pack are required
+
+- Enable Upcoming Creator Features in your world; native block containers still require this experimental setting
+
+Use the file that matches your Minecraft version. Older downloads may use different workstation creation methods and requirements.
+
+What it adds
+
+- A dedicated decrafting table with Classic and Pocket interface layouts.
+
+- Material recovery for supported vanilla crafting-table recipes.
+
+- Batch processing, with a hint when you need more items to complete a recipe batch.
+
+- Automatic conversion of collected result items into crafting materials. If your inventory is full, excess materials drop beside you.
+
+- Protection for damaged and enchanted equipment: these items remain in the input slot and are not decrafted.
+
+- English, Simplified Chinese and Traditional Chinese translations for hints, item names, result instructions and mode messages. Shared-container hints follow each player's client language.
+
+Create your decrafting table
+
+- Place a normal crafting table.
+
+- Drop an anvil onto it from above. Leave at least one block of space between the crafting table and the anvil before letting it fall.
+
+- The crafting table becomes a decrafting table.
+
+Each conversion wears the anvil down by one stage. An already damaged anvil breaks after the conversion.
+
+This is the creation method for 1.1.0. The older iron-block and copper-block arrangement is no longer used.
+
+Use the table
+
+- Open the decrafting table.
+
+- Put a supported item or stack into the left slot.
+
+- Take the result from the right slot. The result converts into materials when it enters your inventory.
+
+Some recipes create multiple items at once, so you must provide a complete batch to reverse them. For example, a door recipe produces 3 doors: insert 3 doors to recover one recipe's materials.
+
+Install or upgrade
+
+- Download the matching .mcaddon file and open it to import both packs into Minecraft.
+
+- Enable the behavior pack and resource pack in your world.
+
+- Enable Upcoming Creator Features, then enter or reload the world.
+
+- If you previously installed the mqdt_exp test packs, disable them when using this release.
+
+In 1.1.0, workstations from older versions automatically move their contents to the updated inventory when they load. If a destination slot is occupied, the conflicting old items drop beside the workstation instead of replacing its contents. Workstations in unloaded chunks upgrade when they load.
+
+What can be recovered?
+
+The addon supports a generated set of vanilla crafting-table recipes. It does not reverse every item or every recipe: recipes from other workstations and recipes whose inputs or outputs cannot be identified reliably are excluded.
+
+Items do not retain their original crafting history. When several recipes make the same item, the addon uses one selected recipe; it cannot guarantee the original ingredients or wood species. Damaged or enchanted equipment is not eligible for decrafting.
+
+Other resource packs that replace the same container screens may affect the interface. The complete upgrade path and Pocket interactions still need broader gameplay testing; reports with your Minecraft version and UI profile are welcome.
+
+Source, updates and support
+
+- Source code and build instructions
+
+- 1.1.1 release notes
+
+- Report an issue
+
+When reporting a problem, include your Minecraft version, addon version, Classic/Pocket UI profile, the item and quantity used, and any other active resource packs.
+
+MQ Minecraft ,,,;,
+
+1.1.1 26.50 / 26.52, 901
+
+;
+
+.mcaddon ,, mqdt_exp ,,
+
+,,,1.1.0
+
+Pocket ,, 3 ;
+
+,,
+
+:,,
+
+Pock

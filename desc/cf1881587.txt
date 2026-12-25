@@ -1,0 +1,59 @@
+Minions Addon (Bedrock 1.26.70+)
+
+Automate your survival world, farms, and storage rooms with customizable helper minions! Built with the latest Minecraft Bedrock Script API (2.x.x), Minions Addon introduces smart miniature companions that keep their working area loaded at all times.
+
+Key Features
+
+- Always-Loaded 16x16 Work Zone: Every minion registers a dynamic 16x16 ticking area around its assigned home spot, meaning they keep working even when you are far away exploring.
+
+- Smart Chest Keeper Minion:
+
+- Automatically picks up dropped items inside its 16x16 zone.
+
+- Extracts items from a linked source chest.
+
+- Sorts and stores everything into nearby chests based on the Item Frame (or Glow Item Frame) attached to each chest.
+
+- Hunter Minion:
+
+- Protects your base or automates mob grinders by attacking hostile mobs within its 16x16 area.
+
+- Switch between Static mode (guards a fixed spot) or Roaming mode (patrols the area).
+
+- Attacks are credited directly to the minion's owner, dropping player-kill loot and experience orbs.
+
+- In-Game Management UI & Admin Controls:
+
+- Open the intuitive minion menu anytime via chat (!minion menu) to summon, configure, relocate, or pick up your minions.
+
+- Default limit of 2 free minions per player.
+
+- Admin Panel (Admin tag): Customize minion prices, adjust the global minion limit, create custom tag-based permission tiers (e.g., VIP limits), or spawn minions directly using !minion give <guardacofres|cazador>.
+
+How to Use
+
+- Open the Menu: Type !minion menu in chat to summon a minion at your location.
+
+- Configure Your Minion: Interact (right-click / tap) with any of your minions to:
+
+- Set a new 16x16 center point.
+
+- Toggle between Static and Roaming behavior.
+
+- Link a source chest (Chest Keeper only, while looking directly at a chest).
+
+- Pick the minion back up.
+
+- Set Up Auto-Sorting: Place chests inside the Chest Keeper's 16x16 zone and attach an Item Frame with the item you want that chest to collect.
+
+Installation & Requirements
+
+- Minecraft Version: Bedrock Edition 1.26.70 or higher.
+
+- Required Experiments: Make sure to enable Beta APIs in your world settings before loading.
+
+- Apply both the Behavior Pack (BP) and Resource Pack (RP) to your world.
+
+Note: The project logo was generated using AI.
+
+Note2: use (/tag @s add Admin) to get acces to the admin panel

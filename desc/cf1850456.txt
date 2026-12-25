@@ -1,0 +1,43 @@
+Alif's Veinminer
+
+Break one block and take out the whole vein, tree, or area with it. Choose how it works from an in-game settings menu.
+
+HOW TO GET THE SETTINGS ITEM
+
+Craft the Veinminer Settings item with 2 stone (shapeless, works in the 2x2 inventory grid too). Use the item to open the menu.
+
+MODES
+
+- Off
+
+- Vein: all connected blocks of the same type
+
+- Tree Feller: all connected logs
+
+- Area 3x3: a 3x3 plane in the direction you're facing
+
+- Flat 3x3: a 3x3 horizontal layer
+
+- Cube 3x3x3
+
+- Tunnel 3x3: a 3x3 tunnel, 5 blocks deep
+
+SETTINGS
+
+- Mode: pick any mode above
+
+- Activation: Always, While sneaking (default), or While not sneaking
+
+- Max blocks per break: 1 to 256
+
+Settings are saved per player.
+
+NOTES
+
+- Extra blocks drop items normally but don't use up tool durability.
+
+- Bedrock, barriers, command blocks and similar blocks are protected.
+
+- Uses stable script APIs only, so it is meant to be achievement friendly. Keep cheats and experiments off in your world.
+
+Requires Minecraft Bedrock Edition 1.21.70 or newer.

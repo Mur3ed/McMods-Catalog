@@ -1,0 +1,44 @@
+-----English version-----
+
+Overview
+
+Three itemsa wooden axe, a wooden pickaxe, and a wooden swordand three modesfill, clone, and stackallow you to use various building functions.
+Basic usage involves switching between modes in the chat box, specifying the area with the axe and other necessary information in the chat box, executing with the pickaxe, and canceling with the sword if you need to cancel the excution.
+
+Terminology
+
+Below is a summary of the terms used in explaining this add-on.
+Some of the terms may be technical and difficult, but you don't need to worry too much about them.
+
+- "null": A value representing no value in a variable.
+- "Rotational Transform": To rotate and move a plane or solid.
+- "Mirror Transform": To mirror a plane or solid, as if reflected in a mirror.
+- "Linear Transform": Although technically different, this is a general term for rotational and mirror transforms.
+- "Fill": A function that fills a specified area with specified blocks.
+-"clone": A function that copies and pastes structures that exist within a specified range to any position within a chunk that can read those structures.
+-"stack": A function that copies and pastes structures that exist within a specified range on top of that structure a specified number of times.
+-"Command": Messages interfering with this add-on
+-"Execute Command": Sending a command in the chat box.
+-"cmdFill": A function that reproduces the results of fill saved by the saveFill command by placing a special command block.
+-"LT options": A collective term for the rotation option, which allows you to apply a rotation transformation to the structure being copied when executing clone, and the reflection option, which allows you to apply a mirror transformation.
+-"clone options": A collective term for the masked option, which prevents blocks in the destination area from being overwritten with air blocks from the source area when executing clone, the move option, which fills the source area with air blocks simultaneously with pasting, and the LT option, which applies a linear transformation to the structure being copied.
+- "Main Function": A general term for fill, clone, stack, and cmdFill.
+-"Auxiliary Function": A function that can be executed using an item other than the Wooden Axe, Wooden Pickaxe, or Wooden Sword.
+-"Item is linked to a main function/auxiliary function": An item that can execute a certain main function/auxiliary function when used.
+-"Tool": An item that is linked to a function or auxiliary function. The tools that execute the main function are the Wooden Pickaxe and these cannot be changed.
+-"Use Tool": Refers to right-clicking while holding an item in your right hand.
+-"id": An auxiliary function for checking a block's ID.
+-"tp": An auxiliary function for teleporting the player to a block in front of it or slightly behind it.
+-"setblock": An auxiliary function for placing a block in a location surrounded by only air blocks, and for automatically and instantly replacing a destroyed block with a specified block.
+-"idTool": A tool for executing id.
+-"tpTool": A tool for executing tp.
+-"setblockTool": A tool for executing setblock.
+
+Names and meanings of variables displayed by the variables command.
+
+This add-on has many variables whose values can be directly rewritten by the user using dedicated commands.
+For such variables, there is a variables command that can display a list of pairs of variable names and their stored values.
+
+-"mode": A variable that stores whether to use fill mode, clone mode, or stack mode.
+-"begin" and "end": Variables that store the coordinates of the vertices of the specified range. begin and end are the diagonal endpoints of the range (i.e., the rectangular prism).
+-"fmode": When mode is fill, this variable stores a value specifying which of the following modes will be used to fill: normal mode, which simply fills everything within the specified range with the specified block; incReplace mode, which fills only the parts of the ra

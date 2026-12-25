@@ -1,0 +1,41 @@
+Personality-driven conversation, deed memory, and support for three more languages.
+
+Sneak + right-click a villager and they'll open with a line shaped by their personality, your standing with them, and what's going on around them a raid you just won, rain on the roof, their own trade. Answer with one of four tones: friendly, neutral, angry, or leave.
+
+They remember what happened. Save a villager from a zombie and they'll thank you by name differently the next day than they did in the moment. Slay the Ender Dragon or the Wither and the whole village hears about it. A rescue becomes part of a villager's own story, something they'll bring up later.
+
+Now supports English, French, Spanish and Portuguese. Pick your language from the settings menu (/scriptevent q2:menu) or with /scriptevent q2:lang en / es / fr / pt. It defaults to English until you choose one.
+
+Speech bubbles float above villagers when they talk, for a few seconds before they clear.
+
+The code now runs as a single script module instead of three separately declared ones, which is where the smoother performance on current versions comes from. Still no Beta APIs your achievements are safe.
+
+Fixed a bug where the merchant cache tracker could show up as a black box on some devices. It's now just a chat message.
+
+Works alongside Villager Rebuilder and Villager Names villagers get real personal names from Villager Names, and honor is shared with Village Rebuilder's own repair-and-vandalism tracking.
+
+Features
+
+14 personalities Every villager spawns with one of 14 personalities Grumpy, Chatty, Mysterious, Cheerful, Shy, Wise, Distrustful, Hurried, Greedy, Joker, Warrior, Lazy, Curious, Devout. Each talks and reacts differently, and it colors everything from their opening line to the quests they offer.
+
+Real conversations Sneak + right-click a villager to talk. Normal right-click still opens vanilla trading, untouched.
+
+Living emotions Villagers feel things. Hit one and they turn angry or scared; finish a quest and they're happy; nightfall makes them tired; a horde nearby makes them fearful. Mood colors every reply, with small particle reactions to match.
+
+Job-based quests Ask for a quest and the villager explains, in character, why their trade needs it: the Farmer wants wheat for the granary, the Librarian wants paper for the ledgers, the Armorer wants iron for the armor, the Fisherman wants cod for the table. Difficulty scales with your standing Easy, Medium, Hard with rewards from bread up to golden apples. Zombies nearby? Expect a defense quest instead.
+
+Village bulletin board Sneak + right-click a village bell for three notices that reset once a day, separate from what any one villager offers you personally.
+
+Marriage and family Villagers pair off, and if a baby is born to someone already bonded to somebody else, that's treated as exactly what it is: the old bond breaks, and both sides carry it. The village hears either way.
+
+Apprenticeship A baby villager finds the nearest adult with a trade and learns from them, moving through stages of skill with lines of their own at each one, until they're ready to take up a trade themselves.
+
+Village elections Enough standing, and you can call a vote among nearby villagers, or put yourself forward as mayor. A mayor in place doubles civic quest rewards; a mayor you don't like can be pushed out, for a cost in honor.
+
+Gifts Hand a villager something decorative and they'll keep it and show it off, with a small honor reward. Give again later and the new gift replaces the old one.
+
+Injuries and healing A villager beaten down by monsters stays visibly wounded until someone brings a golden apple or a healing potion.
+
+Raid behavior When raiders actually threaten a village, not just one wandering pillager, villagers panic, children are pulled toward the bell, and adults throw light sources at the dark. Vanilla AI underneath is untouched.
+
+Per-village, per-player reputation Each village tracks its own honor with each player, independently. B

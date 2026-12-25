@@ -1,0 +1,58 @@
+Excavator
+
+One pickaxe. 33 mining, auto-smelt, telekinesis. The endgame mining tool you wished vanilla shipped with every swing breaks a 33 face, ores come out pre-smelted, and every drop flies straight into your inventory.
+
+What it does
+
+Craft the Excavator, hold it, and break any stone/ore block. The 8 blocks around your target are mined along with it (in the plane you're facing), ores are auto-smelted into ingots, and every drop ores, stone, dirt, sand, gravel gets vacuumed straight into your inventory. No more bouncing around picking things up.
+
+Features
+
+33 area mining one swing breaks the whole face you're looking at
+Auto-smelt on ores raw_iron iron_ingot, raw_gold gold_ingot, raw_copper copper_ingot, ancient_debris netherite_scrap, cobblestone stone, cobbled_deepslate deepslate
+Full telekinesis every drop goes straight to your inventory. Nothing hits the ground
+Plays nice with Veinminer sneak to disable the 33 (so the Veinminer add-on can take over for ore veins)
+Craftable late-game recipe using netherite and diamond
+Tier: netherite-equivalent durability (2031 uses), faster mining speed
+Creative-safe no durability cost or 33 trigger in creative mode
+
+Recipe
+
+Crafting table:
+
+N N N
+D S D
+. S .
+
+N = Netherite Ingot D = Diamond S = Stick 1 Excavator
+
+How to use
+
+1. Install the .mcaddon (double-click to open in Minecraft)
+2. Create or edit a world and enable the Excavator behavior + resource pack
+3. Turn on the "Beta APIs" experiment (required)
+4. Craft the Excavator at a crafting table
+5. Mine face the wall, swing, watch a 33 hole appear with everything in your inventory
+6. Sneak to disable the 33 for a precise single-block break
+
+Compatibility
+
+Minecraft Bedrock: 1.21.0 and newer
+Platforms: Windows, Console, Mobile, Realms
+Experiments required: Beta APIs
+Cheats: not required
+Works with: Veinminer add-on (sneak hands control to Veinminer)
+
+Known limitations
+
+Tag-based diagonal mining uses the dominant view axis extreme diagonal stares occasionally choose the "wrong" plane.
+Drops from modded blocks need to be addable to vanilla inventory (most are). Truly exotic modded blocks will still drop on the ground.
+Achievements are disabled in any world with Beta APIs enabled Mojang restriction.
+
+Feedback
+
+Bug, idea, or modded-pack incompatibility? Comments are open. A rating helps it reach more players.
+
+Also check out my other mining QoL add-on: Veinminer (sneak + mine harvest the whole vein).
+
+Want to donate? Paypal me. https://www.paypal.com/paypalme/NoahMay99

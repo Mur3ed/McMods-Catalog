@@ -1,0 +1,69 @@
+VegettaSimetrico [Bedrock Port]
+
+Bedrock port of the Java mod "Vegetta Simetrico", the one inspired by Vegetta777 and his whole thing about symmetry. If you build something crooked, he shows up to fix it himself.
+
+This port keeps everything from the original but adds a few things of its own too: better symmetry detection, a music disc, and a couple of bug fixes. Details below.
+
+Compatibility
+
+Bedrock 1.26.30+
+
+Survival, Adventure, Creative
+
+Works fine in multiplayer, each player is tracked separately
+
+No experimental toggles needed
+
+How it works
+
+The addon watches the last 128 structural blocks you place. Every time you place one, it checks whether what you've built is symmetric, using 5 different symmetry types (mirror X, mirror Z, 180 rotation, and both diagonals). Decorative stuff like torches, flowers, corals, signs, redstone, rails, etc. doesn't count, and materials that are basically the same (all wood types, all stone types, all wool colors...) get grouped so switching wood species won't randomly trigger it.
+
+Mess up 5 times and the event starts: it goes to midnight, you get a warning, a countdown kicks off, and then Vegetta spawns behind you.
+
+Vegetta
+
+Passive form has 77 HP, chases you down, blinds you if you get too close, and closes any trapdoors you try to hide behind.
+
+If you hit him 7 times he transforms: turns red, calls down lightning, heals to full, pulls out the Thunder Sword, gets a boss bar, and starts teleporting behind you every 5 seconds.
+
+Kill him or die to him and you get different sounds either way. Kill him while transformed and he drops the sword.
+
+Items
+
+Thunder Sword (vegettasimetrico:thunder_sword): right click to drop a lightning bolt where you're looking, up to 100 blocks away. 20s cooldown, only 10 uses total.
+
+Spawn egg (vegettasimetrico:vegetta_spawn_egg) if you just want to spawn him directly.
+
+What's different from the Java mod
+
+Wanted this to be more than a 1:1 port, so a few things got added on top:
+
+Added a music disc with a Vegetta rap track, doesn't exist in the Java version
+
+The original only checked 3 types of symmetry (mirror X/Z + 180 rotation). This adds diagonal symmetry on top, plus better handling for stuff like layers, block groups, and confidence thresholds so it doesn't false-positive as much
+
+Mixing wood types or stone types no longer counts as asymmetric
+
+More decorative blocks get ignored now (corals, amethyst, dripstone, vines, note blocks, jukeboxes...)
+
+Fixed a bug from the original where the win/lose sounds were swapped
+
+Credits
+
+Bedrock port + everything listed above: IsmaRagnarIR (youtube.com/@IsmaRagnarIR)
+
+Original Java mod concept and character: MorelPlay (curseforge.com/minecraft/mc-mods/vegetta-simetrico), inspired by Vegetta777
+
+MIT License. If you reuse or reupload this, just keep the credit to both.
+
+Installation
+
+Download the .mcaddon, open it, Minecraft imports both packs
+
+New or existing world, cheats on
+
+Enable VegettaSimetrico BP in Behavior Packs
+
+Enable VegettaSimetrico RP in Resource Packs
+
+No experimental toggles needed

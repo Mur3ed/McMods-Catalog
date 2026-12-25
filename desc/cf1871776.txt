@@ -1,0 +1,103 @@
+Chunk Randomizer
+
+By Arya Craft Lab
+
+What if every chunk in Minecraft became a completely different block?
+
+Chunk Randomizer is a Minecraft Bedrock Edition add-on that transforms entire chunks into randomly selected block types, creating a chaotic, unpredictable, and unusual world!
+
+Every time you enter a new chunk, its blocks are transformed into one randomly selected block type. One chunk might become entirely Stone, while another could become Gold Blocks, Emerald Blocks, Dirt, or something completely unexpected!
+
+Features
+
+Random Chunk Transformation
+
+Every newly discovered chunk is transformed into a randomly selected block type.
+
+One Chunk, One Block
+
+All eligible non-air blocks within the same chunk become the same block type. Different chunks can have different block types.
+
+Full-Height Transformation
+
+The transformation covers the entire world height, from the upper build limit all the way down to Bedrock.
+
+Liquids Are Preserved
+
+Water, Lava, and other liquid blocks are excluded from the randomization process.
+
+Chunk Persistence
+
+Previously transformed chunks retain their assigned block type, even after leaving the area or reopening the world.
+
+Safer Block Selection
+
+Certain problematic blocks are excluded to reduce unexpected behavior, including:
+
+- Education Edition blocks.
+
+- Gravity-affected blocks such as Sand and Gravel.
+
+- Support-dependent blocks such as Torches and Rails.
+
+- Cakes and Candle Cakes.
+
+- Interactive blocks such as Chests, Furnaces, Shulker Boxes, and other similar blocks.
+
+Mobile-Friendly Optimization
+
+Chunk Randomizer is designed with mobile players in mind.
+
+The add-on uses gradual chunk processing and background scheduling to help reduce sudden performance spikes.
+
+Optimization features include:
+
+- Gradual block replacement.
+
+- Limited chunk processing queues.
+
+- Reduced player scanning frequency.
+
+- Background job scheduling when supported.
+
+- Small processing batches for compatibility.
+
+Performance may vary depending on device specifications, world size, and other active add-ons.
+
+Compatibility
+
+- Edition: Minecraft Bedrock Edition
+
+- Version: 1.21+
+
+- Type: Behavior Pack
+
+- Creator: Arya Craft Lab
+
+Installation
+
+- Download the ".mcaddon" file.
+
+- Open it with Minecraft Bedrock Edition.
+
+- Wait for the import to finish.
+
+- Create a new world or edit an existing one.
+
+- Activate Chunk Randomizer in the Behavior Packs section.
+
+- Enter your world and explore the randomized chunks!
+
+Important Notes
+
+- This add-on is designed specifically for Minecraft Bedrock Edition.
+
+- Previously existing blocks may be replaced when their chunk is processed.
+
+- Performance is not guaranteed to be identical across all devices.
+
+- A backup of your world is recommended before installation.
+
+Created with passion by Arya Craft Lab.
+
+Every chunk is a surprise. Every step changes the world.

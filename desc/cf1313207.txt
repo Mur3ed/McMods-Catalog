@@ -1,0 +1,20 @@
+INFO
+
+Hide & Seek ADDON Lite
+A simple addon for Minecraft Bedrock designed to play hide and seek in any world without overloading the game. Players with the hs tag can use a clock to configure game settings, choose a seeker, set time, and map center. Enjoy straightforward hide and seek with friends in any world.
+
+How to Start Hide & Seek ADDON Lite
+
+To start a game in Hide & Seek ADDON Lite, a player must have the hs tag and a clock (minecraft:clock).
+
+-
+
+Add the hs tag using the command: /tag @s add hs.
+
+-
+
+Obtain a clock via inventory, crafting, or command: /give @s minecraft:clock.
+
+-
+
+Use the clock (right-click or equivalent) to open the game settings menu in LOBBY or cancel the game in HIDING/SEEKING states.

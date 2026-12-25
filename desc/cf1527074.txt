@@ -1,0 +1,177 @@
+MultiWorld Plugin (Click for More)
+
+MultiWorld is a powerful world management plugin for PMMPCore Framework that brings multi-dimensional server capabilities to Minecraft Bedrock. Create unlimited worlds with different generation types, teleport between dimensions, and manage complex server environments.
+
+What Does This Plugin Do?
+
+MultiWorld extends PMMPCore Framework with comprehensive dimension management, allowing server owners to create and manage multiple worlds with different environments, game modes, and generation types - all running simultaneously with optimized performance.
+
+Requirements
+
+Requirement
+Status
+Details
+
+PMMPCore Framework
+Required
+This plugin cannot work without PMMPCore Framework installed.
+
+Beta APIs
+Required
+Uses experimental Bedrock Script APIs (disables Xbox Achievements).
+
+Server Owner
+Recommended
+Designed for server administrators, not casual players.
+
+Key Features
+
+- Unlimited Dimensions: Create as many worlds as your server can handle with automatic dimension assignment.
+
+- Multiple Generation Types: Normal, Flat, Void, Skyblock, and custom procedural generation.
+
+- Smart Teleportation: Safe cross-dimensional teleportation with spawn point management.
+
+- Lazy Loading: Worlds are only loaded when accessed, minimizing performance impact.
+
+- Custom Generation API: Developers can add custom ore generation and world structures.
+
+- World Management: Create, delete, list, and configure worlds through commands.
+
+- Performance Optimized: Chunk cleanup, batch processing, and memory management.
+
+World Types Available
+
+Type
+Description
+Use Case
+
+Normal
+Standard Minecraft generation
+Main worlds, survival servers.
+
+Flat
+Flat grass world
+Creative building, redstone testing.
+
+Void
+Empty void world
+Skyblock, custom building challenges.
+
+Skyblock
+Void with small starting platform
+Skyblock servers, survival challenges.
+
+Available Commands
+
+MultiWorld provides a comprehensive /mw command system for world management:
+
+Command
+Syntax
+Description
+
+create
+/mw create <name> [type] [dimension]
+Create a new world with specified type
+
+tp
+/mw tp <worldName>
+Teleport to world spawn
+
+list
+/mw list
+List all available worlds
+
+delete
+/mw delete <worldName>
+Delete a world permanently
+
+info
+/mw info <worldName>
+Show detailed world information
+
+setspawn
+/mw setspawn [worldName]
+Set current location as world spawn
+
+setmain
+/mw setmain <worldName>
+Set the main world for server
+
+setlobby
+/mw setlobby <worldName> [toggle]
+Configure lobby world settings
+
+keepmode
+/mw keepmode [toggle]
+Toggle world persistence mode
+
+purgechunks
+/mw purgechunks <worldName>
+Cleanup unused chunks
+
+main
+/mw main
+Show main world information
+
+help
+/mw help
+Show command help and usage
+
+World Types Available
+
+normal (default), flat, void, skyblock
+
+Example Usage
+
+# Create a normal survival world
+/mw create survival normal
+
+# Create a flat creative world in dimension 10
+/mw create creative flat 10
+
+# Teleport to the survival world
+/mw tp survival
+
+# List all worlds
+/mw list
+
+# Set spawn point in current world
+/mw setspawn
+
+# Delete a world
+/mw delete oldworld
+
+Performance Features
+
+MultiWorld includes advanced performance optimizations for large-scale servers:
+
+- Lazy Loading: Worlds are lazy-loaded. Performance impact only occurs when players are inside a dimension or ticking areas are active.
+
+- Chunk Cleanup: Automatic cleanup of unused chunks to prevent memory leaks.
+
+- Batch Processing: Heavy operations are split across multiple game ticks.
+
+- Dimension Pooling: Efficient reuse of dimension IDs.
+
+- Memory Management: Automatic garbage collection and data cleanup.
+
+Generation API for Developers
+
+MultiWorld exposes powerful generation APIs for custom content:
+
+Custom Ore Generation
+
+// Register custom ores with world-specific scoping
+WorldGenerator.registerOreRule({
+id: "my_ore",
+blockId: "minecraft:emerald_ore",
+minY: -32, maxY: 16,
+veinsPerChunk: 2,
+veinSize: 4,
+scope: { type: "worldType", value: "normal" }
+});
+
+Custom World Structures
+
+// Add custom struct

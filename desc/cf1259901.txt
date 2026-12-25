@@ -1,0 +1,93 @@
+This is a Minecraft Bedrock Edition Add-On that is inspired by GriefPrevention to give players the right to claim a land that prevents other unauthorize players or damage to cause any griefs in the claimed land.
+
+Source code: https://github.com/IndeedItzGab/LandLocker
+
+Documentation
+
+- Configuration Document
+
+- Commands List
+
+- FAQ
+
+- Installation Guide
+
+Requirement
+
+- Beta APIs enabled in your world in experimental features section.
+
+Commands
+
+- claim [radius] - Claim a land with optional claim's radius.
+
+- abandonclaim - Abandon the claim on where you standing.
+
+- abandonallclaims - Abandon all claims that you own.
+
+- trust <player></player> - Grant a permission to build in a land.
+
+- containertrust <player></player> - Grant a permission to use containers, levers, buttons, and animals in your land.
+
+- accesstrust <player></player> - Grant a permission to use levers and buttons in your land.
+
+- permissiontrust <player></player> - Grant a permission to manage permissions in your land.
+
+- untrust <player></player> - Revoke all permission from a particular player.
+
+- claimslist [player] - Provide an information about the player's claims.
+
+View all available custom slash commands here
+
+Features
+
+While we currently developing LandLocker, these are the following available features:
+
+- Claim a land.
+
+- Resizing the land with a Golden Shovel.
+
+- Protects your land from explosions, destroying blocks, placing blocks, and interacting with blocks and mobs.
+
+- Trust a player if they can do anything in your land, access your containers like chests, let them only use the buttons and levers, or grant them a permission to share their level of permissions.
+
+- Combat is disabled to a player with a empty inventory.
+
+- Claim a subdivided claim within a parent claim.
+
+- Protect entities in a claim land from unauthorized damages.
+
+- Friendly user interface for operators allowing them to tweaks the configuration of the script.
+
+- Custom slash commands, see Commands List
+
+more features will be added in the near future!
+
+Contributions
+
+- Reporting Bugs - If you encounter any bugs while using LandLocker, please open an issue in our github repository. Ensure to include a detailed description of the issue and steps to reproduce it.
+
+- Submitting a Pull Request - We appreciate code contribution for this project. Especially if you have fixed a bug or implemented a new feature, you may submit a pull request. Please ensure your code follows our coding standard and includes tests where possible.
+
+Copyright
+
+2025-2026 IndeedItzGab. All rights reserved unless otherwise explicitly stated.
+
+- You can distribute this project with the official download link only, and proper credit.
+
+- You may modify this project for personal use only.
+
+Social
+
+- Discord
+
+- Twitter/X
+
+- Tiktok
+
+- Youtube
+
+- GitHub
+
+Support
+
+It took time for me to make this project by myself, so if you want to support me, you can donate in my PayPal

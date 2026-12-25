@@ -1,0 +1,39 @@
+Join my Discord!
+
+Welcome to the Chat Ranks + Anti-Spam addon! This addon will let you add custom ranks to yourself or others and is also highly configurable. You can add default ranks that everyone gets when joining for the first time!
+
+How do I make a chat rank?
+
+To make a chat rank, you use a tag. Prefix the tag with 'rank:', anything after the : will be displayed in the players chat rank.
+
+Colours are valid.
+
+Example:
+
+How do I configure this addon?
+
+To configure this addon, you must type "/cr:config" in chat.
+
+Only the host can access the config menu!
+
+Config Features:
+
+Edit Chat Ranks:
+
+You can edit the characters before and after the chat rank.
+
+You can choose between: No Char, <>, [], (), {}
+
+Example:
+
+Edit Anti-Spam Duration:
+
+Edit the time between how long messages can be sent
+
+The default is 0.5 seconds.
+
+Default Tags:
+
+Add a default tag that gets added to new players automatically!
+
+<mark class="marker-yellow">Make sure the Beta-APIs experiment is enabled before using this addon!</mark>

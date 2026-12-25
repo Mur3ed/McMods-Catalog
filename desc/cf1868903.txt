@@ -1,0 +1,41 @@
+Ever wanted to play Minecraft, but the dark kills you?
+
+Stand where the light level is under 4 and you start losing hearts. Caves, night time, an unlit house: carry torches or die. Or flip it so the light kills you instead and you have to live in the shade.
+
+Achievements stay on. Your achievements keep working while you play.
+
+How it works
+
+- In the dark you get a short warning, then you take damage every second until you reach light
+
+- Open night counts as dark too. A torch, lantern or campfire close by keeps you safe
+
+- The warning shows your light level, and a green "Safe" tells you when you made it
+
+- You get 10 safe seconds after you spawn or respawn
+
+- Creative and spectator mode are never hurt
+
+- Works in multiplayer, every player is checked on their own
+
+Modes (chat commands, no cheats needed)
+
+- /dark:dark the dark kills you (default)
+
+- /dark:light the light kills you, stay in the shade like a vampire
+
+- /dark:off turn it off
+
+Good to know
+
+- Overworld only: the Nether and the End are safe, since they are dark almost everywhere
+
+- Sleeping in a bed is safe, even in a dark room
+
+- Light is checked at your head, so a torch in your hand does not count, only placed light does
+
+- Script add-on, no experimental toggles, works with other add-ons
+
+- Works on Bedrock 1.26.50 and newer (tested on 1.26.70)
+
+Also known as: minecraft but the dark kills you, minecraft but the light kills you, darkness challenge, dark kills you, light kills you, hardcore challenge.

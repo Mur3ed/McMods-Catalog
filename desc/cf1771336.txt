@@ -1,0 +1,57 @@
+Dynamic Torch Light
+
+Bring a more immersive lighting experience to Minecraft Bedrock Edition!
+
+Dynamic Torch Light simulates dynamic lighting using temporary, invisible light blocks. Illuminate your surroundings while holding a torch without placing it in the world!
+
+Features
+
+- Dynamic Torch Lighting: Simulated lighting while holding a supported light source in your main hand.
+
+- 9th Hotbar Slot Alternative: Can't use the off-hand? Place a supported light source in your 9th hotbar slot (far-right slot) to activate the alternative lighting option, even while another slot is selected.
+
+- No Beta APIs Required: You do not need to enable Beta APIs to use this add-on.
+
+- No Texture Changes Required: No custom texture pack is needed.
+
+- Temporary Light Management: The script attempts to update and clean up temporary light blocks.
+
+Installation
+
+- Download the ".mcaddon" file.
+
+- Open it with Minecraft Bedrock Edition to import the pack.
+
+- Create a world or edit an existing one.
+
+- Open Settings Add-Ons Behavior Packs.
+
+- Activate Dynamic Torch Light.
+
+- Enter the world and test the lighting.
+
+How to Use the 9th Slot
+
+Minecraft Bedrock does not reliably support placing a regular torch in the true off-hand slot. As an alternative, place a supported light source in the 9th hotbar slot, the far-right slot in your hotbar.
+
+The add-on can check that slot and provide lighting while you hold another item in your selected slot.
+
+Important: The 9th-slot option is an alternative to true off-hand lighting, not actual off-hand support.
+
+Important Information
+
+This project is currently in Beta. Automated checks have been performed, but in-game behavior has not been fully verified on every platform.
+
+- Lighting is simulated using temporary light blocks.
+
+- Light blocks may occasionally remain after unexpected interruptions.
+
+- Compatibility with Realms, consoles, and all Bedrock platforms has not been fully confirmed.
+
+Feedback & Bug Reports
+
+Please report issues with lighting, leftover light blocks, pack import, or unexpected behavior on different platforms.
+
+Minecraft Edition: Bedrock Edition
+Project Status: Beta / Testing
+Beta APIs Required: No

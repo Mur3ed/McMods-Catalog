@@ -1,0 +1,61 @@
+Physical Money | Banknotes, Coins, Wallet & 3D ATM
+
+Real money you can hold, store in a wallet, withdraw from a 3D ATM and trade on a live stock exchange! Physical Money brings a complete physical currency and banking system to Minecraft Bedrock: 10 banknotes, 4 coins, a craftable Wallet, a 3D ATM block, a dynamic Stock Exchange, Banker Slavik, hostile mob coin drops, and a direct Scoreboard bridge.
+
+Built for Minecraft Bedrock 1.26.60+ using 100% stable Script API no Beta APIs, no experimental toggles, and Vibrant Visuals (PBR) compatible. Works in singleplayer, LAN, Dedicated Servers (BDS), and Realms.
+
+What's New in v2.0.0
+
+- Craftable Wallet (mx:wallet) deposit all or exact cash with automatic change, withdraw any amount as optimal bills/coins, consolidate small change in one click, and transfer funds to online players.
+
+- 3D ATM Block (mx:atm) custom vanilla-style 3D model with directional placement, subtle screen glow, and native block interaction (right-click with empty hand, Wallet, or bills; sneak + right-click to use Wallet or place adjacent blocks). Access your account, the Scoreboard bridge, and the Stock Exchange.
+
+- Live Stock Exchange Mage's, Bandit's, and Captain's Stock Certificates now have dynamic market prices that update periodically. Buy low, sell high!
+
+- Scoreboard Economy Bridge seamlessly convert between physical bills/coins, your Wallet, and any Scoreboard objective (defaults to Money works out of the box with Jobs | Economy & GUI).
+
+- Hostile Mob Coin Drops (Enabled by Default) zombies, skeletons, creepers, witches, raid mobs, and bosses drop physical coins and bills. Admins can toggle drops on/off or tune the drop chance (0100%) in-game.
+
+- Quick Cash Counter & Custom Sounds right-click any coin or banknote to check your stack, total cash in inventory, and wallet balance in the action bar with custom coin clink and paper rustle sounds.
+
+- Rebalanced Banker Slavik spawns strictly on the surface (no more cave bankers), fully localized trade screens, complete two-way currency exchange, and fixed economy pricing.
+
+- Full 26-Language Localization every currency item, Banker Slavik trade screen, and the entire Wallet, ATM, Stock Exchange, Scoreboard Bridge & Admin UI translated into 26 languages.
+
+- 100% Save-Safe Upgrade all existing pack UUIDs, bills, coins, certificates, and bankers from v1.x remain intact in existing worlds.
+
+Features
+
+- 14 physical currency items 4 coins (1, 2, 3, 5) and 10 banknotes (1, 2, 5, 10, 20, 50, 100, 200, 500, 1000), stackable up to 20 (and paper bills can still be used as furnace fuel as a fun easter egg!)
+
+- Wallet UI carry unlimited balance without filling your inventory; smart inventory space checks prevent item loss
+
+- 3D ATM Terminal place in banks, player shops, and roleplay cities; rotates toward you when placed
+
+- Dynamic Stock Market trade 3 tiers of Stock Certificates at fluctuating prices with live % trend indicators
+
+- Scoreboard Bridge (Money) turn earnings from Jobs | Economy & GUI or server scoreboards into real physical banknotes and back
+
+- Configurable Mob Drops hostile mobs drop coins by default (45% chance; bosses 100%), adjustable or disabled anytime in the Admin Panel
+
+- Banker Slavik NPC wandering trader who buys valuables, sells gear & wallets, and exchanges bills/coins
+
+- In-Game Admin Panel configure mob drops, drop chance, Scoreboard objective, stock refresh interval, starter bonus, or grant money to players
+
+- Vibrant Visuals (PBR) Compatible supports modern Bedrock rendering pipelines (capabilities: ["pbr"])
+
+- 26 Languages (100% Translated) all 157 strings (items, banker trades, Wallet, ATM, Stock Exchange, Scoreboard Bridge, and Admin UI) localized across 26 languages including English, Ukrainian, Polish, German, Spanish, French, Italian, Portuguese, Czech, Dutch, Swedish, and more
+
+Currency & Items
+
+Category
+Items
+
+Coins
+1, 2, 3, 5
+
+Banknotes
+1, 2, 5, 10, 20, 50, 100, 200, 500, 1000
+
+Stock Certificates
+Mage's (base 100, range 70150), Bandit

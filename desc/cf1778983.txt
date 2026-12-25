@@ -1,0 +1,75 @@
+Zombie Outbreak: Nightmare
+
+Transform your Minecraft Bedrock world with 100 unique horror creatures and terrifying new looks for zombie horses, piglins, and piglin brutes.
+
+From twisted undead and sinister clowns to small Gremlins and unsettling animal creatures, every encounter brings a different face to your nightmare.
+
+Features
+
+- 100 horror variants with custom models and detailed textures.
+
+- Automatic zombie replacement: regular zombies, husks, drowned, and zombie villagers turn into creatures from the add-on.
+
+- Existing-world support: loaded zombies are replaced, including those encountered as you explore previously unloaded chunks.
+
+- 100 individual spawn eggs available in the Creative inventory.
+
+- Small Gremlins and a baby-sized Sewer Rat.
+
+- Horror zombie horses, piglins, and piglin brutes with custom appearances.
+
+- Original Minecraft skeletons retain their normal appearance and behavior.
+
+Zombie replacement uses the existing Minecraft spawns. The add-on does not create additional waves or increase spawn rates. Creature selection is currently independent of biomes.
+
+Installation
+
+Local Worlds
+
+- Download and open the .mcaddon file with Minecraft.
+
+- Activate both the Behavior Pack and Resource Pack in your world settings.
+
+- Enter the world.
+
+Realms
+
+Import the add-on into Minecraft, activate both packs in the world you want to use, then upload that world to your Realm. Players must download the resource pack when joining.
+
+Dedicated Servers
+
+- Stop the server.
+
+- Extract the .mcaddon file as a ZIP archive.
+
+- Install the BP and RP folders in the worlds behavior and resource pack directories.
+
+- Add their manifest UUIDs and matching versions to world_behavior_packs.json and world_resource_packs.json, preserving entries for your other add-ons.
+
+- Restart the server and make sure players download the resource pack.
+
+When updating, replace both old pack folders completely so removed files do not remain installed.
+
+Admin Commands
+
+Requires operator permissions:
+
+- /nightmare:status Show replacement status.
+
+- /nightmare:on Enable replacement and scan loaded entities.
+
+- /nightmare:off Disable zombie replacement.
+
+- /nightmare:replace Scan loaded entities while replacement is enabled.
+
+Compatibility
+
+- Minecraft Bedrock 26.0 or newer, as declared in the pack manifests.
+
+- Server functionality tested on Bedrock Dedicated Server 1.26.60.6.
+
+- Both packs are required.
+
+- Other add-ons that change the same creatures may conflict.
+
+Creator: Lightscribe

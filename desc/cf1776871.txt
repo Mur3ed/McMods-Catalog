@@ -1,0 +1,87 @@
+Color Drop
+
+Stand on the right color before the floor drops!
+
+Color Drop is a fast party minigame for Minecraft Bedrock. The arena floor is a giant checkerboard of colored wool. A color is announced, and a few seconds later every other color disappears. If you're in the wrong spot, you fall. The last player standing wins!
+
+Features
+
+- Ready to play instantly: the lobby and the arena build themselves in the sky the first time a player joins the world. No building and no setup needed.
+
+- Lobby NPC: tap or right-click the COLOR DROP villager to join a game.
+
+- Harder every round: you start with 5 seconds and 5 colors. Each round you get less time (down to 1.5 seconds) and more colors (up to 8).
+
+- Power-ups appear on the floor every 3 rounds:
+
+- Super Jump: leap across the gaps
+
+- Speed Boost: run faster for 5 seconds
+
+- Extra Life: saves you once when you fall
+
+- Clear hints: the color and the time left are shown on screen every round.
+
+- No damage and no hunger in the lobby and during games.
+
+- The map is protected: players can't break or change the lobby and the arena.
+
+- The floor resets automatically after every game.
+
+- No experiments needed: works in your worlds and on Bedrock servers.
+
+Commands
+
+Players
+
+Command
+What it does
+
+/cd
+Join the game
+
+/cd leave
+Leave the game
+
+/lobby
+Go back to the lobby
+
+Admins (operators)
+
+Command
+What it does
+
+/cd start
+Start the game now (5 s countdown)
+
+/cd stop
+Stop the game and reset the floor
+
+/cd rebuild
+Build the lobby and arena where you stand
+
+/cd players <min> <max>
+Set the number of players (default 216)
+
+/cd autolobby
+Turn on/off sending players to the lobby when they join
+
+Installation
+
+- Open the .mcaddon file: Minecraft imports both packs automatically.
+
+- Create a world (or edit one) and turn on both packs (behavior + resource).
+
+- Join the world: the lobby and the arena are built automatically above you.
+
+- Invite your friends and tap the NPC!
+
+Requires Minecraft Bedrock 1.21.100 or newer.
+
+FAQ
+
+Do I need to turn on experiments? No.
+
+Can I play alone? You need at least 2 players to start a game automatically. Operators can start a game alone with /cd start to try it.
+
+Can I move the arena? Yes. Stand where you want it and type /cd rebuild.

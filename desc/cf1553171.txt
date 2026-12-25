@@ -1,0 +1,77 @@
+Jebrel Essentials
+
+Bedrock Behavior Pack v1.0.31 Minecraft 1.21.50+
+
+A quality-of-life pack that makes every action in your world faster, smarter, and more satisfying without changing how the game feels. Sneak to activate almost everything. No commands required for day-to-day use.
+
+Vein Mining
+
+How to activate: Sneak + Break any supported block.
+
+The entire connected vein is mined in one action. All drops go directly into your inventory. Fortune and Silk Touch are fully respected. Tool durability is consumed one point per block (Unbreaking applies). Mining stops automatically if your inventory is full nothing drops on the ground.
+
+Supported block types:
+
+- Ores all stone and deepslate variants, nether gold ore, ancient debris, quartz ore. Correct XP is awarded per ore type (diamond/emerald 37, gold 15, coal 02, etc.).
+
+- Trees all wood and stem types including dark oak 22, jungle 22, and mangrove. Leaves are broken automatically with vanilla chance drops (saplings, apples, sticks). A Y-span guard prevents adjacent trees from merging into a single chop.
+
+- Stone Types stone, deepslate, cobblestone, granite, diorite, andesite, obsidian, basalt, blackstone, end stone, netherrack, packed ice, blue ice, and more. Must opt-in per block type (see Custom Block Registry below). Requires the correct pickaxe tier.
+
+- Gravel Family gravel, sand, red sand, sandstone, red sandstone, soul sand, soul soil, mud, muddy mangrove roots. Must opt-in per block. Gravel drops flint at Fortune-scaled chance (100% at Fortune III).
+
+- Crops wheat, carrots, potatoes, beetroot, nether wart. Only mature crops (age 7) are harvested. Each crop is auto-replanted immediately. Fortune-scaled drops.
+
+- Vertical Crops sugar cane, bamboo, kelp, cactus, chorus plant/flower. The entire column (and all adjacent columns of the same type) is harvested. The bottom block is always left intact so the plant regrows.
+
+- Mushrooms brown mushroom blocks, red mushroom blocks, and mushroom stems. ~11% chance per cap block to drop 02 mushrooms. Silk Touch drops the block itself.
+
+- Clay clay blocks drop 4 clay balls each. Silk Touch drops the block.
+
+- Custom Blocks any block you register via stick gesture or /scriptevent command (see below).
+
+Ore Compass
+
+How to activate: Hold an ore-related item, then Sneak + Right-click (toggle on/off).
+
+Scans a 32-block sphere around you for the target ore, clusters connected veins, and places a particle beacon above the nearest one. The beacon and action bar update every ~0.2 seconds as you move and mine.
+
+Action bar shows: ore type distance in blocks compass direction (N / NE / E / SE / S / SW / W / NW) vertical offset ( or ) number of additional veins nearby.
+
+To turn off: Sneak + Right-click again, or mine all located ore (turns off automatically).
+
+Supported items to hold:
+
+- Coal hold coal, coal ore, or deepslate coal ore
+
+- Iron hold raw iron, iron ingot, iron ore, or deepslate iron ore
+
+- Copper hold raw copper, copper ingot, copper ore, or deepslate copper ore
+
+- Gold hold raw gold, gold ingot, gold nugget, gold ore, deepslate gold ore, or nether gold ore
+
+- Redstone hold redstone dust, redstone ore, or deepslate redstone ore
+
+- Lapis hold lapis lazuli, lapis ore, or deepslate lapis ore
+
+- Diamond hold diamond, diamond ore, or deepslate diamond ore
+
+- Emerald hold emerald, emerald ore, or deepslate emerald ore
+
+- Quartz hold quartz or quartz ore
+
+- Ancient Debris hold ancient debris, netherite scrap, or netherite ingot
+
+Auto Smelt
+
+How to activate: Fully automatic no input needed.
+
+As long as you carry a furnace, blast furnace, or smoker and coal or charcoal anywhere in your inventory, raw ores are converted to ingots automatically.
+
+- Raw Iron Iron Ingot (0.7 XP per item)
+
+- Raw Gold Gold Ingot (1.0 XP per item)
+
+- Raw Copper Copper Ingot (0.7 XP per item)
+
+Each coal or charcoal smelts 8 items matching vanilla furnace rates. Raw ore inventory slots are converted in-place, so even a completely full inventory works. Leftover fuel cap

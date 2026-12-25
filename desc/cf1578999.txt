@@ -1,0 +1,102 @@
+CIServerModding. All rights reserved.
+Available exclusively on CurseForge and MCPEDL. Do not reupload.
+
+New Minecraft Bedrock Server! - New Dawn
+Online ~4:00 - ~6:00 (sometimes online longer, up to 72 hours) PM - MT
+
+IP: newdawnwar.falix.gg
+Port: 20069
+
+(If the server is offline, you may start it by clicking here, typing in newdawnwar.falix.gg, and then click the "Start Server" button, watch the ad, and then wait for the server to start.)
+
+PATREON GIVEAWAY - Be one of the first 100 people to redeem a free 1 month membership of Donator!
+
+CHAIRBORNE
+by CIServerModding
+
+Sit or lay down ANYWHERE with native slash commands!
+
+FEATURES
+/sit Sit down anywhere
+/lay Lay down anywhere (3rd person laying pose)
+/stand Stand back up (works for both sit and lay)
+Look down + crouch-click auto-sit
+Look up + crouch-click auto-lay
+Actionbar hint while seated or laying
+Invisible chair + bed entities (no visual clutter)
+Clean HUD (no heart bar)
+Auto-cleanup on sneak-dismount or disconnect
+Welcome message on join
+
+COMPATIBILITY
+/sit and /stand work with ALL other addons (no player.json needed)
+/lay uses a custom player.json override and will NOT work alongside
+other addons that also override player.json (Minecraft limitation
+only one player.json can be active at a time). /lay will simply show
+a sitting pose instead of laying if another player.json addon takes
+precedence. /sit and /stand are unaffected.
+No experiments required (uses the STABLE @minecraft/server 2.1.0 API)
+No cheats or operator rank needed any player can use it
+The player.json override copies the COMPLETE current vanilla definition
+and adds exactly ONE animation controller entry
+Place at the BOTTOM of your Resource Pack list if you want /lay to work
+with other addons that also override player.json
+
+REQUIREMENTS
+Minecraft Bedrock 26.40+
+Both the Behavior Pack AND Resource Pack must be enabled
+
+HOW TO USE
+1. Download the .mcaddon
+2. Open it Minecraft imports both packs automatically
+3. Create or edit a world
+4. Enable both the Chairborne BP and RP in your world settings
+5. Type /sit, /lay, or /stand in chat
+6. Or use the crouch-click gestures: look down + tap crouch to sit,
+look up + tap crouch to lay
+
+CROUCH-CLICK GESTURES
+The addon detects quick crouch CLICKS (not holds). Look all the way down
+and tap crouch to sit. Look all the way up and tap crouch to lay. Hold
+crouch longer than 0.3 seconds and it won't trigger (so normal sneaking
+still works).
+
+INSTALLATION ORDER
+/sit and /stand work regardless of pack order (no player.json needed)
+/lay requires Chairborne's player.json override to be active. If you
+use other addons that also override player.json, place Chairborne at
+the BOTTOM of your Resource Pack list only the bottom-most player.json
+takes effect. If another addon's player.json is below Chairborne, /lay
+will show a sitting pose instead of laying (but /sit and /stand still work)
+For Behavior Packs, place Chairborne at or near the bottom so the
+/sit, /lay, /stand commands load correctly
+
+TECHNICAL DETAILS
+Architecture: invisible rideable entities (chair + bed)
+The /lay pose uses the "root" bone rotation (same technique as vanilla
+sleeping animation) for maximum compatibility
+The player.entity.json override is a complete copy of the 26.40
+vanilla file with one added animation controller
+All entity removal is wrapped in try/catch for crash resistance
+Cleanup system: fast poll (every 0.1s) + player-leave handler +
+orphan sweep (every 10s)
+
+CREDITS
+Publisher: CIServerModding (All rights reserved)
+
+Developer: ClockSplice
+
+Playtesters: SRGiantTiger, ChibiCZ, Thedominater114.
+
+Available exclusively on CurseForge and MCPEDL
+
+BUG REPORTS & FEATURE REQUESTS
+Found a bug? Want a feature added or removed? Let me know in the
+comments! I read all feedback and will address issues as quickly
+as possible.
+
+Become a Member
+
+"Chairborne is an absolute banger! If you are looking for pure, unadulterated roleplay perfection, you just hit the jackpot."
+
+"Chairborne is a masterclass in clean execution."

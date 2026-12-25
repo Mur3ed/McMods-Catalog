@@ -1,0 +1,63 @@
+Auto Smelt Script
+
+Why You Need This Mod
+
+Mining ores is only the first stepafterwards you still have to return to a furnace, gather fuel, and wait for everything to smelt. This extra process slows down exploration, fills your inventory with raw materials, and interrupts the flow of gameplay.
+
+The Auto Smelt Script removes that delay by instantly converting supported ores and blocks into their smelted forms as soon as they're mined. You'll receive ready-to-use resources immediately, making mining faster, cleaner, and more enjoyable.
+
+How to Use
+
+Automatic Activation: Simply mine any supported ore or block with your normal mining tools.
+
+Instant Smelting: Instead of dropping raw materials, the block immediately drops its smelted version.
+
+Visual Effects: Every successful auto-smelt produces a small flame particle and ignition sound for satisfying feedback.
+
+Startup Notification: Players receive a confirmation message when joining the world, letting them know the Auto Smelt Script is active.
+
+Script Features & Details
+
+Supported Ores
+
+- Iron Ore Iron Ingot
+
+- Gold Ore Gold Ingot
+
+- Copper Ore Copper Ingot
+
+- Ancient Debris Netherite Scrap
+
+Supported Blocks
+
+- Cobblestone Stone
+
+- Sand Glass
+
+- Red Sand Glass
+
+- Raw Iron Block Iron Block
+
+- Raw Gold Block Gold Block
+
+- Raw Copper Block Copper Block
+
+Effects
+
+- Flame particle when a block is smelted.
+
+- Ignition sound plays after every successful conversion.
+
+- Smelted items drop directly into the world.
+
+Current Limitations
+
+- Only blocks listed in the script are auto-smelted.
+
+- Fortune and Silk Touch compatibility are not included.
+
+- No fuel or furnace is required.
+
+- XP from furnace smelting is not awarded.
+
+- The script focuses on fast, vanilla-friendly mining without adding new items or mechanics.

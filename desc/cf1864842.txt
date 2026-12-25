@@ -1,0 +1,95 @@
+Small combat helpers in one resource pack. It does not show anything through walls, aim for you or swap items for you.
+
+Crosshair
+
+A thin grey crosshair with an open centre. It turns red when you aim at a player or mob your hit can reach. It follows the Attack hint the game already gives, so it is as accurate as that hint.
+
+Hotbar
+
+Counters on the left of the screen show how many totems, ender pearls, golden apples, enchanted golden apples, arrows, splash potions and wind charges are in your hotbar. Items in the rest of your inventory are not counted.
+
+Slots are numbered 1 to 9, and the selected slot has a thick yellow frame.
+
+Potions have short letters on the bottle, such as HP for healing, so you can tell them apart quickly.
+
+Ready colours
+
+A fully drawn bow and a loaded crossbow turn green.
+
+While you hold a spear charge, the spear turns green when it can deal damage, yellow when it can knock back and purple when it can knock riders off, at your current speed.
+
+Crystals and explosions
+
+End crystals are drawn smaller, 60 percent by default. You can also stop the spinning or hide the base.
+
+Explosion smoke and fire can be made smaller or hidden. The big white debris can be normal, faint or hidden with the slider at the top of the pack settings. That slider only shows when you open the settings from the title screen, not inside a world.
+
+Respawn anchors show their charge, 0 to 4, as a big number on the side.
+
+Only the look changes. Hitboxes, damage and explosion range stay the same.
+
+Particles
+
+Potion swirls fall to the ground and stay for a while. Invisibility swirls are magenta.
+
+Critical hit particles are bigger, and so are totem particles from other players.
+
+Sounds and subtitles
+
+Combat sounds and footsteps can be heard from farther away, and ambient sounds are quieter.
+
+Subtitles are coloured by type, in all 29 languages Minecraft offers. Turn on subtitles in the game settings to see them.
+
+Easier to spot blocks
+
+Infested blocks have red dots in the corners, suspicious sand and gravel have an orange edge, and powder snow has light blue dots. You only see this on blocks that are already in view.
+
+While you mine a block, a thin bar on it shows how far along you are.
+
+Settings
+
+Use the gear button to change potion swirls, critical hit and totem particles, spear colours, end crystals and explosions.
+
+The crosshair, counters, hotbar, potion letters, sounds, subtitles, anchor numbers, block marks and the mining bar are always on. The game does not let a pack switch those from the settings.
+
+Notes
+
+Resource pack only. No behaviour pack, no scripts, no commands. Achievements are unaffected.
+
+Some servers do not allow some of these displays. Check your server or tournament rules before you use it there.
+
+Made for Minecraft 26.70. The counters use item numbers that can change in updates. If a counter stops working after an update, check for a new version.
+
+Other packs that change the HUD, crosshair, potions or combat sounds may conflict. Put this pack above them.
+
+To see hitboxes as well, use it together with my other pack, Hitbox Frames.
+
+Installation
+
+Download the .mcpack and open it. Enable it under Global Resources in settings, then use the gear button for the options.
+
+Author: kentotukun
+
+1
+
+19
+
+HP
+
+60%
+
+()
+
+(04)
+
+Minecraft 29
+
+Minecraft 26.70
+
+(HUD)
+
+(Hitbox Frames)
+
+.mcpack
+
+:kentotukun

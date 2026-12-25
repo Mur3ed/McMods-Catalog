@@ -1,0 +1,25 @@
+A is for Apple. B is for Bread. Q is for... you will need Nether Quartz to make that one.
+
+Alphabet Hunt turns any world into a race through the alphabet. Type /abc:start and the letter you need shows on screen. Get any item whose name starts with that letter into your inventory and the next one comes up. Craft it, mine it, fish it, loot it, trade for it: how you get it is up to you.
+
+The rules
+
+- Letters go in order, A to Z
+
+- Every kind of item counts once per hunt, so your Oak Log cannot also be your Log
+
+- Only items you get after the start count (what you already carried counts once you pick up more)
+
+- Nothing is taken from your inventory
+
+- U, X and Z are free letters, because Survival has almost nothing for them
+
+- You get 3 skips per hunt for a letter that will not cooperate
+
+Stuck? /abc:hint gives ideas for the current letter. In a hurry? /abc:quick picks 5 random letters for a short race.
+
+The clock only runs while you play, so quitting pauses it and your hunt carries on next time. /abc:best shows your best A to Z and quick times. Runs done in Creative, or switched to Creative on the way, are practice and never set a record. In multiplayer every player hunts on their own clock, so race your friends.
+
+All commands need no cheats: /abc:start, /abc:quick, /abc:hint, /abc:skip, /abc:stop, /abc:best. The host and operators can switch it off with /abc:off.
+
+Good to know: letters are matched to the English item names you see in game (Steak is S, Raw Beef is R, Oak Planks is O). Items from other add-ons do not count. Achievements stay on. Script only, works with other add-ons. Works on Bedrock 1.26.50 and newer (tested on 1.26.70).

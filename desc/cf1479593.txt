@@ -1,0 +1,127 @@
+Chest Shop V3 Player-Driven Economy System
+
+Turn your Minecraft Bedrock world into a living, breathing economy. Chest Shop allows players to open their own shops using chests, sell items to others, track sales, and explore a global marketplace all wrapped in a clean, modern custom UI built for smooth and immersive gameplay.
+
+Developed by JMAFK BEDROCK
+
+Features at a Glance
+
+Player Shops
+
+- Create a shop instantly by looking at an empty block and running /j:shop create
+
+- Any chest can be a shop stock items, set prices, and start selling
+
+- Full inventory management add items, update prices, and retrieve unsold stock
+
+- Chest protection shop chests are safe from breaking, explosions, and griefing
+
+- Co-Owner System invite players to help manage your shop as staff members
+
+- Online Player Selection add co-owners from a dropdown of currently online players
+
+- Role-Based Permissions primary owners retain full control; co-owners have limited access with clear visual indicators on restricted actions
+
+Global Marketplace
+
+- Browse every shop in one searchable menu using /j:shop market
+
+- Search for specific items across all player shops
+
+- Filter by category Blocks, Tools, Food, Ores, and more
+
+- Filter by shop owner to find items from a specific seller
+
+- Pagination support for large and active server markets
+
+Economy System
+
+- Real-time transactions powered by a scoreboard-based currency
+
+- Claim earnings anytime from completed sales
+
+- Configurable global sales tax on all transactions
+
+- Smart price suggestions based on market activity and trends
+
+- Creation fees admins can set a cost to open new shops
+
+Dual-Loop Broadcast System
+
+- Featured Shop Broadcasts boost your shop with timed broadcasts visible to all players
+
+- Grouped Alerts up to 3 featured shops are displayed in a single clean message to reduce chat clutter
+
+- Featured Item & Price Display showcase a specific item and its price in broadcast messages
+
+- Basic Market Updates random shop promotions cycle through all participating sellers
+
+- Broadcast Management Hub pause, resume, or cancel active broadcasts at any time
+
+- Fully Configurable admins control broadcast intervals, pricing, and toggle the system on/off
+
+Notifications & Reports
+
+- Sellers are notified when an item is sold
+
+- Buyers receive confirmation after every purchase
+
+- Offline Sales Report sellers see a summary of what sold while they were away
+
+- Admins get alerts when new seller applications or shop reports are submitted
+
+Admin Controls
+
+- Seller Application System approve or reject who can sell on the server
+
+- License Appeals revoked sellers can submit appeals for admin review
+
+- Shop Report System players can report shops; admins review and take action
+
+- Seller Directory view all active sellers, their shop count, and online status
+
+- Revoke & Restore seller permissions with detailed reasoning
+
+- Teleport to any shop directly from the admin panel
+
+- Global Configuration shop limits, taxes, broadcast settings, economy rules, and more
+
+Analytics & Logs
+
+- Per-shop sales history with timestamps
+
+- Player activity tracking items sold, income claimed, shop performance
+
+- Player statistics join date, average income, total earnings
+
+- Server-wide market data for admins
+
+Polished UI & UX
+
+- Custom Chest UI a beautifully formatted grid layout for the owner menu
+
+- Visual Slot Indicators unused slots are styled with a clean disabled texture
+
+- Restricted Action Indicators co-owners see clear visual cues on actions only the primary owner can perform
+
+- Informative Tooltips hover over any button for context on what it does
+
+- Sound Feedback confirmation sounds for purchases, errors, and UI interactions
+
+- Shop Relocation move your shop to a new chest without losing inventory or settings
+
+Installation
+
+Step 1: Enable Beta APIs
+
+- Create a new world or edit an existing one
+
+- Open the Experiments tab
+
+- Enable Beta APIs (required for Script API)
+
+Step 2: Apply Packs
+
+- Download the addon (.mcaddon or .mcpack)
+
+- Im

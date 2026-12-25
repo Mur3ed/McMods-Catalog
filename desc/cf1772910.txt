@@ -1,0 +1,97 @@
+Normal TNT is boring. Blast Lab is not. Fourteen brand-new explosives,
+each one does something different, and every single one goes BOOM.
+
+The TNT
+
+- Mega TNT - a yellow block with wires sticking out. Twelve times bigger than normal TNT.
+
+- Nuke TNT - a rocket with a radiation sign. A 10-second countdown, a white flash, rings of explosions, a mushroom cloud, and a crater that leaves you with Radiation (drink milk to cure it!).
+
+- Arrow TNT - fires 500 arrows in every direction.
+
+- Nether TNT - turns everything for 54 blocks into the Nether: netherrack, soul sand, lava pools and crimson trees.
+
+- Mystery TNT - a lucky block. Will you get treasure rain, rainbow sheep and super powers... or a zombie army, exploding chickens and a bottomless pit?
+
+- Bouncy TNT - BOINGS towards you five times before it goes off. Run!
+
+- Firework TNT - a bang, then a 20-rocket firework show in every colour.
+
+- Water TNT - blows holes even underwater, then shoots a giant geyser.
+
+- Earthquake TNT - the ground shakes, cracks race 30 blocks out, and everything gets bounced into the air.
+
+Light any of them with Flint and Steel or a Fire Charge. Blow one up next to another and it sets that one off too - chain reactions!
+
+Things you throw and shoot
+
+- Grenades - throw them like snowballs; they explode where they land.
+
+- Dynamite - throw it, it lands and fizzes for 3 seconds... then BOOM.
+
+- Boom Bow + Explosive Arrows - a bow whose arrows explode on impact, with its own pull-back animation.
+
+The Detonator
+
+Place your TNT, walk away, press the big red button. 3... 2... 1... and
+everything you placed within 100 blocks goes off at once - no fuses. It only
+sets off TNT that you placed.
+
+The TNT Creeper
+
+A new mob that spawns at night: a creeper whose body is made of TNT. Its
+blast is 50% bigger than a creeper's. Kill it first for gunpowder, and
+sometimes a whole block of TNT.
+
+Commands
+
+Command
+What happens
+
+/give @s explosives:nuke_tnt
+Gives you a Nuke TNT (swap in mega_tnt, arrow_tnt, nether_tnt, mystery_tnt, bouncy_tnt, firework_tnt, water_tnt or quake_tnt)
+
+/give @s explosives:detonator
+Gives you the Detonator
+
+/give @s explosives:boom_bow
+Gives you the Boom Bow (ammo: explosives:explosive_arrow)
+
+/summon explosives:tnt_creeper
+Spawns a TNT Creeper
+
+/scriptevent explosives:mystery 1
+Tries one Mystery TNT surprise (1-6 lucky, 7-10 unlucky)
+
+/scriptevent explosives:radiation
+Gives you Radiation, to test the milk cure
+
+Everything can also be crafted - check the recipe book.
+
+Requirements - please read!
+
+- Minecraft Bedrock 1.21.80 or newer.
+
+- Experiments -> Beta APIs: ON. This is the important one. Without it
+the blocks appear but nothing explodes and nothing works. Turn it on
+in the world's settings before you join.
+
+- When the world loads, chat says "Blast Lab v1.0.0 ready!". If you do
+not see that, Beta APIs is off.
+
+Install
+
+- Download BlastLab_by_ChocAndRoll.mcaddon and open it. Minecraft
+imports both packs. (If your browser saved it as .zip, rename it back
+to .mcaddon.)
+
+- Create or edit a world. Turn on both Blast Lab packs (Behavior and
+Resource), and turn on Experiments -> Beta APIs.
+
+- Join, look for the "ready!" message, and start blowing things up.
+
+Credits
+
+Made by ChocAndRoll. Every texture, model and logo was painted in code
+
+- no imported artwork.

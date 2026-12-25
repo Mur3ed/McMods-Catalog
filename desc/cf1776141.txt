@@ -1,0 +1,70 @@
+We made a better minecart in Minecraft!
+Link carts, fire up a locomotive, and bring your rails to life.
+
+CONNECTED TRAINS SPEED-UP MINECARTS AUTOMATIC STATIONS
+
+*ACHIEVEMENT FRIENDLY!!!
+
+Join the Discord Support on Patreon
+
+Share your ideas, get help, or support the project. Thank you!
+
+Help me decide what to update next:
+
+Minecart Plus: Future Update Suggestions
+
+I've added the visual chains between minecarts!
+
+It may be a little bit tricky to capture the actual effect, the chain will automatically adjust the state of its links based on the distance between two minecarts. So pleaaasseee give it a try in your own world :))
+
+Link up to eight minecarts in a single train. Use chains to connect minecarts, and control the entire train as a single unit.
+
+You can detach a minecart from the train by sneaking and interacting with a chain. (Or you can just simply break the unneed minecart)
+
+Ride in a minecart at the front, hold forward to accelerate/backward to decelerate, and release to maintain your speed. The manual target speed is up to 12 blocks per second.
+
+In the upcoming update, you might find your saturation level dropping while drivingafter all, driving can be quite exhausting!
+
+You can now craft copper minecart variants! This includes copper passenger, furnace, hopper, and TNT minecartsall featuring a non-oxidizing copper appearance.
+
+In addtion, weve also made furnace minecarts more useful:
+
+Craft a Furnace Minecart using a minecart and a furnace. Power it with coal or charcoal to automatically propel your trains forward at 6 blocks per second (without speed controllers).
+
+A powered minecart consumes fuel to automatically propel the train forward; the rate of fuel consumption depends on factors such as the train's weight, speed, and the gradient of the track.
+
+You can hold coal and interact with it to rapidly refuel, or interact using an empty hand to check its inventory.
+
+Place a speed controller beneath a vanilla powered rail to set a target speed. When your train passes over an activated powered rail equipped with a speed controller, the train's maximum speed will be instantly boosted to match that target (6, 10, 18, or 25 blocks per second). Conversely, if the powered rail is unpowered, it will bring the lead cart to a complete stop, displaying "Redstone stop".
+
+Create custom stations with a personalized name and a stop time ranging from 1 to 120 seconds. By using a Station Link Block, you can connect the Automatic Station Controller to the Station Interface. You can place freight-loading or unloading hoppers right next to the interface, and even set up an adjacent hopper facing the station to automatically restock a docked furnace minecart with coal or charcoal. Furthermore, when a minecart arrives, the station controller will emit a redstone signal, passengers will receive arrival notifications, and players can easily check the next stop's information upon departure.
+
+COMMANDS
+
+/cartplus:config # show all settings
+/cartplus:config max_cars # show one setting and range
+/cartplus:config max_cars 16 # total cars including the head
+/cartplus:config max_speed 20 # global target cap, blocks/s
+/cartplus:config manual_speed 12 # manual target cap, blocks/s
+/cartplus:config copper_speed 6 # controller target, blocks/s
+/cartplus:config fuel 0.5 # fuel consumption multiplier
+/cartplus:config effort 0 # disable extra driving effort
+/cartplus:config reset # save all defaults
+
+SUPPORTED LANGUAGES
+
+English Espanol
+
+(If you are willing to help translate this Add-on to your language, let me know on Discord :) )
+
+Installation and Testing
+
+1. Download and import the .mcaddon file.
+
+2. Open Minecraft Bedrock Edition 26.60 (or later).
+
+3. In your world settings, activate both the Behavior Pack and the Resource Pack.
+
+Made with by PixelLingual(Fanconma) happy driving!
+
+Don't know how to play this add-on? Check the tutorial: https://fanconma.notion.site/minecart-plus

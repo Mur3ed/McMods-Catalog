@@ -1,0 +1,137 @@
+Rotten Flesh to Leather by RG42X
+
+Turn zombie flesh into leather and into a bag and a backpack. No cheats, no experiments.
+Cook rotten flesh into leather, sew a raw flesh bag or backpack, then cook it in the furnace to tan it and start carrying extra items.
+
+No cheats needed No experimental toggles Pure survival progression English & Spanish
+
+Features
+
+- Rotten Flesh Leather smelt rotten flesh in the furnace.
+
+- Raw Flesh Bag & Raw Flesh Backpack sewn from zombie flesh. They can't be used raw: cook them first!
+
+- Leather Bag 5 extra slots.
+
+- Leather Backpack 27 extra slots, like a chest you carry around.
+
+- Every bag keeps its own items even if you drop it, store it in a chest or leave the world.
+
+- No bag-in-bag bags can't be stored inside other bags, so nothing gets lost.
+
+- No cheats required Script API only. Designed to keep achievements enabled.
+
+- Bilingual English and Spanish (Spain & Mexico).
+
+Crafting recipes
+
+Raw Flesh Bag crafting table:
+
+Raw Flesh Backpack crafting table:
+
+Then cook them in a furnace
+
+Input
+Result
+
+Rotten Flesh
+Leather
+
+Raw Flesh Bag
+Leather Bag (5 slots)
+
+Raw Flesh Backpack
+Leather Backpack (27 slots)
+
+How to use it
+
+Action
+How
+
+Open it
+Hold the Leather Bag or Leather Backpack in your hand and use it (right click / tap).
+
+Close it
+Close the window or switch to another item. Your items are saved.
+
+Upgrade
+Empty your Leather Bag, then use it to craft the Raw Flesh Backpack.
+
+Raw bags show a reminder when you hold them: cook them in the furnace first.
+
+Installation
+
+Single player / local worlds
+
+- Open Rotten Flesh to Leather 2.0.0.mcaddon Minecraft imports both packs.
+
+- In your world settings, enable Rotten Flesh to Leather under Behavior Packs (the resource pack is added automatically).
+
+- No cheats, no experiments. Done!
+
+Bedrock Dedicated Server
+
+- Extract the behavior pack into behavior_packs/ and the resource pack into resource_packs/.
+
+- Add them to world_behavior_packs.json and world_resource_packs.json of your world.
+
+- Restart the server.
+
+Requirements
+
+- Minecraft Bedrock 1.21.100 or newer
+
+- Script API: @minecraft/server 2.1.0 (stable)
+
+FAQ
+
+Why can't I place blocks while holding the bag? While you hold it, the bag is ready to open in front of you. Switch to another item to build.
+
+Why does the bag have only 5 slots? It's the early-game option. Upgrade it into the Leather Backpack for 27 slots.
+
+I used a bag with items to craft the backpack. Items inside a bag used as an ingredient are lost always empty it first.
+
+Updating from 1.0.0? If Minecraft says the pack is already installed, delete the old one in Settings Storage and import again.
+
+Changelog 2.0.0
+
+- New Leather Bag (5 slots) and Leather Backpack (27 slots).
+
+- New raw flesh versions that must be cooked before use.
+
+- New item textures.
+
+- Removed the old player file override for better compatibility with other add-ons.
+
+Rotten Flesh to Leather v2.0.0 Made by RG42X
+Item textures created with ForgeGUI.
+More add-ons and content: www.rg42x.com
+
+Rotten Flesh to Leather por RG42X
+
+Convierte la carne de zombie en cuero, y en una bolsa y una mochila. Sin trucos ni experimentos.
+Cocina la carne podrida para obtener cuero, cose una bolsa o una mochila de carne cruda y cocinala en el horno para curtirla y empezar a llevar mas objetos.
+
+Sin trucos Sin funciones experimentales Progresion de supervivencia Espanol e ingles
+
+Caracteristicas
+
+- Carne podrida Cuero: fundela en el horno.
+
+- Bolsa y Mochila de carne cruda: cosidas con carne de zombie. No se pueden usar crudas, cocinalas primero!
+
+- Bolsa de cuero: 5 espacios extra.
+
+- Mochila de cuero: 27 espacios extra, como un cofre que llevas contigo.
+
+- Cada bolsa guarda sus propios objetos, aunque la tires, la guardes en un cofre o salgas del mundo.
+
+- Sin bolsas dentro de bolsas: no se pueden meter bolsas en otras bolsas, asi no se pierde nada.
+
+- Sin trucos: solo Script API. Disenado para mantener los logros activos.
+
+- Bilingue: espanol (Espana y Mexico) e ingles.
+
+Recetas de crafteo
+
+Bols

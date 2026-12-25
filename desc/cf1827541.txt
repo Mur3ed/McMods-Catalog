@@ -1,0 +1,201 @@
+BLOCKPILOT+
+
+Your Minecraft. Your Control.
+
+Take your Minecraft Bedrock experience to the next level with BLOCKPILOT+, a useful all-in-one utility addon designed to make survival, exploration and building more convenient.
+
+From real-time coordinates to durability warnings, health monitoring and nearby hostile mob alerts, BLOCKPILOT+ brings essential gameplay information right to your screen.
+
+Whether you're exploring caves, building your dream base, gathering resources or surviving the night, BLOCKPILOT+ helps you stay informed and in control.
+
+FEATURES
+
+1. Coordinates & Compass HUD
+
+-
+
+View your current X, Y and Z coordinates.
+
+-
+
+Check your direction instantly.
+
+-
+
+Navigate your Minecraft world more easily.
+
+2. Health Monitoring
+
+-
+
+Keep track of your current health.
+
+-
+
+Receive alerts when your health gets low.
+
+-
+
+Stay aware of your condition while exploring.
+
+3. Tool Durability Alerts
+
+-
+
+Monitor the durability of your currently held tool.
+
+-
+
+Receive warnings when durability reaches 20% or less.
+
+-
+
+Avoid unexpected tool breakage.
+
+4. Hostile Mob Detector
+
+-
+
+Detect nearby hostile mobs within 12 blocks.
+
+-
+
+Receive periodic notifications when enemies are nearby.
+
+-
+
+Stay alert during exploration.
+
+5. Torch Counter
+
+-
+
+Instantly see how many torches you have in your inventory.
+
+-
+
+Keep track of an essential exploration resource.
+
+6. Home Coordinates
+
+-
+
+Save your current location as your home.
+
+-
+
+View your saved home coordinates whenever needed.
+
+-
+
+Easily keep track of important locations.
+
+7. Death Coordinates
+
+-
+
+View your last recorded death location.
+
+-
+
+Get your coordinates again after respawning.
+
+-
+
+Useful for remembering where you died.
+
+8. In-Game Time
+
+-
+
+Display the current Minecraft time.
+
+-
+
+Keep track of your day and night cycle.
+
+COMMANDS
+
+Use the following commands in chat:
+
+-
+
+/scriptevent uplus:help Display all available commands.
+
+-
+
+/scriptevent uplus:sethome Save your current home location.
+
+-
+
+/scriptevent uplus:home View saved home coordinates.
+
+-
+
+/scriptevent uplus:back View your last death coordinates.
+
+-
+
+/scriptevent uplus:hud Toggle the utility HUD.
+
+-
+
+/scriptevent uplus:mobs Toggle mob alerts.
+
+-
+
+/scriptevent uplus:durability Toggle durability alerts.
+
+-
+
+/scriptevent uplus:health Toggle health alerts.
+
+WHY BLOCKPILOT+?
+
+Lightweight utility-focused addon
+Useful information directly on your screen
+Multiple independent feature toggles
+Designed for everyday Minecraft gameplay
+Helpful for exploration, building and survival
+
+COMPATIBILITY
+
+-
+
+Minecraft Bedrock Edition
+
+-
+
+Pocket Edition (Android/iOS)
+
+-
+
+Windows Bedrock Edition
+
+-
+
+Built for Bedrock 1.21.20+ with compatible scripting API support.
+
+IMPORTANT INFORMATION
+
+-
+
+Activate the Behavior Pack to use the features.
+
+-
+
+Enable cheats/commands to use script-event commands.
+
+-
+
+Home and death coordinates are stored for the current session and reset after reloading.
+
+-
+
+The home feature displays coordinates; it does not teleport you.
+
+-
+
+Some custom addon mobs may not be detected.
+
+BLOCKPILOT+ Navigate Smarter. Play Better.

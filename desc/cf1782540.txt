@@ -1,0 +1,105 @@
+# Citybuild Event Center
+
+Citybuild Event Center is a Minecraft Bedrock addon for Citybuild servers and Realms. It adds a complete event management system with an in-game announcement item and easy-to-use menus.
+
+## Features
+
+- Create, edit and delete events
+
+- View active, upcoming and completed events
+
+- Event categories such as Building, PvP, Quiz, Drop Event and Competition
+
+- Player participation system
+
+- Participant list
+
+- Event search and category filters
+
+- Teleport players to event coordinates
+
+- Support for the Overworld, Nether and End
+
+- Automatic countdown announcements at 30, 10 and 1 minute before an event
+
+- Automatic event start announcements
+
+- Three winner places with individual rewards
+
+- Participant rewards
+
+- Configurable scoreboard for money rewards
+
+- Pause, resume and cancel events
+
+- Winner and participation statistics
+
+- Recurring events
+
+- Automatic announcements when a new event is created
+
+- Admin management through the `admin` or `eventadmin` tag
+
+- Automatic join message for players
+
+- Automatic distribution of the Citybuild Event Center item
+
+## Permissions
+
+Players with the `admin` or `eventadmin` tag can manage events.
+
+Use this command to give a player admin permissions:
+
+```mcfunction
+
+/tag PlayerName add admin
+
+Money Scoreboard
+
+Create the default money scoreboard with:
+
+/scoreboard objectives add money dummy Money
+
+The scoreboard objective can be changed in the Citybuild Event Center menu under Scoreboard Settings.
+
+Item
+
+The addon includes the item:
+
+Citybuild Event Center
+
+You can give it manually with:
+
+/give PlayerName citybuild:event_center
+
+Minecraft Version
+
+This addon is made for:
+
+Minecraft Bedrock Edition 26.60
+
+Join Message
+
+When a player joins the server, the addon displays:
+
+-> Citybuild Event Center Mod <-
+
+_____ -> By Linus <- _____
+
+Installation
+
+1. Import the .mcaddon file into Minecraft Bedrock Edition.
+
+2. Activate both the Behavior Pack and Resource Pack in the world settings.
+
+3. Apply both packs to your Realm.
+
+4. Restart or reload the Realm.
+
+5. Give yourself the admin tag.
+
+6. Create the money scoreboard if your server uses money rewards.
+
+Credits
+
+Created by Linus.

@@ -1,0 +1,53 @@
+Preserved Meats
+
+Latest version: v1.18.3.
+
+A wilderness survival and homestead progression add-on for Minecraft Bedrock 1.26.60+.
+
+Preserved Meats turns a small camp into a working survival loop. Set a Home Anchor, place traps and mining collectors in the world, bring their finds home, then process them into much larger useful returns through butchery, smoking, salting, foraging, recycling, and refining.
+
+You can use this alongside normal farming / mining cycles but i designed it to mostly replace them through traps, mining collectors and foraging.
+
+The main loops
+
+- Hunting: place one trap per animal type away from camp; collect carcasses; skin or descale them; butcher them at the Butcher's Table; turn wild meat into strips, jerky, materials, and blessed food.
+- Foraging: use a Forager Totem to guide you to a wild crop stand 50100 blocks from Home. Fertilise the bundle, then process it at the Forager Table for a high yield of vanilla crops.
+- Mining: place a Prospector's Sluice beside ore or an Alluvial Silt Collector underwater. Wash the resulting material, then strike it at the Ore Sorting Table with the Prospector's Hammer to reveal ore materials.
+- Camp utilities: cook and dry on a Campfire Grill, boil Salt in the Pot Stand, make Cinders in the Recycler, draw renewable water from the Water Well, store supplies in a Wild Leather Backpack, and light/defend your camp with custom blocks and totems.
+
+Highlights
+
+- Six animal trap families with three upgrade tiers, bait, capacity, relocation/exhaustion, and a Camp Ledger for tracking and guidance.
+- Fully modelled carcasses displayed on the Butcher's Table, with distinct skinning/descaling and butchering stages.
+- Meat preservation: wild raw meat five raw strips dried strips jerky optional blessed jerky effects.
+- Player-owned Waypoint Totems and a Home Anchor used by traps, mining collectors, and foraging.
+- Creeper Ward, Food Blessing, and Item Blessing Totems.
+- Mining collectors, mineral washing, ore sorting, and a durable Prospector's Hammer.
+- Nitrate Tank, Super Fertiliser, Forager Table, and wheat, carrot, potato, beetroot, pumpkin, and melon harvest loops.
+- Waste Recycler, Cinders, renewable Water Well, lit/unlit barricades, custom fuel progression, and a 27-slot Wild Leather Backpack.
+
+Installation and required settings
+
+- Download and open the supplied .mcaddon file with Minecraft Bedrock Edition 1.26.60 or later.
+
+- In the target world's Add-Ons screen, activate both Preserved Meats BP and Preserved Meats RP.
+
+- go to experimental features and turn ON
+
+- Create or load the world and play. The Field Guide is given once to each player on their first join.
+
+No cheats, ticking areas, or Beta APIs are needed. The pack uses standard Script API and custom blocks.
+
+For the quickest start, craft a Waypoint Totem from four sticks, place it, name it, and set it as Home Anchor. Then craft the Camp Ledger from one Paper and one Stick.
+
+Compatibility and performance
+
+- Designed and tested for PC Minecraft Bedrock 1.26.60+.
+- Both packs must remain enabled together.
+- Traps and collectors use elapsed-time catch-up and do not keep distant chunks permanently loaded.
+- Each player owns their own waypoints and Home Anchor. Active traps and collectors are globally tracked by the Camp Ledger.
+- This release is best used in a new world or a backed-up existing world, as with any scripted Bedrock add-on.
+
+i personally play this on a nintendo switch so its pretty lightweight.
+
+Need help? See the included FAQ.md, or craft and use the in-game Preserved Meats Field

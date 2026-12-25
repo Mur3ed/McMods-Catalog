@@ -1,0 +1,209 @@
+Chest Loot Command
+
+Chest Loot Command is a customizable loot system that lets you create, configure, and manage randomized loot chests throughout your world.
+
+You can create different loot tables for different areas, choose what items can appear, control their rarity and quantity, customize equipment durability and enchantments, and assign those loot tables to physical chests.
+
+Commands
+
+/chestloot help
+
+If you ever get stuck, use this command to pop up a menu describing each command!
+
+/chestloot create <name>
+
+Creates a new ChestLoot table.
+
+Example:
+/chestloot create mychestloot
+
+After creating it, the ChestLoot editor opens automatically. From there, you can configure its items, equipment durability, and enchantment settings.
+
+/chestloot edit <name>
+
+Opens the editor for an existing ChestLoot table.
+
+You can:
+
+-
+
+Add new items
+
+-
+
+View the items currently in the table
+
+-
+
+Edit individual items
+
+-
+
+Remove items
+
+-
+
+Set equipment durability
+
+-
+
+Enable or disable random enchantments
+
+-
+
+Set the enchantment chance
+
+Example:
+/chestloot edit mychestloot
+
+/chestloot set <name>
+
+Assigns an existing ChestLoot table to the chest you are looking at.
+
+Example:
+/chestloot set mychestloot
+
+Once assigned, that chest will use the selected loot table when loot is generated.
+
+Double chests are supported, so a ChestLoot can be assigned to an entire double chest.
+
+/chestloot delete <name>
+
+Deletes an entire ChestLoot table.
+
+Any registered chests using that ChestLoot will also be removed from the ChestLoot system.
+
+Example:
+/chestloot delete mychestloot
+
+/chestloot roll <name>
+
+Immediately rerolls all registered chests using the specified ChestLoot table.
+
+Example:
+/chestloot roll mychestloot
+
+You can also use:
+
+/chestloot roll all
+
+This rerolls every registered ChestLoot chest in the world.
+
+ChestLoot temporarily loads each chest when needed instead of permanently keeping every chest's area loaded, helping reduce unnecessary world loading and ticking-area usage.
+
+/chestloot feedback <true|false>
+
+Controls whether ChestLoot sends update information to operators.
+
+Example:
+/chestloot feedback true
+
+When enabled, operators can receive useful information such as when chests are being updated or when invalid registered chests are removed.
+
+Adding Items
+
+Items can be added using the format:
+
+<itemid> <amount> <rarity>
+
+For example:
+
+diamond 1-5 rare
+
+or:
+
+gold_ingot 5-15 normal
+
+Multiple items can be added at once by separating them with commas:
+
+diamond 1-5 rare, gold_ingot 5-15 common, iron_ingot 3-10 normal
+
+Minecraft item IDs can be entered with or without the minecraft: prefix.
+
+For example:
+
+diamond
+
+and:
+
+minecraft:diamond
+
+both work.
+
+If an invalid item ID or invalid format is entered, ChestLoot rejects the addition instead of adding a broken item.
+
+Item Amounts
+
+The amount determines how many of that item are generated when the item appears.
+
+For example:
+
+gold_ingot 5-15 normal
+
+means the chest can generate anywhere from 5 to 15 gold ingots.
+
+The amount does not affect how likely the item is to appear.
+
+ChestLoot also separates generated quantities into multiple stacks and spreads them throughout the chest instead of putting everything into one slot.
+
+Rarities
+
+Rarity controls how likely an item is to appear at all.
+
+The current default chances are:
+
+-
+
+Very Common 90%
+
+-
+
+Common 70%
+
+-
+
+Normal 50%
+
+-
+
+Rare 25%
+
+-
+
+Very Rare 10%
+
+-
+
+Legendary 1%
+
+For example, if an emerald is set to Very Rare, it has a 10% chance to appear whenever the chest is generated.
+
+If it does appear, its configured amount is then rolled separately.
+
+This means a rare item can still give a large amount when it appears without becoming more common.
+
+Every item rolls independently, so a chest can contain many different items, only a few items, or potentially be empty.
+
+Equipment Durability
+
+ChestLoot can randomize the starting durability of equipment.
+
+The available settings are:
+
+-
+
+Very Low 115% durability remaining
+
+-
+
+Low 1535%
+
+-
+
+Medium 3565%
+
+-
+
+High 6585%
+
+-

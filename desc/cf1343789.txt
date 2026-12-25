@@ -1,0 +1,65 @@
+Before proceeding, some obvious things need to be said, at least to make clear that theyve already been stated:
+
+1 - This AddOns modifies certain Mobs, which may cause incompatibilities with other AddOns or Texture Packs that do the same with the same Mobs adjusted here;
+2 - This AddOns includes additional Mobs, but technically, they are variants of existing Mobs;
+3 - This AddOns works on the Official 1.21.100 version, but I cannot guarantee it will work on future versions or Betas;
+4 - This AddOns contains A LOT of information, please read it, not only for a better experience but also to avoid complaining about something that was already mentioned in this post;
+5 - This AddOns features systems and mechanics adapted to certain Game-Rules, such as "pvp" (a.k.a. "Friendly-Fire") and "mobgriefing";
+6 - This AddOns is focused on the Vanilla-Style, meaning there are no Realistic Models, HD Textures, or anything like that;
+7 - This AddOns includes details inspired by "A Minecraft Movie (2025)". For example, the Piglin-Brute has a Design referencing the character "General Chungus", Creepers can explode when taking Fire Damage (including Flame Arrows), and more;
+8 - This AddOns does not change all Mobs, only those I personally considered necessary/interesting to modify, according to my taste. In other words, I avoided relying on Fan-Theories such as "Endermen were once Humans" or "Ghasts are lost Souls". Instead, I treated each Mob, in development terms, simply as creatures;
+9 - For Design consistency and a better experience, this AddOns also changes the Textures of some Items and Blocks, and some Items include Attachables (in short: they use 3D Models when held/dress);
+10 - The Extension must be used together with the Original, as the Extension only replaces some things in the Original to be able to work in the version that the Extension was made for;
+
+11 - Watch this my YT-Video, it summarizes a lot about this AddOns: https://youtu.be/Irownki2goI?si=iLVQMwL86DC8kx2c
+12 - Error-Messages that do not interfere with AddOns:
+
+- "[Actor][error]-set_property requires appropriate Actor target";
+
+- "[Actor][error]-'reset_target' requires an appropriate entity target".
+
+- Mobs with Behavior edited only:
+
+- Sniffer: Its Loot-Table after sniffing was adjusted. Besides the plants it already finds, more Items were added, including "Beetroot", "Potato", "Carrot", "Coal", "Iron Nugget", "Gold Nugget", "Emerald", "Bone", "Diamond"(Obviously, Ores are the hardest drops to obtain from this Loot-Table, while plants remain the most common ones, as in Vanilla).
+
+- Mobs with Resources adjusted only:
+
+- Skeletons (Default, Stray, Wither & Bogged):
+
+- Pigs (Default & Piglin-Brute):
+
+NameTags: "Technoblade" (never dies) & "Midas" (JazzGhost).
+
+- Cows (Default & Mooshroom):
+
+- Endermite & Silverfish:
+
+- Bee:
+
+- Squids (Default & Glow):
+
+- Guardians (Default & Elder):
+
+- Chicken (& Chick):
+
+- Wither (this Design is a mix of Blaze and Wither-Skeleton):
+
+- Experience Orb (now it's 3D):
+
+- Mobs with both Resources & Behavior adjusted:
+
+- Sheep:
+
+This Mob had its AI polished. It now has climate variants (temperate, warm & cold), regenerates HP after eating Blocks naturally, and also regenerates HP over time (as long as it has more than 25% HP or is a Baby).
+
+- Rabbits (Default & Killer):
+
+These Mobs had their AI polished. They can lose their fear of players when fed at full HP (adults only, babies only via breeding). Breeding becomes available only after socialization, and they regenerate HP over time (as long as they have more than 25% HP or are babies).
+The Killer variant (a.k.a. "Killer-Bunny") appears "naturally" with a 1/100 chance when a rabbit spawns.
+The Killer-Bunny attacks Players, Wild Wolves, and Wild Foxes, has more HP than a regular rabbit, and its Baby version is very small (and somewhat rare), acting as the "Baby-Zombie" counterpart for rabbits.
+
+The Killer-Bunny is not attacked by other Mobs as long as the Killer loses a lot of HP.
+
+- Breeze:
+
+Thi

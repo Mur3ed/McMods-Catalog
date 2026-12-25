@@ -1,0 +1,29 @@
+The Bedrock edition of Warden Reborn. Every Warden that crawls out of the deep dark is replaced by the Abyssal Warden: a blind four-limbed boss with a long tentacle, a torn chest full of moving ribs and sculk light, new attacks and three phases. Same model, animations, textures and numbers as the Java mod.
+
+Behavior pack + resource pack, no experimental toggles needed (Minecraft 1.21.90 or newer).
+
+- It is blind. Like the vanilla Warden it builds anger per player from vibrations: steps, jumps, mining, placing blocks, opening chests and doors, hits, eating.
+
+- It attacks only when anger reaches 80. Sneaking makes no noise, so a careful player can walk past it.
+
+- Projectiles that land nearby anger the shooter. Hitting it makes you its target at once.
+
+- Without a target it walks to the last noise it heard, sniffs around, and slowly calms down.
+
+- 700 health, scaled up for every extra player nearby.
+
+- Slam with a shockwave, sonic boom, beam, echo pulse, sculk spikes, grasp, burrow and erupt, heavy leap, shrieker totems, soul harvest, tentacle lash and more.
+
+- Projectiles do much less damage, and one hit can take at most 8% of its health.
+
+- Its own music, fog and camera shake during the fight.
+
+At 70% and 35% health it roars, gets faster and unlocks new attacks.
+
+Abyssal Talon: a weapon with 11 damage that raises a line of sculk spikes on use. Plus echo shards and sculk catalysts.
+
+Type /scriptevent wardenreborn:help in chat. For example /scriptevent wardenreborn:config replaceVanillaWarden false or damageMultiplier 1.5. Settings are saved in the world. To find an Ancient City use the vanilla /locate structure ancient_city.
+
+Differences from the Java mod: Bedrock add-ons cannot draw custom shapes or recolor the boss bar, so effects are simpler and the boss bar is the vanilla one. The Java version (Forge, NeoForge, Fabric) is on the Warden Reborn page.
+
+Bugs, ideas, clips of you getting flattened by a slam: come to the JackTheDripper Community Discord.

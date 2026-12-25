@@ -1,0 +1,78 @@
+Your best gear says "Too Expensive!" at the anvil? Reset its anvil cost to zero and keep every enchantment on it.
+
+Why "Too Expensive!" happens
+
+Every anvil job adds a hidden "prior work penalty" to your item. The penalty roughly doubles each time, and once a job would cost 40 levels or more, the anvil refuses it completely. In vanilla, the only way to reset that penalty is a grindstone which strips all enchantments off your gear.
+
+What this add-on does
+
+It adds one item, the Repair Reset Charm. Use it, pick any piece of gear from a simple menu, and that item's anvil penalty is reset to zero as if it had never been worked on.
+
+Kept, exactly as they are:
+
+- All enchantments (including curses)
+
+- Custom name and lore
+
+- Current durability (damage stays the same this is not a repair)
+
+Reset:
+
+- The anvil work penalty, back to zero
+
+How to use
+
+- Craft a Repair Reset Charm (see recipe below).
+
+- Use the charm. A menu lists your supported gear inventory, hotbar, worn armor and off hand with enchantment counts and wear.
+
+- Pick one. Done: the charm is consumed and the item can go back to the anvil.
+
+If anything can't be copied perfectly, the reset aborts safely: your item is not changed and the charm is not consumed.
+
+Recipe
+
+Lapis Lazuli 4 (cross shape) + Bottle o' Enchanting 1 (center), on a crafting table.
+
+Grindstone vs. this charm
+
+Grindstone
+Repair Reset Charm
+
+Anvil penalty
+Reset to 0
+Reset to 0
+
+Enchantments
+All removed
+All kept
+
+Custom name
+Kept
+Kept
+
+Durability
+Unchanged
+Unchanged
+
+Good to know
+
+- This does not remove the anvil's 39-level limit, and it does not repair durability. It resets the accumulated penalty so normal anvil work becomes possible again.
+
+- Items that hold contents shulker boxes and bundles are not supported, because their contents can't be copied reliably with the stable Script API. The charm will refuse them (and won't be consumed).
+
+- Gear from other add-ons works when its data uses standard components; add-on-specific custom data may not carry over.
+
+- Works in multiplayer: the menu only ever lists your own items.
+
+FAQ
+
+Does it work on a completely maxed-out item?
+Yes that's exactly what it's for. The more enchantments it has, the more the reset is worth.
+
+Is it cheating?
+The charm costs a Bottle o' Enchanting and lapis to craft, anvil jobs still cost XP as usual, and nothing is repaired for free. It only removes the penalty build-up.
+
+Logo artwork created with AI assistance.
+
+More by LemuriaWitch: Mob Capture Cards (seal & carry any mob) / AI Robot | Modular Worker Robot / GachaRPG

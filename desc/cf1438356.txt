@@ -1,0 +1,183 @@
+A complete jobs and economy system for Minecraft Bedrock servers, Realms and SMPs. Players pick a profession in a clean menu and get paid for what they actually do in the world: mining, building, hunting, cooking, defending the base or running the country as President.
+
+Money is a regular Money scoreboard objective, so it works out of the box with shop, bank and rank add-ons. Built on the stable Script API for Minecraft Bedrock 1.26.60+ no Beta APIs, no experimental toggles.
+
+What's New in v2.1.0
+
+Soldier (community request!)
+
+Get paid for clearing hostile mobs and raids: zombies, skeletons, creepers, spiders, pillagers, witches, endermen, blazes, evokers and ravagers (60$).
+
+President (community request!)
+
+A unique seat only one President per world. Earns a state salary every minute while the term is active. Renew your shift to stay in office, or someone else takes the seat.
+
+Fixes
+
+- Workstation ownership is no longer lost after a restart on busy servers. The list used to stop saving after ~350 furnaces and crafting tables; now up to 800 stations are stored reliably.
+
+- Storage errors are reported in chat instead of failing silently.
+
+Previous updates
+
+- v2.0 15 professions (was 2), 5-level progression, 9 random economy events, anti-cheat with workstation ownership, Start Shift button, Salary Board, Job Guide and Job Stats, Minecraft 1.26.60, no Beta APIs, Vibrant Visuals compatible
+
+17 Professions
+
+Gather (break blocks)
+
+Profession
+Gets paid for
+
+Miner
+Stone and ores: coal, iron, gold, diamond, emerald
+
+Lumberjack
+Every type of log
+
+Farmer
+Crops, pumpkins and melons
+
+Excavator
+Dirt, sand, gravel, clay
+
+Nether Miner
+Quartz, nether gold, basalt, ancient debris
+
+Fisherman
+Kelp, sea pickles, coral
+
+Ice Worker
+Ice, packed ice, blue ice, snow
+
+Stonemason
+Cobblestone, andesite, tuff, deepslate
+
+Desert Hunter
+All sandstone types
+
+Cave Hunter
+Deepslate ores pay extra
+
+Explorer
+Rare blocks like soul sand and bamboo
+
+Fight
+
+Profession
+Gets paid for
+
+Hunter
+Cows, pigs, zombies, skeletons
+
+Soldier (new)
+Hostile and raid mobs up to 60$ per ravager
+
+Build & craft
+
+Profession
+Gets paid for
+
+Builder
+Placing planks, bricks, quartz
+
+Chef
+Cooking bread, steak, pumpkin pie
+
+Blacksmith
+Crafting iron and diamond gear the biggest payouts
+
+Govern
+
+Profession
+Gets paid for
+
+President (new)
+One per world, 30$ state salary every minute
+
+Features
+
+- Job Center GUI open it with an Amethyst Shard. Salary Board, Job Guide and Job Stats are built in.
+
+- 5-level progression every profession has its own XP curve; level 5 pays up to x1.5.
+
+- Shift system a shift lasts 4 hours; start a new one right from the menu.
+
+- Anti-cheat per-minute salary caps, craft cooldowns, and workstation ownership: Chef and Blacksmith earn only at their own furnaces, smokers and campfires.
+
+- Action bar payouts see every +$ right above the hotbar.
+
+- Scoreboard economy the Money objective is shared with other add-ons.
+
+Random economy events
+
+Every few minutes the economy can change for 8 minutes:
+
+Event
+Salary
+
+Economic Boom
+x1.5
+
+Gold Rush
+x1.35
+
+Happy Hour
+x1.25
+
+Tools Day
+x1.2
+
+Investor Support
+x1.15
+
+High Taxes
+x0.85
+
+Market Crash
+x0.8
+
+Storm Tax
+x0.75
+
+Bandit Raids
+x0.7
+
+How to Use
+
+- Hold an Amethyst Shard and use it the Job Center opens.
+
+- Press Get a Job and pick a profession.
+
+- Work! Do the actions listed in the Job Guide while your shift is active.
+
+- Level up, catch salary events and check Job Stats anytime.
+
+Server owners: every price, event and limit lives in one file scripts/config.js.
+
+Installation & Requirements
+
+- Open the .mcaddon Minecraft imports both packs.
+
+- Enable the Behavior Pack in your world (the Resource Pack attaches automatically).
+
+- Done no Beta APIs or experiments required.
+
+Requirement
+Details
+
+Game version
+Minecraft Bedrock 1.26.60 or newer
+
+Experiments
+None stable Script API only
+
+Multiplayer
+Realms, dedicated servers, LAN
+
+Vibrant Visuals
+Compatible
+
+FAQ
+
+It does not work in my world. Use v2.x on Minecraft 1.26.60+. Older files needed the "B

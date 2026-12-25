@@ -1,0 +1,138 @@
+Change trade profession, restock & move just in seconds
+
+How It Works
+
+Changing profession hold the job site block in your main hand while near a villager (within 3 blocks):
+
+Block to hold Profession
+
+Composter Farmer
+
+Barrel Fisherman
+
+Fletching Table Fletcher
+
+Lectern Librarian
+
+Cauldron Leatherworker
+
+Cartography Table Cartographer
+
+Smoker Butcher
+
+Loom Shepherd
+
+Blast Furnace Armorer
+
+Smithing Table Toolsmith
+
+Grindstone Weaponsmith
+
+cleric brewing_stand
+
+Mason stonecutter_block
+
+Restocking trades
+
+hold a Chest near a villager. A message confirms it worked.
+
+This add-on uses command like `/event entity @e[type=villager] minecraft:become_...`
+
+Transport Villager
+
+1. CATCH: hold a lead + sneak near villager
+
+2. Go to your destination
+
+4. RETRIVE: Hold a bed
+
+Detection logic (per tick):
+
+- Sneak + holding job site block change profession
+
+- Sneak + holding chest resupply trades
+
+- Sneak + holding Lead catch villager
+
+- Holding Bed release villager
+
+Features: 1.2.1v
+
+- Achivement Friendly
+
+- Transport Villager
+
+- Guide book given to new player. Or type "`/function guidebook`" to give everyone.
+
+- Minimum Version 1.20, Tested on 26.40 & 26.45 (v1.2)
+
+- works in any game modes.
+
+- Works on hardcore mode/world's.
+
+- Villager doesn't die during transport.
+
+- Villager transport doesn't work to multiple user at same time. (Only 1 user) Use `/function villager/transport_clear` to stop or clear current transport.
+
+- Restock may not work all time. (Game bug)
+
+- Made with 100% Command. So no worrying about addon breakage
+
+Modes:
+
+Main - Main mode.
+
+BETA - This is unstable and not recommended in multiplayer world. Many new features introduced. Most might not work properly.
+
+You can consider other addon:
+
+- villager+
+
+- Improved Trading With Villagers
+
+ChangeLogs
+
+---- v 1.3 ---- (upcoming, idk if possible )
+
+Name change "Villager Trade changer" "Villager utility"
+
+villager breed
+
+villager grow up
+
+using scripts
+
+on join (every time), guide.
+
+Player can gets, back the guide book back after they died.
+
+--- v 1.1 ---
+fixed profession not changing sheperd.
+added cleric, stone mason.
+only works in survival mode.
+detect sneak commands changed
+guide book given to new player. Or type "/function guidebook" to give everyone.
+Minimum Version 1.20. Tested on 1.21.124 & 1.26.10.
+Achievement still doesn't work.
+
+---- v1.2 -----
+
+Villager transport
+
+Achivement Friendly
+
+Fixed "shepherd" not changing job.
+
+Guide book updated.
+
+- - Now guide book give to new members. (old feature)
+
+- - Minimum Version 1.20.
+
+- - Tested on 26.40 (both creative & cheats off worlds)
+
+.....
+
+StoryTime
+
+Cheats like 'mob Griefing' Stops villager from changing profection. Now no worrying, install this and enjoy you game .

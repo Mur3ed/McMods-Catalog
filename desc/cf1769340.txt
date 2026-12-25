@@ -1,0 +1,24 @@
+# Bedrockmatika
+
+A hologram projection tool and web schematic editor for Minecraft Bedrock, heavily inspired by Java's Litematica.
+
+The main idea: **the server installs the add-on once**, while players can load their own schematics locally without needing admin access.
+
+### Features
+- **Hologram Projector:** Place the blueprint workbench in-game to render schematics layer by layer, rotate or move them, and track placed/missing materials.
+- **Web Studio & Converter:** View builds in 3D, edit blocks, create map art, or slice layers directly in your browser.
+- **Cross-edition Formats:** Imports `.litematic`, `.schem`, Java `.nbt`, and Bedrock `.mcstructure`.
+- **Creative Debug Stick:** Included for inspecting and tweaking supported block states.
+
+### How it works
+1. Install the **Bedrockmatika Shared Add-on** in your world or dedicated server.
+2. Go to the [Web Workshop](https://freezecatcrazygg-ux.github.io/bedrockmatika-site/) to import your schematic and download your personal resource pack.
+3. Activate the personal pack in your client's **Global Resources**.
+4. In-game, grab the blueprint workbench, paste the generated code, and start building.
+
+### Notes & Feedback
+- Java redstone/mechanics and certain block states don't translate 1:1 to Bedrock.
+- Realms haven't been tested yet. If you try running it there, let me know how it goes.
+- Found a bug? Drop a comment with your Minecraft version, platform/device, and steps to reproduce.
+
+[Open Web Studio & Guide](https://freezecatcrazygg-ux.github.io/bedrockmatika-site/)

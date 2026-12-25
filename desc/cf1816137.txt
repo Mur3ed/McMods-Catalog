@@ -1,0 +1,105 @@
+Inspired by these great creators, be sure to check them out -
+
+- Xione's Anime Characters Add-on.
+
+- Nipa's Waifu Party Add-on.
+
+- CaveCraft's Ultimate Health & Damage Indicator Counter.
+
+- Texture Pack Used in Pictures: The Sayori Totem 3D chibi texture you see is NOT MINE, and was made by NeBux's Chibi Totem texture pack I use it as my personal global resource pack, their work is not mine and is solely theirs and is not included within my addon, if you want - be sure to check them out!
+
+- All their links will be provided down below at the end.
+
+This add-on as a standalone is achievement friendly. If you use it with other add-ons or minecraft conditions that disables achievements it will not override that.
+
+\\\_Also the MIT License applies solely to the original code and assets created by Axiomatinous. Character names, likenesses, and audio belong to their respective copyright holders (Team Salvato, Hoyoverse, Type-Moon, etc.) and are used strictly under their non-commercial Fan Content Guidelines.\\\_
+
+--- Now, on to the actual add-on ---
+
+This add-on adds in a build-in Minecraft Health and Damage indicator, a reputation system that will affect your gameplay and certain interactions. 30 Characters with their unique quirks from some of my most favourite franchises. And a few new armor, items and weapons.
+
+Health and Damage Indicator
+
+This can be set and modified or even turned off in the behavior pack settings. As is shown in the image below.
+
+Potential spoilers starting from here!
+
+Reputation System
+
+(PS: When testing use with cheats on: "/scriptevent rep:set **" where ** are the desired reputation.)
+
+Each and every player starts with a reputation of 60 when joining the world for the first time. You can see your current reputation as well as what it currently does using the following command:
+
+/doki:rep
+
+This command does not require cheats to be enabled! And can be used by anyone. Your reputation will also generally flash on top of your hotbar when it changes.
+
+Reputation tiers and their effects:
+
+- (1-27) Distrusted: No trading. You can't recruit custom mobs. Iron golems and protective entities within 24 blocks go after you on sight. No passive rep gain from time passing. Although some individuals may not care about reputation.
+
+- (28-40) Wary: Trading is back, and the more innocent characters can be recruited. Golems and guardians calm down.
+
+- (41-55) Neutral: No bonuses or penalties, and you can tame anything. Normal minecraft gameplay.
+
+- (56-70) Friendly: Your first hit on an innocent/normal character is forgiven by them, they won't attack you. Rep decays by -1 every 3 days.
+
+- (71-85) Trusted: Your first hit on a strong passive entity and protective mobs is forgiven by them too, except iron golem cuz they salty. Rep decays by -1 every day.
+
+- (86-100) Hero: You get a permanent Hero of the Village effect (+1 level).
+
+Entities Unaffected by Rep-
+
+Jingliu, Blade, Gilgamesh, Tartaglia, Madam Herta, Monika, Ruan Mei, "The Blade".
+
+Increasing and decreasing reputation:
+
+Gains
+
+- Trade: +1
+
+- Recruit a civilian doki: +10
+
+- Recruit Furina: +70
+
+- Win a raid: +10
+
+- Cure a zombie villager: +5
+
+- Killing a strong enemy: +5
+
+- Every 10 monsters killed: +1
+
+- Every 5 illagers killed: +1
+
+Losses
+
+- Hit a golem or guardian: -1
+
+- Hit a villager: -2
+
+- Hit a civilian: -3
+
+- Kill a golem or guardian: -35
+
+- Kill a villager: -25
+
+- Kill a civilian: -30
+
+- Kill a baby animal: -3
+
+- Dying: -5
+
+- A civilian or villager dies near you (32 blocks): -3
+
+- Recruiting Tartaglia: -10
+
+New Items
+
+The Jade Collection
+
+Can be crafted with emeralds with the usual tool and armor recipes.
+
+Info:
+
+The armor is as strong as iron but with the special effects of reducing incoming attacks by 1% for every damage up to 40%, hence it's a soft burst damage protector. The tools are the fastest tools and the sword does +9 pts of damage. The spear reloads quick and has high velocity multiplier, they also have the highest base durability compared to vanilla equ

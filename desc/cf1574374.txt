@@ -1,0 +1,49 @@
+ExplosiveC4 Addon - Tactical Explosives & Defusal
+
+Bring tactical warfare and explosive traps to your Minecraft Bedrock world. This addon introduces remote-detonated explosives, a custom linking system, and a defusal mechanic perfect for PvP or just blowing things up with friends.
+
+Key features include:
+
+- C4 Explosive: A placeable, multidirectional explosive block.
+
+- Remote Detonator: Link multiple C4s and detonate them all at once from a safe distance.
+
+- Defusal Wirecutters: 4 tiers of wirecutters (Iron, Gold, Diamond, Netherite) to defuse enemy C4s with varying success rates.
+
+- Advanced Tracking: C4s will explode even if they are inside a chest, dropped on the ground as an item, or inside another player's inventory.
+
+- Survival Friendly: Fully craftable with custom crafting recipes.
+
+- Creative Inventory Integration: Neatly organized in the Creative menu with custom categories.
+
+- Multi-language: Supports English, Spanish, and Portuguese.
+
+To use the system, place a C4 on any surface. Hold the Detonator, sneak (crouch), and interact with the C4 to link it. An ID will be assigned to your detonator. You can link as many C4s as you want to the same detonator. Use the Detonator to trigger all linked C4s simultaneously.
+
+A linked C4 remains active even if it is picked up. You can place an active C4 inside a chest, drop it on the ground, or put it in another player's inventory. When the detonator is used, the C4 will explode wherever it is located. If the active C4 is in your own inventory when you press your detonator, it will not harm you.
+
+If you find an enemy's active C4, do not break it by hand. If a non-owner tries to break an active C4 normally, it will instantly detonate. To safely remove it, you must use Wirecutters. Breaking the C4 with wirecutters has a specific success rate based on the tier:
+
+- Iron Wirecutters: 40% Chance to defuse.
+
+- Gold Wirecutters: 50% Chance to defuse.
+
+- Diamond Wirecutters: 70% Chance to defuse.
+
+- Netherite Wirecutters: 90% Chance to defuse.
+
+If you succeed, the C4 drops safely. If you fail, it will detonate. The player who originally placed the C4 can safely pick it up without using wirecutters.
+
+Everything is craftable in survival mode:
+
+- C4 Explosive: 3 TNT (Top row), 3 Clay Balls (Middle row), 3 Redstone Dust (Bottom row). Yields 2 C4.
+
+- Detonator: 1 Iron Ingot, 1 Stone Button, 1 Redstone Dust (Vertical line).
+
+- Wirecutters: 2 Ingots or Gems (Iron, Gold, Diamond, or Netherite) and 1 Stick.
+
+Experimental Features:
+
+- Beta APIs
+
+- Custom Creator Features

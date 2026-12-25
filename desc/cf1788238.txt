@@ -1,0 +1,45 @@
+Break a Lucky Block and find out: 22 good outcomes, 16 bad ones and 10 jokes, one real custom block with its own art. Stable Script API, no experiments. Made for Realms, dedicated servers and local worlds; tested on the dedicated server, not yet on a real Realm.
+
+What it does
+
+- Craft a Lucky Block with 8 gold ingots around a dropper, or find one on the surface of land generated after you add the pack.
+
+- Good: diamonds, emeralds, showers of iron and gold, the Lucky Blade, Pick and Bow, armour, golden apples, a totem, elytra (rare), a netherite ingot (rare), XP, buffs, a treasure chest, a tamed wolf, an iron golem, a gold statue.
+
+- Bad: TNT, a charged creeper, lightning, creepers, zombies, skeletons, silverfish, witches, curses, blindness, fire, hunger, a falling anvil, cobwebs, a glass cage, a pit under your feet.
+
+- Funny: chicken rain, fake TNT, "Totally a Diamond", a pumpkin hat, a moon jump, fireworks, a rainbow tower, a flower ring, Sir Oinks the pig, and absolutely nothing.
+
+- About half are good, 30% bad, 20% funny. After 3 bad ones in a row the next is always good.
+
+- Outcomes never replace chests or builds: structures only fill air and small plants, and the pit stops at anything that isn't natural ground.
+
+- Silk Touch picks the block up with no outcome. An explosion drops it.
+
+- /lucky shows how to get one and how many you've opened. Operators: /luckygive, /luckylist, /luckytest name, /luckyroll.
+
+- Operators change any setting in game with /luckyconfig (numbers, booleans as 1 or 0) or /luckyconfigtext, saved in the world; they also sit at the top of scripts/main.js: goodPercent, badPercent, funnyPercent, pityAfterBad, allowExplosions, allowBlockChanges, allowMobs, dropWhenExploded, announce, announceToAll, workInCreative.
+
+The block's art is our own, drawn by a script. It uses no Mojang texture.
+
+Tested
+
+On the official Bedrock Dedicated Server 1.26.61:
+
+- 63 checks with simulated players in a Beta-APIs test world (the add-on itself uses no beta API): all 48 outcomes one at a time, each doing what it says, 30 real block breaks, Silk Touch, an explosion, creative mode, the bad-luck rule, the switches, and outcomes leaving chests alone.
+
+- 77 checks with real network clients in a world with no experiments and cheats off, shared with the other packs of this batch: the commands, operator-only checks, settings from the game and the console, and settings and player data surviving a restart and /reload. After the run, level.dat still shows cheats off and no experiment ever used.
+
+- 10 checks with real clients and all 16 of our Bedrock packs in one world.
+
+- The block, its recipe and its texture pack all reach a real network client, and a split of 30,000 rolls came out at 50, 30, 20.
+
+- On a default world, 4 Lucky Blocks turned up in about 43 chunks, with no experiment recorded in level.dat.
+
+Not tested: a real Realm, or a real phone, console or PC client. Nobody has seen the block's texture on a screen yet, crafted it in a real crafting table, or broken one by hand: simulated players did the breaking, and the recipe was only seen arriving at a client. No achievement was earned in a test; the tag means level.dat shows no experiment and cheats off.
+
+Install: open the .mcaddon, then add the behaviour pack to your world; the texture pack comes with it. Needs Minecraft 1.21.100 or newer; it has only been run on 1.26.61. Licence: MIT.
+
+Not affiliated with Mojang or Microsoft.
+
+More free tools: actuallyop.com

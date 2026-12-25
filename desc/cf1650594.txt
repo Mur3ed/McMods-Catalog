@@ -1,0 +1,87 @@
+RequillerLOG - Anti Combat Log
+
+Stop players from escaping fights by leaving your Minecraft Bedrock server!
+
+RequillerLOG detects when a player disconnects during combat and punishes them when they rejoin.
+
+Features
+
+-
+
+Combat Tagging: Players are tagged when they take damage from another player.
+
+-
+
+15-Second Combat Timer: Players remain in combat for 15 seconds.
+
+-
+
+Combat Logout Detection: Detects players who disconnect while in combat.
+
+-
+
+Inventory Drop: Drops the combat logger's inventory at their logout location when Keep Inventory is disabled.
+
+-
+
+Armor and Offhand Support: Includes equipped armor and offhand items.
+
+-
+
+Death on Rejoin: Combat loggers are killed when they reconnect.
+
+-
+
+Projectile Detection: Detects player attackers using projectiles.
+
+-
+
+Kill Reset: Removes the combat tag when a player gets a kill.
+
+-
+
+Persistent Punishments: Pending punishments are saved using world dynamic properties.
+
+How It Works
+
+-
+
+A player enters combat after taking damage from another player.
+
+-
+
+The player receives the Incombat tag.
+
+-
+
+A 15-second countdown begins.
+
+-
+
+If the player disconnects during combat, their inventory is captured and dropped.
+
+-
+
+When they reconnect, their inventory is cleared and they are killed.
+
+Compatibility
+
+-
+
+Minecraft Bedrock Edition 1.26.60+
+
+-
+
+Bedrock Dedicated Server (BDS)
+
+-
+
+Minecraft Worlds
+
+Important
+
+For inventory drops to work, disable Keep Inventory:
+
+/gamerule keepinventory false
+
+Created by SYPPROOF

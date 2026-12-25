@@ -1,0 +1,69 @@
+ENABLE BETA APIs
+
+Turn ON the "Beta APIs" experiment in your world settings, or the add-on will NOT work!
+
+The Shooting Star (Mega Edition) StellarRemote v5.3.0
+
+Changelog
+
+v5.3.0 (current)
+
+- Cutscenes no longer flicker. The cutscene picture now sits on the always-on HUD instead of the title, which the game kept rebuilding.
+
+- Smoother playback: the next part of each cutscene is preloaded before it's needed, so there are no late or frozen frames.
+
+- Lighter on RAM: cutscenes now play at 20 fps with smaller frame strips, cutting the pack from about 129 MB to 83 MB of textures. Better for iPad and low-RAM devices.
+
+- Cutscenes always clear properly: the picture is removed at the end of every cutscene, when you leave a dimension and when you join the world, so it can never get stuck on screen.
+
+- Cutscene FPS setting is now 10, 15 or 20 (smoothest, default). The 30 fps option was removed.
+
+v5.2.4
+
+- The cutscene player keeps time with the real clock, so a lagged tick never makes a cutscene drift.
+
+- The next frame strip is drawn underneath the playing one, so strips never flash black while loading.
+
+- Cutscene FPS setting (10, 15, 20, 30) with the resolution setting removed.
+
+Orbital skills, cinematic cutscenes and dimensions, all from one Stellar Remote.
+
+Open the Stellar Remote, pick a skill, set radius, damage and speed, and call down cosmic destruction. Most skills open with a cinematic cutscene, and you can turn cutscenes off at any time.
+
+Skills
+
+- SS-01 Railgun: the cutscene flies from Earth past the planets and the galaxy to the station, then back down the beam. Hits with a 100100 circular blast.
+
+- Gungnir: the spear of Jupiter.
+
+- Seven Stars: seven strikes from the sky.
+
+- Tesseract: a 200200 destruction zone.
+
+- Gravitia: a gravity strike that sends players to the Gravitia dimension.
+
+- Quasar: a blinding quasar beam.
+
+- Halley: no cutscene. The sky turns to space and a comet comes down in-world, never anchored to the camera.
+
+- Meridian: no damage to the overworld. It sends players into an infinite squares dimension.
+
+- TON 618: a black hole drop with a cinematic cutscene, a black void with a white grid, then a giant explosion and a crater back in the real world.
+
+Menu and settings
+
+- Clean white Stellar Remote panel with skill list, toggles and radius, damage and speed sliders.
+
+- Cutscene on or off.
+
+- Cutscene FPS: 10, 15 or 20 (default 20), for smoother play on low-RAM devices.
+
+- Leave dimension now button below all skills. It is the only way back from Gravitia and Meridian.
+
+Requirements
+
+- Minecraft Bedrock, latest version.
+
+- Beta APIs experiment must be ON (needed for the custom dimensions).
+
+- Tested on iPad.

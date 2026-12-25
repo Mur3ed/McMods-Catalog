@@ -1,0 +1,51 @@
+Heat System
+
+Temperature survival for Bedrock. The Nether and fire raise your temperature, and water and snow lower it. Ignore it and you burn. Freeze and you slow down.
+
+The temperature bar
+
+An action bar above the hotbar shows your temperature in degrees and the zone name: FREEZING, COOL, WARM, HOT, BURNING, INFERNO. The color shifts as you heat up or cool down.
+
+Zones and effects
+
+- Nether and fire raise temperature. Being on fire raises it faster.
+
+- Water cools you fast with a fizz sound. Standing on snow or ice cools you gently.
+
+- At 60 degrees you get hungry. At 80 you burn for 1 damage per second. At 100 the INFERNO warning appears and you take 2 damage per second.
+
+- At 20 degrees you slow down. At 10, with cold damage turned on, you start taking freeze damage.
+
+- The Overworld pulls your temperature back toward normal over time.
+
+Staying alive
+
+- Fire Resistance blocks all heat gain while the potion is active.
+
+- Wear two or more leather or chainmail pieces for a cooling bonus. The addon checks the armor you actually wear now, not your inventory.
+
+- Jump into water or stand on snow to cool down.
+
+The Heat Core
+
+You get a Heat Core on join. It survives death, and a new one is handed over if you lose it. Tap it to open the menu: the first page shows your temperature, the bar, and a switch for the whole system. Choose settings opens four toggles and two speed sliders, saved per player. Craft another with a Blaze Rod and a Snowball; the version 1 rod still works.
+
+Stats
+
+Tap with a Book for the numbers page: overheats, cooldowns, freezes, max temperature, and heat and cold damage taken. Episodes count once per entry, not once per second.
+
+Good to know
+
+- No experiments needed. This build runs on the stable Script API 2.3.0, the same version as our other packs.
+
+- One .mcaddon with two packs: the behavior pack and a small resource pack for the Heat Core texture. Import it and turn both on.
+
+- Updating from 1.0.0 keeps your temperature, your settings, and your max temperature and damage totals. Version 1 counted its stats every second you stood in a zone, so those inflated numbers are not carried over.
+
+Install: one .mcaddon file with two packs. Import it, turn both on. Minecraft Bedrock 1.21.120 and newer.
+
+Made by Racing Raftaar
+
+AI Disclaimer
+
+Cover and gallery screenshots on this page may have been created or enhanced with AI tools.

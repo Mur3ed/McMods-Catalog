@@ -1,0 +1,92 @@
+Grab a metal detector, sweep the fields, follow the beep and dig up lost treasure.
+
+Detectorist adds real metal detecting to Minecraft Bedrock. Every chunk of the Overworld hides a few buried finds: rusty nails, old coins, lost rings, pocket watches, ancient brooches and even meteorites. Hold a detector, listen to the beep get faster and higher, and when the screen says DIG HERE!, dig the block under your feet.
+
+Features
+
+- 3 metal detectors with real progression
+
+- Copper Metal Detector: hears shallow finds up to 6 blocks away.
+
+- Iron Metal Detector: hears deeper finds up to 9 blocks away and shows their depth.
+
+- Meteor Metal Detector: hears everything up to 14 blocks away and shows the rarity before you dig. Made from meteorite fragments you dig up yourself!
+
+- Signal bar and beeps: a live signal bar on screen and a beep that speeds up and rises in pitch as you get closer.
+
+- 12 collectible finds in 5 rarities (Junk, Common, Uncommon, Rare, Epic), plus vanilla loot (iron and gold nuggets, flint, bones, emeralds and diamonds).
+
+- Terrain matters: beaches and deserts hide more rings, coins and doubloons. Gravel and clay hide more meteorites.
+
+- Detectorist's Logbook: your rank, your total finds, a collection page with every item you discovered (and the ones still missing), and a field guide.
+
+- Ranks: Novice, Hobbyist, Seasoned Detectorist, Expert, Master Detectorist and Legend of the Field. Each new rank gives you XP levels.
+
+- Collector appraisal: sell your finds to a collector from the logbook for experience points.
+
+- Fields refresh: every 5 in-game days, new finds settle into the ground, so detecting never runs out.
+
+- Detector wear and repair: detectors slowly wear out while you hold them. Repair them on an anvil with copper, iron or meteorite fragments.
+
+- Smelting: melt junk into iron nuggets and old copper coins into copper ingots.
+
+- English and French translations.
+
+- No experimental toggles needed. Made for survival, single player and multiplayer.
+
+Crafting
+
+Item
+Recipe
+
+Copper Metal Detector
+3 copper ingots (bottom row), 1 stick (middle), 1 redstone (top)
+
+Iron Metal Detector
+3 iron ingots, 1 redstone, 1 Copper Metal Detector
+
+Meteor Metal Detector
+4 meteorite fragments, 1 amethyst shard, 1 Iron Metal Detector
+
+Detectorist's Logbook
+1 book + 1 copper ingot (shapeless)
+
+How to play
+
+- Craft a Copper Metal Detector and hold it.
+
+- Walk on grass, dirt, sand or gravel. Watch the signal bar.
+
+- Follow the beep. When it says DIG HERE!, dig the block under your feet.
+
+- Pick up your find. New items are added to your logbook and give you XP.
+
+Installation
+
+- Download Detectorist-1.0.0.mcaddon.
+
+- Open it (double-click on Windows, or "Open with Minecraft" on mobile). Minecraft imports both packs.
+
+- In your world settings, activate Detectorist BP in Behavior Packs (the resource pack is added automatically).
+
+- Play!
+
+Compatibility
+
+- Minecraft Bedrock 1.21.80 or newer (uses the stable Script API @minecraft/server 2.0.0, no experiments).
+
+- Any platform that can import add-ons (Windows, Android, iOS, consoles).
+
+- Does not replace any vanilla file, so it should combine well with other add-ons.
+
+License
+
+MIT. You can include it in your own modpack or map: please credit Detectorist and link back to this page.
+
+Notes
+
+- The images on this page are illustrations made from the add-on's own textures, not in-game screenshots.
+
+- Made with AI help (code, textures and text), tested on Bedrock Dedicated Server 1.26.70.
+
+- Admins can type /scriptevent detectorist:probe to print each player's detector state to the server log.

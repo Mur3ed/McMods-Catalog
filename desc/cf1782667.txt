@@ -1,0 +1,49 @@
+Totem Works in Void
+
+Let your totem defy the void!
+
+Falling into the void no longer means your Totem of Undying is useless. With this add-on, a totem held in your main hand or offhand activates when void damage would kill yougiving you precious time to attempt an escape.
+
+How it works
+
+When you take lethal void damage, the add-on consumes one held totem and grants:
+
+- One red heart of health.
+
+- Two golden absorption hearts.
+
+- Regeneration II and Fire Resistance for 40 seconds.
+
+- Absorption for 5 seconds.
+
+- A totem activation sound, particles, and a custom on-screen animation.
+
+If both hands hold a totem, the offhand totem takes priority. Nonlethal void damage does not consume a totem.
+
+A second chancenot a teleport
+
+The add-on does not teleport you to safety or stop you from falling. Void damage continues after activation, so you still need a way out!
+
+Totems must be held to activate. Totems stored elsewhere in your inventory are not used or automatically moved into your hands.
+
+Requirements
+
+- Minecraft Bedrock 26.10 or later, with stable Script API 2.6.0 support.
+
+- Enable both the included Behavior Pack and Resource Pack.
+
+- No cheats or experimental toggles required.
+
+Compatibility
+
+- Works in Survival and Adventure modes.
+
+- Only changes protection against void damage; ordinary damage remains handled by the game.
+
+- Supports the vanilla Totem of Undying.
+
+- Resource packs that modify the HUD or title display may conflict with the custom activation animation.
+
+Achievements
+
+Designed to be achievement-friendly, using stable APIs without requiring cheats, experiments, or changes to world eligibility settings.

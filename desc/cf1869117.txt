@@ -1,0 +1,22 @@
+OneHit Harvest
+OneHit Harvest is a Minecraft Bedrock add-on that lets you break one block and have the rest follow. A pickaxe takes a whole ore vein, an axe fells an entire tree, shears clear leaves and wool, and a hoe harvests and replants grown crops. It supports Fortune, Silk Touch and Unbreaking, never breaks your tool mid-chain, and gives each player a sneak + right-click menu to toggle modes and send drops straight to the inventory.
+
+- Vein Miner: a pickaxe breaks the whole connected ore vein or ancient debris, including deepslate ores.
+
+- Tree Chopper: an axe fells the entire tree, and the leaves then fall off gradually.
+
+- Shear Miner: shears clear connected leaves, same-colour wool, cobweb, vines, glow lichen and hanging roots.
+
+- Crop Harvester: a hoe harvests all grown crops nearby and replants them.
+
+- Enchantment support: Fortune, Silk Touch and Unbreaking work on every chained block.
+
+- XP from ores: so Mending works too.
+
+- Tool safety: chained blocks use durability, but a chain never breaks your tool.
+
+- Listens for block breaks: the script watches every block you break and checks which tool you're holding (pickaxe, axe, shears or hoe) and what block it was.
+
+- Finds the connected blocks: if the tool and block match (ore with a pickaxe, log with an axe, leaves or wool with shears, grown crop with a hoe), it searches outward from that block for neighbours of the same kind, up to a limit (64 for veins, 150 for trees, 128 for shears).
+
+- Breaks them in small batches: each block drops loot as if you mined it yourself, so Fortune and Silk Touch apply, and the tool loses durability but never breaks. Trees then drop their leaves gradually, and crops get replanted.

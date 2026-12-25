@@ -1,0 +1,73 @@
+TC Hammer v1.2.0
+
+Excavate larger mining areas with TC Hammer. Craft 16 tiered hammers with unique 3D designs and distinct impact effects in Minecraft Bedrock.
+
+Features
+
+- 16 Unique Hammers: Plane and Cube variants with excavation sizes from 33 to 1010.
+
+- Redesigned 3D Models: Each hammer has its own appearance, material palette, and matching inventory icon.
+
+- Impact Effects: Distinct particles and shockwaves scaled to the excavation size.
+
+- Tiered Audio: Material-based hit and block-break feedback.
+
+- Control Wrench: Adjust mining settings with an updated 3D control tool.
+
+- No Experimental Toggles: Uses stable Script APIs.
+
+PLANE HAMMERS (flat mining planes)
+
+-
+Iron Plane Hammer (3x3) Heavy Stun (4s CD). Every hit bludgeons the target with crushing force, inflicting Slowness V and Weakness III for 3 seconds. A reliable duelist opener that keeps fast mobs in place.
+
+-
+Copper Plane Hammer (4x4) Shield Breaker (5s CD). Each strike deals 6 bonus armor-piercing damage with massive knockback, staggering shielded enemies and breaking their guard rhythm.
+
+-
+Golden Plane Hammer (5x5) Armor Shatter (passive). Every attack sears through all protection with 4 pure magic damage and Weakness II for 5 seconds. Armor means nothing to this hammer.
+
+-
+Diamond Plane Hammer (6x6) Obsidian Cleaver (passive). Bites through Obsidian and Crying Obsidian at full stride with no slowdown the fortress-breaker's choice.
+
+-
+Netherite Plane Hammer (7x7) Seismic Slam (6s CD). On hit, discharges a sonic shockwave dealing 10 area damage and launching every hostile within 6 blocks off their feet.
+
+-
+Runic Plane Hammer (8x8) Charged Whirlwind (10s CD, Sneak + Swing/Use). Conjures a 360 runic storm dealing 14 damage and blasting enemies 8 blocks away. Best used when surrounded.
+
+-
+Meteor Plane Hammer (9x9) Meteor Smash (8s CD, land from a fall). Nullifies all fall damage on landing and converts the impact into an explosive shockwave scaling with fall height (up to ~30 damage, 7-block radius). Jump high, land hard.
+
+-
+Titan Plane Hammer (10x10) Titan Cataclysm (15s CD, Sneak + Swing or land from a fall). The wrath of titans: 22+ damage across 12 blocks with Slowness IV and Weakness IV for 5 seconds. The ultimate crowd-eraser of the Plane line.
+
+CUBE HAMMERS (volumetric mining cubes)
+
+-
+Lava Cube Hammer (3x3x3) Lava Quench (passive). Instantly solidifies neighboring lava into Obsidian while you mine, so pockets of magma become floors instead of funerals.
+
+-
+Bedrock Cube Hammer (4x4x4) Bedrock Stance (passive, hold in main hand). Grants permanent Resistance and halves all fall and explosion damage. The tank's mining companion.
+
+-
+Magma Cube Hammer (5x5x5) Magma Flare (passive). Auto-grants Fire Resistance when ignited and sets everything it strikes ablaze for 8 seconds. Fight fire with a hotter fire.
+
+-
+Kinetic Cube Hammer (6x6x6) Kinetic Surge (5s CD, sprint attack). Channels full sprint momentum into one devastating blow: 8 bonus damage with extreme knockback that sends mobs flying.
+
+-
+Seismic Cube Hammer (7x7x7) Seismic Sonar (20s CD, Sneak + Swing/Use). Emits a subterranean ping across 16 blocks, outlining every valuable hidden ore through walls for 10 seconds. Never miss diamonds again.
+
+-
+Spawner Cube Hammer (8x8x8) Spawner Extraction (passive, requires Silk Touch). Shatters Monster Spawners yet drops the cage itself intact, ready to be rebuilt at home.
+
+-
+Singularity Mallet (9x9x9) Gravity Well (25s CD, Sneak + Swing/Use). Tears open a 5-second black hole that drags in all mobs within 12 blocks and grinds them with magic damage. Crowd control at cosmic scale.
+
+-
+Omega Tremor Hammer (10x10x10) Omega Tremor Core (25s CD, Sneak + Swing/Use, permanent fall immunity). A three-act apocalypse on a burning rune circle: an opening blast with caster wards, a rising spiral shockwave, a final 14-block annihilation wave with lightning then 5 seconds of aftershocks that finish whatever is left standing.
+
+1.2.0 Changes since 1.1.0
+
+- Added 3D dropped/held hammer model

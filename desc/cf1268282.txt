@@ -1,0 +1,61 @@
+Item Remover
+
+Item Remover is a performance-focused addon for Minecraft Bedrock Edition that automatically manages dropped items to reduce lag while keeping gameplay fair and survival-friendly.
+
+The addon is built using the official Bedrock Script API (Stable) and does not require Experimental or Beta APIs.
+
+Achievements remain fully enabled.
+
+Core Features
+
+- Achievement Friendly no Experimental / Beta APIs required
+
+- Safe for survival gameplay
+
+- Works on Singleplayer, Multiplayer, and Realms
+
+- In-game configuration with no commands
+
+Intelligent Item Management
+
+- Automatic removal of dropped items based on lifetime
+
+- Safe item merging (only identical items are merged)
+
+- Item lifetime is preserved after merging
+
+- Lag-aware scanning to minimize performance impact
+
+- Whitelisted items are never removed or merged
+
+In-Game Control
+
+The addon includes an Item Manager Wrench that allows administrators to:
+
+- Adjust item lifetime and merge behavior
+
+- Manage item whitelist
+
+- Monitor dropped item count
+
+- Perform emergency cleanup actions
+
+All settings are managed in-game and saved automatically.
+
+Installation
+
+- Download and import the addon
+
+- Join the world no experimental features required
+
+- The Item Manager Wrench is provided automatically
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.90+
+
+- Achievement Friendly
+
+- Realm and server safe
+
+Item Remover helps keep your world clean, performant, and fully compatible with achievements.

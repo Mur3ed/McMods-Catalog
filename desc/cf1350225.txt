@@ -1,0 +1,57 @@
+Note: this is not a horror add-on. It doesn't aim to scare you; it adds the Wendigo to Minecraft as a tough night-time creature, along with useful gear made from what it drops. It has some eerie touches, but the focus is the creature, the fight and the rewards.
+
+The Wendigo system contains the curse progression, items, armor, decoration and behaviors that create a tense risk/reward loop. Players who eat human flesh slowly advance a corruption meter that ultimately summons their personal Wendigo at night. Defeating the Wendigo yields materials to craft powerful "Wendigo" bone armor and survivability items.
+
+The addon includes:
+
+- Wendigo (Entity) - a tall, gaunt, deer-headed creature that stalks its marked player at night. Hostile, with 900 health across four phases, and dangerous at close range. It can climb walls to reach you, grab players, and it hides during the day.
+
+- Human Flesh (Item) - a consumable similar to rotten flesh that increases the corruption counter. Sourcing is balanced: players drop a few pieces on death.
+
+- Wendigo Loot - Wendigo Skull (~33% chance), Wendigo Bones (3-5), and a Wendigo Heart (12.5% chance). Bones craft armor; Heart is a rare offhand item.
+
+- Wendigo Bone Armor Set (Chest/Legs/Boots) - crafted from wendigo bones + leather; full set grants the Night Hunter bonus: night vision at night, a small speed buff at night, particles, and enhanced abilities in darkness.
+
+- Curse Progression & Stages - eating flesh raises the counter; stages trigger audio/visual effects and gameplay changes (whispers -> stalking -> marked). At the final stage the Wendigo will be summoned to hunt the player at night.
+
+- Cure Mechanic - defeating your marked Wendigo clears your curse.
+
+Drops & crafting
+
+- Wendigo Skull (~33% chance) - wearable helmet; can also be crafted into a trophy block (Skull + 2 Iron Nuggets + 2 Iron Ingots).
+
+- Wendigo Bones (3-5 per kill) - used with leather to craft the Wendigo Chestplate, Leggings and Boots. You can also turn 1 Wendigo Bone + 5 Bones + Soul Sand into 4 more.
+
+- Wendigo Heart (12.5% chance) - rare offhand item that gives you constant saturation while held.
+
+- Human Flesh - sometimes dropped by players and villagers, and found in Wendigo statue chests.
+
+Armor set
+
+- Full set detection grants Night Hunter: night vision during night, speed boost at night, unique particles and sounds, and other optional bonuses like increased damage in darkness. Works only at night by default, but causes hunger.
+
+Death & balance
+
+- On player death, 0-3 Human Flesh drops. This keeps temptation in the loop and propagates the curse in multiplayer.
+
+- The Wendigo is high risk: high damage and special effects, with drops and crafting costs meant to balance its threat.
+
+What's new in 2.1
+
+- The Wendigo has double the health (900) and four combat phases.
+
+- Stronger, faster attacks, and it turns to fight you when you hit it.
+
+- It now climbs walls, and the old explosion attack was removed.
+
+- More varied stalking: each Wendigo can rush, watch, rest after a hunt, or skip a night.
+
+- New signs that it's nearby: footprints, killed animals, and a still figure in the distance that vanishes when you look at it.
+
+- New animations: breathing, head twitches, staring, eating and death.
+
+- It no longer visibly slides across the screen when it teleports.
+
+- Fixes to hiding, movement and targeting.
+
+See you in Greyscale ;P

@@ -1,0 +1,133 @@
+Bell of Tracking
+
+The Illagers are out there. Now you can find them.
+
+Have you ever heard the sound of a nearby Pillager patrol but had no idea where they were coming from? Or perhaps you are searching for an Illager but cannot seem to find one?
+
+Bell of Tracking transforms the vanilla Minecraft bell into a tracking device that helps you detect nearby Illagers and discover their exact locations.
+
+Instead of wandering around hoping to encounter them, simply use a bell to scan your surroundings. The addon will identify the nearest Illager and provide useful information to help you locate it.
+
+No custom items, complicated commands, or additional resource packs are required. Everything works with Minecraft's original bell.
+
+Features
+
+1. Track Illagers Using a Vanilla Bell
+
+Use the original Minecraft bell to search for nearby Illagers.
+
+There are two ways to activate the tracking system:
+
+Method 1: Interact with a Placed Bell
+
+Simply click or tap a bell that has been placed in the world. The bell will perform a tracking scan while retaining its normal vanilla ringing behavior.
+
+Method 2: Hold a Bell in Your Hand
+
+Keep a bell in your main hand and use either of these methods:
+
+- Hold the use button for approximately 1 second.
+
+- Hold the sneak button for approximately 1 second.
+
+A charging progress bar will appear while the tracking system is preparing to scan. Once the charge is complete, the bell activates automatically.
+
+2. Detailed Illager Detection
+
+The addon searches for nearby Illagers and identifies the closest target.
+
+Supported entities include:
+
+- Pillager
+
+- Vindicator
+
+- Evoker
+
+- Illusioner
+
+- Ravager
+
+The tracking system also searches entities belonging to the Illager family automatically.
+
+3. Exact Location Information
+
+Once an Illager has been detected, you will receive useful information about your target:
+
+- Entity Name: Identifies the detected Illager.
+
+- Coordinates: Displays its exact X, Y, and Z position.
+
+- Distance: Shows how far away the target is.
+
+- Compass Direction: Indicates whether the target is North, South, East, West, or a diagonal direction.
+
+- Relative Direction: Tells you whether the target is ahead, behind, or to either side of you.
+
+- Height Difference: Indicates whether the target is above, below, or approximately at your current height.
+
+- Nearby Illager Count: Shows how many Illagers were detected within the search radius.
+
+All tracking information is displayed directly in chat.
+
+4. Particle Tracking Trail
+
+After successfully detecting an Illager, a short trail of End Rod particles appears in the direction of the target.
+
+This provides an additional visual hint, helping you determine which direction to explore.
+
+5. Large Detection Radius
+
+Bell of Tracking can search for Illagers within a radius of up to 256 blocks.
+
+The system searches loaded terrain in your current dimension, allowing you to detect distant threats without having to approach them first.
+
+6. Built-in Cooldown System
+
+To prevent excessive scanning, each player has an independent tracking cooldown of 2 seconds.
+
+The addon also includes a charging system to distinguish intentional bell usage from ordinary interactions.
+
+How to Use
+
+Placed Bell
+
+- Place a vanilla bell anywhere in your world.
+
+- Interact with the bell.
+
+- Wait for the tracking results.
+
+- Follow the coordinates and directional information to find the nearest Illager.
+
+Held Bell
+
+- Obtain a vanilla bell.
+
+- Hold it in your main hand.
+
+- Hold the use button or sneak button for approximately 1 second.
+
+- Wait for the tracking scan to complete.
+
+- Check the chat and action bar for your target's location.
+
+Compatibility
+
+- Minecraft Bedrock Edition.
+
+- Minimum supported version: 1.21.0.
+
+- Behavior Pack with Script API.
+
+- Uses the vanilla Minecraft bell.
+
+- No custom items or resource pack required.
+
+Important Information
+
+- The maximum tracking radius is 256 blocks.
+
+- Only entities in loaded terrain can be detected.
+
+- Tracking is limited to the player's current di

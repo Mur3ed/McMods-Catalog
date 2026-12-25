@@ -1,0 +1,13 @@
+Abin Monster adds Goblins, Gnolls, and dangerous spiders to Minecraft Bedrock. Each creature has its own appearance, animations, sounds, and combat style. Goblins can shoot arrows, throw bombs, heal allies, or charge into battle; Gnolls fight with axes, bows, and spears; and the spiders can poison, trap, or rush their targets. Some monsters spawn naturally in the Overworld, making exploration more challenging.
+
+The addon defines 27 entities: 19 combat mobs and 8 supporting entities used for projectiles, bombs, webs, and visual effects. The combat mobs include 4 Goblins, 12 Gnollsthree classes with four variants eachand 3 spiders.
+
+**Basic stats:** Goblin Warrior has 50 HP, Goblin Assassin 30 HP, Goblin Archer 35 HP, and Goblin Shaman 45 HP. Gnoll Axe has 70 HP, Gnoll Archer 55 HP, and Gnoll Spear 65 HP; each Gnoll class has four variants with the same stats. Toxin Spider, Flying Spider, and Shadow Spider each have 90 HP. Base movement speed is 0.25 for most Goblins, 0.28 for the Assassin, and 0.20 for Gnolls and spiders. Target detection ranges are 40 blocks for Goblins, 35 for Gnoll Axe and Spear, 16 for Gnoll Archer, and 20 for spiders.
+
+All 19 combat mobs have unique combat abilities. The Goblin Warrior uses a heavy slam and shield charge. The Assassin teleports, stabs, and slashes. The Archer fires arrows and throws bombs. The Shaman shoots fireballs and heals nearby Goblins. Gnoll Axe swings its weapon, causes bleeding, and can block attacks; Gnoll Archer shoots arrows and occasional volleys; Gnoll Spear attacks with its weapon and performs a charging lunge. Toxin Spider poisons targets, shoots webs, and creates poisonous areas. Flying Spider attacks with its wings or lunges at enemies. Shadow Spider teleports, strikes from the shadows, and can create illusions.
+
+HP values are the maximum health specified in the addon files. The script begins the death sequence when a mob reaches 10 HP, and actual damage may also vary based on the targets health.
+
+Link discord:https://discord.gg/CdjYgGN85d
+
+Link Youtube:https://www.youtube.com/@Nova_Sky_004

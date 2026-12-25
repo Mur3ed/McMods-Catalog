@@ -1,0 +1,26 @@
+Diamond Detector Smart Survival Scanner (v1.4)
+
+Diamond Detector is a balanced, survival-friendly handheld electronic scanner for Minecraft Bedrock Edition. It helps you track nearby Diamond Ore and Deepslate Diamond Ore within a 20-block radius through solid blockswithout X-Ray, coordinates, or directional arrows that spoil the thrill of mining.
+
+Key Features
+- 7-Tier Signal Precision: Detects the nearest Diamond Ore or Deepslate Diamond Ore within 20 blocks across 7 progressive signal levels (VERY LOW, LOW, MEDIUM, VERY MEDIUM, HIGH, VERY HIGH, and CRITICAL!) with dynamic digital bars and escalating electronic beeps.
+- Smart Proximity Tracking (CLOSER (+) / FARTHER (-)): Compares every step to your previous position so you immediately know whether you are heading in the right directionwithout revealing exact coordinates.
+- Toggleable Vertical Level Hint: Shows whether the nearest ore is ABOVE YOU, LEVEL, or BELOW YOU (can be toggled ON/OFF anytime in the device menu for a stricter challenge).
+- Motion-Aware Scanning & Auto-Idle Battery Saver: Scans every 1 second while you are moving, enters IDLE (SAVING) lock when you stand still with 0% battery drain and no repetitive sound spam, and uses only 1% battery per 3 active movement scans.
+- Free Instant Vein Re-Scan: Breaking a Diamond Ore block triggers a free instant scan (0% battery cost) to update your signal immediately.
+- Zero-Waste Redstone Charging: Restores battery using Redstone Dust (1 Dust = 10%) and caps usage automatically so you never waste extra Redstone.
+- Offhand & Minimap Compatible: Works in your Offhand while mining with a pickaxe with zero hand-bobbing, plus a toggle between the Top-Right Digital HUD and a compact ActionBar mode.
+
+Crafting Recipe (Crafting Table)
+- Top Row: Iron Ingot - Glass - Iron Ingot
+- Middle Row: Redstone Dust - Compass - Redstone Dust
+- Bottom Row: Iron Ingot - Diamond - Iron Ingot
+
+How to Use
+1. Use: Power the scanner ON (ACTIVE) or OFF (STANDBY).
+2. Sneak + Use: Open the Charging & Settings Menu to recharge with Redstone Dust, toggle the Elevation Hint, or switch between Digital HUD and ActionBar mode.
+3. Offhand Mining: Turn the detector ON in your main hand, then move it to your Offhand to keep scanning while mining.
+
+Installation
+1. Download the .mcaddon file and open it with Minecraft Bedrock Edition.
+2. Activate both the Behavior Pack and Resource Pack in your world settings (no Experimental Toggles required).

@@ -1,0 +1,112 @@
+HYPER VEIN MINER
+
+Mine smarter. Mine faster. Mine entire veins!
+
+Hyper Vein Miner is an advanced Minecraft Bedrock addon that automatically mines connected ore veins when you break an ore with a compatible pickaxe.
+
+HYPER VEIN MINING
+
+Break one ore and Hyper Vein Miner automatically detects and mines the connected blocks of the same type.
+
+Fast BFS-based vein detection
+6-directional vein searching
+Up to 64 blocks per vein by default
+Optimized for large veins
+No unnecessary world scanning
+
+SUPPORTED ORES
+
+Coal Iron Copper Gold Redstone Lapis Lazuli
+Diamond Emerald Nether Gold Nether Quartz Ancient Debris
+
+Includes both normal and deepslate variants wherever applicable.
+
+PICKAXE SUPPORT
+
+Hyper Vein Miner works with:
+
+Wooden Pickaxe
+Stone Pickaxe
+Iron Pickaxe
+Golden Pickaxe
+Diamond Pickaxe
+Netherite Pickaxe
+
+Normal Minecraft mining requirements are respected.
+
+VANILLA ENCHANTMENT SUPPORT
+
+Hyper Vein Miner is designed to work naturally with your existing tool enchantments.
+
+Silk Touch Preserve block drops just like normal mining.
+Fortune Keep Fortune-compatible ore drops.
+Unbreaking Respect normal tool durability behavior.
+
+SMART DURABILITY SYSTEM
+
+Your pickaxe isn't treated like an unlimited tool. Hyper Vein Miner carefully handles durability while mining multiple blocks.
+
+Proper durability usage
+Unbreaking support
+Stops when the tool can no longer continue
+Prevents durability corruption
+
+AUTO COLLECT
+
+Collected drops are automatically sent directly into your inventory whenever possible.
+
+If your inventory is full, remaining items are safely dropped near you instead of being deleted.
+
+XP SUPPORT
+
+Ore experience is handled carefully to keep your mining experience as close to vanilla Minecraft as possible.
+
+XP support
+Fortune compatibility
+Silk Touch compatibility
+No unnecessary XP duplication
+
+NO DUPLICATE DROPS
+
+Every vein block is processed only once.
+
+Hyper Vein Miner is designed to prevent duplicate items, duplicate XP and repeated processing of the same block.
+
+PERFORMANCE OPTIMIZED
+
+Built with an optimized Breadth-First Search (BFS) system to efficiently detect connected veins while keeping unnecessary processing to a minimum.
+
+The default 64-block limit helps keep mining fast and protects performance, especially on mobile devices and multiplayer worlds.
+
+MULTIPLAYER READY
+
+Every player has completely independent vein-mining processing.
+
+Multiplayer compatible
+Realms compatible
+Player-specific processing
+No cross-player drop duplication
+
+SURVIVAL FRIENDLY
+
+Designed to integrate naturally into normal Minecraft gameplay without commands, scoreboards, ticking areas or external services.
+
+No complicated setup. Just equip your pickaxe and start mining.
+
+EASY TO CONFIGURE
+
+The maximum vein size is configurable, making it easy to customize Hyper Vein Miner for different gameplay styles and servers.
+
+BUILT FOR THE FUTURE
+
+Hyper Vein Miner is built with an expandable system, making it easy to add more compatible blocks and features in future updates.
+
+WHY HYPER VEIN MINER?
+
+Mine less. Collect more. Waste less time.
+
+Whether you're mining for diamonds, collecting ancient debris or simply clearing a huge ore vein, Hyper Vein Miner makes mining faster while keeping the experience smooth and familiar.
+
+BREAK ONE. MINE THE VEIN.
+
+Created by Naman Studios

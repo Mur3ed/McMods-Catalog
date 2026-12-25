@@ -1,0 +1,145 @@
+Hart Elytra Races
+
+Build your course. Take flight. Beat the clock.
+
+Turn your Minecraft Bedrock world into an aerial racing playground with Hart Elytra Races, a complete course-building and time-trial addon from HartMods.
+
+Design challenging flight paths, launch from elevated platforms, fly through glowing checkpoints, and compete for the fastest time. Whether you're creating a quick obstacle course for friends or an elaborate race across your server, Hart Elytra Races gives you the tools to build and manage it.
+
+Features
+
+Build Your Own Elytra Courses
+
+- Ring Builders Create aerial checkpoints with adjustable heights and North/South or East/West orientations.
+
+- Track and Final Rings Link checkpoints into an ordered course with a dedicated finish.
+
+- Pass-Through Rings Ring frames don't block flight. Only crossing the intended center counts.
+
+- Automatic Checkpoint Ordering Remove a checkpoint and the remaining sequence updates automatically.
+
+- Custom Launch Podium Generate a 77 elevated starting platform complete with ladder and launch control.
+
+Race Against the Clock
+
+- Three-Second Countdown Get ready before every launch.
+
+- Practice Mode Race against the clock without affecting saved records.
+
+- Competitive Mode Complete timed runs and establish personal bests.
+
+- Course Leaderboards See the fastest recorded players for the current course layout.
+
+- Persistent Records Personal bests and course configurations survive normal world restarts.
+
+- Checkpoint Validation Fly through checkpoints in sequence while gliding with your Elytra. Skipped checkpoints don't count.
+
+Course Ownership & Management
+
+- The player who places the Start Builder owns the course.
+
+- Owners can assign trusted players to help maintain courses.
+
+- Trusted maintainers can modify supported course settings without dismantling the owner's Builders.
+
+- Course owners can enable Practice, Competitive, both, or neither.
+
+- Managed course structures include protections against normal unauthorized breaking.
+
+Survival-Friendly
+
+Both Builder blocks have crafting recipes using standard Minecraft resources. No Creative mode or commands are required to build a course.
+
+Getting Started
+
+-
+
+Craft a Start Builder and place it where your course should begin.
+
+-
+
+Configure your course name, platform elevation, and launch direction.
+
+-
+
+Craft Ring Builders and place them along your intended flight path.
+
+-
+
+Configure each ring's height, orientation, and checkpoint type.
+
+-
+
+Link the rings to your course and designate a Final Ring.
+
+-
+
+Equip your Elytra, bring fireworks, climb to the launch platform, and start racing!
+
+Crafting Recipes
+
+Ring Builder
+
+- Four Glass Panes corners
+
+- Four Copper Ingots edges
+
+- One Ender Pearl center
+
+Start Builder
+
+- Four Stone Bricks corners
+
+- Four Iron Ingots edges
+
+- One Clock center
+
+Operators may also obtain the blocks with:
+
+/give @s hartelytra:start_builder 1
+
+/give @s hartelytra:ring_builder 1
+
+Installation
+
+Minecraft Bedrock 1.26.60 series
+
+Single-player / Bedrock Client
+
+-
+
+Download HartElytraRaces-1.0.0.mcaddon.
+
+-
+
+Open the file with Minecraft Bedrock.
+
+-
+
+Activate both the Behavior Pack and Resource Pack in your world.
+
+-
+
+Enter the world and start building.
+
+Bedrock Dedicated Server (BDS)
+
+The source archive includes ready-named server pack folders:
+
+- behavior_packs/HartElytraRaces_BP
+
+- resource_packs/HartElytraRaces_RP
+
+Install the folders and register both packs using their manifest UUIDs and version numbers.
+
+Always back up an existing world before adding or updating an addon.
+
+Hart Elytra Races includes the addon metadata required for compatibility with achievements-enabled worlds. Cheats and other world settings may still affect achievement eligibility.
+
+i Important Notes
+
+- Racers provide their own Elytra and fireworks.
+
+- Competitive times are based on server ticks; heavy server lag may affect timing accuracy.
+
+- Leaderboards represent provisional records for a particular course layout. They are not verified cross-serve

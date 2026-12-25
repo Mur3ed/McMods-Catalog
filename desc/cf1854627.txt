@@ -1,0 +1,27 @@
+SepWorks Hotbar Note
+
+Your own reminder, always in sight. Set a personal note that stays above your hotbar /sepworks:note get more torches and it keeps showing while you play. Operators can also post one line everyone sees with /sepworks:noteall. One script, no experiments, achievements stay on.
+
+What it does
+
+- Your note: /sepworks:note followed by words sets the line above your hotbar. With no words it shows your current note. Up to 100 characters by default.
+
+- Clear it: /sepworks:noteclear removes your note.
+
+- Hide it: /sepworks:notehide hides the note without losing it run it again to bring it back.
+
+- Server notice: operators use /sepworks:noteall to set one line every player sees above the hotbar (with no words it removes the notice). Your own note still shows under it.
+
+- Settings: operators tune it in-game with /sepworks:noteconfig (numbers) and /sepworks:noteconfigtext (words): how often the note refreshes, the longest note allowed, and whether the server notice comes first. Settings are saved in the world.
+
+Compatibility
+
+- Minecraft Bedrock 1.21.100+ (game versions 26.50 and 26.60).
+
+- Script API only no Beta APIs, no experiments, achievements stay on.
+
+- Works in single player, Realms and servers. Each player keeps their own note.
+
+Changelog v1.0.0
+
+- First SepWorks release: personal hotbar note, hide/show, server-wide notice for operators, in-game settings. Note length limit raised to 100 characters.

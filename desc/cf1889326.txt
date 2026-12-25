@@ -1,0 +1,85 @@
+Item Speedrun
+
+Race to find or craft a random item as fast as you can!
+
+How it works
+
+Open the Speedrun Menu (nether star) and tap Start Run. A random item is picked and shows up in your last hotbar slot. Find or craft it before the clock runs out, then move on to the next one.
+
+Features
+
+Timer, points and streaks
+
+Hints that give a new clue each time, with a small time penalty (off by default)
+
+Difficulty levels from easy to all items, including an uncommon tier
+
+Run modes: single item, item sets, time attack and entire inventory
+
+World options: Nether items, End items, Nether-only and End-only runs, and seed lock for repeatable runs
+
+Leaderboard split by category and difficulty
+
+Solo and Multiplayer modes
+
+Parties: invite friends, run together, and every player gets leaderboard credit. Hosts can kick players, hand over the host role or disband the party, and guests can leave any time. Parties disband automatically if only one player is left.
+
+Built-in tutorial and help menu
+
+Getting started
+
+1. Install the add-on and enable both packs on your world.
+
+2. Join the world. You'll get a Speedrun Menu item.
+
+3. Tap Help, then Tutorial for a step-by-step guide.
+
+Commands
+
+Everything is in the menu, but commands also work with cheats on. Use /scriptevent speedrun:help to see them all.
+
+All commands use /scriptevent (cheats on) and match the add-on's own help list.
+
+Run
+
+/scriptevent speedrun:menu gets the Speedrun Menu item and opens it
+
+/scriptevent speedrun:start [easy|medium|uncommon|hard|all] begins a run
+
+/scriptevent speedrun:stop ends the run
+
+/scriptevent speedrun:hint gives the next hint, with a small time penalty
+
+Settings
+
+/scriptevent speedrun:mode [single|set3|set5|set10|set15|set20|timeattack|inventory] sets the run mode
+
+/scriptevent speedrun:seed <number|off> locks the item order
+
+/scriptevent speedrun:scope [normal|nether|end] picks normal, Nether-only or End-only items
+
+/scriptevent speedrun:nether [on|off] includes Nether items
+
+/scriptevent speedrun:end [on|off] includes End items
+
+/scriptevent speedrun:assist [on|off] turns hints on or off (off by default)
+
+/scriptevent speedrun:hints <0-20> sets how many hints are allowed per run (default 3)
+
+Multiplayer
+
+/scriptevent speedrun:play [solo|multi] [all] switches Solo or Multiplayer, and all switches every player
+
+/scriptevent speedrun:leave leaves your party
+
+/scriptevent speedrun:disband disbands your party (host only)
+
+Info
+
+/scriptevent speedrun:top [item|attack|inventory|nether|end|ow_nether|ow_end|ow_nether_end] [difficulty] shows the leaderboard
+
+/scriptevent speedrun:tutorial opens the tutorial
+
+/scriptevent speedrun:help shows this list in chat
+
+Everything here is also in the Speedrun Menu, so players don't need commands.

@@ -1,0 +1,51 @@
+Experience Next-Gen Visuals with Xtreme Mods: FSR 1.0 for Minecraft Bedrock
+
+Are you tired of choosing between beautiful graphics and a smooth frame rate? Xtreme Mods presents a breakthrough in mobile gaming optimization: the FSR 1.0 Rendering Pipeline. Built specifically for Minecraft Bedrock, this mod integrates cutting-edge spatial upscaling technology to ensure your game runs faster than ever without sacrificing the details you love.
+
+Whether you are exploring massive jungle biomes or building complex redstone machines, our FSR 1.0 implementation uses an advanced single-pass spatial upscaling algorithm to provide high-quality edges and reduced shimmering, even on mid-range hardware.
+
+The Two Phases of Performance
+
+To give you total control over your gaming experience, this mod features a dual-phase system. You can switch between these modes depending on your device's power and your personal preference:
+
+Phase 1: FSR Quality
+
+* The Goal: Striking the perfect balance between "Eye Candy" and performance.
+
+* How it Works: This phase renders the game at a slightly lower internal resolution and then uses the FSR 1.0 algorithm to upscale it back to your native screen size.
+
+* Best For: Players who want to keep their worlds looking sharp and crisp while gaining a stable FPS boost. It effectively removes the "blurry" look typically associated with lower-resolution mobile gaming.
+
+Phase 2: FSR Performance
+
+* The Goal: Absolute maximum frame rates for the smoothest gameplay possible.
+
+* How it Works: This phase drops the internal rendering resolution further, allowing your GPU to breathe. The FSR upscaler then works overtime to reconstruct the image, keeping the UI sharp while pushing your FPS to its limit.
+
+* Best For: Competitive PvP, massive multiplayer servers, or older devices that struggle to maintain 60 FPS in dense areas.
+
+Key Features
+
+* Sahils Optimized Pipeline: A custom-coded rendering path designed to minimize input lag and maximize GPU efficiency.
+
+* No Ghosting: Unlike temporal upscaling, FSR 1.0s spatial approach ensures there are no "smearing" artifacts behind moving objectsperfect for fast-paced Minecraft movement.
+
+* Universal Compatibility: Designed to work across a wide range of Android and iOS devices.
+
+* Battery Friendly: By reducing the load on your hardware, your device stays cooler and your battery lasts longer during extended gaming sessions.
+
+How to Install
+
+* Download the .mcpack from the official Xtreme Mods page or CurseForge
+
+* Import it into Minecraft Bedrock.
+
+* Apply the pack in your Global Resources.
+
+* Click the "Cogs" icon (Settings) on the pack to toggle between Quality and Performance phases.
+
+* Restart your game to let the new pipeline initialize.
+
+Join the Xtreme Mods community and stop letting lag hold back your creativity. Download the FSR 1.0 Mod today and see Minecraft in a whole new light!
+
+Developed by Sahil | Part of the Xtreme Mods Performance Series

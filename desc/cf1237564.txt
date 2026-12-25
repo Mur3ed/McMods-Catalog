@@ -1,0 +1,118 @@
+Introduction
+
+Note: This add-on is not actively maintained by me. Luckily, it's a stable add-on, and is unlikely to break for years down the line (As per Minecraft's official documentation). That being said, don't expect any updates to it. Feel free to ask any questions about how the add-on is structured if you want to make changes yourself.
+
+If you're looking for right click detection, scroll down to auc2.
+
+This is a stable addon, it shouldn't require an update to remain compatible with new Minecraft versions. This means it also doesn't require any experimental toggles.
+
+I make it a priority to not break commands if it's not necessary. You can find the list of breaking changes here.
+
+Do you find yourself wishing Bedrock could do with more commands?
+
+Well then you've come to the right place!
+
+This pack adds a bunch of commands to Bedrock, ranging from playing music for only one player to completely seamless right-click detection (works with controllers and touch controls too!)
+
+Examples
+
+To show you what is possible with this pack, I have some premade examples.
+
+With the pack installed, do any of the following commands:
+
+/function extendedcommands/examples/countdown
+/function extendedcommands/examples/wind_push
+/function extendedcommands/examples/horror
+
+Do not use any of these example commands on your world/server as a substitute for your own. They can be changed/deleted without notice.
+
+Auxillary Features
+
+ECS also tracks a few things via scoreboard:
+
+- Entity Health
+
+- Player Deaths
+
+- Player Kills
+
+The full list is as follows:
+
+ecs:health
+ecs:deaths
+ecs:max_render_distance
+ecs:blocks_broken
+ecs:blocks_placed
+ecs:combined_total_kills
+ecs:pvp_total_kills
+ecs:pve_total_kills
+ecs:combined_melee_kills
+ecs:pvp_melee_kills
+ecs:pve_melee_kills
+ecs:combined_ranged_kills
+ecs:pvp_ranged_kills
+ecs:pve_ranged_kills
+ecs:combined_magic_kills
+ecs:pve_magic_kills
+ecs:pvp_magic_kills
+ecs:pvp_deaths
+
+Player information is also tracked via tags:
+
+ecs:is_sneaking
+ecs:is_jumping
+ecs:device_pc
+ecs:device_console
+ecs:device_mobile
+ecs:input_keyboard
+ecs:input_gamepad
+ecs:input_motion_controller
+ecs:input_touch
+
+List of all Commands
+
+Not everything is possible with this addon. See here for an incomplete list of things it cannot do.
+
+Make use of the /execute as command to do these commands on other players. The commands here do not have selectors themselves.
+
+All the commands here must be called via /scriptevent, each will have an unique identifier and a namespace, which is ecs / cmd.
+
+For commands that accept commands themselves, do not put the slash in front of the command inside.
+
+playmusic
+
+This command has the exact same syntax as /music, but the difference being it only affects the music of one player.
+
+Syntax: /scriptevent ecs:playmusic <trackName: string> [volume: number] [fadeSeconds: number] [repeat: true|false]
+
+Example: /scriptevent ecs:playmusic music.game.credits 1 2 true
+
+This plays the credits track for the player that executed the command after fading for 2 seconds. It will play at volume 1 and repeat after it's done.
+
+stopmusic
+
+Stops the music track that is currently playing for the player that executes it.
+
+It stops abruptly, so I recommend you use playmusic and fade to another track instead.
+
+Syntax: /scriptevent ecs:stopmusic
+
+scoreboardname
+
+Only use this on scoreboard objectives that only have players, otherwise the score will be wiped.
+
+This is because the command, in the background, deletes the scoreboard and replaces it with a new one.
+
+Syntax: /scriptevent ecs:scoreboardname <scoreboardId: string> <newScoreboardName: string>
+
+Example: /scriptevent ecs:scoreboardname ecs:combined_total_kills Highest Kills
+
+This sets the display name of ecs:combined_total_kills to "Highest Kills".
+
+Since this is a dangerous command, use it on a test scoreboard every Minecraft update before using it on your actual scoreboards.
+
+scale
+
+This command changes the size of some entities, most don't work. I've tested it with cats and rabbits.
+
+Not

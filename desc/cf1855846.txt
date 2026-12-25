@@ -1,0 +1,87 @@
+Citizen Passport | ID Cards, Licenses & Police Terminal
+
+Bring real roleplay identity to your world! Citizen Passport adds craftable Citizen ID Cards, full character dossiers, weapon & driver's licenses, city visas, wanted levels, and a built-in Police & Moderation Terminal to Minecraft Bedrock.
+
+Works on Minecraft Bedrock 1.26.60+ using 100% stable Script API no Beta APIs, no experimental toggles. Compatible with singleplayer, LAN, Dedicated Servers (BDS), and Realms.
+
+Features
+
+- Custom Citizen ID Card (passport:id_card) dedicated custom item with pixel-art icon; does not overwrite or conflict with vanilla compasses
+
+- Easy Survival Crafting 1 Paper + 1 Gold Nugget in the crafting table or 22 inventory (with recipe book unlock)
+
+- Deep Citizen Dossier Full Name, Callsign, Gender, Birth Year / Age, 9 Professions, City / Settlement, Blood Type, Special Features, auto-generated Serial (UA-XXXXXX), and Issue Date
+
+- Present Nearby broadcast your passport summary, licenses, visas, and wanted status to players within 12 blocks with sound effects
+
+- Player-to-Player Inspection right-click / tap another player with your ID Card to inspect their passport on the spot
+
+- Police & Staff Terminal built-in moderation UI for operators (permissionLevel >= 2) or players tagged admin, police, staff, or moderator
+
+- Weapon Licenses (Class A / B / C) & Driver's Licenses (Cat. A / B / C / D / F)
+
+- Wanted System (15 Stars) set wanted levels and charges with offense history, alert sounds, and one-click clearance
+
+- Settlement Visas stamp and revoke RESIDENT, VISITOR, and WORK visas for cities and bases
+
+- Document Confiscation confiscate or restore passports (ACTIVE / SUSPENDED / CONFISCATED); confiscated passports cannot be edited or revoked by the owner
+
+- 4 Languages Out of the Box English (en_US), Ukrainian (uk_UA), Polish (pl_PL), and Spanish (es_ES), automatically matching each player's game language
+
+Crafting
+
+Shapeless recipe (works in a 33 crafting table or 22 player inventory):
+
+- 1 Paper + 1 Gold Nugget 1 Citizen Passport (passport:id_card)
+
+Controls & Commands
+
+Action
+How to use
+
+Open your passport / register
+Use (right-click / tap) the Citizen Passport item
+
+Inspect another player
+Use the Citizen Passport item on another player
+
+Open menu via command
+/scriptevent passport:open (or /scriptevent pass:menu)
+
+Open Police Terminal (staff)
+Admin button in passport menu, or /scriptevent passport:admin
+
+Grant staff access
+/tag <player> add police (or admin, staff, moderator)
+
+Installation & Requirements
+
+- Download Citizen_Passport_v1.0.8.mcaddon from the Files tab and open it Minecraft imports both packs.
+
+- Enable Citizen Passport (BP) and Citizen Passport (RP) in your world settings.
+
+- Updating from an older version? Remove the old packs in Settings Storage first (your players' saved passports remain safe in world Dynamic Properties).
+
+Requirement
+Details
+
+Game version
+Minecraft Bedrock 1.26.60 or newer
+
+Experiments
+None (0 toggles, no Beta APIs)
+
+Script API
+@minecraft/server 2.7.0, @minecraft/server-ui 2.1.0
+
+Multiplayer
+Singleplayer, LAN, Dedicated Servers (BDS), Realms
+
+Vibrant Visuals
+Compatible
+
+Community
+
+Beta builds, bug reports and voting on new features:
+
+Found a bug or have an idea? Leave a comment updates are driven by your feedback.

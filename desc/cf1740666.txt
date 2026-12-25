@@ -1,0 +1,29 @@
+3 Slot Inventory
+
+3 Slot Inventory turns Minecraft into a minimalist survival challenge by locking your inventory down to only 3 usable slots. Every other slot is filled with a red "Blocked" placeholder item, and the included resource pack hides the locked hotbar slots so your screen stays clean. You have to decide what is actually worth carrying.
+
+Features
+
+- Only the first 3 slots can hold items.
+
+- All other slots are filled with unstackable "Blocked" items.
+
+- If your selected slot goes past slot 3, it automatically snaps back to slot 1.
+
+- Items that end up in a locked slot are moved into a free usable slot. If all 3 are full, the item drops at your feet.
+
+- Blocker items are removed if they land in your usable slots or get thrown on the ground, so they can't be exploited or cause litter.
+
+- Creative mode players are not affected.
+
+Installation
+
+1. Download and import both packs (3Slot_BP and 3Slot_RP).
+
+2. Enable both on your world and play in Survival or Adventure.
+
+Requirements
+
+- Minecraft Bedrock 1.20 or newer.
+
+- Important: "Beta APIs" must be turned ON in the world's Experiments settings for this addon to work.

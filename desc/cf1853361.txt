@@ -1,0 +1,171 @@
+Better ClearChat
+
+A Minecraft Bedrock add-on that lets each player clear their own chat.
+
+Version 1.3.1 Author: nperma License: MIT
+
+Features
+
+- One single-line .mcfunction that sends 128 hidden lines when a second entity is loaded.
+
+- No custom entities.
+
+- No command parameters, so players can't use it on each other.
+
+- Confirmation appears on the action bar, so the chat stays empty.
+
+- Personal auto clear on join, saved per player.
+
+- 3 second cooldown against spam.
+
+- Translated into 10 languages.
+
+Requirements
+
+Requirement
+Version
+
+Minecraft Bedrock
+1.21.100 or newer
+
+@minecraft/server
+2.1.0 (stable)
+
+Packs
+Behavior Pack and Resource Pack
+
+Installation
+
+Mobile, PC, and consoles that can import files
+
+- Open the .mcaddon file with Minecraft.
+
+- In the world settings, activate Better ClearChat [BP] and make sure Better ClearChat [RP] is active too.
+
+- Join the world.
+
+If an older version is installed, remove it from the world first, then add version 1.3.1.
+
+Bedrock Dedicated Server
+
+- Copy the BP folder to behavior_packs/BetterClearChat_BP and the RP folder to resource_packs/BetterClearChat_RP.
+
+-
+Register the packs in your world folder.
+
+worlds/<world-name>/world_behavior_packs.json:
+
+[{ "pack_id": "a733bced-b7de-40c5-dd02-c1affbb1bc33", "version": [1, 3, 1] }]
+
+worlds/<world-name>/world_resource_packs.json:
+
+[{ "pack_id": "26c2eb09-8a1d-4ebc-d18a-f341345c40a4", "version": [1, 3, 1] }]
+
+If these files already list other packs, add the object to the existing array.
+
+- Set texturepack-required=true in server.properties, then restart the server.
+
+Commands
+
+Command
+Description
+
+/nperma:clearchat
+Clears your own chat
+
+/nperma:autoclear
+Turns auto clear on join on or off, for yourself
+
+Neither command needs cheats or accepts parameters.
+
+Operators with cheats enabled can also run /function nperma-clearchat. It targets the player nearest to where it runs.
+
+How It Works
+
+BP/functions/nperma-clearchat.mcfunction:
+
+execute as @e[c=2] as @e[c=2] as @e[c=2] as @e[c=2] as @e[c=2] as @e[c=2] as @e[c=2] run tellraw @a[c=1] {"rawtext":[{"text":"clearchat-nperma"}]}
+
+@e[c=2] selects the two nearest entities, including you. Seven chained as @e[c=2] double the execution each time: 27 = 128. @a[c=1] sends every line to the nearest player.
+
+Chat history keeps the last 100 messages, so 128 lines push all old messages out. The resource pack hides every message whose text is exactly clearchat-nperma.
+
+Requires a second entity. The doubling only happens if at least one other entity (a mob, dropped item, player, and so on) is loaded in the same dimension. If you are the only entity, just 1 line is sent and the chat is not cleared, although the confirmation still appears.
+
+Configuration
+
+Edit BP/scripts/config.js:
+
+Option
+Default
+Description
+
+CLEAR_COMMAND
+nperma:clearchat
+Clear command name
+
+AUTO_COMMAND
+nperma:autoclear
+Auto clear command name
+
+FUNCTION
+nperma-clearchat
+Function to run
+
+AUTO_PROPERTY
+nperma:autoclear
+Dynamic property for each player's choice
+
+COOLDOWN_TICKS
+60
+Cooldown (20 ticks = 1 second)
+
+JOIN_DELAY_TICKS
+60
+Delay before auto clear after joining
+
+SOUND_ID
+random.orb
+Confirmation sound, "" to disable
+
+Languages
+
+en_US, id_ID, es_ES, es_MX, pt_BR, fr_FR, de_DE, ru_RU, ja_JP, zh_CN
+
+Text, prefix, and colors are in RP/texts/*.lang. Translations other than English and Indonesian should be reviewed by native speakers.
+
+Project Structure
+
+BP/
+manifest.json
+pack_icon.png
+functions/
+nperma-clearchat.mcfunction
+scripts/
+main.js
+config.js
+texts/
+RP/
+manifest.json
+pack_icon.png
+texts/
+ui/
+chat_screen.json
+hud_screen.json
+
+Troubleshooting
+
+Problem
+Solution
+
+The command doesn't appear
+Check your game version, make sure the BP is active, then check the Content Log
+
+Old messages are still there
+Make sure another entity is loaded nearby, then check the Content Log
+
+You see many clearchat-nperma lines
+The RP isn't loaded, or another UI pack overrides it. Move Better ClearChat [RP] to the top of the list
+
+You see keys such as clearchat.success
+Th

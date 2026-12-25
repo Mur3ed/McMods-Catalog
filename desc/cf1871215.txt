@@ -1,0 +1,108 @@
+ReTry: No Ending Is Truly Final.
+
+ReTry is a Return by Death add-on for Minecraft Bedrock, built to restore the entire world in full detail. When you die, the world doesn't just reset. It rewinds to an earlier state: players, mobs, entities, blocks, containers, and more return exactly as they were, so you can continue your adventure as if the fatal moment had never happened.
+
+This is far more than a checkpoint or respawn. ReTry's Return by Death system is a complete restoration system that brings back the whole world, down to the smallest details. Every death becomes a new beginning, every retry is another opportunity, and every decision matters.
+
+Your journey doesn't have to end with death. Try again.
+
+How to Enable ReTry (Return by Death)
+
+Since version 2.0.9, Return by Death is OFF by default for all players. It is controlled from the ReTry menu. To turn it on:
+
+1. Make sure you have operator permission (cheats do not need to be enabled).
+
+2. Type /retry:retry or /retry in chat to open the ReTry menu.
+
+3. Tap a player card to turn Return by Death on for that player, or tap "All ON" to enable everyone. (ReTry is the name of the add-on and its menu.)
+
+4. A green card means Return by Death is on. A red card means it is off.
+
+Only players with it on return to a checkpoint after fatal damage. Everyone else dies normally.
+
+Compatibility
+
+- Achievements: Supports achievement-enabled worlds.
+
+- Hardcore: Supports Hardcore worlds.
+
+- No Experimental Features: Does not require experimental features to be enabled.
+
+- Totem of Undying: Totems still work and are used before ReTry activates. Their normal animation is preserved. However, void deaths and kill commands cannot be prevented by a Totem, so ReTry activates immediately in those situations.
+
+- Other Add-ons: Compatible with many other add-ons, although compatibility may vary depending on their features and behavior.
+
+How Return by Death Works
+
+-
+Automatic Checkpoints
+
+ReTry automatically saves checkpoints in the background. These checkpoints record the state of your world and player, so you don't need to save manually every time.
+
+-
+Death Prevention
+
+When you receive fatal damage, ReTry attempts to prevent your death. The screen fades, and the restoration process begins. A signature Return by Death sound or one of three randomly selected death sounds plays. Only the player whose death triggered the restoration can hear it.
+
+-
+Full World Restoration
+
+Once the process begins, ReTry restores the player and world to the selected checkpoint. Changes made after that checkpoint are reversed, allowing you to continue from an earlier moment.
+
+Complete World Restoration Features
+
+Checkpoint System
+
+- Automatically creates checkpoints at random intervals, even if no player has Return by Death on. (since 2.0.9)
+
+- Creates an initial checkpoint when the first player joins the world, even if Return by Death is off. (since 2.0.9)
+
+- Turning ReTry(Return by death) on does not create a checkpoint. You return to the most recent one. (since 2.0.9)
+
+- Allows operators to save a checkpoint manually through the ReTry menu, even if no player has Return by Death on. (since 2.0.9)
+
+- Prevents checkpoint creation while a player is dying or a restoration process is in progress.
+
+Player Restoration
+
+ReTry restores many aspects of a player's state, including:
+
+- Entire inventory
+
+- Armor and offhand items
+
+- Items held on the cursor
+
+- Item enchantments and durability
+
+- Custom item names and lore
+
+- Shulker box contents
+
+- Potions and their data
+
+- Book and Quill contents
+
+- Ender Chest contents
+
+- Bundle contents
+
+- Health, hunger, and saturation
+
+- Experience points and levels
+
+- Status effects
+
+- Burning state
+
+- Position and dimension
+
+- Game mode
+
+World Restoration
+
+ReTry doesn't only restore players. It records and restores the full range of changes throughout the world.
+
+- Blocks that were placed, broken, or destroyed by explosions.
+
+- Container contents, including chests, barrels, hoppers, furnaces,

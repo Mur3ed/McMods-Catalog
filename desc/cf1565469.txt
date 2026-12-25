@@ -1,0 +1,89 @@
+JMAFK Clan System II (v1.1.0)
+
+Welcome to JMAFK Clan System II, the most advanced, feature-rich, and interactive guild system designed for Minecraft Bedrock Edition! Empower your players to build communities, manage collective treasuries, challenge rival clans to wagered wars, and compete in server-wide cooperative events!
+
+CORE FEATURES
+
+Clan Creation & Customization
+
+- Emblem & Logo Picker: Personalize your clan visually with custom logo options directly in the UI.
+
+- Invite-Only Join System: Keep your clan secure with unique generated invite codes.
+
+- Treasury Funds: Deposit and withdraw money to manage shared clan finances.
+
+- Role Hierarchy: Easily manage your clan members with functional roles: Owner, Admin, Member, and Recruit.
+
+- Profile Management: Update your clan name, description, transfer ownership, or disband your clan directly from a clean main menu.
+
+Clan Wars & Wagers
+
+- Wagered Challenges: Initiate wars against other online clans with custom bets (Clan Funds) and war durations.
+
+- All-Out War (Server-Wide Event):
+
+- Admins can launch massive 3-Day or 7-Day server wars.
+
+- Features a Preparation Phase (12 to 24 hours) allowing clans to prepare, during which PvP damage between rival clans is deactivated.
+
+- Compete to reach the kill goal to claim the server prize pool!
+
+- Automated minimum participation checks refund all entry fees if registration requirements aren't met.
+
+- Surrender Voting System: Trigger votes to surrender in active clan wars, requiring a clean majority vote from online members via interactive popup forms.
+
+Clan Duels & Arena Shop
+
+- Custom Arenas: Set duel spawn coordinates and spectator zones.
+
+- Duel Wagers: Fight 1v1 or team duels with cash prizes.
+
+- PVP Shop: Purchase tactical upgrades during duels (Potion of Strength, Potion of Speed, Instant Health, Golden Apples, and Custom Knockback Swords) using points earned in combat.
+
+- Inventory Preservation: Players' inventories are safely backed up before entering the duel arena and fully restored once the duel concludes.
+
+Global Clan Cooperative Events
+
+- Automated Event Rotation: Play server cooperative missions that rotate automatically with continuous progress tracking pinned directly to player action bars.
+
+- Preset Missions:
+
+- Zombie Exterminator: Hunt down group targets (Zombies, Husks, Drowned, Zombie Villagers, and Piglins).
+
+- Ores Rush: Mine targeted counts of Diamond, Gold, or Iron ores.
+
+- Woodcutters: Harvest Oak, Spruce, Birch, or Acacia logs.
+
+- Custom Event Creator: Admins can construct custom events using a visual slider to set registration fees and target goals.
+
+Dynamic block & Mob Economy
+
+- Mining Rewards: Earn payouts for breaking stone, deepslate, obsidian, or wood logs.
+
+- Rare Block Bonuses: High-value payouts for precious blocks like Ancient Debris, Emerald, Diamond, and Gold blocks.
+
+- Mob Hunting Bounties: Earn cash rewards for eliminating passive creatures (cows, pigs, sheep, fish, chickens) as well as hostile mobs.
+
+- Crop Harvesting: Earn cash payouts for harvesting fully grown wheat, carrots, potatoes, beetroot, sweet berries, pumpkins, and melons.
+
+Interactive Notification System
+
+- Stay connected with real-time in-game alerts for war invites, join requests, and treasury transactions.
+
+- Database synchronization ensures offline player invites, kicks, and updates are processed automatically the moment they log back into the server.
+
+CUSTOM CHAT & SLASH COMMANDS
+
+All command registrations are unified under the /j: namespace prefix for clean server organization:
+
+- /j:war surrender (Shortcut: /j:surrender | Fallback: !war surrender)
+
+- Triggers surrender for the active clan war (starts a majority-based vote for members, immediate victory for owners).
+
+- /j:war accept (Shortcut: /j:accept | Fallback: !war accept / !agree)
+
+- Opens the surrender vote form asking members to Accept or Deny the request.
+
+- /j:war quit (Shortcut: /j:quit | Fallback: !war quit)
+
+- Withdraws your clan from the All-Out War preparation 

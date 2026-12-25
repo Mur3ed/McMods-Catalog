@@ -1,0 +1,71 @@
+Structure Command
+
+Description
+
+Structure Command is a Minecraft Bedrock addon that allows you to generate structure groups using simple commands.
+
+Features
+
+- Generate complete structure groups
+
+- Generate multiple structure pieces at once
+
+- Simple command-based structure generation
+
+- Uses Minecraft Bedrock .mcstructure files
+
+- Compact structure placement
+
+- Easy to use for building and map creation
+
+Structure ID
+
+Use the Structure ID to select the structure group you want to generate:
+
+/structurepieces:generate <structure_id>
+
+Example:
+
+/structurepieces:generate village_plains
+
+The selected Structure ID determines which structure pieces will be generated.
+
+Installation
+
+- Download the Structure Command .mcpack.
+
+- Open the .mcpack file with Minecraft Bedrock Edition.
+
+- Wait for the import to finish.
+
+- Create a new world or open an existing world.
+
+- Go to World Settings Behavior Packs.
+
+- Activate Structure Command.
+
+- Go to Experiments.
+
+- Enable all Experimental Features.
+
+- Enable Cheats.
+
+- Enter the world.
+
+- Use the Structure Command.
+
+Requirements
+
+- Minecraft Bedrock Edition
+
+- Structure Command Behavior Pack
+
+- All Experimental Features enabled
+
+- Cheats enabled
+
+Command
+
+/structurepieces:generate <structure_id>
+
+Replace <structure_id> with the Structure ID you want to generate.

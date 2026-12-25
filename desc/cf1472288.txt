@@ -1,0 +1,57 @@
+RR AFK Detector
+
+You ask in chat who wants to sleep, and one player never answers. Is he ignoring you, or did he go to open the door? This add-on answers that question, and it keeps the player who went to the door alive until he is back.
+
+The BRB Sign
+
+Every player finds a BRB Sign in his inventory when he first joins. Use it before you step away. Five seconds later everybody reads [AFK] Steve will be right back. Move during those five seconds and nothing happens.
+
+Lost the sign? Put an Oak Sign and Red Dye in a crafting grid, or type /afk.
+
+If you forget the sign
+
+After two minutes without input you are marked as away anyway. Input means your own input: looking around, walking, clicking, jumping, sneaking, changing the hotbar slot. Fishing or mining on one spot counts as playing. Being pushed, carried or teleported does not.
+
+While you are away
+
+- [AFK] stands in front of your name. If another add-on shows a rank or health there, it stays behind it.
+
+- A little smoke rises above your head.
+
+- You take no damage. Hunger damage is healed back. The void and /kill still kill.
+
+- A mob that hits you cannot push you away: you are put back on your spot.
+
+- A timer on your own screen shows how long you have been gone.
+
+Look around, walk or click and you are back: [AFK] Steve is back after 12 minutes.
+
+One page of settings
+
+Sneak and use the sign (a Book works too, or /afk menu). The page lists who is away right now, your own breaks, and three switches for you: chat lines, timer, sounds.
+
+Operators see four more controls for the whole world: minutes until a player counts as away (1 to 10), protection, the name tag, the smoke.
+
+Fair in a fight
+
+The sign is not a panic button. It does nothing for ten seconds after you were hit, and a hit during the countdown cancels the break.
+
+For map makers
+
+Away players carry the tag afk_afk, so a command block can use @a[tag=afk_afk].
+
+Install
+
+- One .mcaddon file with two packs. Turn on both.
+
+- Minecraft Bedrock 1.21.130 or newer.
+
+- No experiments and no Beta APIs.
+
+- Updating from version 2: your break numbers are kept. The leaderboard, the achievements and the history list are gone.
+
+- AI DISCLAIMER
+
+- The cover picture and the screenshots were enhanced with AI image tools.
+
+Made by Racing Raftaar.

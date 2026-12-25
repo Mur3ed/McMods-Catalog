@@ -1,0 +1,74 @@
+Mining Dimension
+
+This addon adds a flat, layered mining dimension inspired by the ATM modpack. It is built for fast, clean mining with no caves, water, lava, or mobs getting in your way.
+
+Features
+
+- Flat Layered World: Every layer is pure blocks from top to bottom:
+
+- 1 layer of Grass Block
+
+- 3 layers of Dirt
+
+- Stone layer with Overworld ores
+
+- Deepslate layer with Deepslate ores
+
+- Netherrack layer with Ancient Debris, Nether Quartz Ore, and Nether Gold Ore
+
+- 1 layer of Bedrock at the bottom
+
+- 4x Ore Spawns: Ores generate at 4x the normal rate inside Stone, Deepslate, and Netherrack.
+
+- No Mobs: Passive and hostile mobs do not spawn in the Mining Dimension.
+
+Blocks
+
+Mining Dimension Pad
+
+Place the Mining Dimension Pad and interact with it to teleport into the Mining Dimension. A return pad is automatically placed where you land so you can interact with it again to go back to the Overworld.
+
+Crafting Recipe:
+
+- 4x Stone (corners)
+
+- 4x Netherite Ingot (sides)
+
+- 1x Ender Pearl (center)
+
+For Creators: Registering Custom Ores
+
+Other addons can register their own ores to spawn in the Mining Dimension using the um_md:registerore script event. Every ore ID is checked against BlockTypes.getAll() before generating, so missing blocks are safely skipped.
+
+Copy and paste this into your addon's script:
+import { system, world } from "@minecraft/server";
+
+world.afterEvents.worldLoad.subscribe(() => {
+const customOres = [
+{
+layer: "stone",
+blockId: "other_addon:tin_ore",
+veinsPerChunk: 8,
+maxVeinSize: 5,
+minY: 0,
+maxY: 50,
+},
+{
+layer: "deepslate",
+blockId: "other_addon:deepslate_tin_ore",
+veinsPerChunk: 6,
+maxVeinSize: 4,
+},
+{
+layer: "netherrack",
+blockId: "other_addon:nether_ruby_ore",
+veinsPerChunk: 4,
+maxVeinSize: 3,
+},
+];
+
+system.sendScriptEvent("um_md:registerore", JSON.stringify(customOres));
+});
+You can also send a single ore object instead of an array, or run it via command:
+/scriptevent um_md:registerore {"layer":"stone","blockId":"other_addon:tin_ore","veinsPerChunk":8,"maxVeinSize":5,"minY":0,"maxY":50}
+Supported layers: stone (y = 0..59), deepslate (y = -31..-1), and netherrack (y = -63..-32). minY and maxY are optional.

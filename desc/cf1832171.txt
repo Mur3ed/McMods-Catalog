@@ -1,0 +1,51 @@
+Timber Vein Harvest
+
+Crouch and break to clear whole trees, mine entire ore veins, and harvest every crop in reach, with automatic replanting.
+
+Features
+
+Tree Capitator
+Crouch and chop a log with any axe to fell the entire tree. A sapling is automatically replanted at the base. Dark Oak, Jungle and Pale Oak trees with a 2x2 trunk are replanted with 4 saplings, so they can grow back.
+
+Vein Miner
+Crouch and mine an ore with any pickaxe to break the whole connected vein of the same ore, up to 64 blocks. Normal and deepslate variants are treated as one vein.
+
+Harvest All + Auto Replant
+Harvest a fully grown crop and it is replanted instantly. Crouch while harvesting to collect every mature crop within 4 blocks and replant them all.
+Works with wheat, carrots, potatoes, beetroot and nether wart.
+
+Fortune & Silk Touch
+
+Your tool's enchantments apply to every extra block. Fortune increases ore and crop drops, and Silk Touch drops the ore block itself.
+
+Tool Durability
+
+Every extra block costs durability, just like normal mining. Your tool will never break from a chain. It stops with 1 durability left.
+
+How to Use
+
+- Hold an axe, pickaxe, or any item for crops.
+
+- Crouch (sneak).
+
+- Break the block.
+
+Without crouching, everything works like vanilla, except crops still replant.
+
+Installation
+
+- Download the .mcpack file and open it to import it into Minecraft.
+
+- Create or edit a world, then add Timber Vein Harvest under Behavior Packs.
+
+- If your version asks for it, enable Beta APIs under Experiments.
+
+Notes
+
+Ore veins from the vein miner do not drop XP orbs.
+A 2x2 trunk is needed for Dark Oak saplings to grow.
+Settings such as max tree size, vein size, harvest radius and the crouch requirement can be changed in scripts/main.js.
+
+Compatibility
+
+Minecraft Bedrock Edition (Script API). Works in survival, and in creative without drops.

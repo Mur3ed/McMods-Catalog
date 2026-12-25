@@ -1,0 +1,81 @@
+Item & Enchant Limiter+
+
+Join our Discord: https://discord.gg/3qXE2wxqYa
+
+This add-on was called Edict up to V1.3.
+
+Item & Enchant Limiter+ gives admins one item, the panel. Use it and a menu opens where you choose which items and enchantments are allowed on your world. Rules work straight away, and there are no config files.
+
+It also works with your other add-ons. For example, you can let each player carry only 5 items from an add-on, or allow only 2 enchantments on its armor.
+
+What you can do
+
+Ban items
+
+Banned items can't be crafted, picked up, held, worn or stored. Copies that players already have are removed, and freshly crafted ones turn back into their ingredients (Minecraft's own recipes only). Ender Chests can be cleared too.
+
+Limit how many exist on the server
+
+Example: only 2 maces on the whole server. Used up or destroyed items free their spot. Items kept in chests still count.
+
+Limit how many one player can carry
+
+Example: 10 ender pearls each. Extra ones can't be picked up.
+
+Make items stack lower
+
+Example: ender pearls stack to 8.
+
+Control enchantments
+
+- Ban an enchantment or lower its highest level, like Sharpness max III
+
+- Limit how many items on the server can have it
+
+- Limit how many enchantments one item can have
+
+- Give certain items their own rules, like another add-on's armor
+
+- Let one special item ignore a rule
+
+Choose who a rule is for
+
+Everyone, only the players you pick, or everyone except the players you pick.
+
+Items from other add-ons
+
+Open a rule type and tap Items from other add-ons. You can pick a single item, all of an add-on's armor, or everything it adds. Server limits are set per item.
+
+How to install
+
+- Open ItemEnchantLimiter_V1.5.mcaddon
+
+- In your world settings, activate Item & Enchant Limiter+ V1.5 (Behavior). The resource pack is added with it.
+
+- In the world, type /tag @s add admin
+
+- Type /limiter:panel to get the panel, then use it
+
+Works on Minecraft Bedrock 26.60 and 26.70. No experimental settings are needed. It works on worlds, Realms and dedicated servers.
+
+Updating from Edict? Import V1.5 and your rules, settings and counts are kept. If you use server limits, tap Settings > Recount everything once.
+
+Good to know
+
+- Admins and creative players ignore the rules by default. You can change this in Settings.
+
+- Bedrock can't hide recipes, so a banned item still shows in the crafting table.
+
+- Stack sizes can only go lower than normal.
+
+- Some add-ons only write an enchantment in an item's description. The game doesn't see those as real enchantments, so rules can't change them.
+
+Terms of use
+
+You can use it on any world, Realm or server, show it in videos and streams, and share the link to this page.
+
+Please don't claim it as your own, reuse or edit its code or files, re-upload it, or sell it. The full terms are in README.txt inside the add-on.
+
+Found a bug or have an idea? Join our Discord and we will fix it: https://discord.gg/3qXE2wxqYa
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.

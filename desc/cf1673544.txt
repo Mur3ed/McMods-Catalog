@@ -1,0 +1,29 @@
+Little by little, starting right here!
+
+Intention
+
+The goal of this Resource/Texture Pack is to modify the first interface the player encounters upon opening the game: the title screen. Although it does not make major changes, its aim is to move key interface elements to the corners, providing a better view of a custom background.
+
+Only a few background images were included due to quality considerations. The pack itself could become too heavy and slow to load, so it also supports expansion via "modules" (this isn't a special mechanic; it's simply a way to keep the pack self-contained yet expandable). A module for this pack works just like any other resource pack overlaysimply add the image following this path:
+
+pack/
+jft/ # dedicated path
+background.png
+textures/jft/
+title.png # standard art not used to avoid layout inconsistency
+
+Image Authorship and Agreement
+
+The images included in the package, namely:
+
+- Cherry Bridge
+
+- Cherry House
+
+- Savanna Night
+
+- Clock Tower
+
+These are captures of construction projects and moments of private experiences by bliext (the project's creator). Distribution of these images is permitted only if the watermark already present on the images"Captured by @bliext"is retained.
+
+Even though modifying the images via other resource packs is permitted, third-party content is not the responsibility of the Just Fine Title project author. They are responsible only for the content they personally share, not for "expansions" of their work.

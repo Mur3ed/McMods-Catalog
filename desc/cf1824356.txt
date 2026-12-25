@@ -1,0 +1,25 @@
+CURSE OF THORNS
+
+Introducing my own Minecraft Bedrock add-on!
+
+CURSE OF THORNS is a curse that allows you to target a specific player and make them take damage every second!
+
+Add-on features:
+
+- Deals 2 hearts of damage every second.
+
+- Works in the Overworld, Nether, and End.
+
+- Allows you to curse a specific player by their username.
+
+- Includes commands to activate and deactivate the curse.
+
+- Displays the author message: Addon by master Pablo.
+
+Commands:
+
+Activate: "/scriptevent curse:on PlayerName"
+
+Deactivate: "/scriptevent curse:off PlayerName"
+
+Created by: Master Pablo

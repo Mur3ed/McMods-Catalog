@@ -1,0 +1,49 @@
+In vanilla, a cow stands in the middle of the field all night with its eyes wide open until the sun comes up. With Drowsy Herds, farm animals actually sleep. After dark, an animal that has stood still for a few seconds folds its legs, lies down, lets its head sink and closes its eyes. This is the Bedrock Edition add-on of the Drowsy Herds mod for Java Edition.
+
+What it does
+
+- Cows, mooshrooms, sheep, pigs, horses, donkeys, mules, llamas, trader llamas, goats, foxes and chickens lie down at night.
+
+- The eyes close. Eyelids slide shut over the eyes of grown animals. Young animals lie down with their eyes open.
+
+- Not all at once. Each animal has its own bedtime after dusk and its own wake-up time at dawn.
+
+- Lying down is slow, getting up is quick.
+
+- What wakes them: a player sprinting within 10 blocks, a lightning strike within 48 blocks, getting hit, or sunrise. Once awake, they stay up for a while.
+
+- Sleepers stay put. A sleeping animal doesn't wander off until it wakes up.
+
+- Grazing, swimming, being ridden or walking always mean awake.
+
+Different from the Java version
+
+- Sleeping animals aren't quiet. An add-on can't silence mob sounds, so they still moo, oink and cluck now and then.
+
+- The eyelids are separate flat pieces over the eyes, not taken from the animal's texture, so resource packs that move the eyes can show them in the wrong place.
+
+- No config file.
+
+How to use it
+
+- Open the .mcaddon file and Minecraft imports it. In the world settings, turn on the Drowsy Herds behavior pack. Its resource pack is added with it.
+
+- No experimental toggles needed. It uses the stable Script API.
+
+- On a world you host, players who join get the packs automatically.
+
+Compatibility
+
+To make animals lie down and close their eyes, the resource pack replaces the client entity files of the 12 animals above. Any other resource pack or add-on that replaces the same files wins or loses depending on its place in the list. Only the pack higher up works for that animal.
+
+With Soaked: if you use both, also download the extra file Drowsy Herds + Soaked from the Files tab of this project. Turn it on in the Resource Packs list and place it above both Drowsy Herds and Soaked. It joins the shared animal files, so the animals sleep and get wet at the same time.
+
+Versions
+
+Minecraft Bedrock 1.21.90 or newer. Tested on 1.26.70.
+
+Modpacks: go ahead.
+
+Community
+
+Questions, bug reports and ideas: join the Discord.

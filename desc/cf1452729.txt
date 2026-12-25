@@ -1,0 +1,39 @@
+English
+
+Would you like to add smart, interactive double slabs to your Minecraft Bedrock addon?
+
+This script provides a complete system to seamlessly merge slabs into double slabs when placed correctly, with proper item handling, sound feedback, and modular custom components.
+
+Features:
+
+- Intelligent slab merging: detects correct placement (top/bottom + face) to form a double slab.
+
+- Uses a custom block state (aga:double_bit) to track and manage double slabs.
+
+- Automatically drops the correct slab item when a double slab is broken.
+
+- Plays customizable placement sounds via component parameters.
+
+- Prevents item duplication and handles stack decrement correctly (except in Creative mode).
+
+- Modular and reusable implementation using a custom block component (aga:slab).
+
+Espanol
+
+Quieres agregar slabs inteligentes e interactivos a tu addon de Minecraft Bedrock?
+
+Este script implementa un sistema completo para unir slabs automaticamente en slabs dobles al colocarlas correctamente, con manejo adecuado de items, sonido y componentes personalizados.
+
+Caracteristicas:
+
+- Union inteligente de slabs: detecta la colocacion correcta (arriba/abajo + cara) para formar un slab doble.
+
+- Uso de un estado de bloque personalizado (aga:double_bit) para controlar los slabs dobles.
+
+- Al romper un slab doble, se suelta automaticamente el item correspondiente.
+
+- Reproduce sonidos personalizables mediante parametros del componente.
+
+- Evita duplicacion de items y gestiona correctamente el decremento del stack (excepto en modo Creativo).
+
+- Implementacion modular y reutilizable usando un componente de bloque personalizado (aga:slab).

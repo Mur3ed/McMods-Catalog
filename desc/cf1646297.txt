@@ -1,0 +1,120 @@
+#
+# CURSEFORGE - TODO LO QUE NECESITAS PARA SUBIR EL ADDON
+#
+
+## DATOS DEL PROYECTO
+
+Nombre: Spooky Darkness / Oscuridad Tenebrosa
+Categoria: Minecraft Bedrock > Addons
+Tipo: Addon (Behavior Pack + Resource Pack)
+Version MC: 1.20+
+Licencia: All Rights Reserved (o la que prefieras)
+
+Summary (resumen corto, max ~200 caracteres):
+---
+Extreme nighttime darkness addon. Only see a few blocks around you at night. Hold a torch to extend your vision. No Warden effects pure fog-based horror.
+---
+
+## DESCRIPCION PARA CURSEFORGE (copia todo esto)
+## (CurseForge usa HTML en la descripcion)
+
+<h1> Spooky Darkness / Oscuridad Tenebrosa</h1>
+
+<p><strong>Transform your Minecraft nights into a true horror experience.</strong></p>
+
+<p>This addon makes nighttime <strong>extremely dark</strong> you can only see about <strong>4 blocks</strong> around you. Everything beyond that distance is consumed by pure black fog. No more safe nights. No more seeing mobs from a distance. If you don't carry a light source, you're practically blind.</p>
+
+<hr>
+
+<h2> Features</h2>
+
+<ul>
+<li><strong>Extreme Night Darkness</strong> Visibility drops to just 4 blocks at night. The world beyond is swallowed by near-black fog.</li>
+<li><strong>Dynamic Light Detection</strong> Hold a torch, lantern, glowstone, campfire, end rod, froglight, or any light-emitting item in your hand to extend your vision to ~11 blocks with a warm amber glow.</li>
+<li><strong>Smooth Transitions</strong> Dusk and dawn have their own intermediate fog phases, so the darkness creeps in gradually instead of snapping on.</li>
+<li><strong>No Warden Effect</strong> This does NOT use the darkness mob effect. It uses custom fog definitions for a much cleaner, more cinematic look.</li>
+<li><strong>Overworld Only</strong> The Nether and End remain unaffected.</li>
+<li><strong>Multiplayer Compatible</strong> Each player gets individual fog handling.</li>
+<li><strong>Lightweight</strong> Script runs every 0.5 seconds with state tracking to minimize performance impact.</li>
+</ul>
+
+<hr>
+
+<h2> How It Works</h2>
+
+<p>The addon uses three custom fog definitions:</p>
+
+<table>
+<tr><th>Fog</th><th>When</th><th>Visibility</th></tr>
+<tr><td> Twilight</td><td>Dusk (12000-13500) / Dawn (22500-23500)</td><td>~20 blocks, dark purple</td></tr>
+<tr><td> Full Darkness</td><td>Night (13500-22500)</td><td>~4 blocks, near-black</td></tr>
+<tr><td> Torch Glow</td><td>Holding any light source at night</td><td>~11 blocks, warm amber</td></tr>
+</table>
+
+<hr>
+
+<h2> Supported Light Sources</h2>
+
+<p>Hold any of these in your main hand to get extended visibility at night:</p>
+
+<ul>
+<li>Torch / Soul Torch</li>
+<li>Lantern / Soul Lantern</li>
+<li>Candle</li>
+<li>Glowstone</li>
+<li>Sea Lantern</li>
+<li>Jack o'Lantern</li>
+<li>Shroomlight</li>
+<li>Campfire / Soul Campfire</li>
+<li>End Rod</li>
+<li>Glow Berries</li>
+<li>Redstone Torch</li>
+<li>Crying Obsidian</li>
+<li>All Froglights (Ochre, Pearlescent, Verdant)</li>
+</ul>
+
+<hr>
+
+<h2> Installation</h2>
+
+<<h2> Requirements</h2>
+
+<ul>
+<li>Minecraft Bedrock Edition 26.0 or later</li>
+<li><strong>Beta APIs</strong> experimental toggle must be enabled</li>
+</ul>
+
+<hr>
+
+<h2> Version History</h2>
+
+<p><strong>v1.0.0</strong> Initial Release</p>
+<ul>
+<li>Extreme night darkness fog system</li>
+<li>Dynamic torch/light source detection</li>
+<li>Dusk/dawn transition fog</li>
+<li>Auto-cleanup on respawn</li>
+</ul>
+
+<hr>
+
+<p><em>Made by CabanitasMC</em></p>
+
+## TAGS / CATEGORIAS SUGERIDAS
+
+- Horror
+- Atmosphere
+- Survival
+- Fog
+- Darkness
+- Utility
+
+## CHANGELOG (para el campo de la subida del archivo)
+
+v1.0.0 - Initial Release
+- Custom extreme darkness fog at night (4 blocks visibility)
+- Torch/light source detection extends vision to 11 blocks
+- Smooth dusk/dawn transitions
+- Overworld only
+- Multiplayer compatible
+- Auto-cleanup on player respawn

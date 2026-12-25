@@ -1,0 +1,27 @@
+Fight autonomous Sword PvP Bots in Minecraft Bedrock Edition with player-style movement, strafing, critical hits, step-backs, shield blocking, golden apple healing, and custom kits. Built via vibecoding with @minecraft/server (2.0.0) and custom animations/controllers.
+
+Features
+
+PvP Combat AI: Strafes dynamically, lands jump critical hits with crit particles/sound, steps back on combos/hits, blocks with a shield, and pops golden apples or enchanted golden apples when low on HP.
+
+4 Difficulty Modes: easy, medium, hard, and sweat with color-coded name tags and scaled combat behavior.
+
+Custom & Preset Kits: Spawn bots with iron, diamond, or netherite gear, or save/load your own custom kits (including armor, weapons, enchantments, and gapples).
+
+Player-Style Animations: Custom walk, idle, jump, shield block, and sword swing animations with controlled leg motion.
+
+Slash Commands (/pvp:*)
+
+All custom commands use the pvp namespace:
+
+/pvp:spawn [kit] [easy|medium|hard|sweat] Spawn a Sword PvP Bot in front of you with a preset/custom kit and difficulty.
+
+/pvp:diff <easy|medium|hard|sweat> Change the difficulty of active bots in your current dimension.
+
+/pvp:kit <save|load|list|delete> [name] [bots|me] Save your current gear/gapples as a kit, load a saved kit onto bots or yourself, list kits, or delete one.
+
+/pvp:clear Remove all active Sword PvP Bots in your current dimension.
+
+This mod needs Beta Apis in experimental features to work.
+
+You are not allowed to re-upload or claim this as your own in any way.You may showcase this but give me credits.

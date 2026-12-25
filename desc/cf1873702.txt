@@ -1,0 +1,78 @@
+Kubik Manhunt
+
+Speedrunner vs. Hunters for Minecraft Bedrock the classic manhunt, fully playable without commands and fully configurable from an in-game menu.
+
+Runners try to beat the Ender Dragon. Hunters get a 3D tracker compass that points to the runner in real time and try to stop them.
+
+Features
+
+- 3D tracker compass held in your hand, the needle turns with your view and points to the runner (also in F5)
+
+- 10 compass designs Classic, Gold, Diamond, Netherite, Copper, Ender, Redstone, Wood, Emerald, Sculk. Set a server default or let every player pick their own (sneak + right-click the tracker)
+
+- Multiple runners track the nearest runner or cycle targets with right-click
+
+- Nether & End tracking the compass points to the portal the runner used; offline runners show their last position
+
+- Start modes after a head start timer, or the classic way: the hunt starts when a runner hits a hunter (also starts if the runner runs away or breaks a block)
+
+- Fair head start during prep time nobody can hit anyone, runners can already break blocks, hunters can't
+
+- Lobby mode before the round everyone is frozen in Adventure mode: no breaking, no PvP, no hunger, no day/night or weather cycle, no mob spawning
+
+- Lives, friendly fire, team names custom name tags like [Runner] Name, runner vs. runner / hunter vs. hunter damage on or off
+
+- Heartbeat gets faster the closer a hunter is
+
+- Runner timer time played or time left in the actionbar
+
+- Lag-proof timers all timers run on server ticks, so low TPS never cheats anyone
+
+- Auto-pause when a runner leaves, resume anytime
+
+- Stats kills, deaths, wins and game history
+
+- 8 languages English, German, Spanish, French, Portuguese, Polish, Turkish, Russian (uses each player's game language)
+
+Everything is configurable
+
+Countdown, head start, start mode, lives, time limit, win conditions, effects, sounds, titles, name formats, compass position/size/design and much more all in the menu, with no hard limits.
+
+Commands (operators only)
+
+Command
+What it does
+
+/config
+Opens the menu
+
+/config start / stop / pause / resume / lobby
+Control the round
+
+/config runner <player> / hunter / spectator
+Set roles
+
+/config set <option>:<value>
+Change a setting, e.g. /config set startMode:hit
+
+/config set <option> <number>
+Change a number, e.g. /config set headstart 60
+
+Versions
+
+- Stable works on every world and server, no experiments needed
+
+- Beta needs the Beta APIs experiment. Adds role names and team chat in the chat (runners only see runners, !message goes to everyone)
+
+Server ready
+
+Proper permission levels, low performance cost, works on Realms and Bedrock Dedicated Server. Tested with automated GameTests on BDS.
+
+Compatibility
+
+This addon edits the player entity (player.json) and the first-person arm render controller. Other addons that also change these files can conflict.
+
+Support & Community
+
+Found a bug or have an idea? Join the Discord or leave a comment.
+More addons and content: YouTube | TikTok

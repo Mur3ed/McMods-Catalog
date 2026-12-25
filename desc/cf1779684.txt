@@ -1,0 +1,46 @@
+HOLLOW PURPLE v2 by Anime_lover99
+
+A Minecraft Bedrock addon (1.21+) inspired by Gojo's signature technique. Craft the Hollow Purple item, charge it, and unleash a sphere that bores through the terrain, hits everything on its way and ends in a massive explosion.
+
+FEATURES
+
+- Staged animation: a Blue orb forms, a Red orb joins, they orbit and collide, then fuse into a purple sphere with a dark rim and spinning rings
+
+- Tunnelling sphere: it erases terrain, flies through entities and pulls enemies in before the final blast
+
+- Four power levels with their own charge time, damage, blast size and cooldown
+
+- Cinematic feel: camera shake, shock-waves, a rising energy pillar and sounds timed to the animation
+
+HOW TO USE
+
+- Craft it at a crafting table, or run /give @s anime_lover99:hollow_purple
+
+- Use: charge and fire
+
+- Sneak + use: switch power level
+
+- The action bar shows your power level and cooldown
+
+POWER LEVELS
+
+- 50 %: 1.5 s charge, 30 s cooldown, 50 damage, 7-block blast
+
+- 100 %: 2.55 s charge, 60 s cooldown, 250 damage, 14-block blast
+
+- 200 %: 3.75 s charge, 120 s cooldown, 1,500 damage, 24-block blast
+
+- 400 %: 4.55 s charge, 240 s cooldown, 20,000 damage, 36-block blast At 200 % and 400 %, anything caught in the blast's kill zone dies outright. The higher levels cost you slowness, weakness and recoil.
+
+GOOD TO KNOW
+
+- High levels erase huge areas, so try them in a test world first
+
+- No experimental toggles needed
+
+- Keep Camera Shake enabled in settings
+
+-
+Import the .mcaddon file to install both packs at once
+
+Made by Anime_lover99. Fan-made, not affiliated with Mojang or the Jujutsu Kaisen rights holders.

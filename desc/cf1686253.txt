@@ -1,0 +1,71 @@
+# Bigger Shulkers
+
+Carry a double chests worth of storage in one shulker box. Each Big Shulker Box holds 54 slots, opens with a single tap or right-click, and keeps its contents when you pick it up.
+
+Achievement-friendly. Confirmed in-game on Minecraft Bedrock 26.70 with experiments turned off.
+
+## Crafting
+
+Place these ingredients in a single column at a crafting table:
+
+| Top | Middle | Bottom |
+
+|---|---|---|
+
+| Shulker Shell | Empty Shulker Box | Shulker Shell |
+
+The result keeps the color of the box you use. The recipe works with an undyed shulker box and all 16 dye colors.
+
+## Features
+
+- Open all 54 slots in the regular drag-and-drop chest screen.
+
+- Store up to three regular shulker boxes of any color inside each Big Shulker Box. Big Shulker Boxes cannot be nested.
+
+- Mine the box to carry it with its contents. Stored items keep their names, enchantments, and other data, including written books, potions, maps, and fireworks.
+
+- Hover over a filled box in your inventory to preview its first few stacks.
+
+- Use dye on a placed box to recolor it while keeping everything inside.
+
+- Fill the box with a hopper above it or empty it with a hopper below.
+
+- If an explosion breaks the box, it drops as an item with its contents.
+
+- The lid rises and spins with shulker sounds. Subtle detailing helps you tell Big Shulker Boxes apart from regular ones.
+
+- English and Turkish translations are included.
+
+## How to use
+
+| Action | How |
+
+|---|---|
+
+| Open | Tap or right-click once |
+
+| Break | Mine normally. A pickaxe is faster. |
+
+| Place a block against the box | Sneak while placing |
+
+| Dye | Use dye directly on the placed box |
+
+## Requirements
+
+- Minecraft Bedrock 26.70 or newer
+
+- Enable both the behavior pack and the resource pack in your world.
+
+- Leave cheats and experiments off. Upcoming Creator Features and Beta APIs are not required.
+
+## Updating from 1.x
+
+Back up your world before updating. Placed boxes migrate their contents the first time they load. Filled boxes in your inventory migrate when you place them.
+
+## Notes
+
+- Pistons cannot push Big Shulker Boxes, and comparators cannot read their contents.
+
+- Boxes do not attach to walls or ceilings.
+
+- The chest screen has no title.

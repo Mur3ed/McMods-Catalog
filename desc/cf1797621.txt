@@ -1,0 +1,55 @@
+DPG Antihack Admin Access Fix & Menu Improvements
+
+DPG Antihack by DPGCore is a Minecraft Bedrock add-on designed to provide an accessible administration menu and help server owners manage anti-hack features. This update fixes menu access issues, removes the required Resource Pack dependency, and adds a persistent admin tag system.
+
+What's Fixed
+
+Admin Menu Access
+
+- Fixed the issue where menu access depended only on operator status.
+
+- Admins can now be recognized using the "dpg_antihack_admin" tag.
+
+- Admin permissions persist through the tag system.
+
+- Admins can grant or revoke access for other players.
+
+New Admin Access Commands
+
+- "/tag @s add dpg_antihack_admin" Grant yourself admin access (requires cheats).
+
+- "/dpg:antihackadmin <player>" Grant admin access to a player.
+
+- Admin-tagged players can manage access for other players.
+
+Behavior Pack Dependency Fix
+
+- Removed the required Resource Pack dependency.
+
+- The Behavior Pack can now be activated independently.
+
+- Logo icons may not appear when the Resource Pack is not enabled.
+
+Clock Menu Shortcut
+
+- Admins can sneak and use a Clock to open the administration menu.
+
+- Provides a convenient alternative to typing commands.
+
+Clearer Messages
+
+- Permission-denied messages now explain how to gain access.
+
+- Command messages clarify that the menu opens after closing the chat window.
+
+- Fixed the issue where the menu appeared not to open while chat was active.
+
+Important
+
+This updated add-on has been repackaged but has not yet been tested in Minecraft.
+
+Please test it on a copy of your world before using it on your main world.
+
+If "/tag" is also refused, cheats or operator permissions may need to be enabled first.
+
+Created by DPGCore

@@ -1,0 +1,13 @@
+Enhance your survival mining experience with this seamless, server-friendly utility script. When a player breaks a block while sneaking, the mod triggers an automatic area-of-effect destruction that breaks a 3x3 grid centered on the targeted block.
+
+Key Features:
+
+-
+
+Directional Awareness: The 3x3 mining plane automatically adjusts depending on the block face you are looking at (top/bottom faces mine horizontally, while side faces mine vertically).
+
+Smart Durability Consumption: The tool in your main hand dynamically loses durability for every extra block destroyed, accurately calculating Unbreaking enchantment levels to determine the chance of taking damage.
+
+Auto-Break Protection: The mining loop safely stops if the tool breaks mid-mine, ensuring you never accidentally break extra blocks with your bare hands.
+
+Bedrock Safety: Protects the world integrity by safely ignoring bedrock and air blocks within the 3x3 zone.

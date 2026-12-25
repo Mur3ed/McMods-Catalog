@@ -1,0 +1,153 @@
+This is an anti-cheat utility for Minecraft BE.
+
+Author's Addon: @RetoRuto9900k
+
+Discord origin addon: https://discord.gg/XGR8FcCeFc
+
+Translated from Japanese to English by FEBERNAISYSTUDIOS .
+
+Discord Translated: https://discord.gg/GENPmkaEPA
+
+Youtobe Translated: https://www.youtube.com/@Nova_Sky_004
+
+*Please ensure "Beta API" is enabled in your world settings.
+
+The basic functions are as follows:
+
+Detecting the possession and placement of prohibited items and obstacles.
+
+Killing prohibited entities.
+
+Detecting spam.
+
+Detecting excessive enchantments.
+
+Detecting Nukers.
+
+Reachability, ca
+
+pabilities.
+
+Prevent unauthorized logins from third parties other than your Xbox account.
+
+Preventing hacking
+
+Some examples of anti-hacking measures are as follows:
+
+1.anti nuke(kill @)
+
+3.anti cheat items
+
+4.anti gamemode Illegal
+
+5.anti fly
+
+7.kick/ban/unban/unkick/whitelist/blacklist/follow player/Monitor player status and items every 0.1 seconds to identify and fix vulnerabilities, preventing players from obtaining items through hacking.
+
+The addon uses two types of scripts.
+
+1.Javascripts
+
+2.Typescripts
+
+Thanks to its tightly integrated navigation, this addon performs more powerfully than other addons.
+
+Shared from the original author:
+
+How to use.
+
+First, import the add-on and apply it to your world. Make sure you have enabled the
+
+appropriate settings in your world"Beta API""Education Editio
+
+. The first time, import an"
+
+For the first time, enter a command after opening your world /function start This action will activate the add-on and grant it the necessary permissions.
+
+Frequently Asked Questions:
+
+People often forget to enable the experimental settings for the world. Also, if you've edited files inside an add-on, there might be syntax errors.
+
+Question: I want to exclude only administrators from the detection process.
+
+Answer: Use the `op` command. /tn:op You can grant administrative privileges to designated players.
+
+Question: What is the list of available commands?
+
+Answer: /tn:help
+
+Display the list of modules
+
+AutoClicker detected excessively high CPS.
+
+Detecting creative content from players who do not have permission to use Creative Builder.
+
+EntityCheck/A
+
+detects the creation of prohibited entities.
+
+EntityCheck/C
+
+limits the number of entities that can be created in a processing cycle.
+
+Display a warning when the number of EntityCounter entities is unusually high.
+
+ItemCheck/A
+
+Detects possession of prohibited items
+
+ItemCheck/B
+
+detects the presence of a summoning egg.
+
+ItemCheck/C
+
+detects incorrect item quantity.
+
+ItemCheck/D
+
+has detected an invalid enchantment level.
+
+Nuker
+
+has detected the use of Nuker.
+
+PlaceCheck/A
+
+detects the placement of prohibited items and blocks them.
+
+PlaceCheck/B
+
+detects the location of chests containing prohibited items.
+
+When installing PlaceCheck/C, remove the NBT for specific blocks such as the distributor.
+
+Remove NBT when using items that create PlaceCheck/D entities.
+
+Reach:Reach:
+
+Detects excessive reach (attacks entities and places/destroys blocks).
+
+Spam sender/A:
+
+Spam sender/
+
+Limit conversations with too many characters.A:
+
+Limit the number of spam/duplicate message senders.
+
+Limit conversations from people who send spam/type too fast.
+
+Speed/A
+
+: Detects excessively fast movement
+
+Scaffo
+
+Detects the use of scaffolding.ld.
+
+Other features:
+
+You can ban/unban players. You can specify players by their name or XUID.
+
+To unban a player /tn:unban Use the command or enter their name.

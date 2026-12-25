@@ -1,0 +1,30 @@
+Item Cooldown System
+
+Item Cooldown System lets you set custom cooldowns on any item in Minecraft Bedrock. Want to slow down combat? Need to balance overpowered items? This addon gives you the tools to do it.
+
+What it does:
+
+- Attack Cooldowns: Make players wait between attacks with specific items.
+
+- Use Cooldowns: Add delays to eating, placing blocks, or using items.
+
+- Individual Item Settings: Every item gets its own cooldown (even modded ones!).
+
+How to use:
+
+- /itemcooldown help - Shows command info.
+
+- /itemcooldown reset - Clears all cooldowns.
+
+- /itemcooldown attackCooldown <item> [duration] - Set attack delay in seconds.
+
+- /itemcooldown useCooldown <item> [duration] - Set use delay in seconds.
+
+Set cooldown of item to 0 to not have a cooldown it, or -1 to completely disable make an item unusable.
+
+Great for PvP servers, custom maps, or just tweaking gameplay to your liking.
+
+Thanks for downloading :D
+Check out my discord server! https://discord.gg/RMp3Wvfn4M
+
+Donate to me on https://ko-fi.com/cennac

@@ -1,0 +1,63 @@
+Minecraft, But Dying Is OP! (MC B D A OP)
+
+Bedrock Edition add-on, v1.2
+
+Every death makes you stronger. You respawn with random loot, from mid-tier to full OP gear. Die in a special way and you also unlock a legendary item.
+
+KEEP INVENTORY IS ON. You never lose anything when you die.
+
+Features
+
+Random OP loot on every death: a different mix of armor, weapons, tools, food and utility items each time.
+
+30+ special deaths with unique items. Some examples:
+
+Fall damage gives the Dash Sword.
+
+Magic gives the Wizard's Staff, which has 5 spells.
+
+Kinetic energy gives the Portal Gun, with orange and blue portals.
+
+Burning to death gives Fire as an item.
+
+The Ender Dragon gives the Dragon Gun.
+
+Drowning gives Goggles with a 3D head model.
+
+Killing a Shulker gives the Omega Facer.
+
+Type /tasks for the full list.
+
+Custom boss: The Omega Overlord. It has a boss bar, 10,000 hearts and many attacks. It drops the Omega Blade. Summon it with /summon dmo:omega_boss.
+
+Dolphin's Grace: swim near a dolphin for faster swimming, like in Java.
+
+Endgame reward: collect every item to get the 100-slot Mutated Shulker Box. The first player ever to do it is crowned King of the World and gets the Crown.
+
+In-game guide: the "MC B D A OP Guide" book is a paged tutorial that explains how everything works.
+
+Install
+
+Open the .mcaddon file with Minecraft.
+
+Create or edit a world and enable both the Behavior Pack and the Resource Pack.
+
+Turn on Beta APIs (and Experiments if your version asks for it).
+
+Use /tasks to see every reward.
+
+Notes
+
+Version: the packs need Minecraft 1.21.100 or newer.
+
+Known limits: the Mutated Shulker Box is menu-based, not a drag-and-drop chest screen. The Crown tries level 1000 enchantments, and the game may cap them at normal maximum levels.
+
+Not tested at scale: I couldn't test every interaction, so please report bugs.
+
+AI disclosure
+
+This add-on was made with the help of AI. I came up with the ideas, items, boss, mechanics and rewards, and I directed every change. The code, models, textures and the other files were written by Claude (made by Anthropic) from my instructions. I [tested it / am still testing it] and keep updating it from feedback. All textures are original and generated for this project, with no assets taken from other creators.
+
+Feedback
+
+Found a bug or have an idea for a new death and reward? Tell me in the comments.

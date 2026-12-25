@@ -1,0 +1,96 @@
+ESPANOL
+
+# Borrar retraso Pro
+
+Clear Lag Pro es un complemento avanzado de administracion y limpieza de lag para Minecraft Bedrock, disenado para mantener mundos y servidores optimizados de forma sensacion. Todo se controla mediante un panel dentro del juego, sin necesidad de comandos complicados para las tareas diarias.
+
+## Caracteristicas principales
+
+Limpieza inteligente de entidades
+Agrupa entidades ciertas medidas un radio configurable (10 bloques por defecto) y solo elimina grupos que superan la cantidad minima configurada (8 entidades por defecto). Las entidades individuales o dispersas no se eliminan innecesariamente.
+
+Limpieza de articulos
+Elimina de forma segura los articulos tirados en el suelo, como diamantes, espadas, comida y herramientas. Nunca afecta inventarios, cafes, barriles ni shulker boxes.
+
+Sistema de proteccion
+Protege entidades mediante typeId, tags o nombres. Los aldeanos y soportes de armadura estan protegidos por defecto. La lista de proteccion puede restaurarse en cualquier momento.
+
+Control por dimension
+Configura de forma independiente la limpieza de items y entidades en Overworld, Nether y End.
+
+Limpieza automatica
+Programa limpiezas automaticas desde 30 segundos hasta 24 horas. Puedes mostrar una cuenta regresiva en el chat antes de cada limpieza.
+
+Perfiles de rendimiento
+Incluye 3 perfiles:
+Equilibrado
+Rendimiento
+Maximo rendimiento
+
+Cada perfil ajusta la cantidad de entidades e items procesados por lote para adaptarse a diferentes cargas del servidor.
+
+Estadisticas e historial
+Consulta los resultados de la ultima limpieza:
+Items eliminados
+Entidades eliminadas
+Entidades protegidas
+Tiempo de procesamiento
+
+Tambien incluye un historial de las ultimas 10 ejecuciones.
+
+Mensajes personalizables
+Activa o desactiva los mensajes de cuenta regresiva, inicio, finalizacion y estadisticas. Tambien puedes activar el modo silencioso.
+
+Interfaz bilingue
+Detecta automaticamente espanol o ingles segun el idioma del cliente de cada jugador. Tambien puedes cambiar el idioma manualmente desde el panel.
+
+Modo debug
+Muestra informacion adicional y registros en consola para facilitar la comprobacion del funcionamiento del addon.
+
+Configuracion persistente
+Todos los ajustes se guardan directamente en el mundo y permanecen despues de reiniciar el servidor. No requiere archivos de configuracion externos.
+
+Proteccion anti-manipulacion
+Si se modifican archivos protegidos del addon, determinadas funciones se desactivan automaticamente para proteger la integridad del complemento.
+
+## Como empezar
+
+1. Ejecuta:
+/tag @s add admin
+
+Debe escribirse exactamente asi, con "admin" en minusculas.
+
+2. Abre tu inventario en Creativo.
+
+3. Busca "Clear Lag" y obten el panel de administracion.
+
+4. Haz clic o toca el objeto para abrir el panel principal.
+
+Desde el panel puedes ejecutar limpiezas manuales, configurar items y entidades, administrar protecciones, configurar dimensiones y automatizacion, consultar estadisticas y modificar los ajustes del addon.
+
+Los cambios se aplican inmediatamente y no requieren reiniciar el servidor.
+
+## Requisitos
+
+Minecraft Bedrock 1.21.31 o superior.
+No requiere APIs experimentales ni Beta APIs.
+
+Version: 2.4.1
+Autor: EstebanR123
+
+ENGLISH
+
+# Esteban Clear Lag Pro
+
+Esteban Clear Lag Pro is an advanced lag management and cleanup add-on for Minecraft Bedrock, designed to keep worlds and servers optimized in a simple and efficient way. Everything is controlled through an in-game administration panel, without requiring complicated commands for everyday tasks.
+
+## Main Features
+
+Smart Entity Cleanup
+Groups nearby entities using a configurable radius (10 blocks by default) and only removes groups that exceed the configured minimum amount (8 entities by default). Individual or scattered entities are left untouched.
+
+Item Cleanup
+Safely removes dropped items from the ground, such as diamonds, swords, food and tools. It never affects inventories, chests, barrels or shulker boxes.
+
+Protection System
+Protect entit

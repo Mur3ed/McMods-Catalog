@@ -1,0 +1,79 @@
+Night Vision BP
+
+See in the dark without torches, potions or commands.
+
+Night Vision BP gives every player continuous night vision in every dimension. Explore dark caves, the deep ocean, the Nether and the darkest nights without having to brew a single potion.
+
+Simply activate the add-on and enjoy clear vision wherever you go.
+
+Features
+
+- Always on. Every player automatically receives night vision when they join the world and whenever they respawn.
+
+- Instant recovery after drinking milk. Night vision returns almost immediately after you drink milk.
+
+- No flickering. Night vision lasts 15 minutes and automatically refreshes with 30 seconds remaining, preventing the usual flashing effect.
+
+- Clean interface. The Night Vision icon, name and timer are hidden from the active effects menu. The empty gray box is also removed from the HUD.
+
+- No particles. Enjoy clear vision without swirling potion particles.
+
+- Respects your potions. Existing longer or infinite night vision effects are never shortened, and stronger effect levels are preserved.
+
+- Automatic recovery. If night vision unexpectedly disappears, the add-on detects and restores it automatically.
+
+- Optimized performance. Uses event-based updates and occasional safety checks to minimize background processing.
+
+- Multiplayer ready. Works automatically for every player in the world or server.
+
+- Doesn't change the world. No light blocks or artificial light sources are added. Mob spawning and natural light levels remain unchanged.
+
+No strings attached
+
+- No cheats or commands required
+
+- No experimental toggles
+
+- No crafting or special items required
+
+- No configuration needed
+
+- Uses only the stable Minecraft Script API
+
+- Designed to keep achievements enabled
+
+Installation
+
+- Open Night-Vision-1.2.0.mcaddon. Minecraft will automatically import both packs.
+
+- Open your world's settings.
+
+- Go to Behavior Packs My Packs Night Vision BP and select Activate.
+
+- The included resource pack will activate automatically.
+
+- Load your world and enjoy night vision!
+
+Works on both new and existing worlds.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.90 or newer
+
+Good to know
+
+- Blindness and Darkness still behave as they do in vanilla Minecraft. A Warden's Darkness will still dim your vision.
+
+- Potion effects. Night Vision obtained from potions is also hidden from the interface because Minecraft uses the same icon for both. Other regular effect icons remain visible without their gray backgrounds.
+
+- Resource pack compatibility. This add-on includes a small resource pack to hide the Night Vision interface elements. Other resource packs that modify the same interface or textures may affect their appearance.
+
+- Automatic recovery. Unexpectedly removed night vision is restored within approximately 60 seconds. Drinking milk and respawning have their own immediate recovery systems.
+
+- Disabling the add-on. If you deactivate it, the night vision it applied will naturally wear off within 15 minutes.
+
+- Updating. Newer versions replace older ones automatically. You don't need to remove the previous version first.
+
+Feedback
+
+Found a bug or have a suggestion? Leave a comment below. Your feedback helps improve future updates!

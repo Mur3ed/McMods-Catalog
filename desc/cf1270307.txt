@@ -1,0 +1,181 @@
+Nicos Magic Spells adds scroll-based spellcasting, new magical villagers, structures, and over 70 custom scrolls to Minecraft. Craft powerful spells, trade rare magical items, and explore a world filled with mystical lore and enchanted discoveries!
+
+(v1.3.6)
+
+NEW UPDATES:
+
+Version: 1.3.6
+
+Version: 1.3.6
+
+NOTE:
+
+- This update only works with Minecraft version 26.60 and higher.
+
+STRUCTURES:
+
+- Improved structure generation.
+
+ITEMS:
+
+- Added Guide Books, each containing information about specific content or topics, such as mobs, biomes, blocks, and items.
+
+- Book Keeper Guide Book
+
+- Scrollwright Guide Book
+
+- Virtuous Flying Book Guide Book
+
+TECHNICAL CHANGES:
+
+- Added structure generation subpack settings:
+
+- Normal Structure Spawn Rates
+
+- Lower Structure Spawn Rates
+
+- Higher Structure Spawn Rates
+
+- Updated several files to 26.60 version.
+
+Version: 1.3.5
+
+Version: 1.3.5
+
+NOTE:
+
+- This update only works with Minecraft version 26.50 and higher.
+
+MOBS:
+
+- Scrollwright:
+
+- Fixed an issue where Scrollwrights would avoid players.
+
+- Virtuous Flying Book:
+
+- Can now be tempted by Sealing Bookmarks.
+
+- Fixed a bug where Virtuous Flying Books would attack aggressive tamed mobs.
+
+ITEMS:
+
+- Fixed the particle effects of the Thrown Sealed Virtuous Flying Book and will no longer set hit entities on fire.
+
+- The Scroll of Flourishing can now affect Red Shrubs and Shelf Mushrooms.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.50 version.
+
+Version: 1.3.4
+
+Version: 1.3.4
+
+NOTE:
+
+- This update only works with Minecraft version 26.30 and higher.
+
+ITEMS:
+
+- Added new Magic Scrolls:
+
+- Scroll of Earthquake (IIII): Slows and shakes the vision on all nearby mobs within a 4-block radius upon impact.
+
+- Scroll of Lightning Bolt (IIII): Summons lightning strikes on all nearby mobs within a 4-block radius upon impact.
+
+- Summoning Scroll of Bogged: Summons a Bogged upon impact.
+
+- Summoning Scroll of Magma Cube: Summons a Magma Cube upon impact.
+
+- Summoning Scroll of Parched: Summons a Parched upon impact.
+
+- Summoning Scroll of Stray: Summons a Stray upon impact.
+
+- Summoning Scroll of Sulfur Cube: Summons a Sulfur Cube upon impact.
+
+- Fixed the Scroll of Hoarding bug, where it also teleports nearby fish mobs.
+
+- Improved the Scroll of Flourishing, the effects now also work underwater, allowing it to grow underwater plants and corals.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.30 version.
+
+Version: 1.3.3
+
+Version: 1.3.3
+
+NOTE:
+
+- This update only works with Minecraft version 26.20 and higher.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.20 version.
+
+STRUCTURES:
+
+- Virtuous Flying Books:
+
+- Improved particle effects.
+
+RECIPES:
+
+- Added Spellweaver Wands:
+
+- Quartz Spellweaver Wand
+
+- Amethyst Spellweaver Wand
+
+- Golden Spellweaver Wand
+
+- Diamond Spellweaver Wand
+
+- Spellweaver Wands can cast any magic spell available in the player's inventory.
+
+BLOCKS:
+
+- Magic Spells Table now have a local lighting effect when activated in Vibrant Visuals
+
+Version: 1.3.2
+
+Version: 1.3.2
+
+NOTE:
+
+- This version may no longer be able to update over older versions.
+
+- This update only works with Minecraft version 26.10 and higher.
+
+TECHNICAL CHANGES:
+
+- Changed the UUID to fix importing issues on Realms. (Note: This will prevent the add-on from updating over older versions.)
+
+- Added the PBR or Vibrant Visuals capabilities.
+
+STRUCTURES:
+
+- Improved structure generation. Structures are now generated using jigsaw structures.
+
+- Structures now generate more naturally, blending better with the terrain and no longer appearing buried.
+
+- Decorated Pots in structures may now contain different types of items.
+
+- Structures can now be located using the /locate command in Creative Mode with their identifier names:
+
+- ntk:badlands_scrollwright_house
+
+- ntk:desert_villager_library
+
+- ntk:plains_scrollwright_house
+
+- ntk:plains_villager_library
+
+- ntk:savanna_villager_library
+
+- ntk:swamp_scrollwright_house
+
+- ntk:taiga_scrollwright_house
+
+- ntk:taiga_villager_li

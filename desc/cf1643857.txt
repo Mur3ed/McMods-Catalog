@@ -1,0 +1,103 @@
+What Does It Add?
+
+The addon introduces a new item called Mob Speed Plus. Using this tool opens the main configuration menu, where you can:
+
+- Change the global speed of a mob type.
+
+- Modify the speed of one specific mob.
+
+- Restore normal movement speed.
+
+- Search for mobs in English or Spanish.
+
+- View recently modified mobs.
+
+- Manage player roles and permissions.
+
+- Change the menu language.
+
+- Control mobs across the Overworld, Nether, and The End.
+
+Crafting Recipe
+
+Craft the controller at a crafting table using:
+
+- 1 Copper Ingot
+
+- 1 Stick
+
+C
+S
+
+C = Copper Ingot
+S = Stick
+
+You will receive one Mob Speed Plus controller.
+
+How to Use It
+
+Use the controller in the air to open the main menu.
+
+You can also use it directly on a mobor hit a mob while holding itto open that entitys individual speed settings.
+
+Configurable Speed
+
+Mob speed can be adjusted from 100% to 1000% in increments of 25%.
+
+100% = Normal speed
+150% = x1.5
+200% = x2
+500% = x5
+1000% = x10
+
+Global and Individual Settings
+
+Global speed affects every mob of the selected type, including mobs that are already loaded and those that spawn later. For example, setting zombies to x2 will make all zombies move twice as fast.
+
+Individual speed affects only the selected entity. This allows you to create special mobs, such as a fast creeper, a boss zombie, or a unique creature for a specific area.
+
+Individual settings take priority over global settings.
+
+Permission System
+
+The addon includes different roles:
+
+Owner: Full control over the addon.
+Admin: Access to all menus and global or individual settings.
+Free: Can only modify individual mobs directly with the controller.
+No Access: Cannot use the controller.
+
+The first operator to use the controller can be registered as the world owner.
+
+Languages
+
+The menu is available in:
+
+English
+Spanish
+
+The language can be changed from the main menu.
+
+Important Notes
+
+Some entities may not have a movement attribute that can be modified. When this happens, the addon will display a message explaining that the mob is not compatible.
+
+Baby zombies use the same entity type as regular zombies, so changing the global speed of zombies will affect both.
+
+Perfect For
+
+- More challenging survival gameplay.
+
+- Adventure maps.
+
+- Minigames.
+
+- Private servers.
+
+- Special mob events.
+
+- Behavior testing.
+
+- Custom worlds with faster creatures.
+
+Mob Speed Plus makes mob movement easy to customize while keeping achievements enabled. Control entire species or individual entities, manage permissions, use bilingual menus, and create faster, more dynamic experiences.

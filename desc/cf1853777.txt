@@ -1,0 +1,11 @@
+Item Speedrun Challenge is a Minecraft Bedrock Edition add-on that turns item hunting into a fast-paced solo or multiplayer speedrun game.
+
+* Core Gameplay: Picks a random target from 180 curated items (50 Easy, 90 Medium, 40 Hard no trivial blocks or ultra-rare endgame items) and displays its custom pixel-art icon, name, live timer, streak, and score on a persistent HUD bar until you obtain it.
+
+* Modes & Filters: Supports Single Item, Set of 5, Set of 10, and 10-Minute Time Attack, plus Seed Lock for identical item orders and an Overworld/Nether toggle.
+
+* Progression & Extras: Tracks persistent Top 10 Leaderboards (via an interactive UI form) and per-item Personal Bests, awards streak bonus points and small non-overlapping item rewards, plays level-up sounds/particles with a 3-2-1 countdown, and includes Hints (+15s) and Skips (+30s).
+
+* Multiplayer Race: Lets everyone race for the same item at once, awarding 1 point per find on a live sidebar scoreboard.
+
+* Setup: No experimental toggles required on Bedrock 1.21.40+ just enable cheats and run /scriptevent speedrun:help to get started.

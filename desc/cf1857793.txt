@@ -1,0 +1,49 @@
+Senja Lingering Presence
+
+Something slowly starts happening in your survival world.
+
+Footsteps behind you. A door that wasn't open. A torch gone from the fence. A sign by your bed with your name on it. Over nine in-game days, in five slow stages, your world stops feeling empty and nothing it does can hurt you or destroy anything you own. Achievements stay on: stable Script API only, no experiments, no custom models. Made for Realms, dedicated servers and local worlds.
+
+What happens
+
+- Five slow stages each player has their own clock, counted in in-game days from when they first join with the pack in place. Stage 1 starts on day 0; later stages arrive on days 2, 4, 6 and 9 at normal intensity.
+
+- Early on it is only sounds and small things a footstep, a door opening and closing by itself, a torch missing from where you left it.
+
+- Later stages add signs with your name, chests that were opened, small structures that were not there before, and a figure standing at the edge of your light.
+
+- It never hurts you it never damages you, never breaks a block other than a torch, and never deletes an item. Missing torches come back and signs and structures fade away by themselves after a couple of in-game days or instantly with /senjacraft:hauntundo.
+
+- Day and night matter events slow down in daylight and speed up at night. Intensity 1 is slow, 2 is normal, 3 is fast.
+
+Commands
+
+- /senjacraft:haunt shows whether anything is going on here, and what you can do about it.
+
+- /senjacraft:hauntme leaves you out of it. Run it again to join back in.
+
+- /senjacraft:hauntoff / /senjacraft:haunton stop it and put everything back / start it again (operators).
+
+- /senjacraft:hauntpause / /senjacraft:hauntresume stop new events / carry on (operators).
+
+- /senjacraft:hauntintensity 1|2|3 slower / normal / faster (operators).
+
+- /senjacraft:hauntundo puts everything back now (operators).
+
+- /senjacraft:hauntlog, /senjacraft:hauntfire <event>, /senjacraft:hauntday <days>, /senjacraft:hauntconfig log, fire one event, set your stage, change every setting (operators).
+
+Requirements
+
+- Minecraft Bedrock 1.21.100 or newer (Windows, Android, iOS).
+
+- Script API only (@minecraft/server 2.1.0, stable) no Beta APIs are needed, so achievements stay on.
+
+- No other add-ons required.
+
+How to use
+
+- Install the add-on in your world and play survival as usual.
+
+- Things start happening on their own check /senjacraft:haunt to see what is going on.
+
+- Opt out any time with /senjacraft:hauntme.

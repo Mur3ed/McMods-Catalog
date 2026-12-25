@@ -1,0 +1,124 @@
+<header class="mast">
+
+Minecraft Bedrock behaviour + resource pack
+
+Life in Minecraft
+
+You are born small and helpless. You grow, get ill, find work, buy a house, raise children, stiffen, and one day you do not get up. This is the manual for all of it.
+
+9 life stages13 illnesses6 injuries17 buildings a village13 jobsPack v2.6.0
+
+</header>
+
+01 InstallingGetting it into a world
+
+- Open LifeInMinecraft.mcaddon on a device with Minecraft Bedrock installed. Minecraft launches and imports both packs.
+
+- In the world's settings, add the Life in Minecraft Behaviour pack. The resource pack is a declared dependency, so it comes along automatically; if your version asks, add Life in Minecraft Resources as well.
+
+- Nothing experimental needs switching on. The pack uses the stable scripting API only.
+
+- Join the world. A form asks who you are before your first breath that choice sets your fertile window and a few years of lifespan.
+
+One setting it changes for you
+
+So that a gravestone can hold your estate rather than scattering it on the floor, the pack turns keepInventory on and moves your belongings into the grave itself when you die. Turn Gravestone holds your estate off in the settings if you would rather keep vanilla drops.
+
+02 The bodyNine stages, and what each one does to you
+
+Every stage rescales and re-poses your player model, changes what your body can do, and caps how much of the health bar you can actually fill.
+
+<figure>
+
+Infantfrom 00.46Toddlerfrom 30.60Childfrom 60.75Adolescentfrom 130.91Young Adultfrom 201.00Adultfrom 301.02Middle Agedfrom 451.00Elderfrom 600.93Venerablefrom 750.86
+
+<figcaption>Generated from the pack's own animation data: an infant renders at 0.46 with a slightly larger head, an adult peaks at 1.02, and by Venerable you have shrunk to 0.86 and bend 28 forward at the hips with a visible tremor. The legs stay planted because they hang off the root bone, not the waist. The dashed line is adult standing height. Your hitbox stays vanilla this is the model, not the collision box.</figcaption>
+</figure>
+
+<caption>Stage table buffs, ceilings and learning rate</caption>
+
+Stage
+From
+Scale
+Health cap
+XP rate
+Effects held permanently
+Fertile
+
+0Infant
+0
+0.46
+6
+0.2
+Slowness II Mining Fatigue I
+
+1Toddler
+3
+0.60
+9
+0.4
+Slowness I Mining Fatigue I
+
+2Child
+6
+0.75
+13
+0.8
+Jump Boost I
+
+3Adolescent
+13
+0.91
+18
+1.25
+Speed I Strength I Jump Boost I
+
+4Young Adult
+20
+1.00
+20
+1.1
+Strength I Speed I fastest natural healing
+Peak
+
+5Adult
+30
+1.02
+20
+1.3
+Strength I Haste I
+Yes
+
+6Middle Aged
+45
+1.00
+18
+1.5
+Haste I
+Declining
+
+7Elder
+60
+0.93
+14
+1.9
+Slowness I Mining Fatigue I Resistance I
+
+8Venerable
+75
+0.86
+10
+2.4
+Slowness II Mining Fatigue I Resistance I
+
+The trade runs in one direction the whole way through. Adolescence is the fastest and strongest you will ever be; a Venerable player mines slowly but reads the world well enough to take 2.4 experience from it and shrugs off damage a teenager would take in full. The health cap is a ceiling, not a bar change you still see twenty hearts, you just cannot fill past the cap, and poor condition lowers it further.
+
+Age never takes an ability away
+
+No life stage applies Weakness, so a swing always lands at any age, and Mining Fatigue never goes past level I, so a pickaxe always works. An infant is slow and has six hearts to lose it is not barred from mining a block or killing a chicken. Illness and injury can still weaken you, but only ever by Weakness I, which is a penalty rather than a lockout.
+
+This is enforced in one place rather than trusted to each definition: every effect the pack applies passes through a single cap Weakness and Mining Fatigue at level I, Slowness at level II so no stage, illness or injury can exceed it even by mistake. The test suite asserts it against every effect applied across a full simulated life.
+
+Posture, not just size
+
+Each stage plays a looping animation over the vanilla ones. Infants stand splay-limbed with an oversized head and wobble; adolescents get a slight b

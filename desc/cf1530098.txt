@@ -1,0 +1,109 @@
+[Skill 1] Candy Aura
+
+- Base damage increased: 4 -> 5
+
+- Mobs hit now also receive Weakness I (2s)
+
+-- Reduces their attack damage by 20%, buying safer follow-up time.
+
+- Added a secondary inner particle ring for a layered burst visual.
+
+[Skill 1+] Candy Aura UPGRADED (jump within 5s window)
+
+- Levitation amplifier raised: 0 -> 1
+
+-- Mobs now fly up noticeably higher, making repositioning much harder.
+
+- Player gains Haste I (3s) after the burst
+
+-- Faster attack speed to follow up while mobs are still airborne.
+
+[Skill 2] Reaper's Stance (hold crouch 3s)
+
+- Added Night Vision for the full stance duration
+
+-- Matches the dark reaper theme; also useful in dim or underground arenas.
+
+- Slowness duration reduced: 4s -> 2.5s
+
+-- Keeps the weight of the stance without punishing the player too long.
+
+- Added a wider outer smoke ring on activation for a grander visual entrance.
+
+[Skill 3] Candy Storm (jump during 6s window after Skill 2)
+
+- Knockback strength increased: 0.8 -> 1.0
+
+-- Enemies are launched farther, harder to immediately retaliate.
+
+- Launch height increased: 0.55 -> 0.6
+
+-- Slightly more airtime for the player.
+
+- Player now gains Resistance I (1.5s) during the airborne window
+
+-- Brief protection against retaliation arrows or splash potions mid-air.
+
+- Added a full outer flame ring at max radius for a cleaner visual.
+
+[Skill 4] Sweet Drain (right-click, 15s cooldown)
+
+- Drain radius increased: 3 -> 3.5 blocks
+
+-- Easier to catch fleeing targets.
+
+- Mobs drained now also receive Weakness I (2s)
+
+-- They hit softer immediately after being drained.
+
+- Regeneration upgraded: Regen I -> Regen II
+
+-- Player heals more rapidly after a successful drain.
+
+- Particle effect upgraded to a double spiral (clockwise + counter-clockwise)
+
+-- Symmetric rose pattern instead of single helix.
+
+Update 1.2.0
+
+Java PvP Core addon support
+
+Candy Scythe
+
+Wield the power of sweetness! The Candy Scythe is a festive Christmas weapon packed with 4 unique combat skills, particle effects, and an upgrade mechanic that rewards skillful play.
+
+Preview the model
+
+Skills
+
+Skill 1 Candy Aura (auto every 30s)
+
+Releases a candy burst that damages and slows all nearby mobs. Grants the player Strength for 6 seconds.
+
+Upgrade: In the 5 seconds before Candy Aura triggers, jump to activate Candy Aura+ wider radius, higher damage, bonus Weakness on mobs, and a double-ring particle explosion.
+
+Skill 2 Reaper's Stance (crouch for 3s)
+
+Enter a battle stance granting Resistance and Strength. A smoke shockwave erupts around you.
+
+Skill 3 Candy Storm (jump within 6s after Skill 2)
+
+Unleash a candy storm launches all nearby mobs outward with knockback, blasts the player upward, and grants Slow Falling.
+
+Skill 4 Sweet Drain (right-click)
+
+Drain life from surrounding mobs and convert it into HP. Triggers Regeneration on the player. 15s cooldown.
+
+Bonus Item Candy
+
+A craftable edible candy that grants Speed II, Jump Boost II, and Regeneration for 15 seconds.
+
+Details
+
+Bedrock Edition (Scripting API)
+
+Requires Minecraft 1.21+
+
+No mod dependencies
+
+Works in survival & creative

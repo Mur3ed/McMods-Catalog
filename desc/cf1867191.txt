@@ -1,0 +1,109 @@
+# Bedrock Saturation + Realistic Energy
+
+**by phantomXcraf**
+
+### ** NEW UPDATE: Totem Protection System**
+
+We have added a brand-new survival mechanic to **Bedrock Saturation + Realistic Energy**!
+
+* **Totem of Undying Requirement:** To trigger the **Totem of Undying** protection, you must now have at least **5 hunger bars** (10 hunger points) remaining.
+
+* **Energy Drain Mechanic:** Once the totem activates and saves your life, **all of your remaining hunger bars will be completely drained** as an energy cost.
+
+* **Flexible Configuration:** You can easily toggle this Totem Protection System **ON or OFF** directly in the **Behavior Pack settings**, or adjust it **in-game inside your world** without needing to exit!
+
+* **Survival Strategy:** Make sure to keep your hunger above 5 bars before entering dangerous battles, and carry extra food to recover immediately after a totem saves you!
+
+**example of the image!
+
+Example of Bedrock saturation regeneration!
+
+Without bedrock saturation when the hunger bar decreases there is no healing!
+
+This add-on brings Java-style fast healing to Minecraft Bedrock and rebalances hunger drain to match realistic human staminano more starving just from sprinting a few blocks!
+
+---
+
+### How Healing Works
+
+* **Fast Regeneration:** Heals **1 full heart** every second (as long as you have more than 1 meat icon).
+
+* **4-Second Combat Cooldown:** Healing pauses for **4 seconds** after taking damage so fights stay fair.
+
+* **Healing Hunger Cost:** Healing **5 full hearts** drains **0.5 meat icons** (healing **10 full hearts** drains **1 full meat icon**).
+
+---
+
+### Hunger Drain Breakdown by Activity
+
+*(1 Full Meat Icon = 2 Hunger Points | Full Bar = 10 Meat Icons)*
+
+* **Sprinting:**
+
+* **500 blocks** = **-0.5 meat icon**
+
+* **1,000 blocks** = **-1 full meat icon**
+
+* **Walking:**
+
+* **1,750 blocks** = **-0.5 meat icon**
+
+* **3,500 blocks** = **-1 full meat icon**
+
+* **Sprint-Jumping:**
+
+* **125 jumps** = **-0.5 meat icon**
+
+* **250 jumps** = **-1 full meat icon**
+
+* **Normal Jumping:**
+
+* **250 jumps** = **-0.5 meat icon**
+
+* **500 jumps** = **-1 full meat icon**
+
+* **Swimming:**
+
+* **200 blocks** = **-0.5 meat icon**
+
+* **400 blocks** = **-1 full meat icon**
+
+* **Mining / Breaking Blocks:**
+
+* **150 blocks** = **-0.5 meat icon**
+
+* **300 blocks** = **-1 full meat icon**
+
+* **Attacking Mobs / Players:**
+
+* **100 hits** = **-0.5 meat icon**
+
+* **200 hits** = **-1 full meat icon**
+
+* **Taking Damage:**
+
+* **50 hits taken** = **-0.5 meat icon**
+
+* **100 hits taken** = **-1 full meat icon**
+
+* **Standing Still / AFK:**
+
+* **2 hours** (real-time) = **-0.5 meat icon**
+
+* **4 hours** (real-time) = **-1 full meat icon**
+
+* **Riding Boats, Minecarts, Horses & Elytra Gliding:**
+
+* **0 hunger drain**
+
+---
+
+### How to Install
+
+1. Download and open the `.mcpack` file to import it into Minecraft Bedrock (**1.21.90+**).
+
+2. Activate it under **Behavior Packs** in your World Settings.
+
+3. **No Experimental
+
+Toggles required**100% Achievement Friendly!

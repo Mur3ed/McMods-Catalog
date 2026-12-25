@@ -1,0 +1,139 @@
+True Health Indicator
+
+Stop guessing. See the real health of everything.
+
+How much health does that Warden have left? Is your friend about to die? Is your wolf okay? True Health Indicator shows the exact health of every mob and player with live bars, a crosshair HUD and floating damage numbers.
+
+Join the Discord community for updates, bug reports and sneak peeks!
+
+Features
+
+- Live health bars above every mob and player, with the name, a colored bar, exact HP and the percentage
+
+- Crosshair HUD: look at anything within 24 blocks and see its exact health on your screen
+
+- Damage numbers: every hit shows its exact damage for one second
+
+- Safe with named mobs: custom names are saved and given back, even when a mob dies
+
+- HP or hearts: choose whichever you prefer
+
+- Works with other add-ons: modded mobs get bars too, as long as they have health
+
+- Lightweight: only mobs near players are updated, and nothing is re-sent unless the bar changed
+
+- Easy to edit: every number is at the top of one script file
+
+The health bar
+
+Every mob and player gets a three-line tag above their head:
+
+Zombie
+[]
+13.5/20 (68%)
+
+The bar changes color as health drops:
+
+Health
+Color
+
+75% to 100%
+Green
+
+50% to 75%
+Yellow
+
+25% to 50%
+Orange
+
+10% to 25%
+Red
+
+Under 10%
+Dark red
+
+Bars update every quarter of a second, and instantly when something takes damage. Everything within 32 blocks of a player gets a bar. Items, XP orbs, armor stands and NPCs are skipped.
+
+The crosshair HUD
+
+Minecraft only shows name tags when you are close to something or looking right at it. The crosshair HUD fixes that. Look at any mob or player within 24 blocks and its health appears above your hotbar:
+
+Warden [] 400/500 (80%)
+
+Hide it for yourself any time, no cheats needed:
+
+/tag @s add thi_hud_off
+
+Show it again with /tag @s remove thi_hud_off.
+
+Damage numbers
+
+Every time something is hurt, the exact damage (for example -4.5) appears in red on its tag and on your HUD for one second. You'll know exactly how hard your sword, bow or trident hits.
+
+Named mobs and pets
+
+The pack uses the name tag to show the bar, so it saves the original name of every mob and player the first time it sees them. The original name comes back:
+
+- when the mob or player dies, so death messages stay correct
+
+- when you turn the bars off
+
+- when a player respawns
+
+Leftovers from older health bar packs are ignored and never saved as a name.
+
+Installation
+
+- Download the .mcpack file.
+
+- Open it with Minecraft Bedrock. It imports automatically.
+
+- Create or edit a world and activate the Behavior Pack.
+
+- Load into your world. Bars and the HUD appear right away.
+
+Requires Minecraft Bedrock 1.21.50 or newer. This is a behavior pack only, so there is no resource pack to activate. If the bars don't show, turn on the Beta APIs experiment in your world settings.
+
+Settings
+
+These commands need cheats or operator. Settings are saved per world.
+
+Command
+What it does
+
+/scriptevent thi:mobs on
+Turns mob health bars on (use off to turn them off)
+
+/scriptevent thi:players on
+Turns player health bars on (use off to turn them off)
+
+/scriptevent thi:hud on
+Turns the crosshair HUD on for everyone (use off to turn it off)
+
+/scriptevent thi:flash on
+Turns damage numbers on (use off to turn them off)
+
+/scriptevent thi:unit hearts
+Shows health in hearts (use hp for health points)
+
+/scriptevent thi:status
+Shows your current settings
+
+Using a command without on or off, for example /scriptevent thi:hud, switches the setting back and forth.
+
+Tips
+
+- Use the crosshair HUD on bosses. Bars above a Warden or Ender Dragon are hard to see from far away.
+
+- Switch to hearts with /scriptevent thi:unit hearts if you like the classic Minecraft look.
+
+- Playing PvP? Turn the HUD off for yourself with /tag @s add thi_hud_off.
+
+- Don't want bars on players? Run /scriptevent thi:players off.
+
+- Test it on a creative world first, so you can see the bar colors at different health levels.
+
+FAQ
+
+Do I need any experimental features?
+The pack uses the Scr

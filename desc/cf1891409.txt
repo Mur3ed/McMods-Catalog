@@ -1,0 +1,117 @@
+Stand On The Color
+
+One color. 15 seconds. Find a safe block before everything else disappears!
+
+Stand On The Color is a survival challenge add-on for Minecraft Bedrock Edition. Test your reaction, resource awareness, and survival instincts as the world around you changes with every round.
+
+When a round begins, a color roulette spins and selects one of 18 possible colors. You must find a block matching the selected color and stand on it before the countdown reaches zero.
+
+Once the countdown ends, every non-matching block within the active play areas begins disappearing, leaving only blocks matching the chosen color and protected blocks behind.
+
+Survive the disappearing world until everything is restored!
+
+Features
+
+18 Color Possibilities
+
+- 18 different color categories, including White, Orange, Magenta, Light Blue, Yellow, Lime, Pink, Gray, Light Gray, Cyan, Purple, Blue, Brown, Green, Red, Black, Tan, and Maroon.
+
+Smart Color Selection
+
+- Analyzes nearby blocks and available resources.
+
+- Considers your inventory and nearby dropped items.
+
+- Takes nearby creatures and their potential drops into account.
+
+- Considers crafting recipes and possible ways to obtain matching blocks.
+
+- Attempts to select a challenging but achievable color.
+
+Dynamic World Removal
+
+- Removes non-matching blocks within a 2424 area around each participating player.
+
+- Preserves blocks matching the selected color.
+
+- Uses a progressive layer-based removal system.
+
+- Automatically restores the saved terrain after each event.
+
+Multiplayer Support
+
+- All participating players share the same selected color and countdown.
+
+- Each player has their own active area.
+
+- Players joining during a round participate in the next round.
+
+World Protection
+
+- Protects containers and various special blocks.
+
+- Preserves important block data through structure-based backups.
+
+- Handles certain attached blocks to reduce unwanted block drops.
+
+Performance Optimization
+
+- Block removal and restoration processes are optimized to minimize lag, even on low-to-mid-range devices.
+
+- These processes are designed to prevent world tick drops and maintain stable gameplay.
+
+- Includes recovery handling if the world closes during an event.
+
+How It Works
+
+- Move around your world to activate the challenge.
+
+- Wait for the initial 1-minute delay.
+
+- A 2-second color roulette begins.
+
+- The selected color is displayed on screen.
+
+- You have 15 seconds to find a matching block.
+
+- When the countdown reaches zero, non-matching blocks in the active areas disappear.
+
+- Wait while the world remains cleared for 2 seconds.
+
+- The original terrain is restored.
+
+- After a 2-minute cooldown, another round begins.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.0 or newer.
+
+- Behavior Pack activation required.
+
+- Uses the Minecraft Bedrock Script API 2.5.0.
+
+Important
+
+This add-on does not disable achievements in your world!
+
+Created by wiraSAKA
+
+Screenshots
+
+Stand On The Color Changelog
+
+v1.0.1 Update
+
+- The chosen color is now also shown in chat.
+
+- Increased the challenge area from 1616 to 2424 blocks.
+
+- Water and lava near the area edges are now held back while blocks are gone.
+
+- Added a second check and a backup method for block removal.
+
+- Prevented GONE! and the explosion sound from repeating if an error occurs.
+
+v1.0.0 Initial Release
+
+- First release of Stand On The Color.

@@ -1,0 +1,65 @@
+RAMDN World Time Machine
+
+Take control of your Minecraft Bedrock world's history with an advanced region backup and restoration system.
+
+Protect your buildings, recover damaged areas, track player activity, and create restore points directly inside the game.
+
+Main Features
+
+- World Restoration: Restore registered regions to previously saved states.
+
+- Restore Points: Create and manage up to 20 saved snapshots.
+
+- Region Management: Register up to 12 independent regions.
+
+- Player Activity Logs: Track block placement, block breaking, player names, timestamps, and coordinates.
+
+- Automatic Undo Backup: A safety snapshot is created before restoration.
+
+- Persistent Storage: Saved restore points and activity logs persist across world restarts.
+
+- Administrator Permissions: Restrict management access to authorized players.
+
+- Bilingual Interface: English and Arabic language options.
+
+- Multiplayer Support: Designed for multiplayer worlds and roleplay servers.
+
+- Performance-Friendly Design: Bounded activity logs and region sizes without constantly scanning the entire world.
+
+How to Use
+
+- Import the .mcaddon file.
+
+- Activate the behavior pack in your world settings.
+
+- Enable cheats.
+
+- Grant yourself administrator access:
+
+/tag @s add ramdn_time_admin
+
+- Open the management panel:
+
+/scriptevent ramdn:time
+
+- Register a region and create your first restore point.
+
+Technical Information
+
+- Edition: Minecraft Bedrock
+
+- Minimum target version: 1.21.90
+
+- Maximum registered regions: 12
+
+- Maximum restore points: 20
+
+- Maximum region volume: 32,768 blocks
+
+- Maximum activity log entries: 300
+
+- Languages: English and Arabic
+
+Restoration affects saved blocks and related block data, not players or other entities. Always test on a backup world before using the add-on on an important server.
+
+Developed by RAMDN.

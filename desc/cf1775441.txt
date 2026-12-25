@@ -1,0 +1,71 @@
+Pyrows Altar SMP
+
+Legendary weapons for Bedrock SMP servers. Every weapon has two abilities, and you forge them at an altar. Nearly every recipe wants player heads, so this is meant for PvP servers.
+
+Getting the altar: theres no crafting recipe. You hand it out yourself with /give @s pyrow:altar or grab it from the creative menu. That way the server owner decides who gets access.
+
+How it works
+
+Right-click an altar and you get a list of every weapon. Weapons you have all the ingredients for show up green. If you only want to check a recipe, /pyrow:legendaries opens the recipe book from anywhere.
+
+You can also put a weapon on display on an altar. It shows the 3D model and the recipe, and you right-click to forge it. I think thats nice for spawn areas.
+
+Most recipes need a Weapon Handle and a Wardens Heart, so somebody has to go kill a Warden first. A few weapons need their own materials, like the Dragon Heart or Fragment of the Sea (dropped by Elder Guardians).
+
+Whats in it
+
+28 weapons, so here are some of them:
+
+- Bone Blade: leap at people and trap them in a bone cage
+
+- Frost Scythe: throw it out and back, and anything it hits freezes
+
+- Shadow Blade: go invisible and teleport to where youre looking
+
+- Dragonrend: teleport-strike, or drop a Void Clock that slows everything nearby
+
+- Tidebreaker: lightning storms, plus a wave that drags people to you
+
+- Wither Symbiote: infect people, then blow them up
+
+- Eclipse: has different abilities in the day and at night
+
+- Uranium Signal: black rain, a radiation beam, and fallout that kills crops
+
+- Nuke Controller: kills every player in a 25x25 area after a 5 second warning. The cooldown is 30 minutes.
+
+Bloodlust, Ancient Blade and Knightfall get stronger as you kill players, and they unlock new abilities along the way. Knightfall goes up to 10 kills and changes its model as you level.
+
+Theres also a copper armor set and pickaxe:
+
+- Helmet shows where nearby players are
+
+- Chestplate zaps everyone around your target every 7th hit
+
+- Leggings smash the ground like a mace when you land, and you take no fall damage
+
+- Boots give Speed III and Fire Resistance
+
+- Pickaxe mines a 3x3x3 cube
+
+Ability cooldowns show as boss bars, one per ability.
+
+Commands
+
+Everyone: /pyrow:legendaries, /pyrow:recipes, /pyrow:trust, /pyrow:untrust, /pyrow:trustlist. Trusted players cant be hurt by your weapons.
+
+Admins: /pyrow:giveweapon, /pyrow:givematerial, /pyrow:resetcooldowns, /pyrow:setkills, /pyrow:omenlevel, /pyrow:altarset, /pyrow:altarinfo, /pyrow:altarclear
+
+Config
+
+Open scripts/config.js to change settings, then reload the world. You can change recipe costs (0 makes everything free for testing), the Warden Heart drop chance, whether heads only drop from PvP kills, and whether Echo breaks blocks. All the ability damage and range numbers are in there too.
+
+Install
+
+- Open the .mcaddon and Minecraft imports both packs.
+
+- Add the BP and RP to your world.
+
+- Needs Bedrock 1.21.110 or newer.
+
+- Turn Beta APIs OFF, or the scripts wont load.

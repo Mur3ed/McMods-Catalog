@@ -1,0 +1,39 @@
+No Recipe Book
+
+The recipe book tells you everything you can make, the moment you can make it. This pack takes it away.
+
+Open your inventory, a crafting table, a furnace, a blast furnace or a smoker and there's no list, no search, no button. Just the grid. You place the ingredients yourself, the way it worked before the book existed.
+
+Nothing is locked. Every recipe still works exactly as it always did, you're simply not shown them any more.
+
+What it changes
+
+The recipe book panel, and the button that opens it, are removed from the survival inventory, the crafting table, the furnace, the blast furnace and the smoker.
+
+The crafting grids are untouched.
+
+What it doesn't change
+
+Creative mode works normally. Worth saying plainly, because the creative item list is the same panel as the recipe book, so it's kept, and shown in creative only.
+
+No recipes are removed.
+
+No behaviour pack, no scripts, no experiments. Achievements stay enabled.
+
+Who it's for
+
+Players who think the recipe book took most of the challenge out of early progression
+
+Challenge runs where looking things up is part of the difficulty
+
+Map and addon makers who'd rather players discovered custom recipes than browsed a list of them
+
+Install
+
+Open the .mcpack and Minecraft imports it. Enable it as a resource pack on your world. Add or remove it whenever you like, nothing is written to the world.
+
+Compatibility
+
+This pack replaces vanilla UI definitions, so it will conflict with other packs that change the same screens, inventory and UI replacement packs in particular. Load order decides which one wins.
+
+Because it's built on UI files rather than a documented API, a Minecraft update can change the layout underneath it. If the recipe book reappears after an update, that's what's happened, please report it and I'll patch it.

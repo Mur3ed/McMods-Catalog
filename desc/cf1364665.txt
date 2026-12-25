@@ -1,0 +1,66 @@
+Description
+TeamChat Admin Panel V2 is a complete administration dashboard for Minecraft Bedrock servers, designed for owners and staff who need fast, practical, and secure control over the server through an interactive interface.
+
+Requirements
+
+Minecraft Bedrock Edition 1.21+
+
+Active API scripting:
+@minecraft/server
+@minecraft/server-ui
+
+Access
+
+Use the item admin:panel to open the dashboard.
+
+Access is controlled by tags:
+
+admin_owner full access
+admin_staff limited access
+No tag access denied
+
+Main Features
+
+Manage Players
+View online players, inspect inventories, clear items, teleport, and apply administrative actions directly from the panel.
+
+Inventory Control
+Open and manage another players inventory in real time.
+
+Custom Commands
+Create, edit, save, and execute custom commands directly from the interface.
+
+Weather and Time
+Change weather, set time of day, and control the daylight cycle quickly.
+
+Game Mode
+Switch between Survival, Creative, and Spectator with ease.
+
+Stealth Mode
+Enable or disable invisibility with persistent state saving.
+
+Teleport System
+Teleport instantly to any online player through the panel.
+
+Ban System
+Players can be banned through the panel using the admin_banned tag.
+Banned players are isolated, continuously teleported to a restricted location, receive visual punishment effects, and cannot interact with the world.
+A persistent on-screen message informs them that they have been banned.
+
+Debug
+Toggle internal debug messages for testing and maintenance. (Owner only)
+
+Persistence
+
+All settings, saved commands, states, and control lists are stored using Dynamic Properties.
+
+Fully secure and compatible with server restarts.
+
+Version
+
+TeamChat Admin Panel V2
+Improved navigation
+Cleaner interface
+Optimized management flow
+Integrated ban system
+Better usability for owners and staff

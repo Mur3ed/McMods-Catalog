@@ -1,0 +1,37 @@
+Bedrock Voice Chat is an client app + addon for Minecraft Bedrock edition that provides a high performance, low latency and secure voice chat server written in Rust for Minecraft Bedrock Dedicated Server, with the objective of having feature parity with Simple Voice Chat for Java, and a significantly improved experience for Bedrock users.
+
+This CurseForge release provides the Realms (.mcaddon) file necessary for installation on your Minecraft Bedrock Realm or other lower end or free Minecraft Bedrock hosts that restrict changes that permit the main Bedrock voice Chat addon from running. For Realms, BVC Server and the Client app are necessary to complete the installation For more information about how to install and configured Bedrock Voice Chat for your server, please review the BVC Wiki: https://github.com/Alaydriem/bedrock-voice-chat/wiki.
+
+You only need this pack if you want to use Bedrock Voice Chat on your Realm, or other server host that prevents installation and usage of the main Bedrock Voice Chat addon at https://www.curseforge.com/minecraft-bedrock/addons/bedrock-voice-chat. If you are running Bedrock Dedicated Server, use the main pack instead.
+
+Bedrock Voice Chat for Realms requires a server-side behavior pack in order to determine player positioning for proximity chat. Server operators must have this pack installed and running before you can connect to a Bedrock Voice Chat instance.
+
+Installation Instructions
+
+-
+
+Make sure you've installed Bedrock Voice Chat Server, and have a working client first. See the Wiki for more information on Bedrock Voice Chat server. https://github.com/Alaydriem/bedrock-voice-chat/wiki#2-run-the-bvc-server
+
+-
+
+Enable Beta API's for your world
+
+-
+
+Add this pack to your Realm
+
+-
+
+Connect to your world from Bedrock Voice Chat!
+
+Minecraft Bedrock Realms & No-Net Servers
+
+The latest installation instructions for Realms are available at: https://github.com/Alaydriem/bedrock-voice-chat/wiki/Bedrock-Realms-Support
+
+Bedrock Voice Chat Client
+
+- Once your world is running, connect to your world via Proxy Connect or Realms Connect from within Bedrock Voice Chat
+
+- Connect to the server advertised by Bedrock Voice Chat. Do not connect directly to Bedrock Realms or your Aternos Server.
+
+https://www.bedrockvoicechat.com/wiki

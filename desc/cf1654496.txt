@@ -1,0 +1,59 @@
+Vantage
+
+A natural, full-body first-person experience for Minecraft: Bedrock Edition!
+
+Vantage is a first person addon for Minecraft Bedrock! When you look down you can actually see your body (legs, arms, armor, your skin, all of it) and everything else in the game stays the same :D
+
+Current version: v2.4.0 works on Minecraft Bedrock 1.26.0 and up
+
+How to use it
+
+- Sneak + Jump turns it on and off
+
+- /vantage opens the menu with all the settings
+
+- Vantage Lens: craft it with a glass pane + a copper ingot, or just grab one from the menu. Use it to switch views, and sneak + use it to open the menu
+
+- You can pick which views the Lens switches between in the settings. Like if you only want Full Body and Third Person, just turn the other ones off and the Lens only goes between those two :D
+
+Views
+
+- Full Body: your whole body in first person, and you only ever see the front of it
+
+- Epic Fight: just like the Epic Fight mod, you only see your two arms and whatever you're holding, no body or legs in the way. Works with any item, even ones from other add-ons
+
+- Third Person: a dynamic third person! The camera sits over your shoulder and the FOV gets wider when you go fast. You can pick the shoulder and the distance, or switch it back to normal vanilla third person in the settings
+
+- Vanilla: just regular Minecraft
+
+Other stuff
+
+- There's a crosshair now! Vantage's camera counts as third person to Minecraft so the normal crosshair goes away, so Vantage puts its own back. You can pick Vanilla, Dot, Small plus or Circle, or turn it off in the settings. It works with Immersive Combat's HUD too
+
+- Going between first person and third person doesn't just snap anymore, the camera smoothly glides out of your head and back in :D You can turn that off or make it faster/slower in the settings
+
+- When you swim, you can make the view go back to normal Minecraft and come back when you get out of the water (only while swimming, or in deep water too). It's off by default now so you just stay in Vantage
+
+- When you fly in creative or glide with an elytra, you can make it switch to third person so you can actually see where you're going (or vanilla first person), and it comes back when you land. That's off by default now too
+
+- Your shadow has a head now with Vibrant Visuals! Vantage hides your head so you don't see the inside of it, and that made your shadow headless. Now your head gets moved way behind you, lined up with the sun, so the camera can't see it but the shadow still lands in the right spot :D
+
+- When you ride something (horses, pigs, camels, boats...) you can use the dynamic third person camera too! Set "While riding" to Third person in the settings and it glides out when you get on and back in when you get off :D It's off by default so riding still looks like Vantage unless you turn it on
+
+- Goes back to the normal view for maps, spyglasses, crawling and sleeping too
+
+- Works on touch, controller and keyboard. On mobile, if you're holding a block it switches to the normal camera so you can tap where you want to place it
+
+- You can change the body distance, camera position and FOV in the settings
+
+- Works in multiplayer and survival, no cheats needed, and other players see you normally
+
+- No experimental toggles needed, works on 1.26.0 and up
+
+Settings
+
+There's A LOT of settings now :p
+
+- /vantage has your own settings: view, body distance, camera position, FOV, crosshair, water, flying, gliding, riding and holding TacZ guns, all the vanilla view stuff, which views the Lens goes to, and the Third Person stuff (Dynamic or Vanilla, shoulder, distance, the speed FOV and the smooth camera)
+
+- World settings: go to the world's Behavior Packs, click Vantage and hit the gear. The world owner can pick the starting view, crosshair, Lens views and Third Person stuff for new players, lock Vantage so players can't turn it off, turn off the settings menu, give everyone a Lens when they join, make the smooth camera faster or slower, and turn the compa

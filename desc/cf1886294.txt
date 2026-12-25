@@ -1,0 +1,95 @@
+Stand on the Letter !
+
+A fast, chaotic party minigame for Minecraft Bedrock. A letter is rolled. Find a block that matches it and stand on it, or the ground under you disappears.
+
+How it works
+
+Every few seconds a random letter is rolled on everyone's screen. You then have limited time to find a block that matches that letter and stand on it.
+
+When the timer ends, every block that does not match the letter is erased from the ground around the players, layer by layer, from the sky down to bedrock. Anyone not standing on a matching block drops into the void they just created. Once the dust settles, the world is rebuilt exactly as it was, items included, and the next round starts.
+
+- Safe: you are standing on a block that matches the letter.
+
+- Falling: you picked the wrong block, or no block at all.
+
+- Nobody loses their world: everything is rebuilt after every round.
+
+Features
+
+Smart letter rules
+
+The pack scans every block in your game, including blocks added by other packs, and picks the best rule for each letter automatically.
+
+- Word letters: if enough blocks have a word starting with the letter, the block must have a word that starts with it. D matches Dirt, Dark Oak Log and Deepslate.
+
+- Contains letters: for rarer letters, a block only needs to contain the letter. Z matches Azalea and Lapis Lazuli Ore.
+
+Dimension-aware letters
+
+Letters are chosen from blocks you can actually find where you are standing.
+
+- Q only comes up in the Nether, where quartz ore is common. It never rolls in the Overworld.
+
+- The End only rolls letters that match End blocks, so nobody is stuck hunting for something that doesn't exist.
+
+- If players are split across dimensions, the pack picks a letter that works in all of them. If none exists, it uses the dimension with the most players.
+
+Layer-by-layer destruction
+
+The ground is erased one layer at a time, with a satisfying digging sound, instead of vanishing all at once. It happens every round, even when everyone is safe, so the tension never lets up.
+
+Live "Below you" display
+
+During the countdown, your action bar shows the time left and the block you are standing on. It turns green when you are safe and red when you are not.
+
+Full restoration
+
+The affected area is saved before it is destroyed and rebuilt afterwards. Dropped items are stashed and returned, and players are moved out of blocks if the rebuild would trap them.
+
+Multi-player and multi-area aware
+
+Each player's surrounding area is handled separately, so players spread across the map or across dimensions are all covered in the same round.
+
+Commands
+
+All commands need game director permissions (operator).
+
+CommandWhat it does
+
+/sotl:startStarts the game
+
+/sotl:stopStops the game
+
+/sotl:configShows the current settings
+
+/sotl:config <interval> <countdown>Sets the time between rounds and the time you get to find the block, in seconds
+
+/sotc:hints <hint> [true/falseTurns a hint on or off for you only
+
+Available hints: block (the block below you), next (the time until the next color), status (safe, collapsing and rebuilding messages) and all.
+
+Defaults: a new letter every 60 seconds, with 15 seconds to find a block. Settings are saved with the world.
+
+Installation
+
+- Download the pack and open it, or place it in your behavior_packs folder.
+
+- Create or edit a world and activate the pack under Behavior Packs.
+
+- Join the world and type /sotl:start.
+
+Requirements
+
+- Minecraft Bedrock Edition with Script API support for custom commands (a recent release).
+
+- If the commands don't appear on your version, enable the required experimental or Beta API toggles in the world settings.
+
+Tips
+
+- Decide where you are going to stand before the countdown ends. Running toward the wrong block wastes precious seconds.
+
+- Look down. Your action bar tells you what you are standing on, and it changes color when you are safe.
+
+- Use /sotl:config to make rounds shorter for a frantic game or longer for a relaxed one.
+
+- Spectators are ignored, so friends can watch

@@ -1,0 +1,134 @@
+Kit Menu + Shop + Pay
+
+A simple and powerful Minecraft Bedrock server Add-On that provides a complete Kit, Shop, Pay, and Money system with easy-to-use UI menus.
+
+Requirements
+
+You must enable ALL Experimental Features / Experiments in your Minecraft world before using this Add-On.
+
+This is required for the custom command system to work correctly.
+
+Features
+
+Kit Menu
+
+Use /mv:kit to open the Kit Menu.
+
+Includes:
+
+- Starter Kit
+
+- PvP Kit
+
+- VIP Kit
+
+- Kit cooldown system
+
+- Automatic item delivery
+
+VIP Kit
+
+The VIP Kit includes enchanted diamond equipment and tools.
+
+Enchantments include:
+
+- Sharpness V
+
+- Efficiency V
+
+- Protection IV
+
+- Unbreaking III
+
+- Looting III
+
+- Fortune III
+
+- Respiration III
+
+- Feather Falling IV
+
+Shop
+
+Use /mv:shop to open the Shop.
+
+Players can purchase:
+
+- Food
+
+- Blocks
+
+- Minerals
+
+- Crops
+
+- Other items
+
+Tools are not included in the Shop.
+
+Pay
+
+Use /mv:pay to open the Pay Menu.
+
+Players can:
+
+- Select an online player
+
+- Enter an amount
+
+- Send money to another player
+
+- Automatically transfer money
+
+- Prevent payments when the balance is insufficient
+
+Money System
+
+The Add-On uses the Minecraft Scoreboard system to store player money.
+
+Money objective:
+
+money
+
+Commands
+
+/mv:menu
+/mv:kit
+/mv:shop
+/mv:pay
+
+Main Menu
+
+Use /mv:menu to open the main menu.
+
+The menu provides access to:
+
+KIT MENU SHOP PAY MY BALANCE
+
+Features
+
+- Vanilla Minecraft UI
+
+- No custom resource pack required
+
+- Organized JavaScript files
+
+- Server economy system
+
+- Player-to-player payments
+
+- Kit cooldown system
+
+- Enchanted equipment
+
+- Custom commands
+
+- Designed for Minecraft Bedrock servers
+
+Important
+
+Enable ALL Experimental Features / Experiments before activating this Add-On.
+
+Otherwise, the custom commands may not be registered correctly.
+
+Enjoy your server!

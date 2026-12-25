@@ -1,0 +1,17 @@
+The Minecraft Bedrock HUD is a tree of controls whose bindings and conditions are evaluated by the CPU every frame, even when nothing changes on the screen.
+
+After that, each icon, text glyph, and semi-transparent background becomes a textured quad sent to the GPU in many small drawing calls, with state changes and alpha blending.
+
+On low-performance per-core CPUs like Intel Celeron and Atom, this fixed evaluation and shipping cost takes up a large portion of frame time, and integrated graphics, which share RAM with the CPU, have little bandwidth for layer merging.
+
+Hiding the HUD eliminates this work.
+
+The purpose of this add-on is to help this type of device. The addon shows the hud elements dynamically only when necessary and individually, for example the life only appears when taking damage and disappears when recovering completely, it also hides useless elements such as enchantment tooltips.
+
+Tested on 2 laptops, one with Intel Celeron and one with Intel Atom: on both, the FPS went from 38 to 56-60. Results may vary depending on the device, not every processor has this specific bottleneck, so if it doesn't improve its performance, it means the bottleneck is elsewhere.
+
+ATTENTION! THE HOT BAR IS THE ELEMENT THAT MOST IMPACTS THE PERFORMANCE OF THIS TYPE OF CPU. SO PLEASE KEEP IT HIDDEN WHENEVER NECESSARY IN THE ADDON SETTINGS
+
+This add-on is a niche solution, custom-built to handle the processing bottleneck interface on weaker PCs, not a magic formula for general optimization. Cell phones do not benefit from this add-on because they cannot change items with the hud hidden by touch, the add-on is available in Brazilian Portuguese and English.
+
+Note: does not disable achievements!

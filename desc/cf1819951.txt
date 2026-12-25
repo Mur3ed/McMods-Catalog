@@ -1,0 +1,123 @@
+LOOT RUSH
+
+FIND THE ITEM BEFORE TIME RUNS OUT!
+
+870 ITEMS 6 DIFFICULTIES 3 ROULETTES 4 GAME MODES
+
+ENGLISH
+
+How quickly can you get a random Minecraft item? Loot Rush turns your Bedrock world into a timed challenge. Three animated roulettes choose a difficulty, a target item, and a time limit. Once the countdown ends, explore, mine, craft, trade, or fight to get that item into your inventory before time runs out.
+
+Play on your own or bring friends into a cooperative or competitive match. Every round is a new challenge!
+
+Quick start: /hunt:start for solo, or /hunt:online to create a multiplayer room.
+
+01 | How to play & difficulties
+
+- Open a world with both Loot Rush packs enabled.
+
+- Use /hunt:start for solo play or /hunt:online for multiplayer.
+
+- Watch the difficulty, item, and timer roulettes.
+
+- After the countdown, obtain the target item before the clock reaches zero.
+
+- The addon automatically checks your inventory, including the offhand, and announces the result.
+
+Items already in your inventory are excluded from the random target selection. The game chooses from items supported by your Minecraft version.
+
+Difficulty
+Items
+Time range
+
+I Very Easy
+14
+1560 seconds
+
+II Easy
+117
+13 minutes
+
+III Normal
+292
+48 minutes
+
+IV Hard
+235
+1220 minutes
+
+V Extreme
+171
+2550 minutes
+
+VI Legendary
+41
+90180 minutes
+
+These are the random timer ranges. Custom challenges can use a different time limit.
+
+02 | Game modes
+
+- Solo: Get your item before time runs out.
+
+- Co-op: Everyone shares one item and timer. If any teammate gets it, the whole team wins.
+
+- Versus Same Item: Everyone races for the same item. The first player to obtain it wins; ties are possible.
+
+- Versus Different Items: Each player receives a different item at the same difficulty, with one shared timer. First to finish wins.
+
+The three multiplayer modes can be selected in the room settings before the host creates a room.
+
+03 | Multiplayer rooms & invitations
+
+All players must already be in the same Minecraft world. Loot Rush does not include cross-server matchmaking. The in-game room menus are currently in Spanish.
+
+Hosting a match:
+
+- Type /hunt:online and choose Crear sala (Create room).
+
+- Choose Invitar jugadores (Invite players) and select friends in the world.
+
+- Invited players show as Pendiente (Pending) until they accept; then they show as Listo (Ready).
+
+- Press Actualizar sala (Refresh room) to update the ready list. This is mainly for the host; it does not search for rooms or start the game.
+
+- When at least two players are in the room, everyone has accepted, and the invited players have closed their menus, press Iniciar partida (Start match).
+
+Joining: An invitation normally appears automatically on screen. Choose Aceptar (Accept), close the menu, and wait. If you had another menu open, you will receive a chat message instead; use /hunt:online to respond.
+
+Other controls: Cancelar sala disbands the room; Cerrar menu only closes the panel. Rooms that do not start expire after five minutes. The host's rules are saved when the room is created.
+
+04 | Commands & custom challenges
+
+Command
+Purpose
+
+/hunt:start
+Start a random solo challenge.
+
+/hunt:stop
+Stop a challenge or leave your current room/match.
+
+/hunt:level 3
+Start at difficulty 3 (any level from 1 to 6); item and time stay random.
+
+/hunt:custom
+Search for an item and set the time manually.
+
+/hunt:online
+Create a room or handle invitations.
+
+/hunt:settings
+Choose future room rules and personal effects.
+
+/hunt:stats
+View wins and losses, including multiplayer.
+
+Custom challenge: /hunt:custom opens a searchable item menu (Spanish names or Minecraft item IDs, 16 results per page). Pick an item and enter a time between 5 and 21,600 seconds. Or type /hunt:custom diamond 120 to hunt for a diamond in two minutes.
+
+05 | Settings what each option does
+
+/hunt:settings is optional. You can create or join an online room without opening it. The room menu also includes a settings button.
+
+- Mode: Co-op, Competitive (same i

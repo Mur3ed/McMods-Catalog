@@ -1,0 +1,213 @@
+Discover more features underground! Nico's Cave Expansion is an add-on that enhances your underground exploration by introducing a variety of new caves. It also adds new mobs, blocks, plants, food, ores, and equipment.
+
+(v1.9.8)
+
+NEW UPDATES:
+
+Version: 1.9.8
+
+Version: 1.9.8
+
+NOTE:
+
+- This update only works with Minecraft version 26.70 and higher.
+
+BLOCKS:
+
+- Custom blocks now produce vibrations and no longer obstruct vibration signals detected by Sculk Blocks and the Warden.
+
+- Improved the custom wall block state logic.
+
+- Added the Smooth Limestone:
+
+- Smooth Limestone
+
+- Smooth Limestone Slab
+
+- Smooth Limestone Stairs
+
+- Smooth Limestone Wall
+
+- Added the Smooth Marble:
+
+- Smooth Marble
+
+- Smooth Marble Slab
+
+- Smooth Marble Stairs
+
+- Smooth Marble Wall
+
+- Added the Smooth Soul Stone:
+
+- Smooth Soul Stone
+
+- Smooth Soul Stone Slab
+
+- Smooth Soul Stone Stairs
+
+- Smooth Soul Stone Wall
+
+- Added the Mossy Limestone Bricks:
+
+- Mossy Limestone Bricks
+
+- Mossy Limestone Brick Slab
+
+- Mossy Limestone Brick Stairs
+
+- Mossy Limestone Brick Wall
+
+- Added the Mossy Marble Bricks:
+
+- Mossy Marble Bricks
+
+- Mossy Marble Brick Slab
+
+- Mossy Marble Brick Stairs
+
+- Mossy Marble Brick Wall
+
+- Added the Mossy Soul Stone Bricks:
+
+- Mossy Soul Stone Bricks
+
+- Mossy Soul Stone Brick Slab
+
+- Mossy Soul Stone Brick Stairs
+
+- Mossy Soul Stone Brick Wall
+
+TECHNICAL CHANGES:
+
+- Fixed an issue where some items and blocks were missing due to a Minecraft hotfix update.
+
+- Updated several files to 26.70 version.
+
+Version: 1.9.7
+
+Version: 1.9.7
+
+NOTE:
+
+- This update only works with Minecraft version 26.60 and higher.
+
+CAVES:
+
+- Each custom cave now has its own unique fog, water color, and foliage color, which also affect vanilla foliage blocks such as Grass Blocks and Leaves.
+
+- Custom caves no longer generate beneath specific biomes. Instead, they now generate similarly to vanilla caves.
+
+- Custom caves can now be located using the "/locate" command in Creative Mode.
+
+MOBS:
+
+- Mossy Skeleton:
+
+- Tamed Mossy Skeletons now have a small amount of knockback resistance.
+
+ITEMS:
+
+- Added Guide Books, each containing information about specific content or topics, such as mobs, biomes, blocks, and items.
+
+- Caves Guide Book
+
+- Crystalmite Guide Book
+
+- Glowbird Guide Book
+
+- Glowceling Guide Book
+
+- Moss Mushling Guide Book
+
+- Mossy Skeleton Guide Book
+
+- Myceling Guide Book
+
+- Nethermite Guide Book
+
+RECIPES:
+
+- Added more Bucket recipes using any combination of Iron Ingots, Tin Ingots, or Zinc Ingots.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.60 version.
+
+Version: 1.9.6
+
+Version: 1.9.6
+
+NOTE:
+
+- This update only works with Minecraft version 26.50 and higher.
+
+MOBS:
+
+- Crystalmite:
+
+- Increased the amount of XP dropped upon death.
+
+- Glowbird:
+
+- Wild Glowbirds can now destroy crops and Farmland.
+
+- Moss Mushling:
+
+- Mushling effects no longer affect mobs that already have the same effect, preventing their effect durations from being overridden.
+
+- Mossy Skeleton:
+
+- Fixed the animation while riding.
+
+- Can now pick up and use custom spears.
+
+- Tamed Mossy Skeletons can now be equipped with Carved Pumpkins and Mob Heads.
+
+- Myceling & Glowceling:
+
+- Wild Mycelings and Glowcelings can now destroy crops and Farmland.
+
+- Will no longer take thorn damage through Sweet Berry Bushes.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.50 version.
+
+Version: 1.9.5
+
+Version: 1.9.5
+
+NOTE:
+
+- This update only works with Minecraft version 26.40 and higher.
+
+WORLD GENERATION:
+
+- Reduced the density of Glow Lichen vegetation in the Mosshroom Caves.
+
+MOBS:
+
+- Egg-laying mobs can now lay eggs on Cinnabar, Sulfur, Grassed Blocks, Mossed Blocks, and Myceliated Blocks.
+
+- Glowbird:
+
+- Can now also spawn in Lush Caves.
+
+- Mossy Skeleton:
+
+- Updated its animation and model to match the vanilla Skeletons animations.
+
+BLOCKS:
+
+- Fixed Custom Walls attaching to non-full solid blocks.
+
+- Fixed the Mosshroom Door sound.
+
+ITEMS:
+
+- Added Custom Spears:
+
+- Tin Spear
+
+- Zinc Spear

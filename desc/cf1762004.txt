@@ -1,0 +1,64 @@
+Turn your world into a haunted village this Halloween. This add-on adds 56 hand-painted pixel-art decoration blocks.
+
+decoration blocks: carved pumpkins, candles, cobwebs, gravestones, potions, a bubbling cauldron, a haunted castle and much more. And they are not just static: touch them and they MOVE, GLOW, SOUND and REACT. No experimental features required. Works in singleplayer and multiplayer.
+
+HIGHLIGHTS
+
+56 decoration blocks with detailed 3D models and pixel-art textures in a vivid Halloween palette
+Everything is interactive: right-click / tap an object and it reacts
+Blocks are placed facing the player, so they always look at you
+Custom spooky sounds (36 sounds, each with 3 variants) and custom particles
+Haunted Jukebox that plays 3 original Halloween music themes
+Chests with real storage (27 slots) and lids that open outward
+Easy survival recipes all of them fit the 2x2 inventory grid
+Cleanup Wand to remove decorations quickly
+
+WHAT HAPPENS WHEN YOU TOUCH THEM
+
+Hanging Bat: swings, spreads its wings wide and screeches like in the movies
+Flying Bat: flaps its wings and screams
+Carved pumpkins, candles and lanterns: light up / snuff out with their own sounds and embers
+Potions: bubble and swing. But don't shake them too fast, or they splash you with bad effects!
+Enchanted Book & Spell Book: open with magic sparkles... and blind you for a few seconds
+Cauldron: bubbles, boils and cackles
+Cursed Chest & Treasure Chest: open outward and store your items
+Doors: creak open and closed (2-block tall)
+Haunted Window, Haunted Castle, Inverted Cross: glow when activated
+Gravestones, graves, crosses: ghostly whispers, rumbles and spirits
+Skeleton, bones, skull chain: rattle and clack
+Haunted Jukebox: the record spins, notes float up and a Halloween theme plays (it cycles between 3 tracks)
+
+ALL BLOCKS
+
+HOW TO USE
+
+1. Get the blocks from the Construction tab of the creative inventory, or craft them in survival (recipes unlock as soon as you pick up any of their ingredients).
+2. Place them they face you automatically.
+3. Right-click (PC) / tap (mobile) to interact.
+4. Break them normally to pick them up. To remove many at once, use the Cleanup Wand: click an object to remove it, or sneak + use in the air to clear everything in a 6-block radius.
+
+Optional: want to hit objects to activate them instead? Use /scriptevent hw:golpe on (and off to go back).
+
+CRAFTING
+
+Every recipe is shapeless, uses 24 common ingredients and works in the 2x2 inventory grid. Examples:
+Carved-style pumpkin blocks: pumpkin + stick / torch / coal / redstone ...
+Red Potion: glass bottle + redstone
+Hanging Bat: bone + coal
+Haunted Jukebox: 2 oak planks + redstone + bone
+Cleanup Wand: stick + lapis lazuli + bone
+(Recipes are unlocked when you obtain any of their ingredients.)
+
+REQUIREMENTS & INSTALLATION
+
+Minecraft Bedrock 1.21.90 or newer
+No experimental toggles needed. Enable BOTH the Behavior Pack and the Resource Pack in your world.
+Open the .mcaddon file to import it into Minecraft, then add both packs to your world.
+
+Images
+
+NOTES
+
+Chest storage uses an invisible helper entity placed under each chest; if you break a chest or remove it with the wand, its contents drop on the ground.
+
+Happy Halloween!

@@ -1,0 +1,131 @@
+CHECKPOINT RETURN PREMIUM
+
+FOR BEDROCK SERVER/REALM
+
+PARKOUR!
+
+A Minecraft Bedrock Add-On designed to make parkour servers more convenient with checkpoint teleportation, lobby return, and random music playback.
+
+Informasi Add-On
+
+Checkpoint Return Premium adalah add-on untuk Minecraft Bedrock yang dirancang khusus untuk server Parkour. Add-on ini membantu pemain kembali ke checkpoint terakhir, kembali ke World Spawn, dan menikmati musik Minecraft saat bermain parkour.
+
+Add-on ini juga menyediakan pengaturan khusus untuk admin server melalui command sehingga pengelolaan menjadi lebih mudah dan praktis.
+
+Fitur Utama
+
+* Return to Checkpoint
+
+* Mengembalikan pemain ke lokasi checkpoint terakhir.
+
+* Memudahkan pemain melanjutkan parkour setelah gagal.
+
+* Return to Lobby
+
+* Mengembalikan pemain langsung ke World Spawn.
+
+* Menggunakan lokasi spawn dunia yang ditentukan admin.
+
+* Play Music
+
+* Memutar musik secara acak dari Music Disc Minecraft.
+
+* Membuat suasana parkour lebih seru dan tidak membosankan.
+
+* Admin Setting
+
+* Pengaturan khusus untuk admin server.
+
+* Mengatur cooldown teleport.
+
+* Mengatur pesan Actionbar ketika pemain tiba di lobby.
+
+* Admin Command
+
+* Pengaturan dapat dibuka menggunakan command.
+
+* Tidak memerlukan tombol Admin Setting pada item pemain.
+
+Cara Menggunakan
+
+Untuk Player:
+
+* Dapatkan item Checkpoint Return.
+
+* Gunakan item tersebut untuk membuka menu.
+
+* Pilih fitur yang ingin digunakan:
+
+* Return to Checkpoint
+
+* Return to Lobby
+
+* Play Music
+
+* Nikmati pengalaman parkour yang lebih praktis!
+
+Untuk Admin / Operator:
+
+* Pastikan kamu memiliki izin OP.
+
+* Buka chat Minecraft.
+
+* Masukkan command berikut:
+
+```mcfunction
+
+/return_checkpoint_setting
+
+```
+
+* Menu Admin Setting akan terbuka.
+
+* Atur cooldown teleport sesuai kebutuhan.
+
+* Atur teks Actionbar ketika pemain tiba di World Spawn.
+
+* Simpan pengaturan.
+
+Fungsi Utama untuk Parkour Server
+
+* Mempermudah pemain kembali ke checkpoint.
+
+* Mengurangi waktu yang terbuang ketika pemain gagal parkour.
+
+* Mempermudah pemain kembali ke lobby utama.
+
+* Memberikan hiburan melalui musik Minecraft.
+
+* Membantu admin mengatur sistem teleportasi.
+
+* Membuat pengalaman bermain parkour lebih nyaman.
+
+Informasi Versi
+
+| Informasi | Detail |
+
+| --------- | ----------------------------- |
+
+| Add-On | Checkpoint Return Premium |
+
+| Versi | 1.3.2 |
+
+| Platform | Minecraft Bedrock Edition |
+
+| Kategori | Gameplay / Utility |
+
+| Jenis | Behavior Pack + Resource Pack |
+
+| Kegunaan | Parkour Server |
+
+Catatan
+
+* Aktifkan Behavior Pack dan Resource Pack.
+
+* Pastikan Script API yang dibutuhkan tersedia.
+
+* Command Admin Setting hanya untuk operator yang memiliki izin.
+
+Atur World Spawn menggunakan /setworldspawn.
+
+Enjoy your parkour adventure with Checkpoint Return Premium!

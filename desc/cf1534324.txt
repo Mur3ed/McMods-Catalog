@@ -1,0 +1,113 @@
+AureliumSkills v2.0 Ancient Runic Grimoire Update
+
+The Ultimate RPG Leveling, Attribute & Mana System for Minecraft Bedrock Edition (1.26+)
+
+Created by Rpuk_01 | Full Localization: & English
+
+What's New in Version 2.0 / 2.0?
+
+Version 2.0 is a complete reimagining of the addon from the ground up:
+
+- Emote Wheel Active Skills: Active skills are now bound to the first 4 slots of your Emote Wheel! No more accidental activations or conflicting Right-Click + Shift inputs.
+
+- Ancient Runic Grimoire UI: Brand new custom dark obsidian and gold tablet interface featuring the Hero Altar and detailed talent trees.
+
+- Runic Side-HUD: Real-time health and mana display anchored to the side of your screen with zero flickering.
+
+- Dedicated Attribute Inspection: Click any of the 6 core stats to view exact mathematical formulas (+0.5 DMG, bonus hearts, mana regen rate, damage reduction %).
+
+- First-Join Language Selector: Choose between Russian and English directly in-game. Clean typography with zero font bugs or missing glyphs
+
+Overview /
+
+AureliumSkills v2 brings a full-fledged RPG progression system to Minecraft Bedrock Edition. Gain XP for every action you take in survivalmining ores, felling timber, fighting monsters, harvesting crops, and brewing potions. Unlock passive perks, allocate permanent attribute points, and unleash devastating mana spells!
+
+AureliumSkills v2 RPG-: , , , . 15 , 6 - !
+
+Core Features /
+
+1. Emote Wheel Active Skills ( 14 )
+
+Equip up to 4 active abilities to your loadout via /skills emote or through the Grimoire. Trigger your emotes in-game to instantly activate abilities:
+
+- Lightning Blade ( ): Strikes nearby hostiles with lightning and grants Strength II + Speed I (Fighting Lv. 5).
+
+- Absorption Shield (): Generates extra golden hearts and Resistance (Defense Lv. 5).
+
+- Charged Shot ( ): Infuses your next arrow with an explosive magical detonation (Archery Lv. 5).
+
+- Speed Mine ( ): Grants Haste II, Night Vision, extra mining XP, and double ore drop chance (Mining Lv. 5).
+
+- Treecapitator (): Automatically fells connected tree trunks in a single strike (Foraging Lv. 5).
+
+- Replenish (): Automatically replants harvested mature crops (Farming Lv. 5).
+
+- Terraform (): Clears a 3x3 area of soil, sand, or gravel with your shovel (Excavation Lv. 5).
+
+- Sharp Hook ( ): Pulls distant enemies toward you with fishing rods (Fishing Lv. 5).
+
+- Life Surge ( ): Instantly heals 4 hearts and applies Regeneration II (Healing Lv. 5).
+
+- Arcane Burst ( ): Releases a powerful shockwave knocking back and damaging all nearby enemies (Sorcery Lv. 5).
+
+2. Dynamic Attribute System (6 )
+
+Leveling up your skills awards permanent attribute points:
+
+- Strength (): +0.5 Attack Damage per point to melee, archery, and critical strikes.
+
+- Health (): +0.5 HP per point (+1 heart for every 4 points).
+
+- Regeneration (): Accelerates natural health recovery, food saturation, and passive mana regeneration (+0.05 MP/s per point).
+
+- Luck (): Boosts chances for rare mob drops, double ore yields, and fishing relics.
+
+- Wisdom (): Expands maximum Mana capacity (+1 MP per point) and grants bonus XP across all 15 skills (+1% XP per point).
+
+- Toughness (): Absorbs incoming physical, projectile, and explosion damage (up to a 50% damage reduction cap).
+
+3. 15 Unique Skills Across 4 Disciplines
+
+- Martial Combat ( ): Fighting, Archery, Defense, Endurance, Agility.
+
+- Resource Gathering ( ): Mining, Foraging, Fishing, Excavation.
+
+- Nature & Life ( ): Farming, Healing.
+
+- Arcana & Craft ( ): Sorcery, Enchanting, Alchemy, Forging.
+
+Commands /
+
+Command
+Permission
+Description (EN)
+(RU)
+
+/skills or /skills menu
+Everyone
+Opens the Ancient Runic Grimoire
+
+/skills emote
+Everyone
+Configure 4 active emote slots
+4
+
+/skills slot [1-4] [skill]
+Everyone
+Equip active skill to slot
+
+/skills stats
+Everyone
+View current attributes in chat
+
+/skills lang [ru/en]
+Everyone
+Change language modal
+
+/skills top
+Everyone
+Leaderboard of top average levels
+
+/skills help
+Everyone
+Full list

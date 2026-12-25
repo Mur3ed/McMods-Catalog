@@ -1,0 +1,24 @@
+My Modloader got a update
+
+A small mod loader for Minecraft Bedrock Edition, inspired by mod loaders on Java Edition.
+
+On Java, many mods need a mod loader to run. My Modloader brings that same idea to Bedrock: add-ons can list My Modloader as a required pack, so you always know which add-ons belong together.
+
+Features
+
+Works as a base pack that other add-ons can require.
+Very lightweight: it does not change gameplay on its own.
+Keeps your add-on setup organized like a Java modpack.
+
+What you can experience
+
+Install add-ons that need My Modloader and see right away that everything belongs together.
+Build your own add-on packs that feel organized like a Java modpack.
+
+How to install
+
+1. Import My Modloader (behavior pack + resource pack).
+2. Activate it in your world before the add-ons that need it.
+3. Add the other add-ons that require My Modloader.
+
+Made by twixxel_lesg

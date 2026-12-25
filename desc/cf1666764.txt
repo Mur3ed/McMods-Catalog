@@ -1,0 +1,57 @@
+Yessentials: The Ultimate Addon for Bedrock Servers and Realms
+
+Yessentials is much more than just a simple addon; it's a complete ecosystem designed to take your server's (Realm or BDS) administration and survival experience to the next level. Forget about complicated commands: almost everything is managed through beautiful and intuitive UI menus.
+
+Advanced 3D Land Claim System
+
+Protect your home and builds from intruders and griefers in the most secure way possible.
+
+- 3D Volumetric Protection: Your land boundaries aren't infinitely tall; they adapt into a configurable 3D cube. This means players can freely mine in the caves below your house, but your house will remain untouchable.
+
+- Particle Border Vision: With the click of a button, visually draw a 3D particle skeleton around your land to know exactly how far your protection reaches.
+
+- Absolute Anti-Griefing: Explosions (Creepers/TNT) respect the 3D protection, and pistons placed outside won't be able to alter the interior of your land.
+
+- Upkeep System: Optionally, require players to "feed" their protection blocks with ores to keep the protection active, preventing the map from filling up with abandoned claims.
+
+Smart Guards (Custom AI)
+
+Your land isn't just protected by magic, but by a fierce personal security Guard!
+
+- Impartial Justice: The Guard is peaceful by nature. They will only draw their weapon and attack those intruders who attempt to break a block, open a chest without permission, or attack another entity within your borders.
+
+- "Wanted" System: If a criminal flees and cowardly disconnects from the server, the Guard will remember them. Upon rejoining, they will remain an enemy until they pay for their crimes with their life!
+
+- Healing & Upgrades: Owners can heal their guard with Golden Apples or buy permanent Max Health upgrades using diamonds or netherite.
+
+Complete Factions (Clans) System
+
+Create and manage your own clan with an integrated, highly advanced Factions system!
+
+- Custom Faction Tags & Privacy: Players can found factions with their own custom names, descriptions, and a short unique Tag. Toggle your faction access with /f open and /f close, or update your description with /f desc.
+
+- Hybrid Base System (Nexus): Leaders can claim a territory by placing the Faction Nexus using /f claim. Members can fast-travel to the base, and officers can visually upgrade the protection radius directly from the Nexus UI!
+
+- Centralized Banking & Ranks: Manage your faction's economy using /f balance deposit or withdraw funds for upgrades. Leaders can assign internal permissions using /f promote, /f demote, or /f leader.
+
+- Full Diplomacy (NAPs): Declare allies (/f ally) or neutral factions (/f neutral). Friendly Fire is globally blocked for allies, and the chat intelligently highlights your allies in Turquoise and your faction members in Green!
+
+- Top Factions Leaderboard: A global UI leaderboard displays the most powerful factions on the server sorted by member count.
+
+Chat Formatting, Ranks & Custom NameTags
+
+Say goodbye to the boring Vanilla chat and default floating names.
+
+- Custom Ranks: Create your own ranks (VIP, Mod, Admin) linked to tags, which will appear beautifully next to the player's name in the chat.
+
+- Dynamic NameTags: Replaces the default floating names with a highly customizable system. Display real-time Health and Money directly above players' heads (e.g., [Admin] Player \n [ $1000 | 20 HP ]).
+
+- Server Messages: Replace the boring gray messages. Now, when someone joins, leaves, dies, or kills another player, the server will announce it with dynamic colors and exciting texts.
+
+Floating Texts & Dynamic Leaderboards
+
+Decorate your server's Spawn with vital and eye-catching information completely in-game.
+
+- Live Variable Texts: Create spectacular holograms directly from the Admin menu. Customize them using dynamic variables like {online} (online players), {tps} (server performance), {time}, and {date}.
+
+- Smart Leaderboards: Create leaderboards

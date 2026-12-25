@@ -1,0 +1,47 @@
+Chat Filter is a script addon for Minecraft Bedrock worlds and servers that keeps chat clean without typing commands.
+
+WHAT IT DOES
+
+- Block any word or phrase, Arabic or English, from an in-game panel. No files to edit.
+
+- One word of a phrase is enough: block "bad word" and any message containing it is caught.
+
+- Spaced-out and diacritic-evaded forms are caught too, like "b a d" or Arabic letters with tashkeel.
+
+- Warn first, then auto-mute. Pick 10 minutes, 1 hour, 1 day, 7 days, 30 days, or a custom duration up to 30 days.
+
+- Mute list with a reason for each player, paged so it stays readable.
+
+- Whitelist players who never get filtered.
+
+- Owners and admins: add people you trust to the panel, and their access expires after 48 hours.
+
+- A log of blocked messages and the words that hit, so you can see what is actually being said.
+
+- Help inside the panel in Modern Standard Arabic.
+
+HOW TO USE?
+
+1. Cheats ON: World Settings > Cheats.
+
+2. Get the panel: /give @s cf:panel (or Creative > Items > Chat Filter).
+
+3. Make yourself owner: /tag @s add owner
+
+4. Hold the panel and tap the screen (right-click on PC). The panel opens.
+
+5. Switch it on: Settings > Filter > ON.
+
+6. Add blocked words: Words > + Add word.
+
+7. Add a moderator: Admin List > + Add moderator > type the name > Edit permissions.
+
+8. A blocked message is deleted before anyone sees it, logged, and the sender is warned; at the warning limit the player is muted automatically.
+
+9. In chat: !cf for the command list, !cf panel to open, !cf add <word>, !cf status..
+
+REQUIREMENTS
+
+Minecraft Bedrock 1.26.70 or newer. Beta APIs must be enabled.
+
+This is a Beta release. Back up your world before installing.

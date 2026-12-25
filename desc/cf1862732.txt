@@ -1,0 +1,59 @@
+Efficient Economy
+
+A full server economy for Minecraft Bedrock in one behavior pack. Players earn money, spend it in a shop, trade with each other, farm mob loot while AFK, open gacha keys and work through quests. Everything opens from one menu (/ea:menu) and nothing needs cheats or experimental toggles.
+
+Needs Minecraft Bedrock 26.50 or newer. It is a single behavior pack, no resource pack. It uses only the stable @minecraft/server 2.10.0 and @minecraft/server-ui 2.0.0 modules, and every bit of data is saved inside the world.
+
+Money
+
+Everyone starts with $1,000. Amounts are shown short so the zeros never get long: 1,000 is $1K, 1,250 is $1.25K, 2,500,000 is $2.5M, 1,000,000,000 is $1B. Wherever you type an amount you can write 5k, 1.5m or 2b. Players can send each other money with /ea:pay.
+
+Shop and selling
+
+Shop: every item in the game has a price. Items are sorted into categories, there is a search, and most items show their vanilla picture.
+
+Selling: you get 97% of the shop price back (a 3% admin fee). Sell the item in your hand, your whole inventory with a preview, or pick exactly how many of each item. Enchanted items are worth more and worn tools are worth less. Shulker boxes, bundles and gacha keys are never sold, so nothing with contents inside gets destroyed.
+
+No money loops: everything that can be crafted or smelted is priced so that buying the ingredients, crafting and selling the result never earns money.
+
+Sell chests: register a chest or barrel and anything you put inside is sold on the spot. The money goes to the chest's owner.
+
+Spawner chests
+
+A chest (or large chest, or barrel) that farms mob loot by itself. No real mob spawner is needed.
+
+1. Look at a chest and register it from the menu.
+
+2. Pick a mob. Every mob has a price based on what its loot is worth.
+
+3. While you are within 16 blocks, the chest "kills" mobs every 5 seconds. The drops and the experience (as experience bottles) go into the chest.
+
+Details:
+
+34 mobs have loot tables, from zombies and skeletons to blazes, witches, iron golems and evokers. The amounts are random between the minimum and maximum of each drop, so the average matches the real monster. An evoker gives a totem every time, emeralds half the time and sometimes a random enchanted book. An iron golem gives 1 to 6 iron and 0 to 2 poppies.
+
+Levels 1 to 10 are open to everybody. Each level multiplies the loot per cycle (x1 up to x10). Upgrades are cheap.
+
+Quest kills: every kill the chest makes counts for the owner's monster quests, 1 per cycle on levels 1-3, 2 on levels 4-6 and 3 on levels 7-10.
+
+Slots: 2 spawner chests for everybody, plus 2 for every rank.
+
+From the chest's screen you can change the mob, upgrade, clear the contents or unregister.
+
+To sell the loot automatically: build a spawner chest, put a hopper under it and a sell chest under the hopper.
+
+Homes
+
+/ea:sethome <name>, /ea:home <name>, /ea:delhome <name> and /ea:homes, or use the Homes menu. Everyone gets 5 homes, ranks add more.
+
+Auction house
+
+List the item you hold with your own price and a duration (6 to 48 hours), browse and search other players' listings, buy, cancel your own and collect expired items. A 5% fee is taken when something sells. Items that carry hidden data (potions, banners, shulker boxes, written books and similar) cannot be listed, because the auction could not store them safely.
+
+Trading
+
+Pick a player from a list. When they accept, both of you get the same trade window that shows YOU GIVE and their name GIVES. Add items (from a list with pictures), set money, set experience levels, tap Refresh to see their latest offer, and press ACCEPT. When both players have accepted and nothing changed, everything swaps at once. If anyone changes their offer after accepting, both accepts are removed, so nobody can be tricked.
+
+Ranks
+
+Seven ranks, bought one after the other: Coal, Copper, Iron, Gold, Emerald, Diamond and Netherite. Each one adds homes, sell chests, 2 spawner chest slots, a discount and gacha 

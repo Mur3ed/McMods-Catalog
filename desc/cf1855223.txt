@@ -1,0 +1,39 @@
+CombatGuard
+
+Stop players from disconnecting mid-fight to avoid losing their items. A lightweight, high-speed anti-combat-log addon that works across every dimension on servers and Realms.
+
+CombatGuard is built on an open-source database for fast, lag-free storage. Source can be found here.
+
+Features
+
+- Combat tag: PvP hits tag both players, with an optional toggle for mob damage. Creative players and anyone with the cg_bypass tag are skipped.
+
+- Combat log punishment: players who log out in combat drop their inventory and armor where they stood.
+
+- Crash-safe drops: loot is saved before it spawns and retried if the chunk is unloaded, so nothing is lost.
+
+- Rejoin action: do nothing, clear the inventory, or clear and kill.
+
+- Actionbar timer: a live countdown with start and end sounds.
+
+- Item cooldowns: ender pearl, golden apple, enchanted golden apple, wind charge and chorus fruit, each with its own timer.
+
+- Combat restrictions: elytra is removed while in combat, with an optional heal on kill.
+
+- In-game settings menu: change durations, messages, sounds and punishments with no file editing.
+
+Commands
+
+- /cg:config opens the settings menu
+
+- /cg:tag <players> forces combat on players
+
+- /cg:untag <players> takes players out of combat
+
+Support: https://discord.gg/9prHNq3een
+
+yourboyglacier 2026. All rights reserved.
+
+No Screenshots available...
+
+No Affiliates right now...

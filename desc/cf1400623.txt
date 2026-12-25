@@ -1,0 +1,3 @@
+The item lets the player create custom trigger zones anywhere in the world. When the player uses the item, they can pick a block to act as the center of a trigger and choose whether the trigger activates on that exact block or within a radius around it. For each trigger zone, the player assigns commands that will automatically run when the player performs certain actions in that areasuch as attacking, breaking blocks, eating, jumping, running, sneaking, standing still, taking damage, or healing.
+
+The player can make multiple triggers, each with its own location, radius, and set of commands. Each trigger can run one or many commands at the same time. Overall, this system allows fully customizable, action-based behaviors tied to specific areas in the world.

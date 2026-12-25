@@ -1,0 +1,101 @@
+RyzenBackpacks Simple Portable Storage
+
+A simple, no-clutter portable storage system. Twelve tiers, each with more space than the last craft one, hold it in your hand, use it, and a list of what's inside pops up instantly. Tap anything to take it out. Tap "+ Store Item" to put something in. That's the whole thing.
+
+HOW IT WORKS
+
+1. Craft any tier at a crafting table (recipes below).
+
+2. Hold it in your hand.
+
+3. Use it (right-click / tap) a list opens showing every slot.
+
+4. Tap a filled slot to take that item.
+
+5. Tap "+ Store Item" at the top to pick something from your own inventory to deposit into the first open slot.
+
+THE 12 TIERS
+
+Leather 9 slots
+
+Copper 12 slots
+
+Iron 15 slots
+
+Gold 18 slots
+
+Farmer 20 slots
+
+Explorer 22 slots
+
+Miner 24 slots
+
+Builder 27 slots
+
+Diamond 30 slots
+
+Netherite 36 slots
+
+End 45 slots
+
+Magic 54 slots
+
+Farmer, Explorer, Miner, and Builder are side-grade specialty tiers same power level as each other, just themed differently, sitting between Gold and Diamond in overall capacity.
+
+CRAFTING RECIPES
+
+Every tier uses the same 3x3 shape at a crafting table a frame material (F) and string (S) wrapped around a storage core (H):
+
+F S F
+
+S H S
+
+F S F
+
+Leather: Frame = Leather, Core = Chest
+
+Copper: Frame = Copper Ingot, Core = Chest
+
+Iron: Frame = Iron Ingot, Core = Chest
+
+Gold: Frame = Gold Ingot, Core = Chest
+
+Farmer: Frame = Iron Ingot, Core = Hay Block
+
+Explorer: Frame = Iron Ingot, Core = Compass
+
+Miner: Frame = Iron Ingot, Core = Lantern
+
+Builder: Frame = Iron Ingot, Core = Bricks
+
+Diamond: Frame = Diamond, Core = Chest
+
+Netherite: Frame = Netherite Ingot, Core = Chest
+
+End: Frame = Ender Pearl, Core = Ender Chest
+
+Magic: Frame = Amethyst Shard, Core = Amethyst Block
+
+(Frame x4, String x4, Core x1 String is used in every recipe)
+
+WHAT THIS ADDON DOES NOT DO
+
+This is intentionally a lean, simple addon, not a full inventory-management suite. It does NOT include: wearable/armor functionality, color customization, tier upgrades, durability or repair, ownership/locking, search, sort, favorites, quick stack, or lifetime statistics. This was a deliberate simplification, not a missing feature.
+
+DISCLAIMER
+
+- Built entirely on official Bedrock Script API (@minecraft/server, @minecraft/server-ui). No unsupported hacks, no Java Edition code.
+
+- Not a real chest UI. Storage is a simple tap-to-take list, not the native drag-and-drop chest screen Bedrock has no API to force that screen open from a held item without physically clicking a placed block or entity.
+
+- Item fidelity covers the common case: type, count, custom name, lore, durability damage, and enchantments all persist correctly. A few exotic item types (banner patterns, written book contents) aren't guaranteed to round-trip perfectly.
+
+- Multiplayer-safe: each backpack's contents are stored on the item itself, so they travel correctly through drops, trades, and pickups between players.
+
+- Requires both the behavior pack and resource pack active on your world.
+
+- Requires Bedrock 1.21.80+ with Script API modules @minecraft/server (2.8.0+) and @minecraft/server-ui (2.1.0+). These are stable modules and do not require any experimental toggle.
+
+- Showcase
+
+- https://youtu.be/0kK96bZr49U?si=oQ1AusxxmISaXuuI

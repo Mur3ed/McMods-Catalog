@@ -1,0 +1,91 @@
+ADVANCED BUILDING Build Like a Pro in Survival & Creative
+
+by YashuStudio | v1.0.0 | Minecraft Bedrock 1.21.90+
+
+Advanced Building turns your Minecraft world into a building studio. Draw boxes, spheres, cones, cylinders and pyramids with a live hologram preview, sculpt terrain with smart brushes, copy and paste whole builds, mirror everything with symmetry, and undo any mistake all from one custom menu opened with a single book.
+
+It works in both Survival and Creative: in Creative everything is free, in Survival every block you place is taken from your inventory and every block you remove goes back into it. Aim it. Preview it. Build it.
+
+Inspired by the building add-ons Easy Build and Effortless Building see the Inspiration section below.
+
+The custom menu: all tools in one list on the left, your current tool and settings on the right.
+
+THE ADVANCED BUILDING BOOK
+
+Your key to everything. You receive it the first time you join a world, or get it any time with /give @s ys:advanced_building (it is also in the creative inventory). Right click (or tap) with the book to open the menu. Every tool, setting and the full in-game tutorial is inside it.
+
+SHAPE TOOLS
+
+Build or destruct five shapes: Box, Sphere, Cone, Cylinder and Pyramid. Each shape card in the menu has a big, slowly rotating 3D block preview so you know exactly what you are choosing.
+
+- Place a block to set the first corner.
+
+- Look at the opposite corner a hologram shows the result. Cyan builds, red removes.
+
+- Use the block again to confirm and the whole shape appears.
+
+Fill styles: Solid, Hollow (a one-block skin) and Outline (a wireframe).
+
+Live hologram preview before the shape is built.
+
+The same shape after confirming.
+
+Hologram preview, then the blocks appear.
+
+AIR PLACE
+
+Hold a block and look anywhere: a hologram block floats where it will go. Right click to place it in mid-air, even with nothing to build on. Great for bridges, towers and roofs. Change how far ahead it floats with Settings Reach Distance.
+
+Placing blocks in mid-air.
+
+BRUSH
+
+Stamp a sphere, cube or cylinder (radius 116) wherever you aim, with five modes:
+
+- Paint adds blocks.
+
+- Erase removes blocks and carves shapes out of the terrain.
+
+- Replace only changes blocks that already exist.
+
+- Smooth flattens bumps and fills holes.
+
+- Scatter drops blocks on top of the ground for natural detail.
+
+The hologram shows exactly what will change before you click.
+
+Cutting a shape out with the brush.
+
+SELECTION, REGION TOOLS & CLIPBOARD
+
+Select any box with a Stick: break a block for corner A and right click a block for corner B. You can also set the corners from the menu (at your feet or at the block you look at). The selection is drawn as a cyan frame with gold corners, and you can expand or contract it.
+
+- Fill, Walls, Hollow Shell, Outline Frame fill the selection with your block or Hotbar Mix.
+
+- Replace swap one block type for another.
+
+- Delete, Move, Stack clear, shift or repeat a selection.
+
+- Flip X / Y / Z and Rotate 90 change the contents in place.
+
+- Copy, Cut, Paste with flip and rotate on the clipboard. Stairs and other directional blocks turn with the copy.
+
+SYMMETRY & PALETTE
+
+- Mirror X and/or Z around a centre point works with shapes, brush and air place.
+
+- Hotbar Mix palette randomly mixes every block in your hotbar for natural-looking walls and terrain.
+
+SURVIVAL MODE
+
+In Survival every block you place is taken from your inventory and every block you remove is given back (full inventory? it drops at your feet). Run out of a block and those spots are skipped, with a chat message telling you what is missing. Undo and redo follow the same rule. Creative stays unlimited, and the cost can be turned off in Settings.
+
+FEATURES
+
+- Live hologram preview built from real temporary blocks, cyan for building and red for removing.
+
+- Undo & Redo for every action (up to 30 steps).
+
+- Styled menu UI with an auto-rotating 3D shape preview, tool highlight and a status badge.
+
+- Built-in tutorial an in-gam

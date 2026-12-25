@@ -1,0 +1,59 @@
+ChopPop Tree Chopping Addon
+
+Cut down entire trees instantly no more wasting time!
+
+Chop down entire trees in one swing! When you sneak and break a single log with an axe, ChopPop automatically finds and chops all connected wood blocks, then triggers fast leaf decay. Supports axe enchantments and works on Nether stems too.
+
+Features
+
+- Instant Tree Chopping: Break one log while sneaking the entire tree is chopped instantly
+
+- Fast Leaf Decay: Leaves begin to naturally decay immediately after chopping
+
+- Axe Durability: Consumes durability and respects the Unbreaking enchantment; stops at 1 durability
+
+- Stripped Log Protection: Will not chop stripped logs safe for builds
+
+- Nether Support: Works with Crimson Stem, Warped Stem, Crimson Hyphae, Warped Hyphae
+
+- EdgeRender Support (Optional): Install EdgeRender for wireframe outline preview of detected trees
+
+Installation
+
+- Download the .mcaddon file
+
+- Open the file with Minecraft Bedrock Edition to import it
+
+- Create or edit a world, go to Settings Behavior Packs
+
+- Apply ChopPop to your world
+
+- Enter the world and enjoy!
+
+How to Use
+
+- Hold any axe with the is_axe tag
+
+- Sneak and look at a tree if detected, the blocks will be highlighted (requires optional EdgeRender)
+
+- Break one log the entire tree drops instantly
+
+Compatibility
+
+- Minecraft 1.21.80 and above
+
+- Uses stable @minecraft/server@1.18.0
+
+- No Beta API required
+
+- Achievements supported
+
+- Compatible with custom axes from other addons (must have is_axe tag)
+
+- Supports custom trees from other addons (wood must have wood tag; leaves must include leaves in their name)
+
+Related Addons
+
+- EdgeRender Wireframe outline highlights for block preview
+
+- OrePop Chain mine entire ore veins instantly

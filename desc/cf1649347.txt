@@ -1,0 +1,79 @@
+Server UI is a Minecraft Bedrock server addon that provides a complete server management interface with a clean and easy-to-use menu.
+
+Features
+
+- Money System
+
+- Shop System
+
+- Weapons
+
+- Armor
+
+- Tools
+
+- Food
+
+- Minerals
+
+- Blocks
+
+- Kit System
+
+- Enchantment Shop
+
+- Sell System
+
+- Advertisement Menu
+
+- Custom advertisement images
+
+- Modular JavaScript system
+
+- Custom Pack Icon
+
+- Server UI menu
+
+- Locked UI item for opening the server menu
+
+- Items are actually given to the player's inventory
+
+- Shop purchases correctly deduct money
+
+- Inventory-space checking
+
+Usage
+
+Open the Server UI using the designated UI item or the server command.
+
+From the main menu, players can access the Shop, Kits, Sell, Enchantments, Money, and Advertisements.
+
+When purchasing an item, the addon checks the player's balance and inventory space before completing the transaction.
+
+Requirements
+
+Minecraft Bedrock Edition
+
+Recommended for multiplayer/server worlds.
+
+Version
+
+Server UI 1.0.0
+
+Installation
+
+- Download the .mcaddon file.
+
+- Import it into Minecraft Bedrock Edition.
+
+- Activate the Behavior Pack and Resource Pack.
+
+- Enter your world.
+
+- Open the Server UI and enjoy.
+
+Server UI Pro is a Minecraft server management interface designed to provide an easy-to-use menu for multiplayer servers.
+
+Features include a money system, item shop, kits, enchantment shop, selling system, and customizable advertisements.
+
+This project does not require real-world money or paid purchases. All features and in-game transactions use Minecraft gameplay systems only.

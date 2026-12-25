@@ -1,0 +1,145 @@
+Take Your Stream Chat Link: Bedrock Edition
+
+Take Your Stream Chat Link connects livestream chat platforms to Minecraft Bedrock Edition. It allows streamers to display viewer comments inside their Minecraft worlds using an Android Bridge app and a Minecraft Bedrock Add-on.
+
+Supported Platforms
+
+- Twitch
+
+- YouTube
+
+- Kick
+
+- TikTok
+
+Features
+
+Livestream Chat Integration
+
+Connect supported livestream platforms through the Android Bridge app and receive chat messages from your streams.
+
+In-Game Chat Display
+
+Display livestream comments inside your Minecraft Bedrock world using the add-on.
+
+Multiple Platform Support
+
+Configure and manage supported platforms through the Bridge Dashboard.
+
+Chat Controls
+
+Use in-game commands to manage the connection, control chat display, and interact with the system.
+
+Filtering and Customization
+
+Configure chat filters, blocked words, blocked users, display settings, and language options.
+
+Bridge Dashboard
+
+Access the local web dashboard to manage platform connections, view connection statuses, preview chat messages, and configure settings.
+
+Requirements
+
+- Minecraft Bedrock Edition.
+
+- Take Your Stream Chat Link Android Bridge.
+
+- Take Your Stream Chat Link Minecraft Add-on.
+
+- An internet connection for livestream platform connections.
+
+The Android Bridge requires Android 7.0 or later.
+
+The add-on declares Minecraft Script API dependencies for Bedrock 1.21.110 or later. Compatibility may vary depending on the Minecraft version.
+
+Installation
+
+- Download and Install
+
+You need to install two components:
+
+Minecraft Add-on
+
+Download the Take Your Stream Chat Link Minecraft Add-on.
+
+Android Bridge APK
+
+bridge apk
+
+- Configure WebSocket in Minecraft
+
+Before connecting to the Bridge, enable WebSocket in Minecraft.
+
+- Open Minecraft.
+
+- Go to Settings General WebSockets.
+
+- Turn ON "Enable WebSockets".
+
+- Turn OFF "Require Encrypted WebSockets".
+
+- Start Bridge and Configure TikTok
+
+- Open Take Your Stream Chat Bridge.
+
+- Press "Start Bridge".
+
+- Wait until the status displays "Running".
+
+- Open the Dashboard in the app.
+
+- Under TikTok, enter your account username, for example: "@username".
+
+- Enable TikTok and press "Connect".
+
+- Start a TikTok LIVE stream so the Bridge can receive livestream comments.
+
+Note: Your TikTok account must be LIVE for the Bridge to receive livestream comments.
+
+- Activate the Add-on in Minecraft
+
+Make sure both the Behavior Pack and Resource Pack of Take Your Stream Chat Link are enabled in the world you want to use.
+
+Enable Cheats for the world as well.
+
+- Connect Minecraft to the Bridge
+
+Open the chat in your Minecraft world and enter:
+
+/connect ws://127.0.0.1:19131
+
+After connecting, check the connection status using:
+
+/tysc:status
+
+If you leave and re-enter the world, you need to reconnect using the command above.
+
+- Use Stream Remote
+
+Enter the command:
+
+/tysc:remote
+
+This command gives you the Stream Remote item. Use it inside your Minecraft world to interact with comments and access control functions.
+
+Features include pinning, unpinning, deleting, replaying comments, blocking users, and muting comments from individual platforms.
+
+Useful Commands
+
+Command| Description "/tysc:menu"| Open the main menu "/tysc:status"| View connection status "/tysc:start"| Start configured connections "/tysc:stop"| Stop configured connections "/tysc:remote"| Get the remote controller "/tysc:clear"| Clear displayed messages "/tysc:lang vi"| Switch to Vietnamese "/tysc:lang en"| Switch to English "/tysc:help"| Show available commands "/closewebsocket"| Disconnect Minecraft from the Bridge
+
+Network Ports
+
+- 19131 WebSocket connection between Minecraft and the Android Bridge.
+
+- 8787 Local HTTP Dashboard.
+
+When Minecraft and the Bridge run on the same device, use "127.0.0.1" as the connection address.
+
+Important Notes
+
+- The Android Bridge and Minecraft Add-on are both required.
+
+- The Bridge must remain running while Minecraft is connected.
+
+- Platform connection methods may change if the 

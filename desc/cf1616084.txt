@@ -1,0 +1,77 @@
+About
+
+Link your home, mines and villages with a shared fast-travel network in Minecraft Bedrock.
+
+Place two Waystones, name them and choose a destination at either stone. Everyone in the world can travel between up to 32 registered locations across the Overworld, Nether and End.
+
+Features
+
+- Craftable Waystone blocks for fast travel
+
+- Name each destination when placing its Waystone
+
+- Shared network available to every player
+
+- Travel across long distances and between dimensions
+
+- Destination menu shows names, distances, and dimensions
+
+- Safe arrivals that reject blocked or unavailable destinations
+
+- Teleport sounds and particles at departure and arrival
+
+- Persistent network with support for up to 32 Waystones per world
+
+- Breaking a Waystone removes it from the network
+
+- Compatible with Vibrant Visuals
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate both the Behavior Pack and Resource Pack in your world.
+
+- Craft two Waystones.
+
+- Place the first Waystone and give it a name, such as Home.
+
+- Place and name another Waystone at a different location.
+
+- Interact with either Waystone and choose a destination from the menu.
+
+Crafting
+
+Recipes use the ingredients and quantities shown below.
+
+Waystone
+
+Recall Flask integration
+
+Recall Flask Waystones includes this network together with consumable return potions. Sneak-use a Flask to choose a personal Waystone destination, then drink it to return. If the selected stone is blocked or unavailable, the Flask tries your personal spawn, a manually selected world spawn, and the nearest reachable Waystone in your current dimension. Your selection is kept unless the stone is confirmed destroyed. This integration is optional and comes in the separate Recall Flask Waystones bundle.
+
+Notes
+
+- The Waystone network is shared by all players in the world.
+
+- A world can contain up to 32 registered Waystones.
+
+- The destination needs enough free space for the player to arrive safely.
+
+- Waystones in the Overworld, Nether, and End can share the same network.
+
+Languages
+
+Waystone names, travel menus and destination messages are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French, German, Italian, Polish, Japanese and Korean.
+
+Requirements
+
+- Minecraft Bedrock Edition 26.50 or newer
+
+- No experimental toggles required
+
+- No external dependencies required
+
+Related add-on
+
+Between stops, use a Sleeping Bag to rest without changing your respawn point.

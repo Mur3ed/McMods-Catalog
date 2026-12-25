@@ -1,0 +1,148 @@
+Ultimate TNT Addon: 26 Custom TNTs
+
+One block. One boom. 26 different ways to wreck your world.
+
+Tired of plain TNT? This add-on gives you 26 custom TNT blocks, each with its own texture and its own special effect. Freeze lakes, call down lightning, rip a black hole into the ground, build an instant fortress, dig a tunnel in one blast, or prank your friends with a TNT that looks completely normal. It works on mobile, console and PC.
+
+Join the Discord community for updates, bug reports and sneak peeks!
+
+Features
+
+- 26 custom TNT blocks in 5 groups: elemental, building, combat, chaos and support
+
+- Every TNT has its own look: vanilla-style textures recolored with cracks, ice, bolts, stripes and more, so you can tell them apart at a glance
+
+- Animated textures on the Disco, Chunk Reset and Singularity TNTs
+
+- Chain reactions: when one custom TNT explodes next to another, the second one lights up too
+
+- Light on performance: big effects are spread over several ticks and slow down by themselves if the game starts to lag
+
+- Kill switch command that stops every running effect right away
+
+- Works with flint and steel and fire charges
+
+All 26 TNTs
+
+Elemental and Environmental Chaos
+
+TNT
+What it does
+
+Infernal Napalm TNT
+A fiery blast that scatters fire and lava pools and sets mobs on fire
+
+Cryo-Frost TNT
+Freezes water into ice, turns lava into obsidian, covers the ground in snow and chills everything nearby
+
+Mjolnir Lightning TNT
+Calls down lightning bolts all around for a couple of seconds
+
+Abyssal Void Hole TNT
+Pulls everything in and carves a deep round hole
+
+Aero Sonic Boom TNT
+Sends out a shockwave ring that throws back every mob and player
+
+Utility and World Sculpting
+
+TNT
+What it does
+
+Flat-Ground Platform TNT
+Clears the area above and builds a smooth flat platform
+
+Deep Tunnel Bore TNT
+Digs a 5x5 tunnel, 48 blocks long, in the direction you are facing
+
+Instant Fortress TNT
+Builds a stone brick fort with iron corners, windows, torches and a door on your side
+
+Hydro Sponge TNT
+Soaks up all the water around it
+
+Bedrock Breaker TNT
+Blasts a sphere that even breaks bedrock (never the bottom layer of the world)
+
+Combat and Mob Traps
+
+TNT
+What it does
+
+Anvil Barrage TNT
+Rains anvils from the sky
+
+Toxic Hive TNT
+Releases bees and a poison cloud that lasts about 10 seconds
+
+Arrow Storm TNT
+Showers the area with arrows
+
+Yeet Launch TNT
+Launches everything nearby high into the air (with slow falling so you survive the landing)
+
+Lava Trapdoor TNT
+Digs a hidden pit full of lava under a disguised floor, then the floor disappears
+
+Chaos, Troll and Stress Testing
+
+TNT
+What it does
+
+Inversion Gravity TNT
+Floats everything nearby upward, then lets it drift back down
+
+Disco Party TNT
+Turns the floor into flashing colors with music for 12 seconds, then puts it back
+
+Chunk Reset TNT
+Wipes out a 16x16 slice of the world around the blast. Very destructive.
+
+Jukebox Earrape TNT
+Plays a pile of music discs at once. Turn your volume down!
+
+Fake Rickroll TNT
+Looks exactly like normal TNT. Harmless pop and a surprise message for anyone close by
+
+The Singularity Frame-Killer TNT
+A gravity well, then a collapsing sphere, then a chain of huge explosions and a big finale. A real stress test for your device
+
+Tactical and Utility Support
+
+TNT
+What it does
+
+XP Shower TNT
+Rains experience orbs
+
+Flashbang Stun TNT
+White flash, blindness and slowness. Stronger if you are looking at it
+
+Time Dilation TNT
+Slows down everything inside a bubble for 10 seconds
+
+Cluster Bomb TNT
+A blast that throws out a ring of small TNTs
+
+Ore Magnet TNT
+Breaks ores nearby (up to 200) and pulls the drops to the blast
+
+How to use it
+
+Action
+What it does
+
+Flint and steel or fire charge on a TNT
+Lights the fuse
+
+Another TNT explodes nearby
+Chain reaction with a short random fuse
+
+/give @s rex:tnt_cryo
+Gives you a TNT block (replace cryo with any id below)
+
+/scriptevent rex:spawn singularity
+Lights a TNT in front of you, great for testing
+
+/scriptevent rex:killswitch
+Stops every running eff

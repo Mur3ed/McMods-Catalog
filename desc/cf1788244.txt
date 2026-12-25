@@ -1,0 +1,35 @@
+Mining ore pays better the more you do it: bonus drops, a mining level, and veins that keep going as you dig. Works in the world you already have. Stable Script API, no experiments. Made for Realms, dedicated servers and local worlds; tested on the dedicated server, not yet on a real Realm.
+
+What it does
+
+- Each ore you mine has a 25% chance of a bonus: one more diamond, raw iron, coal and so on. Copper, lapis, redstone and nether gold give two, as they drop in numbers anyway.
+
+- Mining earns points and levels, up to level 20. Each level adds 2% to the chance, up to 65%. /mining shows yours.
+
+- Rich veins: each stone block touching the ore you mined has a 12% chance of turning into that ore, up to 2 per ore. Ore grown this way can't grow again, so a vein has an end. Deepslate grows the deepslate ore, netherrack grows quartz and nether gold.
+
+- It plays fair: Silk Touch gets no bonus, too weak a pickaxe gets nothing, ore you placed yourself pays nothing extra, and Fortune adds up with the bonus.
+
+- Ancient debris is left out unless you turn it on.
+
+- Operators change any setting in game with /oreconfig (numbers, booleans as 1 or 0) or /oreconfigtext, saved in the world; they also sit at the top of scripts/main.js: bonusPercent, bonusAmount, levels, percentPerLevel, maxPercent, maxLevel, pointsPerLevel, richVeins, veinPercent, veinMax, ancientDebris, noBonusOnPlaced, bonusInCreative, notify.
+
+Want more ore in new land as well? Richer Ore Generation is our separate data pack for that.
+
+Tested
+
+On the official Bedrock Dedicated Server 1.26.61:
+
+- 40 checks with simulated players in a Beta-APIs test world (the add-on itself uses no beta API): real mining of 12 ore types with the right tools, too weak a tool, a shovel, Silk Touch, Fortune, ancient debris, plain stone, ore really placed by a player, creative mode, bonus size and rate, veins in stone, deepslate and netherrack, and levels earned by mining.
+
+- 77 checks with real network clients in a world with no experiments and cheats off, shared with the other packs of this batch: the commands, operator-only checks, settings from the game and the console, and settings and player data surviving a restart and /reload. After the run, level.dat still shows cheats off and no experiment ever used.
+
+- 10 checks with real clients and all 16 of our Bedrock packs in one world.
+
+Not tested: a real Realm, or a real phone, console or PC client mining by hand. Which ore a player placed is remembered for the last 1,000 placements. The levels and the on-screen lines weren't watched by a real client while mining, only through /mining.
+
+Install: open the .mcaddon, then add the behaviour pack to your world. Needs Minecraft 1.21.100 or newer; it has only been run on 1.26.61. Licence: MIT.
+
+Not affiliated with Mojang or Microsoft.
+
+More free tools: actuallyop.com

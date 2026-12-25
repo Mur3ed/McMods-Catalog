@@ -1,0 +1,127 @@
+Auto Chest Sorter
+
+By Gods Apostles
+
+An "Auto Sorter" that automatically sorts items from input chests into organized output chests. Set a scan radius, place an item frame on the chests you want items sorted into and let it do the rest. No redstone required.
+
+Features
+
+- Auto Sorting Items placed in a registered input chest are automatically routed to nearby output chests
+
+- Item Frame Tagging Place an item frame on an output chest to tag it for a specific item type
+
+- Network System Link multiple input chests together with a shared Network ID to extend sorting range
+
+- Scan Modes Choose how the sorter searches for output chests: Cube, Flat, Line X, Line Z, or Line Y
+
+- Max Fill Set a maximum fill percentage per chest to prevent output chests getting completely full
+
+- Stats Tracking View how many items each chest has sorted and a top items leaderboard
+
+- Radius Preview Visualize the scan radius of any input chest with particles
+
+- Pause / Resume Temporarily disable sorting on individual chests without unregistering them
+
+- Break Protection Breaking a registered input chest prompts you to keep or delete its registration
+
+- Settings Configure sort interval, preview particles, preview duration, and chat notifications
+
+Installation
+
+- Download the .mcpack file
+
+- Open it Minecraft will automatically import it
+
+- Apply the behavior pack to your world in World Settings Add-Ons Behavior Packs
+
+- Enable Beta APIs under Experiments (required)
+
+How to Use
+
+Registering an Input Chest
+
+- Sneak + Right-click any chest to open the Auto Sorter menu
+
+- Press Set as Input Chest
+
+- Set a label, optional Network ID, scan radius, and scan mode
+
+- The sorter will now pull items from this chest and route them to nearby output chests
+
+Setting Up Output Chests
+
+- Item Frame method Place an item frame on the front of a chest and put an item in it. The sorter will send only that item type to that chest
+
+- Existing items method Any chest that already contains items will be used as an output for those item types
+
+Network IDs
+
+Give two or more input chests the same Network ID and they will share each other's output chests. Useful for large storage rooms where one radius isn't enough.
+
+Menu Overview
+
+Button
+What it does
+
+Set as Input Chest
+Register the chest you clicked
+
+Preview Radius
+Show particle preview of scan area
+
+Edit Label / Radius / Mode
+Change chest settings
+
+Pause / Resume Sorting
+Toggle sorting on this chest
+
+View Stats
+See total items sorted and top items
+
+Manage All Chests
+List and manage all registered chests
+
+Settings
+Global sorter settings
+
+Settings
+
+Setting
+Description
+
+Preview Particle
+Particle type used for radius preview
+
+Preview Duration
+How long the preview lasts (seconds)
+
+Sort Interval
+How often the sorter runs (seconds)
+
+Max Fill %
+How full an output chest can get before the sorter stops filling it
+
+Chat Notifications
+Toggle sorting notifications in chat
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.11 or higher
+
+- Beta APIs experiment enabled on the world
+
+Notes
+
+- Output chests do not need to be registered
+
+- Stats persist between sessions and can be reset per chest
+
+- Network IDs are case-sensitive
+
+License
+
+Free to use in personal worlds, realms and servers. Do not reupload or redistribute without credit.
+
+Gods Apostles
+
+Preview

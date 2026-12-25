@@ -1,0 +1,88 @@
+GRAND PLANES - Simple Edition
+
+The most realistic airplane addon on Bedrock. One handcrafted Cessna 172 with actual flight physics. No reskinned mobs, Real stalls, real dives and real butter landings. Now in 13 languages.
+
+VERSION 2.2.5 - THE APPROACH & LANDING UPDATE
+
+Build a runway. Choose its surface. Put the Cessna to work. The Approach & Landing Update adds PAPI approach lighting and pilot HUD guidance, staged flap settings, and Flare Assistwhile keeping the runway-building, cockpit, camera, and flight systems already in Grand Planes.
+
+What changed in 2.2.5
+Description
+
+PAPI APPROACH LIGHTS
+Craft a four-light PAPI fixture row and register it for approach guidance.
+
+PILOT HUD GUIDANCE
+Get a PAPI cue while airborne and approaching the registered row, with HUD guidance up to 1,024 blocks away.
+
+SHARED LIGHT PATTERN
+Nearby players can see the physical PAPI indication; grounded aircraft do not drive it, and the fixtures reset after the approach ends.
+
+TAKEOFF, APPROACH & LAND FLAPS
+Choose a flap stage to manage lift and drag through each phase of flight.
+
+FLARE ASSIST
+Get help with the landing flare using the new flare control.
+
+OPTIONAL BEACON STARTUP
+The beacon no longer has to be switched on before engine start.
+
+PAPI recipe: 2 Iron Blocks, 2 Iron Ingots, 2 Redstone Dust, 2 Glass Panes, and 1 Yellow Dye craft four fixtures. Place the four-light row beside the runway near the touchdown area, usually on the left when viewed on final. Arrange it across the runway and aim its optics toward arriving aircraft. Physical block visibility depends on Minecraft render distance and world/server view limits.
+
+Screenshot context PAPI placement: Shows the four fixtures installed beside the touchdown zone, viewed from the arriving-aircraft direction.
+
+Screenshot context HUD guidance: Shows the pilot HUD cue during an airborne approach, with the PAPI row visible.
+
+Screenshot context flap controls: Shows the flap stages inside flight controls menu.
+
+Why This One and Not the Others
+
+- Actual flight physics. The plane stalls, glides, banks, overspeeds. Skill matters here.
+
+- Survival-ready. Craft it, fuel it, fly it. No commands, no creative mode needed.
+
+- Two seats. Bring your duo. They get a camera, you keep the yoke.
+
+- A career that saves. Landing scores 0-100, Pilot Logbook with stamps and ranks.
+
+- 16 liveries. Any vanilla dye, any time. Match your fit.
+
+- A real in-game manual. 12 parts of pilot school built into the addon. Read it or wing it, your call.
+
+- 13 languages. Full manual included. Pick yours in Settings > Language. Custom add-on item names still display in English.
+
+Runway Building
+
+Choose Your Strip
+
+Build Short or Medium runways with the Runway Kit. Choose Dirt, Stone, or Asphalt. The surface grade changes the takeoff run you need and the damage from a landing, so the runway you choose matters.
+
+Preview Before You Build
+
+The live preview lets you move, rotate, raise, and lower the planned runway before you confirm or cancel. Take a look at the placement first; no guesswork from a menu description.
+
+Survival or Creative
+
+Survival runway builds use Runway Bundles and Marking Paint. Creative builds are free. Craft the Runway Kit, runway bundles, and Marking Paint; each bundle and Marking Paint recipe gives four items. The new items have 3D models.
+
+The Flight Model
+
+Speed
+
+Cruise up to 28 B/S. Go above Y200 and it opens up to 34 B/S. Climbing costs speed. Diving gives it back. That's the whole game.
+
+Takeoff
+
+Plan roughly 70 blocks of takeoff run on a recommended surface. Rougher surfaces need more distance. Runway surface grade also changes landing damage.
+
+Limits
+
+Slow + nose high = stall. Hold the stall = spin. Dive past 37 B/S = hull eating damage. Fly smart.
+
+Controls
+
+Ailerons, elevators, rudder, flaps - all live, all on your screen moving with your inputs.
+
+Landing Grades
+
+Every touchdown gets scored: BUTTER, NICE, DECENT, BAD, TERRIBLE. Descent rate, speed, pitch, roll, surface. Land like trash and the game says it. 

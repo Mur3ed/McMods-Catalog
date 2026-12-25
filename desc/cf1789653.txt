@@ -1,0 +1,116 @@
+Arcane Enchantments
+
+This addon adds an Arcane Table and 10 new enchantments to your gear. Books are crafted using world ingredients, applied to gear, and combined to level them up.
+
+Arcane Table
+
+Recipe: Book, 2 Amethyst Shards, Eye of Ender, and 3 Obsidian.
+
+Right-click on the table to open its menu:
+
+-
+Create Book: Uses one book, the enchantment ingredients, and 3 XP levels.
+
+-
+Apply Book: Enchants the item you are holding.
+
+-
+Combine Books: Two identical books of the same level combine to create one of a higher level (up to level III).
+
+Enchantments
+
+Armor
+
+-
+Virtu: Passive regeneration.
+
+-
+Agility (boots): Increases speed.
+
+-
+Reflect: Reflects some damage back to the attacker.
+
+Elytra
+
+-
+Turbo: Boosts speed while gliding and crouching.
+
+-
+Dampness: Reduces damage from impacts and falls.
+
+Weapons (Swords and Axes)
+
+-
+Vampirism: Heals you on hit.
+
+-
+Lightning: Chance to summon lightning.
+
+-
+Freeze: Slows and weakens the enemy.
+
+Bow
+
+- Explosive: Arrows that explode on impact, without breaking blocks.
+
+Crossbow
+
+- Ignite: Sets the target on fire.
+
+Ingredients
+
+| Book | Ingredient |
+
+|---|---|
+
+| Vigor | 1 Golden Apple |
+
+| Agility | 1 Rabbit's Foot |
+
+| Reflect | 4 Prismarin Shards |
+
+| Turbo | 3 Ghost Membranes |
+
+| Dampness | 8 Feathers |
+
+Vampirism | 1 Ghast Tear |
+
+Lightning | 1 Lightning Rod |
+
+Freeze | 2 Ice Blocks |
+
+Explosive | 8 Gunpowder |
+
+Ignite | 2 Blaze Rods |
+
+Installation
+
+-
+Download the .mcaddon file and open it with Minecraft.
+
+-
+When creating or editing the world, enable the Behavior Pack and the Resource Pack.
+
+-
+If your version requires it, enable Beta APIs in Experiments.
+
+-
+Obtain the Arcane Table in the creative inventory or by crafting it.
+
+Notes
+
+-
+This is a Bedrock Edition addon and uses the Script API.
+
+-
+Enchantments are saved as text in the item description, so they do not glow and do not appear on the vanilla enchanting table.
+
+-
+For testing in Creative mode, you can use /scriptevent ench:list and /scriptevent ench:add <id> <level>.
+
+-
+Click on the table without crouching, using your free hand, to open the menu.
+
+Feedback
+
+Did you find a bug or have ideas for more enchantments? Leave them in the comments!

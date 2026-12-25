@@ -1,0 +1,113 @@
+Draws the real hitbox of players, mobs and projectiles as a thin frame, similar to F3+B in Java Edition, plus small PvP helpers you can switch off one by one.
+
+Frames
+
+Other players. The frame gets lower while they are sneaking, swimming or gliding.
+
+119 vanilla mobs and projectiles, including the Frostbite and its Ice Balls from 26.70.
+
+Frame sizes are taken from the game's own collision data and checked against the Minecraft Wiki values for Bedrock Edition.
+
+The frame is drawn like a normal part of the model, so it is hidden behind walls. This is not an X-ray.
+
+Six colours in the pack settings: white (default), black, yellow, cyan, red or magenta.
+
+The frame changes colour: cyan when the target is in your reach, gray while it is invulnerable after a hit, yellow while it blocks with a shield, and red when a player falls at you with a mace.
+
+Extras (on by default, each can be hidden)
+
+Health tag above players and mobs, a bar with a number, up to 24 blocks away. Distance and size can be changed.
+
+Red damage numbers when you hit, and the distance of the hit in cyan.
+
+Progress while other players eat or draw a bow.
+
+Creeper fuse time.
+
+A mark above other players for important items they hold, such as totems, golden apples, ender pearls, wind charges, maces and crossbows.
+
+Projectile trails, and footprints where players sprint.
+
+In first person: a mace fall damage estimate while you fall, your speed while you charge a spear, and a cooldown timer (orange for your shield, white for main-hand items such as ender pearls).
+
+Optional (off by default)
+
+Enemy armour bars. Some servers ban this, for example NetherGames.
+
+Your own armour durability in percent, in first person.
+
+A warning below the crosshair when your off hand has no totem.
+
+Frames only
+
+For servers with strict rules, one switch hides everything except the frames.
+
+Not shown
+
+Your own frame in first person, and the player model in menus.
+
+The Ender Dragon, boats, TNT, paintings, item frames, dropped items and thrown tridents.
+
+Custom mobs added by servers.
+
+Invisible players and mobs. The game stops drawing them completely, so no pack can show them.
+
+Notes
+
+Resource pack only. No behaviour pack, no scripts, no commands. Achievements are unaffected.
+
+Everything here only shows what the game already tells your client. Nothing is automated, and nothing is shown through walls.
+
+Some of these can be an advantage in PvP. Check your server or tournament rules, and use "Frames only" where needed.
+
+This pack replaces the vanilla client entity files, so it can conflict with other packs that change mob models or animations.
+
+Important: Minecraft updates can break this pack. New mobs will not have a frame until the pack is updated. If something looks wrong after an update, check for a new version.
+
+The pack name and description are translated into all languages Minecraft offers. The settings are shown in English and Japanese.
+
+Installation
+
+Download the .mcpack and open it. Enable it under Global Resources in settings. Use the gear icon to change the colour and the switches.
+
+Author: kentotukun
+
+Java F3+B PvP 1
+
+119 (26.70 )
+
+Minecraft Wiki
+
+6 :()
+
+:
+
+(1 )
+
+(24 )
+
+()
+
+()
+
+:()
+
+()
+
+(:NetherGames)
+
+()
+
+1
+
+TNT
+
+PvP
+
+:Minecraft
+
+Minecraft
+
+.mcpack
+
+:kentotukun

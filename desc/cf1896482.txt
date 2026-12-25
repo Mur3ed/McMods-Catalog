@@ -1,0 +1,65 @@
+Outline Visuals adds glowing outlines to blocks, particles, players, and mobs in Minecraft Bedrock using Vibrant Visuals shader logic. Inspired by the Java Edition Outline Shader. By Teh Botol.
+
+Description
+
+Outline Visuals is a Bedrock shader pack that adds glowing edge outlines to block surfaces, cliffs, leaves, grass, particles (smoke/fire), players, and mobs. Outline color follows the original texture color (not plain white) for a natural blend, with an inner glow on top surfaces that becomes more visible up close, fading out at a 9-block distance. Requires an MB Loader or another Shader Loader to load the material.bin files, plus Vibrant Visuals enabled. Android only.
+
+Key Features
+
+- Block surface outlines with inner glow, stronger on top faces, thinner on cliff sides
+
+- Outlines on leaves, grass, and small plants, color-matched to their texture
+
+- Outlines on players and mobs, including inner glow
+
+- Outlines on particles such as smoke and fire
+
+- Outline color adapts to the underlying texture instead of plain white
+
+- Automatic distance fade (up to 9 blocks), lightweight on performance
+
+- Ships with 3 vanilla Actor materials for compatibility with animation resource packs like Actions & Stuff
+
+How To Use
+
+- Download the .mcpack file and apply it to Minecraft.
+
+- Play through Minecraft Patch, MB Loader, or any client with a shader loader.
+
+- Enable Vibrant Visuals so the outlines can be rendered.
+
+- Can be used together with other Vibrant Visuals texture packs such as Revolution Vibrant Visuals.
+
+Known Bugs
+
+- Dyed sheep wool always renders white instead of its actual color
+
+- Banner cloth has no outline (only the wooden post does)
+
+- No Windows/other-platform support yet (materials are compiled for Android/ESSL_310 only)
+
+- May conflict with other Vibrant Visuals resource packs that modify the same renderer materials, depending on pack load order
+
+License
+
+This texture pack is made and shared FREE for everyone.
+
+Strictly prohibited:
+
+- Claiming this pack as your own work.
+
+- Re-uploading, redistributing, or reposting this file on other sites, channels, or platforms without the creator's written permission.
+
+- Selling, trading, or monetizing this pack or any part of it in any form.
+
+- Modifying and redistributing it as a "new" work without crediting the original creator (Teh Botol).
+
+You may:
+
+- Use this pack privately to play Minecraft Bedrock/MCPE.
+
+- Redistribute it ONLY if this LICENSE.txt file is included in full and the "by Teh Botol" credit remains unmodified.
+
+Violating the terms above constitutes a copyright infringement against this work, and the violating party bears full responsibility.
+
+- by Teh Botol -

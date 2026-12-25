@@ -1,0 +1,91 @@
+Core Features
+
+Life System
+
+- Players start with a set number of lives (fully customizable)
+
+- Every death removes a life
+
+- Eliminating players grants you an extra life (up to the max)
+
+- When a player reaches 0 lives, theyre out
+
+Dynamic PvP Events
+
+- PvP randomly enables for everyone at intervals
+
+- No safe zones during active PvP periods
+
+- Clear visual + sound cues when PvP turns on
+
+- Keeps gameplay unpredictable and intense
+
+Tracking Compass System
+
+- Craft a special tracking compass and choose a target
+
+- Compass points directly to that player
+
+- Works with a timer that can pause if the target logs out
+
+- Timer continues even if the compass is dropped or stored
+
+- Clean on-screen display showing:
+
+- Target name
+
+- Distance
+
+- Remaining tracking time
+
+Clean UI & Feedback
+
+- Actionbar info only shows when needed (no spam)
+
+- Compass info only appears while holding it
+
+- Clear PvP warnings without cluttering chat
+
+- Custom join message for players:
+
+- Zeriths Friend or Foe Addon!
+
+Admin Control System
+
+- Simple menu for adjusting:
+
+- Max lives (110+)
+
+- Tracking duration
+
+- Designed for easy use in Realms and servers
+
+- No complicated commands needed
+
+Built For Performance
+
+- Lightweight and optimized for smooth gameplay
+
+- No constant background checks causing lag
+
+- Event-based systems instead of spammy ticking logic
+
+- Designed to run clean even with multiple players
+
+Perfect For
+
+- SMP worlds with friends
+
+- YouTube challenges & content
+
+- Hardcore-style survival with stakes
+
+- Competitive Realm servers
+
+Playstyle
+
+Trust your teammates... or dont.
+Hunt players down or stay hidden.
+Manage your lives carefully.
+
+Once theyre gone, theyre gone.

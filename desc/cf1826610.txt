@@ -1,0 +1,35 @@
+Easy Furnace
+Better furnaces in 6 tiers: from Copper to Netherite.
+Every tier smelts faster, runs more items at the same time and gets more out of each piece of coal.
+Tiers
+Furnace Lanes at once Time per item Items per coal
+Vanilla furnace 1 10 s 8
+Copper Furnace 1 7 s 10
+Iron Furnace 2 5 s 12
+Gold Furnace 3 4 s 14
+Diamond Furnace 4 3 s 16
+Obsidian Furnace 5 2 s 20
+Netherite Furnace 6 1 s 24
+The Obsidian and Netherite Furnaces are blast resistant.
+Features
+Several lanes: higher tiers smelt up to 6 stacks at the same time.
+Auto-split: put 64 ores into one lane and the furnace spreads them over all free lanes by itself.
+No wasted fuel: fuel does not burn away while the furnace is idle. One coal always smelts its full number of items.
+Auto-sort: coal or wood that lands in an input slot moves to the fuel slot by itself.
+XP when you take items out, just like a vanilla furnace.
+All vanilla smelting recipes: ores, raw metals, food, sand, stone, logs to charcoal, clay, terracotta, iron/gold gear to nuggets and more.
+Translated into all 29 languages of Minecraft Bedrock.
+No experimental toggles needed.
+How to use
+Right-click a furnace to open it. Inputs go in the top row, the arrows in the middle show progress, results come out at the bottom. Fuel goes into the slot under the flame on the left.
+To pick a furnace up, hit it 4 times (once in Creative).
+Crafting
+Copper Furnace: 8 Copper Ingots around a vanilla Furnace
+Iron Furnace: 8 Iron Ingots around a Copper Furnace
+Gold Furnace: 8 Gold Ingots around an Iron Furnace
+Diamond Furnace: 4 Diamonds + 4 Glass (corners) around a Gold Furnace
+Obsidian Furnace: 8 Obsidian around a Diamond Furnace
+Netherite Furnace: Netherite Upgrade Smithing Template + Obsidian Furnace + Netherite Ingot (shapeless)
+Requirements
+Minecraft Bedrock Edition 1.26.60 or newer. Activate both packs (Behavior and Resources) in your world.
+Version 1.1.0

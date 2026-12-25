@@ -1,0 +1,47 @@
+Sky Bloom Fireworks
+
+Light up your night sky! One shot bursts into a whole volley of colorful fireworks different patterns, different colors, one after another. No damage, unlimited use, just pure fun.
+
+Items
+- Firework Wand right-click to shoot a firework into the sky. Sneak + right-click to open its settings.
+- Firework Launcher a block that fires one shell for every redstone pulse. Hook it to a clock for a non-stop show! Right-click it for settings.
+
+Patterns
+- Peony classic round burst
+- Chrysanthemum round burst with glittering tails
+- Willow golden streams that slowly fall like a weeping willow
+- Ring a tilted ring of stars
+- Palm thick arms spreading out like a palm tree
+- Crossette comets that split and burst again
+- Crackle a burst that ends in a cloud of twinkling glitter
+- Heart & Star shaped bursts that turn to face you
+- Grand a two-layer shell, golden rain and a glitter finale
+- Mix every burst picks a different pattern, and sometimes ends on a Grand
+
+Settings
+- Colors Random, Red & Gold, Blue & Silver, Purple & Pink, Green & White, Cyan & Blue, Orange & Yellow, Pink & White, Rainbow
+- Bursts per shot 1 to 6 bursts from a single shell
+- Size Normal, Big or Huge (bigger shells fly higher)
+
+Looks Great Everywhere
+- Bright glowing stars in both normal graphics and Vibrant Visuals
+- Each burst lights up the ground below for a moment
+- A real firework boom you can hear clearly, coming from the right direction, a moment after the flash just like the real thing
+
+Crafting
+- Firework Wand Firework Rocket, Gold Ingot, Stick (top to bottom)
+- Firework Launcher 7 Iron Ingots, 1 Firework Rocket, 1 Redstone
+
+Commands
+- /scriptevent sbf:test fire one of every pattern above you (add 1 or 2 for Big or Huge)
+- /scriptevent sbf:launch {"x":0,"y":70,"z":0} fire a shell at any spot (for map makers and other add-ons; optional style, palette, size, count)
+
+Requirements
+- Tested on Minecraft Bedrock 26.x
+- Should work on 1.21.90+
+- No experimental toggles needed
+- Apply both the Behavior Pack and the Resource Pack
+
+Notes
+- Fireworks look best at night!
+- Huge shells with 6 bursts spawn a lot of particles lower the size or burst count if your device lags.

@@ -1,0 +1,13 @@
+Member Permissions
+
+/kitsave or /save: Saves the player's current inventory state.
+
+/kitload or /load: Restores the saved kit to its exact original slot locations and retains item data.
+
+Operator Commands
+
+/kit:view or /view: Views a specific player's saved kit.
+
+/kit:settimer or /settimer: Sets a combat timer to prevent players from saving or loading kits while in combat.
+
+/kit:wipe or /wipe: Permanently deletes a specified player's saved kit data (use with caution).

@@ -1,0 +1,51 @@
+# Horse Stats By McModder (Bedrock Add-On)
+
+**Look at a horse or ride it and see its speed, jump height and health above your hotbar.**
+
+## What it shows
+
+- **Speed** in blocks per second
+
+- **Jump height** in blocks
+
+- **Health** in hearts
+
+- Colorcoded: great good average weak
+
+## About the jump value
+
+Bedrock's Script API doesn't expose a horse's jump strength, so the addon
+
+**measures it**: ride the horse and do **one fullpower jump** (hold until the bar is full).
+
+The highest clean jump is saved on the horse even after you close the world.
+
+Wind charges, jump boost / levitation effects and slime blocks are **ignored**,
+
+so boosted jumps never count.
+
+Reset a horse's measurement (cheats on, look at the horse):
+
+`/scriptevent horsestats:reset`
+
+## Install
+
+1. Download the `.mcaddon` and open it Minecraft imports it.
+
+2. World settings **Behavior Packs** **Horse Stats By McModder** Activate.
+
+3. No experiments needed.
+
+Works with horses, donkeys, mules, skeleton/zombie horses, llamas and camels.
+
+Requires **Bedrock 1.21.90+**. English & Turkish.
+
+---
+
+### Turkce
+
+Ata bak ya da bin; hotbar'n ustunde hz, zplamay ve can gor. Zplama, ata binip
+
+tam gucle zpladgnda olculur ve kaydedilir; ruzgar topu, iksir ve slime blok saylmaz.
+
+Made by **McModder** [YouTube](https://www.youtube.com/@McModder-t1f)

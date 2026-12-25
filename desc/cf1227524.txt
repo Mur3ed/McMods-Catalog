@@ -1,0 +1,170 @@
+Nico's Mobs is add-on introduces new mobs that spawn naturally in your world. Each mob has unique abilities and distinct loot. Some can be tamed, while others pose a serious threat. All mobs are designed to blend seamlessly with Minecraft's vanilla style. Aside from new mobs, this add-on also adds some new blocks and items.
+(v1.16.0)
+
+NEW UPDATES:
+
+Version: 1.16.0:
+
+Version: 1.16.0
+
+NOTE:
+
+- This update only works with Minecraft version 26.60 and higher.
+
+MOBS:
+
+- Book Curserer:
+
+- May now drop a Guide Book upon death.
+
+- Reduced the chances of dropping a Cursed Eye or Book of Curses upon death.
+
+- Flying Books:
+
+- May now drop a Guide Book upon death.
+
+- Giant Moa:
+
+- No longer spawns in Dappled Forest.
+
+- Oak Tree Gaudian:
+
+- Can now instantly break Cobwebs.
+
+- Sculk Walker:
+
+- Now has a small amount of knockback resistance.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.60 version.
+
+Version: 1.15.1:
+
+Version: 1.15.1
+
+NOTE:
+
+- This update only works with Minecraft version 26.50 and higher.
+
+MOBS:
+
+- Cobblestone Golem:
+
+- Reduced the amount of XP dropped upon death.
+
+- Cursed Scarecrow:
+
+- Will no longer be aggressive toward Wandering Traders
+
+- Dire Bat:
+
+- Tamed Dire Bats will no longer immediately become aggressive toward flying hostile mobs.
+
+- Firebirds:
+
+- Wild Firebirds can now destroy Pitcher Crops, Torchflower Crops, and Farmland.
+
+- Giant Moa:
+
+- Wild Giant Moas can now destroy crops and Farmland.
+
+- Will no longer take thorn damage through Sweet Berry Bushes.
+
+- Mossy Cobblestone Golem:
+
+- Reduced the amount of XP dropped upon death
+
+- Mushlings:
+
+- Crimson Mushlings and Warped Mushlings can now sleep during the daytime when in the Overworld dimension.
+
+- Raven:
+
+- Wild Ravens will no longer be aggressive toward Small Birds.
+
+- Skeleton Infantries:
+
+- Will no longer be aggressive toward Villagers.
+
+- Warthog:
+
+- Can now destroy crops and Farmland.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.50 version.
+
+Version: 1.15:
+
+Version: 1.15
+
+NOTE:
+
+- This update only works with Minecraft version 26.40 and higher.
+
+MOBS:
+
+- Tamed mobs that can attack will now become angry at players who attack them, as long as the attacker is not their owner.
+
+- Book Curserer:
+
+- Increased the chance of dropping a Book of Curses upon death.
+
+- Reduced the amount of XP dropped upon death.
+
+- Cave Dweller:
+
+- Updated its model and animations to match vanilla animations.
+
+- Cave Wolf:
+
+- Added knockback resistance.
+
+- Baby and adult Cave Wolves now have different health and attack damage values.
+
+- Added a new begging animation; Cave Wolves now have two different begging animations.
+
+- The begging animation now also plays when a player is holding a Bone.
+
+- Adjusted the baby model and attack animation.
+
+- Can no longer be bred by feeding them Rotten Flesh.
+
+- Clurve:
+
+- Fixed its hunting behavior. Clurves will now stop hunting or tracking mobs while holding food in their mouths.
+
+- Fixed a bug where Clurves would become aggressive toward undead mobs.
+
+- Clurves can now also become aggressive toward Camels.
+
+- Can now pick up Lurknash Meat and will no longer pick up and eat Clurve Meat.
+
+- Reduced the amount of XP dropped upon death.
+
+- Cobblestone Golem:
+
+- Fixed the transformation of Wild Cobblestone Golems into Mossy Cobblestone Golems. The transformation now takes only 12 minutes to complete.
+
+- Fixed a bug where Tamed Cobblestone Golems did not drop loot upon death.
+
+- Reduced the distance required for nearby monsters to be considered valid targets by Tamed Cobblestone Golems.
+
+- Adjusted the collision box; sitting Cobblestone Golems now have a different collision box than when standing.
+
+- Sitting Cobblestone Golems are now collidable and can be stacked.
+
+- Increased the attack damage of Tamed Cobblestone Golems.
+
+- Cursed Scarecrow:
+
+- Can now pickup and equip all types of armor and weapons.
+
+- Will now avoid fire-elemental mobs.
+
+- Will no longer take damage from Sweet Berry Bushes.
+
+- Dire Bat:
+
+- Can now be bred by feeding 

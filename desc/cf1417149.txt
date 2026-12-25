@@ -1,0 +1,39 @@
+Survival Item Search UI
+
+Get any item instantly without cheats enabled!
+
+Tired of searching through the Creative inventory? Need a specific item in Survival but don't want to type long commands? The Survival Item Search UI allows you to search for any item in the game (including blocks, tools, and modded items) and add them directly to your inventory using a clean, easy-to-use menu.
+
+Features
+
+Search Engine: Type any part of an item's name to find it instantly.
+
+Quantity Control: Use a slider to pick exactly how many items you need (164).
+
+Survival Compatible: Does not require "Cheats Enabled" or Admin permissions. It places items directly into your inventory using the native API.
+
+Dynamic Support: Automatically detects items from other addons!
+
+How to Open the Menu
+
+To prevent the menu from opening accidentally during combat or building, this addon uses a Secret "Konami Code" Trigger:
+
+Hold a Stick in your hand.
+
+Sneak (Crouch).
+
+Jump and move Backwards at the same time.
+
+The Search UI will pop up instantly!
+
+Installation & Requirements
+
+Minecraft Version: 1.21.0 or newer.
+
+Experiments: You must enable "Beta APIs" (or Script API) in your world settings.
+
+Credits
+
+Created by CrownBossYT
+
+License: All Rights Reserved.

@@ -1,0 +1,21 @@
+Bedrock heals you slowly, and food feels weak compared to Java Edition. This add-on brings Javas real food and healing system to Bedrock. Saturation, the hidden food bar, decides how fast you heal, and you can finally see it.
+
+What you get
+
+- Java fast regeneration: With a full hunger bar and saturation above 0, you heal every 0.5 seconds. The more saturation you have, the bigger the heal.
+
+- Java slow regeneration: With hunger at 18 or more, you heal 1 HP every 4 seconds. Below 18 hunger, natural healing stops.
+
+- Exhaustion cost: Every heal costs exhaustion like in Java. Saturation drains first, then your hunger bar.
+
+- Smart hunger HUD: An animated action-bar HUD shows +Hunger and +Saturation when you eat. Numbers count up smoothly, a heart pulses while you heal, and a warning blinks when saturation runs out.
+
+- Held-food preview: Hold any food to see the hunger and saturation it gives, the eating time, and your values after eating.
+
+- Food tooltips: Tap any food in your inventory to see hunger, saturation, eating time, Java healing hearts and special effects. It works for 40 vanilla foods.
+
+- Healing particles: Hearts float above you, and a sparkle ring spirals up while you heal. Eating a strong food makes a burst of hearts.
+
+- In-game settings: Right-click the Regen & Hunger Settings item. You get it on your first join, or you can craft it with an Apple and Paper. Each player can change the HUD mode, preview, tooltips and particles.
+
+- World modes for admins: Java regeneration, Vanilla Bedrock, or No natural regeneration (UHC).

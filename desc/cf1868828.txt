@@ -1,0 +1,45 @@
+Wayline
+Wayline adds a Waypoint Compass that lets you save personal waypoints and see them on the locator bar. It also puts a marker where you last died, so you can find your items again.
+Features
+
+- Personal waypoints. Save your current location with a name. Each waypoint shows on your locator bar with an icon that scales down as distance grows.
+
+- Manage from one menu. Right-click the Waypoint Compass to see your list, rename waypoints, hide or show them, or delete them. Hidden waypoints stay saved.
+
+- Death marker. A marker appears where you died and stays for 10 minutes. Walk within 4 blocks (customisable) and it clears itself. A new death replaces the old one.
+
+- Compass points. Optionally show N / S / E / W markers on the locator bar. You can toggle them in the menu.
+
+- Aim label. Hold the compass and look at a waypoint to see its name and distance on your action bar.
+
+- Works across dimensions. Waypoints record which dimension they belong to, and the compass points follow you between dimensions.
+
+- Per-player. Each player has their own waypoints, up to 32 per player (Customisable). Names can be up to 24 characters.
+
+- Teleport. Set a waypoint, go to "My waypoints" Click on the waypoint you want to teleport to and click "Teleport Here" (Turn teleporting on from the admin panel beforehand.)
+
+- Admin Panel. Customize limits on the waypoints, from max number of waypoints a player can have, to the amount of XP it costs to teleport. Only accessible by Operators, or by giving a player the "wayline_admin" tag.
+
+Getting started
+New players get a Waypoint Compass on first join. If you lose it, craft another:Compass + Amethyst Shard (shapeless recipe, crafting table)Admins can also give one with /scriptevent wayline:give.
+Installation
+1. Download the .mcaddon file and open it. Minecraft imports both packs.2. Create or edit a world, then enable both the Wayline Behavior Pack and Resource Pack.3. Load the world.
+Requirements
+Minecraft Bedrock 1.26.30 or newerThe locator bar, which is part of current Bedrock releases
+Feedback
+Found a bug or have a suggestion? Leave a comment or open an issue and I'll take a look.
+Achievement Friendly!
+
+Changelogs V1
+
+- Added Admin Panel, let's you set limits on things such as max waypoints, etc. (Only accessible by operators. Or "/tag <player> wayline_admin>.)
+
+- Added Teleporting to waypoints. (Enable it through Admin Panel.)
+
+- Added option for cross-dimension teleporting.
+
+- Added (optional) level cost to teleporting.
+
+- Fixed a couple small bugs.
+
+'Tis all

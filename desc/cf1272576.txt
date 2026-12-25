@@ -1,0 +1,49 @@
+This addon is for creating an Economy!
+
+It Currently only includes coins, but development is under progress.
+
+RELEASE NOTES:
+
+Economy Addon V2.1
+
+Fixed Bugs:
+
+-Not Craftable Coins
+
+Bugs:
+
+-Molds get consumed when crafting a coin.
+
+-Not compatible with Economy Addon v1 BETA.
+
+Additions:
+
+-New Redstone and Coal Coins!
+
+-New 'Sheets', for crafting coins.
+
+-New 'Mold', for molding coins.
+
+-Each coin craft now produces 9 coins!
+
+-Change itemnames from ethan's_economy_addon:example -> economy:example
+
+-New Pack_Icon.png!
+
+Crafting Recipes:
+
+Sheets:
+
+-Crafting[use two material in any shape to craft]
+
+-Smelting[use one of any material to smelt]
+
+-Blasting[use one of any material to blast]
+
+Mold:
+
+-Crafting[use three iron ingots. in a horizontal pattern in the middle of the grid]
+
+Coins:
+
+-Crafting[use a sheet & mold to craft 9]

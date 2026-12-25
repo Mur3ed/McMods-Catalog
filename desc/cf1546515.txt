@@ -1,0 +1,127 @@
+WEAPON Plus
+
+Ten skill weapons in one addon for Minecraft Bedrock.
+
+Katanas, greatswords and scythes from my weapon addons, each with its own full skill set, 3D model and effects. Every weapon works on its own and they never get in each other's way, so you can carry all ten.
+
+Achievement friendly No Experiments / Beta APIs Script API 2.11.0 (latest stable) Works with Vibrant Visuals / shaders Mobile, PC and Console Optional Skill Buttons on screen Compatible with Java PVP CORE
+
+Update 3.2.0 (December 4, 2026)
+
+- New weapon: The Darkin Blade (Aatrox): three-part Q, Infernal Chains, Umbral Dash and the World Ender transformation. Works with Skill Buttons (see below).
+
+- Achievement friendly now: no Experiments and no Beta APIs needed any more. Uses Script API 2.11.0.
+
+- Works with shaders / Vibrant Visuals: the resource pack no longer turns them off.
+
+- Fixed: the Endbringer Sword and Katana of the Void recipes could not be crafted.
+
+- Now requires Minecraft Bedrock 1.26.60 or newer.
+
+Requirements
+
+- Minecraft Bedrock 1.26.60 or newer.
+
+- No Experiments and no Beta APIs to turn on.
+
+- Compatible with Java PVP CORE.
+
+Installation
+
+- Download the .mcaddon file and open it. Minecraft imports both packs.
+
+- Create or edit a world Behavior Packs activate WEAPON Plus (BP) (the resource pack comes with it).
+
+- Get the weapons (see below) and play.
+
+Updating from 3.1.0 or older? Remove the old WEAPON Plus packs from your world first, then activate the new ones.
+
+How to Get the Weapons
+
+- Crafting table: every weapon has a recipe, look it up in the recipe book. For example:
+
+- The Darkin Blade: Netherite Sword + Nether Star + Block of Redstone (any shape)
+
+- True Yamato: Iron Sword, Netherite Ingot and Nether Star in a diagonal line
+
+- Candy Scythe: 4 Candy + 2 Blaze Rods (Candy = sugar + honey bottle, an ingredient included in the addon)
+
+- Command (cheats on): /function SWORDS_PLUS gives you all of them.
+
+The Weapons
+
+WeaponDamageDurabilitySkill Buttons
+
+True Yamato91367
+
+The Darkin Blade92500
+
+Void Scythe163667
+
+The Dragon Sword163667
+
+Demonic Sword73600
+
+Lumina Blade101200
+
+Yamato Katana93600
+
+Katana of the Void104000
+
+Endbringer Sword103667
+
+Candy Scythe5800
+
+Skill Buttons (optional)
+
+Install my Button skill addon too and the True Yamato and The Darkin Blade get tappable skill buttons on screen (great on mobile). Without it, every weapon still works with the normal controls described below.
+
+WeaponButton 1Button 2Button 3Button 4Button 5
+
+True YamatoSummoned Swords / Judgment Cut EndVoid SlashStarfallTrickDevil / Majin Trigger
+
+The Darkin BladeQ The Darkin BladeW Infernal ChainsE Umbral DashR World Ender
+
+True Yamato
+
+Vergil's katana from Devil May Cry, with his full moveset.
+
+SkillHow to useSkill Button
+
+Yamato ComboAttack. Every 3rd hit is a flurry finisher
+
+Aerial RaveAttack in the air (keeps you and the target up)
+
+Upper SlashSneak, then attack
+
+Rapid SlashSprint, then attack
+
+Judgment CutHold Use, then release (tap = 1 cut, charge = 2, full = 3)
+
+Judgment Cut EndFull charge during Devil TriggerButton 1 during Majin Trigger
+
+Summoned SwordsSneak + Use (Storm Swords during Devil Trigger)Button 1
+
+Void SlashCrouch 3 s, then releaseButton 2
+
+StarfallCrouch 3 s, then jumpButton 3
+
+TrickSprint + Use (look at an enemy, up or down)Button 4
+
+Devil Trigger / Majin TriggerSneak + Jump (again during Devil Trigger = Majin Trigger)Button 5
+
+Judgment Cut BarrageKeep the Yamato in hand for 20 s
+
+Dimension RiftAfter the Barrage, jump within 3 s
+
+Yamato BarrierPassive: heals back 60% of a hit (15 s cooldown)
+
+The Darkin Blade (NEW)
+
+Aatrox's living greatsword: a glowing 3D blade, smooth player animations and 29 pixel art particles. All damage dealt with the blade has 15% lifesteal.
+
+SkillHow to useSkill Button
+
+Q: The Darkin BladeRight-click, up to 3 times (4 s to recast). The orange edge is the sweet spot: x1.6 damage, knock-up and stun. The 3rd cast slams the groundButton 1
+
+W: Infernal ChainsSneak + right-click. If the target doesn't leave th

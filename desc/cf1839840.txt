@@ -1,0 +1,103 @@
+ABS : Anti Bot System
+
+Made by CelestDragon for Minecraft Bedrock Edition.
+
+It is an anti-bot protection built to stop TP Multiplayer bots, Lumine proxy bot attacks, block unwanted connections, and keep real players playing.
+
+Join our Discord Server !
+
+Project description :
+
+-It checks incoming connections, asks players to verify, and removes connections that stay stuck before spawning. There is chat protection too, with a companion Resource Pack for targeted bot messages in the chat and HUD.
+
+-Built against TP Multiplayer bots, Lumine proxy attacks and theorically every bots.
+
+-No bot has defeated the current system so far. DABS is built to stop and kick the targeted bot, not just hide the messages afterward.
+
+-We garantee ZERO bots joining your world if you download this addon.
+
+-The addon do not defban bots, because some malicious systems like TP mulitplayer use stolen account (with phishing) to join and advertise. This system was made in the case that the phishing victim want to join your world after a bot joined with his account.
+
+Requirements :
+
+-Minecraft Bedrock Edition 1.26.50 is the minimum version declared by the current Behavior Pack.
+
+-Enable Beta APIs
+
+-BP+RP pack
+
+-You need the appropriate operator permissions to use the administrative commands(OP + admin tag).
+
+Installation :
+
+1. Download files from this page and import the packs into Minecraft.
+
+2. Open your world settings. Activate Anti Bot System BP and Anti Bot System RP. Make sure BP & RP are first placed in the list (position : 1).
+
+4. Enable Beta APIs in Experiments.
+
+5. Make sure joining players MUST accept the Resource Pack.
+
+6. Enjoy your game without bot <3
+
+When updating, replace the old release. Do not leave several versions of True ABS active together.
+
+Useful commands :
+
+/antibot:gate status
+
+Check the gate mode and connection statistics.
+
+/antibot:gate open
+
+Let unknown players join without the initial reconnect step. This does not turn off the rest of the protection. It is default gate mode and recommended mode.
+
+/antibot:gate knock
+
+Enable the Knock-Once reconnect, it disconnect the player first time he joins, it is to assure a better security. It is recommended mode if you want an extra security.
+
+/antibot:gate timeout
+
+Check the current no-spawn timeout for unknown connections.
+
+/antibot:gate timeout 30
+
+Set that timeout to 30 seconds. You can choose a value from 5 to 120 seconds. Trusted connections have separate handling.
+
+/antibot:superkick <player>
+
+Manually disconnect a selected player. (instead of kick, the player can join back)
+
+These management commands require the appropriate administrative permissions.
+
+To get them, use :
+
+/tag @s add admin
+
+A few things worth knowing :
+
+The Resource Pack or Behaviour Pack alone won't do anything against bots, you need to use BOTH.
+
+Knock-Once asking a new player to reconnect is normal. Follow the delay shown in the message and join again.
+
+DABS targets bot connections and advertising. Keep your backups and normal moderation tools too. It does not provide network-level DDoS protection.
+
+Found a problem ? Have a suggestion ? Need more info ?
+
+Join our Discord Server !
+
+Credits :
+
+Created by CelestDragon.
+
+Discord : thedragon73519
+
+CurseForge / MCPEDL : CelestDragon
+
+Github : Celest-Dragon
+
+Partners :
+
+FaZescope : FaZescope CF, Discord
+
+Fruitkitty : Fruitkitty CF, Discord

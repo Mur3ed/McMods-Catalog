@@ -1,0 +1,101 @@
+ProxiChat: Proximity Voice Chat for Minecraft Bedrock
+
+Hear the players around you, and only them. ProxiChat adds proximity voice chat to Bedrock through Discord, so your voice gets quieter as players move away.
+
+Beta: this addon is still in beta, so expect some bugs and unexpected issues.
+
+Works on: Local worlds and Dedicated servers. Realms are still in development.
+
+Features
+
+- Proximity voice: volume fades with distance, and you can whisper for a shorter range.
+
+- Groups: create or join a group to talk to your party at full volume from anywhere, with optional passwords.
+
+- Player heads: see who is speaking, plus a third-person indicator above their head.
+
+- Discord-aware: if you mute or deafen yourself in Discord, ProxiChat shows it in game.
+
+- Per-player volume: turn any player up, down or off.
+
+- Works on every device: console, mobile and PC players can all join in through Discord.
+
+The Menu
+
+Open it with /proxichat:vc_ui
+
+- Microphone: mute yourself
+
+- Speaker: deafen yourself
+
+- Volume: adjust the volume of individual players
+
+- Eye: hide or show the HUD
+
+- Settings: change proximity and group behavior from your own point of view
+
+If you have Operator or tag(s) admin, Admin, ADMIN you get the Admin Config
+
+Settings
+
+- Hide Heads: hides the heads of players who aren't speaking
+
+- Proximity Off in Group: your microphone is silent in proximity chat but still works inside your group
+
+- Hide Third Person Indicator: hides your own indicator (not other players')
+
+Groups
+
+Create a group or join one from the menu. If a player is invited to your group, they skip the password.
+
+- /proxichat:group: join, create or leave a group
+
+- /proxichat:groupmember: invite, kick or ban a player (while you're in a group)
+
+Discord Mute and Deafen
+
+ProxiChat notices when you mute or deafen yourself in Discord. When it happens in Discord, the icon shows a purple outline instead of a white one, so you can tell the two apart.
+
+Setup
+
+You'll need a Discord account and the ProxiChat Discord server (or a server where you can add the bot for hosting).
+
+Join the ProxiChat Discord
+
+In the Discord server, go to set-up for instructions and hosting-vc to join the hosting server where you can run the commands. Console players can also use hosting-vc to talk in game.
+
+Stay safe: the QR codes below take you straight to the Discord server, CurseForge and Patreon pages. Only trust copies of the addon that come from the original, not modified versions.
+
+1. Link your gamertag
+
+Type /connect in Discord, enter your Minecraft gamertag and press Submit.
+
+2. Confirm the link
+
+When the bot finds your gamertag, press Confirm link. This lets you talk in game and shows your player head.
+
+3. Join voice
+
+Press Join voice. This creates a private voice channel that only you and the server owner can see.
+
+4. Turn on Attach Debugger (before joining your world)
+
+Go to Settings Creator Attach Debugger on Load and turn it on. Leave it on Connect (not Listen), then enter the host and port shown below.
+
+If you can't do this one then do the command one.
+
+Or you can join the world (works on servers but might need to edit the server.properties) and run command /script debugger connect traye.ddns.net
+
+5. Register your world
+
+You or someone else in the world types /token in Discord to get a code. Enter that code in the Minecraft chat and send it. This registers the world, so you can speak and hear others in it.
+
+You only need to do this once per world.
+
+Troubleshooting
+
+- Need some help: run /proxichat:help.
+
+- World is authorized but isn't working? Try running command /reload, if it doesn't work try /script debugger connect traye.ddns.net
+
+Questions or problems? Ask in the Discord server.

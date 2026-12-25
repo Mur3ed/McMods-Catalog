@@ -1,0 +1,61 @@
+Chunk Loader
+
+Rename any block to "chunk," place it, and the chunk around it stays loaded and running even when you're miles away.
+
+Version 1.0.0 Author: davex223
+
+How to use
+
+- Take any block.
+
+- Rename it chunk on an anvil (capitals don't matter).
+
+- Place it.
+
+The chunk it's placed in stays loaded and ticking, so mobs, crops, redstone and farms keep running while you're far away. You get a chat message and a sound when it's active, and a little sparkle appears above each loader block.
+
+Break the block and the chunk is released again. You get a "released" message on screen.
+
+Settings
+
+These are in the CONFIG section at the top of scripts/main.js:
+
+Setting
+Default
+What it does
+
+NAME
+"chunk"
+The anvil name that makes a block a loader.
+
+RADIUS_CHUNKS
+0
+0 keeps only the chunk the block is in. 1 keeps a 33 area around it, and so on.
+
+SHOW_PARTICLES
+true
+Shows a sparkle above each loader block.
+
+Limits
+
+- Bedrock allows 10 ticking areas per world in total. Each loaded chunk uses one, so you can have about 10 loaders in different chunks.
+
+- A bigger RADIUS_CHUNKS still uses one ticking area per loader, but it keeps more chunks loaded.
+
+- Several loader blocks in the same chunk share one ticking area.
+
+- If the limit is reached, you get a red message and the block does not load the chunk. Break the block or remove another area.
+
+Good to know
+
+- It uses the game's own ticking areas, so you can see them with /tickingarea list.
+
+- Loaders are named chunkloader_<dimension>_<x>_<z>.
+
+- Works in every dimension.
+
+- The mod checks every second whether a loader block still exists. If it was broken, burned or blown up, the chunk is released.
+
+- Loader positions are saved in the world, so they survive restarts.
+
+- Blocks renamed to "chunk" before this pack was installed are not tracked. Place them again.

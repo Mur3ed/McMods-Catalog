@@ -1,0 +1,145 @@
+# TeleportCore
+
+> A feature-rich teleportation behavior pack for Minecraft Bedrock Edition.
+
+**Author:** chriz3656
+**Version:** 1.1.0
+**Min Engine Version:** 1.21.0
+**Discord:** [discord.gg/GNStfvvdwP](https://discord.gg/GNStfvvdwP)
+
+---
+
+## Table of Contents
+
+1. [Installation](#installation)
+2. [Subpacks](#subpacks)
+3. [The TP Menu Item](#the-tp-menu-item)
+4. [Tags](#tags)
+5. [Features](#features)
+- [TPA Requests](#tpa-requests)
+- [TPA Here Requests](#tpa-here-requests)
+- [TPA Toggle](#tpa-toggle)
+- [Warps](#warps)
+- [Homes](#homes)
+- [Random Teleport](#random-teleport)
+- [Death Teleport](#death-teleport)
+- [Respawnpoint](#respawnpoint)
+- [Movement Countdown](#movement-countdown)
+- [Credits Screen](#credits-screen)
+6. [Manager Guide](#manager-guide)
+- [Manage Warps](#manage-warps)
+- [Manage Home Ranks](#manage-home-ranks)
+- [Pack Configuration](#pack-configuration)
+7. [Dynamic Properties](#dynamic-properties)
+
+---
+
+## Installation
+
+1. Download the `.mcpack` file.
+2. Open it Minecraft will import it automatically.
+3. When creating or editing a world go to **Behavior Packs** and activate **TeleportCore**.
+4. Choose a subpack (see below).
+5. Launch the world.
+
+---
+
+## Subpacks
+
+| Subpack | Description |
+|---|---|
+| **Not Craftable** | The TP Menu cannot be crafted. Obtain via creative mode or `/give`. |
+| **Craftable (Type B)** | Craft with 1 Stick in any crafting grid. Stick is **consumed**. |
+| **Craftable (Type A)** | Craft with 1 Stick in any crafting grid. Stick is **returned**. |
+
+---
+
+## The TP Menu Item
+
+- **Identifier:** `tpc:tp_menu`
+- **Icon:** Compass
+- **Stack Size:** 1
+- **Cooldown:** 0.5 seconds
+- **Has enchantment glint:** Yes
+
+```
+/give @s tpc:tp_menu
+```
+
+---
+
+## Tags
+
+| Tag | Purpose |
+|---|---|
+| `tpcManager` | Full access to settings, warps, home ranks, pack config. Bypasses movement countdown. **Case sensitive. Cannot be renamed.** |
+| `tpcBlacklist` | Blocks a player from using the TP Menu. Default name configurable in Pack Config. |
+| `tpc:tpaBlocked` | Player has blocked incoming TPA requests. Applied via the TPA Toggle button. |
+| `tpc:underMovementCountdown` | Applied automatically during a countdown. **Do not add/remove manually.** |
+
+Home rank tags are custom defined by managers in the Home Ranks configuration.
+
+---
+
+## Features
+
+### TPA Requests
+
+Send a teleport request to another online player. If accepted, you teleport to them.
+
+1. Open TP Menu **Send a TP Request** **TPA**
+2. Search for a player by name
+3. Select them from results
+4. A countdown starts (if enabled) don't move
+5. The target receives a notification and can **Accept** or **Decline**
+6. On accept, you are teleported to them
+
+---
+
+### TPA Here Requests
+
+Request another player to teleport to **you** instead.
+
+1. Open TP Menu **Send a TP Request** **TPA Here**
+2. Search and select a player
+3. If they accept, **they** teleport to **you**
+
+Incoming requests show the request type (TPA or TPA Here) clearly.
+
+---
+
+### TPA Toggle
+
+Block or unblock all incoming TPA and TPA Here requests.
+
+- Open TP Menu **TPA Requests: ON/OFF** to toggle
+- When blocked: senders are shown a message that you are not accepting requests
+- `tpcManager` players can still send requests regardless of your toggle
+- Also accessible from the Incoming Requests screen
+
+---
+
+### Warps
+
+Global teleport destinations set by managers.
+
+- Open TP Menu **Warps**
+- Select a warp and wait for the countdown
+- Public warps are visible to all players
+- Private warps are only visible to `tpcManager` players
+
+---
+
+### Homes
+
+Personal saved locations. Players can set, teleport to, and delete homes.
+
+- Open TP Menu **My Homes**
+- Tap **+ Set New Home** to save your current location with a name
+- Tap any home to teleport to it or delete it
+- Home limits are controlled by rank tags (see [Manage Home Ranks](#manage-home-ranks))
+- Default limit is configurable in Pack Configuration
+
+**Home limit rules:**
+- Players with no rank tag use the default home limit
+- Players with rank tags get the hi

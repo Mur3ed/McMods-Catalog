@@ -1,0 +1,33 @@
+-- Custom Kit V1.0.0
+
+Custom Kit - adds a chat command called ".kit <kit>" all the kits currently available:
+
+"Sword",
+
+"Mace",
+
+"UHC",
+
+"Crystal",
+
+"Spearmace",
+
+"Survival"
+
+by typing ".kit sword" will automatically enchant and equip armors and will give you all the gears that is related to sword kit will be given out enchanted and organized. Same will happen to other kits
+
+-- Custom Kit V1.0.1
+
+Removed '.' prefix and replaced it with '/'
+
+Now Supports Command Blocks
+
+New commands:
+
+'/c' changes your gamemode to creative mode.
+
+'/s' changes your gamemode to survival mode.
+
+'/a' changes your gamemode to adventure mode.
+
+No new kits

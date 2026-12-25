@@ -1,0 +1,63 @@
+Advanced Home System (UI & Rank Support)
+
+A lightweight, user-friendly, and fully GUI-based Home Management Add-on for Minecraft Bedrock Edition! Designed for SMPs, Survival Realms, and Multiplayer Serverscomplete with rank-based home limits, anti-move teleport delays, cooldowns, and an in-game Admin Panel.
+
+Key Features
+
+- 100% Interactive GUI: No complicated chat commands to remembereverything is handled through clean, intuitive forms.
+
+- Full Home Management: Players can easily Set, Teleport, Edit (rename or update coordinates), and Delete their saved homes across all dimensions (Overworld, Nether, and The End).
+
+- Rank-Based Home Limits: Built-in tag system to reward VIPs or ranked players with extra home slots:
+
+- Default (No Tag): 2 Homes
+
+- Iron (Iron tag): 4 Homes
+
+- Gold (Gold tag): 6 Homes
+
+- Diamond (Diamond tag): 8 Homes
+
+- Anti-Move Delay & Cooldown: Prevents combat-logging or teleport abuse with an on-screen countdown timer that automatically cancels if the player moves.
+
+- In-Game Admin Panel:
+
+- View, inspect coordinates/dimensions, teleport to, or delete any online player's homes.
+
+- Live Config Editor: Adjust the global Teleport Delay and Cooldown timers directly in-game without touching any code or restarting the server!
+
+- Persistent Storage: All player homes and server settings are safely stored using Minecraft's native Dynamic Properties.
+
+Commands & Permissions
+
+Command
+Description
+Requirement
+
+/home
+Opens the personal Home Menu (Set, TP, Edit, Delete)
+Everyone
+
+/a:ahome
+Opens the Home Admin Panel & Teleport Settings
+Requires admin tag
+
+Setup & Usage Guide
+
+- Install the Behavior Pack and activate it in your world/server settings.
+
+- (Optional) Enable Beta APIs in World Experiments if required by your Minecraft version.
+
+- Grant Admin Access: Run the following command in chat or console to give yourself access to the Admin Panel:
+/tag @s add admin
+
+- Assign Player Ranks: Give players higher home limits using tags (Iron, Gold, or Diamond):
+/tag <player> add Diamond
+
+- Configure Timers: Type /a:ahome in-game and select Home Settings to customize your preferred teleport delay and cooldown (set to 0 to disable).
+
+Technical Details
+
+- Supported API Version: @minecraft/server 2.6.0+ & @minecraft/server-ui 2.0.0+
+
+- Compatibility: Singleplayer, Realms, and Dedicated Servers (BDS).

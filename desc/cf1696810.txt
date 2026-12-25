@@ -1,0 +1,71 @@
+SIMPLEPROTECT SIMPLE ZONE PROTECTION
+
+BETA API IS REQUIRED
+
+SimpleProtect is a customizable Minecraft Bedrock Edition addon designed to protect your spawns, builds, shops, events, or anything else with simple configurable protection zones.
+
+Create zones and choose exactly what should be disabled, including PvP, Block Breaking, Block Placing, Interactions, Entity Damage, Explosions, and more. Everything is managed through an easy in-game menu, so there is no need to manually edit complicated files.
+
+SimpleProtect provides a flexible protection system with configurable options for every zone.
+
+COMMANDS
+
+SimpleProtect uses its own dedicated /sp: command system so commands remain organized and easy to remember.
+
+- /sp:pos1 Sets the first position of a protection zone.
+
+- /sp:pos2 Sets the second position and opens the zone configuration menu.
+
+- /sp:zones Opens the zone management menu.
+
+- /sp:lang EN Changes your language to English.
+
+- /sp:lang ES Changes your language to Espanol.
+
+The zone configuration menu allows you to manage the entire zone from one place, including its name, coordinates, protection flags, bypasses, deny effects, borders, and deletion.
+
+PROTECTION FLAGS
+
+Each zone can have its own independent protection settings. This allows different areas of your world to have completely different rules.
+
+For example, you can create a spawn where PvP, block breaking, block placing, and explosions are disabled while allowing normal interactions.
+
+Another zone could disable only block breaking and block placing, making it useful for shops, builds, or decorative areas.
+
+BYPASSES
+
+SimpleProtect supports multiple ways to allow trusted players or specific content to bypass protection.
+
+Player Tags can be configured so players with a specific tag can ignore zone protections.
+
+Type IDs can also be configured for blocks or entities that should not be affected by specific protection systems.
+
+This makes it possible to create more advanced protection setups without disabling protection for the entire zone.
+
+The cDelete Zone option is located directly inside the configuration menu. Enable it and submit the menu to permanently remove the zone.
+
+LANGUAGE SUPPORT
+
+SimpleProtect includes built-in support for:
+
+- English
+
+- Espanol
+
+Each player's language is saved individually, allowing players on the same server to use different languages without changing the language for everyone else.
+
+Change your language at any time using:
+
+/sp:lang EN or /sp:lang ES.
+
+HOW TO USE
+
+Getting started with SimpleProtect is simple.
+
+Use /sp:pos1 to select the first corner of your zone. Then use /sp:pos2 to select the second corner and open the configuration menu.
+
+Give the zone a name and configure the protection options you want. Once submitted, the zone is immediately created and begins protecting the selected area.
+
+You can later use /sp:zones to manage existing zones and change their settings.
+
+SimpleProtect is designed to provide simple, flexible, and powerful protection for Minecraft Bedrock Edition servers without unnecessary complexity.

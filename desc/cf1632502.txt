@@ -1,0 +1,215 @@
+Spectral Essentials
+
+REQUIRED WORLD SETTINGS
+
+The following settings must be active for the addon to work correctly:
+
+-
+
+Cheats must be enabled.
+
+-
+
+Beta APIs must be enabled under Experiments.
+
+-
+
+Minecraft Education Edition must be enabled under Cheats.
+
+Need help or want to ask something? Join the Discord: Spectral Ascension HQ
+
+BUILD COMPATIBILITY
+
+There are two versions of Spectral Essentials.
+
+Spectral Essentials Not Realm Friendly
+
+Spectral Essentials Not Realm Friendly is meant for solo worlds and BDS, also known as Bedrock Dedicated Servers.
+
+This version includes the Server Transfer system, which allows server owners to add different Bedrock servers that players can transfer between directly through Spectral Essentials.
+
+Because the Server Transfer system does not work on Minecraft Realms, this version should not be used on a Realm.
+
+If you are playing on a solo world or BDS and want the Server Transfer system, use the Not Realm Friendly version.
+
+Spectral Essentials Realm Friendly
+
+Spectral Essentials Realm Friendly is made for Minecraft Realms.
+
+The Server Transfer system has been fully removed from this version because that system prevents the addon from working correctly on Realms.
+
+If you are using a Minecraft Realm, use the Realm Friendly version.
+
+COMMAND PREFIX
+
+The default Spectral Essentials command prefix is:
+
+-
+
+For example:
+
+-help
+
+Staff can change the command prefix through the Staff UI.
+
+If the prefix is changed, every Spectral Essentials command will use the new prefix instead.
+
+All commands below use the default - prefix.
+
+GENERAL COMMANDS
+
+-help
+
+Displays every Spectral Essentials command the player is currently allowed to use.
+
+The help menu changes depending on the player's permissions, enabled systems, clan status, land claims, and other settings.
+
+Staff members may also see commands from disabled systems marked as offline.
+
+-pui
+
+Opens the main Spectral Essentials Player UI.
+
+This allows the player to access available Spectral Essentials systems without needing the Essentials UI item.
+
+-getui
+
+Adds the Essentials UI item to the player's inventory.
+
+Using the command again removes the item if the player already has it.
+
+Staff can enable or disable player access to this command.
+
+PLAYER UI
+
+The Spectral Essentials Player UI gives players one place to access the systems currently available to them.
+
+Only systems the player can actually use are shown.
+
+Depending on the server settings and player permissions, the Player UI can include:
+
+-
+
+Teleport
+
+-
+
+Warps
+
+-
+
+Land
+
+-
+
+Money
+
+-
+
+Shop
+
+-
+
+Auction House
+
+-
+
+Orders
+
+-
+
+Clans
+
+-
+
+Private Vault
+
+-
+
+Gamemodes
+
+-
+
+Duels
+
+-
+
+Servers
+
+-
+
+Player Settings
+
+The Player UI can be opened with:
+
+-pui
+
+It can also be opened using the Essentials UI item.
+
+PLAYER SETTINGS
+
+Every player has their own Player Settings menu.
+
+Players can customize how normal chat appears to them and can change the color used for:
+
+-
+
+Their own normal chat messages
+
+-
+
+Other players' normal chat messages
+
+These settings do not recolor Spectral Essentials system messages, player names, or rank displays.
+
+Players can also manage blocked players.
+
+A full player block prevents that player from sending normal chat to the blocker and prevents Spectral Essentials requests such as:
+
+-
+
+Teleport requests
+
+-
+
+Clan invites
+
+-
+
+Duel requests
+
+-
+
+Other supported player requests
+
+Players can also block only duel requests without completely blocking the player.
+
+Incoming duel requests can also be enabled or disabled entirely from Player Settings.
+
+GAMEMODE COMMANDS
+
+Gamemode commands require the correct gamemode permission from a rank or the Admin tag.
+
+-c
+
+Changes the player's gamemode to Creative.
+
+-s
+
+Changes the player's gamemode to Survival.
+
+-sp
+
+Changes the player's gamemode to Spectator.
+
+-a
+
+Changes the player's gamemode to Adventure.
+
+PLAYER TELEPORT COMMANDS
+
+-tp <player name>
+
+Sends a teleport request to an online player.
+
+Players can be found using their real Minecraft name or their Spectra

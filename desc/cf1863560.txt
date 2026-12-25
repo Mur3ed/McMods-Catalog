@@ -1,0 +1,27 @@
+Overview
+
+Deepslate Realm: Server Claims & Shop is an all-in-one server management addon for Minecraft Bedrock Edition. Powered by the Script API, it provides everything needed to run a public survival or economy server.
+
+Key Features
+
+- Land Claims: Allow players to protect their territory and builds from griefing.
+
+- Server Shop: Built-in in-game shop system accessible through clean custom UI screens.
+
+- Floating Holograms (srv_holo): Place custom floating text anywhere in the world for server rules, warps, or welcome signs.
+
+- Easy Admin Configuration: Customize shop prices, claim limits, and server settings directly inside BP/scripts/config.js.
+
+Server Installation Guide
+
+1. Download the .mcaddon file.
+
+2. Rename .mcaddon to .zip and extract the BP (Behavior Pack) and RP (Resource Pack) folders.
+
+3. Upload the BP folder to your server's behavior_packs directory and RP to resource_packs.
+
+4. Enable both packs in your world's world_behavior_packs.json and world_resource_packs.json.
+
+5. Important: Make sure Beta APIs (Script API) are enabled in your world/server experim
+
+ental settings!

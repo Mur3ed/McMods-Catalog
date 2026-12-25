@@ -1,0 +1,77 @@
+Clone Army lets you spawn and command up to 100 synchronized Steve clones in Minecraft Bedrock Edition. Whether you want to take on the classic 100 Clones Survival Challenge, excavate massive craters with 100x TNT, or roam the world with an autonomous bodyguard squad, everything is controlled right from an easy in-game menu.
+
+Built on the stable @minecraft/server 2.0.0 and @minecraft/server-ui 2.0.0 Script APIs no Experimental / Beta API toggles required, and 100% vanilla Steve skin (textures/entity/steve) so it stays lightweight, authentic, and compatible with your favorite resource packs.
+
+Key Features
+
+- Up to 100 Synchronized Clones: Spawn 5 to 100 Steve clones in smooth, lag-optimized batches.
+
+- Full Action Mirroring:
+
+- Movement, Sprinting, Jumping, Sneaking & Swimming: Clones match your look direction, climb 1-block ledges, swim through water, and follow you across dimensions (Overworld, Nether, and End).
+
+- Block Placing & Pillaring: Place wood, crafting tables, bridges, or TNT in unison clones even lift themselves cleanly when pillaring straight up.
+
+- Block Breaking: Chop forests, clear caves, and mine ores together with synchronized arm-swing animations.
+
+- Flint & Steel / TNT Ignition: Light fire or prime TNT across your entire army at once.
+
+- Armor & Held Item Sync: Equip armor or hold any sword, pickaxe, food, or block and your entire army instantly matches your gear.
+
+- Synchronized Eating & Combat: Eat food together to heal the whole squad, swarm mobs you attack, and fire ranged volleys with bows, snowballs, or eggs.
+
+- 6 Switchable Formations: Grid (10x10), Phalanx Wall, Protective Ring, V-Wedge Assault, Tight Cave Swarm, and Mega Quarry (wide spread).
+
+- 3 Tactical Modes:
+
+- Mirror Mode: Classic full action mirroring.
+
+- Bodyguard Army: Autonomous mob-hunting AI that protects you from nearby hostiles.
+
+- Hold Position: Freeze your clones in place while you scout ahead safely.
+
+- 4 One-Tap Quick Fun Presets:
+
+- 100 Steves Challenge (100 clones, Permadeath, Diamond Victory banner)
+
+- TNT Chaos Mode (50 invincible clones, wide spread, TNT & Fire mirror)
+
+- Bodyguard Squad (25 clones, Protective Ring, Guard AI)
+
+- Smooth Mobile Mode (30 clones tuned for high FPS on phones)
+
+- Live Challenge HUD & Safety Toggles: ActionBar clone counter (Clones : 100/100), milestone death alerts, Smart Lava & Fire Avoidance, Friendly Fire toggle, Invincible toggle, and anti-suffocation rescue.
+
+How to Use
+
+- Download and open Clone_Army_v1.0.0.mcaddon to import both Clone Army BP and Clone Army RP.
+
+- Activate Clone Army BP in your world's Behavior Packs (the Resource Pack links automatically).
+
+- Load into your world you will automatically receive the Clone Controller item.
+
+- Use / Right-Click: Open the Clone Army Control Panel.
+
+- Sneak + Use: Instantly regroup/recall all clones to your position.
+
+- Optional Chat Commands:
+
+- !clones or !army Get the Clone Controller
+
+- !spawn <1-100> Spawn a specific number of clones
+
+- !regroup Recall all clones into formation
+
+- !formation <grid|wall|ring|wedge|swarm|spread> Switch formation
+
+- !mode <mirror|guard|stay> Switch tactical mode
+
+- !killclones Despawn all active clones
+
+Compatibility
+
+- Minecraft Bedrock Edition: 1.21.90+ through latest 1.26.x / 26.60+
+
+- Experimental Toggles: None required (uses stable Script API 2.0.0)
+
+- Platforms: Android, iOS, Windows, Consoles (via Realms/BDS)

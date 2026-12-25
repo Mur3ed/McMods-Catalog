@@ -1,0 +1,153 @@
+Want to host a powerful and reliable Minecraft or Hytale server?
+Get started with Godlike click here
+
+The Courier Spirit
+
+When you die, a Lost Soul picks up your items and Xp, then carries them back to your respawn point. No more long walks to get your stuff back!
+
+Along with that The addon adds trackings system like for deaths, souls reckaimed, items reclaimed, etc. The addon very customization giving you control over how the addon and its systems work!
+
+How It Works
+
+- You die
+
+- A Lost Soul spawns and, collects your lost items and XP points.
+
+- It travels to your respawn point (bed or world spawn)
+
+- Walk near it to get your items back. You can also interact with it to get the items back!
+
+Works across dimensions. Die in the Nether and respawn in the Overworld? The soul will follow.
+
+Commands
+
+Native commands (Recommended):
+
+Command
+Description
+
+/courier_spirit:help
+
+Show all commands
+
+/courier_spirit:status
+
+View current settings
+
+/courier_spirit:mode <smart|ghost>
+
+Change movement mode (default: smart)
+
+/courier_spirit:speed <0.05-1.0>
+
+Set soul travel speed (default: 0.3)
+
+/courier_spirit:xp_enable <true|false>
+
+Toggle XP collection at death (default: true)
+
+/courier_spirit:xp_multiplier <0.0-1.0>
+
+adjusts how much XP is salvaged: ex. 1.0 = 100% (default: 1.0)
+
+/courier_spirit:debug
+
+List all active souls
+
+/courier_spirit:timeout <1-60>
+
+Set soul lifetime in minutes (default: 15)
+
+/courier_spirit:stats
+
+View your death statistics
+
+/courier_spirit:stats <playerName>
+
+View another player's stats (admin)
+
+/courier_spirit:stats_reset
+
+Reset your own statistics
+
+/courier_spirit:config_reset
+
+Reset configs to default values.
+
+Note: Old /courier_spirit has been depreciated in v1.8 and above
+
+Scriptevent commands (Depreciated in version 1.7.5 or above. Please use native commands) :
+
+Command
+Description
+
+/scriptevent soul:help
+Show all commands
+
+/scriptevent soul:status
+View current settings
+
+/scriptevent soul:mode <smart|ghost>
+Change movement mode (default: smart)
+
+/scriptevent soul:speed <0.05-1.0>
+Set soul travel speed (default: 0.3)
+
+/scriptevent soul:xp_enable <true|false>
+Toggle XP collection at death (default: true)
+
+/scriptevent soul:xp_multiplier <0.0-1.0>
+adjusts how much XP is salvaged: ex. 1.0 = 100% (default: 1.0)
+
+/scriptevent soul:debug
+List all active souls
+
+/scriptevent soul:timeout <1-60>
+Set soul lifetime in minutes (default: 15)
+
+/scriptevent soul:stats
+View your death statistics
+
+/scriptevent soul:stats <playerName>
+View another player's stats (admin)
+
+/scriptevent soul:stats_reset
+Reset your own statistics
+
+Movement Modes:
+
+- smart - Navigates around obstacles (default)
+
+- ghost - Phases straight through blocks
+
+Spirit Compass
+
+Spirit compass is an item included with the addon. This helps you track and locate active soulds in your world. The item is fully craftable.
+
+Features
+
+- Souls display your name and item count
+
+- ETA shown when soul spawns
+
+- Multiple souls tracked if you die again
+
+- Souls despawn after 15 minutes if not claimed
+
+- Hit the soul to drop some items early
+
+Video Showcase
+
+1. You are allowed to make video on the addon but give credits in video description.
+2. You are allowed to use it in your project, but only with my permission. Discord username: grumm7613
+3. You are not allowed to publish the texture on any other website and claim it as yours.
+
+Join My Discord Server: https://discord.gg/Wvst4znsgk
+
+Download the New Bedrock Manager application to easily install and manage your minecraft addons, worlds and more!
+Download Now! (Windows only, android in future)
+
+Enjoy!
+
+Click the banner or [start here] to get going.
+Curious what players think? Check out the community discussion on [Best Minecraft Server Hosting].

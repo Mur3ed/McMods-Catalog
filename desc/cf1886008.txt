@@ -1,0 +1,58 @@
+TC Authenticate
+
+TC Authenticate is a lightweight login gate for Minecraft Bedrock worlds. Every player is locked when joining and must register or log in before the world becomes usable.
+
+Features
+
+Mandatory Authentication
+
+The login or registration form opens as soon as a player joins. On the first join the player registers with a password confirmation; returning players log in. Closing the form with ESC does not reopen it automatically; the player can use the chat commands instead. Wrong input shows a specific error inside the form. Five failed login attempts trigger a 30-second cooldown. Guards depend on the events available in the installed API.
+
+Commands
+
+- /tc:register <password> - register a new account.
+
+- /tc:login <password> - log in with a password.
+
+- /tc:recover - separate OP recovery PIN form.
+
+- /tc:pinsetup - separate PIN setup form for authenticated OPs.
+
+- /tc:auth - reopen the login or registration form.
+
+- /tc:authpin <6 digits> - OP only, saves a recovery PIN. If an OP forgets the password, enter the PIN instead.
+
+- /tc:authadmin <playerName> - OP only, resets that account so the player joins like a new player and creates a new password.
+
+Passwords are 4 to 32 characters and cannot contain spaces. Accounts are keyed by player name (case-insensitive), so changing a name loses the account and an OP must reset it.
+
+Locked Actions Until Login
+
+Block breaking, placing through item use and block interaction, using items, interacting with entities, picking up items, attacking entities or players and changing game mode are all cancelled. Unauthenticated players are teleported back to their join position every 0.5 seconds.
+
+The login session lives only in memory, so reconnecting always requires logging in again.
+
+Limitations
+
+- Password and PIN hashes are a simple salted FNV-1a obfuscation, not real cryptography. The behavior pack script can be read, so never reuse a valuable password or PIN.
+
+- The stable Script API cannot cancel chat messages or commands from other addons, because the chat-send before event is beta-only. Only this addon's own commands are guarded.
+
+- Moving items inside the inventory UI cannot be blocked directly; using those items is still blocked.
+
+Installation and Compatibility
+
+Add the behavior pack to the world. No experimental toggles or Beta APIs are required.
+After authenticating, run /tc:pinsetup as OP to save a recovery PIN, then /tc:authadmin <playerName> to recover a forgotten account.
+
+- Note: Achievement friendly on Minecraft Bedrock, a few versions will not work.
+
+Links and Support
+
+- Ko-fi: https://ko-fi.com/toancao
+
+- YouTube: https://www.youtube.com/@toancaomc
+
+- Discord: https://discord.gg/WP75Uxbsrq
+
+- CurseForge: https://www.curseforge.com/members/toancao/projects

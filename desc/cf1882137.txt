@@ -1,0 +1,95 @@
+# Amethyst Arsenal
+
+Turn your chestfuls of Amethyst Shards into a complete, survival-balanced set of crystalline tools, weapons, and armor! Amethyst Arsenal bridges the gap between Iron and Diamond with high enchantability, **Resonance Strike** sword combos, **Geode Sense** ore-pinging pickaxes, and a full-set **Crystal Aegis** armor aura.
+
+## At a Glance
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+` (tested for `26.60+`)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Fully supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **Full 9-Piece Amethyst Gear Set:** Craftable Amethyst Sword, Pickaxe, Axe, Shovel, Hoe, Helmet, Chestplate, Leggings, and Bootsall repairable with Amethyst Shards in an anvil.
+
+- **Superior Enchantability (20):** Enchant your Amethyst gear more easily than Iron or Diamond to roll stronger enchantments early.
+
+- **Resonance Strike (Amethyst Sword):** Every **3rd consecutive hit** triggers a crystalline sonic burst dealing **+3 bonus magic damage**, playing an amethyst chime, and dropping **bonus XP orbs**.
+
+- **Geode Sense (Amethyst Pickaxe):** **Sneak + Use** to emit a **151515** seismic chime pulse (6-second cooldown) that counts nearby ore veins and amethyst clusters and highlights the closest ones with glowing particles.
+
+- **Full Armor Set Bonus (18 Total Armor):**
+
+- **Underground Night Vision:** Automatic Night Vision below **Y = 55**.
+
+- **Miner's Haste:** Passive **Haste I** while holding a pickaxe or Amethyst tool.
+
+- **Crystal Aegis:** Taking **4+ damage** triggers a protective amethyst burst granting **Resistance I for 4 seconds** (20-second cooldown).
+
+---
+
+## How to Use
+
+- **Craft:** Obtain an **Amethyst Shard** from any underground geode to automatically unlock all 9 recipes in your Recipe Book.
+
+- **Resonance Strike:** Attack mobs or players with the **Amethyst Sword**every 3rd hit triggers the sonic burst automatically.
+
+- **Geode Sense:** Hold the **Amethyst Pickaxe**, **Sneak**, and press **Use** (Right-Click / Tap) to scan nearby blocks for ores and amethyst.
+
+- **Armor Set Bonus:** Equip all four pieces (**Helmet, Chestplate, Leggings, Boots**) to activate Night Vision underground, Haste I while mining, and Crystal Aegis.
+
+---
+
+## Gear Stats & Crafting Recipes
+
+| Item | Attack / Armor | Durability | Special Perk |
+
+| :--- | :--- | :--- | :--- |
+
+| **Amethyst Sword** | 7 Attack Damage | 650 | Resonance Strike every 3rd hit (+3 magic dmg + XP) |
+
+| **Amethyst Pickaxe** | 5 Attack / Diamond Tier | 650 | Sneak + Use for Geode Sense ore/amethyst scan |
+
+| **Amethyst Axe** | 8 Attack Damage | 650 | Diamond-tier chopping speed (7.5) |
+
+| **Amethyst Shovel** | 4 Attack Damage | 650 | Diamond-tier digging speed (7.5) |
+
+| **Amethyst Hoe** | 4 Attack Damage | 650 | Diamond-tier farming speed (7.5) |
+
+| **Amethyst Helmet** | 3 Armor | 330 | Part of Full Set Bonus |
+
+| **Amethyst Chestplate** | 7 Armor | 480 | Part of Full Set Bonus |
+
+| **Amethyst Leggings** | 5 Armor | 450 | Part of Full Set Bonus |
+
+| **Amethyst Boots** | 3 Armor | 390 | Part of Full Set Bonus |
+
+![Amethyst Arsenal Crafting Recipes](recipes_preview/recipes_grid.png)
+
+---
+
+## Installation
+
+1. Download **`amethyst-arsenal.mcaddon`**.
+
+2. Open the `.mcaddon` file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+3. In **World Settings Add-Ons**, activate **both** **Amethyst Arsenal BP** and **Amethyst Arsenal RP**.
+
+4. Leave all **Experimental Toggles OFF**achievements remain enabled!
+
+---
+
+## Compatibility & FAQ
+
+- **Are achievements still enabled?** Yes! Zero experimental toggles are used.
+
+- **Can I add this to an existing world?** Yes, you can safely add it to existing survival worlds and Realms.
+
+- **Does it conflict with other addons?** No. It does not override vanilla player files or vanilla UI screens, so it stacks cleanly with other addons and texture packs.

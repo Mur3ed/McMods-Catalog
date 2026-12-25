@@ -1,0 +1,64 @@
+> OreFeller
+
+OreFeller is a simple quality-of-life add-on for Minecraft Bedrock that allows you to mine entire ore veins in a single action, while preserving survival balance and normal gameplay mechanics.
+
+The add-on is designed to feel natural in gameplay and only activates during intentional mining actions, helping reduce repetitive block breaking without making resource gathering overpowered.
+
+---
+
+> How to Use
+- Hold a pickaxe in your hand
+- Mine an ore block as you normally would
+- When activated, all connected ore blocks of the same type will be mined automatically
+- Tool durability is consumed for each additional block broken
+
+Mining non-ore blocks or unsupported blocks behaves like vanilla Minecraft.
+
+---
+
+> Features
+- Mines entire ore veins instead of single blocks
+- Supports Silk Touch, Fortune, and Unbreaking enchantments
+- Consumes tool durability proportional to blocks mined
+- Targets only connected ore blocks to remain build-safe
+- Designed to feel natural and survival-friendly
+- Multiplayer-safe
+- No commands or UI required
+- No resource pack required
+
+---
+
+> Compatibility
+- Minecraft Bedrock Edition
+- Behavior Pack only
+- Works in survival worlds
+- Compatible with vanilla ore blocks and natural ore generation
+
+---
+
+> Installation
+
+Easy Install
+Download the .mcpack file and double-click it to import into Minecraft.
+
+Manual Install
+You may also install the pack manually by placing it into Minecrafts behavior pack directory and enabling it in world settings.
+
+---
+
+> Notes
+- Extremely large ore veins may be limited for performance reasons
+- Only directly connected ore blocks are mined
+- Ore blocks that are part of player-built structures may be affected if directly connected
+
+---
+
+> Icon License
+The OreFeller icon is included for use with this project only.
+The icon may not be reused, redistributed, or modified outside of this add-on without permission.
+
+---
+
+> Credits
+Made by Owen
+Minecraft is Mojang AB.

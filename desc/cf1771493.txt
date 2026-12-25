@@ -1,0 +1,11 @@
+Tired of getting lost or spamming coordinates in chat?
+
+Waypoint Guide V1 adds a clean, modern waypoint system to Minecraft Bedrock without breaking immersion.
+
+How it works:
+
+1. Sneak + Double Jump to open the Waypoint Menu 2. Create, save, and manage up to 40 waypoints 3. Select a waypoint to activate guidance 4. Follow the floating arrow and trail to your destination
+
+When you arrive (within 3 blocks), it auto-clears.
+
+Features: 100% Personal: Arrow, trail, and beam particles are visible only to you - no spam for other players on Realms/Servers Visual Guidance System: Floating Arrow: Always points to your active waypoint, floating in front of your view Trail Dots: Particle path showing the next 28 blocks ahead Arrival Beam: Beacon-like beam appears when you're within 48 blocks Smart HUD: Shows distance, direction glyphs [ ], and dimension (Overworld / Nether / End) Fully Persistent: Waypoints save with Dynamic Properties, so they stay after relog Customizable: Edit settings in waypoint1.js - change colors, distances, max waypoints, particle type (minecraft:colored_flame_particle), and more Multiplayer & Realm Friendly

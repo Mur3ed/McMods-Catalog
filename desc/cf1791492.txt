@@ -1,0 +1,32 @@
+What it does
+SepWorks Potato Optimizer is a lightweight performance resource pack built for low-end devices. It cuts the work your device does every frame particles, animations, heavy textures and long-distance fog so weak phones and old hardware run Minecraft Bedrock smoother, cooler and with less lag.
+
+Features
+
+- Zero-emitter particles: particle effects are silenced at the source, so combat, rain and explosions cost almost nothing.
+
+- No-animation animations: entity and item animations are flattened to cheap static poses.
+
+- Simplified textures: lighter block and item textures that load faster and use less memory.
+
+- Render-distance subpacks: pick 2, 3 or 4 chunks in Pack Settings 2 chunks gives the most FPS, 4 chunks is the balanced choice or None for no fog cap.
+
+- Tuned fog: each subpack ships its own fog settings for the Overworld, Nether and End, matched to its render distance.
+
+- Pure resource pack: no scripts, no behaviour changes and no settings menus it just works once enabled.
+
+How to use
+
+- Enable SepWorks Potato Optimizer in your world or in Global Resources.
+
+- Open the pack settings and pick a render-distance subpack: 2 chunks for the most FPS, 3 or 4 chunks for a balance of view distance and speed, or None to turn the fog cap off.
+
+- Play normally the pack works in the background with no further setup.
+
+Compatibility
+
+- Works on Minecraft Bedrock 26.50 and 26.40.
+
+- Works in single-player worlds, Realms and multiplayer servers.
+
+- No experimental toggles, no Beta APIs and no cheats are required, and achievements are unaffected it is a resource pack only and changes no gameplay.

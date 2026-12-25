@@ -1,0 +1,27 @@
+[INTRODUCTION]
+
+Monster Detector Glasses is an add-on for version 1.21+ that helps players detect monsters around them and determine which direction they are coming from
+
+[RECIPES]
+
+3 Iron ingot
+
+2 Glass Pane
+
+1 Redstone
+
+To craft this item, players must collect 3 iron ingots, 2 glass panes, and 1 redstone. This item is a headpiece that provides +1 armor.
+
+[FEATURES]
+
+When a player uses an item during the day, or in the morning or evening, the item will not activate unless the special nighttime setting is turned off (this will be discussed later).
+
+Once the item has been used and it is nighttime, the player will gain unlimited night vision.
+
+Heres what it looks like when this feature is enabled: Right below the players inventory, an interface appears consisting of a Radar that displays the number of monsters within a radius to be determined later, a Nearest indicator that shows the type of monster closest to the player; and finally, a number indicating the distance in blocks and the direction from which the nearest monster is approaching. When the player is using this item, glowing particles will appear around the monster so the player can see it from a distance, and if the player gets very close to the monster, the text indicating the monsters type below will turn red, accompanied by a notification sound that gradually speeds up.
+
+Finally, theres a UI for configuring this items features. To access it, the player simply needs to sneak + use the item
+
+This will open the UI options, where the player can set the detection range in blocks (max 50 blocks), choose whether the item is active at night or not, toggle the night vision effect on or off, decide whether glowing particles appear on monsters, set whether a warning sound plays when a monster is nearby, and much more
+
+*The add-on can be used without enabling experimental features

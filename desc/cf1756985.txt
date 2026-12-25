@@ -1,0 +1,67 @@
+About This Add-on
+
+RespawnCycle is a Minecraft Bedrock Edition add-on that introduces an advanced respawn system. Instead of simply returning to the game after death, players enter Spectator Mode and must wait for a cooldown to finish before playing again.
+
+The add-on adds a new challenge through Random Teleportation (RTP), respawn cooldowns, and bed spawn point support.
+
+How Does It Work?
+
+When a player dies, the RespawnCycle system activates. The player must press the Respawn button to begin the process.
+
+Death: The player dies and enters the Minecraft death screen.
+
+Spectator Mode: After pressing Respawn, the player enters Spectator Mode.
+
+Random Teleportation (RTP): The player is teleported to a random location.
+
+Cooldown: A countdown begins while the player remains in Spectator Mode. The initial cooldown is 20 seconds, with an additional 10 seconds for each subsequent death.
+
+Return to the Game: When the cooldown ends, the player returns to Survival Mode. Players without a bed spawn point are teleported to another random location, while players with a bed spawn point return to their bed.
+
+Features
+
+Random Teleportation (RTP): Teleports players to random locations during the respawn process.
+
+Respawn Cooldown: Players must wait for the countdown to finish before returning to normal gameplay.
+
+Spectator Mode: Players remain in Spectator Mode during the cooldown.
+
+Bed Spawn Point Support: Players with a valid bed spawn point can return to their bed after the cooldown.
+
+Resistance Effect: Grants Resistance for 30 seconds after the cooldown ends.
+
+Recovery Compass: Provides a temporary Recovery Compass that is automatically removed after 20 seconds.
+
+Night Vision Toggle: Hold a Nautilus Shell in your main hand and sneak to activate or deactivate Night Vision.
+
+Death Counter: Tracks player deaths and displays the death number and cooldown duration.
+
+Cooldown Notifications: Displays the remaining cooldown in the Action Bar and notifies players when the cooldown ends.
+
+Cooldown Persistence: Attempts to resume the remaining cooldown when a player leaves and rejoins while the cooldown is active.
+
+Achievement-Friendly: Designed to allow achievements to remain available while using the add-on.
+
+Compatibility
+
+- Edition: Minecraft Bedrock Edition
+
+- Type: Behavior Pack
+
+- Experiments: Designed to work without enabling Experiments.
+
+- Achievements: Designed not to disable achievements.
+
+Important Notes
+
+- RespawnCycle changes Minecraft's default respawn mechanics.
+
+- Players must wait for the cooldown to finish before returning to normal gameplay.
+
+- Players who want to return to their bed after death should set their spawn point using a bed.
+
+- Players without a bed spawn point are randomly teleported again when the cooldown ends.
+
+- Achievement availability and add-on behavior may vary depending on the Minecraft version.
+
+- Use a tested version of the add-on to help avoid issues with the respawn system.

@@ -1,0 +1,119 @@
+SRC Playervaults
+
+SRC Playervaults is a player vault management system for Minecraft Bedrock servers, designed to provide players with private storage spaces where they can safely store their items. Each vault is accessible only by its owner, preventing other players from opening or accessing someone else's storage. With an automatic closing system, customizable settings, and dedicated administrator tools, server owners have full control over how vaults work.
+
+Private Vault System
+
+Each player can access their own personal vaults through an interactive chest interface.
+
+-
+
+Private storage accessible only by the vault owner.
+
+-
+
+Vaults appear as floating chests above the player.
+
+-
+
+Other players cannot open someone else's vault.
+
+-
+
+Vaults automatically close when the player moves away from them.
+
+-
+
+Default closing distance of 5 blocks, configurable by administrators.
+
+Commands and Access
+
+The addon provides two main commands:
+
+-
+
+/src:pv <vaultID> Opens the specified personal vault.
+
+-
+
+/src:pvmanager Opens the administrator management menu (requires the Admin Tag).
+
+Vault Management
+
+Administrators can manage player vaults through an in-game interface, without manually editing configuration files.
+
+-
+
+Search for specific players.
+
+-
+
+View and access individual player vaults.
+
+-
+
+Configure the number of available vaults per player.
+
+-
+
+Manage vault permissions through configurable tags.
+
+-
+
+Set different vault sizes and storage capacities.
+
+Advanced Configuration
+
+The addon includes a dedicated settings menu with multiple configuration categories:
+
+-
+
+General Values: Configure general vault behavior and storage settings.
+
+-
+
+Tags and Vault Amount: Manage access tags and the number of vaults available to players.
+
+-
+
+Messages: Customize system messages.
+
+-
+
+Restore Defaults: Reset configuration settings to their default values.
+
+Customizable Settings
+
+Fine-tune how the vault system behaves on your server:
+
+-
+
+Configure the distance required to close a vault.
+
+-
+
+Customize automatic closing behavior.
+
+-
+
+Adjust available vault amounts.
+
+-
+
+Configure access requirements through tags.
+
+-
+
+Customize general system values.
+
+Administrator Tools
+
+The dedicated Admin Tag grants access to the Vault Manager, allowing authorized staff to search for players, inspect their vaults, and manage system configurations through interactive menus.
+
+Beta API and Closed Source
+
+SRC Playervaults currently uses a Beta API and is distributed as closed-source software, keeping its internal implementation protected.
+
+Designed for Minecraft Bedrock Servers
+
+SRC Playervaults provides a convenient and organized storage solution for multiplayer servers. Its private vaults, automatic closing mechanics, flexible configuration, and administrator management tools make it a practical addition to any server looking to offer players additional storage without compromising inventory privacy.

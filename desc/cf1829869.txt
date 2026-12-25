@@ -1,0 +1,45 @@
+RSR Custom Explosion Addon
+
+Trigger custom explosions at any coordinates with full control over explosion power! With RSR Custom Explosion, you can create precise blasts anywhere in your dimension using a simple custom slash commandno cheats required.
+
+Command Usage
+
+Run the custom command directly in chat or through command blocks:
+
+/rsr:explosion <x> <y> <z> <power>
+
+Parameters
+
+- <x> <y> <z> (Location) The target coordinates where the explosion will occur (supports relative coordinates like ~ ~ ~).
+
+- <power> (Float) The strength/radius of the explosion (for example, 4.0 is roughly TNT strength, while higher numbers create massive blasts).
+
+Example
+
+/rsr:explosion ~ ~1 ~ 10
+
+Key Features
+
+- Custom Slash Command (/rsr:explosion): Spawn an explosion at any exact or relative coordinate in your current dimension.
+
+- Adjustable Explosion Power: Supports decimal/float values so you can fine-tune small pops or massive craters.
+
+- No Cheats Required: Usable directly without needing cheats enabled in your world.
+
+- Instant Feedback: Sends a confirmation message with the exact explosion coordinates upon execution.
+
+Credits & Links
+
+- Developer: @Randi_Saputra_R (Made in Indonesia)
+
+- CurseForge: Randi_Saputra_R
+
+- MCPEDL: Randi_Saputra_R
+
+- WhatsApp Channel: RSR Addon Updates
+
+- Ko-fi: Support on Ko-fi
+
+- TikTok: @randi_saputra_r
+
+Follow & support for future updates!

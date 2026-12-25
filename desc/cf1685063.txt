@@ -1,0 +1,41 @@
+About
+
+No Particles FPS Booster removes vanilla particle effects from Minecraft Bedrock for a cleaner view and lighter visual workload.
+
+It is designed for low-end phones, tablets, consoles, and PCs that struggle in particle-heavy areas or during combat.
+
+Features
+
+- Disables vanilla environmental particles such as smoke, fire, rain splashes, water effects, falling leaves, and ambient effects
+
+- Removes combat and event particles such as critical hits, explosions, status effects, portals, and Trial Chamber effects
+
+- Covers all vanilla particle definitions included with Minecraft Bedrock 1.26.40
+
+- Reduces visual clutter during combat, bad weather, Nether exploration, and other effect-heavy situations
+
+- Lightweight resource-pack-only installation with no scripts or behavior pack
+
+- Compatible with Vibrant Visuals
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate the No Particles resource pack for your world.
+
+- Put it above other resource packs that modify particles.
+
+Notes
+
+- Performance improvements depend on your device, world, render distance, and the number of effects normally visible.
+
+- This pack intentionally removes useful visual feedback too, including potion, critical-hit, explosion, portal, and fishing particles.
+
+- Custom particles added by other add-ons are not removed unless they replace vanilla particle definitions.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.40 or newer
+
+- No external dependencies required

@@ -1,0 +1,58 @@
+Bingo Minigame v7 - Saltena Estudio
+
+A fully automated, competitive survival Bingo minigame for Minecraft Bedrock Edition. Race against your friends solo or in cooperative duos to collect survival items and complete your Bingo board.
+
+---
+
+How to Play
+
+- Objective: Collect survival items directly from the world to complete the required pattern on your interactive Bingo Card.
+- Auto-Detection System: Whenever you pick up a target item, the card marks it instantly with a checkmark, rings an audible bell chime, and notifies you on the action bar. No manual marking required.
+- Win Conditions: Configured by the host before each round:
+* Line: Any single horizontal, vertical, or diagonal line.
+* X Pattern: Both diagonal lines crossed.
+* Blackout: Complete all items on the card.
+
+---
+
+Features and Settings
+
+Board Sizes:
+- 3x3 (Speedrun): 9 objectives (fast matches lasting 5 to 15 minutes).
+- 5x5 (Classic): 25 objectives (deep matches lasting 20 to 45 minutes).
+
+4 Difficulty Presets:
+- Easy: Basic survival resources (wood, cobblestone, apple, torches, coal, flowers).
+- Normal: Mid-tier gathering (iron, copper, bread, water bucket, leather, arrows).
+- Hard: Late-game hunting (diamonds, obsidian, ender pearls, blaze rods).
+- Mixed: Full random selection across all tiers (supports raw and cooked foods).
+
+Game Modes and Distribution:
+- Solo Mode: Free-for-all race against every player.
+- Duo Mode (Co-op): Teams of 2 players share the same real-time card.
+- Card Distribution: Sprint (everyone gets the same card) or Chaos (randomized cards for each player or team).
+
+Additional Controls:
+- Live Timer: Choose between unlimited time or countdowns of 10, 15, 20, 30, or 45 minutes visible on screen.
+- PvP and Weather Toggle: Enable or disable player damage. Weather resets automatically to clear skies at match start.
+- Dual Language: Instant bilingual toggle between English and Spanish in the settings menu.
+
+---
+
+Automated Match Flow
+
+1. Pre-Game Lobby: Players spawn in Adventure mode with full health and their interactive card.
+2. Countdown and Safe Spread: An audible 5-second countdown begins (5.. 4.. 3.. 2.. 1.. BINGO!), players switch to Survival mode, and everyone is safely spread 35 to 75 blocks outward onto solid ground.
+3. Cinematic 360 Victory: The first player or duo to finish wins. A 10-second cinematic drone camera orbits around the winner, displaying a custom 3D Golden Minecraft Trophy. In Duo mode, partners stand side by side with the trophy in the center.
+4. Auto-Reset: A 5-second countdown teleports all players back to the lobby point, clears match inventories (leaving only the Bingo card), and resets everyone to Adventure mode.
+
+---
+
+Commands and Administration
+
+- /give @s custom:bingo_card : Gives you the physical Bingo Card item.
+- /tag @s add bingo_admin : Grants Host / Admin permissions to access setup menus.
+- /tag @s remove bingo_admin : Removes Host / Admin permissions.
+- /tag "PlayerName" add bingo_admin : Grants Host permissions to another player.
+
+How to open the card: Hold the Bingo Card in your main hand and right-click (or long press on mobile screens

@@ -1,0 +1,43 @@
+CineCam
+
+Cinematic cameras for Minecraft Bedrock
+
+Open the menu with the CineCam item (or run /cine:menu) and switch between smooth follow cams, dramatic angles, movie shots, multiplayer cams, native zero-lag presets, security CCTV, and wild action cams. Compose screenshots in Photo Mode Studio, film friends with Subject Lock, broadcast synced Scenes with privacy controls, let Auto Director switch cameras for you, record and edit camera paths, design custom cameras, and turn your builds into timelapses.
+
+What's new in 1.8
+
+- Photo Mode Studio freeze yourself in place to shoot thumbnails and portraits with 12 character poses (including a flush-on-ground Sitting Pose), a Character Facing slider, Held Item (Slot 19) picker, temporary Time of Day & Weather, framing overlays, Save to Custom Camera, and timed Clean Shot HUD hiding (5s / 10s / 15s auto-reopen)
+
+- Cinema HUD Overlays edge-to-edge 2.39:1 Widescreen Black Bars (full coverage even with minimized Screen Safe Area), Rule-of-Thirds Grid, Camcorder REC Viewfinder, and an Auto mode in Zoom & Effects
+
+- Subject Lock & Ghost Floating Camera lock any camera onto another player or mob; locking onto a player spawns a translucent 3D Ghost Floating Camera behind your lens so they know they're being filmed
+
+- Multiplayer Broadcast Scene & Privacy broadcast any saved Scene (including saved paths) synced to other players with Scene Invite permission prompts, an Ask Anytime toggle (default ON), anti-spam cooldowns, a Block Player list, an Allow Subject Lock toggle, and Stop for Everyone
+
+- New Cameras & Native Zero-Lag Presets added Multiplayer cams (Co-Op Duo Cam, Player Duel Cam, Group Orbit), Native (Zero-Lag) presets, Creature Sighting, Vertigo Dolly Zoom, Lock-On, Elytra Wingman, Vehicle Chase, and Sky Timelapse Tripod
+
+- Build Replay Studio Upgrades 5 custom-named slots, Saved Path timelapse camera style, Pause / Resume, Show square outline, Cancel record / Remove square, block pop audio & sparks, and delete confirmations
+
+- Path Recorder Upgrades insert a new waypoint after any point, 4-second single-waypoint angle preview, Duplicate path, Move waypoint here, per-waypoint Zoom FOV, and Reverse playback
+
+- Native Slash Commands & Quick Controls use /cine:menu, /cine:photo, and /cine:exit in Survival without cheats; bind Sneak + Use quick actions; toggle Camera Narrations (default OFF); pause/resume Auto Director; plus smoother Shoulder views, Camera Presets at the top of the main menu, 47 comic-style icons, and universal delete confirmations
+
+Features
+
+Camera PresetsRight at the top of the main menu organized into Core, Angles, Creative, Cinema, Crazy Cam, Multiplayer, and Native (Zero-Lag)
+
+CoreFollow, Focus Follow, Shoulder, Left Shoulder, Arm, Beside Head, Tactical Bodycam, Close, Wide, Front Lead
+
+AnglesSide Left/Right, Isometric RPG, 2D Side-Scroller, Hood / Dash Cam, Bird's Eye, Satellite View, Low Full Body, Low Hero, Worm's Eye Sky, Dungeons, High Rear, 2 Angle Cut, 2 Angle Glide, 4 Angle Director
+
+CreativeProjectile Cam (now tracks Fishing Bobbers too), Stalker POV, VHS Camcorder, Figure-8 Infinity, Boomerang Whip, Sky Elevator, Ant Front/Back, Legs Only, Tilted, Drama, Face, Drip Closeup, Ground Crawl, Sky Fall, Selfie Stick, Pendulum
+
+CinemaStar Intro, Bullet Time 360, Boss Duel Cam, Action Combat, Anime Speed-Cut, Showcase, Movie Cam 1, Movie Cam 2 (Nature), Creature Sighting, Vertigo Dolly Zoom, Lock-On, Nostalgia 1 (Home Video), Nostalgia 2 (Retro 3D), Security Follow, Security Fixed, Orbit, Whirl, Push-In, Crane Sweep, Speed Chase Cam, Glide Chase, Elytra Wingman, Vehicle Chase, Photo Mode, Sky Timelapse Tripod, Freeze
+
+Crazy CamWhip Spin, FPV Swoop Drone, Vortex Tornado Spiral, Pogo Rubber Bounce
+
+MultiplayerCo-Op Duo Cam, Player Duel Cam, Group Orbit
+
+Native (Zero-Lag)Native Follow, Native Shoulder, Native Close, Native Wide, Native Isometric, Native Satellite
+
+Photo Mode12 poses, Character Facing slider, Held Item (Slot 19) picker, Lens FOV, temporary Time & Weat

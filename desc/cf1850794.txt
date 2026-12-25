@@ -1,0 +1,65 @@
+Cape Loader by oSkullo
+
+Custom capes with real cloth physics for Minecraft Bedrock Edition.
+
+Cape Loader gives you a smooth, flowing cape that moves with you. It has 16 thin segments for a cloth-like bend, and the flutter travels down the cape as a wave with a gentle twist.
+
+You need a Cape Config
+
+Cape Loader only loads capes. Your cape comes from a small Cape Config pack that you design for free on the Cape Studio website:
+
+https://oskullo-yt.github.io/Cape-Loader/
+
+Features
+
+Cloth physics with 16 cape segments
+
+Wind flutter that ripples down the cape
+
+Animated capes (upload a GIF in Cape Studio)
+
+Pack settings (gear icon):
+
+Physics strength
+
+Wind flutter
+
+Cape size
+
+Hang angle
+
+Invert turn sway
+
+Fullbright lighting
+
+Animation speed
+
+Hide official cape
+
+How to install
+
+1. Import Cape Loader (.mcpack) into Minecraft.
+
+2. Go to the website, design your cape and download your Cape Config (.mcpack).
+
+3. Import the Cape Config into Minecraft.
+
+4. Go to Settings > Global Resources and activate both packs.
+
+5. Put your Cape Config above Cape Loader in the active list.
+
+6. Open the gear icon next to Cape Loader to tweak the settings.
+
+Notes
+
+Capes from resource packs are client side, so only you see your cape.
+
+Cape Loader replaces the player model file. It can't be used together with another pack that also replaces the player model (for example OS CLIENT). Keep only one active, or put the one you want on top.
+
+Requires Minecraft Bedrock 1.21.130 or newer.
+
+Credits and License
+
+Created by @oSkullo. Pack, physics, cape model and website: oSkullo.
+
+You may use it for yourself and show it in videos or streams with credit. Re-uploading, selling or reposting the pack without written permission is not allowed. See licence.txt in the pack for the full terms.

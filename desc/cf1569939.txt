@@ -1,0 +1,144 @@
+# HOLOCRAFT+ Advanced Holographic Displays
+
+Created by NIXO | https://nixo-studio.pages.dev
+Requires: Minecraft Bedrock 1.26.13+ | Beta APIs enabled
+
+---
+
+### What is HOLOCRAFT+?
+
+##### HOLOCRAFT+ is the upgraded version of HOLOCRAFT, built for players, creators, map makers, and server owners who want more control over floating holographic displays.
+
+##### Create clean floating text, glowing neon panels, animated signs, server info boards, lobby messages, shop labels, warning displays, portal-style text, and more all directly inside your Minecraft Bedrock world.
+
+##### No command blocks needed. No complicated setup. Just type simple chat commands and start building futuristic holograms.
+
+---
+
+### Features
+
+* Advanced floating holograms that stay exactly where you place them
+* Two display modes normal floating text and holographic panel mode
+* Multi-line support add, edit, remove, or clear lines anytime
+* Persistent storage holograms stay saved after world reloads
+* Auto-save system hologram data is saved automatically
+* Admin permission system only players with the `admin` tag can manage holograms
+* Fixed-facing holograms make displays face north, south, east, west, a custom yaw, or the player
+* Lock facing option stop holograms from rotating toward players
+* Scale control make holograms tiny or massive
+* Line spacing control adjust the gap between text lines
+* Opacity control for panel displays
+* Glow control for panel displays
+* Depth control for advanced positioning
+* Color support set hologram text colors easily
+* Gradient support use two colors across hologram lines
+* Style presets clean, neon, glitch, terminal, warning, portal, and cyber
+* Animation system choose from many built-in effects
+* Speed control slow, normal, fast, or insane
+* Particle effects add spark, ring, portal, electric, or matrix particles
+* Border styles none, box, corner, scan, and warning
+* Clone system duplicate existing holograms quickly
+* Teleport command teleport directly to a hologram
+* Move command move holograms to your current position
+* Cleanup system removes orphan hologram entities automatically
+* Cross-dimension support works in the Overworld, Nether, and The End
+* Optimized rendering nearby holograms update smoothly without unnecessary lag
+
+---
+
+### Visual Styles
+
+HOLOCRAFT+ includes multiple built-in styles so every hologram can match your world theme.
+
+* `clean` simple and readable
+* `neon` bright holographic cyan style
+* `glitch` corrupted futuristic display look
+* `terminal` green console-style text
+* `warning` red alert-style display
+* `portal` magical purple portal style
+* `cyber` dark futuristic tech style
+
+---
+
+### Animations
+
+Make your holograms feel alive with animated effects.
+
+Available animations:
+
+* `none`
+* `rainbow`
+* `blink`
+* `flicker`
+* `glitch`
+* `scanline`
+* `neonpulse`
+* `wave`
+* `float`
+* `orbit`
+* `boot`
+* `shatter`
+* `rebuild`
+* `type`
+* `scroll`
+* `matrix`
+* `warning`
+* `portal`
+* `electric`
+
+Animation speed options:
+
+* `slow`
+* `normal`
+* `fast`
+* `insane`
+
+---
+
+### Particle Effects
+
+Add extra holographic energy around your displays.
+
+Available particles:
+
+* `none`
+* `spark`
+* `ring`
+* `portal`
+* `electric`
+* `matrix`
+
+---
+
+### Commands
+
+All commands use the `!hp` prefix.
+
+All management commands require the `admin` tag.
+Give yourself admin access with:
+
+`/tag @s add admin`
+
+---
+
+### Basic Commands
+
+| Command | Description |
+| --- | --- |
+| `!hp help` | Show the in-game help menu |
+| `!hp create <id> <text>` | Create a new hologram at your location |
+| `!hp delete <id>` | Delete a hologram |
+| `!hp list` | List all active holograms |
+| `!hp movehere <id>` | Move a hologram to your current position |
+| `!hp tp <id>` | Teleport to a hologram |
+| `!hp clone <id> <newId>` | Clone an existing hologram |
+| `!hp cleanup` | Remove orphan hologram entities |
+| `!hp reload` | Reload holograms from storage |
+
+---
+
+### Line Commands
+
+| Command | Description |
+| --- | --- |
+| `!hp addline <id> <text>` | Add a new line to a 

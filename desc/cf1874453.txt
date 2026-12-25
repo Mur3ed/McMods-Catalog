@@ -1,0 +1,63 @@
+Durability Display
+
+Durability Display is a Minecraft Bedrock Edition add-on that lets you see the exact durability of your tools, weapons and armor as current / max. Bedrock has no built-in way to show this number, so this add-on adds it for you.
+
+Features
+
+- Shows durability as "current / max" in the item tooltip (hover over the item, or long-press on mobile).
+
+- Shows the durability of the item in your main hand on the action bar, in your own game language.
+
+- The number changes color with the remaining durability: green (more than 50%), yellow (more than 20%) and red (20% or less).
+
+- Works with every item that has durability, including items added by other add-ons.
+
+- Lightweight: the tooltip is rewritten only when the durability changes.
+
+Supported Languages
+
+English, Japanese, Chinese (Simplified), Korean, Spanish, French, German. Other languages fall back to English.
+
+How to Install
+
+- Download the add-on and import it into Minecraft.
+
+- Activate both the Behavior Pack and the Resource Pack in your world settings.
+
+- If it does not work, turn on the Beta APIs option in the world's experimental settings.
+
+Notes
+
+- The tooltip shows only numbers, because the tooltip text cannot be changed per player language. The action bar uses your language.
+
+- The action bar may conflict with other add-ons that also use it.
+
+- The durability bar drawn on the item slot cannot be changed by add-ons.
+
+Durability Display()
+
+Durability Display / (Bedrock Edition)
+
+- / ()
+
+-
+
+- :(50%)(20%)(20%)
+
+-
+
+-
+
+()
+
+-
+
+-
+
+- API
+
+-
+
+-
+
+-

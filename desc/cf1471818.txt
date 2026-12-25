@@ -1,0 +1,49 @@
+Advanced Gravestone
+
+Advanced Gravestone changes what happens to your items when you die. Instead of scattering across the ground, they are stored in a grave, so you can come back and collect them. To help you find your grave, you also get an item called the Obituary, which shows you how far away the grave is and can even teleport you to it.
+
+How it works
+
+When you die, a grave appears where you died, and everything you were carrying goes into it, including the armor you were wearing. When you respawn, the Obituary is already in your inventory. While you hold it, you can see the distance to your grave, so you know whether you are walking in the right direction. If your grave is in another dimension, the Obituary tells you which dimension to go to. If you use it, a page opens that shows your grave's coordinates, its dimension, and how much time is left before the grave disappears.
+
+To open your grave, break it. There are four kinds of graves, and only one of them, the Corpse, is opened in a different way. This is explained below. When the grave opens, your armor is put back on, and every item returns to the slot it was in before you died. If you have picked up other items in the meantime, they are moved to free slots. They only drop on the ground if your inventory is full.
+
+If you sneak while you open a grave, everything in it drops on the ground instead of going into your inventory. This is useful when you want to choose for yourself what to pick up.
+
+A grave does not last forever. By default, it disappears after 30 minutes, and all the items inside it are deleted. You get a warning in the chat one minute before that happens. If you sleep through the night, the time you skip counts too, so it is better to collect your items before you go to bed. If this is too strict for your world, an admin can make graves last longer or have the items dropped on the ground instead of deleted.
+
+Your XP does not go into the grave by default. When you die, you lose 10% of your levels, but always at least one level, and you keep the rest.
+
+Teleporting to your grave
+
+If your grave is too far away to walk to, you can teleport to it. Use the Obituary and press Teleport to Grave. By default, this costs 2 XP levels. You must also be at least 30 blocks away from your grave and in the same dimension.
+
+After you press the button, a three-second countdown starts. Stand still until it ends, because moving or taking damage cancels the teleport. If it is canceled, you do not lose any levels.
+
+Grave appearances
+
+There are four different graves, and each player can choose their own. To choose yours, type /grave customize in the chat.
+
+Gravestone
+
+This is the default grave. Its look depends on the dimension you die in, so a Gravestone in the Nether looks different from one in the Overworld or the End.
+
+Backpack
+
+The Backpack is a grave that you can have in your favorite color. You can choose one of 14 colors, or get a random color each time you die. If you never choose a color, the Backpack is brown.
+
+The color you choose is also used for your Obituary and for the name shown above your grave, no matter which of the four graves you use.
+
+MiniChest
+
+The MiniChest is a grave that looks like a small chest. If you die in the End, it looks different from the one you get in the other dimensions.
+
+Corpse
+
+The Corpse is a skeleton with real physics. It falls to the ground, tumbles down slopes, and gets knocked back when you hit it. The type of skeleton depends on where you die. You leave behind a Stray in frozen biomes (except frozen oceans), a Bogged in swamps, a Parched in deserts, a Wither Skeleton in the Nether, and a normal Skeleton everywhere else.
+
+You cannot break the Corpse. Instead, right-click it to open it, or tap the Open & Equip button if you play on a touchscreen. If you play with a controller, press the button you normally use to place blocks.
+
+Who can open your grave
+
+By default, only you can open your grave. If you want your friends to be able to coll

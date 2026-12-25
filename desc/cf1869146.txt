@@ -1,0 +1,59 @@
+# Waystone Nexus: Survival Waypoints
+
+Turn long survival treks across bases, caves, and dimensions into fast, balanced journeys. Craft Waystones to mark important locations and use a Waypoint Compass to travel between them without needing cheats or experimental toggles.
+
+## At a Glance
+
+- Minecraft Bedrock Version: 26.60 and newer
+
+- Achievements & Experiments: Achievement-friendly with no experimental toggles required
+
+- Multiplayer & Realms: Supported with per-player cooldowns and shared world waypoints
+
+- Included Packs: Behavior Pack and Resource Pack bundled together
+
+## Features
+
+- Up to 64 Registered Waystones: Place and name up to 64 waystones across your survival world
+
+- 15-Second Cooldown: Prevents instant chain-jumping while keeping travel responsive
+
+- Distance & Dimension Costs: Short jumps cost 2 hunger; jumps 500 or more blocks away cost 1 XP level and 3 hunger; cross-dimension jumps cost 2 XP levels and 4 hunger
+
+- Safe Landing Checks: Verifies solid ground and open headroom before moving you
+
+## How to Use
+
+1. Craft a Waystone and place it where you want a travel point.
+
+2. Interact with the Waystone to name or rename it and register it to the world list.
+
+3. Craft a Waypoint Compass and hold it to see how many waystones are linked.
+
+4. Use the Waypoint Compass, pick a destination, confirm your travel, and jump.
+
+## Items & Crafting Recipes
+
+| Item | Role | Crafting Ingredients |
+
+| --- | --- | --- |
+
+| Waystone | Emits soft light and registers a named travel point | 1 Ender Pearl, 2 Diamonds, 1 Lodestone, 3 Deepslate Bricks |
+
+| Waypoint Compass | Opens the destination menu and triggers travel | 1 Amethyst Shard, 2 Iron Ingots, 1 Compass, 1 Ender Pearl |
+
+## Installation
+
+- Windows: Double-click the waystone-nexus.mcaddon file to import both packs automatically into Minecraft, then activate both packs in your world settings.
+
+- Android: Open the waystone-nexus.mcaddon file with Minecraft from your file manager or downloads folder, then enable the Behavior Pack and Resource Pack on your world.
+
+- iOS: Tap waystone-nexus.mcaddon, choose Share or Open in Minecraft, and activate both packs in your world's Resource Packs and Behavior Packs menus.
+
+## Compatibility & FAQ
+
+- Can I earn achievements with this addon enabled? Yes. It uses only stable survival mechanics and requires zero experimental toggles.
+
+- Does it work on Realms and multiplayer servers? Yes. Waystones are stored on the world so players can share travel hubs while respecting individual cooldowns, hunger, and XP costs.
+
+- What happens if a destination is blocked? Travel is canceled safely before moving you if the landing spot has no solid floor or lacks headroom.

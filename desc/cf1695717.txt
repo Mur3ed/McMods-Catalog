@@ -1,0 +1,59 @@
+About
+
+Automatically equip a spare Totem of Undying after the one in your offhand activates in Minecraft Bedrock.
+
+Start with a totem in your offhand and keep a spare in your inventory. Auto Totem Lite refills the empty offhand after activation. Equip a shield to keep the feature off.
+
+Features
+
+- Smart offhand refill equips the next Totem of Undying only after an offhand totem actually activates.
+
+- Inventory-sourced protection moves a real spare totem from your inventory and never creates free items.
+
+- Shield-controlled disable keeping a shield in the offhand leaves the system inactive.
+
+- Manual-action safe removing or rearranging a totem by hand does not trigger a refill.
+
+- Offhand protection never overwrites a shield, another item, or a choice made by another add-on.
+
+- Multiplayer friendly tracks activations independently for every player.
+
+- Lightweight event-driven behavior with no recurring world scans, menus, commands, custom items, or recipes.
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate the Auto Totem Lite Behavior Pack for your world.
+
+- Equip a Totem of Undying in your offhand and keep one or more spare totems in your inventory.
+
+- When the equipped totem activates, the next spare automatically moves into the offhand.
+
+- Equip a shield in the offhand whenever you want the system disabled.
+
+Notes
+
+- Only a totem activated from the offhand triggers the refill; using a totem from the main hand does not.
+
+- If no spare totem is available, the offhand remains empty.
+
+- If another item occupies the offhand before the refill completes, that item is left untouched.
+
+- No experimental toggles are required.
+
+Languages
+
+Behavior pack name and description are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French and German.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.40 or newer
+
+- Auto Totem Lite Behavior Pack must be active
+
+- No Resource Pack or external add-on dependency required
+
+Related add-on
+
+For healing between encounters, Field Medicine adds craftable bandages and first aid kits.

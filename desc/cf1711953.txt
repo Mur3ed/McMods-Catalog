@@ -1,0 +1,187 @@
+Bedrock Protect
+
+Bedrock Protect is an advanced, fully configurable anti-cheat add-on for Minecraft Bedrock Edition, created by NexiumLabs.
+
+Built for survival worlds, realms-style communities, and Bedrock Dedicated Servers, Bedrock Protect watches for suspicious player behavior in real time while using violation buffers, grace periods, exemptions, and configurable thresholds to reduce false positives.
+
+Supported Minecraft versions: Bedrock 26.40 and 26.50
+
+Features
+
+- Fully in-game configuration UI no config-file editing required for normal setup.
+
+- Violation Level (VL) system instead of instantly punishing a player from one suspicious event.
+
+- Live staff alerts with check name, added VL, total VL, and detection details.
+
+- Persistent detection logs viewable directly from the admin panel.
+
+- Automatic setbacks, kicks, and optional local anti-cheat bans.
+
+- Sensitivity presets: Conservative, Balanced, and Aggressive.
+
+- Operator, Creative, Spectator, and custom-tag exemptions.
+
+- Configurable grace periods for spawning, teleporting, and taking damage.
+
+- Automatic VL decay so old minor detections do not remain forever.
+
+- Performance controls for movement and inventory scan frequency.
+
+- Dedicated-server friendly and uses Minecraft's stable Script API.
+
+Detection Modules
+
+Movement
+
+- Speed
+
+- Fly
+
+- Hover / suspicious air movement
+
+- WaterWalk
+
+- Optional NoFall heuristic
+
+Combat
+
+- Reach heuristic
+
+- Attack-rate monitoring
+
+- Multi-target / aura-style behavior
+
+- Attack direction validation
+
+World & Inventory
+
+- Nuker / excessive block breaking
+
+- FastPlace
+
+- Item-use spam
+
+- Chat spam with optional message cancellation
+
+- Illegal stack-size detection
+
+- Optional maximum enchantment-level enforcement
+
+- Configurable banned-item list
+
+Bedrock add-ons cannot inspect raw network packets like a native proxy or packet-level server anti-cheat. Bedrock Protect focuses on behavior that can be observed reliably through the Bedrock Script API.
+
+Opening the Admin UI
+
+Operators can open Bedrock Protect in three ways:
+
+Chat shortcut
+
+Type:
+
+!bp
+
+or:
+
+!bedrockprotect
+
+The message is intercepted and will not be broadcast in chat.
+
+Settings item
+
+Rename any item to:
+
+BedrockProtectSettings
+
+Use the item to open the panel.
+
+Script event
+
+/scriptevent nexiumlabs:bedrock_protect/settings
+
+If an operator-permission API is unavailable in a particular server environment, grant the admin tag manually:
+
+/tag @s add bedrockprotect.admin
+
+Admin Panel
+
+The in-game dashboard contains separate pages for:
+
+- General & Performance
+
+- Movement Checks
+
+- Combat Checks
+
+- World & Inventory Checks
+
+- Punishments
+
+- Exemptions & Staff
+
+- Live Violations
+
+- Detection Logs
+
+- Maintenance & Local Bans
+
+- Sensitivity Presets
+
+Nearly every important detection threshold can be changed without leaving Minecraft.
+
+Sensitivity Presets
+
+Conservative
+
+Best when false positives are your highest concern. Thresholds are more forgiving and punishments require more accumulated VL.
+
+Balanced
+
+The default and recommended starting point for most worlds and servers.
+
+Aggressive
+
+Stricter thresholds intended for controlled environments. Test carefully before using on a public server.
+
+Violation & Punishment System
+
+Bedrock Protect builds a player's Violation Level (VL) when multiple suspicious signals are observed.
+
+Default behavior:
+
+- Lower VL staff alerts and continued monitoring
+
+- 8 VL setback to a recent safe position
+
+- 16 VL kick
+
+- 28 VL optional local anti-cheat ban, disabled by default
+
+All values can be changed from the in-game UI.
+
+The local ban system is stored with the world and can be managed from Maintenance & Bans.
+
+Useful Tags
+
+Bypass Bedrock Protect
+
+/tag <player> add bedrockprotect.bypass
+
+Receive Staff Alerts
+
+/tag <player> add bedrockprotect.alerts
+
+Grant Admin UI Access
+
+/tag <player> add bedrockprotect.admin
+
+Tag names can be changed from the admin UI.
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft Bedrock Edition.
+
+- Edit or crea

@@ -1,0 +1,107 @@
+Fate Talisman
+
+Set your fate once. Let it answer for you.
+
+Fate Talisman adds a craftable talisman you use to build your own IF / THEN / ELSE rule. Press Save and use, the talisman melts into you, and the moment your condition is met, fate fires your result once. Then it's gone, and you craft another.
+
+Low on health? Heal me. Fall into the void? Rescue me. A horde of mobs surrounds you? Summon guards. You decide.
+
+Features
+
+- Build your own rules in an in-game menu: pick an IF, a THEN, and an optional ELSE
+
+- 23 triggers and 23 results, with adjustable amounts (hearts, seconds, radius, levels and more)
+
+- Persistent: the rule stays bound to you through death, logging out and world restarts
+
+- Fires once, then resets: every rule is a one-shot, so each talisman has to be crafted and chosen carefully
+
+- Up to 5 rules at once (configurable), viewable and cancellable from the menu
+
+- Custom item with its own icon, glint and crafting recipe (16 dye colours all work)
+
+- Works in survival and creative, in singleplayer and multiplayer; every player has their own rules
+
+How to use
+
+- Craft a Fate Talisman.
+
+- Hold it in your main hand and use it (right-click, or tap on mobile).
+
+- Choose Forge a new rule.
+
+- Pick the IF, the THEN, and optionally an ELSE with a time limit.
+
+- Press Save and use.
+
+The talisman is consumed and the rule is bound to you until the IF happens.
+
+Crafting recipe
+
+Shapeless, so the items can go in any slots:
+
+IngredientAmount
+
+Lapis Lazuli2
+
+Redstone Dust1
+
+Copper Ingot3
+
+Ender Pearl1
+
+Dye (any colour)1
+
+What can you choose?
+
+IF (23)
+
+CategoryOptions
+
+BodyHealth at or below X hearts, a status effect, sneaking / sprinting / gliding / swimming / sleeping / riding, reaching an XP level, time passing
+
+WorldIn water, in lava, falling X blocks, below or above a Y level, falling into the void, in a dimension, day or night, weather, hostile mobs nearby, another player nearby
+
+EventsTaking a big hit, taking damage from a chosen source (fall, fire, drowning, explosion, arrow, mob attack, lightning, void and more), killing hostile mobs, killing any mobs, killing a player, respawning, mining a rare ore, log or spawner
+
+THEN / ELSE (23)
+
+CategoryOptions
+
+Health and foodHeal fully, heal X hearts, fill hunger, totem rescue, cleanse bad effects, fire safety, any potion effect, XP levels, give an item
+
+MovementRescue to the nearest surface, teleport to spawn, teleport to your death spot, teleport far away
+
+Fight backIron golem guards, tamed wolves, damage nearby mobs, curse nearby mobs, lightning on nearby mobs
+
+WorldMake it day, clear the weather
+
+Just for showYour own chat message, your own on-screen title, a sound
+
+About ELSE
+
+The ELSE is a fallback with a deadline. Set a time limit, and if your IF never happens in time, the ELSE fires instead. Great for rules like "if I haven't found diamonds in 20 minutes, give me a reward to keep me going."
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it, and Minecraft will import both packs automatically.
+
+- Create or edit a world and enable Fate Talisman (behavior pack) and Fate Talisman RP (resource pack).
+
+- Load in and craft your first talisman.
+
+Requires Minecraft Bedrock Edition 1.21.100 or newer.
+
+Notes
+
+- Kill counters and timers only progress while you are online.
+
+- Damage, kill and mining triggers only count things that happen after the rule is saved.
+
+- Bosses are never hurt by the mob actions.
+
+- Cancelling a rule does not return the talisman.
+
+Made by davex223.

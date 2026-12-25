@@ -1,0 +1,23 @@
+Ender Pearl Fixes (Bedrock) Add-On
+
+Ender Pearl Fixes (Bedrock) is a Minecraft Bedrock Edition add-on that restores Java-style Ender Pearl functionality, making pearls reliable for dimensional travel, stasis chambers, and automated farms. It fixes the key Bedrock limitations without changing the core feel of Ender Pearls. Bedrock pearls currently do not teleport through portals, lose their teleport ability after logout, and do not keep chunks loaded while suspended in a stasis chamber.
+
+What It Fixes
+
+Issue
+
+Portal teleportation: A pearl thrown through a portal is wasted rather than teleporting the player to the other dimension.
+
+Pearls retain their destination and teleport the thrower through active portals, matching Java-style portal behavior.
+
+Dimensional stasis chambers: Stasis chambers cannot be used to teleport players across dimensions. Suspended pearls preserve their dimensional destination, enabling cross-dimensional stasis-chamber teleportation.
+
+Persistence after logout: Thrown pearls remain in the world but no longer teleport the player after they log out.Pearl ownership and teleport data persist through relogs, so stored pearls remain usable.
+
+Chunk loading: Suspended pearls do not load chunks, so farms and other systems stop while the player is away. A pearl held in a stasis chamber creates a configurable chunk-loading area, allowing farms, redstone, and other systems to continue operating.
+
+Key Features
+
+Portal Pearl Travel: Throw an Ender Pearl through a Nether portal or End portal to preserve its cross-dimensional teleport destination.
+
+True Stasis Chambers: Keep pearls suspended in bubble columns for long-term storage and later teleportation.

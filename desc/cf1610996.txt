@@ -1,0 +1,55 @@
+About
+
+Automatically close doors behind you in Minecraft Bedrock.
+
+Auto-Close Doors is a lightweight quality-of-life add-on that closes manually opened doors after a delay you choose. Walk through your base, village, or multiplayer build without returning to every door you left open.
+
+Features
+
+- Automatic closing manually opened doors close after your chosen delay (three seconds by default).
+
+- In-game settings world operators can set a 160 second delay through /auto-close-doors in a DDUI menu. The setting is saved for the world.
+
+- Vanilla door support works with wooden, bamboo, cherry, Nether wood, pale oak, and copper doors.
+
+- Safe countdowns manually closing a door cancels its pending automatic close.
+
+- Fresh timer on reopening opening the same door again restarts its countdown.
+
+- Unloaded-area recovery if a door's area temporarily unloads, the add-on keeps trying to close it for up to five minutes.
+
+- Redstone friendly doors opened by pressure plates, buttons, levers, or other redstone are not scheduled by the add-on.
+
+- Multiplayer friendly each interacted door is tracked independently for every player.
+
+- Lightweight no items or recurring world scans.
+
+How to use
+
+- Import the .mcaddon into Minecraft Bedrock.
+
+- Activate the Auto-Close Doors Behavior Pack and its included Resource Pack for your world.
+
+- Open any manually operable vanilla door.
+
+- Walk through; the door closes automatically after three seconds by default.
+
+- To change the delay, run /auto-close-doors as a world operator and move the slider. Changes save automatically.
+
+Notes
+
+- Trapdoors and fence gates are not changed.
+
+- Iron doors are not manually operable and continue to follow normal redstone behavior.
+
+- A changed delay applies to doors opened after the setting is changed. Doors already waiting keep their original countdown.
+
+- No experimental toggles are required.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.50 or newer
+
+- Auto-Close Doors Behavior Pack and its included Resource Pack must be active
+
+- No external add-on dependency required

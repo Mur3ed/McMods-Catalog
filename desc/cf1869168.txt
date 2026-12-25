@@ -1,0 +1,29 @@
+Cinematic Respawn
+
+Dying no longer means a plain death screen. Your camera rises into the sky, glides across the world to your respawn point, then swoops down to your bed and drops you right back into the game.
+
+Features
+
+Smooth rise, flight and descent camera
+
+Works in singleplayer and multiplayer, with a separate animation for each player
+
+Frozen, invisible and invulnerable during the flight, so nothing can hurt you
+
+"You Died" title, fade transitions and a respawn effect
+
+Handles far deaths and deaths in other dimensions
+
+Light on performance, since it only runs while someone is respawning
+
+Settings for timings, angles and the title in config.js
+
+Install
+
+1. Download and open the .mcaddon file.
+
+2. Create or edit a world and activate the Dynamic Respawn behavior pack.
+
+3. No experimental toggles needed.
+
+Requires Minecraft Bedrock 1.26.10 or newer.

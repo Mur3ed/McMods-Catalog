@@ -1,0 +1,59 @@
+Pepe's Item Magnet Addon
+
+> Activate the Magnet to instantly collect all dropped items within 10 blocks.
+
+Overview
+
+Pepe's Item Magnet Addon is a Minecraft Bedrock Edition behavior pack that gives players a powerful magnet ability instantly pulling all nearby dropped items directly to you without having to run around to pick them up.
+
+Features
+
+- Instantly collects all dropped items within a 10-block radius
+
+- Simple activation no complex setup required
+
+- Lightweight script-based addon with minimal performance impact
+
+Requirements
+
+Requirement
+Value
+
+Minecraft Version
+1.21.0 or higher
+
+Pack Type
+Addon
+
+Scripting API
+@minecraft/server 1.9.0
+
+Experimental APIs
+Not Required
+
+Installation
+
+- Download the .mcpack or .mcaddon file.
+
+- Double-click the file to import it into Minecraft automatically, or manually place it in:
+com.mojang/behavior_packs/
+
+- Open (or create) your world in Minecraft.
+
+- Go to World Settings Add-Ons Behavior Packs and activate the pack.
+
+- Launch the world and enjoy your magnet!
+
+Issues & Feedback
+
+Found a bug or have a suggestion? Reach me out on my Discord!
+
+Made with by Pepe
+
+Images
+
+Dropped on the ground:
+
+While Holding:
+
+Crafting Recipe:

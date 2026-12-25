@@ -1,0 +1,17 @@
+Have you ever wanted to start a Hardcore SMP for the clicks or host a Hardcore event that lets you use cheats? If any of these two fit your case, this simple add-on is for you! This add-on re-implements Hardcore mechanics into Survival mode, allowing you to enable cheats and do whatever you want inside of your Bedrock world!
+
+Why did I code this?
+
+For some reason, Mojang hasn't implemented proper checks for Hardcore mode, and what they did instead is disallow any kind of fun whenever Hardcore mode is enabled, making it frustrating for event/SMP hosters to find out that they can't really enable cheats unless they edit the world files, which still doesn't allow you to change gamemodes and run a few other commands.
+
+Does this add anything else?
+
+This add-on doesn't add anything else besides a `/hardcore_rule` command that currently only allows you to toggle the `death_teleport` rule. The rule teleports the player back where they died after they respawn in spectator mode.
+
+Does this work with achievements?
+
+If, for some reason, you're using this in a world without cheats, all achievements should work just fine!
+
+Why does this have a different pack name?
+
+Don't mind, I was a little sleepy while I was releasing this on CurseForge and coming up with a name, I'll update it whenever I add something to the add-on.

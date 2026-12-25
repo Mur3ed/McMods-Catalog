@@ -1,0 +1,125 @@
+Creeper Consent Plus: Ask Before Boom
+
+Ssss... "Can I explode?" You decide.
+
+Tired of coming home to a hole where your base used to be? Creeper Consent Plus gives every creeper manners. When a creeper is about to blow up near you, the explosion is stopped and a menu pops up asking for your permission. Say yes and it goes boom. Say no and the creeper leaves peacefully and your blocks stay safe.
+
+Join the Discord community for updates, bug reports and sneak peeks!
+
+Features
+
+- Consent popup: a clean menu asks "A creeper wants to explode near you. Do you consent?" with two buttons
+
+- Yes means boom: if you agree, the creeper explodes (radius 3, or radius 6 for a charged creeper)
+
+- No means safe: if you decline or close the menu, the creeper leaves with a happy particle and a pop sound, and nothing is destroyed
+
+- 3 modes per player: Always Ask, Always Allow or Never Allow
+
+- Easy settings menu: one command opens it, no setup files needed
+
+- Multiplayer friendly: the nearest player (within 16 blocks) is the one who gets asked, and every player has their own mode
+
+- Saved settings: your mode is remembered between sessions
+
+- Lightweight: one small script, no resource pack, no extra entities or blocks
+
+How it works
+
+Situation
+What happens
+
+Creeper is about to explode, mode: Always Ask
+The explosion is stopped and the consent menu opens
+
+You press "Yes, let it blow"
+The explosion happens at the creeper's spot
+
+You press "No, spare me" or close the menu
+The creeper leaves peacefully. No damage, no crater
+
+Mode: Always Allow
+Creepers explode like normal, no menu
+
+Mode: Never Allow
+Creepers never explode near you, no menu
+
+No player within 16 blocks
+The creeper leaves peacefully
+
+You are already looking at a consent menu
+Extra creepers are spared so you are not spammed
+
+Settings and commands
+
+Command
+What it does
+
+/scriptevent creeper:menu
+Opens the settings menu
+
+/scriptevent creeper:mode ask
+Always ask me (default)
+
+/scriptevent creeper:mode always
+Always allow explosions
+
+/scriptevent creeper:mode never
+Never allow explosions
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft Bedrock. It imports automatically.
+
+- Create or edit a world and activate the Behavior Pack.
+
+- Load into your world. Find a creeper and see what happens!
+
+Requires Minecraft Bedrock 1.21.100 or newer. If nothing happens, make sure the Behavior Pack is active on your world.
+
+Quick start
+
+- Activate the pack and join your world.
+
+- Let a creeper reach you, or wait for one to sneak up on you.
+
+- When the menu opens, choose Yes or No.
+
+- Run /scriptevent creeper:menu any time to change your mode.
+
+Tips
+
+- Use Always Ask in survival and Never Allow when you build something big.
+
+- Use Always Allow on a server event when you want normal creeper chaos.
+
+- Closing the menu counts as "no", so it is always safe to just dismiss it.
+
+FAQ
+
+Do I need the Resource Pack?
+No. This add-on is only a Behavior Pack.
+
+Does it work in multiplayer?
+Yes. The closest player within 16 blocks is asked, and every player keeps their own mode.
+
+What happens to the creeper if I say no?
+It leaves peacefully with a small particle effect and a pop sound. It does not stay around.
+
+Does it change other explosions, like TNT?
+No. Only creeper explosions are affected.
+
+Does it work on mobile and console?
+It works anywhere Bedrock supports add-ons with scripting.
+
+Community
+
+Got a bug to report, an idea for a new feature, or a funny creeper story to share? Come hang out!
+
+Join the Discord server
+
+Leaving a comment or a rating on this page also helps a lot. Thank you for the support!
+
+Ssss... "Can I explode?" You decide.

@@ -1,0 +1,34 @@
+SimpleBans
+
+A simple addon that adds player bans and temporary bans to a Bedrock Dedicated Server.
+
+Commands
+
+All commands can only be used by operators.
+
+Command
+Description
+
+/simplebans:ban <player> [reason]
+Ban a player permanently.
+
+/simplebans:tempban <player> <duration> [reason]
+Ban a player for a time, e.g. 30m, 2h, 7d, 1d12h (units s, m, h, d, w).
+
+/simplebans:unban <player>
+Remove a ban. /simplebans:pardon does the same.
+
+/simplebans:banlist
+List active bans with remaining time, reason, and who issued them.
+
+Example: /simplebans:tempban "Some Player" 2h spamming chat again
+
+Players can be banned while offline. Banned players are rejected when they try to join; players who are online when banned are kicked.
+
+Requirements
+
+- Dedicated server only: The pack uses @minecraft/server-admin (join event and kicking), which is only
+available on Bedrock Dedicated Server, not in single-player worlds or Realms.
+
+- Beta APIs experiment: @minecraft/server-admin is a beta module, so the world needs the Beta APIs
+experiment enabled.

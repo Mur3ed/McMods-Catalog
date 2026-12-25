@@ -1,0 +1,215 @@
+Beast Lifesteal
+
+Beast Lifesteal brings a fully customizable Lifesteal experience to Minecraft Bedrock Edition. Fight for survival, gain hearts through PvP, and protect your lives from other players and the dangers of the world!
+
+This is Lifesteal, not Lifecraft.
+
+There is intentionally no crafting recipe for Heart items. Players must earn their hearts by taking on the challenge of defeating other players rather than simply crafting their way to more lives.
+
+Every player has a Lifesteal heart count that determines their maximum health.
+
+-
+
+Players start with a configurable amount of hearts.
+
+-
+
+Maximum hearts can be customized up to 80.
+
+-
+
+Players can gain, lose, and withdraw hearts.
+
+-
+
+Heart loss and rewards can be customized through the admin menu.
+
+Hearts & Lifesteal
+
+Players gain and lose hearts through PvP battles.
+
+When a player dies:
+
+-
+
+Hearts can drop as collectible Heart items or transfer directly to the killer.
+
+-
+
+Heart items can be collected and used to increase your maximum health.
+
+-
+
+Players can withdraw their own hearts into Heart items, if enabled by an operator.
+
+-
+
+Operators can customize starting hearts, maximum hearts, and other Lifesteal settings.
+
+Final Death
+
+Losing all your hearts can mean the end of your journey.
+
+Depending on the world's settings, players who lose their last heart can:
+
+-
+
+Be placed into Spectator Mode.
+
+-
+
+Be banned from the world.
+
+But final death doesn't necessarily have to be permanent. Operators can revive eliminated players using the Revive menu.
+
+Player Souls
+
+When a player loses their last life, they can drop a Player Soul.
+
+Souls can:
+
+-
+
+Identify the player they came from.
+
+-
+
+Be collected and kept as trophies.
+
+-
+
+Be enabled or disabled by operators.
+
+Player Protection
+
+Beast Lifesteal includes a customizable protection system designed to give players time to prepare before entering combat.
+
+Protection can be configured separately for different situations:
+
+-
+
+New Player Protection: Protects players when they first join the world.
+
+-
+
+Respawn Protection: Protects players after dying and respawning.
+
+-
+
+Join Protection: Provides protection when players join the world.
+
+-
+
+Dimension Protection: Protects players when traveling between dimensions.
+
+Operators can customize protection durations and choose which types of damage are blocked, including PvP, mobs, environmental damage, and explosives.
+
+Additional protection settings include:
+
+-
+
+Choose whether protected players can attack other players.
+
+-
+
+Prevent protected players from attacking without removing their protection.
+
+-
+
+Optionally remove protection when a protected player attacks.
+
+-
+
+Customize protection messages and notifications.
+
+-
+
+Display a red protected indicator next to protected players' nametags, with separate settings for New Player and Spawn Protection.
+
+Operators can also manually grant, remove, and check player protection.
+
+Admin Menu (OPERATOR ONLY)
+
+Operators can open the Beast Lifesteal menu using:
+
+/beast:lifesteal
+
+The admin menu includes settings for:
+
+-
+
+Starting and maximum hearts.
+
+-
+
+Heart rewards and losses.
+
+-
+
+Final death behavior.
+
+-
+
+Heart drops and transfers.
+
+-
+
+Player Soul drops.
+
+-
+
+New Player Protection.
+
+-
+
+Spawn, Respawn, Join, and Dimension Protection.
+
+-
+
+Protection messages and sounds.
+
+-
+
+Withdraw settings.
+
+-
+
+Player revival.
+
+-
+
+Help and command information.
+
+Commands
+
+Modify Player Hearts (OPERATOR ONLY)
+
+/beast:lives <add/remove/set> <player> <amount>
+
+Examples:
+
+/beast:lives add Steve 5
+/beast:lives remove Steve 2
+/beast:lives set Steve 10
+
+Used for rewards, events, balancing, or testing.
+
+Withdraw Hearts
+
+/beast:withdraw <amount>
+
+Example:
+
+/beast:withdraw 5
+
+Converts your Lifesteal hearts into collectible Heart items.
+
+(Withdraw can be used by all players, but operators can disable it through the Lifesteal menu.)
+
+Protection Commands
+
+Operators can manage player protection directly using commands.
+
+/beast:protection
+
+Sends a chat message to the player to let them know

@@ -1,0 +1,67 @@
+The Waystones Add-on introduces a survival-friendly teleportation system to your Minecraft world using Waystone blocks. Easily connect your base to distant locations by spending XP levels. Choose between different editions to match your preferred playstyle!
+
+- Achievement Friendly
+
+- Compatible with Vibrant Visuals
+
+- Extremely optimized with fast loading times
+
+- No experimental features required
+
+- Multilanguage Support: pt-BR, en-US, de-DE, ru-RU, fr-FR, it-IT, es-MX, es-ES, pt-PT, zh-CN, ja-JP, ko_KR. (Report translation errors on our Discord)
+
+JOIN OUR DISCORD SERVER
+
+Click the button below to join:
+
+How It Works
+
+You can configure the add-on settings in-game using the command: /waystones:config. The available options depend on the edition you are running.
+
+ADDON EDITIONS
+
+- Main Edition: Features configurable limits for public and private slots per dimension, teleportation XP costs, and max distance limits. Ideal for balanced survival play.
+
+- Unlimited Edition: Removes all restrictions no slot limits, no teleport costs, and infinite range. Perfect for custom servers or casual play.
+
+Note: If a dimension reaches its Waystone limit in the Main Edition, simply break an existing Waystone to register a new one.
+
+How to Craft
+
+Registering & Traveling
+
+Place a Waystone and interact with it to start the setup. Registration rules:
+
+- Names must be between 3 and 16 characters.
+
+- No duplicate coordinates (X, Y).
+
+- No duplicate names within the same dimension.
+
+- Must not exceed the dimension's slot limit (Main Edition only).
+
+First Interaction (Registration Screen):
+
+Once named, the Waystone activates and its runes glow white. Click it again at any time to open the travel menu:
+
+Editions Overview
+
+- Main Edition (Default): 10,000-block range. Slot limits: 15 Overworld, 10 Nether, 5 End. Fully customizable via config.
+
+- Unlimited Edition: Infinite range, unlimited slots, and free teleportation. Designed for server networks.
+
+Version 1.2 Update Notes (10/16/2026)
+
+- Brand new user interface (UI)
+
+- Added support for Private Waystones (if enabled in settings)
+
+- New sound effects and teleportation particle effects
+
+- Major script optimizations for better performance
+
+- Enhanced player configuration options via /waystones:config
+
+- Fixed block collisions and various reported bugs
+
+- Improved UI responsiveness and info display

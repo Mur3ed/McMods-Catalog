@@ -1,0 +1,23 @@
+Hitbox Indicator is a competitive utility resource pack for Minecraft Bedrock Edition engineered to elevate spatial awareness and targeting precision during combat scenarios. By overriding standard render controllers and integrating custom geometry, this pack projects real-time visual wireframes and indicators directly onto player entities.
+
+Key Features
+
+Precision Geometry Overlays: Incorporates custom hitbox.geo.json geometry to render clear, real-time bounding boxes around player collision bounds.
+
+Enhanced Target Acquisition: Utilizes specialized label geometry (hb_label.geo.json) and textures (label.png) to track opponent positioning in high-density fights.
+
+Performance-Optimized Footprint: Constructed with minimal texture assets and streamlined controller logic to preserve peak client performance and high frame rates.
+
+Seamless Compatibility: Modifies player entity definitions (player.entity.json) to apply visual layers without altering core game mechanics or client stability.
+
+Setup & Priority
+
+Activation: Load the .mcpack file and activate it under Global Resources in main settings or within individual world settings.
+
+Pack Order: Move Hitbox Indicator to the top of your active Resource Pack hierarchy to ensure geometry overrides render over default textures.
+
+Credits & Disclaimer
+
+Original Creator: Full credit for the creation and design of this resource pack goes strictly to GODLIKE PRIME.
+
+Intellectual Property: No copyright, ownership, or original work is claimed over these files. All credit remains entirely with the original author.

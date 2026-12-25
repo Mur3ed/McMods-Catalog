@@ -1,0 +1,94 @@
+Intentional Pickup (Bedrock)
+
+A simple addon that makes mobs only pickup items that are intentionally dropped by players.
+
+Download from:
+
+About
+
+Intentional Pickup (Bedrock) is a small and lightweight addon that changes mobs to only pickup items that are dropped by players and optionally only items included in the whitelist or not included in the blacklist. This change should reduce lag by preventing mass build-up of mobs in caves in long term worlds and servers.
+
+Install & Play
+
+Installing Intentional Pickup (Bedrock) is easy:
+
+- Download the latest version for your Minecraft version here.
+
+- Double click the downloaded mcaddon file to open Minecraft and import it into the game.
+
+- Add the addon to a world or server to play with the addon.
+
+Support Policy
+
+The project only supports the latest major release of Minecraft Bedrock Edition. Addons are maintained and updated to remain compatible with the latest version of the game.
+
+When a new major Minecraft version is released, support for the previous version is discontinued. Previous versions are considered Unsupported and will no longer receive updates, bug fixes, or compatibility changes.
+
+Development for the latest supported version takes place on the bedrock-latest branch. Previous versions, where available, are archived on their respective version-specific branches.
+
+Configuring The Whitelist/Blacklist
+
+Intentional Pickup (Bedrock) has commands for controlling its whitelist and blacklist, by default both lists are empty meaning mobs will pickup any item dropped by a player.
+
+Note: The commands require operator permissions to be used.
+
+Command
+Description
+
+/mobpickup blacklist add <itemName>
+Adds an item to the blacklist
+
+/mobpickup blacklist clear
+Clears all items from the blacklist
+
+/mobpickup blacklist list
+List all items currently in the blacklist
+
+/mobpickup blacklist remove <itemName>
+Removes an item from the blacklist
+
+/mobpickup whitelist add <itemName>
+Adds an item to the whitelist
+
+/mobpickup whitelist clear
+Clears all items from the whitelist
+
+/mobpickup whitelist list
+List all items currently in the whitelist
+
+/mobpickup whitelist remove <itemName>
+Removes an item from the whitelist
+
+If an item appears in both lists, the blacklist takes precedence and overrides the whitelist value.
+
+Developing
+
+Are you a developer and want to develop for this mod?
+
+To get a local copy up and running, follow these simple steps.
+
+Prerequisites
+
+Ensure you have the following installed on your machine:
+
+- Node.js: Version 22.16.0 or higher.
+
+- Download Node.js
+
+- Minecraft: Bedrock Edition: Version 26.70
+
+Build
+
+1. Clone the repositorygit clone https://codeberg.org/VoxelBill/intentional-pickup-bedrock.git
+
+2. Navigate to the project directorycd intentional-pickup-bedrock
+
+3. Compile project to javascriptnode esbuild.js
+
+4. Build the project into packaged addonnode buildpack.js clean build
+
+You can find the built addon at intentional-pickup-bedrock/build/intentional_pickup-bedrock-x.x.x+mc2x.xx.mcaddon.
+
+i Play Java Edition?
+
+Intentional Pickup (Bedrock) has a Minecraft: Java Edition mod equivalent. You can visit its repo here.

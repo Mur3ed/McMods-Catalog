@@ -1,0 +1,80 @@
+Toxic Fog survive the green death
+
+Every few in-game days a lethal toxic fog rolls over your world. Sirens wail, a countdown starts and anything left outside
+players, animals, crops chokes in the haze. You get 5 minutes to get ready.
+
+No experimental toggles. Works in any survival world, single player or multiplayer.
+
+How it works
+
+- Scheduled event: every 3 in-game days by default (first one on day 3), at a random time of day. Sleeping or /time add
+brings it closer but you can't sleep while a fog is coming.
+
+- Warning: animated alerts at 5:00, 2:00, 1:00 and 0:30, then a 10 1 countdown with beeps. A holographic alert appears in
+front of you (only you can see yours). In the last minute a light haze rises and a fog wall rolls in from the horizon.
+
+- Shelter check, live: the status bar always tells you SHELTERED or EXPOSED and why: "open sky" or "leak east"
+(the arrow points to the gap, relative to where you look). During the warning: "Here: SAFE / NOT SAFE".
+
+- The fog: it rises for a minute, peaks for 4 minutes and clears in a minute. Caught outside when it arrives, you have about
+a minute to find shelter; at its peak, about 20 seconds. Armor does nothing against gas.
+
+What protects you
+
+- Indoors with the door shut any closed room with a roof over your head, big halls and glass greenhouses included (glass
+counts as a wall). Leave a door or a window open, or stand under a lone awning, and the gas gets in.
+
+- Underground and underwater.
+
+- Gas mask with a filter filters only wear out while you breathe gas (6 minutes each), right-click a new filter to swap it.
+Low-filter and empty-filter alerts.
+
+- Crop purifier place it in the middle of your field, load it with filters: each fog it raises a glowing dome
+(radius 8) that protects crops, animals and players inside.
+
+- Wasteland Motors vehicles only a sealed cabin with the doors shut keeps the gas out: cars, vans, ambulances,
+truck cabs, the box truck's cargo box, armored jeeps II and III, the excavator. Open seats leave you exposed: jeep, motorbikes, quad,
+side-car, pick-up beds, the troop truck's canvas bed and the fire truck's outside seats and so does an open door (optional
+add-on, not required).
+
+- Masked villagers right-click a villager with a gas mask: the mask goes on its head and the fog can't hurt it. Right-click
+it with shears to take the mask back (whoever fitted it, or an operator). If the villager dies, the mask drops.
+
+What dies
+
+- Players outside without protection. The game's own death message names the fog: "YourName was slain by the toxic fog"
+("... by the toxic fog using magic" if a totem, Absorption or Resistance was active).
+
+- Every creature outside, passive or hostile undead included (cows, sheep, villagers, iron golems, zombies, skeletons,
+spiders, creepers...). Operators can make undead, villagers, tamed or name-tagged creatures immune if they want.
+
+- Crops outside (wheat, carrots, potatoes, beetroots, melon & pumpkin stems, sweet berries, cocoa, torchflower, pitcher)
+wither into dead stalks. Greenhouses and purifier domes keep them alive.
+
+- At the end: a summary in chat withered crops, creatures lost, players fallen.
+
+Items (vanilla crafting table)
+
+Item
+Recipe
+
+Gas Filter 2
+iron nugget, paper, coal (or charcoal), paper, iron nugget
+
+Gas Mask
+string, leather, string / glass pane, iron ingot, glass pane / gas filter
+
+Crop Purifier
+glass, copper ingot, glass / copper, redstone, copper / iron ingot, smooth stone, iron ingot
+
+Gas Detector
+copper ingot / copper, redstone, copper / iron ingot tells you when the next fog comes ("in ~2 days, around dusk") and whether the spot you stand on is safe
+
+Settings (operators)
+
+Sneak + right-click with the Gas Detector to open the settings menu, or use commands:
+
+- /blokapik:toxicfog status | perf | start [seconds] | stop | stopnow | skip | reset | why | menu and
+/blokapik:toxicfogset <setting> <number> (on/off = 1/0) work without enabling cheats (operators only).
+
+- /scriptevent blokapik:toxic_fog <action> same actions

@@ -1,0 +1,79 @@
+Core Functions
+
+Tracks player movement - Compares player's current position with their previous position every second
+
+Monitors idle time - Counts ticks (20 ticks = 1 second) when player remains inactive
+
+30-minute threshold - Players are marked as AFK after 30 minutes of inactivity
+
+Warning message - Sends e[Player] is now AFK when player reaches 30 minutes
+
+Auto-kick - Kicks player after 30 minutes + 30 seconds of AFK
+
+Kick message - AFK for more than 30 minutes!
+
+Death detection - Monitors when player dies
+
+Respawn timer - 4-minute window to respawn
+
+Auto-kick on timeout - Kicks players who don't respawn within 4 minutes
+
+Respawn detection - Resets all AFK data when player respawns
+
+Prevents AFK farming - Stops players from gaining rewards while inactive
+
+Automated enforcement - No manual moderation needed
+
+Accurate detection - Multiple activity checks prevent false positives
+
+Death handling - Prevents players from staying dead indefinitely
+
+Performance optimized - Efficient data storage and checks
+
+Real-time monitoring - Checks activity every second
+
+START CHECK
+
+Is Player Dead?
+
+YES NO
+
+Check Death
+
+Duration Check Player Activities
+
+> 4 min?
+
+Movement Action
+
+KICK Item Swap Armor
+
+Attack Eat
+
+Any Activity Detected?
+
+YES NO
+
+Reset Increase
+
+Timer Idle Timer
+
+Idle > 30 min?
+
+YES NO
+
+Mark Continue
+
+AFK Monitoring
+
+Idle > 30:30?
+
+YES NO
+
+KICK Send Warning
+
+Author: FEBERNAISYSTUDIOS
+
+Link Youtube:https://www.youtube.com/@Nova_Sky_004
+
+Link Discord:https://discord.gg/GENPmkaEPA

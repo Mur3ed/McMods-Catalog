@@ -1,0 +1,133 @@
+Mode Control by RG42X
+Achievements Friendly
+
+Switch between Survival, Creative, Adventure and Spectator from a clean in-game panel without turning on cheats.
+Built for multiplayer worlds and Bedrock Dedicated Servers, with a real admin permission system so only the people you trust can change game modes.
+
+No cheats needed No experimental toggles Server-side permissions English & Spanish
+
+Features
+
+- Mode Control panel use the item and pick a mode. Every mode has its own icon and the current one is marked.
+
+- Admins only operators get access automatically; you can authorize extra players from the panel or by command.
+
+- Server ready works in multiplayer worlds and on Bedrock Dedicated Server, including commands from the server console.
+
+- No cheats required mode changes use the Script API instead of /gamemode, so the world does not need cheats enabled. Designed to keep achievements enabled.
+
+- Settings turn commands, crafting and the item on or off at any time.
+
+- Lightweight fully event-driven: no tick loops, no timers running in the background.
+
+- Bilingual English and Spanish (Spain & Mexico).
+
+Crafting recipe
+
+Crafting table:
+
+Commands
+
+All commands work in worlds without cheats. The short name (/mc) works as long as no other add-on uses the same name; the full name always works (/rg42x:mc).
+
+Command
+What it does
+Who can use it
+
+/modecontrol
+Opens the Mode Control panel
+Operators & authorized players
+
+/mc survival
+/mc creative
+/mc adventure
+/mc spectator
+Changes your own game mode. Shortcuts: s, c, a, sp
+Operators & authorized players
+
+/mc <mode> <player>
+Changes another player's game mode (they get notified)
+Operators, server console
+
+/mcadmin add "Name"
+Authorizes a player (can be offline)
+Operators, server console
+
+/mcadmin remove "Name"
+Revokes access
+Operators, server console
+
+/mcadmin list
+Lists authorized players
+Operators, server console
+
+/mcitem
+Gives you the Mode Control item
+Operators & authorized players
+
+Use quotes when a name has spaces: /mcadmin add "Steve Builder"
+
+Permissions
+
+- Operators always have access (detected directly from the game).
+
+- Authorized players can only change their own mode.
+
+- Only operators and the console can change other players' modes or manage the admin list.
+
+- Permissions are checked on the server for every command, every panel and every button they can't be bypassed with NPCs or /execute.
+
+- The admin list is saved in the world and survives restarts.
+
+Settings (operators)
+
+Option
+When turned off
+
+Commands
+/mc and /mcitem are blocked. Operators can still open /modecontrol so they never get locked out.
+
+Crafting
+A newly crafted Mode Control is removed and the materials are returned. Items crafted earlier or given with /mcitem keep working.
+
+Item
+Using the item no longer opens the panel.
+
+Installation
+
+Single player / local worlds
+
+- Open RG42X_ModeControl.mcaddon Minecraft imports both packs.
+
+- In your world settings, enable RG42X Mode Control under Behavior Packs (the resource pack is added automatically).
+
+- No cheats, no experiments. Done!
+
+Bedrock Dedicated Server
+
+- Extract the behavior pack into behavior_packs/ and the resource pack into resource_packs/.
+
+- Add them to world_behavior_packs.json and world_resource_packs.json of your world.
+
+- Restart the server and authorize your admins with mcadmin add "Name" from the console.
+
+Requirements
+
+- Minecraft Bedrock 1.21.100 or newer
+
+- Script API: @minecraft/server 2.1.0 @minecraft/server-ui 2.0.0 (stable)
+
+FAQ
+
+How do I leave Spectator? Items can't be used in Spectator (game rule), so type /mc survival or /modecontrol.
+
+A player can't open the panel. They must be an operator or be authorized with /mcadmin add "Name".
+
+Mode Control v1.0.0 Made by RG42X
+More add-ons and content: www.rg42x.com
+
+Mode Control by RG42X
+No desactiva Logros
+
+Cambia entre Supervivencia, Creativo, Aventura y Espectador desde un panel limpio dentro del juego, sin activar trucos.
+Pensado para mundos multijugador y servidores dedicados de Bedrock, con un s

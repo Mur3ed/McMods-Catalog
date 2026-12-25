@@ -1,0 +1,183 @@
+Cross-Pack Room Registry Usage Guide
+
+Version: 2.0.0 Core pack: Dungeon Expanse Transport: chunked system.sendScriptEvent()
+
+1. Overview
+
+The Dungeon Expanse core pack exposes a cross-pack room registry so that separate behaviour packs can contribute additional room templates to dungeon generation. This guide documents the wire protocol, the RoomTemplate schema, and a complete example addon you can copy to add your own rooms.
+
+2. Architecture
+
+External behaviour pack Core: Dungeon Expanse
+DungeonAddon.ts RoomRegistry.ts
+Ping every 20 ticks Beacons ready
+Wait for ready
+Send chunked rooms Receives chunks
+Reassembles payload
+Await send complete Registers templates
+
+Communication: /scriptevent
+
+Both sides communicate exclusively through these script events:
+
+Event ID
+Direction
+Purpose
+
+dungeon:ping
+external core
+Sender announces it is ready
+
+dungeon:ready
+core external
+Core confirms it is listening
+
+dungeon:room_chunk
+external core
+One chunk of a JSON payload
+
+dungeon:room_final
+external core
+Signals the last chunk of a transaction
+
+3. Handshake
+
+The handshake guarantees the receiver's listener is attached before chunks arrive. Events sent before the core subscribes are silently lost.
+
+External Core
+
+dungeon:ping
+Listener attached at module load
+dungeon:ready
+
+dungeon:room_chunk (0)
+dungeon:room_chunk (1)
+dungeon:room_chunk (2)
+dungeon:room_final
+Reassemble, validate, register
+
+Core-side behaviour
+
+- RoomRegistry.registerCrossPackListener() is called at module load from main.ts, so the listener is attached as soon as the core's script starts.
+
+- The core broadcasts dungeon:ready once immediately, then every 20 ticks for 30 seconds, so a late-starting external pack never misses it.
+
+- Every dungeon:ping the core receives triggers an additional dungeon:ready response.
+
+External-side behaviour
+
+- Subscribe to dungeon:ready at module load (before any world data loads).
+
+- On worldLoad, begin sending dungeon:ping every 20 ticks.
+
+- On the first dungeon:ready, stop pinging and send the payload after a 1-tick grace period.
+
+- If no dungeon:ready arrives after 600 ticks (30 s), send the payload anyway this keeps the addon functional against older core versions.
+
+4. Chunking protocol
+
+Script-event messages are limited to 2048 characters. Each payload is JSON-serialised, split into 200-character chunks, then wrapped in an envelope:
+
+// dungeon:room_chunk payload
+{
+"id": "exxxxx", // transaction id, unique per send
+"i": 0, // chunk index (0-based)
+"n": 3, // total chunk count
+"d": "{\"rooms\":[...]}" // 200-character slice of the JSON payload
+}
+
+// dungeon:room_final payload
+"exxxxx" // the transaction id as a plain string
+
+Receiver guarantees
+
+Property
+Guarantee
+
+Duplicate chunks
+Ignored; a chunk is only counted when its slot is empty.
+
+Out-of-order chunks
+Handled; chunks are placed by index into a slot array.
+
+Missing chunks
+dungeon:room_final rejects the transaction and logs.
+
+Inconsistent chunk totals
+Chunks claiming a different n than the first are discarded.
+
+Abandoned transactions
+Removed after 200 ticks without a final.
+
+Concurrent senders
+Transactions are keyed by originKey::id, so multiple packs never collide.
+
+5. Payload schema
+
+The reassembled JSON must be one of:
+
+// Form A: single batch
+{ tier_1: [{ ... }] }
+
+// Form B: multiple batches (the form the example addon uses)
+{
+tier_1: [
+{ ... },
+{ ... },
+],
+tier_2: [
+{ ... }
+]
+}
+
+Each entry in templates must be a valid RoomTemplate:
+
+Field
+Type
+Required
+Notes
+
+id
+string
+
+Unique within the tier; used for dedup
+
+weight
+number > 0
+
+Relative selection weight
+
+size
+{ x, y, z }
+
+Unrotated structure size (all > 0)
+
+offset
+{ x, y, z }
+
+Doorway alignment offset for your .mcstructure
+
+roomType
+string
+
+features, goals, single_use_goals, hallways, traps, intersections
+
+biome
+string
+
+default, forest, desert, frozen, swamp
+
+path
+string
+
+Namespaced structure ID, e.g. mypack:tier_1/goals/hall
+
+integrity
+number 01
+
+Overrides tier decay profile
+
+exits
+integer
+
+Doorways besides the entry (used for bra

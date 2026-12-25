@@ -1,0 +1,53 @@
+BedrockStasisGuard - Java-Style Ender Pearl Stasis Chambers & Wireless Recall
+
+BedrockStasisGuard brings complete, 100% reliable Java-style Ender Pearl Stasis Chambers and multi-channel wireless recall to Minecraft Bedrock Dedicated Server (BDS 1.21+ / 1.26+).
+
+Built with stable Bedrock APIs no experimental toggles, no beta APIs, and no chunk-ticking lag !
+
+---
+
+Let just straight to the point how to use it instead read a whole paragraph:
+
+all you need is 1x soul sand, 1x honey block, water (maybe bottle work? lets find out) and thats it
+
+See this? yeah, you can throw your ender pearl on honey block to make it work or just toss it into long water tunnel that work just same as it was.
+
+what about accidentally using 2 fishing rod with different name? That also work just fine [look with your eyes on chat section], 1 ender pearl = 10 fishing rod in same place, and those 10 still work just fine even 1 being used.
+
+the way it work pretty simple, you set up your stasis chamber, throw your ender pearl (if you're bad at aim thing, use snowball or egg, don't waste ender pearl even if unlimited), then use your rod and thats it, Tutorial completed. No question asked. (if you want to use it, sneak + use, look at chat log)
+
+[ Look, i don't know what happen with the code, if it work don't fix it, that's rule no. 1 ]
+
+what about ender pearl vanish but your chat didn't triggers (or i say it's vanish but my fishing rod still working) ? That's called "Anonymous", you can see it on server's console if you use this Script/Addon (or whatever you called). but you can't see this special error message even with Operator + Cheat only in your world as its hidden deep on the code.
+
+the way it works quiet complicated, but it work just fine and didn't even destroy any code at all
+
+let say...:
+If you move your ender pearl accidentally and teleported you out, the code think its still on there as its not triggered by your middle hitbox nor any redstone constraption (if you think player hitbox only 1, hell no)
+
+as long You did not trigger chat section where you teleported, that's called "Anonymous" in this code (instead null for some reason). Yes, You heard me right.
+
+[ by the way, those picture from upgraded of this Script/Addon which is lv. 6, and i can't post/upload it in here as "they" think its virus. the one in here lv. 3 better than lv. 0 ]
+
+[note: you can't put your fishing rod regardless name or unnamed into armor stand, which is bug and i don't want to fix it, it'll ruin the code immediately and broke it for no reason which is what i hate the most after last incident with pressure plate aka default way]
+
+[the rest i can't do .gif as no idea how, well you can join my server if you want and ask freely, here Discord ]
+
+---
+
+Frequently Asked Questions (FAQ / Q&A)
+
+Q: Can another player steal my fishing rod and teleport into my private base?
+A: No! Fishing rod recall is strictly locked to your player identity. If someone picks up or steals your fishing rod, it will do nothing for them. Only the player who threw and locked the stasis pearl can recall to it.
+
+Q: What if I lose, drop, or break my linked fishing rod?
+A: You never lose your stasis chamber! Simply craft a new fishing rod. If your original rod was named (e.g. `"Base"`), rename the new rod to `"Base"` on an anvilit will immediately link to your existing chamber. If it was an unnamed rod, any plain fishing rod will work right away.
+
+Q: Does wireless recall work across dimensions?
+A: Yes! You can recall from anywheredeep in the Nether, the End dimension, or tens of thousands of blocks away in the Overworldstraight back to your chamber.
+
+Q: Do I need a chunk loader or redstone to keep the chamber loaded?
+A: No! BedrockStasisGuard automatically manages targeted dynamic ticking areas. Your chamber remains safely loaded in memory and ready for recall at all times without causing server tick lag.
+
+Q: What happens if I disconnect, log out, or die?
+A: In vanilla Minecraft, stasis pearls despawn when you di

@@ -1,0 +1,25 @@
+This Addon will add a new Item called "Team Manager". This Item will be very useful to manage teams.
+
+When you use it, a form will be displayed.
+
+You can choose the team for each player :
+
+The color of the player's name will chance depending his team color.
+
+And there are some team options :
+
+- Friendly Fire : You can choose if players of the same team can attack themselves.
+
+- Locator Bar Mode : You can define the behavior of the locator bor for players.
+
+- Everyone : All players will be displayed for each player. (color of the player's team will be use for his waypoint)
+
+- Team : It will only displayed player waypoints of the player's team.
+
+- Off : All player waypoints will be hidden.
+
+(Note : use /gamerule playerwaypoints off for this beahvior work correctly.)
+
+There is a custom command called "/teamchat". When you enter it, a form will be disaplyed and ask to write a message to send to players of the same team :
+
+If you have any issue or suggestion, please write it in comments!

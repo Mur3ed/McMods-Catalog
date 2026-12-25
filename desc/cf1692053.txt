@@ -1,0 +1,178 @@
+ZEYRON WAYFINDER [ZWF]
+
+NEVER LOSE YOUR WAY AGAIN!
+
+A FUTURISTIC WAYPOINT & NAVIGATION SYSTEM FOR MINECRAFT BEDROCK!
+
+Explore further. Travel smarter. Never get lost again!
+
+Zeyron WayFinder [ZWF] is an advanced, Java-mod-inspired navigation and waypoint addon designed to transform the way you explore Minecraft Bedrock. From marking your secret bases to tracking players, calculating portals, and finding your way through dangerous caves ZWF brings a powerful navigation experience directly into your hands!
+
+HOW TO GET ZEYRON WAYFINDER
+
+THE ANVIL MAGIC
+
+Forget complicated crafting recipes and recipe-book glitches! Getting your WayFinder is simple:
+
+-
+Take a standard Vanilla Compass
+
+-
+Place it inside an Anvil.
+
+-
+Rename it exactly to:
+
+"ZeyronWF"
+
+- Take the renamed item and watch the magic happen!
+
+Your compass will transform into the enchanted Zeyron WayFinder with a Recovery Compass texture!
+
+SPECIAL: The WayFinder is designed to stay in your inventory even after death!
+
+MASTER FEATURES
+
+ADVANCED WAYPOINT SYSTEM
+
+Organize your world like never before!
+
+- Personal Waypoints: Save your bases, villages, caves, and important locations.
+
+- Favorites System: Mark important waypoints and keep them at the top.
+
+- Cross-Dimension Support: Manage your Overworld, Nether, and End locations.
+
+- Teleport Economy: Teleportation costs XP based on distance.
+
+- Anti-Cheat Teleport: Stand completely still for 3 seconds to teleport. Moving cancels the process!
+
+TELEPORT XP COST
+
+Distance| XP Cost
+Close| 1 XP
+Far| 3 XP
+Cross-Dimension| 5 XP
+
+MULTIPLAYER & TEAM PROTECTION
+
+Built for multiplayer survival, realms, and servers!
+
+GLOBAL WAYPOINT PUBLISHING
+
+Share your locations with everyone on the server!
+
+Public waypoints automatically expire after 24 hours.
+
+PIN-LOCKED WAYPOINTS
+
+Protect your important public locations with a 4-digit PIN.
+
+Only players who know the password can teleport!
+
+CLAN / TEAM SHARING
+
+Create private waypoints for your team or clan.
+
+Example:
+
+"/tag @s add clan:ZeyronMC"
+
+Only players with the matching clan tag can see the waypoint!
+
+LIVE RADAR & FUTURISTIC HUD
+
+Your navigation system, upgraded!
+
+ACTIONBAR NAVIGATION HUD
+
+Displays real-time navigation information:
+
+- Compass direction N, NE, E, SW, etc.
+
+- Target distance.
+
+- Y-level difference.
+
+ETA TRACKER
+
+Live calculation of how long it will take to reach your destination based on your current movement speed.
+
+PROXIMITY RADAR
+
+Hear a Geiger-counter-style ticking sound that gets faster as you approach your target!
+
+HOLOGRAPHIC BEACONS
+
+Get within 30 blocks of a target and a glowing particle beam will drop from the sky!
+
+EXPLORER'S TOOLKIT
+
+AUTO-CAVE BREADCRUMBS
+
+Mining below Y=60?
+
+ZWF automatically drops a waypoint every 40 blocks so you can trace your path back to the surface!
+
+BIOME & STRUCTURE SCANNER
+
+Open the Radar Menu to locate nearby:
+
+Ancient Cities
+Woodland Mansions
+Cherry Groves
+And more!
+
+PORTAL CALCULATOR
+
+Instantly calculate and convert your Nether Overworld portal coordinates!
+
+One click. Accurate navigation. No more confusing calculations.
+
+CHUNK BOUNDARY VISUALIZER
+
+Display a 1616 particle flame border around your current chunk.
+
+Perfect for technical players, builders, and redstone engineers!
+
+QUALITY OF LIFE FEATURES
+
+LIVE PLAYER TRACKER
+
+Lock your compass onto any online player and track their real-time movement!
+
+DEATH HISTORY LOG
+
+Automatically saves your last 5 deaths, including:
+
+- Coordinates.
+
+- Time of death.
+
+- Cause of death.
+
+SOS DISTRESS FLARE
+
+In danger? Press SOS to broadcast an emergency alert with your exact coordinates to everyone on the server!
+
+PERSONAL SETTINGS
+
+Customize your experience with multiple HUD modes:
+
+Advanced HUD
+Minimal HUD
+Stealth HUD
+
+You can also disable radar sounds whenever you want!
+
+ADMIN MODERATION PANEL
+
+Server administrators get extra control over public waypoints.
+
+ADMIN PANEL
+
+Give yourself the admin tag:
+
+"/tag @s add admin"
+
+A red Admin Panel will appear in the Main Menu, allowing admins to force-delete in

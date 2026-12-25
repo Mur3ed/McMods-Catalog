@@ -1,0 +1,147 @@
+CHEST PEEK SEE BEFORE OPENING
+
+Know What's Inside. Without Opening It.
+
+FULL DESCRIPTION
+
+Stop opening every chest just to find out what's inside.
+
+Chest Peek introduces a convenient inventory preview system to Minecraft Bedrock Edition. Simply look at a supported container, and its contents will automatically appear on your screen.
+
+No opening menus. No unnecessary interactions. Just look and see.
+
+Whether you're exploring abandoned structures, managing storage rooms, searching for resources, or organizing your survival base, Chest Peek makes checking inventories faster and more convenient.
+
+FEATURES
+
+1. Instant Inventory Preview
+
+Look directly at a supported container to instantly display its inventory information through your Action Bar.
+
+The preview includes:
+
+- Item names and quantities.
+
+- Total occupied inventory slots.
+
+- Total available empty slots.
+
+- Total container capacity.
+
+- Custom item names.
+
+Items of the same type are automatically grouped together, making large inventories easier to understand.
+
+2. Supports Multiple Containers
+
+Chest Peek works with a wide range of storage blocks and inventory-carrying entities.
+
+Supported Blocks:
+
+- Chests
+
+- Trapped Chests
+
+- Barrels
+
+- Hoppers
+
+- Droppers
+
+- Dispensers
+
+- All Shulker Box colors
+
+- Copper Chest variants
+
+Supported Entities:
+
+- Chest Minecarts
+
+- Hopper Minecarts
+
+- Chest Boats
+
+Double chests are also supported, allowing their inventories to be displayed together as a single preview.
+
+3. Multiplayer Support
+
+Every player receives their own independent inventory preview.
+
+Players can look at different containers simultaneously without interfering with each other's previews.
+
+Perfect for multiplayer survival worlds, cooperative exploration, and shared storage systems.
+
+4. Lightweight & Optimized
+
+Designed to provide a smooth experience without constantly refreshing unnecessary information.
+
+- Efficient player view detection.
+
+- Automatic preview updates.
+
+- Preview disappears when looking away.
+
+- Independent player tracking.
+
+- No unnecessary inventory interactions.
+
+- Optimized scanning interval.
+
+5. Safe Inventory Inspection
+
+Chest Peek only reads container information.
+
+It does not:
+
+- Open the container interface.
+
+- Move or remove items.
+
+- Modify inventory contents.
+
+- Interfere with normal container interactions.
+
+Your storage remains exactly as it was.
+
+HOW TO USE
+
+Step 1: Enter your Minecraft world with Chest Peek enabled.
+
+Step 2: Find any supported container.
+
+Step 3: Look directly at the container from within 6 blocks.
+
+Step 4: Its inventory information will automatically appear on your Action Bar.
+
+Step 5: Look away to make the preview disappear.
+
+That's it. No commands or complicated setup required.
+
+IMPORTANT NOTES
+
+- Ender Chests are intentionally excluded.
+
+- The preview only works when the targeted container is within range.
+
+- Empty containers display an empty inventory notification.
+
+- Item names use Minecraft's localization system, allowing players to see names in their own game language.
+
+COMPATIBILITY
+
+- Platform: Minecraft Bedrock Edition
+
+- Minimum Version: 1.21.100+
+
+- Addon Type: Behavior Pack
+
+- Script API: @minecraft/server 2.1.0
+
+- Multiplayer: Supported
+
+CHEST PEEK
+
+See what's inside. Before you open it.
+
+A smarter way to manage your Minecraft storage.

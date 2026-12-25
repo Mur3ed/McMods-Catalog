@@ -1,0 +1,27 @@
+IMPORTANT: BETA APIS REQUIRED!
+
+You MUST turn on "Beta APIs" in your world's Experiments settings before loading the world, otherwise the randomizer scripts will NOT work!
+
+Everything Randomizer (Bedrock 1.26.60)
+
+So I made this add-on because normal drops and loot chests get predictable after a whileand honestly, breaking a dirt block and getting something completely random hits different.
+
+Basically, every single item that drops in your world gets randomized on the spot. Mining blocks, killing mobs, tossing stuff out of your inventorydoesn't matter. On top of that, loot chests and other containers get randomized too, so opening a chest in a village, temple, bastion, or end city is always a gamble.
+
+What it does
+
+Random drops everywhere: Blocks, mob drops, inventory dropsall turned into random items.
+
+Random loot chests & containers: Works on structure chests, plus barrels, shulker boxes, chest minecarts, chest boats, droppers, dispensers, and hoppers.
+
+Toggle anytime: Run /scriptevent randomizer:toggle in chat/command blocks if you want to turn it off or back on mid-session.
+
+Built for Bedrock 1.26.60: Tested on 1.26.60 as a behavior pack.
+
+How to install
+
+1. Grab the download and change the file ending from .zip to .mcpack if it isn't already.
+
+2. Open it with Minecraft Bedrock to import.
+
+3. Go to your world settings, turn on Beta APIs under Experiments, activate the Behavior Pack, and jump in.

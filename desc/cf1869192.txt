@@ -1,0 +1,159 @@
+Load Point - Chunk Loader
+
+Keep your farms, redstone, and other builds running even when you're far away!
+
+Load Point adds a craftable item that lets you keep selected chunks loaded. Just set two points to choose an area, start the loader, and you're good to go.
+
+Achievements-Friendly
+
+Load Point does NOT disable or turn off Minecraft achievements. You can continue earning achievements while using the addon, even with active chunk loaders. No experimental toggles are required.
+
+Features
+
+Two-Point Selection
+
+- Set Point A at one corner and Point B at the opposite corner.
+
+- Automatically selects the chunks between the two points.
+
+- Shows the coordinates, chunk range, and total chunk count.
+
+- You can also edit coordinates manually.
+
+Multiple Loaders
+
+- Create multiple loader profiles with custom names.
+
+- Each profile has its own coordinates and dimension.
+
+- Start, stop, rename, or delete loaders whenever you want.
+
+- Keep different farms, bases, and builds organized.
+
+Actual Chunk Loading
+
+- Uses Minecraft's built-in ticking area system through the stable Script API.
+
+- Only shows Active when the game confirms that the ticking area is working.
+
+- No fake loading status.
+
+Saved Profiles
+
+- Your profiles are saved with your world.
+
+- Active loaders are automatically restored when the world loads.
+
+Multiplayer Support
+
+- Each profile has an owner.
+
+- Only the owner and authorized players can manage it.
+
+- Multiple players can use their own loaders.
+
+All Dimensions
+
+- Overworld
+
+- Nether
+
+- The End
+
+Each loader belongs to one dimension, and both points must be in the same dimension.
+
+Safety & Performance
+
+- Confirmation before loading large areas, deleting profiles, or clearing data.
+
+- Configurable chunk and profile limits.
+
+- Clear error messages when something goes wrong.
+
+- No constant tick loops or unnecessary background tasks.
+
+Crafting Recipe
+
+Materials needed:
+
+- 4x Iron Ingots
+
+- 3x Redstone
+
+- 1x Ender Pearl
+
+- 1x Diamond
+
+How to Use
+
+- Craft the Load Point item.
+
+- Open it and create a new loader profile.
+
+- Stand at your first corner and select Set Point A Here.
+
+- Go to the opposite corner and select Set Point B Here.
+
+- Check the selected area and total chunk count.
+
+- Press Start Loading to activate it.
+
+- Open the profile and press Stop Loading when you no longer need it.
+
+Limits & Notes
+
+- Minecraft has a limit on how many chunks can be kept ticking.
+
+- Overlapping areas count separately.
+
+- Default limits:
+
+- 64 chunks per profile.
+
+- 128 active chunks per player.
+
+- 8 profiles per player.
+
+- You can change these limits in the CONFIG block at the top of main.js.
+
+- Chunks only stay loaded while the world is running and being hosted.
+
+- You can only edit points and coordinates when a loader is stopped.
+
+- The selected area covers full 16 16 chunk columns, with no height limit.
+
+Requirements
+
+- Minecraft Bedrock 1.26.60 or newer
+
+- Behavior Pack and Resource Pack (included in the .mcaddon)
+
+- No experimental toggles required.
+
+- Achievements remain enabled.
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it to import into Minecraft.
+
+- Create or edit a world.
+
+- Activate both the Behavior Pack and Resource Pack.
+
+- Join your world, craft the item, and start using it!
+
+Feedback & Bug Reports
+
+This is the first release of Load Point, so feedback is always welcome!
+
+If you find a bug or something isn't working:
+
+- Include your Minecraft version.
+
+- Explain what happened.
+
+- Share any Content Log errors if available.
+
+Load Point - Set your points and keep your chunks loaded!

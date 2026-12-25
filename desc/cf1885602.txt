@@ -1,0 +1,37 @@
+Cluttered Add-on (Unofficial Bedrock Port)
+
+Bring the cozy, cottagecore, and aesthetic furniture of Cluttered to Minecraft: Bedrock Edition! This community port adapts hundreds of decorative blocks, furniture sets, and restored legacy items so you can decorate your builds in Bedrock.
+
+Original Credits & License
+
+This is an unofficial fan port. All original 3D models, textures, designs, and concepts belong to beelake, YellowChuJelly, and the original contributors.
+
+Download the original Java mod on CurseForge
+
+Download the original Java mod on Modrinth
+
+Distributed under the GNU GPLv3 open-source license, following the terms of the original project.
+
+Current Limitations & Differences (Bedrock vs. Java)
+
+Because Bedrock Edition handles custom blocks differently from Java Edition, please keep the following in mind before downloading:
+
+No Working Storage or Beds: Cabinets, drawers, and custom beds are currently decorative only (inventories and sleeping mechanics are not implemented yet).
+
+Different Seat Mechanics: Sitting on chairs and sofas works differently than in the Java version.
+
+Excluded Blocks: Signs, hanging signs, and a few specific blocks were left out due to Bedrock technical limits or because they didn't blend well with the vanilla style.
+
+Visual Glitches: You may notice minor texture bugs or visual issues on certain models. If you run into a bug that breaks gameplay, please let me know in the comments!
+
+Requeriments
+
+Before updating, remove the items from your inventories; you no longer need to experiment.
+
+Note on AI Assistance
+
+Porting content across multiple older and newer versions of the mod required a massive amount of file conversion. AI tools were used to assist with parts of the porting code alongside manual testing and adjustments, which means a few quirks or bugs might still slip through. (Note: The original artists do not endorse AI artAI was only used for technical porting/code adaptation, and all artwork remains 100% the original creators' work).
+
+Feedback & Bug Reports
+
+Found a broken recipe, a missing texture, or a bug that affects gameplay? Drop a comment below so I can fix it in future updates!

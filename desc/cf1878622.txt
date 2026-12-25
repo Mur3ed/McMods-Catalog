@@ -1,0 +1,31 @@
+VOXELBRO: Quick F1 & F3 HUD
+
+A Bedrock Edition add-on combining a one-tap F1 Hide HUD button and a single on-screen F3 button that toggles both dual-corner debug panels and a live Java-style telemetry bar. Both the Behavior Pack and Resource Pack use stable APIs with add-on metadata so your worlds keep Achievements enabled with no experimental toggles.
+
+One-Tap F1 & F3 Controls
+
+- One-Tap F1 Hide HUD: Tap the F1 button at the top of the screen to hide the entire HUD for clean screenshots or video recording. Tap the bottom bar to restore the HUD.
+
+- One-Tap F3 Full Debug Toggle: Tap the F3 button on screen to show or hide all three debug overlays at once, with zero extra items required in your hotbar.
+
+- Left Info Panel: Displays your Bedrock edition, game mode, device platform, UI profile, and active input method cleanly below the Position and Days played text.
+
+- Right Portal & Chunk Panel: Converts live coordinates into Nether (divided by 8) and Overworld (multiplied by 8) portal coordinates, plus Chunk coordinates, Block-in-Chunk position (0 to 15), and XP level.
+
+- Four Layout Subpacks: Switch between Top-Center Buttons, Wide Top Bar (clear of Hearts and Hunger), PC / Windows Mode (TAB toggle), and Minimal F1 Hide HUD Only.
+
+Live Java-Style Telemetry
+
+- World & Technical Stats: Shows current Biome, Facing direction with axis, Block and Sky Light with a zero-light mob spawn warning, Overworld Slime Chunk detection, nearby Entities within 32 blocks, Day, 24-hour clock, Moon phase, Speed, live TPS, Target Block, Held Item durability, and Last Death coordinates.
+
+- Optional Settings & Presets: Sneak and use a vanilla Compass or plain Book to open the settings menu with four presets (Java Full, Survival Clean, Farm & Technical, PvP Minimal), four color themes, compact layout, and per-stat toggles saved automatically per player.
+
+Installation
+
+Open the single .mcaddon file to import both the Behavior Pack and Resource Pack into Minecraft. Activate both packs on your world. Works on Minecraft Bedrock 1.21.120 and newer. No experiments needed.
+
+Made by VOXELBRO.
+
+AI Disclaimer
+
+AI tools were used only for promotional cover and gallery artwork. In-game screenshots are captured directly from Minecraft Bedrock Edition.

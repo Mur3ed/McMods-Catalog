@@ -1,0 +1,127 @@
+Cognitio
+
+The spark of cognition and logic-driven computing in Minecraft Bedrock. Build programmable processing cores running real JavaScript, autonomous drones that mine and construct, holographic visual screens, energy flux distribution grids, and matter conduits that automate resource logistics between chests and vaults, all from a modern touch-friendly interface designed for mobile, console, and desktop.
+
+Author: Eduardp (Luiz Eduardo) Version: 1.7.2 Requires: Minecraft Bedrock 1.26.30 or newer (@minecraft/server 2.8.0, @minecraft/server-ui 2.0.0)
+
+Contents
+
+- Overview & Highlights
+
+- Installation & Requirements
+
+- Blocks, Items & Crafting Recipes
+
+- Getting Started: Your First Program
+
+- The CogJS Language Specification
+
+- Complete API Reference
+
+- os & term (Core System)
+
+- drone (Mobile Automata)
+
+- dimension / dim (World & Generation)
+
+- flux & signal (Energy & Redstone)
+
+- item_conduit (Matter Logistics)
+
+- screen & holo (Visual Displays)
+
+- fx & geo (Geometry & Particles)
+
+- ui (Player Forms & Dialogs)
+
+- players & entities (Entity Manipulation)
+
+- structure (Structure Management)
+
+- cgx (Cross-Addon Gateway & Create Integration)
+
+- Step-by-Step Practical Guides
+
+- 1. Building an Autonomous 3x3 Quarry Drone
+
+- 2. Setting up a Self-Sustaining Power Grid
+
+- 3. Base Perimeter Radar & Sentry Alert
+
+- 4. Automated Chest Sorter & Logistics
+
+- Commands & Server Administration
+
+Overview & Highlights
+
+- Pure JavaScript Dialect (CogJS v2): Features classes, arrow functions, destructuring, optional chaining (?.), nullish coalescing (??), try/catch/finally, async/await, cross-file modular imports (require), and functional collection helpers.
+
+- Zero Server Lag & Infinite Loop Protection: Operates on a deterministic per-tick operation budget. Runaway scripts or while (true) loops automatically yield execution between engine ticks without freezing the world.
+
+- Touch-First Mobile & Controller Interface:
+
+- Full-screen and line-by-line interactive code editor.
+
+- Dropdown logic builder for programming without virtual keyboards.
+
+- One-touch API snippet browser.
+
+- Instant installation of ready-to-run sample scripts.
+
+- Autonomous Drones: Mobile robots with a 16-slot internal inventory and fuel tank (up to 20,000 units). They walk, turn, climb, mine, place blocks, inspect solids, and transfer items to and from containers.
+
+- Industrial Logistics: Photonic solar collectors, combustion generators, flux energy cells, low-latency flux cables, item conduits, and redstone signal relays.
+
+- Dimensional Mastery: Direct access to Overworld, Nether, and The End. Perform vertical ray scans, fast C++ block checks (containsBlock), biome pathfinding, weather control, and entity queries.
+
+- Bilingual & Multi-Themed: Native English and Brazilian Portuguese support with 4 terminal color themes (Cyan Matrix, Amber Retro, Classic Green, and High Contrast).
+
+Blocks, Items & Crafting Recipes
+
+All recipes are unlocked in the crafting table when holding Redstone:
+
+Item / Block
+Identifier
+Crafting Recipe
+Description
+
+Cognitio Core
+cognitio:core
+SSS / SRS / SGS
+(S: Stone, R: Redstone, G: Glass Pane)
+Central processing unit, code editor, and logic terminal.
+
+Cognitio Drone
+cognitio:drone
+III / ICI / IGI
+(I: Iron Ingot, C: Core, G: Gold Ingot)
+Autonomous 16-slot mobile automaton with mining tools.
+
+Visual Screen
+cognitio:screen
+SSS / SGS / SRS
+(S: Stone, G: Glass, R: Redstone)
+Matrix display projecting interactive holographic lines.
+
+Crystal Drive
+cognitio:crystal_drive
+III / IRI / III
+(I: Iron Ingot, R: Redstone)
+External peripheral reader for Memory Crystals.
+
+Photonic Generator
+cognitio:photonic_generator
+QQQ / RDR / SSS
+(Q: Quartz, R: Redstone, D: Diamond, S: Stone)
+Generates 20 FE/tick under daylight (stores 5,000 FE).
+
+Combustion Generator
+cognitio:combustion_generator
+SSS / SFS / SRS
+(S: Cobblestone, F: Furnace, R: Redstone)
+Burns coal generating 40 FE/tick (stores 10,000 FE).
+
+Energy Cell (Tier 1)
+cognitio:energy_cell
+III / RCR / III
+(I: Iron Ingot, R

@@ -1,0 +1,77 @@
+Three custom helmets that rewrite the rules of your world.** Wear them to ascend, dominate, or be humiliated.
+
+---
+
+## Crown of Ultimate Power
+
+The endgame headpiece. Equip it and you're switched to **Creative mode** fly, no damage, instant break, full inventory access. Take it off and you snap right back to Survival.
+
+- Get one: **8 Netherite Blocks + 1 Nether Star** in a crafting table (or `/give @s ultimate:crown`)
+- Glints with enchantment shine
+- Trails flame particles when worn
+
+```
+N N N
+N S N
+N N N
+```
+
+## Crown of Dominance
+
+Survival demigod. No gamemode swap just permanent OP effects layered on top of whatever you're doing.
+
+- **Strength V**, **Resistance III**, **Speed III**, **Jump III**, **Haste III**
+- **Regeneration IV**, **Fire/Water/Saturation/Night Vision** all on
+- Trails red particles
+- Get one: **5 Netherite Ingots + 1 Wither Skeleton Skull** (or `/give @s ultimate:crown_dominance`)
+
+```
+N S N
+N N N
+. . .
+```
+
+## Dunce Cap
+
+The prank item. Whoever wears it is **trapped in Adventure mode** with Slowness II, Mining Fatigue II, Weakness II, Hunger I, and Nausea. The wearer **cannot remove the cap themselves** it teleports back onto their head every second.
+
+- Only another player **holding shears** can hit them to break the curse.
+- Get one: **3 Paper + 1 Stick** in a crafting table
+
+```
+P P P
+. S .
+. . .
+```
+
+---
+
+## What's Inside
+
+- 3 fully modeled custom helmets (proper crown spikes, cone-shaped dunce cap)
+- Player's face is visible while worn no head-clipping cube helmets
+- All three follow head movement properly via the standard armor render pipeline
+- Procedural sound effects no audio files bloating the pack
+- Single drop-in `.mcaddon` both behavior and resource packs included
+
+## Setup
+
+1. Double-click the `.mcaddon` file Bedrock launches and imports.
+2. Create or edit a world.
+3. Enable the **Beta APIs** experiment (Settings Experiments).
+4. Activate **Crown of Ultimate Power** under both Behavior Packs and Resource Packs.
+5. Enter the world. Craft them, or `/give @s ultimate:crown` if cheats are on.
+
+## Compatibility
+
+- **Bedrock 1.21.0+** (iOS, Android, Windows, Xbox, PS, Switch)
+- Java Edition not supported
+- Marketplace worlds (no add-on support)
+
+## Notes
+
+- The Crown of Ultimate Power restores you to **Survival** when removed (not whatever mode you started in).
+- The Dunce Cap curse resets if you log off and back on.
+- Multiplayer recommended for the dunce cap to be fun solo, you can't free yourself.
+
+- Want to donate? Paypal me. https://www.paypal.com/paypalme/NoahMay99

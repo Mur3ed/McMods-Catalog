@@ -1,0 +1,33 @@
+Mob Eggs & Spawner Silk Touch
+
+Tired of not being able to move spawners or collect specific mobs in Bedrock Edition? Mob Eggs & Spawner Silk Touch introduces a balanced, vanilla-friendly way to farm mobs, relocate spawners, and custom-build your automated farms!
+
+This add-on brings two major quality-of-life mechanics to your Minecraft world using pure, lightweight Script API.
+
+Features
+
+1. Dynamic Mob Egg Drops
+
+Whenever a mob dies, there is a high probability they will drop their corresponding spawn egg!
+
+- Standard Mobs: Have a 60% chance to drop their specific spawn egg upon death.
+
+- Boss Mobs: The Ender Dragon and Wither feature a 100% guaranteed drop rate for ultimate trophy collection.
+
+- Includes built-in safety filters to prevent projectile, item, or player death glitches.
+
+2. Mineable Mob Spawners
+
+You no longer have to leave valuable spawners behind in dungeons or fortresses. You can now harvest them directly into your inventory!
+
+- Requires an Iron Pickaxe, Diamond Pickaxe, or Netherite Pickaxe to mine.
+
+- Automatically utilizes the standard in-game give command system to safely deposit the mob_spawner block straight to the player who broke it.
+
+Technical Details & Compatibility
+
+- Platform: Minecraft Bedrock Edition (Add-on)
+
+- Technology: Built entirely on the modern @minecraft/server Script API (v1.x).
+
+- Performance: High-performance, event-driven script executions ensure zero tick lag or performance drops on servers or realms.

@@ -1,0 +1,25 @@
+Adds clear, directional textures to hoppers so you can see at a glance where each one is pointing.
+
+Features:
+
+- Arrows on the top and sides of every hopper show the output direction
+
+- Separate textures for powered (locked) and unpowered hoppers
+
+- Unpowered arrows are darker, powered arrows are bright, so the state is easy to read
+
+- 3 colour options: Green, Blue and Red (change them from the pack's settings / subpack button)
+
+How to use:
+
+1. Import the .mcpack file
+
+2. Go to Settings > Global Resources and activate "Hopper +"
+
+3. Tap the pack's settings (gear) button and choose your colour
+
+4. Re-enter the world
+
+Note: The colour applies to all hoppers in the world at once.
+
+Requires Minecraft Bedrock 1.20 or newer.

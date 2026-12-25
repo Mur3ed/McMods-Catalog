@@ -1,0 +1,119 @@
+Myloveee Sound
+
+Give Minecraft Bedrock a fresh, immersive, and expressive sound experience!
+
+Myloveee Sound is an audio enhancement Add-On designed to transform the way Minecraft sounds. It refreshes supported vanilla sound effects and introduces custom audio experiences for blocks, materials, creatures, items, player interactions, movement, ambience, weather, and user interface sounds.
+
+Built with a combination of Resource Pack sound overrides and a companion Behavior Pack powered by the Minecraft Bedrock Script API, Myloveee Sound brings together native audio replacements and custom gameplay sound effects in one integrated package.
+
+From familiar block interactions to item selection, movement, and environmental ambience, every supported sound is carefully mapped to create a more cohesive and enjoyable Minecraft experience.
+
+Features
+
+Enhanced Vanilla Sounds
+
+Refresh supported Minecraft sounds with carefully selected audio replacements, giving familiar gameplay interactions a fresh identity.
+
+Block & Material Sounds
+
+Enhanced sound effects for supported block materials, including stone, grass, sand, gravel, wood, metal, glass, and many more.
+
+Entity & Creature Sounds
+
+Improved audio for supported creatures and mobs, adding more character to the world around you.
+
+Item & Inventory Interactions
+
+Custom sounds for supported item interactions, selection events, equipment, pickup, dropping, and other gameplay actions.
+
+Custom Gameplay Audio
+
+Additional sound effects for supported item selection, swinging, hitting, charging, and player interactions.
+
+Movement & Footsteps
+
+Enhanced movement audio, including jumping, landing, falling, and additional armor-related footstep effects.
+
+Ambient & Environmental Audio
+
+Experience refreshed environmental sounds, including supported cave ambience, underwater audio, rain, thunder, portals, and other atmospheric effects.
+
+UI & Interface Sounds
+
+Enhanced interface audio, including the main-menu click sound and other supported Minecraft UI sound events.
+
+Custom Sound Settings
+
+The companion Behavior Pack includes customizable settings to help tailor supported sound effects to your preferences.
+
+Available controls include:
+
+-
+
+Toggle Options: Enable or disable supported sound categories.
+
+-
+
+Volume Sliders: Adjust the volume of supported script-triggered sound effects.
+
+-
+
+Pitch Profiles: Choose a preferred sound pitch profile.
+
+-
+
+Item Matching: Select how item-specific sound effects are matched.
+
+-
+
+Individual Sound Controls: Customize supported gameplay sound families independently.
+
+Note: Custom Behavior Pack volume controls affect script-triggered sounds. Native Minecraft sound replacements continue to use the game's standard audio settings.
+
+Installation
+
+Myloveee Sound contains two integrated components:
+
+1. Resource Pack (RP)
+Provides the custom audio assets, vanilla sound replacements, and sound definitions.
+
+2. Behavior Pack (BP)
+Handles supported gameplay events, custom sound playback, and customizable sound settings.
+
+Both packs are required for the complete experience.
+
+Import the combined .mcaddon file, then activate both Myloveee Sound Resource Pack and Myloveee Sound Behavior Pack in your world.
+
+Compatibility
+
+-
+
+Edition: Minecraft Bedrock Edition
+
+-
+
+Minimum Version: 1.26.60 (26.60)
+
+-
+
+Primary Development & Testing Platform: Windows
+
+-
+
+Script API: Stable API
+
+-
+
+Pack Components: Resource Pack + Behavior Pack
+
+-
+
+Experimental Features: Not required by the main release
+
+Designed for cross-platform compatibility across supported Minecraft Bedrock devices. Actual compatibility and installation methods may vary by platform.
+
+Important Compatibility Notice
+
+Minecraft Java and Bedrock use different audio engines and event systems. Some Java-specific client interactions cannot be reproduced identically through Bedrock's available APIs.
+
+Myloveee Sound implements supported audio events using native Bedrock sound overrides and custom script-based playback. Features that cannot be faithfu

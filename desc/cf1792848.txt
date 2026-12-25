@@ -1,0 +1,51 @@
+Meteors, earthquakes and tornadoes strike near players, and every one is announced first. Stable Script API, no experiments, no custom blocks, so achievements stay on.
+
+The three disasters
+
+Disaster
+Warning (10 s)
+What happens
+
+Meteor
+A red ring on the ground marks the spot, the sky rumbles, a fireball streaks down
+A crater of radius 3, lined with blackstone, magma and basalt, with a core block that can be iron ore, gold ore or (rarely) diamond ore. Mobs and players near the impact are hurt and thrown back; the camera shakes up to 48 blocks away
+
+Earthquake
+Rumbling and falling dust
+12 seconds of camera shake and shoves for everything on the ground nearby, while a crack up to 14 blocks long opens through the ground
+
+Tornado
+Wind and swirling smoke gather
+A funnel 20 blocks tall drifts for 30 seconds towards the player it formed near. It pulls mobs and players in, throws them up, and strips grass, flowers and natural leaves in its path
+
+- One disaster every 25-45 real minutes, near a random player in the Overworld, 12-26 blocks away.
+
+- Every player within 96 blocks gets a chat message, a big title and a countdown above the hotbar.
+
+Your builds
+
+- At most 60 blocks per disaster (setting; hard cap 200), meteor radius capped at 4.
+
+- Natural ground and plants only by default: grass, dirt, stone, sand, gravel, natural leaves, flowers. Planks, bricks, glass and anything else you placed are left alone, and so are leaves you placed.
+
+- Never touched, whatever the settings: chests, barrels, shulker boxes, furnaces, hoppers and every other container, beds, signs, banners, spawners, portals, bedrock and command blocks.
+
+- blockDamage off: disasters still shake, push and hurt, but no block changes at all.
+
+Commands and settings
+
+- /disasters: what's on, when the next one may come, and anything happening right now. Anyone can use it.
+
+- Operators: /disasternow meteor|earthquake|tornado|random [player] [x y z] starts one now; /disasterstop ends any that are running.
+
+- Operators: /disastersconfig lists the settings; /disastersconfig setting number or /disastersconfigtext setting on changes one, saved in the world. They also sit at the top of scripts/main.js.
+
+- Settings: enabled, minMinutes (25), maxMinutes (45), warningSeconds (10), meteors, earthquakes, tornadoes, blockDamage, naturalBlocksOnly, maxBlocks (60), meteorRadius (3), meteorDamage (14), meteorOres, earthquakeSeconds (12), earthquakeLength (14), tornadoSeconds (30), hurtPlayers (off = players are pushed but not hurt or thrown up), minDistance, maxDistance.
+
+Tested
+
+Tested on Bedrock Dedicated Server 1.26.63; not yet seen in a real game client.
+
+- 41 checks with simulated players in a Beta-APIs test world (the add-on itself uses no beta API): no block changes during the warning (the first change came at tick 80 of an 80-tick warning); a meteor crater that changed exactly the 60-block cap, lined with blackstone, magma and basalt around a core block; a chest holding 7 diamonds, planks, a spawner, a bed and bedrock inside the blast all untouched; a cow and a player 3 blocks away hurt; blockDamage off changing no block but still hurting; maxBlocks 10 changing 10; maxBlocks 500 held under 200 and meteorRadius 9 held to 4; a planks floor left whole with naturalBlocksOnly on and broken with it off, while a chest in it stayed; an earthquake crack of 38-46 blocks within the cap, a chest at the epicentre kept, a player shoved about and a planks floor not cracked; a tornado lifting cows and a player about 7.5 blocks (the add-on stops lifting at 6 above the ground), stripping natural leaves (17 to 2) and grass but leaving placed leaves, logs and a chest; hurtPlayers off keeping a player on the ground and unhurt; the timer starting disasters by itself, enabled off stopping it, and /disasterstop.
+
+- In the real-client run: the chat warning, the title and the camera shake reach the player; /disasternow aimed at another player warns them; the console can start one; an unknown name is explained.

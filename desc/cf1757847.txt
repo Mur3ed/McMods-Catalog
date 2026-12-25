@@ -1,0 +1,120 @@
+TRAILWATCHERS
+
+They learn your roads.
+
+Trailwatchers turns the routes you walk into a hunting ground.
+
+The world quietly records where you travel. At dusk, hooded Scouts appear on the paths you use most and watch you. If one watches you for 40 seconds, it reports you. A Warband of vanilla hostiles is then placed on your route, in the dark, with fifteen seconds of warning before it closes in.
+
+Everything that happens comes from the routes you walk.
+
+Your habits decay by 10% a day, so a route you abandon eventually stops being a trap. A route you keep using becomes one fast.
+
+HOW IT WORKS
+
+- Every grounded step you take gets logged into a per-player route heatmap.
+
+- Ground near your own spawn point counts for only 25%, so it tracks where you travel rather than where you sleep.
+
+- Heat decays 10% per in-game day. Change your routes and the ambushes follow you somewhere else.
+
+- The three routes you use most are the ones that get watched.
+
+- Ambushes do not start in a world's first three in-game days, and never start in the Nether or the End.
+
+- Creative and Spectator players are never tracked, watched or ambushed.
+
+THE SCOUT
+
+- 12 HP, spawns 25 to 40 blocks from your route, and flees if you get within 8 blocks.
+
+- It only counts as watching when it has real line of sight to you or to one of your hot cells.
+
+- Three moods, each with its own animation:
+
+Mood
+What happens
+
+Watching
+Sweeps the ground with its hood, spyglass raised, tracking you.
+
+Cornered
+You hit it, so the ruse is over. It turns and fights, and it keeps watching you while it does.
+
+Reported
+It has given you away, so it hunts you down and hits harder.
+
+THE AMBUSH
+
+- 3 to 6 vanilla hostiles, chosen to suit the biome you were ambushed in.
+
+- Placed at a chokepoint on your route, in light level 7 or below.
+
+- A 15 second ember warning runs first. The warband holds back, embers drift around it, and the horns sound. Then the leash comes off.
+
+- Despawns at dawn. One ambush at a time, with a one day cooldown.
+
+FIGHT BACK
+
+Item
+What it does
+
+Ward Post (block)
+Suppresses observation and ambush spawns within 24 blocks. Pulses a ring of light so you can see the coverage, and hums when you stand next to it.
+
+Decoy Trail
+Plants a fake hot cell 12 blocks ahead of you that lasts one in-game day, plus a snare that slows whatever walks into it. Point it down the road you want them to take.
+
+Tracker's Spyglass
+Reveals every Scout within 48 blocks for 5 seconds. 30 second cooldown, 250 uses.
+
+Scout's Cloak Fragment
+Dropped by Scouts, and the currency for all three recipes. Killing them is what arms you.
+
+GETTING STARTED
+
+- Download the .mcaddon file.
+
+- Import it. On Windows you can double-click it and it installs straight into Minecraft.
+
+- Enable both packs on your world. Open the world's settings and turn on Trailwatchers Behavior and Trailwatchers Resources.
+
+Both packs are required. The behavior pack runs the logic and the resource pack draws the Scout, its sounds and its particles. Enable only one and you get a Scout with no model and no scripts.
+
+Minecraft Bedrock Edition 1.26.50 or later. No experimental toggles needed, and no other addons required.
+
+COMMANDS
+
+Run these in chat as a player.
+
+Command
+What it does
+
+/scriptevent trail:toggle
+Turn ambushes on or off.
+
+/scriptevent trail:status
+Show the current state: day, time, wards, scouts, active ambushes.
+
+/scriptevent trail:heat
+List your ten hottest cells. If nothing was recorded, it says why.
+
+/scriptevent trail:heatadd
+Add heat to the cell you are standing in, so you can test without walking around.
+
+/scriptevent trail:night
+Jump the clock to dusk and run the dusk pass immediately.
+
+/scriptevent trail:spawnscout
+Jump to dusk and place Scouts on your real routes.
+
+/scriptevent trail:clearambush
+Remove every current ambusher.
+
+/scriptevent trail:debug
+Toggle diagnostic logging in chat.
+
+/scriptevent trail:give
+Give yourself one of everything.
+
+trail:spawnscout runs the real spawn logic against your real routes, so what you 

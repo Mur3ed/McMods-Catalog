@@ -1,0 +1,51 @@
+No Lava Fog: Fire Resistance Edition
+
+No Lava Fog: Fire Resistance Edition
+
+Conquer the absolute worst hazard the Nether has to offer. Navigating the massive, boiling oceans of the Underworld has historically been a blind death sentence. The moment your head slips beneath the surface, the game engine traps you in a thick, suffocating orange wall of blindness. You cannot map the floor, you cannot spot sudden vertical drops, and finding rare geological formations or resources is completely impossible.
+
+No Lava Fog is a highly specialized, ultra-lightweight client modification built to tear down that visual barrier. It replaces the terrifying blindness of deep-diving with complete tactical clarity, turning the deadliest environmental hazard in Minecraft into an open, traversable landscape.
+
+Deep-Level Core Mechanics
+
+This resource pack doesn't just slap a broken transparent texture onto the lava block like primitive X-Ray packs do. Instead, it directly re-engineers how your game client processes environmental fog:
+
+Lava Fog Eradication: Contains a dedicated fogs/clear_lava.json file that physically overrides the dense, blinding ambient fog values triggered upon submerging.
+
+Targeted Client Isolation: Powered by a customized biomes_client.json layout. This ensures that the fog removal is completely locked to liquid blocks. The native, atmospheric, and eerie volumetric fog of the Crimson Forests, Warped Forests, and Basalt Deltas remains beautifully intact around you.
+
+Pure JSON Optimization: Because this pack uses pure code rather than heavy animated image overlays, it places zero strain on your graphics card. Frame rates remain flawlessly smooth even when overlooking vast, roaring lakes of molten rock.
+
+High-Risk Tactical Advantages
+
+Whether you are an endgame industrial builder or an aggressive material farmer, this pack completely shifts the survival balance in your favor:
+
+Ancient Debris Scouting: At the critical Y-level 15 mining stratums, massive pockets of lava frequently halt your progress and hide treasure. With this pack, you can peer directly through flooded subterranean caves and pockets to immediately spot the dark, unmistakable silhouettes of Ancient Debris veins.
+
+Subsurface Terrain Mapping: Easily navigate massive magma lakes while under the effects of Fire Resistance. You can spot submerged Magma Cube spawners, trace the underwater foundations of massive Bastion Remnants, and map out safe pathways across the lake bed.
+
+Industrial Lava Engineering: Drastically simplifies the stress of building massive nether-hub bridges, wither skeleton farms, or complex redstone machinery directly over or inside large bodies of lava by giving you flawless grid visibility.
+
+The Hardcore Balance Factor
+
+This is a visual tactical overlay, not a god-mode cheat. The molten rock is still boiling, dangerous, and highly lethal. You will still take aggressive, unmitigated burning damage the exact same way you do in vanilla Minecraft. To survive down there and utilize the visual mapping power of this pack, you must actively prepare by brewing and maintaining Fire Resistance Potions. It respects the core mechanics of potion brewing and endgame survival preparation, rewarding your logistical effort with complete visual dominance over the terrain.
+
+Technical FAQ
+
+Will this turn off my Xbox achievements?
+
+No. Because it operates entirely as a client-side visual resource configuration, it does not touch behavior loops and keeps your world completely achievement-eligible.
+
+Can I overlay this with custom texture packs?
+
+Absolutely. Since the fog-clearing mechanic is entirely engine-code based, it will work perfectly alongside whatever stylized or high-resolution block textures you already run.
+
+Does it work on Realms and Servers?
+
+Yes. You can load this into your Global Resources menu to activate it across public servers, private networks, and multiplayer Realms!
+
+Deployment Instructions
+
+Download the .mcpack file.
+
+Launch or open the file to trig

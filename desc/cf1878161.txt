@@ -1,0 +1,171 @@
++Pro Building Advanced Building Add-On
+
+Build faster. Create bigger. Shape your world.
+
++Pro Building is a powerful and easy-to-use Minecraft Bedrock add-on designed to make building faster, easier, and more creative. Whether you want to create simple structures, large walls, detailed shapes, or entire buildings, +Pro Building gives you a collection of building tools and useful features directly inside Minecraft.
+
+The add-on uses a special blue building book as its main control system. Open the book to access the menu, choose your building tool, customize its options, preview your selection, and confirm your build.
+
+---
+
+Add-On Information
+
+- Add-On Name: +Pro Building
+
+- Version: 0.9.61
+
+- Minecraft Edition: Bedrock Edition
+
+- Target Game Version: 26.66
+
+- Minimum Engine Version in Manifest: 1.26.50
+
+- Category: Building / Tools / Utility
+
+- Main Item: +Pro Building Book
+
+- Languages: Multiple languages, including English and Arabic
+
+---
+
+Main Features
+
+1. The +Pro Building Book
+
+The special +Pro Building book is the main way to control the add-on.
+
+- Open the book to access the main menu.
+
+- Choose building tools and customize their options.
+
+- Access the Buildings Library.
+
+- Open the settings and block palette.
+
+- Change the language.
+
+- Open the built-in usage guide.
+
+- Choose between 20 different book appearances.
+
+The original blue +Pro Building book is included as the main book style.
+
+2. Building Tools
+
+The add-on includes several tools for creating different structures and shapes.
+
+Available tools:
+
+- Air Build: Build selected structures in open space.
+
+- Line: Create straight lines of blocks.
+
+- Wall: Build walls between selected points.
+
+- Floor: Create flat floor areas.
+
+- Diagonal Line: Create diagonal lines.
+
+- Diagonal Wall: Create diagonal walls.
+
+- Slope Floor: Create sloped floor structures.
+
+- Cube: Build cube-shaped structures.
+
+- Circle: Create circular structures.
+
+- Cylinder: Create cylindrical structures.
+
+- Sphere: Create spherical structures.
+
+- Semicircle: Create half-circle shapes, arches, and domes.
+
+- Cone: Create cone-shaped structures.
+
+- Copy / Paste: Copy, cut, and place saved areas.
+
+Important: Building in the Air
+
+You cannot use the normal building tools to build in the air unless you are holding a valid block in your hand.
+
+Make sure you select a block from your hotbar before starting an Air Build or another normal building operation.
+
+The block you hold is used as the building material, unless you configure the optional block palette.
+
+3. Building Modes
+
+Some tools provide additional building modes:
+
+- Filled: Creates a completely filled structure.
+
+- Hollow: Creates the outer shell while leaving the inside empty.
+
+- Skeleton: Creates a framework-style structure.
+
+- Even / Uneven: Available for supported circular and curved shapes.
+
+- Horizontal / Arch / Dome: Shape variations for the Semicircle tool.
+
+The available options depend on the selected tool.
+
+4. Selection and Preview System
+
+Before placing blocks, you can see a preview of the selected building area.
+
+- View the selected shape before confirming.
+
+- Adjust the selection using your aim and movement.
+
+- Use manual dimensions when you want precise measurements.
+
+- Choose a preview appearance from the settings.
+
+- Change the selection outline color.
+
+- Enable or disable the selection preview.
+
+Available preview styles:
+
+- Default
+
+- Outer Outline
+
+- Dots
+
+- Corner Outline
+
+- Disable Preview
+
+The Default style is the standard selection appearance.
+
+5. Movement and Manual Sizing
+
+There are two ways to determine the size of your build.
+
+Movement Mode
+
+1. Select a building tool.
+
+2. Choose Movement as the sizing method.
+
+3. Aim at your starting position.
+
+4. Move your aim to adjust the selection.
+
+5. Watch the preview update.
+
+6. Confirm when the selection is ready.
+
+Manual Mode
+
+1. Select a building tool.
+
+2. Choose Manual.
+
+3. Enter the dimensions using X, Y, and Z.
+
+4. Confirm the dimensions.
+
+5. Aim at the starting position.
+
+6. Conf

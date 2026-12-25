@@ -1,0 +1,133 @@
+DPG PVP Manager PvP Control & Combat System
+
+DPG PVP Manager by DPGCore brings a powerful and customizable PvP management system to Minecraft Bedrock Edition, inspired by Java PvPManager plugins. Manage player combat, protect new players, create safe zones, track statistics, and control PvP settings through an attractive neon-style interface.
+
+Features
+
+PvP Toggle System
+
+- Players can enable or disable PvP using "/dpg:pvp".
+
+- Configurable toggle cooldown.
+
+- PvP preferences are saved permanently.
+
+- Players cannot disable PvP while combat-tagged.
+
+Combat Tag System
+
+- Players enter combat after PvP hits.
+
+- Default combat timer: 15 seconds.
+
+- Timer refreshes after each valid hit.
+
+- Remaining time appears on the action bar.
+
+- Ender pearls and chorus fruit are blocked during combat.
+
+Combat Logout Protection
+
+- Leaving during combat counts as a combat logout.
+
+- Configurable penalty applied when the player rejoins.
+
+- Helps discourage players from escaping PvP.
+
+New Player Protection
+
+- First-time players receive 10 minutes of PvP protection.
+
+- Protected players cannot attack or be attacked.
+
+- Players can end their protection early through the menu.
+
+Safe Zone Management
+
+- Admins can create circular or box-shaped safe zones.
+
+- Each zone has its own PvP ON/OFF setting.
+
+- Custom enter and exit messages.
+
+- Safe zone settings are saved permanently.
+
+PvP Statistics & Leaderboard
+
+Track:
+
+- PvP Kills
+
+- PvP Deaths
+
+- Kill/Death Ratio (K/D)
+
+- Current Kill Streak
+
+- Best Kill Streak
+
+- Damage Dealt
+
+Includes a Top 10 PvP leaderboard. Environmental deaths do not count as PvP kills.
+
+Admin Management
+
+Admins can:
+
+- Enable or disable global PvP.
+
+- Set PvP status for online and offline players.
+
+- Remove combat tags.
+
+- Reset player statistics.
+
+- Configure combat durations and penalties.
+
+- Create, edit, and remove safe zones.
+
+Admin access is available to operators and players with the "dpg_pvp_admin" tag.
+
+Beautiful Neon GUI
+
+- Neon blue, red, and purple design.
+
+- Custom icons and DPG logo.
+
+- Easy-to-use PvP Manager menu.
+
+- Handheld PvP device for quick access.
+
+- Mobile-friendly interface.
+
+Configurable Settings
+
+All settings are available in "config.js", including combat duration, protection time, cooldowns, penalties, and safe zone options.
+
+Commands
+
+- "/dpg:pvpmenu" Open the PvP Manager menu.
+
+- "/dpg:pvp" Toggle personal PvP.
+
+- "/dpg:pvpadmin" Open the admin menu.
+
+- "/dpg:pvpglobal on|off" Control global PvP.
+
+- "/dpg:pvpadmintag grant|revoke <player>" Manage admin access.
+
+- "/dpg:pvpitem" Get the handheld PvP device.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.100 or newer.
+
+- Activate both the Behavior Pack and Resource Pack.
+
+- No experiments or cheats required.
+
+Known Limitations
+
+Minecraft Bedrock scripts cannot directly cancel damage events and may only undo damage afterward. A powerful single hit can still defeat a protected player before damage is reversed. Combat logout penalties are applied when the player rejoins.
+
+DPG PVP Manager Created by DPGCore

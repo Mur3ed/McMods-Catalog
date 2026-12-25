@@ -1,0 +1,139 @@
+CONQUESTA
+
+Kingdoms Land Claims Wars Mob Turrets
+
+Conquesta is a Minecraft Bedrock addon that introduces kingdom management, territory protection, kingdom warfare, and automated defenses.
+
+Build your kingdom, recruit members, protect your territory, and fight against rival kingdoms.
+
+FEATURES
+
+Land Claiming Claim, protect, resize, merge, and manage territories.
+
+Kingdom Management Create kingdoms, invite members, and assign leadership roles.
+
+Kingdom Wars Declare wars, raid enemy territories, surrender, and negotiate territory capture.
+
+Mob Turrets Deploy Skeleton, Blaze, Breeze, Ghast, Wither, and Ender Dragon turrets.
+
+Kingdom Visitors Invite players from other kingdoms as temporary visitors for 3 hours. Visitors are protected from your kingdom's turrets.
+
+Daily Quests Complete daily quests to earn rewards.
+
+Turret Roulette Spend Kingdom Tokens to obtain randomized rewards.
+
+Kingdom Leaderboards Compete with other kingdoms for the highest rankings.
+
+COMMANDS
+
+All commands use the /conquesta: namespace.
+
+Land Claims
+
+/conquesta:claimsmenu Open claims menu
+
+/conquesta:claimhud Toggle HUD
+
+/conquesta:claiminfo View claim information
+
+/conquesta:claimtrust <player> [level] Trust a player
+
+/conquesta:claimuntrust <player> Remove player trust
+
+/conquesta:claimabandon Abandon a claim
+
+/conquesta:claimslist List your claims
+
+/conquesta:claimresize Resize a claim
+
+/conquesta:claimmerge Merge claims
+
+/conquesta:claimsubclaim Create a subclaim
+
+/conquesta:claimsbuy Purchase claim blocks
+
+Kingdom Management
+
+/conquesta:kingdom <action> [argument]
+
+Available actions:
+
+create
+
+disband
+
+invite
+
+accept
+
+leave
+
+list
+
+info
+
+shareclaim
+
+unshareclaim
+
+deputy
+
+cleardeputy
+
+general
+
+cleargeneral
+
+consort
+
+clearconsort
+
+setspawn
+
+clearspawn
+
+Kingdom Wars
+
+/conquesta:declarewar <kingdom> Declare war
+
+/conquesta:warresponse <action> Respond to a war
+
+/conquesta:war <action> Manage war actions
+
+Quests & Rewards
+
+/conquesta:kingdomquests Open quests and leaderboard
+
+/conquesta:roulette Open turret roulette
+
+Administration
+
+/conquesta:adminsettings Open admin settings
+
+/conquesta:admin <action> Access administrative tools
+
+Available actions: inspect, delete, list, expire, endwar.
+
+INSTALLATION
+
+Download the .mcaddon file.
+
+Open the file to import it into Minecraft.
+
+Activate the Conquesta Behavior Pack.
+
+Activate the Conquesta Resource Pack.
+
+Join your world and start playing.
+
+COMPATIBILITY
+
+Minimum Version: 1.21.90
+
+Required Packs: Behavior Pack and Resource Pack
+
+Addon Version: 1.0.0
+
+CREDITS
+
+Developer: Renzity

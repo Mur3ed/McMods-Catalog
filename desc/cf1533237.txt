@@ -1,0 +1,57 @@
+RR Wanted Level adds a crime and bounty system to survival worlds and realms. Crimes give you wanted stars. Stars bring bounty hunters and put a price on your head that other players can collect.
+
+Crimes
+
+- Killing animals: half a star for a cow or a pig, one star for a horse, a dog or a cat, one and a half for a panda or a dolphin.
+
+- A baby animal or a tamed pet: one and a half stars.
+
+- A villager, a wandering trader or an iron golem: one star. A baby villager: two.
+
+- Hitting a villager, or placing TNT within 32 blocks of one.
+
+- Killing a player who is not wanted: one star, more for the next kill within 30 seconds.
+
+Crimes only count in Survival and Adventure. Every crime also lowers your reputation, from Neutral down to Public Enemy.
+
+Wanted stars
+
+- 1 Suspicious: a warning.
+
+- 2 Criminal: 2 pillagers hunt you, bounty 20 coins.
+
+- 3 Dangerous: 4 hunters, bounty 50, a red mark floats over your head.
+
+- 4 Most Wanted: 6 hunters with a ravager, bounty 75, Darkness and Slowness.
+
+- 5 Death Squad: 8 hunters with wither skeletons, bounty 100, Blindness and a heartbeat.
+
+Stars hold for 10 seconds after a crime, then fall by themselves, faster after 30 seconds without one. Without stars the hunters leave.
+
+Bounties and jail
+
+Killing a player with 2 or more stars pays his bounty in bounty coins and is not a crime. The caught player loses his stars and sits 20 seconds in jail (Slowness, Blindness, Nausea) after the respawn. The same happens when the hunters get him.
+
+New: the Pardon Letter
+
+Craft it from Paper, an Emerald and a Gold Ingot, or buy it in the menu for 40 bounty coins. Use it and one star is gone.
+
+Menu and commands
+
+- /wanted, or sneak and use a Book: your record, the bounty board, the letter shop and a switch for the police radio lines.
+
+- /setwanted <player> <0-5> for operators, also as a page in the menu.
+
+Good to know
+
+- One .mcaddon file with two packs. Turn on both.
+
+- Minecraft 1.21.130 or newer. No experiments needed.
+
+- A world that used version 1 keeps every number.
+
+- On Peaceful no hunters appear.
+
+- Random world events: double bounties, an amnesty for players with one star, or more patrols.
+
+The cover picture and the screenshots were enhanced with AI image tools.

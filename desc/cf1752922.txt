@@ -1,0 +1,37 @@
+Die & Reset World turns Minecraft Bedrock into a roguelike. The moment any player dies, the entire world rewinds to exactly how it was when you started: every broken block is back, every mob is respawned, and everyone starts over. It works in singleplayer and multiplayer (if one player dies, everybody resets).
+
+As you explore, the add-on quietly saves each chunk the first time you get close. When you die, an animated loading screen with a progress bar covers the screen while the world is rebuilt, and then you are dropped back at the starting point.
+
+Features
+
+Full world reset on death: blocks, mobs and structures return to their original state.
+
+Singleplayer and multiplayer: one death resets the world for everyone.
+
+Built-in speedrun timer: top-right corner. It starts when you move, resets on death, stops when you kill the Ender Dragon and keeps your best time.
+
+Optimized for mobile: the work is spread across ticks so the game stays smooth, and distant chunks are rebuilt as they load.
+
+Custom hearts: a new red and blue heart style for the health bar.
+
+Admin commands: pause, resume, reset now, set the rebuild distance (416 chunks) and clear the record.
+
+Espanol
+
+Die & Reset World convierte Minecraft Bedrock en un roguelike. En cuanto muere cualquier jugador, todo el mundo vuelve a como estaba al empezar: los bloques rotos regresan, los mobs reaparecen y todos empiezan de cero. Funciona en solitario y en multijugador (si muere uno, reinicia todos).
+
+Mientras exploras, el add-on guarda cada chunk la primera vez que te acercas. Al morir, una pantalla de carga animada con barra de progreso tapa todo mientras se reconstruye el mundo, y luego reapareces en el punto de inicio.
+
+Caracteristicas
+
+Reinicio total al morir: bloques, mobs y estructuras vuelven a su estado original.
+
+Solitario y multijugador: una muerte reinicia el mundo para todos.
+
+Cronometro de speedrun: arriba a la derecha. Empieza al moverte, se reinicia al morir, se detiene al matar al Ender Dragon y guarda tu mejor tiempo.
+
+Optimizado para movil: el trabajo se reparte para que el juego no se trabe, y los chunks lejanos se reconstruyen segun se cargan.
+
+Corazones personalizados: un nuevo estilo rojo y azul para la barra de vida.
+
+Comandos de administrador: pausar, reanudar, reiniciar ahora, cambiar la distancia de reconstruccion (416 chunks) y borrar el record.

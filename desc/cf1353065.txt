@@ -1,0 +1,25 @@
+addon inspired by Gray`s Players Heads
+addon is open source (recommended vscode)
+File is a behavior (Script)
+- NO EXPERIMENTS -
+
+addon about, when you kill a player or die, it drops his head with information such as, nickname of the player who died, about who killed the player, what date the player died and also what time the player died
+
+When you die, you will drop the head with the following information:
+
+died {deadPlayer} date {dateDied} hours {hoursDied}
+
+When you die to another player, the following information will appear:
+
+dead {deadPlayer} died by {causaPlayer} Date {dateDied} Hours {HoursDied}
+
+---What's the difference between H-Players Heads and Gray's Players Heads?
+H-Players Heads adds some extra features, like showing the time the player died and dropping their head without needing a player to kill them.
+
+If you want to make a player drop only when he dies to another player, just look for the file
+
+"H- Players Heads (alternative)"
+
+H-Players Heads is open source, so yes, you can fork my addon, just remember to give credit.
+
+sorry for my english, i used google translate

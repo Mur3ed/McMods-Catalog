@@ -1,0 +1,87 @@
+# Mystic Rings
+
+Carry the power of enchanted potions in your pocket with **Mystic Rings**a survival-friendly collection of 8 craftable magical rings that grant passive buffs simply by resting in your inventory or hotbar. Activate **Overdrive Bursts** in clutch moments and toggle individual ring effects anytime from the built-in Mystic Rings Console.
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+`
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported (per-player toggles and cooldowns)
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **Passive Inventory & Hotbar Buffs:** Rings automatically apply their effects every 2 seconds while carriedno need to hold them in your hand.
+
+- **Overdrive Bursts (Sneak + Use):** Channel any ring into a **12-second Tier II Overdrive Burst** (15 seconds for the Archmage's Omni-Ring) with a 45-second cooldown and custom particle/sound cues.
+
+- **Flicker-Free Night Vision:** Refreshes cleanly above the 10-second threshold so underground and underwater visibility never flickers.
+
+- **Smart Feather Fall:** Keeps normal jumping snappy and automatically triggers Slow Falling the moment you start falling fast.
+
+- **Mystic Rings Console:** Tap **Use** on any ring to toggle individual ring effects ON/OFF (great for turning off Night Vision in daylight), switch between **Full Inventory** and **Hotbar Only** scanning, or toggle Overdrive particles.
+
+- **Endgame Archmage's Omni-Ring:** Fuse all 7 elemental and utility rings with a Netherite Ingot and Echo Shard into a single ultimate ring.
+
+---
+
+## How to Use
+
+- **Passive Buffs:** Craft any ring and keep it anywhere in your inventory (or switch to **Hotbar Only** in the console).
+
+- **Use (Right-Click / Tap):** Opens the **Mystic Rings Console** to toggle individual rings, change scan mode, or inspect your Ring Compendium.
+
+- **Sneak + Use:** Unleashes that ring's **Overdrive Burst** (45-second cooldown).
+
+---
+
+## Rings & Progression
+
+| Ring | Passive Effect | Overdrive Burst (Sneak + Use) | Key Materials |
+
+| --- | --- | --- | --- |
+
+| **Ring of Swiftness** | Speed I | Speed II + Jump Boost II (12s) | Copper Ingot, Sugar, Feather |
+
+| **Ring of Night Vision** | Night Vision | Night Vision + Speed I (15s) | Copper Ingot, Golden Carrot, Glow Ink Sac |
+
+| **Ring of Water Breathing** | Water Breathing | Conduit Power + Speed I (12s) | Copper Ingot, Prismarine Shard, Pufferfish |
+
+| **Ring of Fire Ward** | Fire Resistance | Fire Resistance + Resistance I (12s) | Iron Ingot, Magma Cream, Blaze Powder |
+
+| **Ring of Feather Fall** | Auto Slow-Fall on Drop | Jump Boost II + Slow Falling (12s) | Iron Ingot, Phantom Membrane, Feather |
+
+| **Ring of Regeneration** | Regeneration I | Regeneration II + Absorption I (12s) | Gold Ingot, Glistering Melon Slice, Ghast Tear |
+
+| **Ring of Titan's Might** | Strength I + Haste I | Strength II + Haste II (12s) | Diamond, Amethyst Shard, Blaze Rod |
+
+| **Archmage's Omni-Ring** | All 7 Ring Passives | Archmage Ascendance (15s) | All 7 Rings, Netherite Ingot, Echo Shard |
+
+All recipes unlock automatically in your Crafting Table Recipe Book as you gather their core ingredients.
+
+---
+
+## Installation
+
+1. Download **`mystic-rings.mcaddon`**.
+
+2. Open the file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both the Behavior Pack and Resource Pack automatically.
+
+3. Open **World Settings Add-Ons** and activate both **Mystic Rings BP** and **Mystic Rings RP**.
+
+4. Leave all **Experimental Toggles OFF**achievements remain enabled!
+
+---
+
+## Compatibility & FAQ
+
+- **Are achievements enabled?** Yes! Zero experimental toggles or cheats are required.
+
+- **Can I add this to an existing world?** Yes, it is completely safe to add to existing survival worlds and Realms.
+
+- **Does it conflict with other add-ons?** Noit does not modify `player.json` or vanilla UI screens, so it stacks cleanly with other add-ons and texture packs.
+
+- **W

@@ -1,0 +1,59 @@
+BusinessCraft is an addon for your favorite Minecraft: Bedrock Edition worlds that aims to create a user friendly interface that allows players to add currency and property ownership to ones world. It enables players to buy and sell items and property, and protects players property from vandalism. The addon also protects the area surrounding spawn from vandalism, so make sure to get 100 blocks away before building.
+
+In order to initialize the mod, the player must run the following command upon entering a new world:
+
+/function ecoinit
+
+The mod adds multiple blocks and items, and here is the description of each:
+
+Currency:
+
+The addon adds a currency that is bases on the following items:
+
+-
+
+Single Coin - This item is worth $1 and two can be crafted from one golden nugget.
+
+-
+
+Quad Coin - This item is worth $4 and two can be crafted from 4 iron ingots arranged in a diamond shape in the 3x3 crafting grid.
+
+-
+
+Quarter Note - This item is worth $16.
+
+-
+
+Stack Note - This item is worth $64.
+
+All of these items can be merged to be upgraded and split to be downgraded in the crafting grid.
+
+In addition to these items, the game adds a scoreboard property called money. This property can be accessed through various blocks, in addition to the credit card item which allows players to spend money from their account. Click pause to view your money in your bank account.
+
+Note: the credit card can be crafted with any type of planks.
+
+Blocks:
+
+ATM:
+
+The ATM is a block that allows players to make a withdrawal from their bank account. When clicked, a UI menu pops up inquiring how many of each coin/note the player wishes to withdraw. If the player chooses an amount that they cannot afford, the withdrawal will be canceled.
+
+Depositor:
+
+The depositor is a block that allows players to deposit money into their bank account. When clicked by the player with a coin/note in hand, one of the coin/note will be deposited into the players account.
+
+Property Block:
+
+The property block is a block that allows the player to purchase and sell property. When an unconfigured property block is clicked, a UI menu will pop up asking two sets of (x,z) coordinates. These coordinates should be the opposite corners of the property the player wishes to purchase. If the set of coordinates does not overlap any existing properties, and contains the property block, then the player can purchase the property for a price calculated by X distance x Z distance. Once the property is purchased the player can break the property block, place multiple on the same property, or move the property block if they desire. Additionally, the owner of the new property can click the property block to see details of the property, and there is an option to sell it for the sale price.
+
+If the property block is clicked by a player that is not the owner, it will display information about the property.
+
+Once a player owns a property, any attempts of other players to break or place blocks on the property will be canceled. Keep in mind, explosions will still work.
+
+Vendor:
+
+The vendor is a block that allows players to buy and sell items. It offers seamless transactions between the buyer and the seller where the buyer can have no fear of being scamed.
+
+Once a new vendor is placed on a players property, the owner must make sure that there is a container block such as a hopper two blocks below the vendor. The vendor will only take items from the first slot, so it is recommended to fill the other slots with items other than the ones being sold. It is also recommended to feed more items into the container block in order to restock it.
+
+After the owner has placed the correct blocks, they may click on the vendor block to configure it. First of all, they must choose a price for each purchase. This must be a whole number. Second, they must choose the amount of items that will be sold at each purchase. This must be a positive whole number no greater than the stack size of the item. When the shop is configured, the own

@@ -1,0 +1,52 @@
+# Stackable Spawners x256
+
+Transform hundreds of mob spawners into a single powerful spawner.
+
+Stackable Spawners x256 allows players to combine multiple mob spawners of the same type into one block while preserving the original mob type. Instead of placing dozens or even hundreds of separate spawners, players can upgrade a single spawner all the way up to x256.
+
+## Features
+
+- Stack up to 256 spawners into a single block
+- Supports many vanilla mob spawner types
+- Mob type automatically detected
+- Custom spawner items preserve their mob type
+- Structure-based restoration system
+- Action bar displays information
+- Increased mob spawning based on stack size
+- Max-stack protection
+- Automatic return of excess spawners
+- Designed for Minecraft Bedrock Edition
+
+## How It Works
+
+1. Place a mob spawner.
+2. Add another spawner of the same type.
+3. The spawner stack increases automatically.
+4. Each stack level increases the number of mobs spawned.
+5. Break the stacked spawner to recover your spawners.
+
+## Example
+
+- 1 Zombie Spawner = 1 Zombie spawned per cycle
+- x10 Zombie Spawner = 10 Zombies spawned per cycle
+- x64 Zombie Spawner = 64 Zombies spawned per cycle
+- x256 Zombie Spawner = 256 Zombies spawned per cycle
+
+## Display Information
+
+Each stacked spawner displays useful information including:
+
+- Mob Type
+- Stack Count
+- Spawn Amount
+- Spawn Timer
+
+## Performance Benefits
+
+Large mob farms often require hundreds of separate spawners. This addon reduces clutter and simplifies farm management by allowing all those spawners to be combined into a single block.
+
+## Supported Platforms
+
+Minecraft Bedrock Edition
+
+Suggested by @siegeaccs on discord

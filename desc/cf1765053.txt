@@ -1,0 +1,71 @@
+About
+
+Place ordinary glass blocks or panes to make connected windows without extra crafting. Existing glass near players also converts automatically. Back up your world before enabling this add-on.
+
+Features
+
+- Automatic conversion place ordinary glass and let matching blocks hide their shared borders.
+
+- Clear and stained glass includes glass blocks and panes in all 16 stained colors, plus clear glass.
+
+- Existing builds glass near players is converted gradually as they explore. Distant builds are processed when a player approaches.
+
+- Connected panes panes attach to neighboring blocks and preserve water already inside them during conversion.
+
+- Vanilla inventory items Silk Touch returns the matching ordinary glass block or pane. Mining without Silk Touch drops nothing.
+
+- Creative building picked seamless glass items are changed back into their ordinary glass equivalents.
+
+- Independent add-on the original Seamless Glass is not required.
+
+How to use
+
+- Import the .mcaddon into Minecraft Bedrock.
+
+- Activate the Seamless Glass Plus Behavior Pack and its included Resource Pack for your world.
+
+- Craft or obtain ordinary glass or glass panes as usual.
+
+- Place matching glass next to each other to create a seamless window.
+
+No special recipes, commands or experimental toggles are needed. Existing nearby glass is converted in the background, so large builds may take a little time.
+
+Conversion modes
+
+Game Directors can choose one mode for the whole world. The setting survives restarts. Run /sgp to see the current mode.
+
+- /sgp auto connects newly placed glass and gradually converts existing glass near players. This is the default.
+
+- /sgp placed converts only glass that players place from now on. Already converted windows stay connected.
+
+- /sgp restore stops new conversions and returns nearby Plus blocks and panes to ordinary glass. Color and water inside panes are preserved.
+
+Back up your world first. Restoration works gradually in loaded areas around players. Keep both packs active, visit every build in every dimension and check the windows before removing the packs. Switching back to Auto converts restored glass again.
+
+Important notes
+
+- This add-on changes placed blocks. Your inventory uses ordinary glass, but converted blocks in the world are add-on blocks. Commands or other add-ons that specifically look for vanilla glass may behave differently.
+
+- Keep both packs active. Removing the add-on does not turn converted blocks back into ordinary glass. Back up an existing world before enabling automatic conversion.
+
+- Full glass blocks remove shared borders with matching blocks of the same color. Different colors keep their own appearance; panes can still attach to neighboring blocks.
+
+- Pane shapes and collisions may differ from vanilla panes. This add-on does not promise identical behavior for every vanilla interaction.
+
+- The original Seamless Glass uses separate, manually crafted blocks. Those blocks are left untouched if both add-ons are enabled.
+
+Related add-on
+
+To keep existing windows untouched, choose Seamless Glass instead. Only the glass you craft and place yourself will connect.
+
+Languages
+
+All 34 converted glass block and pane names and the automatic conversion instructions are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French, German, Italian, Polish, Japanese and Korean.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.60 or newer
+
+- Both included Seamless Glass Plus packs must be active
+
+- No experimental toggles or external add-on dependencies required

@@ -1,0 +1,65 @@
+Chisel is an unofficial port of the original Chisel mod for Minecraft Java Edition, adapted for Minecraft Bedrock Edition. The goal is to recreate the original experience as closely as possible while adapting its mechanics to Bedrock and expanding its functionality with new tools and features.
+
+Explore over 3,000 decorative block variations and give your builds a new level of detail!
+
+License and credits:
+
+This add-on is distributed under the GNU General Public License v2.0 (GPL-2.0), following the same license as the original Chisel mod.
+
+All rights to the original work belong to their respective authors and contributors. Special thanks to everyone who helped make the original project possible.
+
+You can find the original Java mod on CurseForge:
+
+https://www.curseforge.com/minecraft/mc-mods/chisel
+
+A license notice and attribution information are also included in the add-on's README.txt file.
+
+CHISEL TOOLS
+
+The original Chisel functionality has been expanded with four different tools: Copper, Iron, Diamond, and Netherite Chisels. Each tool has its own durability, offering different options depending on how much you want to chisel.
+
+Durability:
+
+- Copper Chisel: 512
+
+- Iron Chisel: 1,024
+
+- Diamond Chisel: 5,056
+
+- Netherite Chisel: 10,048
+
+Each block processed consumes 1 durability point, whether it is chiseled through the inventory interface or directly in the world.
+
+CHISEL MODES
+
+Different tools provide access to different carving modes, allowing you to modify individual blocks or entire areas at once.
+
+- Copper & Iron: Simple.
+
+- Diamond: Simple, Row, Column, and Panel 3x3.
+
+- Netherite: Simple, Row, Column, Panel 3x3, Circle 5x5, Panel 5x5, Panel 9x9, and Volume 9x9x9.
+
+BLOCK VARIATIONS
+
+Discover over 3,000 block variations based on the original Chisel mod, adapted for Minecraft Bedrock Edition.
+
+Use the Chisel inventory to browse the available variations and select the designs you want for your builds. You can also change block variations directly in the world without opening the inventory.
+
+NEW BLOCKS & RECIPES
+
+Additional blocks have been introduced to support the new content:
+
+Marble and Limestone: Generate naturally in the world.
+
+Other new blocks: Can be obtained through crafting recipes.
+
+Once obtained, these blocks can be processed with the Chisel to unlock their available variations.
+
+CONTROLS
+
+- Break: Switch to the next block variation.
+
+- Interact: Switch to the previous block variation.
+
+- Sneak + Interact: Open the Chisel inventory.

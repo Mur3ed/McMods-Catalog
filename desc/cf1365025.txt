@@ -1,0 +1,37 @@
+Performance Upgrade:
+This new version replaces dynamic data storage with scoreboards, making the addon significantly more performance-friendly.
+
+Efficient Data Management:
+Once a player reaches 500 interactions, the oldest entry is automatically removed to prevent scoreboard overflow and maintain optimal performance.
+
+- Achievements now Obtainable
+
+ChestWatch Addon for Minecraft Bedrock Real-time container tracking with admin-level insight ChestWatch is a lightweight utility addon that detects when players open any of the following storage blocks:
+
+- Standard Chests
+
+- Trapped Chests
+
+- Barrels
+
+- All 16 Shulker Box colors
+
+Want a few alternate phrasings or a version tailored for a changelog, Discord post, or in-game tooltip? I can whip those up too.
+
+Whether you're building adventure maps, moderating servers, or crafting custom mechanics, ChestWatch gives you precise control over container interactions. Admin Clock Mode Grant yourself the Admin tag and crouch then interact with a clock to unlock full visibility into all container activity:
+
+- Block type opened
+
+- Coordinates of interaction
+
+- Time and date
+
+- Dimension (Overworld, Nether, End)
+
+Perfect for debugging, moderation, or lore-driven mechanics. Fully Compatible
+
+- Works on Realms and Servers
+
+- No experimental features required
+
+- Plug-and-play with vanilla-friendly design

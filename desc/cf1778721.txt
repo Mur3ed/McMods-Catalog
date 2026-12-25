@@ -1,0 +1,32 @@
+Type 95 Sniper Rifle: Explosion Formula (v1.0.0)
+Made/ported by Hamzah Gamer. Original Java mod by rimuru.dev.
+
+A bolt-action sniper rifle carrying the Elinium Type 95 computation orb. Hold right click to stack formula circles in front of the barrel, one ring every two seconds, for up to ten seconds. Let go and a bolt of light leaves the barrel. It slows as it flies, three seals slam down where it lands, everything pulls in to one point, and it bursts.
+
+Features
+
+- Custom 3D rifle with a bolt that cycles after each shot and a spinning brass orb.
+
+- Charge for up to 10 seconds. The longer you charge, the bigger the blast.
+
+- Sneak to scope in and zoom, with the range shown on screen.
+
+- A mushroom-cloud explosion with a glowing fireball, a teal-edged cap, a gold underglow, flying sparks and debris, and gold formula circles on the ground.
+
+- A crater carved into the terrain, with screen shake and a white flash.
+
+- The original sounds from the Java mod, including the boom heard from far away.
+
+- A settings menu for blast power, damage, the cinematic camera, and True Erasure. Open it by sneaking and jumping, or with /scriptevent tanya:menu.
+
+- A 30 second cooldown in survival.
+
+Recipe: ender eye, 2 netherite ingots, a crossbow and a spyglass, in the same layout as the Java mod.
+
+Warning: at the default power the blast covers over 100 blocks and can freeze or crash weaker devices. Keep the power low on phones.
+
+Install: import the .mcaddon, then turn on both packs in your world with Beta APIs enabled. It needs Minecraft 1.21.100 or newer.
+
+if you are showcasing this mod ,so credit me as creator
+
+mod is inspired from java mod "type-95 "

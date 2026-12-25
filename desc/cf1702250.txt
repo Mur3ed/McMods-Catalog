@@ -1,0 +1,101 @@
+SIMPLETPA TPA SYSTEM
+
+SimpleTPA is a lightweight and customizable addon that adds a complete player-to-player teleport request system to your server. Players can send teleport requests, request other players to teleport to them, accept or deny requests, and manage their requests through an easy-to-use in-game menu.
+
+The addon is designed for multiplayer survival, SMP, economy, faction, and community servers that need a simple and reliable teleport system without unnecessary features or complicated setup.
+
+COMMANDS
+
+SimpleTPA uses its own dedicated /tpa: command system.
+
+-
+
+Command
+
+Description
+
+/tpa:tpa <player>
+
+Request to teleport to another player.
+
+/tpa:tpahere <player>
+
+Request another player to teleport to you.
+
+/tpa:menu
+
+Open the main TPA menu.
+
+Request Responses
+
+Command
+
+Description
+
+/tpa:tpaccept [player]
+
+Accept an incoming teleport request.
+
+/tpa:tpdeny [player]
+
+Deny an incoming teleport request.
+
+/tpa:tpacancel
+
+Cancel an outgoing teleport request.
+
+RTP Commands
+
+Command
+
+Description
+
+/tpa:rtp
+
+Open the RTP dimension selection menu.
+
+/tpa:rtp overworld
+
+Random teleport in the Overworld.
+
+/tpa:rtp nether
+
+Random teleport in the Nether.
+
+/tpa:rtp the_end
+
+Random teleport in the End.
+
+Settings & Managment
+
+Command
+
+Description
+
+/tpa:tpatoggle
+
+Toggle incoming teleport requests.
+
+/tpa:tpauto
+
+Toggle automatic acceptance of teleport requests.
+
+/tpa:tpasettings
+
+Open player settings, including admin configuration for players with the Admin tag.
+
+/tpa:lang <EN
+
+ES>` | Change your language to English or Spanish.
+
+The /tpa:config command is restricted to players with the admin.
+
+LANGUAGE SUPPORT
+
+SimpleTPA includes built-in support for:
+
+- English
+
+- Espanol
+
+Each player's selected language is stored individually, allowing different players to use everything in their preferred language without changing the language for everyone else.

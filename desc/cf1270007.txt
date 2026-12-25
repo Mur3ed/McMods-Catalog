@@ -1,0 +1,75 @@
+QWO - DOCUMENTATION
+
+LAYOUT KEYS
+
+General
+
+- blank: p00
+
+- disabled: p30
+
+- remove-background-button: b00
+
+Modified Disabled Texture
+
+- default: pressed-texture
+
+- default: d01
+
+- paperdoll: d02
+
+- disable_texture_2: d03 (only available in clean edition)
+
+Modified Disabled Label
+
+- default: minecraftSeven
+
+- MinecraftTen: t01
+
+- MinecraftTen + y^ offset: t02
+
+Structure
+
+- right third: p11
+
+- right half: p12
+
+- left third: p21
+
+- left half: p22
+
+Size
+
+- default: 30
+
+- 60: ss1
+
+- 90: ss2
+
+- 120: ss3
+
+- 150: ss4
+
+Header Button
+
+- left arrow: p40
+
+- right arrow: p41
+
+- faq: p42
+
+- warn: p43
+
+Form Title
+
+- default: MinecraftSevenFont
+
+- MinecraftTenFont: tt1
+
+Resources
+
+- Creator: @Nperma
+
+- StarlibV2: pipangry.github.io/docs-starlib
+
+- Download

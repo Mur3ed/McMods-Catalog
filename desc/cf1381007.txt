@@ -1,0 +1,11 @@
+This addon lets you define specific zones in your world where PvP is enabled. Outside these zones, combat is automatically disabled. Players will see messages and hear sounds when entering or leaving PvP zones.
+
+Commands
+
+- /pvpzone:create <name> <x1> <y1> <z1> <x2> <y2> <z2> Create a new PvP zone in your current dimension. Use quotes around the name if it contains spaces.
+
+- /pvpzone:delete <name> Remove an existing zone. Use quotes if the name contains spaces.
+
+- /pvpzone:zones List all defined zones.
+
+This addon does not disable achievements.

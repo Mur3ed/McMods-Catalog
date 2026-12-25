@@ -1,0 +1,160 @@
+Crosshair Fix Addon for Minecraft Education Edition
+
+Description
+
+Fix the disappearing crosshair bug in Minecraft Education Edition with one simple command!
+
+This behavior pack addon solves the common crosshair visibility issue that affects Minecraft Education Edition players. When your crosshair (reticle/cursor) disappears or becomes invisible during gameplay, simply run the /kaidaz18:crosshair command to instantly restore it.
+
+Problem Solved
+
+Many Minecraft Education Edition users experience a frustrating bug where the crosshair (the + symbol in the center of the screen) randomly disappears, making it difficult to:
+
+- Place blocks accurately
+
+- Mine blocks
+
+- Interact with objects
+
+- Aim properly
+
+- Play the game effectively
+
+This addon provides an automated fix that previously required manual switching between game modes and dimensions.
+
+Features
+
+One-Command Fix - Just type /kaidaz18:crosshair or /crosshair
+No Cheats Required - Works without enabling cheats
+Available to All Players - Any player can use it, not just operators
+Automatic Recovery - Returns you to your exact location and game mode
+Safe & Reliable - Saves your position before making any changes
+Works in All Dimensions - Overworld, Nether, and End
+Education Edition Compatible - Built specifically for EDU version
+
+How It Works
+
+The addon uses the Minecraft Script API to create a custom command that:
+
+- Saves your current location and game mode
+
+- Temporarily switches you to spectator mode
+
+- Teleports you to The End dimension (coordinates 1000, 500, 1000)
+
+- Teleports you back to your original location
+
+- Restores your original game mode
+
+- Displays a success message
+
+This process forces the game to refresh the HUD and crosshair rendering, fixing the visibility bug.
+
+Installation
+
+- Download the crosshair-fix-addon.mcpack file
+
+- Double-click the file to import it into Minecraft Education Edition
+
+- Open your world settings
+
+- Navigate to "Behavior Packs"
+
+- Activate the "Crosshair Fix" addon
+
+- Start playing!
+
+Usage
+
+When your crosshair disappears during gameplay:
+
+/kaidaz18:crosshair
+
+Or use the shorter version:
+
+/crosshair
+
+The fix takes approximately 2 seconds to complete, and you'll see a green success message when done.
+
+Technical Information
+
+- Pack Format: Behavior Pack (Script API)
+
+- Minimum Version: Minecraft 1.21.100+
+
+- Script API Version: @minecraft/server 2.1.0+
+
+- File Format: .mcpack
+
+- Type: JavaScript behavior pack addon
+
+Troubleshooting
+
+Command not found?
+Make sure the behavior pack is activated in your world settings.
+
+Still not working?
+Try reloading the world or restarting Minecraft Education Edition.
+
+Error messages?
+Ensure you're running Minecraft version 1.21.100 or higher.
+
+Support & Issues
+
+If you encounter any problems or have suggestions, this addon was created to help the Minecraft Education Edition community deal with the persistent crosshair visibility bug.
+
+Version History
+
+v1.0.0 - Initial release
+
+- Custom command registration
+
+- Spectator mode cycling
+
+- End dimension teleportation
+
+- Automatic position/gamemode restoration
+
+License
+
+Free to use and distribute for educational purposes.
+
+Keywords & Tags
+
+- Minecraft Education Edition crosshair fix
+
+- Disappearing crosshair bug solution
+
+- Missing reticle repair addon
+
+- Invisible cursor fix Minecraft EDU
+
+- Education Edition behavior pack
+
+- Crosshair bug workaround
+
+- Minecraft EDU troubleshooting
+
+- Script API custom command
+
+- Spectator mode fix
+
+- Bedrock Edition crosshair issue
+
+Common Search Terms This Fixes
+
+- "minecraft education edition crosshair disappeared"
+
+- "crosshair missing minecraft edu"
+
+- "how to fix invisible crosshair minecraft"
+
+- "minecraft education cursor gone"
+
+- "reticle not showing minecraft"
+
+- "crosshair vanished minecraft education"
+
+- "center dot missing minecraft"
+
+- "aim point disappeared minecraft edu"

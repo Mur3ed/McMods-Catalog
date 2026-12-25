@@ -1,0 +1,45 @@
+RR Back on Death
+
+One bad death should not cost you an hour of gear. This addon remembers exactly where you died and puts the way back in your hand: a Soul Compass that teleports you to your own death spot, in any dimension, before the timer runs out.
+
+What you get
+
+- Death spot: the moment you die, your exact position is saved, with the dimension and the cause. You get it back with one tap.
+
+- Death history: your last 10 deaths stay listed with coordinates, dimension and cause, and any of them can be your destination while it is still valid.
+
+- Soul Compass: a craftable item (compass plus echo shard) that opens the recovery menu on a tap. You are given one when you join, it stays with you through death, and a new one arrives if you lose it.
+
+- Live compass HUD: while a spot is active, your action bar shows distance, direction and the time left, so you always know where your stuff is.
+
+- Recovery rewards: come back within 30 seconds for a small XP tip. Slower returns still work, with a smaller tip.
+
+- Death titles and stats: nine titles to unlock, a recovery rate, your top causes of death and a server leaderboard of the best survivors.
+
+- Death report: after respawning you get four short lines: what killed you, where, how long you have, and one quote.
+
+- My Settings: four per-player switches for the HUD, the expire warnings, the close call alert and the XP reward.
+
+- Admin panel: the expire timer (1 minute up to no expire) and the teleport cooldown, saved for the whole world.
+
+How to use it
+
+- Tap the Soul Compass, a Clock or a plain Book to open the menus.
+
+- Sneak with a written book for the stats page, and sneak with a name tag for the admin panel.
+
+- Die, respawn, read the report, tap the compass, teleport, grab your gear.
+
+Install
+
+One file: a .mcaddon with the behavior pack and its resource pack inside. Import it, then turn on both packs in your world settings: the behavior pack for the menus, the resource pack for the compass texture. Minecraft does not switch the second one on by itself. No experiments are needed. Minecraft 1.21.120 or newer.
+
+Updating from 3.0.0
+
+Your death log, your stats and the admin settings carry over automatically.
+
+Made by Racing Raftaar
+
+AI Disclaimer
+
+Some of the images in this project, including the cover and gallery screenshots, were created or enhanced with AI tools for better presentation.

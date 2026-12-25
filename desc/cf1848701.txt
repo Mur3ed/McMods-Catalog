@@ -1,0 +1,25 @@
+The sun is no longer your friend
+
+Daylight in the Overworld is now deadly. Step into direct sunlight and you have three seconds to find shelter before the sun sets you on fire again and again until you get under cover, underground or underwater. Nighttime, the Nether and the End are safe. The darkness is your shelter. The sunlight is your enemy.
+
+What it does
+
+- Deadly sunlight: direct daylight in the Overworld sets exposed players on fire after a 3-second grace period, re-applied every 2 seconds while they stay exposed.
+
+- Shelter works: any solid block above you stops the burn roofs, caves, trees with solid leaves, even glass. Grass, torches, vines and rails don't count as cover.
+
+- Fair warnings: the action bar warns you the moment the sun starts burning, and tells you when you are safe again.
+
+- Safe where it should be: night, the Nether, the End, Creative and Spectator are untouched. Rain and water can still put the fire out, as in the normal game.
+
+- Lightweight: one small script, checked once a second, with the shelter column cached no lag, no experiments, no resource pack.
+
+How it is built
+
+Script API only: @minecraft/server 1.11.0, stable. No commands, no cheats, no experimental toggles. Achievements stay on.
+
+Install
+
+Open the .mcpack, then add the behaviour pack to your world, or put it in your server's behavior_packs folder and list it in world_behavior_packs.json. Needs Minecraft 1.21.0 or newer.
+
+Not affiliated with Mojang or Microsoft.

@@ -1,0 +1,37 @@
+Player Hitbox is inspired by Java Edition's debug hitboxes while staying faithful to Minecraft Bedrock's own mechanics, combining high precision with careful attention to detail. It provides a real-time visual representation of player bounding boxes, riding position, eye level, and look direction.
+
+Rather than copying Java values, the resource pack is built around authentic Bedrock behavior, accurately reflecting true player dimensions and offsets across different states. The look ray smoothly follows head rotation, clearly indicating the direction a player is looking.
+
+A built-in settings menu lets you switch between the combat hitbox and collision box, customize line thickness with distance scaling, toggle your own hitbox or individual elements, and fine-tune RGB colors with over 79.2 octillion possible combinations. Fully client-side and compatible with servers, Player Hitbox offers a precise visual reference for combat, aiming, and understanding player positioning.
+
+Default hitbox:
+
+Sneaking hitbox:
+
+Crawling, swimming, and gliding hitbox:
+
+Sleeping hitbox:
+
+Pack Settings:
+
+Show Hitboxes: Master toggle that enables or disables all visuals globally.
+
+Show Own Hitbox: Toggles the visibility of your own hitbox in third-person view.
+
+Bounding Box: Switches between Hitbox (the combat target area used for attacks and projectiles) and Collision (the physical box used for movement and block collisions).
+
+Line Thickness: Sets the base thickness of all wireframe lines (Thin, Medium, or Thick).
+
+Scale with Distance: Dynamically scales line thickness based on camera distance so outlines stay clear and readable from afar.
+
+Ignore Occlusion: Renders hitboxes through blocks and obstacles. Designed for anarchy servers; not recommended on regular servers.
+
+Show Bounding Box: Toggles the visibility of the main player outline. RGB sliders below allow independent color customization.
+
+Show Riding Position: Toggles the visibility of the mount attachment indicator while riding. RGB sliders below allow independent color customization.
+
+Show Eye Level: Toggles the visibility of the eye-height frame. RGB sliders below allow independent color customization.
+
+Show Look Ray: Toggles the visibility of the directional arrow indicating where a player is looking. RGB sliders below allow independent color customization.
+
+MCPEDL | CurseForge

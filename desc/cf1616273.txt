@@ -1,0 +1,43 @@
+This mod changes the default behavior of explosions in Minecraft Bedrock Edition.
+
+Now, after an explosion, blocks don't just disappear; they gain physical motion: they scatter from the epicenter, possess their own velocity, fall under the influence of gravity, and interact with surrounding blocks.
+
+The mod adds an effect of scattering debris after explosions, making destruction more dynamic and spectacular.
+
+Features:
+
+Block physics after explosions
+
+Block scattering from the blast wave
+
+Gravity and collisions
+
+Preservation of block properties during movement
+
+Support for different types of explosions
+
+Supported Explosions:
+
+TNT
+
+Creeper
+
+Ender Crystal
+
+Bed (in the Nether and the End)
+
+Respawn Anchor
+
+Other vanilla explosion sources
+
+Requirements:
+
+Experimental features enabled in world settings
+
+Note:
+
+The number of simultaneously flying blocks depends on the size of the explosion and may affect device performance.
+
+(The mod was written for
+
+Bedrock versions 1.26.0+)

@@ -1,0 +1,19 @@
+No Block Destruct Particles
+
+A lightweight pack that removes the block destruct particles that typically appear when you destroy blocks in Minecraft Bedrock. Other particles like fire, water, smoke, potion effects, and others remain as normal this pack solely targets the block destruct "dust" effect, so there are no visual changes to other parts of the game.
+
+For those who don't know, block destruct particles are small particles in the form of broken block textures that appear whenever you mine or destroy something. In many situations, especially when mining quickly, rebuilding large areas, or auto-farming, these particles can pile up and make the screen feel cluttered or visually cluttered. This pack addresses this issue without having to disable the entire particle system in the game.
+
+Perfect for those of you who:
+
+Often get annoyed by messy visuals when mining or dismantling large structures
+
+Want a cleaner, neater look when building, redstone, or farming
+
+Play on a low-spec device and want to reduce the rendering load from particle buildup
+
+Enjoy making videos or screenshots and want cleaner visuals without the distraction of small particles
+
+Technically, this pack works by overriding Minecraft's default minecraft:block_destruct particle definition, setting the number of particles emitted to zero. Because of this specific approach, this pack can be safely combined with other resource packs and doesn't affect gameplay mechanics at allit's purely a visual change.
+
+This pack supports Minecraft Bedrock version 1.20 and above and is suitable for both survival and creative environments. If you have any suggestions, feature requests, or bugs, please let us know in the comments!

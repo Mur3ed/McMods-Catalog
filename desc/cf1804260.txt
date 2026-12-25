@@ -1,0 +1,82 @@
+Cracki Playz Kit Pack
+
+Cracki Playz Kit Pack is a PvP kit add-on for Minecraft Bedrock Edition. With one command you get a full combat loadout, with enchanted armor, weapons and items already placed in a set hotbar order. You don't need to set up your inventory before a fight.
+What is it for?
+It's built for players who want to jump straight into PvP, duels, practice and UHC-style matches on mobile.
+
+The seven kits
+
+Mace Kit
+
+Armor: diamond armor (Protection IV, Unbreaking III, Mending) and a shield.
+Hotbar: Mace, Elytra, wind charges, wooden spear, netherite spear, totem, golden apples, diamond sword, ender pearls.
+Inventory: cooked beef, extra wind charges, totems and ender pearls.
+
+NetPot Kit (red text)
+Armor: netherite armor (fully enchanted) and a totem in the offhand.
+Hotbar: netherite sword, Fire Resistance, Instant Health II, Strength II, Speed II and golden apples.
+Inventory: more splash potions of Instant Health II, Strength II, Speed II and Fire Resistance, plus totems.
+
+Sword Kit (white text)
+Armor: diamond armor and a shield.
+Hotbar: diamond sword (no Fire Aspect), diamond axe and 5 golden apples.
+
+Crystal Kit (purple text)
+Armor: netherite armor and a totem in the offhand.
+Hotbar: respawn anchors, glowstone, netherite sword, netherite pickaxe, golden apples, ender pearls, obsidian, end crystals and a totem.
+Inventory: more obsidian, end crystals, respawn anchors, ender pearls and totems.
+
+Cart Kit (orange text)
+Armor: netherite armor.
+Hotbar: bow (Power V, Flame, Infinity), rails, TNT minecart, golden apples, oak logs, ender pearls, cobwebs, netherite sword (no Fire Aspect) and a totem.
+Inventory: TNT minecarts, ender pearls, a netherite axe, arrows and totems.
+
+Spear Kit (green text)
+Armor: fully enchanted diamond armor.
+Hotbar: netherite spear (Sharpness V), elytra, firework rockets, wind charges, golden apples, ender pearls, diamond sword (no Fire Aspect) and totems.
+Inventory: more firework rockets, ender pearls, wind charges and totems.
+
+BuildUHC Kit (yellow text)
+Armor: diamond armor and a shield.
+Hotbar: oak planks, lava bucket, bow, cobwebs, 8 golden apples, water bucket, fishing rod, diamond sword (no Fire Aspect) and a totem.
+Inventory: diamond axe, diamond pickaxe, cobblestone, lava and water buckets, oak planks and a totem.
+
+Commands
+
+/function kit/mace gives the Mace Kit to you. Add /all to give it to every player, as in /function kit/mace/all.
+
+/function kit/nethpot and /function kit/nethpot/all for the NetPot Kit.
+
+/function kit/sword and /function kit/sword/all for the Sword Kit.
+
+/function kit/crystal and /function kit/crystal/all for the Crystal Kit.
+
+/function kit/cart and /function kit/cart/all for the Cart Kit.
+
+/function kit/spear and /function kit/spear/all for the Spear Kit.
+
+/function kit/uhc and /function kit/uhc/all for the BuildUHC Kit.
+
+Chat commands
+
+Type !mace, !nethpot, !sword, !crystal, !cart, !spear or !uhc in chat to get that kit.
+
+Auto kit on spawn
+
+Tag a player with /tag @s add mace (or any kit name) to get that kit every time they spawn or respawn.
+
+How it works
+
+Run a kit command. A colored "Applying..." message shows, followed by a short wait of one second. Then the armor, weapons and items are placed, and a "KIT EQUIPPED" title appears with a light particle effect and sound. Anything already in your hotbar moves to your inventory, so nothing is lost. If an enchant or item can't be added, a chat message tells you which one.
+
+Installation
+
+Import the .mcaddon file into Minecraft.
+Open your world settings and activate Cracki Playz Kit Pack.
+Turn on cheats, because the /function commands need them.
+Run any kit command.
+Compatibility
+Made for Minecraft Bedrock Edition on mobile, version 26.50 and newer.
+
+Credit
+Created by Cracki Playz.

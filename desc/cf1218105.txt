@@ -1,0 +1,47 @@
+This addon add Wonderblocks mobs, and you can be converted into the Wonderblocks
+
+Default appearance can be set to normal player, Go, Stop, Again,random Go Stop, or random Go Stop Again form
+
+When Default Wonderblocks Character is Normal Player, the default form when spawning is normal player form; when Default Wonderblocks Character is Go/Stop/Again, the default form when spawning is Go/Stop/Again form; when Default Wonderblocks Character is Random Go Stop, the default form when spawning is random Go Stop form; when Default Wonderblocks Character is Random Go Stop Again, the default form when spawning is random Go Stop Again form
+
+Method for turning into a Wonderblocks:
+
+Press and hold the screen or right-click while holding morph item can morph Wonderblocks characters (does not consume items)
+
+Morph Crew class items can be used to switch between multiple forms:
+
+Breakfast Crew has 3 forms, Moving Crew has 4 forms, Rainy Day Crew has 3 forms, Splatting Crew has 4 forms, Beach Crew has 3 forms, Dancing Crew has 4 forms, Door Crew has 3 forms, Growing Crew has 4 forms, Musical Crew has 3 forms
+
+Use Moving Crew item will switch in Forwards, Right, Backwards, Left order
+
+The above Wonderblocks morph will be store
+
+Remove Morph:
+
+Press and hold the screen or right-click while holding remove morph item can remove morph (does not consume items)
+
+Crafting recipes for remove morph item:
+
+Wonderblocks Mobs:
+
+Wonderblocks mobs will naturally spawn in the Overworld
+
+Naturally spawn Wonderblocks mobs can be turn on or off of settings from Wonderblocks behavior pack
+
+When Nature spawn Wonderblocks mobs is true, the Wonderblocks will spawn naturally; When the Nature spawn Wonderblocks mobs is false, the Wonderblocks will not spawn naturally
+
+All naturally spawned can morph Wonderblocks drop their corresponding Morph item when they die
+
+Wonderblocks spawned by spawn egg or /summon do not drop morph item upon death, and summon Wonderblocks that drop morph item upon death:
+
+/summon <wonderblocks:EntityType> ~ ~ ~ ~ ~ minecraft:nature_spawn
+
+Do Blocks generated with a Spawn Egg can change their do-icon within 10 seconds
+
+Use Arty spawn egg on Arty can spawn Little Hopper
+
+Wonderblocks Characters Pictures:
+
+Copy Wonderblocks:
+
+You can put the morph item into the crafting area to copy the spawn egg

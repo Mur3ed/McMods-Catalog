@@ -1,0 +1,87 @@
+Chest rooms full of identical chests take up your whole base. Chest.zip zips them: two chests become one block, two of those become one again, all the way up to 64 chests in a single block. Pages work like a book, and a search button finds which page your diamonds ended up on.
+
+Features
+
+- Double it, again and again 2 chests x2, 2 x2 x4 ... up to x64 (1,728 slots) in one block.
+
+- Pages with buttons one page = one vanilla chest. First / previous / next / last buttons in the bottom row; the page icon shows where you are.
+
+- Search every page type part of an item name (diamond, oak_log) or a custom name and get a list of every page holding it. Leave it empty to search for the item in your hand.
+
+- Jump to a page type a page number and go straight there.
+
+- A real chest look vanilla-sized chest model with a zipper along the lid seam, a colour-coded zipper pull per tier, and an animated lid with open/close sounds.
+
+- Safe storage explosion-proof, and a chest that still holds items can't be broken (toggle in settings). Every slot is saved the moment you change it.
+
+- Unzip anytime put a Compressed Chest alone in the crafting grid to get two of the tier below back.
+
+- Settings & credits /chestzip:settings for item protection, sounds and the in-form credits QR codes.
+
+How to use
+
+- Craft x2: put 2 chests anywhere in a crafting table 1 Compressed Chest x2.
+
+- Go bigger: 2 x2 x4, 2 x4 x8, 2 x8 x16, 2 x16 x32, 2 x32 x64.
+
+- Place and open it like a normal chest.
+
+- Bottom row buttons, left to right: first previous search page number go to page next last.
+
+- Search: click , type part of the item ID or its custom name (or leave it empty to use the item in your hand), then pick a page from the results.
+
+- Go to page: click and type a page number.
+
+- Unzip: put 1 Compressed Chest in the crafting grid 2 of the tier below.
+
+TierRecipePagesSlots
+
+x22 Chests254
+
+x42 x24108
+
+x82 x48216
+
+x162 x816432
+
+x322 x1632864
+
+x642 x32641,728
+
+Command: /chestzip:settings settings (operators) and credits (everyone).
+
+Required / Notes
+
+- Minecraft Bedrock 26.70 or newer.
+
+- Experiments: "Beta APIs" must be ON. Chest.zip uses the new beta container screen API.
+
+- Both packs are required: Chest.zip BP + Chest.zip RP.
+
+- Achievements: not available, because an experiment is required.
+
+- Multiplayer: players looking at the same chest share the same page. (not tested yet)
+
+- Realms / BDS: need Beta APIs enabled. (not tested yet)
+
+- Vibrant Visuals: the resource pack declares PBR support. (not confirmed yet)
+
+- Hoppers do not insert into or pull from Compressed Chests.
+
+- Search matches item IDs (English) and custom names. Translated names such as Japanese can't be typed in; leave the search empty to search for the item in your hand instead.
+
+- /kill @e also kills Chest.zip's hidden storage and spills the items. Use /kill @e[type=!chestzip:storage].
+
+- Don't move Compressed Chests with pistons or replace them with commands: the items drop where the chest used to be.
+
+- Compatible with other add-ons: no player.json or vanilla file overrides.
+
+FAQ
+
+The chest won't open / nothing happens. Turn on the "Beta APIs" experiment, check both packs are active, and make sure you are on 26.70 or newer.
+
+I can't break my Compressed Chest. It still holds items. Empty it first, or turn off "Protect filled chests" in /chestzip:settings (breaking it then drops everything).
+
+What happens in an explosion? Nothing. Compressed Chests and their contents are explosion-proof.
+
+Can I get my chests back? Yes. Put one Compressed Chest in the crafting grid to unzip it into two of the tier below, down to two vanilla chests.

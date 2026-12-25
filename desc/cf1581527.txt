@@ -1,0 +1,37 @@
+This add-on adds a new item that allows you to copy the stored items inside a container into another container.
+
+Great for quickly duplicating fully-stocked storage setups across builds or servers.
+
+HOW TO USE?
+
+- Interact with a container (chest, barrel, shulker box, dispenser, etc.) while holding the Storage Copier item to copy its contents.
+
+- Interact again with a container block to paste its old contents are replaced with what you copied.
+
+- Sneak + interact to overwrite the current clipboard.
+
+- Custom names, lore, enchantments, and potion effects are all preserved.
+
+- Interacting with an empty container does nothing useful it just shows "Container is empty."
+
+CRAFTING
+
+DURABILITY
+
+- 3456 uses; each pasted item costs 1 durability.
+
+- Enchantable with Unbreaking and Mending (Anvil only).
+
+- Repairable with Obsidian (restores 25% durability per item, via Anvil).
+
+Item name is dynamically change the color depending on the state:
+
+GREEN: the clipboard is empty
+
+YELLOW: there are items in the clipboard
+
+Requires Minecraft Bedrock 1.21.130+ (better use v26.10 and above)
+
+This add-on doesn't disable achievements.
+
+DO NOT re-upload this add-on without the official download links.

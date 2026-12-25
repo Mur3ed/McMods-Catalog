@@ -1,0 +1,110 @@
+The Crucible DOOM Eternal
+
+The Doom Slayer's legendary blade, a sword of pure crimson Wraithfire. With a Crucible charge, one swing cuts a demon in two. Glory-kill staggered enemies for health, set them ablaze for armor, and when the blade overcharges, bring it down like the final blow on the Icon of Sin.
+
+Achievements friendly No Experiments / Beta APIs Bedrock 1.26.50+
+
+Best with YTAUN Skill Buttons
+
+This add-on is made to work with YTAUN Skill Buttons, a set of on-screen skill buttons placed around the jump button. Tap a button and the skill goes off at once, which is perfect on phones and tablets. Install it next to this add-on, hold the Crucible, and the buttons appear:
+
+Button
+Skill
+
+1
+Crucible Slash
+
+2
+Bisecting Cleave
+
+3
+Glory Kill
+
+4
+Flame Belch
+
+5 (big)
+Icon Breaker
+
+- A button dims while its skill is on cooldown.
+
+- Glory Kill picks its target by itself: the enemy you are aiming at, else the nearest staggered enemy, else the nearest enemy in reach.
+
+- Button 5 stays dimmed until you are Overcharged. The Overcharge meter is its cooldown.
+
+- On PC the buttons are hotbar keys 48.
+
+Some skills still need the original moves, even with Skill Buttons:
+
+- Slayer Dash has no button. Sprint + attack (or sprint + right-click). The Dash button belongs to Skill Buttons; it is a plain dash, not the Slayer Dash.
+
+- Crucible Plunge has no button. Jump, then attack in the air (or right-click in mid-air).
+
+- Overcharge has no button. Keep holding the Crucible for 20 s and it goes off by itself. Normal hits fill the meter faster.
+
+- Bisecting Cleave rips forward where you look: aim with the camera before you tap.
+
+Every skill on a button also works the usual way. Skill Buttons is optional: without it, every skill still works with the normal controls below.
+
+The Blade
+
+- Detailed 3D model at twice the detail of a normal item, about 3 blocks long in hand: long rune-covered blade with white-hot edges, the iconic T-shaped head, X-shaped gunmetal guard with the glowing Sentinel rune, leather-wrapped grip.
+
+- The blade slides out of the hilt every time you draw it, like in the game.
+
+- Staggered enemies flash blue, then turn orange when you are close enough for a glory kill.
+
+- Custom attack animations in first and third person.
+
+Controls (holding the Crucible)
+
+Control
+Skill
+
+Right-click
+Crucible Slash
+
+Sneak + right-click
+Bisecting Cleave
+
+Sprint + attack
+Slayer Dash
+
+Jump + attack (in the air)
+Crucible Plunge
+
+Sneak + attack
+Glory Kill
+
+Sneak + jump
+Flame Belch
+
+Hold the Crucible 20 s
+Overcharge
+
+Overcharged + jump
+Icon Breaker
+
+On phones, right-click means tap and hold, or the Use button.
+
+Skills
+
+Crucible Charges
+You carry up to 3 charges. One comes back every 25 s, and every kill refills part of one. A charge is only spent when a charged slash actually hits something.
+
+Crucible Slash (combo, no cooldown)
+A 3-swing combo: forehand sweep, backhand sweep, overhead cut, each leaving a burning trail. With a charge, every normal enemy the swing hits is cut in two (loot and XP still drop). Bosses (Wither, Ender Dragon, Warden, Elder Guardian, anything with 150+ health) and players take a quarter of their max health instead. Without a charge it is a strong normal swing.
+
+Bisecting Cleave (10 s cooldown)
+Drive the Crucible into the ground. A fissure of Wraithfire rips 13 blocks forward, launching, burning and staggering everything on its line.
+
+Slayer Dash (2 charges, 2.5 s each)
+The Slayer's dash. Burst forward, briefly untouchable, cutting everything you pass.
+
+Crucible Plunge (6 s cooldown)
+From the air, drive the blade straight down into the ground. The higher you fall, the harder it hits. Every enemy hit is staggered, and you take no fall damage.
+
+Glory Kill (1.2 s cooldown)
+On a staggered enemy (30% health or less, or stunned by Plunge or Cleave): grab it, thrust, rip upward. Instant kill, +3 hearts, and you are untouchable during it. On an enemy that is not staggered yet, the hit staggers it for 3 s so your next one is a glory kill.
+
+Fl

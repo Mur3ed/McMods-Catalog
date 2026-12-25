@@ -1,0 +1,157 @@
+Dynamic Light Add-on v1.0
+
+Theme
+
+- Simple
+
+- Lightweight
+
+- Vanilla Friendly
+
+Overview
+
+- Explore dark caves and nighttime areas without constantly placing torches.
+
+- Hold a supported light source and a movable light follows your player.
+
+- Switch to another item and the dynamic light disappears instantly.
+
+- Dropping the light source also removes the dynamic light.
+
+Supported Items Only 5
+
+- Torch Light Level 14 Main exploration item.
+
+- Lantern Light Level 15 Brightest portable light.
+
+- Soul Lantern Light Level 10 Soft blue, slightly dimmer glow.
+
+- Sea Lantern Light Level 15 Full brightness while held.
+
+- Lava Bucket Light Level 15 Bright orange glow.
+
+- Only 5 items are included to keep v1.0 lightweight, stable, and bug-free.
+
+How the Light Works
+
+- Holding an Item: Light activates as soon as you hold a supported item.
+
+- Switching Items: Switching to a sword, pickaxe, food, or unsupported item removes the light.
+
+- Dropping: Dropping the supported light source removes the dynamic light.
+
+- Walking & Running: Light smoothly follows you while walking, sprinting, swimming, climbing, or riding.
+
+- Sneaking: Light remains active while sneaking.
+
+- Underwater: Dynamic light continues working underwater.
+
+- Rain: Rain does not affect the light.
+
+- Multiplayer: Every player gets their own independent dynamic light.
+
+Brightness
+
+- Level 15 Brightest
+
+- Lantern
+
+- Sea Lantern
+
+- Lava Bucket
+
+- Perfect for deep caves and nighttime exploration.
+
+- Level 14
+
+- Torch
+
+- Almost as bright as a placed torch.
+
+- Level 10
+
+- Soul Lantern
+
+- Provides a softer blue glow.
+
+Performance
+
+- Optimized for low-end devices.
+
+- Very low lag.
+
+- Works in Survival.
+
+- Works in Creative.
+
+- Works in Multiplayer.
+
+- No commands required.
+
+- No experimental features, if supported by the implementation.
+
+Compatibility
+
+- Overworld
+
+- Nether
+
+- End
+
+- Caves
+
+- Night exploration
+
+Works With
+
+- Shields
+
+- Elytra
+
+- Boats
+
+- Minecarts
+
+- Horses
+
+User Experience
+
+- Light appears instantly when a supported item is selected.
+
+- No menus or complicated setup.
+
+- Minimal performance impact.
+
+- Uses familiar vanilla Minecraft items.
+
+- Designed to feel like a natural part of Minecraft.
+
+Future Versions Not Included in v1.0
+
+- Soul Torch
+
+- Campfire & Soul Campfire
+
+- End Rod
+
+- Glowstone
+
+- Redstone Torch
+
+- Glowing Mobs
+
+- Dropped Item Lighting
+
+- Brightness Customization
+
+Why This Design?
+
+- v1.0 focuses on the most useful portable light sources.
+
+- A smaller feature set keeps the add-on lightweight.
+
+- Fewer features mean easier testing and fewer bugs.
+
+- Players get a polished and simple experience.
+
+- The focused design leaves plenty of room for exciting future updates.

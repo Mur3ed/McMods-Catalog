@@ -1,0 +1,51 @@
+Nature's & Explorer's Compass (Bedrock Edition)
+
+Nature's & Explorer's Compass brings two essential navigation tools to Minecraft Bedrockallowing you to locate any biome or structure (both vanilla and from other add-ons) without enabling cheats or Experimental toggles.
+
+Important Rules
+
+Do NOT re-upload or redistribute: Reposting, re-uploading, or sharing direct download links to this add-on on unauthorized websites, apps, or platforms without permission is strictly prohibited. Please share only the official CurseForge or MCPEDL page link.
+
+What's Fixed & New in v1.2.0
+
+- Updated for Minecraft Bedrock 26.70: Upgraded engine target (1.26.70) and Script API (@minecraft/server 2.9.0) with Zero Experimental Toggles.
+
+- Explorer's Compass Rebuilt & Fixed: Replaced slow block-by-block scanning with fast chunk-level BlockVolume + containsBlock and binary search, so scans no longer freeze or lock you out.
+
+- Unloaded Chunk Scanning (up to 6400m): Uses temporary tickingAreaManager areas to locate real structures outside your render distance, with automatic cleanup after every search.
+
+- Smart Biome Pre-Filtering: Skips irrelevant biomes before loading chunks for much faster mobile and PC performance.
+
+- Live Action Bar Tracking: Displays live X, Z coordinates, distance in meters, and a real-time directional arrow ( ), plus live scan progress (%) and instant cancel when selecting a new structure.
+
+Key Features
+
+Nature's Compass (Biome Locator):
+
+Automatically detects all registered biomes in your world, including custom biomes added by other mods.
+
+Search any biome or browse separate Vanilla and Modded / Custom biome lists.
+
+Hold the compass to see live Coordinates, Distance, and a Direction Arrow on your HUD.
+
+Explorer's Compass (Structure Locator):
+
+Locate Overworld, Nether, and End structures (Villages, Strongholds, Ancient Cities, Trial Chambers, Woodland Mansions, Ocean Monuments, Fortresses, Bastions, End Cities, and more).
+
+Includes a custom Structure ID Search so you can also locate structures from other add-ons.
+
+Achievement-Friendly & No Experiments: Works in pure Survival with zero Experimental toggles required (leave Activate Cheats off to keep Achievements enabled).
+
+Vibrant Visuals & Auto-Linked Packs: Includes pbr shader compatibility, and activating either the Behavior Pack or Resource Pack automatically activates the other.
+
+Crafting Recipes Nature's Compass: 4x Oak Log (corners) + 4x Oak Sapling (sides) + 1x Compass (center).
+
+Explorer's Compass: 4x Cobblestone (corners) + 4x String (sides) + 1x Compass (center).
+
+Quick Setup Download and open the .mcaddon file with Minecraft Bedrock.
+
+Create or edit a world and activate Nature's & Explorer's Compass under Behavior Packs or Resource Packs (both packs link automatically).
+
+Craft either compass in a Crafting Table and use it to locate any biome or structure.
+
+Author: FARS GG All rights reserved. Do not re-upload without permission.

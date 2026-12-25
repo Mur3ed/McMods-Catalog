@@ -1,0 +1,11 @@
+The addon uses a mechanism to check if a player has placed and used hopper, chest, or redstone.
+
+The inspection process will take place if items suspected of being clones are detected.
+
+After the verification process is complete, the duplicated item will be deleted, regardless of whether it's on the ground, in a chest, or picked up by a player.
+
+If checked multiple times, that player will have all items related to the cloned item and any items crafted from the allegedly cloned item removed.
+
+Link Discord: https://discord.gg/CdjYgGN85d
+
+Link Youtube: https://www.youtube.com/@Nova_Sky_004

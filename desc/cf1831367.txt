@@ -1,0 +1,53 @@
+It needs to be active: https://vatonage.com/mods/create-add-on
+
+SENSORES
+
+- Block Sensor: emits a redstone pulse when a block is placed in a specific distance.
+
+- Color Sensor: emits a redstone pulse when a block of a specific color is placed.
+
+- Crop Sensor: emits a redstone pulse when a crop is fully grown.
+
+- Light Sensor: emits a redstone pulse when the light level on the block is equal to (=) or greater than (>) the selected light level.
+
+- Match Sensor: emits a redstone pulse when the block placed in front of it is the same as the block placed behind it.
+
+- Motion Sensor: emits a redstone pulse when an entity is moving (sneaking or walking on wool prevents detection).
+
+- Redstone Sensor: emits a redstone pulse when the redstone charge is equal to (=) the selected charge level.
+
+WIRELESS
+
+- Infrared Emitter: transmits the received pulse to an infrared receptor.
+
+- Color Sequency Emitter: transmits the received pulse to a color sequence receiver that has the same sequence (Use dye to color it and any item to clean it).
+
+LOGIC GATE
+
+- Logic Gate AB: Current flows only when both inputs(2) are energized.
+
+- Logic Gate ABC: Current flows only when both inputs(3) are energized.
+
+PULSE
+
+- Pulse Input: the pulse is passed only to the Pulse Output.
+
+- Pulse Output: it routes the redstone coming from the Pulse Input.
+
+- Pulse Coil: delays the incoming pulse.
+
+- Pulse Inverter: Charged when there is no pulse and discharged when there is a pulse.
+
+OTHERS
+
+- Adder: add two different charges.
+
+- Subtractor: subtract two different charges.
+
+- Buzzer: plays the selected musical note.
+
+- Crystal Oscillator: randomly changes the infrared frequency.
+
+- Led: use dye to color it.
+
+More blocks coming soon

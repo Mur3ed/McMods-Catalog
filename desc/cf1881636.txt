@@ -1,0 +1,25 @@
+The letter is S. You are standing on dirt. You have ten seconds to find stone, sand or a spruce log, and then the whole area under your feet is gone.
+
+Got stone right below the dirt? Then you just drop down a few blocks and live. Got nothing? Enjoy the void.
+
+How a round goes
+
+- Letters spin on your screen and one is picked. It comes from the blocks close to you or in your inventory, so there is nearly always a way out.
+
+- The line above your hotbar tells you what you are standing on and if it is safe.
+
+- Time is up: every block in a 16 x 16 area around you that does not start with the letter disappears, from the sky down to the void. Bedrock too.
+
+- A few seconds later your world is put back, with chests and what is inside them. Mobs float down slowly and return to where they stood.
+
+You can place a block before the time runs out, so a hotbar full of different blocks is the best armour you can carry.
+
+Sudden death: type /letter:sudden. You start with 15 seconds and lose 2 every round, down to 3. One fall and you are out. With friends, the last one standing wins.
+
+Making a video? /letter:pick S chooses the next letter for you.
+
+Commands, no cheats needed /letter:start for the normal game, /letter:sudden, /letter:stop, /letter:safe so falling does not kill you, /letter:time 60 for the seconds between letters, /letter:best for your best streaks. Everything except /letter:best is for the host and operators.
+
+Before you play in a world you love The game starts by itself about 30 seconds after you join. The area is saved before it vanishes and repaired the next time you load if you quit in the middle, but please keep a backup of a world that matters, as with any add-on that changes terrain. Falling kills you unless safe mode is on; your items drop at the edge of the hole, not in the void. While a hole is open you cannot mine, place or open anything in it, and mined blocks elsewhere drop nothing for those few seconds. Paintings inside the area can fall off. Chests, furnaces and everything else that holds items always vanish, whatever the letter, and always come back full. Names are the English block names (Grass Block is G, Oak Planks is O).
+
+Achievements stay on. Script only, works with other add-ons. Works on Bedrock 1.26.50 and newer (tested on 1.26.70).

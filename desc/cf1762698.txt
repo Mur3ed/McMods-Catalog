@@ -1,0 +1,41 @@
+Bedrock Weather Natural Disasters
+
+Experience 14 realistic weather events and natural disasters in Minecraft Bedrock Edition! Watch storms form, receive warnings, and survive devastating impacts with realistic particles, sounds, environmental effects, and dynamic disaster behaviour.
+
+Disasters: Supercell Thunderstorm, Tornado, Flash Flood, Meteor Shower, Blizzard, Hailstorm, Dust Storm, Hurricane, Ashfall, Super Lightning Storm, Heatwave, Freezing Rain, Tsunami, and Dense Fog.
+
+Commands
+
+Use /bw to access the Bedrock Weather command system.
+
+-
+
+/bw help Show all available commands.
+
+-
+
+/bw list List all disasters and weather events.
+
+-
+
+/bw start <disaster> Start a specific disaster.
+
+-
+
+/bw stop Stop the active disaster.
+
+-
+
+/bw info Show information about the current event.
+
+-
+
+/bw config Configure disaster settings.
+
+-
+
+/bw reload Reload the weather configuration, if supported.
+
+Note: These command names are based on the /bw prefix you provided. Verify the exact subcommands against the add-on's implementation.
+
+Survive the storm. Escape the destruction. Prepare for anything.

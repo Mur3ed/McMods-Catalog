@@ -1,0 +1,37 @@
+Never Hungry Full Hunger, Always
+
+Never Hungry keeps your hunger and saturation bars full, so you can sprint, mine, explore and fight without stopping to eat. Every half second it tops hunger and saturation back up to your chosen target level.
+
+Features
+
+- Always full hunger and saturation are stabilised continuously, so food management never interrupts play.
+
+- Hunger-effect immunity negative hunger effects from husks, spoiled food, raw chicken and pufferfish are cleared automatically.
+
+- Optional fast healing when enabled, full food and saturation grant faster natural health regeneration.
+
+- Settings menu operators can toggle the add-on, hunger-effect immunity and fast healing, and set target food and saturation levels (10 to 20).
+
+- Open the settings with /senjacraft:neverhungry (or the short alias /senjacraft:hunger), or with the settings stick given to operators on first spawn.
+
+- No Beta APIs or experimental gameplay required.
+
+- Singleplayer and multiplayer/server friendly.
+
+How to use
+
+- Import Never_Hungry_v1.0.0.mcaddon.
+
+- Activate both the Behavior Pack and Resource Pack in the world.
+
+- Play normally your hunger and saturation stay at the target level automatically. Operators can open the settings with /senjacraft:neverhungry to adjust toggles and target levels.
+
+Requirements
+
+- Minecraft Bedrock 26.40+
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json. Needs Minecraft Bedrock 26.40 or newer.
+
+Not affiliated with Mojang or Microsoft.

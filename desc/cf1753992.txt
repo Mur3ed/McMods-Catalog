@@ -1,0 +1,103 @@
+# Capybara & Friends
+
+**Six new animals with real personalities each with its own babies, sounds, day/night habits and surprising reactions to you and to each other.**
+
+Meet the capybara and its neighbours: a hunting caiman, a wallclimbing hedgehog, a goose that honks at everything, a turkey that sprints away (and defends its flock), and a desert jerboa that leaps in zigzags. Every animal has an adult and a baby form, male/female capybaras look different, and everything breeds.
+
+---
+
+## The Mobs
+
+### Capybara
+
+- Two looks: **male and female** models, plus a **baby** version with its own animations.
+
+- **Night ritual:** at night a capybara walks to the water's edge, looks straight at it, picks up a tangerine, falls asleep with it, and finally tosses it away. The more friends sleep nearby, the longer it sleeps (+25 s per friend). Babies **always** go to sleep in the evening.
+
+- **Daily habits:** drinking at the water, lying down on sand, swimming and shaking off, scratching, grazing grass, following the herd, calling to each other, and curiously watching you.
+
+- **Remembers you.** Hit a capybara and it runs away from you. If it is asleep later and you walk close, it wakes up, throws the tangerine, runs to another pond and the herd may attack (a couple of nonlethal bites each). If you are at 3 hearts or less they won't attack, they simply abandon that pond **forever**.
+
+- Flees from monsters; sleeping ones wake up and run when a monster comes near.
+
+- Spawns in plains, forests, swamps, jungles, savannas, rivers and beaches.
+
+### Caiman
+
+- A river predator that **hunts capybaras**. It **leaps** at prey that is taller than itself.
+
+- Leaves you alone until you hit it.
+
+- Lives in swamps, mangroves, jungles and rivers.
+
+### Hedgehog
+
+- When it senses danger it **climbs any wall, tree or ceiling** to get higher and hangs upside down from ceilings.
+
+- Spines hurt whatever hits it. Sometimes climbs trees for fun.
+
+- Spawns on **leaves** and the ground in every forest biome.
+
+### Goose
+
+- **Honks at everything** you, mobs, explosions, broken blocks, deaths nearby. Rarely and with a proper double honk synced to the animation.
+
+- Flocks of geese join in. Goslings peep instead.
+
+### Turkey
+
+- **Sprints away very fast** from players and mobs but **defends chickens, geese and fellow turkeys** by charging whoever hurts them.
+
+- Real flock behaviour: alarm calls that scare the whole flock, gobble chorus, staying together, and **huddling together at night**.
+
+### Jerboa
+
+- Nocturnal desert hopper: most nap by day, active at night.
+
+- Escapes by **high zigzag leaps**.
+
+---
+
+## Babies & Breeding
+
+- Every mob (capybara, hedgehog, goose, turkey, jerboa) has a **baby form** with its own model and animations.
+
+- Pairs breed **on their own at random moments**, or you can **feed them to speed it up**. Feed babies to make them grow faster.
+
+- Use a **spawn egg on an adult** to spawn a baby.
+
+| Mob | Breeding food |
+
+|---|---|
+
+| Capybara | Melon slice, apple, sweet/glow berries, carrot, beetroot |
+
+| Turkey | Seeds (wheat, beetroot, pumpkin, melon), wheat |
+
+| Jerboa | Seeds, carrot |
+
+| Hedgehog | Apple, sweet/glow berries, beetroot |
+
+| Goose | Wheat seeds, wheat, bread, beetroot seeds |
+
+## Sound
+
+Custommade voices for every mob and baby (whistles, gobbles, hisses, squeaks), plus a real goose honk synced to the beak animation.
+
+## Spawn Eggs
+
+`Spawn Egg (Capybara)`, `(Caiman)`, `(Hedgehog)`, `(Goose)`, `(Turkey)`, `(Jerboa)` or `/summon capy:capybara` (also `capy:caiman`, `capy:hedgehog`, `capy:goose`, `capy:turkey`, `capy:jerboa`).
+
+---
+
+## Installation
+
+1. Open the downloaded `.mcaddon` file with Minecraft (or import it).
+
+2. Create or edit a world and activate **both** packs: **Behavior Pack** and **Resource Pack**.
+
+3. Play. Look near ponds, rivers, forests and deserts.
+
+**Requirements:** Minecraft Bedrock Edition (made for 1.26.x, min engine 1.21.0). The addon uses the stable Script API (`@minecraft/server` 2.x) keep scripting enabled.
+
+## Test 

@@ -1,0 +1,79 @@
+FPS Booster v1.1.2: Smoother Minecraft Bedrock
+
+** A lightweight resource pack that raises your frame rate by cutting the effects that cost the most to render. Pick the profile that fits your device.**
+
+No behavior pack
+
+No experimental toggles
+
+Achievements stay on
+
+## Two Profiles (Subpacks)
+
+After activating the pack, tap the gear icon next to it to choose one.
+
+** Default (Balanced)**
+
+- Clear fog: fog is pushed out so far it's effectively off in all biomes
+
+- Removes 45 of the heaviest particles: flames, smoke, portals, falling dust, leaves, snowflakes, rain splashes and more
+
+- Keeps the game looking close to vanilla
+
+** Max FPS (Best Performance)**
+
+- Short-range fog, mostly 60 to 88 blocks, so fewer chunks need drawing
+
+- Removes about 171 particles, nearly all of them. Potion and spell effects stay.
+
+- More opaque, single-color water that is cheaper to draw
+
+- Simplified or static versions of animated textures: lava, water, kelp, seagrass, bubble columns and fire
+
+## Included in Both Profiles
+
+- Simplified fire and soul fire frames
+
+- Lower volume on selected sounds, such as armadillo, breeze, camel and copper golem, and very quiet rain
+
+- A custom held end crystal model
+
+## Installation
+
+1. Download the `.mcpack` file and open it. Minecraft imports it.
+
+2. Go to **Settings Global Resources My Packs** and activate **FPS Booster**.
+
+3. Tap the **gear icon** and choose **Default** or **Max FPS**.
+
+4. Restart the game or rejoin your world.
+
+## Compatibility
+
+- Minecraft Bedrock Edition, updated for 26.x (minimum engine version 1.21.0)
+
+- Works on mobile and PC. It is a client-side resource pack, so it also works on servers and Realms.
+
+- It makes no UI changes, so it stacks with HUD and FPS-counter packs. Put the other pack above FPS Booster.
+
+## Good to Know
+
+- Removing particles helps most in busy scenes such as farms, explosions, portals and big fires.
+
+- With Max FPS you won't see hit, crit or block-break particles.
+
+- This pack does not include an FPS counter. Use a separate counter pack or your device's own overlay.
+
+- FPS gains depend on your device, render distance and world.
+
+## FAQ
+
+** Will it work with other packs?** Yes. Put FPS Booster below packs that change textures or the UI you care about.
+
+** Will it break my world?** No. It's a resource pack and changes only visuals and sounds.
+
+** Which profile should I pick?** Try Default first. Use Max FPS on low-end phones or very laggy worlds.
+
+## AI-Generated Images Disclaimer
+
+The pack icon and promotional artwork for this project were created with AI image generation tools. The artwork is for presentation only. It does not change how the pack works, and the pack contains no AI-generated gameplay content.

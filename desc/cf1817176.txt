@@ -1,0 +1,45 @@
+Smooth Actions v2
+
+Smooth Actions v2 adds block placing and breaking animations to Minecraft Bedrock Edition. It does not need any experimental toggles and keeps achievements enabled.
+
+Features
+
+- Block Placing Animations: Blocks pop in with a bounce and a small wobble before settling into place. Works on full blocks, slabs, stairs, doors, trapdoors, fences, gates, walls, glass panes, carpets, chests, shulker boxes, scaffolding, ladders, and plants.
+
+- Proper Hitboxes: Slabs, stairs, fences, walls, gates, panes, and carpets keep their collision while animating, so you will not fall through them while building.
+
+- Block Breaking Animations: Blocks react as soon as you start mining them, with different animations for regular blocks, heavy blocks (obsidian, metals), loose blocks (dirt, sand, gravel, snow), and jelly blocks (slime, honey).
+
+- Real-Time Lighting: Animated blocks match the light level around them. Blocks near torches or lava stay bright at night, and blocks in dark caves stay dark. Works in the Overworld, Nether, and End.
+
+- 3D Break Particles: Blocks drop 3D debris particles when broken. Turned on by default, can be disabled anytime.
+
+- Dynamic Break Camera: Optional light camera shake while mining and breaking blocks. Turned off by default so it only runs if you enable it.
+
+- Multiplayer Support: Every player can change their own settings without affecting others.
+
+Settings (/sa:settings)
+
+Type /sa:settings in chat to open the settings menu:
+
+- Animation Speed: Smooth (default), Fast, or Slow
+
+- Disable While Sneaking: No (default) or Yes
+
+- Distance Limit: Unlimited (default), 4, 6, 8, 16, or 24 blocks
+
+- Block Scope: Toggle Full Blocks, Slabs & Stairs, and Doors/Trapdoors/Fences/Decor separately (all on by default)
+
+- Enhanced Particles: On by default
+
+- Dynamic Break Camera: Off by default
+
+How to Install
+
+1. Download and open the .mcaddon file to import it into Minecraft.
+
+2. Enable both the Behavior Pack and Resource Pack in your world settings.
+
+3. No experimental toggles needed. Requires Minecraft Bedrock 1.26.62 or newer.
+
+Made by atx.

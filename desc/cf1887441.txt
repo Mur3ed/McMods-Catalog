@@ -1,0 +1,89 @@
+THE HORNED STALKER
+
+Features
+
+- 20 custom creatures, each with its own behavior, sounds and spawn rules
+
+- Random, timed spawns: no fixed order, and each creature has its own cooldown
+
+- Slow-burn scares: the most terrifying creatures unlock only after you have played for a while
+
+- Original sound design: deafening noises, chase music and a creepy theme
+
+- Works with spawn eggs too, so you can test every creature or film your own scenes
+
+- Pick a pet when you first join the world
+
+The creatures
+
+Watchers. They appear only when a door, window or tree is within 15 blocks of you, and they vanish with a scream if you get close.
+
+- Knocker (doors), Knocker at the Window, Tree Peeker
+
+- Stalkers that appear at windows or in trees
+
+Far stalkers
+
+- Hunter watches from a distance and disappears with a scream if you walk up to it.
+
+- Stalker 10 is a 10-block-tall figure that watches you from afar.
+
+- Stalker 10 (music) is 6 blocks tall and follows you around while a creepy theme plays.
+
+- Evil Stalker is 8 blocks tall, stands still and unleashes a deafening noise for 30 seconds.
+
+- Evil Horned Stalker is 10 blocks tall and behaves like the Evil Stalker, but if you hit it, it chases you down to kill you while unsettling music plays.
+
+- The Sit Stalker sits and waits. Come close and it becomes a Hunter, then a Hunter Run. You can't hurt it.
+
+Hunters. Hunter Run and Horned Stalker (8 blocks tall) watch you for a few seconds, then run you down. If they catch you, you die, and then they disappear.
+
+Giants. The giant Hunter Run and the giant Horned Stalker appear 50 blocks away, wrapped in fog. They watch you for 10 seconds, then sprint at you at 10 blocks per second and smash everything in their path. When they leave, the fog goes with them. They are the rarest creatures in the add-on.
+
+Giant Goat Head. A huge head lying sideways rises out of the ground, stares at you, and sinks back underground if you look at it for too long. It can't be hurt.
+
+Goat Doll. A strange chicken that shows up near groups of chickens. Hit it three times and it vanishes.
+
+Your pet. When you join the world, the game asks "Do you want a pet?" If you say yes, you get a little stalker that follows you around. But be careful: hit it three times and it turns into a Hunter Run that kills you.
+
+How spawning works
+
+- Only one creature is active per player at a time, and two of the same creature never appear together.
+
+- Each creature has its own timer (10 minutes at most, 15 for the giants), and it restarts every time that creature appears.
+
+- Between creatures there is a pause of about 2.5 to 4.5 minutes.
+
+- Creatures that need a door, window or tree skip their turn when none is nearby, and a regular creature appears in their place.
+
+- Play time is saved, so the unlocks aren't lost when you leave the world.
+
+Installation
+
+- Download The_Horned_One.mcaddon and open it, and Minecraft imports both packs (behavior and resources).
+
+- Create a world and activate both packs. If the game asks for it, turn on the Beta APIs experiment in the world settings.
+
+- If you are updating, remove the old version first.
+
+Testing commands (cheats required)
+
+- /scriptevent horned:spawn <name> spawns a specific creature, for example evilstalker or hunter_run_giant.
+
+- /scriptevent horned:status shows your play time, the creatures still locked and the ones ready to appear.
+
+- /scriptevent horned:unlock unlocks every creature immediately.
+
+Warnings
+
+- Hunters can kill you instantly, and giants destroy blocks. Back up your world or play in a new one, and consider turning on keepinventory.
+
+- The add-on contains loud sounds and sudden scares.
+
+Credits
+
+- Art and concept: doctor orange
+
+- Music: past (the only song used)
+
+- Scripting and sound effects: made with Claude

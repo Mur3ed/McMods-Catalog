@@ -1,0 +1,103 @@
+Better Keep Inventory (Achievements Friendly)
+
+Join our discord server
+
+Vanilla Keep Inventory makes death meaningless. Losing everything makes it painful. Better Keep Inventory offers a middle ground: you keep the gear you worked hard for, while the rest of your items stay behind with a Soul Allay that you must return to collect.
+
+Fully compatible with achievements, so you can use it in your main survival world.
+
+HOW IT WORKS
+
+When you die:
+
+-
+
+Your gear stays with you. Tools, weapons, armor, elytra, shields, bows, crossbows, tridents, maces, fishing rods, shears, brushes, compasses, shulker boxes, and bundles are kept. Armor you are wearing always stays on.
+
+-
+
+Everything else goes to a Soul Allay. Blocks, food, ores, and other loot are stored by a Soul Allay that appears at your death location, carrying a chest.
+
+-
+
+Death still costs something.
+
+- Your gear loses 15% durability (12.5%, 10%, or 7.5% with Unbreaking I, II, or III). Your gear is never destroyed outright.
+
+- Items with Curse of Vanishing are destroyed.
+
+- You keep half of your XP.
+
+THE SOUL ALLAY
+
+- Cannot be killed. Immune to damage, fire, and lava. If you die in the void, it waits safely at the bottom of the world.
+
+- Never despawns. Your items wait for you for as long as it takes.
+
+- Shows its owner. Its name tag displays "Player's Items", making it easy to spot from a distance.
+
+- Shows its location. When you respawn, the chat displays its exact coordinates.
+
+- Follows you once you get close.
+
+- Returns your items to their original slots. Interact with it or hit it to retrieve your items, including offhand items. Anything that does not fit in your inventory drops at your feet.
+
+GOOD TO KNOW
+
+-
+
+Keep Inventory is enabled automatically. You do not need to enable cheats.
+
+-
+
+Only affects players in Survival and Adventure mode.
+
+-
+
+Tools and armor from other add-ons are also kept, provided they use the standard tool and armor tags.
+
+-
+
+Multiplayer: By default, anyone can collect a Soul Allay. Server owners can restrict collection to the player who died.
+
+ADMIN COMMANDS (OPERATORS)
+
+/scriptevent bki
+Shows the current settings.
+
+/scriptevent bki <n>
+Players keep 1/n of their XP. Default is 2. Use 1 to keep all XP.
+
+/scriptevent bki on/off
+Turns gear durability loss on or off.
+
+/scriptevent bki on/off
+Restricts Soul Allay collection to its owner.
+
+/scriptevent bki
+Lists all loaded Soul Allays with their coordinates and marks them with particles.
+
+/scriptevent bki
+Makes all loaded Soul Allays drop their items and disappear.
+
+INSTALLATION
+
+-
+
+Download and open the .mcaddon file.
+
+-
+
+In your world settings, enable both the Behavior Pack and the Resource Pack.
+
+-
+
+Requires Minecraft Bedrock Edition 1.21.100 or newer.
+
+CREDITS
+
+ErrorTech: Creator of the original Java Edition datapack Reworked Keep Inventory, which this add-on is based on.
+
+PuckiSilver: Creator of Keep Some Inventory, which provided major inspiration for this project.
+
+Renderphoenix Creatives: Bedrock Edition add-on development.

@@ -1,0 +1,146 @@
+Team UP Addon
+
+Java-style /team commands for Minecraft Bedrock Edition.
+
+If you have ever missed Java's /team command on Bedrock, this addon brings it over. Make teams, give them colours, prefixes and suffixes, stop friendly fire, hide name tags from other teams, and manage everything from an easy in-game menu.
+
+Built only on stable Script API features. No beta APIs and no experiments needed.
+
+Features
+
+- Full /team command with add, remove, empty, join, leave, list and modify, just like Java.
+
+- Team colours, prefixes and suffixes on player names.
+
+- Friendly fire control so teammates cannot hurt each other when you turn it off.
+
+- Per-viewer name tags. Show a member's name tag to their own team only, or hide it from their own team and show it to everyone else. Works for players and mobs.
+
+- Team-only chat with /teammsg or /tm.
+
+- Easy menu with /teamui (operators only). Create teams, rename them, change colour, prefix and suffix, add or remove players, and set rules for all teams at once.
+
+- Shortcut commands with clear hints in the chat bar: /teamadd, /teamremove, /teamempty, /teamjoin, /teamleave, /teamlist, /teammodify.
+
+- Helpful hints. Type any command unfinished and press enter, and it tells you what comes next.
+
+- In-game guide with /teamhelp.
+
+- Offline players can be added to teams by name, and membership survives restarts.
+
+- Optional death message module that adds team colours and prefixes to death messages. Off by default and fully restorable.
+
+- Tags for command blocks. Every member gets the tag teamup.<team>, so Java's @a[team=red] becomes @a[tag=teamup.red].
+
+Team UI
+
+The /teamui menu lets you run everything with buttons and forms, so you never have to type a /team command.
+
+Before you start
+
+- Only operators (game director permission) can open the menu. Cheats must be on.
+
+- Type /teamui and send it, then close the chat window. The menu opens as soon as the chat is closed.
+
+- Every screen has a Back or Close button, so you cannot get stuck.
+
+Main menu
+
+Button
+What it does
+
++ Create a team
+Make a new team
+
+Manage teams
+Open the list of your teams
+
+Settings
+Rules that apply to every team
+
+Quick guide
+Commands and options in a simple list
+
+Close
+Close the menu
+
+The top of the menu shows how many teams and members you have.
+
+Settings menu
+
+Open /teamui and pick Settings to set these rules for every team at once. Teams you create later start with the same rules.
+
+- Name tags
+
+- Name tags through blocks
+
+- Friendly fire
+
+- Death messages
+
+Quick start
+
+- Add the behavior pack to your world and turn cheats on.
+
+- You need Operator permission (game director) to use the commands.
+
+- Type /teamui for the menu, or try:
+
+/team add red
+/team modify red color red
+/team join red
+/team modify red friendlyFire false
+
+Anything with spaces must be in quotes, for example /teammodify red prefix "[RED] ".
+
+Commands
+
+Command
+What it does
+
+/team <action> ...
+The full Java-style team command
+
+/teamui
+Open the menu
+
+/teamadd, /teamremove, /teamempty
+Create, delete or empty a team
+
+/teamjoin, /teamleave
+Add or remove players with real selectors
+
+/teamlist
+List teams or the members of one
+
+/teammodify
+Change a team option
+
+/teammsg, /tm
+Message your team
+
+/teamhelp [topic]
+In-game guide
+
+/teamconfig deathmessages on/off/status
+Optional death message module
+
+Requirements
+
+- Minecraft Bedrock 1.26.30 or newer
+
+- Cheats enabled and Operator permission
+
+- No Beta APIs or Experiments toggles needed
+
+- Works on dedicated servers with nothing extra to set up
+
+Good to know
+
+- Bedrock cannot do everything Java can. There is no team glow outline, and team prefixes and colours cannot be shown in chat or the tab list yet. Use /teammsg for team chat.
+
+- The per-viewer name tag modes use a floating text label instead of the vanilla tag, so it looks a little different.
+
+- Selectors in /team need to be in quotes, for example /team join red "@a[tag=x]". Use /teamjoin for selectors without quotes.
+
+- The options seeFriendlyInvisibles and collisionRule exi

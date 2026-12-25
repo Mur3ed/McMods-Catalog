@@ -1,0 +1,23 @@
+<p><strong>SepWorks Lucky Blocks</strong> adds one golden block with 48 possible outcomes good, bad, and funny to your Minecraft world. Break it and see what fate hands you.</p>
+<p><strong>What it does</strong></p>
+<ul>
+<li>One custom block, the Lucky Block, with <strong>48 outcomes</strong>: 22 good, 16 bad, 10 funny.</li>
+<li>Good luck can shower you with loot, gear, friendly mobs, or a helpful boost. Bad luck can drop TNT, spawn hostile mobs, or spring a trap. Funny outcomes do something unexpected.</li>
+<li>A pity system makes sure a long run of bad luck is followed by something good.</li>
+<li>Lucky Blocks also spawn naturally on the surface of new land, so you can stumble on one while exploring.</li>
+</ul>
+<p><strong>How to get one</strong></p>
+<ul>
+<li>Craft it with 8 gold ingots around a dropper in a crafting table.</li>
+<li>Or find one in the wild on the surface of newly generated land.</li>
+<li>Operators can give themselves one with <strong>/lucky</strong> and check their opened count.</li>
+</ul>
+<p><strong>Settings</strong></p>
+<p>Operators can tune the odds in game with <strong>/luckyconfig</strong> change how often good, bad, and funny outcomes appear, toggle explosions, and more. Changes are saved in the world. Run <strong>/luckyodds 1000</strong> to simulate a thousand rolls and see the split.</p>
+<p><strong>Compatibility</strong></p>
+<ul>
+<li>Works on Minecraft Bedrock 1.21.100 and newer.</li>
+<li>No experimental features needed. Achievements stay enabled.</li>
+<li>Runs on dedicated servers.</li>
+<li>Uses Script API with the <strong>@minecraft/server 2.1.0</strong> module.</li>
+</ul>

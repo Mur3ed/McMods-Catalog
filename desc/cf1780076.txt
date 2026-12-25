@@ -1,0 +1,173 @@
+PureFPS+ | Minecraft Bedrock Optimization
+
+Less visual clutter. More control. Smoother gameplay.
+
+PureFPS+ is a performance-focused Minecraft Bedrock resource pack designed to reduce unnecessary visual effects, simplify demanding visuals, and give players more control over their gameplay experience.
+
+Rather than forcing everyone to use the same aggressive optimizations, PureFPS+ offers 6 different performance profiles, ranging from lightweight visual improvements to heavily optimized configurations.
+
+Whether you're playing on a modest mobile device or simply want a cleaner Minecraft experience, there's a profile for you!
+
+---
+
+SIX PERFORMANCE PROFILES
+
+Choose the optimization level that suits your device and preferences.
+
+Default FPS
+
+- Closest to the vanilla Minecraft experience.
+
+- Provides the starting profile with minimal visual changes.
+
+Default FPS+
+
+- Additional visual optimizations.
+
+- Reduced selected unnecessary particle effects.
+
+Balanced FPS
+
+- A balance between performance and visual quality.
+
+- Simplified textures and optimized visual effects.
+
+Max FPS
+
+- Aggressive visual optimization.
+
+- Stronger particle reduction and simplified environmental effects.
+
+- Removes additional visual elements, including selected portal surfaces and enchantment glint.
+
+Potato FPS
+
+- Designed for lower-end devices.
+
+- More aggressive visual simplification and reduced effects.
+
+Mobile FPS
+
+- Tailored towards mobile gameplay.
+
+- Includes mobile-focused visual and interface adjustments.
+
+---
+
+ADVANCED PARTICLE CONTROLS
+
+Particles are categorized instead of being treated as one giant group.
+
+PureFPS+ uses dedicated particle categories to help reduce unnecessary visual activity while preserving important gameplay information.
+
+Particle categories include:
+
+- Ambient & Weather
+
+- Block Debris & Impacts
+
+- Redstone & Sculk Sparkles
+
+- Portals & Magic
+
+- Mob & Status Effects
+
+- Gameplay & Warning Cues
+
+Individual Pack Settings (V3)
+
+The Configurable Edition includes seven settings:
+
+1. Enable Particle Effects (Master Switch)
+
+2. Ambient & Weather
+
+3. Block Debris & Impacts
+
+4. Redstone & Sculk Sparkles
+
+5. Portals & Magic
+
+6. Mob & Status Effects
+
+7. Gameplay & Warning Cues
+
+All switches are enabled by default. You can disable individual categories without changing your selected performance profile.
+
+---
+
+FOG & ENVIRONMENT OPTIMIZATION
+
+Enjoy a cleaner visual experience with carefully configured fog profiles.
+
+- Custom fog definitions.
+
+- Reduced environmental fog in optimized profiles.
+
+- Different fog configurations for different performance levels.
+
+- Simplified visual distance effects.
+
+The goal is to reduce unnecessary environmental visual clutter while maintaining a recognizable Minecraft atmosphere.
+
+---
+
+TEXTURE OPTIMIZATION
+
+PureFPS+ includes visual simplifications designed to reduce unnecessary texture complexity.
+
+Features include:
+
+- Simplified block and environmental textures.
+
+- Optimized animated textures.
+
+- Custom ore silhouettes.
+
+- Simplified redstone visuals.
+
+- Reduced cloud and sky texture complexity in selected profiles.
+
+- Selected HUD and interface texture adjustments.
+
+---
+
+ENTITY & ANIMATION OPTIMIZATION
+
+Selected entity animations and visual effects are adjusted to reduce unnecessary rendering work.
+
+Features include:
+
+- Targeted animation simplifications.
+
+- Reduced selected visual effects.
+
+- Preserved entity geometry and important gameplay-related behavior.
+
+- Profile-specific visual adjustments.
+
+---
+
+MOBILE-FRIENDLY OPTIMIZATION
+
+The Mobile FPS profile includes additional mobile-oriented adjustments.
+
+- Touch-interface texture adjustments.
+
+- Simplified visual effects.
+
+- Mobile-focused performance configuration.
+
+- Reduced environmental visual complexity.
+
+---
+
+TWO AVAILABLE EDITIONS
+
+Configurable Edition Manifest V3
+
+Includes individual particle controls for players who want more customization.
+
+Compatibility Edition Manifest V2 (Unavailable Now)
+
+Provides all six performance profiles without the experimen

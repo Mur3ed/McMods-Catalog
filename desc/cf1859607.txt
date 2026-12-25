@@ -1,0 +1,55 @@
+BotchedDurability for Minecraft Bedrock
+
+Control how long your tools and armor last. Make materials last longer or wear out faster, show durability on every item, repair gear for coins or emeralds, sell enchanted books and add bonus weapon damage. Everything is set up in-game through menus. There are no config files to edit.
+
+Works in regular worlds, on Realms and on Bedrock Dedicated Servers, on every device (Windows, Xbox, PlayStation, Switch and mobile). Needs Minecraft Bedrock 1.21.100 or newer. No experimental toggles needed.
+
+The Durability Handbook
+
+Everything runs from one item, the Durability Handbook. Use it (right-click, or tap and hold on mobile and console) and the menu opens. Players get Item Info, Repair, Book Shop, Apply Book and Guide. Operators also get Admin Settings, where every setting can be changed.
+
+- New players get a Handbook the first time they join. Admins can turn this off.
+
+- Lost it? Craft one from 1 Book + 1 Iron Ingot, or type /bd:handbook.
+
+Features
+
+- Wear speed per material. Set each material to vanilla (1), longer lasting (2 = twice as long) or faster wearing (0.5 = twice as fast). You can also override single items, like only diamond pickaxes.
+
+- Durability on items. Tools and armor show "Durability: uses left / total" plus a coloured bar. Lore from other add-ons is kept.
+
+- Low durability warning when an item drops below a set percentage.
+
+- Armor only wears from attacks. Mobs, players, arrows and explosions wear armor. Fire, cactus and falling blocks don't. You can turn this off.
+
+- Repairs. Use /bd:repair or sneak and use an anvil. Cost scales with damage and material. Fix everything at once with /bd:repairall.
+
+- Payment with a scoreboard (the money objective by default, which works with most Bedrock economy add-ons) or an item like emeralds.
+
+- Enchanted book shop. Unbreaking I to III and Mending by default. Add any enchantment and set your own prices.
+
+- Apply Book. Put a book's enchantments on your held item with no anvil. It follows vanilla compatibility rules and never uses up the book if nothing fits.
+
+- Damage bonus. Extra damage and/or a multiplier per weapon material or item. Kill credit and drops still go to the player.
+
+- Admin menu. Change every setting in-game. Settings are saved in the world and survive restarts.
+
+Install
+
+World or Realm: open the .mcaddon, then edit your world, go to Behavior Packs and activate BotchedDurability. The resource pack turns on with it.
+
+Dedicated server: unzip the .mcaddon, put BotchedDurability_BP in behavior_packs and BotchedDurability_RP in resource_packs, add both packs to your world's world_behavior_packs.json and world_resource_packs.json, and set texturepack-required=true. The full guide with pack IDs is in the README included with the download.
+
+Commands
+
+Commands are optional, since the Handbook does everything: /bd:menu, /bd:handbook, /bd:info, /bd:repair, /bd:repairall, /bd:books, /bd:applybook, /bd:guide and /bd:admin (operators). To give someone admin access without operator, use /tag <name> add bd.admin.
+
+Good to know
+
+- Bedrock doesn't let add-ons change max durability, so wear speed scales how much durability each use takes. The durability text shows the adjusted numbers.
+
+- Attack speed can't be changed on Bedrock. Damage bonuses work.
+
+- On its very last point, a tool set to last longer can break one use early.
+
+Made by BotchedBots Studio. Support, Discord and updates: botchedbots.com

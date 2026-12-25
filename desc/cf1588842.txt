@@ -1,0 +1,57 @@
+YGP! Minecraft But Trees Give OP Items v7.3.1 | Minecraft Bedrock Tree Drops OP Addon
+
+Chop logs, discover valuable loot, collect YGP V1 and V2 equipment, and experience unexpected events! YGP! Minecraft But Trees Give OP Items transforms supported Minecraft Bedrock logs and stems into a custom reward system with OP loot, End items, enchanted YGP gear, the YGP Immortal Dog, special weather events, and an in-game Tree Wiki.
+
+About YGP! Minecraft But Trees Give OP Items
+
+Mining and building are not the only ways to progress in Minecraft survival. With YGP! Minecraft But Trees Give OP Items, breaking supported tree blocks can trigger a custom reward outcome. Instead of receiving only ordinary wood-related drops, players can discover YGP equipment, valuable vanilla items, End rewards, special encounters, and other rewards.
+
+The addon includes two generations of YGP equipment, the YGP Immortal Dog system, Christmas 2026 equipment resources, and a dedicated in-game YGP Tree Wiki. Its event system also includes weather-transition events that can produce additional rewards or hostile encounters when the world changes from clear weather to rain or thunder.
+
+The package supports several overworld tree logs, Nether stems, and Bamboo Blocks. This makes the system relevant to more than just the usual overworld wood types.
+
+Addon Overview
+
+Feature| Details Main mechanic| Break supported logs, stems, or Bamboo Blocks Supported block types| 12 YGP V1 equipment| 11 named equipment options YGP V2 equipment| 9 custom items OP rewards| Vanilla resources and valuable loot definitions End rewards| End-related items Companion| YGP Immortal Dog integration Companion health| 240 HP target Companion attack| 35 damage Other encounters| Enemy and Iron Golem events Weather system| Rain and thunder transition events Wiki| In-game YGP Tree Wiki Chat announcements| Announcement function is disabled Package version| 7.3.1 Minimum engine version| 26.00 Script dependencies| @minecraft/server 2.5.0; @minecraft/server-ui 2.0.0
+
+Supported Tree Blocks
+
+The current script checks these block identifiers:
+
+Supported block| Category Oak Log| Overworld tree Spruce Log| Overworld tree Birch Log| Overworld tree Jungle Log| Overworld tree Acacia Log| Overworld tree Dark Oak Log| Overworld tree Mangrove Log| Overworld tree Cherry Log| Overworld tree Pale Oak Log| Overworld tree Crimson Stem| Nether stem Warped Stem| Nether stem Bamboo Block| Bamboo
+
+Breaking a supported block activates the tree reward handler. The current list does not include every wood-related block in Minecraft, so only the listed identifiers should be advertised as supported.
+
+Tree Reward System
+
+The tree-breaking script contains handlers for:
+
+- YGP V1 equipment
+
+- YGP V2 equipment
+
+- End rewards
+
+- OP loot
+
+- Survival rewards
+
+- Tree traps
+
+- Tree Guardian
+
+- YGP Immortal Dog
+
+- Hostile enemy encounters
+
+- Ally Golems
+
+- Random teleport
+
+Probability accuracy note: the current tree reward-selection code does not match the older probability table supplied for this description. The order of the selection conditions means some listed branches cannot be reached, and the OP loot array also contains entries that need code-level review. For that reason, this description does not repeat the older advertised percentages as verified drop rates. A corrected and tested script is needed before a reliable full probability table can be published.
+
+YGP V1 Signature Equipment
+
+YGP V1 is the first generation of YGP equipment in the tree reward system.
+
+Equipment| Configured enchantments YGP Treebreaker Sword| Sharpness V, Looting III, Fire Aspect II, Unbreaking III, Mending I YGP Treebreaker Pickaxe| Efficiency V, Fortune III, Unbreaking III, Mending I YGP Treebreaker Axe| Efficiency V, Sharpness V, Unbreaking III, Mending I YGP Guardian Helmet| Protection IV, Respiration III, Unbreaking III, Mending I YGP Guardian Chestplate| Protection IV, Unbreaking III, Mending I YGP Guardian Leggings| Protection IV, Unbreaking III,

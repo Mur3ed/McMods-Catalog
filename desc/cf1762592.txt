@@ -1,0 +1,39 @@
+Leyline-Geo: DeepMine Telemetry
+
+3D Concentric Ore Sonar Relic Mode Thermal Lava & Void Telemetry Cross-Pack Ready (MCBE 1.21.40+)
+
+Core Features
+
+- Instant Bilingual UI & Compass Hub (NAV-01) Pick up a Geo-Chip and open the Compass Hub to switch themes, power modes, or toggle English / in real time.
+
+- T1/T2 Geo-Chips & Live Distance Compass (NAV-02) Fires a nearest-first concentric pulse and locks onto veins with a live rotating arrow, exact block distance, and vertical offset (UP / DOWN).
+
+- Nether & Overhead Lava Thermal Alerts (NAV-03) Detects hidden lava pockets behind walls and ceilings before your pickaxe breaks through, complete with magma block hazard checks.
+
+- Relic Sonar: Trial Vaults & Stronghold Libraries (NAV-04) Switch between Ore Mining Mode and Treasure Sonar Mode to locate Trial Vaults and hidden chests, then flip right back to veins.
+
+Built-in Coordinate HUD Themes
+
+Every player can switch their personal coordinate display style anytime via the Compass Hub (or /scriptevent mha:theme <style>):
+
+- Full Tri-Pack Ecosystem Synergy (NAV-08) Equipping Leyline-Geo alongside Leyline-Core & Leyline-HUD unlocks the 3-Stage Charging Energy Bar (1 2 3), dynamic Power Mode switching (Hybrid / Battery-Only / Silent) via the Compass Hub, and zero-latency hotbar chip swappingthe HUD theme morphs before the item name even fades!
+
+Cross-Pack Synergy
+
+- Pair with Leyline-Core: The Fisher's Grid (NAV-07)Installing Leyline-Core allows Leyline-Geo to draw Energy directly from the Mainnet to pulse-scan veinszero Goggles or batteries required!
+
+Survival & Hazard Telemetry (Additional Demos)
+
+- Cross-Dimension Fall & Void Telemetry (NAV-05): Overworld cliff drop warnings, Nether portal lava checks, and End void edge alerts.
+
+- Underwater Suffocation & Magma Bubble Recovery (NAV-06): Real-time oxygen alerts that clear automatically on land or inside underwater magma block bubble columns.
+
+Technical & Installation Notes
+
+- Supported Versions: Minecraft Bedrock 1.21.40 1.26.70+ (No experimental toggles required; uses Stable Script API 1.16.0).
+
+- Native Bilingual UI: Auto-detects client language (English & supported in-game).
+
+- Installation: Import the .mcaddon file directly so both Behavior Pack ([BP]) and Resource Pack ([RP]) are bound automatically.
+
+- Author: Created by fisherman12138 100% Free & Open for servers.

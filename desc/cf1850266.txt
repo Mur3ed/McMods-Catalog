@@ -1,0 +1,87 @@
+Storm Strike Lightning
+
+Storm Strike replaces Minecraft's single white zigzag with lightning that behaves like the real thing, and gives the whole storm around it a look and sound to match.
+
+The lightning
+
+Every bolt is drawn in stages, the way a real strike happens:
+
+- A leader grows. A branching tree of light works its way down from the cloud.
+
+- The return stroke. When the leader touches the ground, the main channel lights up at full brightness.
+
+- Restrikes. Many bolts flash again down the same channel a moment later.
+
+There are 21 kinds of flash, picked at random: classic fork, twin strike, great tree, strobe, ribbon, bead lightning, bolt from the blue, anvil crawler, stepped leader, zigzag, spear, rising streamers, cloud fan, violet storm and more.
+
+The game's own bolt still does its work. Damage, fire and mob changes (a pig still becomes a zombified piglin) all happen when the drawn stroke lands.
+
+The thunder
+
+The game's thunder is replaced by Storm Strike's own, made for each kind of flash.
+
+- By distance: a near strike cracks; a far one is a low roll.
+
+- Indoors: thunder is muffled under a roof.
+
+- Underground: deep down you only hear a dull thud.
+
+The rain
+
+All rain is drawn by the add-on, so it can lean with the wind. It falls nearly straight in ordinary rain and is driven hard sideways in a tempest. Rain has its own sound too: soft in rain, steady in a thunderstorm, a roar in a tempest, and drumming when you stand under a roof. Snow is the game's own and is not changed.
+
+The storm sky
+
+In bad weather the whole sky is covered in dark cloud, with blocky storm clouds drifting under it in Minecraft's own flat style. The worse the weather, the darker it gets. The clouds sit at a fixed height in the world, just under the game's own cloud layer, and roll in and out when a storm begins and ends.
+
+Thunderstorms also bring their own strikes around you, most of them 40 to 60 blocks away and some as far as 90. Most are drawn and heard only; some are real bolts.
+
+The tempest
+
+Some thunderstorms turn into a tempest, a far more violent storm:
+
+- lightning every few seconds, sometimes in a barrage of several bolts;
+
+- a darker sky with a second, lower layer of fast cloud that flickers between strikes;
+
+- wind that howls and gusts, with rain lashing at each gust;
+
+- a low mist of spray on the ground, dragged along by the wind;
+
+- a dark fog that closes in.
+
+Most tempest strikes are "dry" (no damage or fire); a share are real bolts.
+
+Commands
+
+Cheats must be on.
+
+Command
+What it does
+
+/scriptevent stormstrike:tempest on
+start a tempest now
+
+/scriptevent stormstrike:tempest off
+end it (the thunderstorm carries on)
+
+/scriptevent stormstrike:tempest strike
+one tempest strike near you
+
+/scriptevent stormstrike:test
+strike 30 blocks in front of you with a random kind
+
+/scriptevent stormstrike:test twin
+the same, with the kind you name
+
+Settings
+
+Everything is adjustable in one commented file, scripts/config.js in the behaviour pack: which kinds of flash may strike, thunder volume, rain amount and sound, the storm sky, how far away strikes land, how often a thunderstorm becomes a tempest, and how many tempest strikes are real. Edit it, save, and run /reload.
+
+Installing
+
+- Open the .mcaddon file. Minecraft imports both packs.
+
+- Add Storm Strike Lightning BP to your world's behaviour packs. The resource pack is added with it.
+
+- No experiments are needed.

@@ -1,0 +1,46 @@
+Glitch Extinction (Bedrock Add-On)
+
+The world caught a bug. Corruption shockwaves break terrain into glitch blocks that fall and pile up like deleted code. Your integrity drops, your screen flashes magenta, and Error 404 creatures crawl out.
+
+Mechanics
+
+- Integrity (0-100%): shown on the action bar. Drained by active corruption nearby, Error 404 creatures and glitch storms in the open. Regenerates on its own; sleeping restores it fully.
+
+- Corruption Shockwave: use the Shockwave Emitter (sneak for a bigger wave), or sneak + jump while holding a Glitch Shard.
+
+- Limited infection: each outbreak spreads only a few blocks, and only into natural terrain.
+
+- Quarantine Block: stops infection within 5 blocks.
+
+- Glitch Storm: on some nights, with a 30 second warning. Fragments rain from the sky, meteors open craters with Error 404 ore, Error 404 creatures appear.
+
+- Error 404 Ore: generates underground (Y -56 to 24) and drops Glitch Shards.
+
+Items
+
+Glitch Shard, Shockwave Emitter, Purifier, Integrity Patch, Logic Bomb, Corrupted Blade, Quarantine Block.
+
+Survival friendly
+
+- Only natural terrain is ever corrupted. Your builds are never touched.
+
+- Glitch blocks placed by players never spread.
+
+- 0% integrity hurts but stops at one heart (configurable).
+
+- Peaceful turns the threat off.
+
+Commands
+
+/scriptevent glitch:onda, glitch:purificar, glitch:tempestade on|off, glitch:integridade [0-100], glitch:meteoro, glitch:erro404
+Settings: /scriptevent glitch:config <key> <value> with keys infection, storms, stormChance, protectBuilds, minHealth, error404.
+
+Install
+
+Open the .mcaddon file, then enable both packs (behavior + resource) on your world. Requires Minecraft Bedrock 1.21.90 or newer.
+
+A Java Edition version (Fabric) is also available on CurseForge.
+
+Portugues
+
+O mundo pegou um bug. Ondas de choque de corrupcao quebram o terreno em blocos de glitch que caem e se empilham como codigo deletado. Sua integridade aparece na barra de acao. Feito para sobrevivencia: so o terreno natural e corrompido, nunca suas construcoes; integridade em 0% nao mata; no Pacifico nada acontece; tempestades avisam 30 segundos antes. Onda de choque: agache + pule segurando um Fragmento de Glitch.

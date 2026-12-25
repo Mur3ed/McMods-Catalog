@@ -1,0 +1,115 @@
+Bonnie's Source Engine
+
+Created by BonnieRobloxRIP
+
+Run. Think. Shoot. Live. Source.
+
+Table of Contents
+
+- Overview
+
+- Download Notes
+
+- Why People Use It
+
+- Feature Highlights
+
+- Block Overview
+
+- Tool Blocks
+
+- Info Blocks
+
+- Logic Blocks
+
+- Game Blocks
+
+- More Than Just Source-Style Tools
+
+- Commands and Admin Tools
+
+- Good Fit For
+
+- Documentation
+
+- Usage and Credits
+
+- Final Notes
+
+Overview
+
+Bonnie's Source Engine is a Minecraft Bedrock add-on inspired by the workflow of Source Engine mapping tools, redesigned to function inside Bedrock Edition. It gives map creators a structured set of in-world blocks and utilities for building minigames, story maps, puzzle maps, horror projects, multiplayer encounters, and heavily scripted custom experiences.
+
+This is not just a decorative content pack. It is a builder-facing toolkit with configurable trigger zones, teleport routing, invisible collision helpers, logic systems, spawn management, chat utilities, custom UI, map tools, weapons, and a handful of extra sandbox features that do not try to imitate Source at all.
+
+Download Notes
+
+- Enable Beta APIs before using the add-on.
+
+- Engine blocks are invisible when placed by default, but they become visible while you are holding them, which makes setup much easier.
+
+- If you want them visible all the time while building, use /brr engine_blocks_always_visible true.
+
+- If you want to temporarily shut the entire system down while placing or editing, use /brr tools_enabled false.
+
+- Block configuration is intended for Creative Mode.
+
+Why People Might Use It
+
+- Build real gameplay logic directly in the world instead of wiring everything through command blocks alone.
+
+- Create cleaner map workflows with named blocks, inputs, outputs, and reusable systems.
+
+- Mix gameplay scripting, world tools, utilities, chat features, and cosmetic extras in one add-on.
+
+- Use the add-on as a foundation for larger Bonnie Team style projects or your own custom maps.
+
+Feature Highlights
+
+- Custom block UI with dedicated tabs for class data, outputs, inputs, and advanced editing.
+
+- Tool Blocks that can define physical areas for triggers, teleports, collision, and utility behavior.
+
+- Logic Blocks for timers, branching, score checks, random events, automation, and co-op logic.
+
+- Named output and input system so blocks can communicate without hardcoding everything into one place.
+
+- Area-based building workflow for minigames, adventure maps, story sequences, and puzzle logic.
+
+- Optional dynamic lighting, colored lighting, and other visual features for supported setups.
+
+- Custom chat and username systems with nametags, anti-spam tools, mute tools, and visibility toggles.
+
+- Extra content including weapons, plushies, fun utility items, and various mapmaking helpers.
+
+Block Overview
+
+These are the main blocks most players and map creators will care about first.
+
+Tool Blocks
+
+- Trigger - Runs conditions inside a zone and can fire outputs or commands when those checks pass or fail.
+
+- Area Portal - Teleports matching players or entities to coordinates or to a named destination marker.
+
+- Invisible - Acts like a controllable invisible barrier that can be enabled or disabled through logic.
+
+- Player Clip - Blocks players from crossing an area while still allowing specific exceptions such as operators, gamemodes, or selectors.
+
+- NPC Clip - Keeps non-player entities out of an area while leaving room for selected exceptions.
+
+- Blocklight - Utility helper used to suppress unwanted light bleed in map builds.
+
+Info Blocks
+
+- Info Playerspawn - Controls world spawn behavior and can also assign spawn points to selected players.
+
+- Info Target AreaPortal - Serves as a named teleport destination for Area Portal blocks.
+
+Logic Blocks
+
+- Logic Auto - Runs startup or repeating logic automatically, useful for boot sequences and recurring events.
+
+- Logic Branch - Checks a condition and splits behavior into true or false results.
+
+- Logic Case - Lets one block store multiple c

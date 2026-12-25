@@ -1,0 +1,97 @@
+Treecapitator Fell Entire Trees in One Swing
+
+Treecapitator lets you cut down an entire tree by breaking a single log. Look at a tree and a white outline shows which logs will fall. Break one log and the whole tree comes down with break particles and sounds.
+
+Features
+
+- Fell a whole tree from one log (up to 400 logs per tree by default)
+
+- Live white outline preview of the tree you're looking at (up to 7 blocks away)
+
+- Natural tree detection: a tree needs enough natural leaves around its logs (default 5), so log structures aren't felled by accident
+
+- Axe durability: every extra log costs durability (1 per log by default), and Unbreaking works like in vanilla
+
+- Optional sneak-only mode
+
+- Break particles and sound while the tree falls, capped per tree to protect your FPS
+
+- Everything is adjustable in config.js, which is not obfuscated
+
+How to use
+
+- Hold an axe and look at a tree. The outline appears.
+
+- Break any log of the tree.
+
+- The whole tree falls and your axe loses durability for each log.
+
+Configuration (config.js)
+
+Option
+Default
+Description
+
+requireSneak
+false
+Felling only works while sneaking
+
+maxLogs
+400
+Max logs felled per tree
+
+radius
+12
+Horizontal reach from the broken block (max 30)
+
+maxHeight
+60
+Vertical reach above the broken block (max 120)
+
+minNaturalLeaves
+5
+Natural leaves needed to count as a real tree
+
+useDurability
+true
+Felled logs cost axe durability
+
+durabilityPerLog
+1
+Durability lost per felled log
+
+respectUnbreaking
+true
+Unbreaking reduces the chance of losing durability
+
+outline.enabled
+true
+Turn the outline preview on or off
+
+outline.maxDistance
+7
+Max look distance for the preview (blocks)
+
+effects.destroyParticles
+true
+Particles and sound while the tree falls
+
+effects.maxEffectBlocks
+40
+Max logs per tree that get the effect
+
+Installation
+
+- Download and open the file to import it into Minecraft.
+
+- Activate the behavior pack (and the resource pack, if included) on your world.
+
+- Enable any required experiments.
+
+Compatibility
+
+Minecraft Bedrock Edition 1.26.60.4+. Built with the Script API.
+
+Credits
+
+Created by Nperma. Feel free to share your feedback in the comments.

@@ -1,0 +1,70 @@
+Drowning Damage Stack
+
+Vanilla drowning damage is too forgiving. This addon makes staying underwater increasingly dangerous with a progressive damage stacking system.
+
+Progressive Drowning Damage
+
+Every consecutive drowning hit increases the total damage by 1 additional heart.
+
+Drowning Hit
+Total Damage
+
+1st Hit
+1 Heart
+
+2nd Hit
+2 Hearts
+
+3rd Hit
+3 Hearts
+
+4th Hit
+4 Hearts
+
+5th Hit
+5 Hearts
+
+The longer you remain underwater without recovering, the more dangerous each drowning hit becomes!
+
+Live Damage Display
+
+Keep track of your current damage stage with an Action Bar indicator.
+
+Example:
+Drowning: 3 hearts per hit
+
+Stack Reset System
+
+Your damage stack automatically resets when:
+
+- You avoid drowning damage for more than 50 ticks.
+
+- You die.
+
+- You leave the world.
+
+Features
+
+- Progressive drowning damage.
+
+- +1 heart for every consecutive drowning hit.
+
+- Automatic damage calculation.
+
+- Live Action Bar feedback.
+
+- Player-only mechanics.
+
+- Mobs are unaffected.
+
+- Lightweight script implementation.
+
+Compatibility
+
+- Platform: Minecraft Bedrock Edition
+
+- Minimum Version: 1.21.0
+
+- Format: Behavior Pack
+
+- Script API: @minecraft/server 1.12.0

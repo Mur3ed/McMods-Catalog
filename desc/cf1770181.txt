@@ -1,0 +1,147 @@
+PLEASE NOTE This addon will now not be updated again until closer to halloween 2027, If you find any bugs in the mean time please report them.
+
+Give your Minecraft world a Halloween makeover with eerie plants, ghostly decorations, mysterious relics and a pocketful of suspicious sweets. Build a haunted garden, light up a creepy cottage, or prepare a trick-or-treat adventure for your friends. Just remember: not every sugar rush ends well...
+
+Features
+
+- Grow Ghost Pumpkins, Corrupted Strawberries, Corrupted Torchflowers and Sculk Mushrooms.
+
+- Carve your Ghost Pumpkins and turn them into glowing decorations.
+
+- Decorate with Forgotten Vines that slowly spread across surfaces and around corners.
+
+- Light Spooky Skull Candles with flint and steel, then extinguish them with an empty hand.
+
+- Display vanilla and Halloween plants in Deepslate Pots.
+
+- Enjoy 11 Halloween sweets, complete with effects, duration information and cheeky descriptions.
+
+- Carry your goodies in a Ghost Bundle.
+
+- Have players search for hidden relic sherds they can then turn into deocrative pots
+
+- Set up teleportation potions and portals for your own spooky adventures.
+
+- some of the plants can be planted directly on/in sculk and deepslate
+
+- spooky ballad music disc
+
+Plants
+
+- Ashen Lace
+
+- Dark Orchid
+
+- Lost Lily
+
+- Grave Lantern
+
+- Sculk Lantern Plant
+
+- Forgotten Vine
+
+- Corrupted Strawberry Plant - has a harvestable fruit
+
+- Corrupted Torchflower
+
+- Sculk Mushrooms - grow from a small edible version, harvestable, and also spread naturally
+
+- Ghost Pumpkins - grow from seed and carved and light them just like vanilla pumpkins
+
+Decorative blocks
+
+- Ghost Lantern
+
+- Spooky Skull Candle
+
+- Dark Portal Glass with multiple visual variations that randomly select on placement. dont like the way it looks? just replace blocks till you are happy.
+
+- Deepslate Pot and its potted plant varieties
+
+- Portal, Gate, Echo Pulse, Soulflame and Void Bloom Relic Pots
+
+Trick or treat?
+
+Each sweet includes its effects and duration in its item descriptionalong with a little Halloween humour!
+
+Sweet
+Effect
+Duration
+
+Gingerbread Cookie
+Speed I run, run, as fast as you can!
+1 minute
+
+Skull Cookie
+Invisibility a little boo-st
+2 minutes
+
+Eye Candy
+Night Vision eye see you!
+10 minutes
+
+Halloween Lolly 1
+Jump Boost II sugar bounce
+2 minutes
+
+Halloween Lolly 2
+Slow Falling light as a wrapper
+1 minute
+
+Halloween Lolly 3
+Haste I busy hands
+10 minutes
+
+Halloween Lolly 4
+Regeneration I a sweet little pick-me-up
+5 minutes
+
+Halloween Lolly 5
+Speed II, followed by Slowness I sugar rush and crash
+1 minute of speed, then 30 seconds of slowness
+
+Allsorts 1
+Absorption II a sweet suit of armour
+5 minutes
+
+Allsorts 2
+Jump Boost I and Slow Falling a floaty surprise
+5 minutes
+
+Allsorts 3
+80% chance of Speed I OR 20% chance of Slowness I trick or treat!
+10 minutes
+
+Are these lollies a bit OP? yes they are! however they are not craftable and intended to be used as unique trick or treat items.
+
+The Potion of Absorption also grants Absorption IV for 4 minutes, providing up to 8 extra golden hearts. This potion is actually a complementary item to one of my other packs. It's been added here so that i am able to remove the other mobs after halloween and my players are able to keep their potions. It is not craftable.
+
+Using the Teleportation Potion
+
+Take a sip and arrive somewhere spooky! All Teleportation Potions share one destination, chosen by an administrator. Successful travel includes a portal sound and 20 seconds of Darkness.
+
+To configure it:
+
+-
+
+With permission to run commands, give yourself the required tag:
+/tag @s add admin
+
+-
+
+Run this command in your own chat:
+/scriptevent halloween:potion_settings
+
+-
+
+Close chat to use the settings menu.
+
+-
+
+Choose the destination dimension and enter its X, Y and Z coordinates.
+
+-
+
+Save the arrival point.
+
+Y is the players standing height, so use the space above the floor. Choose a safe landing with room to standthe potion teleports directly to your selecte

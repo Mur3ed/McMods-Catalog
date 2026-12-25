@@ -1,0 +1,183 @@
+AM AIRDROP
+
+A New Supply Drop Experience for Minecraft Bedrock Edition!
+
+AM AIRDROP is a custom supply drop addon created by AKASH MODz. It introduces an automatic airdrop system that delivers randomly generated supply crates near players in the Overworld.
+
+Watch crates descend from the sky with custom parachutes, smoke trails and animations. Once they land, a yellow beacon-style beam marks their location. You have only 40 seconds to open the crate and collect its rewards!
+
+MAIN FEATURES
+
+Automatic Airdrop System
+
+- A new airdrop launches 3 minutes after the previous airdrop lands.
+
+- A 10-second countdown appears in your hotbar before launch.
+
+- Airdrops spawn near online players in loaded chunks.
+
+- Players close to each other share the same airdrop.
+
+- Up to 5 airdrops can exist simultaneously.
+
+Normal Airdrops
+
+Normal airdrops come in 11 randomly selected colors:
+
+- Blue
+
+- Red
+
+- Green
+
+- Orange
+
+- Yellow
+
+- Purple
+
+- Pink
+
+- Cyan
+
+- White
+
+- Magenta
+
+- Black
+
+Each crate and its parachute receive a random matching color.
+
+Special Airdrops
+
+Keep an eye out for the rare Gold & Black Special Airdrop!
+
+Special airdrops feature:
+
+- Premium gold-and-black crate design.
+
+- Gold-trimmed parachute.
+
+- Special golden loot screen.
+
+- Golden chat announcements.
+
+- Special arrival and landing notifications.
+
+- Powerful enchanted Netherite equipment and valuable rewards.
+
+Custom Airdrop Animations & Effects
+
+- Custom parachute models with swaying animations.
+
+- Smooth falling movement from 72 blocks above the landing location.
+
+- Smoke trails during descent.
+
+- Special sparkle effects.
+
+- Parachute collapse after landing.
+
+- Landing sound and ground effects.
+
+- Yellow beacon-style beam to locate landed crates.
+
+Custom Loot System
+
+AM AIRDROP includes 110 unique loot tables.
+
+- Table 001: Special first-drop loot.
+
+- Tables 002100: Normal airdrop loot.
+
+- Tables 101110: Special airdrop loot.
+
+Normal loot can include resources, food, equipment and other useful items.
+
+Special loot can include enchanted Netherite armor and tools, enchanted golden apples, Totems of Undying, diamonds and more.
+
+The loot is randomly distributed across the crate's inventory slots.
+
+Custom Chest UI
+
+- Custom 27-slot airdrop inventory.
+
+- Red interface for normal airdrops.
+
+- Golden interface for special airdrops.
+
+- Your own inventory remains visible.
+
+- Vanilla-style item movement and collection.
+
+- Other chests, barrels and shulker boxes remain unchanged.
+
+40-Second Loot Challenge
+
+After landing, you have 40 seconds to collect the rewards.
+
+The crate remains available for the entire timer, even when empty. Once the timer ends, the crate, beacon beam and remaining loot are removed automatically.
+
+Protection & Multiplayer
+
+- Designed for single-player and multiplayer.
+
+- Protected crate, parachute and beacon entities.
+
+- Anti-duplication safeguards.
+
+- Destroyed crates can be restored with their original contents.
+
+- Automatic cleanup of leftover entities.
+
+- Countdown persistence after world restarts.
+
+- Animations are optimized to run when players are nearby.
+
+CUSTOM COMMANDS
+
+Cheats and operator permissions are required.
+
+Summon a Normal Airdrop
+
+"/am:summon airdrop"
+
+Summon a Special Airdrop
+
+"/am:summon special_airdrop"
+
+Alternative commands:
+
+"/am:spawn airdrop"
+
+"/am:spawn special_airdrop"
+
+Airdrops summoned through commands still use safe landing location detection and work in the Overworld.
+
+INSTALLATION
+
+1. Download the AM AIRDROP ".mcaddon" file.
+
+2. Open the file with Minecraft.
+
+3. Wait for both packs to import.
+
+4. Create a new world or edit an existing world.
+
+5. Activate the AM AIRDROP Behavior Pack.
+
+6. Ensure the linked Resource Pack is enabled.
+
+7. Enter your world and wait for the first airdrop!
+
+REQUIREMENTS
+
+- Minecraft Bedrock Edition 1.26.50 or later.
+
+- No Experimental Features required.
+
+- No Beta APIs required.
+
+- Internet connection is not required for the addon to operate.
+
+Important: Achievements are disabled in worlds using Behavi

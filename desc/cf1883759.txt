@@ -1,0 +1,41 @@
+Auto Farmer NPC adds a farmer NPC that automatically plants seeds and harvests crops into nearby chests, with customizable work range and level upgrades.
+
+Key Features
+
+- Auto-Plant & Auto-Harvest: Performs 1 action per second automatically finds fully grown crops to harvest and plants seeds on empty farmland blocks.
+
+- Supports 4 Classic Crops: Wheat, Carrots, Potatoes, and Beetroot.
+
+- Automatic Chest Storage: Place a Chest, Trapped Chest, or Barrel within a 3-block radius of the NPC. When the nearest container is full, the NPC automatically switches to the next one and pauses harvesting if all containers are full to prevent item drops and loss.
+
+- Energy System: Each action (planting or harvesting) costs 10 Energy. Feed the NPC cooked meat, cooked fish, apples, melon slices, or berries to restore Energy (each food item restores several hundred Energy).
+
+- Customizable Work Range: Default radius of 5 blocks (1111 area), adjustable from 1 to 10 blocks (up to a 2121 area).
+
+- Intuitive Control Panel: Interact with the NPC to load seeds, choose which crop to plant, toggle auto-harvest, move the NPC, and view the in-game guide.
+
+- Multiplayer-Friendly: Each NPC is bound to its owner other players cannot open its control panel, with a limit of up to 20 NPCs per player.
+
+Crafting Recipe
+
+- Materials: 1 Chest + 4 Iron Hoe
+
+Levels & Upgrades
+
+Open the NPC's control panel and select Upgrade to increase its Max Energy and Seed Storage capacity for each crop type.
+
+LevelMax EnergySeed Storage (per crop)Upgrade Materials
+
+Level 11,500100Default when placed
+
+Level 23,0003004 Iron Hoe + 1 Golden Hoe
+
+Level 35,0005004 Golden Hoe + 1 Diamond Hoe
+
+Selecting Fire to dismiss an NPC returns all remaining seeds in its storage back to your inventory.
+
+Requirements & Installation
+
+- Supported Version: Minecraft 1.21.2+.
+
+- World Settings: Activate both the Behavior Pack and Resource Pack.

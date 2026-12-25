@@ -1,0 +1,57 @@
+RR Teleport Bow
+
+A bow that takes you where its arrow lands. Craft it from a Bow and an Ender Pearl, shoot, and you stand on that spot.
+
+How it works
+
+- Recipe: one Bow and one Ender Pearl, anywhere in the crafting grid. The Teleport Bow shoots normal arrows.
+
+- You land in the middle of the block the arrow hit.
+
+- Arrow in the side of a wall: you land on the ground in front of it. Arrow in a ceiling: on the floor below. Arrow into water: at the surface.
+
+- No fall damage, also when you shoot while you are falling.
+
+- Hit a mob or another player: it takes the arrow damage and you land where it stood.
+
+- Sitting in a minecart? You leave it and land at the arrow.
+
+- After a shot the bow needs 10 seconds. In that time it does not draw, so you lose no arrow.
+
+When it does not teleport
+
+A red line above the hotbar tells you why, your arrow is back in your inventory, and the bow is ready again at once.
+
+- The arrow landed in lava.
+
+- The spot would hurt you: magma, fire, a campfire, cactus, a sweet berry bush, powder snow and a few more.
+
+- There is no room to stand.
+
+- The spot is farther away than the world allows (128 blocks unless an operator changed it).
+
+An arrow that leaves the loaded world or does not land within 10 seconds does not teleport either.
+
+Menu
+
+Sneak, look down and use the bow. The menu shows the rules of the world and your own counts: teleports, farthest shot, total distance.
+
+- My settings: switch off the hotbar line, the sound or the sparks for yourself.
+
+- World rules (operators only): the wait between shots from 0 to 60 seconds, the farthest teleport from 16 to 256 blocks, and whether hitting a mob or player teleports.
+
+Good to know
+
+- Normal bows and crossbows do not teleport. In version 2 they did.
+
+- Updating from version 2: every player who used it in that world gets one Teleport Bow on the first join, and the teleport counts are kept.
+
+- The Teleport Bow does not wear out and cannot be enchanted.
+
+- No experiments needed.
+
+Install: one .mcaddon file with two packs. Turn on both. Minecraft Bedrock 1.21.130 and newer.
+
+The thumbnail and screenshots of this add-on were edited with AI tools.
+
+Made by Racing Raftaar

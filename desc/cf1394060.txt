@@ -1,0 +1,35 @@
+English
+
+Would you like to add fully animated custom chests to your Minecraft Bedrock addon?
+
+This script introduces a complete system for custom chests, using entities as storage, smooth frame-based animations, and automatic item handling on break.
+
+Features:
+
+- Animated chest opening using a frame state (frame:open) that transitions smoothly from closed to open.
+
+- Entity-based storage system: each chest spawns a container entity that holds all items securely.
+
+- Automatically drops all stored items when the chest is broken.
+
+- Supports custom sounds, names, and initial events through parameters.
+
+- Modular implementation using a custom block component (aga:chest).
+
+Espanol
+
+Quieres agregar cofres personalizados totalmente animados a tu addon de Minecraft Bedrock?
+
+Este script implementa un sistema completo de cofres custom, usando entidades como contenedor, animaciones por fotogramas y manejo automatico de objetos al romperse.
+
+Caracteristicas:
+
+- Apertura animada mediante un estado de fotogramas (frame:open) que avanza suavemente de cerrado a abierto.
+
+- Sistema de almacenamiento basado en entidades: cada cofre crea una entidad-contenedor que guarda todos los items.
+
+- Al romperse el cofre, todos los items almacenados se sueltan automaticamente.
+
+- Soporta sonidos personalizados, nombre del cofre y eventos iniciales mediante parametros.
+
+- Implementacion modular usando un componente de bloque personalizado (aga:chest).

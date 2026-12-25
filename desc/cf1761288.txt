@@ -1,0 +1,209 @@
+Aoki Skill Allocation
+
+Defeat enemies to earn skill points, then spend them on the stats you want and build your own play style.
+
+Note: There are two files: English (AokiSkillAllocation_EN) and Japanese (AokiSkillAllocation_JP). Download the one for your language, and don't install both in the same world.
+
+Update Log
+
+ver1.0.1
+
+ver1.0.1 English version and fixes for using with other Aoki add-ons
+
+- Added an English version (AokiSkillAllocation_EN). Download the file that matches your language. Don't install both in the same world
+
+- Earlier versions were the Japanese version. To update a world you already play, use the Japanese file (AokiSkillAllocation_JP). Switching a world to the English version may not carry over your allocated skill points
+
+- Fixed the "connection format does not match" message that appeared every time you opened a world together with my other add-ons (Magic Sword, Aoki Mob Enhance, Offhand Relics). Please update Aoki Artifacts as well
+
+- Damage reduction against Aoki Mob Enhance's leveled enemies is now applied inside Mob Enhance's damage calculation, so the result no longer depends on behavior pack order
+
+ver1.0.0
+
+- First release
+
+How to play
+
+- Defeating hostile mobs gives you skill points (stronger enemies give more).
+
+- Use the Skill Book to open the allocation menu.
+
+- Want to start over? Use the Skill Reset Book to get every spent point back.
+
+Stats
+
+Stat
+Per level
+Max
+
+Attack
++2%
+20 levels (+40%)
+
+Defense (reduces damage taken)
++2%
+20 levels (40%)
+
+Max HP
++1 heart
+10 levels (+10 hearts)
+
+Movement Speed
++2%
+20 levels (+40%)
+
+Crit Rate
++2%
+20 levels (40%)
+
+Crit Damage
++5%
+20 levels (+100%)
+
+- Each level costs more than the last. Maxing out a 20-level stat takes 2,000 points in total (Max HP: 500 points).
+
+- A "!" (Critical!) message appears on screen when you land a crit.
+
+Crafting
+
+- Skill Book: Book + Copper Ingot
+
+- Skill Reset Book: Book + Block of Gold + Echo Shard
+
+Working with my other add-ons
+
+When you install my other add-ons together, Aoki Skill Allocation changes like this.
+
+Mob Enhance (Aoki Mob Enhance)
+
+- Points are based on the defeated enemy's tier (its level) instead of its max HP
+
+- Tier 01: 1 point, Tier 2: 2 points, and so on up to 9 points at Tier 9 (Lv600+)
+
+- Without Mob Enhance: 2 points + 1 point for every 20 max HP of the enemy (a zombie gives 3 points)
+
+Magic Sword: Spells & Elements
+
+- Four magic stats are added to the menu
+
+- Mana: +20 per level, 20 levels (+400)
+
+- Magic ATK: +5% per level, 20 levels (+100%)
+
+- Healing Power: +5% per level, 20 levels (+100%)
+
+- Mana Regen: +5% per level, 20 levels (+100%)
+
+Artifacts (Aoki Artifacts)
+
+- Attack, crit, max HP and speed are combined with your artifact stats in one calculation (never applied twice), and crits are rolled only once
+
+Installation
+
+- Download the English file (AokiSkillAllocation_EN) and double-click the .mcaddon file to import it into Minecraft.
+
+- Enable both the behavior pack and the resource pack in your world settings.
+
+- Craft a Skill Book at a crafting table and use it.
+
+Notes
+
+- Uses the Script API (@minecraft/server 2.6.0 / @minecraft/server-ui).
+
+- May conflict with other add-ons that modify player.json
+
+Links
+
+- Guide and details (Japanese): https://aokingdom.jp/addons/aoki-skill-allocation/
+
+- Updates on X: https://x.com/AOKNG_DOM
+
+- YouTube: https://www.youtube.com/@Kingdom-ch
+
+()
+
+ver1.0.1
+
+ver1.0.1
+
+- (AokiSkillAllocation_EN) AokiSkillAllocation_JP
+
+- (AokiSkillAllocation_JP)
+
+- ()()
+
+-
+
+ver1.0.0
+
+-
+
+- ()
+
+-
+
+-
+
+1
+
++2%
+20(+40%)
+
+()
++2%
+20(40%)
+
+HP
++1
+10(+10)
+
++2%
+20(+40%)
+
++2%
+20(40%)
+
++5%
+20(+100%)
+
+- 202,000pt(HP500pt)
+
+- !
+
+- : +
+
+- : + +
+
+(Aoki Mob Enhance)
+
+- HPTier()
+
+- Tier011ptTier22pt......Tier9(Lv600)9pt
+
+- :2pt + HP 201pt(3pt)
+
+(Magic Sword: Spells & Elements)
+
+- 4
+
+- :1 +2020(+400)
+
+- :1 +5%20(+100%)
+
+- :1 +5%20(+100%)
+
+- :1 +5%20(+100%)
+
+(Aoki Artifacts)
+
+- HP1()1
+
+- (AokiSkillAllocation_JP) .mcaddon Minecraft
+
+-
+
+-
+
+- API(@minecraft/server 2.6.0 / @minecraft/server-ui)
+
+- player.jso

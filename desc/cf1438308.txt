@@ -1,0 +1,67 @@
+ProtectMyEyes is a comprehensive, all-in-one enhancement resource pack for Minecraft Bedrock Edition. Originally ported and evolved from the Java edition resource of the same name, it has been refined by multiple developers. It began as a simple grid-counting aid and has grown into a powerful toolkit packed with utilities, primarily focused on redstone engineering, visual clarity, and quality-of-life improvements.
+
+https://www.bilibili.com/video/BV14Eu4ztEEU
+
+Core Features:
+
+1. Visual Outlines & Block Differentiation:
+
+- Adds eye-friendly outlines to blocks for easier building and grid counting.
+
+- Clearly distinguishes between similar blocks (e.g., polished vs. smooth slabs, various pressure plates, dispenser/dropper/furnace).
+
+- Highlights block sides and bottoms (e.g., crafting tables, bookshelves, lecterns) for better spatial awareness.
+
+2. Advanced Redstone & Technical Information:
+
+- Displays redstone states: observer/facing, crafter/hopper power, comparator/repeater mode, note block pitch, sculk vibration trails, and more.
+
+- Shows redstone signal strength when brushing redstone dust.
+
+- Includes chunk border display and visual redstone signal overlay (with shader mods requirements for RenderDragon).
+
+- Identifies anvil damage levels and daylight sensor states.
+
+3. Visual Enhancements & Resource Clarity:
+
+- Add white outline on targeted blocks for better visibility.
+
+- Makes ores glow when using Vibrant Visuals or Ray Tracing.
+
+- Clearly shows crop growth stages (flowers at maturity), distinguishes melon/pumpkin stems, and identifies infested/suspicious blocks.
+
+- Displays waxed states of copper blocks.
+
+- Adds temporary spawn point particle markers for various mobs (e.g., fortress mobs on nether brick, guardians in water) in specific modes.
+
+- Improves visibility of water, lava, and Nether fog.
+
+4. User Interface (UI) & Quality of Life Improvements:
+
+- Quick Crafting: One-click crafting in inventory, crafting table, stonecutter, and loom.
+
+- Quick Transfer & Trading: Fast item transfer between containers and one-click villager trading with preview.
+
+- Anvil Multiline Text: Enables text wrapping in anvils.
+
+- Command & Chat Enhancements: Tab-completion for commands, click-to-insert, and command history cycling.
+
+- Quick Settings Panel: Easy access to common settings and special toggles.
+
+- Structure Import/Export: Enables structure block file handling on mobile.
+
+- Fixed Translations & Multi-Language Support: Corrects in-game translations and adds Traditional Chinese variants.
+
+- Various UI texture updates and fixes for NetEase edition.
+
+5. Audio, Texture & Performance Optimizations:
+
+- Sound Adjustments: Reduces loud sounds (pistons, gateways), adds/fixes sounds to match Java Edition (crit hits, creeper footsteps, block fixes), and improves zombie footstep audio.
+
+- Texture Fixes: Corrects textures for light blocks, dragon fireballs, beds, and dyes to align with Java Edition.
+
+- Performance: Adds TGA textures for better performance/distance clarity, reduces lag-inducing particles (beacon, death, growth), and removes portal particles.
+
+- Visual Tweaks: Darker semi-transparent settings UI, Java-style TNT explosion particles, clearer wither health display, and transparent pumpkin/spyglass overlays.
+
+Credits: A collaborative project by multiple community developers, including original Java edition work by @hsds, Bedrock port and integration by @Jumao, translation work, shader optimization, and specific feature contributions from @OEOTYAN, @Eletron, @Rainvay, @Lonel, @Yuanbao, @Wang2408, @Mintraspberry, and @FanfanFufu.

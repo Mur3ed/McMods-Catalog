@@ -1,0 +1,80 @@
+Chunky Bedrock Stable Edition
+
+Automated world pre-generator for Minecraft Bedrock Dedicated Server (BDS).
+
+Chunky Bedrock brings the idea behind Java Edition pre-generators to Bedrock Dedicated Server. Instead of letting players drag the server into a stutter loop by sprinting through ungenerated terrain, you generate the area once while the add-on watches your server's tick rate and backs off automatically when the CPU is under pressure.
+
+It is fully console-driven: start a job, close your panel, and check back hours later. Progress and completion messages are mirrored to the server console, so you never have to be online.
+
+Features
+
+- Native slash commands /chunky:start, /chunky:status, /chunky:pause and friends. No scriptevent, no cheats required.
+
+- Square or circle area, centered anywhere, radius in blocks sweeps chunk by chunk instead of flooding the server.
+
+- Real verification a chunk only counts as done when the server confirms it is actually loaded back.
+
+- Adaptive throttling measures its own tick time and steps the workload down as your server gets busy, back up only after 20 healthy ticks. One verified chunk per tick, by design.
+
+- Automatic retries failed chunks are stored with coordinates and retried up to 2 extra passes; anything left can be retried later with one command.
+
+- Checkpoints & crash recovery progress saved every 25 chunks, and the job resumes by itself after a restart. It even pauses itself rather than looping on a scripting error.
+
+- Loading bar in the action bar percentage, chunks done / total, CPS, ETA and a failed counter while a job runs, plus short start/finish titles. Hide it with /chunky:hud off.
+
+- Built-in diagnostics /chunky:diag tests the ticking area command and chunk read-back; every failed chunk is logged with its reason, and the job pauses after 10 consecutive failures instead of grinding pointlessly.
+
+- No leftovers, no edits temporary ticking areas are always removed, and nothing in your world is ever modified.
+
+Requirements
+
+- Minecraft Bedrock 1.26.0 or newer any 1.26.x release.
+
+- Bedrock Dedicated Server (any OS), with the behavior pack enabled and operator permission for whoever runs the commands.
+
+- Older releases (1.25.x and earlier) are not supported.
+
+Installation
+
+- Extract the .mcaddon (it is a ZIP file) and copy the folder Chunky_BedrockBP_1.2.5 into your server's behavior_packs/.
+
+- Add it to your world in worlds/<your_world>/world_behavior_packs.json keep a single entry, with no older version listed:
+
+[
+{
+"pack_id": "f29a3e10-412b-4d9a-9e23-8c72f102931a",
+"version": [1, 2, 5]
+}
+]
+
+- Restart the server. The console must print:
+
+[Chunky 1.2.5] Loaded successfully. Script API ready.
+
+That line is your proof the add-on is live. (Single-player: double-click the .mcaddon and enable the pack in world settings cheats are not required.)
+
+Commands
+
+Type these in chat or in the server console (no leading slash needed in the console). /scriptevent chunky:... still works as an alternative.
+
+- /chunky:start <radius> [centerX] [centerZ] [square|circle] start a job. Radius in blocks (default 5000, range 16100000), center defaults to 0 0, shape defaults to square.
+
+- /chunky:status phase, percentage, chunks done/total, CPS and failed count.
+
+- /chunky:pause stop work now; progress is already saved.
+
+- /chunky:resume continue from the last checkpoint, even after a restart.
+
+- /chunky:retry re-run only the chunks that failed.
+
+- /chunky:stop stop and clear the saved progress (use before removing the add-on).
+
+- /chunky:hud [on|off] show or hide the on-screen loading bar (saved per world).
+
+- /chunky:diag self test: does the server accept the ticking area command, and can a loaded chunk be read back (use it if progress sits at 0%).
+
+Example: /chunky:start 2000 pre-generates a 2,000-block square around spawn about 63,000 chunks. Every reply echoes what was received, so a mistyped radius is reported instead of silently starting the default job.
+
+Performance
+
+At a typical 38 CPS: radius 1

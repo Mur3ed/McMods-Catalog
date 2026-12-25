@@ -1,0 +1,43 @@
+How It Works
+
+Activate the add-on in your Minecraft world.
+
+Turn on Beta APIs in the world settings.
+
+Enter the world and open chat.
+
+Type something like:
+
+zombie Spawns a zombie
+
+5 pigs Spawns 5 pigs
+
+diamond sword Gives you a diamond sword
+
+10 obsidian Builds a stack of obsidian
+
+diamond armor Gives you a full diamond armor set
+
+house Builds a small house
+
+day / night Changes the time
+
+rain / thunder / clear Changes the weather
+
+explosion Creates an explosion
+
+You can also combine multiple things, such as zombie, pig and 3 stone.
+
+Extra Commands
+
+!real help Shows the available examples.
+
+!real Turns the add-on on or off.
+
+!real on Enables it.
+
+!real off Disables it.
+
+The add-on recognizes many vanilla Minecraft names and several easy aliases such as dragon, dog, bunny, golem, sword, helmet, steak, iron, gold, and netherite.
+
+Important: The add-on requires the Beta APIs experiment because it uses Minecraft's Script API chat events.

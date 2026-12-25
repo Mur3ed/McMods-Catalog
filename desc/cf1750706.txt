@@ -1,0 +1,53 @@
+Wither Lag Fix
+
+In Bedrock, the Wither digs its way down during its second phase and leaves hundreds of dropped blocks behind. On phones and weaker PCs that turns the fight into a slideshow.
+
+This addon removes those junk drops the moment they land. The Wither itself is untouched: it still breaks blocks, still explodes, still fights exactly like vanilla. Your world just doesn't fill up with cobblestone.
+
+What gets removed
+
+Only common terrain drops, and only near a Wither or its explosions:
+
+- Stone, cobblestone, deepslate, cobbled deepslate, granite, diorite, andesite, tuff, calcite, dripstone
+
+- Dirt, coarse dirt, rooted dirt, mud, moss block, gravel, flint, sand, red sand, sandstone, red sandstone, clay balls, terracotta
+
+- Netherrack, soul sand, soul soil, blackstone, basalt, smooth basalt, magma block, end stone
+
+- Leaf litter, pink petals, wildflowers, firefly bushes, sticks, saplings, mangrove propagules, azalea, dandelions, poppies, seeds, snowballs
+
+What is never removed
+
+- Anything not on the list above: ores, diamonds, tools, armor, food, logs, building blocks, shulker boxes
+
+- The Nether Star
+
+- Renamed items
+
+- Items dropped by a player who dies near the Wither
+
+How it works
+
+- Cleanup only runs within a few blocks of a living Wither and inside Wither skull explosions
+
+- When the Wither dies, cleanup continues at its last position for 10 seconds to catch the death explosion
+
+- TNT, creepers and every other explosion are left alone
+
+- With no Wither in the world, the addon does practically nothing
+
+Compatibility
+
+- Does not modify the Wither or any vanilla file, so it works alongside other addons
+
+- No experimental toggles needed
+
+- Bedrock 1.21.130 or newer
+
+Known limits
+
+If you throw a junk item like cobblestone right next to the Wither mid-fight, it will be removed too. Everything valuable is safe.
+
+Bugs and suggestions are welcome in the comments.
+
+Made by Devtay

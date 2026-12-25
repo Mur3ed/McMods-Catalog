@@ -1,0 +1,137 @@
+Definitive voxels
+
+A Complementary Reimagined -inspired RenderDragon shader for Minecraft Bedrock . It has a soft tonemapped look, a gradient sky, clear mirror-like water and a lot of atmosphere. Four quality levels let it run on weaker devices too.
+
+Features
+
+Sky and atmosphere
+
+- Zenith, horizon and ground gradient with day, sunset and night colors
+
+- Directional sunlight on terrain at dawn and dusk
+
+- Sun and moon drawn in the sky, so clouds pass in front of them
+
+- Shooting stars at night
+
+- Aurora
+
+- Mist and rain fog, with a low misty layer near sea level at dawn and dusk
+
+- Darker Nether, so lava, fire and glowstone light up their surroundings
+
+Water and weather
+
+- Clear water that reflects the sky and clouds
+
+- Foam along the water's edge
+
+- Animated caustics when you are underwater
+
+- Underwater fog and light shafts
+
+- Gray rain, with pixel-style ripple rings on water and in puddles
+
+- Wet ground in the rain, with darker surfaces and mirror-like puddles that reflect the sky
+
+Lighting and glow
+
+- Lottes tonemapping with a warm color grade
+
+- Glowing ores, torches, lanterns, lava and more
+
+- Fake bloom on glowing pixels
+
+- Entity and held-item lighting that matches the world: dawn and dusk light, dark nights, warm tones near light sources
+
+- Waving water, lava and foliage
+
+Quality levels / Subpacks
+
+Pick one in the pack's settings in game. If you get lag, move down a level.
+
+Extreme (heaviest)
+
+Everything in High, plus:
+
+- Aurora reflections in water and puddles
+
+High (recommended)
+
+- Shooting stars
+
+- Aurora
+
+- Water caustics
+
+- Underwater light shafts
+
+- Cloud reflections in water and puddles
+
+- Fake bloom on glowing blocks
+
+- Water, lava and foliage waves
+
+- Rain ripples
+
+Medium (balanced)
+
+Same as High, but without:
+
+- Shooting stars
+
+- Cloud reflections
+
+- Fake bloom
+
+Low (fastest)
+
+Same as Medium, but also without:
+
+- Aurora
+
+- Water caustics
+
+- Underwater light shafts
+
+- Water, lava and foliage waves
+
+- Rain ripples
+
+The core look stays on at every level: tonemapping, sky gradient, sunlight, fog, and glowing ores, torches and lava.
+
+Requirements
+
+- Minecraft Bedrock 26.60
+
+- MB loader for android
+
+- Hynis for Ios
+
+- Wyvern for Windows
+
+Installation
+
+- Download the file and rename it from .zip to .mcpack if needed.
+
+- Open it with Minecraft.
+
+- Activate the pack in Global Resources and choose your quality level in the pack settings.
+
+Known limitations
+
+- No real screen-space reflections. Materials cannot read the scene behind the water, so reflections are sky and clouds only.
+
+- Foam cannot tell a shoreline from a dry wall, so it can also show up on dry walls.
+
+- The moon has no phases.
+
+- Fake bloom only works on blocks within 24 blocks.
+
+Credits
+
+- Built with Lazurite by veka0
+
+- Based on RenderDragon-Shader-Template by kren-0x (MIT)
+
+- Inspired by Complementary Shaders Reimagined.

@@ -1,0 +1,185 @@
+What is Mob Revive?
+
+If you enjoy long battles or fighting large hordes, you'll love this addon!
+
+When a player kills a monster, it has a chance of respawning, and even a small chance of respawning alongside another mob. This means more than two entities can be revived from a single kill!
+
+You'll need to fight carefully, as revived mobs can take you by surprise and kill you when you least expect it!
+
+Even monsters added by other addons will have the possibility of reviving when killed by a player!
+
+Key Features
+
+Native slash commands that work without enabling cheats
+
+Fully customizable revive probabilities from 1% to 100%
+
+Five revive types: Normal, Double, Triple, Quadruple and Quintuple revive with independent probability control
+
+Four distinct mob categories: Monster, Animal, Boss and Creature, each toggleable independently
+
+Conditional revive system that can require player-only kills or allow any cause of death
+
+Multilanguage interface supporting English and Spanish, with per-player language persistence
+
+Advanced Blacklist System with full control over which mobs can revive
+
+Custom Mob Lists for animals, creatures, and bosses from other addons
+
+How It Works?
+
+When a mob dies, the addon checks if it belongs to an enabled category (Monster, Animal, Boss or Creature). If the revive condition is met, a random number determines whether the mob revives. The system rolls for Quintuple revive first, then Quadruple, then Triple, then Double, and finally Normal revive. Each revive type has its own configurable probability, allowing you to fine-tune the challenge level.
+
+Commands Overview
+
+Command
+Description
+Permission
+
+General Commands
+
+/mobrevive:help
+Shows all available commands
+Any
+
+/mobrevive:config
+Displays current configuration
+Any
+
+/mobrevive:enable
+Activates the revive system
+Admin
+
+/mobrevive:disable
+Deactivates the revive system
+Admin
+
+/mobrevive:reset
+Restores default settings (clears all custom lists)
+Admin
+
+/mobrevive:language <es/en/pt/fr/it>
+Changes display language (supports 5 languages)
+Any
+
+Core Mechanics
+
+/mobrevive:playeronly <true/false>
+Requires player kills for revive
+Admin
+
+/mobrevive:cooldown <0-300>
+Sets revive cooldown time in seconds
+Admin
+
+/mobrevive:cooldownmode <pertype/global>
+Sets cooldown mode (per type or global)
+Admin
+
+/mobrevive:welcome <enable/disable>
+Enables/disables welcome messages
+Admin
+
+Monster Chances
+
+/mobrevive:monsterchance <0-90>
+Sets simple revive chance
+Admin
+
+/mobrevive:monsterdouble <0-90>
+Sets double revive chance
+Admin
+
+/mobrevive:monstertriple <0-90>
+Sets triple revive chance
+Admin
+
+/mobrevive:monsterquad <0-90>
+Sets quadruple revive chance
+Admin
+
+/mobrevive:monsterquint <0-90>
+Sets quintuple revive chance (NEW)
+Admin
+
+Animal Chances
+
+/mobrevive:animalchance <0-90>
+Sets simple revive chance
+Admin
+
+/mobrevive:animaldouble <0-90>
+Sets double revive chance
+Admin
+
+/mobrevive:animaltriple <0-90>
+Sets triple revive chance
+Admin
+
+/mobrevive:animalquad <0-90>
+Sets quadruple revive chance
+Admin
+
+/mobrevive:animalquint <0-90>
+Sets quintuple revive chance (NEW)
+Admin
+
+Creature Chances
+
+/mobrevive:creaturechance <0-90>
+Sets simple revive chance
+Admin
+
+/mobrevive:creaturedouble <0-90>
+Sets double revive chance
+Admin
+
+/mobrevive:creaturetriple <0-90>
+Sets triple revive chance
+Admin
+
+/mobrevive:creaturequad <0-90>
+Sets quadruple revive chance
+Admin
+
+/mobrevive:creaturequint <0-90>
+Sets quintuple revive chance (NEW)
+Admin
+
+Boss Chances
+
+/mobrevive:bosschance <0-90>
+Sets simple revive chance
+Admin
+
+Blacklist Management
+
+/mobrevive:blacklistadd <id>
+Adds a mob to blacklist (won't revive)
+Admin
+
+/mobrevive:blacklistremove <id>
+Removes a mob from blacklist
+Admin
+
+/mobrevive:blacklist
+Lists all blacklisted mobs
+Any
+
+Animal List Management
+
+/mobrevive:animaladd <id>
+Adds a custom mob to animal list
+Admin
+
+/mobrevive:animalremove <id>
+Removes a custom mob from animal list
+Admin
+
+/mobrevive:animallist
+Lists all animals (Vanilla + Addon + Custom)
+Any
+
+Creature List Management
+
+/mobrevive:creatureadd 

@@ -1,0 +1,99 @@
+Skill Tree & Quest Book
+
+Level up, pick a class, and grow your character across nine huge skill trees, right inside your HUD.
+
+Skill Tree brings a Passive Skill Tree style progression system to Minecraft Bedrock Edition. Spend your XP levels on skill points, unlock passive bonuses node by node, reach powerful keystones and active abilities, and follow a big quest book from your first iron to the Ender Dragon and beyond. Built for touch screens first, and it works just as well on keyboard and controller.
+
+Features
+
+- 9 class trees, 61 skills each. Warrior, Ranger, Mystic, Miner, Hunter, Alchemist, Cook, Blacksmith and Enchanter: that's 549 skills in total.
+
+- Full-screen level-up menu. It opens in your HUD, not a boring form. You are lifted high into the sky while you level up, so nothing can attack you, and you are returned to the same spot when you close it.
+
+- Real progression. You get small bonuses, bigger notable skills and game-changing keystones with trade-offs (bonus damage at low health, a bow specialist that hits weaker in melee, fire mastery, and more).
+
+- Active abilities.
+
+- Crushing Dash (Warrior): double-tap sneak to dash forward and hit everything in your path.
+
+- Backflip (Ranger): double-tap sneak while moving back to flip backwards and gain speed.
+
+- Both have 3 charges, and each charge restores in 7 seconds. Both have their own animations.
+
+- War Cry, Seismic Slam and Miner's Frenzy are cast with runes you receive when you learn them.
+
+- Quest Book: 7 chapters, 46 quests. The chapters are First Steps, Exploration, The Nether, The End, The Hunt, Alchemy & Magic and Mastery. Explore villages, temples, trial chambers and ancient cities, fight bosses and earn skill points and Skill Crystals.
+
+- In-game quest editor. Make your own chapters and quest trees in Creative mode. No files needed, so it works on phones too.
+
+- Teams. Play the quest book together with friends: shared progress, and every member gets the rewards.
+
+- Daily class quests are optional. Turn them on in the config.
+
+- Danger mode. When any player fully masters a class, the world fights back (or turn it on any time with /scriptevent pst:danger on):
+
+- Hostile mobs deal 2 damage.
+
+- Bosses deal 1.5 damage.
+
+- All of them get 1.5 health.
+
+- Many kinds of bonuses: melee and ranged damage, critical hits, life steal, armor, dodge, thorns, extra health, Regeneration (up to level III), speed, haste, double ore drops, extra mob loot, arrow saving, durability saving, longer potions, better food, fire and poison on hit, ability cooldown reduction and more.
+
+- Quest trees. Every chapter is a quest tree with linked quests, like FTB Quests in Java modpacks. Sneak and use the Skill Book to open it.
+
+- Made for multiplayer. Every player has their own trees, points and quests.
+
+- English and Russian translations.
+
+How to play
+
+- Every new player gets a Skill Book. You can also craft one: Book + Lapis Lazuli.
+
+- Hold the book and use it to open the menu.
+
+- On the class screen, use Use to buy a skill point for XP levels. The price grows slowly as you buy more.
+
+- Move to a class banner and press Jump to enter its tree. Every tree starts from the center.
+
+Controls in the menu
+
+Action
+Button
+
+Move the cursor
+Movement (joystick / WASD)
+
+Move along a branch
+Left / Right
+
+Switch to another branch
+Up / Down
+
+Enter tree / jump to the next learnable skill
+Jump
+
+Back to the class list
+Sneak
+
+Learn skill / buy point
+Use (tap the screen / right click)
+
+Close
+Switch to another hotbar slot
+
+Items
+
+- Skill Book. Opens the skill tree. Recipe: Book + Lapis Lazuli.
+
+- Scroll of Forgetting. Resets all your trees and refunds every point. Recipe: 2 Paper + Amethyst Shard + Lapis Lazuli.
+
+- Skill Crystal. A reward for big quests. Use it to get skill points.
+
+- Runes. Cast War Cry, Seismic Slam and Miner's Frenzy. You get them for free when you learn these skills.
+
+For modpack, map and add-on makers
+
+Skill Tree is made to be extended:
+
+- Config file. scripts/config.js controls every se

@@ -1,0 +1,70 @@
+Six craftable elemental swords, each with its own special attack: chain lightning, a fire burst, a freeze ring, a gravity pull, a water dash and a healing bloom. Custom items, stable Script API, no experiments.
+
+The swords
+
+Craft each one in a crafting table, in one column: the material on top, a diamond in the middle, a stick at the bottom. Use the sword (right-click on PC) to fire its special.
+
+Sword
+Material
+Special
+Recharge
+
+Storm Brand
+Lightning Rod
+Chain Spark: strikes the mob you look at (up to 16 blocks away) for 8, then jumps to up to 3 more mobs within 5 blocks of each other, for 6, 5 and 4
+6 s
+
+Ember Brand
+Blaze Rod
+Flare Burst: 6 damage to every mob within 4 blocks, sets them on fire for 5 seconds and throws them back
+5 s
+
+Frost Brand
+Blue Ice
+Rime Ring: 4 damage and Slowness IV for 6 seconds to every mob within 5 blocks
+6 s
+
+Void Brand
+Eye of Ender
+Gravity Pull: drags every mob within 10 blocks in towards you, 3 damage
+7 s
+
+Tide Brand
+Prismarine Crystals
+Surge Dash: throws you about 6 blocks forward; mobs you pass take 5 and are knocked aside; 2 seconds of slow falling so you land safely
+3 s
+
+Grove Brand
+Golden Apple
+Mending Bloom: heals you 4 hearts and nearby players and your tamed pets 2 hearts, plus 5 seconds of regeneration
+12 s
+
+- Each sword hits for 9 (measured on an iron golem, no enchantments), has 1,200 durability, takes sword enchantments and repairs with diamonds on an anvil. A plain hit wears it by 1, like a vanilla sword; a special uses 2 (Unbreaking helps).
+
+- The recharge time counts down above the hotbar while you hold the sword, and it says when the special is ready.
+
+- Specials leave other players, tamed pets, villagers, wandering traders, iron and snow golems and allays alone.
+
+- Chain Spark, Gravity Pull and Mending Bloom don't fire, and cost nothing, when there's nobody to hit or heal.
+
+Commands and settings
+
+- /brands: the six swords, their recipes and your recharge times.
+
+- Operators: /brandsconfig lists the settings; /brandsconfig setting number (switches as 1 or 0) or /brandsconfigtext setting on changes one, saved in the world. They also sit at the top of scripts/main.js.
+
+- Settings: stormCooldown, emberCooldown, frostCooldown, voidCooldown, tideCooldown, groveCooldown (seconds), power (multiplies all special damage and healing), specialCost (durability per special), hitPlayers (off), spareFriendly (on), showCooldown (on).
+
+The swords and their icons are our own, drawn by a script. No Mojang file is copied.
+
+Tested
+
+Tested on Bedrock Dedicated Server 1.26.63; not yet seen in a real game client.
+
+- 68 checks with simulated players in a Beta-APIs test world (the add-on itself uses no beta API): the six items, their durability and enchanting, a plain hit, 20 hits wearing a sword exactly as much as a vanilla diamond sword (20 each), and every special doing what it says: Chain Spark hitting 4 mobs in a row and skipping a villager, Flare Burst burning and throwing back, Rime Ring giving Slowness IV, Gravity Pull dragging mobs in by more than 2 blocks, Surge Dash moving 6 blocks and hitting a mob in the path, Mending Bloom healing a player and a pet but not a zombie. Also recharge times, the durability a special uses, Unbreaking III, a sword breaking at its last point, other players, pets and traders left alone, and hitPlayers.
+
+- 48 checks with real network clients in a world with no experiments and cheats off, shared with Random Block Drops: the six items, their recipes and the texture pack reaching a client, the commands and operator checks, and settings and swords surviving a restart and /reload. After the run, level.dat still shows cheats off and no experiment ever used.
+
+- 85 checks on the shipped file: items, recipes, icons and the links between them, every particle and sound name found in the installed game's own lists, and a scan for other franchises' names.
+
+Not tested: a real phone, console or PC client, or a real Realm. Nobody has seen the icons, the swords in hand, the particles 

@@ -1,0 +1,108 @@
+Better Wooden Elytra (Unofficial Port)
+
+Version: 1.0.0 Minecraft Bedrock: 1.26.51 Dependencies: Standalone
+
+Take to the skies early with a craftable wooden alternative to the Elytra. Glide on custom articulated wooden wings using Bedrock's native flight and firework-boost controls, manage dynamic wear from altitude and weather, and upgrade your wings for longer flights or fireproof durability.
+
+Wing Variants
+
+VariantDurabilitySpecial Properties
+
+Wooden Elytra80Entry-level wooden glider; can ignite the player above Y=230
+
+Waxed Wooden Elytra80Doubles the flight-wear interval for longer glides; can ignite above Y=230
+
+Reinforced Wooden Elytra160Double durability and immune to high-altitude ignition above Y=230
+
+Key Features
+
+- Native Flight & Boosts: Built on Bedrock's native Elytra gliding and firework-boost mechanics for familiar, responsive flight.
+
+- Articulated Custom Wings: Features custom wooden wing models with progressive visual damage stages while leaving standard Elytras completely untouched.
+
+- Environmental & Weather Wear: Rain accelerates wear in the Overworld, and thunderstorms can actively damage the wings. Fire exposure and flight speed also modify durability loss.
+
+- Thermal Updrafts: Glide over lit campfires, soul campfires, or magma blocks to catch updrafts and gain lift.
+
+- Visual & Audio Feedback: Includes feather particles, low-durability warnings, and custom equip, repair, damage-stage, and break effects.
+
+- Repairs & Enchantments: Repairable with feathers and compatible with Unbreaking and Mending.
+
+Altitude Wear Scaling (Default Preset)
+
+Flight wear accelerates as you climb higher:
+
+AltitudeWear IntervalHigh-Altitude Effect
+
+Below Y=80Every 10 ticksNone
+
+Above Y=80Every 7 ticksNone
+
+Above Y=150Every 5 ticksNone
+
+Above Y=230Every 3 ticksCan ignite player (Wooden & Waxed variants)
+
+Crafting Recipes
+
+ItemRequired Materials
+
+Wooden Elytra2 Sticks, 1 String, 1 Leather, 4 Feathers
+
+Waxed Wooden Elytra1 Wooden Elytra + 1 Honeycomb
+
+Reinforced Wooden Elytra1 Wooden Elytra + 6 Iron Ingots + 1 String
+
+Configuration
+
+Customize the difficulty preset by editing scripts/config.js inside the Behavior Pack and setting PRESET to one of the following values:
+
+- java (Default) Balanced to match the original Java mod's wear and hazard tuning.
+
+- easy More forgiving flight wear and survival mechanics.
+
+- hardcore Stricter durability management and harsher flight conditions.
+
+Save the file and reload your world to apply changes.
+
+Installation & Requirements
+
+How to Install
+
+- Import Wooden_Elytra_1.0.0.mcaddon (or import the Behavior Pack and Resource Pack .mcpack files separately).
+
+- Activate both Wooden Elytra BP and Wooden Elytra RP in the same world.
+
+- Back up existing worlds before updating packs.
+
+Technical Requirements
+
+- Game Version: Developed for Minecraft Bedrock 1.26.51 (minimum engine version 1.26.0).
+
+- Script API: Requires @minecraft/server 2.8.0.
+
+- Required Packs: Both the Behavior Pack and Resource Pack must be enabled together.
+
+- Standalone: No other add-ons are required.
+
+Known Differences
+
+This is a native Bedrock adaptation of a Java mod rather than a direct loader port. It combines Bedrock's native Elytra flight mechanics with a custom item and visual system, so minor implementation details may differ from the Java edition.
+
+Credits
+
+Based on the Wooden Elytra Java mod (Minecraft 1.20.1, version 2.0.1) by Kleiders, SpiDrone, and Kolbenik. This Bedrock adaptation recreates the mechanics and model natively for Bedrock while reusing the original damage-stage textures and feather/item artwork. The original Java mod metadata declares the MIT License.
+Original Mod:https://www.curseforge.com/minecraft/mc-mods/wooden-elytra
+
+Bug Reports
+
+When reporting an issue, please include:
+
+- Your Minecraft Bedrock version
+
+- Add-on version (1.0.0)
+
+- Active pack list
+
+- Clear steps to reproduce the issue
+
+Support

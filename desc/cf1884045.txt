@@ -1,0 +1,63 @@
+Storage Center
+
+Connect vanilla chests, barrels, trapped chests, and shulker boxes to a storage network with Network Connectors, then browse, search, and withdraw items from a Storage Terminal.
+
+Features
+
+- Storage Terminal block: opens directly to an icon-and-name item list with search and pagination
+
+- Storage Network Connector block: connects adjacent vanilla chests, trapped chests, barrels, and shulker boxes to the network
+
+- Place items directly into connected chests no separate deposit screen is needed
+
+- Overall slot display on the terminal: used slots / total items and empty slots / total slots
+
+- Select an item to open Back (with the item icon), Take 1 stack, and Quantity details
+
+- Quantity details: Take 1, Take 1 stack, Take all, or Custom amount
+
+- A chime sound plays when items are withdrawn successfully
+
+- Works even when the terminal is not connected to a connector (shows a guidance message)
+
+- The connector is a passive connection block and does nothing when clicked
+
+- Displays automatically in Japanese or English based on the player's client language
+
+How to use
+
+- Craft a Storage Network Connector and place it next to chests, barrels, trapped chests, or shulker boxes.
+
+- Place a Storage Terminal next to the connector (connected terminals and connectors form one network).
+
+- Put items into the connected chests they become part of the storage network automatically.
+
+- Tap or right-click the Storage Terminal to browse, search, and withdraw items.
+
+Recipes
+
+Storage Terminal (x1): 5 Glass, 1 Diamond, 2 Iron Ingots, 1 Redstone Dust
+GGG
+GDG
+IRI
+Storage Network Connector (x2): 4 Iron Ingots, 4 Redstone Dust
+IRI
+R R
+IRI
+Notes
+
+- Adjacent Storage Terminals and Network Connectors form one storage network; up to 512 network blocks per network.
+
+- Only vanilla containers adjacent to a Network Connector join the network.
+
+- Container contents are read from and written to the real containers.
+
+- Items that do not fit in your inventory are dropped at your feet.
+
+- No digital rack capacity, auto-compression, power, or crafting features in this version.
+
+- Requires Minecraft Bedrock 1.26.70 or newer. No experimental toggles required.
+
+License
+
+MIT

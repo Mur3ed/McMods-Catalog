@@ -1,0 +1,37 @@
+Six craftable swords, each with its own special attack
+
+Craft an elemental sword in a crafting table the material on top, a diamond in the middle, a stick at the bottom then use it (right-click on PC, or hold on touch) to fire its special attack. Chain lightning that jumps between mobs, a fire burst, a freeze ring, a gravity pull, a water dash, and a healing bloom. Achievements stay on: stable Script API only, no experiments. Made for Realms, dedicated servers and local worlds.
+
+The swords
+
+- Storm Brand (Lightning Rod) Chain Spark: strikes the mob you look at (up to 16 blocks away) for 8 damage, then jumps to up to 3 more mobs within 5 blocks of each other, for 6, 5 and 4. 6s recharge.
+
+- Ember Brand (Blaze Rod) Flare Burst: 6 damage to every mob within 4 blocks, sets them on fire for 5 seconds and throws them back. 5s recharge.
+
+- Frost Brand (Blue Ice) Rime Ring: 4 damage and Slowness IV for 6 seconds to every mob within 5 blocks. 6s recharge.
+
+- Void Brand (Eye of Ender) Gravity Pull: drags every mob within 10 blocks in towards you, 3 damage. 7s recharge.
+
+- Tide Brand (Prismarine Crystals) Surge Dash: throws you about 6 blocks forward; mobs you pass take 5 damage and are knocked aside; 2 seconds of slow falling so you land safely. 3s recharge.
+
+- Grove Brand (Golden Apple) Mending Bloom: heals you 4 hearts and nearby players and your tamed pets 2 hearts, plus 5 seconds of regeneration. 12s recharge.
+
+Each sword hits harder than a diamond sword, has 1,200 durability, takes sword enchantments and repairs with diamonds on an anvil. A special attack costs 2 durability (Unbreaking applies).
+
+Commands
+
+- /sepworks:brands lists the six swords, their recipes and your recharge times.
+
+- /sepworks:brandsconfig lists the settings, or changes one to a number (operators). Cooldowns, power, special cost, hitting players, sparing friendly mobs, and the recharge display all saved in the world.
+
+- /sepworks:brandsconfigtext changes a setting to a word, like on or off (operators).
+
+How it is built
+
+Script API only: @minecraft/server 2.1.0, stable. Commands are real slash commands, so they show in the chat's command list. Specials spare villagers, wandering traders, iron and snow golems, allays and your tamed pets by default. Data is stored in the world, so it moves with the world.
+
+Install
+
+Open the .mcaddon, then add the behaviour pack and the resource pack to your world, or put them in your server's behavior_packs and resource_packs folders and list them in world_behavior_packs.json and world_resource_packs.json. Needs Minecraft 1.21.100 or newer.
+
+Not affiliated with Mojang or Microsoft.

@@ -1,0 +1,5 @@
+This custom command allows you to /kill a specific type of mob simply by typing:
+/killmob pig
+
+instead of:
+/kill @e [type=pig].

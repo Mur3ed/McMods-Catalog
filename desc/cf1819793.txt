@@ -1,0 +1,31 @@
+Is your world or server starting to lag? Piles of dropped items, stray arrows and crowds of mobs add up fast. World Cleanup clears them in one click, or on a timer so you never have to think about it. You choose what gets removed, and named mobs and pets are always safe.
+
+Operators run /thecoberto:cleanup to open the menu:
+
+- Clean up now: removes everything that's switched on, in all loaded chunks of every dimension, and says in chat what was removed.
+
+- Automatic cleanup: clean up every so many minutes or hours, with an optional chat warning beforehand. Open it again to change the timer or turn it off.
+
+- What gets cleaned up: on/off switches for every vanilla mob (hostile mobs, animals, villagers and golems), dropped items and projectiles, and boats and minecarts. That includes the newest mobs like the Happy Ghast, Copper Golem and Nautilus. Mobs from other add-ons takes a list of entity IDs, so you can clean up modded mobs too.
+
+- View last cleanup: the full list of everything the last cleanup removed, who ran it and how long ago. Handy when the chat message is too short to list it all.
+
+By default it removes the common hostile mobs, dropped items, XP orbs and arrows. Everything else, including bosses, neutral mobs and animals, starts off.
+
+Always safe, whatever is switched on:
+
+- Mobs with a name tag
+
+- Tamed pets
+
+- Leashed mobs
+
+- Anything being ridden
+
+Things are removed, not killed, so they don't drop loot. Want the drops? Turn on Mobs drop loot and cleaned-up mobs drop their items instead. Your settings and timer are saved with the world.
+
+Prefer commands? /function cleanup runs a cleanup straight away with your saved settings, and /thecoberto:cleanup works from a command block too.
+
+Heads up: dropped items are removed by default, so make sure nobody has their stuff on the ground before a cleanup.
+
+Also included in Coberto's Utilities, if you'd rather have it with other world tools in one pack.

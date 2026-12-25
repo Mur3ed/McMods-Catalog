@@ -1,0 +1,86 @@
+What this pack does
+
+-
+
+Zombies spawn during daytime at a slower rate and in smaller groups.
+
+-
+
+At night, zombie spawn rate increases dramatically nights are dangerous.
+
+-
+
+Zombie HP: 80 (three times vanilla).
+
+-
+
+Zombie damage: 6 (3 hearts per hit).
+
+-
+
+Drowned chance: ~1 in 20 (5%) of zombie spawns become Drowned.
+
+-
+
+Reincarnation: When a zombie dies, it immediately spawns a skeleton at its death location (creates a second wave).
+
+-
+
+Includes movement, gravity, and full AI so mobs chase players properly.
+
+Why use it
+
+Perfect for survival challenge worlds and hardcore servers daytime gives you time to prepare, but night forces players to fight or hide. This pack is tuned to create tense, terrifying nights without changing blocks or crafting recipes.
+
+Installation (Quick)
+
+-
+
+Download the .mcpack file from the Files section of this CurseForge page.
+
+-
+
+Double-click the .mcpack (Windows / mobile) to import automatically to Minecraft Bedrock or place it into games/com.mojang/behavior_packs/ manually.
+
+-
+
+In your world settings: Behavior Packs Available Packs Apply. Ensure difficulty = Peaceful. Turn all minecraft add-on creator experiments ON (required)
+
+Manual install (advanced)
+
+-
+
+Extract the .mcpack (rename to .zip) to inspect or modify files. The pack contains:
+
+manifest.json
+entities/zombie.json
+spawn_rules/zombie.json
+pack_icon.png (optional)
+
+Changelog
+
+-
+
+1.0 Release: Day/night spawn rules; zombie HP 80; damage 6; 5% drowned chance; zombies spawn skeletons on death; fixed movement & AI.
+
+Permissions & Credits
+
+-
+
+Use and modify for personal or server use. Please credit the author for redistribution.
+
+-
+
+If you want custom icons or buffed skeletons added for the next release, let me know.
+
+Known issues
+
+-
+
+If other behavior/resource packs override minecraft:zombie, conflicts may occur. Disable or reorder conflicting packs if necessary.
+
+Support
+
+-
+
+Report bugs or request features on the project pages comment section or message me via the CurseForge author portal.

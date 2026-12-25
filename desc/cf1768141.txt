@@ -1,0 +1,56 @@
+# Easy Sidebar creator
+
+A clean sidebar on the right side of the screen where **every player sees their own stats**. The vanilla scoreboard shows everyone the same numbers. This one shows each player their own money, kills, playtime and more.
+
+Build it all in game. No code and no files to edit.
+
+## Getting started
+1. Import the add-on and turn on the behavior pack in your world (the resource pack turns on with it).
+2. The sidebar shows right away with an example layout.
+3. Type `/sidebar` to open the editor (operators only).
+
+## The editor
+- Change the title on the painted title bar
+- Add section headers, text lines and blank lines
+- Move lines up and down, or delete them
+- Show a line only to players with (or without) a tag, like a VIP line
+- Turn the sidebar on or off for everyone
+- Changes show up right away
+
+## Fill-ins
+Type these in any line and they get filled in for each player:
+- `{name}`: player name
+- `{score:money}`: any scoreboard, with commas (change money to your scoreboard's name)
+- `{kills}`, `{deaths}`, `{kd}`, `{mobkills}`: tracked for you automatically
+- `{playtime}`: time played, like 3h 12m
+- `{online}`: players online
+- `{health}`, `{level}`, `{x} {y} {z}`, `{dimension}`
+- `{date}` and `{time}`, with your own time zone
+
+Colors work with `&` codes, like `&a` green, `&e` yellow, `&b` aqua and `&l` bold.
+
+> **Important:** Every player needs a score in the objective, even if it's just 0. If a player has no score, the line shows `{score:money}` as text instead of a number.
+>
+> Run these once (change money to your scoreboard's name):
+> `/scoreboard objectives add money dummy`
+> `/scoreboard players add @a money 0`
+>
+> New players also need a score of 0 when they join. A repeating command block with `/scoreboard players add @a money 0` does this for you.
+
+## Settings
+- Time zone for the date and clock
+- 12 or 24 hour clock
+- Day or month first in dates
+- How often it updates
+- Optional diamond and line on section headers
+
+## For players
+Any player can type `/sidebar` to hide or show it just for themselves.
+
+## Works with other titles
+Normal titles still show like always. To give another title more time on screen, pause the sidebar with:
+`/scriptevent easysidebar:pause 5`
+
+## Requirements
+- Minecraft Bedrock 1.21.100 or newer
+- Players don't need cheats to see the sidebar

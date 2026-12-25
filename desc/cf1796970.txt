@@ -1,0 +1,70 @@
+A truly GIANT 3D VOXEL SCULPTURE not flat pixel art. This cute but powerful electric forest guardian is sculpted in a dynamic crouching pounce: head low and forward, one front paw reaching, the other bracing the chest, hind legs neatly tucked beneath, torso horizontal and slightly raised at the back, and a dramatic branching tail sweeping 60 blocks high. Every part has real volume head, neck, shoulders, belly, paws with separate toes & black claws, asymmetrical leaf-shaped ears with teal insides no gaps, no floating.
+
+Set in a premium 160144 Electric Grove Meadow layered grass/dirt/stone, circular viewing path, landmark oaks at the edges, ferns, flowers, rocks, and subtle electric deco. Spawn at 80,66,10 28 blocks away the entire creature in one bright midday frame.
+
+PERFECT DIMENSIONS VERIFIED BLOCK-BY-BLOCK
+
+Design targets preserved silhouette is perfect, not distorted to meet numbers.
+
+Overall Sculpture: 52 (X, width) 62 (Y, height) 88 (Z, forward) | Footprint 8852 inc. paws & tail | 38,735 non-air blocks in 283,712 bounds | 2.2 MB .mcstructure
+
+Body: Main Body Length 56 Width 34 Height ~18 (torso peak) Horizontal ellipsoid at 26,14,60
+Head: Width 30 Height 22 Forward-leaning at 26,19,28, with 95 jaw and 75 snout
+Ears: Left Ear 18 blocks above head (16,30,30 12,45,28, teal inner r1.5, black tip) | Right Ear 14 blocks angled outward (36,30,30 40,42,33, different tilt) Distinct leaf geometry
+Tail: Length 37 (curve) | Highest Point 58-60 above ground (World Y121) | Spline 8 points: 7884889296100104107, tapered radius 62.5, outer amber + orange inner, 6 lime-tipped cyan branches + cyan energy core NOT a zigzag bolt
+Paws: Front Right supporting at 16,3,38 with 52.56 pad + 4 black claws | Front Left extended to 36,3,14 with 4 polished claws | Hind legs tucked at 14 & 38,10,68 with thighs 8710
+Face: Dark eyes 33 black at 19,18,19 & 30,18,19 with white & calcite highlights, tiny black nose 21 at 25,15,12, subtle mouth line, glowing cyan cheek crystals (sea_lantern + cyan_stained_glass)
+
+BLOCK PALETTE 13 VANILLA BLOCKS ONLY (Baseline 1.21.80)
+
+No experimental / preview blocks. Restrained palette subtle 8-15% fur variation for texture.
+
+- yellow_concrete 28,988 Primary golden-amber body
+
+- orange_concrete 1,082 Darker amber markings, tail inner layer
+
+- yellow_terracotta 1,353 Fur texture variation
+
+- smooth_sandstone 693 Warm highlights
+
+- white_concrete 3,928 Cream belly, eye highlight
+
+- calcite 2 Eye secondary highlight
+
+- brown_terracotta 2,195 Back stripe & markings
+
+- black_concrete 182 Claws, eyes, nose, mouth
+
+- polished_blackstone 16 Claw polish, path markers
+
+- cyan_terracotta 161 Teal inner ear surfaces
+
+- cyan_stained_glass 118 Energy crystals, tail branches
+
+- sea_lantern 11 Glowing cheek & tail core
+
+- lime_concrete 6 Leaf-shaped tail tips
+
+Environment (via functions): grass_block, dirt, stone, bedrock, polished_deepslate, calcite, polished_andesite, cobblestone, mossy_cobblestone, oak_log, oak_leaves, short_grass, fern, dandelion, poppy, azure_bluet, cornflower, sea_lantern, oak_sign.
+
+WORLD & VIEWING EXPERIENCE
+
+Electric Grove Meadow 160144: Elevated grass clearing centered at 54,63,36 (center 80,63,80). Layered terrain, circular polished-andesite path (radius 60, 24 markers every 15), 5 landmark oaks at (10,10), (150,10), (10,135), (150,135), (80,140) trunk 5 + 3 leaf layers, 20 middle-distance flowers/ferns, 10 rocks, electric deco near tail.
+
+Curated Views Unobstructed (trees at outer 10-block margin):
+
+- Front Three-Quarter [SPAWN]: 80,66,10 Hero view, 28 blocks
+
+- Full Side East: 140,66,80 Profile, torso & tail curve
+
+- Rear: 80,66,130 Hind quarters & branching plume
+
+- Elevated Overview: 80,80,80 Fly 15 up, full 8852 footprint
+
+Bright midday Time 6000, daylight & weather cycles frozen, shadows natural, premium adventure map feel not a flat creative platform.
+
+PERFORMANCE & COMPATIBILITY
+
+Tested & Verified Never Claim Untested:
+
+- Baseline: Minecraft Bedrock 1.21.80 Flat world, Creative, Commands On PASS (60 FPS

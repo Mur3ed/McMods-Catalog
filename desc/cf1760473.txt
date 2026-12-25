@@ -1,0 +1,83 @@
+Mob Replicator is a simple script that replicates mobs upon spawn based on a rate (0500%).
+
+Everything can be configured in-game.
+
+Type /replicator in chat to open the configuration menu (Operators only).
+
+FEATURES
+
+Replication Rate (0500%)
+
+100% = one extra copy of a mob
+
+150% (default) = one extra copy, plus a 50% chance of a second one
+
+200% = two extra copies
+
+500% = five extra copies (every spawn becomes six mobs)
+
+Set it to 0% to turn off.
+
+AFFECTED MOBS
+
+Choose which mobs can be replicated:
+
+All mobs, Hostile only (zombies, skeletons, creepers, etc.), Neutral only (endermen, iron golems, wolves, etc.), Passive only (animals, villagers, and more), or Non-hostile only (neutral and passive mobs).
+
+Mobs from other addons are supported. Mobs in the monster family count as hostile.
+
+ACTIVE TIME
+
+Replicate all day, or only during part of the day (in-game time / game ticks):
+
+Morning: 06:0011:00 / 04999
+
+Noon: 11:0015:00 / 50008999
+
+Evening: 15:0018:00 / 900011999
+
+Night: 18:0000:00 / 1200017999
+
+Midnight: 00:0006:00 / 1800024000
+
+For example, if you set the active time to Night, only mobs that spawn at night will be replicated. This lets you create a horde of zombies that appears only at midnight, or set it to Morning or Noon to farm animals.
+
+DIMENSIONS
+
+You can now choose whether the mobs replication applies on the following dimensions or not:
+
+Overworld Nether The End
+
+EXCLUDED MOBS
+
+Pick mobs that should never be replicated by typing their identifier, for example minecraft:villager or a custom mob from another addon.
+
+Silverfish, wither, ender dragon, warden, slime, and magma cube are excluded by default. You can remove any of them at any time by tapping it in the list.
+
+NOTES
+
+- High rates may cause lag, especially in mob farms and large caves. Increase the rate gradually.
+
+- Mobs born from breeding get extra babies too.
+
+- Copies are never replicated again, so there are no chain reactions.
+
+- Settings are saved per world.
+
+- A welcome message appears the first time each player joins the world.
+
+REQUIRES MINECRAFT BEDROCK 26.10+
+
+HOW TO USE
+
+- Download the behavior pack (.mcpack) and import it into Minecraft.
+
+- Activate it in your world.
+
+- Type /replicator in chat to open the configuration menu (operators only).
+
+- Open Settings to change the replication rate, affected mobs, or active time.
+
+- Use Exclude Mob to add mobs to the exclusion list.
+
+No experimental features required. Achievement friendly.

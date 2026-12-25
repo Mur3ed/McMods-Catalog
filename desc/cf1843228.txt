@@ -1,0 +1,88 @@
+FRIEREN: A MAGE'S JOURNEY - Minecraft Bedrock add-on (Windows PC)
+
+Grimoires, staffs, nine anime spells on nine keys, hold-to-gather mana with big
+animated magic circles, a cinematic camera cutscene on full-power casts, and
+generated mage ruins and hamlets that hold grimoires.
+IMPORTANT - READ FIRST: this was built and checked without being able to launch
+Minecraft (see "Honest notes" at the end). If something misbehaves, the
+Troubleshooting section says what to send me.
+INSTALL
+
+- Double-click Frieren_Mages_Journey.mcaddon. Minecraft opens and imports both
+packs.
+
+- Make a NEW world (ruins only generate in newly created terrain). In the world
+settings, under Add-ons, activate "Frieren - Mages Journey [BP]". The
+resource pack "[RP]" comes with it - check it is active under Resource Packs.
+
+- No experimental toggles are needed.
+SET UP YOUR KEYS (once and optional)
+
+Minecraft add-ons cannot read arbitrary keyboard keys, so the spell keys are the
+hotbar keys:
+Settings > Controls > Keyboard and Mouse: set Hotbar Slot 1..8 to
+G H J C V B N M (in that order)
+and clear anything else already on those keys (Emote is B by default, and
+Zoom may be on C).
+F is the default Swap-Offhand key - leave it alone, it is the Zoltraak key.
+Keep your staff in HOTBAR SLOT 9. Pressing a spell key arms that spell and the
+game snaps your selection back to the staff.
+Hold SHIFT while pressing a hotbar key to switch items normally (e.g. to select
+a grimoire). Once the grimoire is selected you can release Shift and use it.
+CASTING
+
+- Right-click a grimoire to learn its spell (the book is used up).
+
+- Hold a staff and tap the spell's key: "Armed: <spell>".
+
+- HOLD RIGHT-CLICK: a magic circle forms in front of you, mana motes spiral in,
+the circle grows and spins faster as the charge rises. (You hold right-click,
+not the letter key - scripts cannot see a key being held or released.)
+
+- RELEASE to fire. Under 30% charge it fizzles for free. More charge = more
+power. At FULL charge (ring pulse + chime) the cinematic cutscene plays for
+spells that have one. If you keep holding after full, it fires by itself
+after 3 seconds.
+
+- SHIFT + right-click with a staff opens the spell menu and Settings: cutscene
+on/off, spells breaking weak blocks, HUD, and gather-circle size (default 80%;
+lower it if the circle fills too much of your screen).
+Mana regenerates over time and is shown on the action bar.
+SPELLS (key / name / what it does)
+
+[F] Zoltraak - Standard Offensive Magic
+A piercing beam of concentrated mana. Fern's bread and butter.
+Gather 1.2s (Great Mage's Staff: 0.8s) | 18 mana | cooldown 0.4s
+Grimoire: Blank Grimoire + 2x Amethyst Shard + Glowstone Dust (shapeless)
+
+[G] Judradjim - Thunderstorm Magic
+Calls down a storm of lightning on everything hostile around your target.
+Gather 2.5s (Great Mage's Staff: 1.8s) | 40 mana | cooldown 3.0s
+Grimoire: Blank Grimoire + Lightning Rod + Copper Ingot + Amethyst Shard
+(shapeless)
+
+[H] Vollzanbel - Incineration Magic
+A roaring jet of flame that scorches enemies and burns through weak
+obstacles.
+Gather 2.0s (Great Mage's Staff: 1.4s) | 35 mana | cooldown 2.0s
+Grimoire: Blank Grimoire + Blaze Powder + Magma Cream + Amethyst Shard
+(shapeless)
+
+[J] Waldgose & Daosdorg - Fire Tornado Magic
+Wind and fire woven together into a roaring tornado that lifts and burns.
+Gather 3.0s (Great Mage's Staff: 2.1s) | 45 mana | cooldown 4.0s
+Grimoire: Blank Grimoire + Blaze Powder + Breeze Rod + Feather (shapeless)
+
+[C] Reelseiden - Cutting Magic
+Cuts anything you can imagine cutting. A thin crescent that slices
+straight through.
+Gather 1.0s (Great Mage's Staff: 0.7s) | 22 mana | cooldown 0.6s
+Grimoire: Blank Grimoire + 2x Iron Ingot + Quartz (shapeless)
+
+[V] Reamstroha - Water Sphere Magic
+A giant sphere of water that engulfs and slows everything inside it.
+Gather 1.8s (Great Mage's Staff: 1.3s) | 30 mana | cooldown 2.5s
+Grimoire: Blank Grimoire + Prismarine Crystals + Lapis Lazuli + Amethyst
+Shard (shapeless)
+
+[B] Sorganeil - Restraint Magic

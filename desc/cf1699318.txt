@@ -1,0 +1,65 @@
+About
+
+See the name and stack count of each dropped item before you pick it up in Minecraft Bedrock.
+
+Labels follow items and update when stacks merge. Game Directors can use /ih to change text size, display distance and visibility behind blocks for everyone in the world.
+
+Features
+
+- Localized item names vanilla and compatible add-on item names are translated for each player's selected language.
+
+- Live stack counts labels update when dropped stacks merge or their amount changes.
+
+- Custom-name support renamed items keep their custom display names.
+
+- Natural visibility optionally hide labels behind blocks and entities.
+
+- Per-player distance each client hides holograms beyond the configured range.
+
+- Adjustable text size choose a compact or more visible presentation.
+
+- Modern settings menu configure the add-on through a Data-Driven UI with automatic saving.
+
+- Multiplayer friendly labels render for each player without modifying player.json.
+
+- Vibrant Visuals compatible the included Resource Pack declares PBR capability.
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate both the Item Holograms Behavior Pack and Resource Pack for your world.
+
+- Enter the world and drop an item. Its name and stack count appear automatically.
+
+- As a Game Director, run /item-holograms or /ih to open settings.
+
+The settings screen lets you enable or disable holograms, show or hide stack counts, choose a display distance from 4 to 64 blocks, adjust text size, and control whether labels remain visible through obstacles.
+
+Notes
+
+- Settings are stored per world and save automatically.
+
+- Add-on items display their localized names when their own Resource Pack provides a valid localization key.
+
+- Opening the settings screen requires Game Director permission because its options apply to the whole world.
+
+- No player.json changes are used.
+
+Languages
+
+Settings, help text and save notifications are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French, German, Italian, Polish, Japanese and Korean.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.50 or newer
+
+- Item Holograms Behavior Pack and Resource Pack must both be active
+
+- No experimental toggles required
+
+- No external add-on dependencies required
+
+Related add-on
+
+Once you collect the drops, Quick Chests Deposit helps sort them into storage.

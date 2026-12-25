@@ -1,0 +1,99 @@
+Haunted Retro TV
+
+You start with a Retro TV. It talks to you, it watches you... and at night, something comes for it.
+
+Haunted Retro TV is a horror addon for Minecraft Bedrock. Place your TV, talk to it, and try to keep your Sanity up while ghosts, shadows and glitches hunt you
+
+The Retro TV
+
+- You get a Retro TV the first time you join the world
+
+- Place it and it always turns to look at you.
+
+- Talk to it through a menu. It also speaks on its own every now and then
+
+- Sneak and use it to pick it up again
+
+- When a ghost gets close, the screen turns red, a warning appears above it, and static gets louder the closer the ghost is
+
+Sanity System
+
+- Your Sanity is shown as a bar on the action bar.
+
+- It drops when ghosts are near, when you stare at statues, and when you get hit
+
+- It slowly recovers when nothing is around.
+
+- At low Sanity the world gets dark and hallucinations start: footsteps behind you, doors opening, TV static from nowhere, and black figures at the edge of your view
+
+TV Ghost
+
+- It starts as a statue with a black screen. Stare at it and it wakes up and chases you
+
+- A statue nobody is looking at silently creeps closer. Look back and it freezes
+
+- It visits on its own at night when you are near a placed TV
+
+- Skills while chasing: Dash, Cable (pulls you toward it), Scream and Blackout.
+
+- 4 variants: Classic, Glitch (blinks close to you), Mimic (pretends to be a Shadow Watcher) and Decoy (harmless, but costs Sanity)
+
+Shadow Watcher
+
+A pitch-black figure stands far away and just stares at you. Walk up to it and it vanishes
+
+The Glitch
+
+A corrupted figure that cannot be hurt. It stutters while you look at it and lags toward you when you look away. If it reaches you, the game "crashes": you go blind for a moment, lose Sanity, and get rubber-banded back
+
+VHS Tapes
+
+Craft a tape, hold it and use it on a Retro TV. The TV plays it and the effect happens when it ends
+
+Tape
+Recipe
+Effect
+
+Evening News
+Iron Ingot + Redstone + Paper + Glowstone Dust
+Calms nearby ghosts and restores Sanity
+
+Signal Lost
+Iron Ingot + Redstone + Paper + Spider Eye
+Shows nearby ghosts and shadows with direction and distance
+
+Do Not Watch
+Iron Ingot + Redstone + Paper + Ender Pearl
+Costs Sanity and may call a ghost, but gives loot
+
+(All recipes are shapeless, in a crafting table)
+
+Installation
+
+- Download the .mcaddon file and open it. Minecraft imports both packs.
+
+- Create or edit a world and enable both packs: Haunted Retro TV BP and Haunted Retro TV RP
+
+- Join the world. You will receive a Retro TV
+
+Requires: Minecraft Bedrock 1.21.60 or newer
+
+Test commands
+
+- /scriptevent tvitem:visit now force a ghost visit
+
+- /scriptevent tvitem:ghost classic|glitch|mimic|decoy spawn a ghost variant
+
+- /scriptevent tvitem:shadow now spawn a Shadow Watcher
+
+- /scriptevent tvitem:glitch now spawn a Glitch
+
+- /scriptevent tvitem:hallu now trigger a hallucination
+
+- /scriptevent tvitem:vhs give all give all VHS tapes
+
+- /scriptevent tvitem:starter give give another Retro TV
+
+Feedback
+
+Found a bug or have an idea? Leave a comment. Don't watch the screen for too long

@@ -1,0 +1,153 @@
+# Trailpack: Early Survival Backpacks
+
+Make portable storage easier to obtain in your survival world.
+
+Trailpack introduces two alternative crafting recipes for Minecraft's native bundle. Whether you prefer leather or rabbit hide, you can create useful portable storage using materials available during early survival progression.
+
+## At a Glance
+
+| Detail | Information |
+
+|---|---|
+
+| Minecraft Version | Bedrock Edition 26.60+ |
+
+| Difficulty | Easy |
+
+| Achievement-Friendly | Yes |
+
+| Experimental Toggles Required | No |
+
+| Allow Cheats | Off |
+
+| Multiplayer Support | Yes |
+
+| Realms Support | Yes, subject to platform compatibility |
+
+| Included Packs | Trailpack Behavior Pack and Trailpack Resources Pack |
+
+## Features
+
+- 2 alternative crafting recipes.
+
+- 1 portable storage item: the vanilla bundle.
+
+- 2 material progression paths.
+
+- No custom entities or blocks.
+
+- No experimental gameplay features.
+
+- Native inventory functionality.
+
+- No additional interfaces or configuration menus.
+
+## How to Use
+
+1. Install and activate both Trailpack packs in your world.
+
+2. Collect leather or rabbit hide.
+
+3. Collect four pieces of string.
+
+4. Open a crafting table.
+
+5. Arrange the ingredients according to either recipe.
+
+6. Collect your bundle and use it to organize compatible inventory items.
+
+## Items & Crafting Recipes
+
+### Basic Trail Bundle
+
+| Ingredient | Quantity |
+
+|---|---:|
+
+| Leather | 1 |
+
+| String | 4 |
+
+| Output | 1 Bundle |
+
+### Rabbit Trail Bundle
+
+| Ingredient | Quantity |
+
+|---|---:|
+
+| Rabbit Hide | 1 |
+
+| String | 4 |
+
+| Output | 1 Bundle |
+
+Both recipes use the same crafting-table arrangement, with the central material determining which recipe is produced.
+
+## Installation
+
+### Windows
+
+1. Download trailpack.mcaddon.
+
+2. Open the downloaded file with Minecraft Bedrock Edition.
+
+3. Wait for both packs to finish importing.
+
+4. Open your world settings.
+
+5. Activate Trailpack under Behavior Packs and Resource Packs.
+
+6. Enter your world.
+
+### Android
+
+1. Download trailpack.mcaddon.
+
+2. Open the file using Minecraft.
+
+3. Wait for the import confirmation.
+
+4. Activate both packs in your world settings.
+
+### iOS
+
+1. Download trailpack.mcaddon using Safari or your preferred browser.
+
+2. Open the downloaded file from the Files application.
+
+3. Choose Minecraft when prompted.
+
+4. Wait for both packs to import.
+
+5. Activate both packs in your world settings.
+
+## Compatibility & FAQ
+
+### Do I need experimental toggles?
+
+No. Trailpack uses standard Bedrock crafting recipes and vanilla items.
+
+### Will achievements remain enabled?
+
+The addon does not require cheats, experimental toggles, or scripting. It is designed for achievement-friendly survival gameplay.
+
+### Does it work in multiplayer?
+
+Yes. Activate the packs on the world and allow participating players to use the installed content.
+
+### Does it add a completely new backpack item?
+
+No. Trailpack uses Minecraft's native bundle as its portable storage item. This avoids introducing a separate storage implementation and preserves vanilla inventory behavior.
+
+### Can I use it in an existing survival world?
+
+Yes. Activate both packs in the existing world's settings. No new world generation is required.
+
+### Do I need to install anything else?
+
+No. Both required packs are included in the download.
+
+### Why are the crafting recipes not appearing?
+
+Make sure both packs are activated and that you are using a crafting table. Check that the required ingredients are available in your inventory and that your Minecraft version supports the native bundle item.

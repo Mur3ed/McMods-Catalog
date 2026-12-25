@@ -1,0 +1,110 @@
+Server-Side Horror: Herobrine, Fake Players & Paranoia
+
+Days 1-3 are normal. Day 8, something starts watching.
+
+Nothing in this add-on attacks you. It makes you doubt your own world. Footsteps walk behind you when nobody is there. Someone mines inside your walls. A player you have never met "joins the game" and says hello. Then you turn around, and Herobrine is standing in the fog, staring at you.
+
+Join the Discord community for updates, bug reports and your best jumpscare clips!
+
+Features
+
+- Day-based escalation: a calm start, mild sound tricks from day 4, full haunting from day 8 (all days are adjustable)
+
+- Herobrine stalker: a silent Herobrine appears at the edge of your vision, stares at you, and vanishes when you look at him or walk up to him
+
+- Peripheral shadow crawlers: whip your camera around fast and you might catch a dark shape in the corner of your eye
+
+- Fake players: fake "joined the game" and "left the game" messages, fake chat and fake deaths, using names of real players from your world
+
+- Whispers: private messages from players who are not online, sent to the chat or the action bar
+
+- Something in the walls: fake mining sounds inside nearby blocks and phantom footsteps that creep closer behind you
+
+- Environmental decay: torches flicker, break or turn into redstone torches. Lightning strikes near you on a clear day
+
+- Creepy signs & heads: messages like "It's already inside" and heads on fence posts show up in the wilderness
+
+- Long Night: at midnight the moon can freeze in place for a few minutes
+
+- Rejoin gaslighting: when you come back to the world, you can wake up in an underground dungeon, on a lone bedrock block at the sky limit, or ringed by heads
+
+- Chest tampering: items get cryptic names like "DON'T TRUST THEM", or vanish and come back
+
+- Sanity meter: scary events drain your sanity, and low sanity brings blindness blinks, screen glitches, a heartbeat and a jumpscare face
+
+- Targeted Haunting: in multiplayer, one player is secretly picked and gets every trick. Everyone else sees nothing and thinks they are losing it
+
+- Admin menu: turn every feature on or off and change chances and timing, no commands needed
+
+- Multiplayer ready: every player has their own sanity, and fake messages and sounds only go to the haunted player
+
+How it works
+
+The add-on counts the days in your world and decides what is allowed to happen.
+
+Days
+Stage
+What happens
+
+1-3
+Normal
+Nothing. Enjoy your world while you can
+
+4-7
+Mild
+Phantom footsteps, mining sounds in walls, cave noises and whispers
+
+8+
+Full haunting
+Herobrine, shadow crawlers, fake players, torch decay, lightning, signs, heads, long nights, rejoin tricks, chest tampering and jumpscares
+
+Events happen at random, a few every minute at most. They are rare enough to make you doubt what you saw.
+
+Sanity
+
+Every scary event drains your sanity a little. It slowly recovers when nothing happens, faster during the day. A thin bar shows on your action bar after a scare, and stays visible when your sanity is low.
+
+Sanity
+What you get
+
+Below 70
+Faint whispers behind you
+
+Below 50
+Short blindness blinks and creepy action bar text
+
+Below 35
+Screen glitch flickers and a creeper hiss that is not there
+
+Below 20
+A heartbeat and waves of nausea
+
+The Admin Menu
+
+Open it with /scriptevent horror:config, or use the Horror Config Wand (get it with /give @s horror:config_wand). You need operator rights or the horror_admin tag.
+
+- General settings: master switch, grace period, full haunting day, intensity, sanity options and more
+
+- Feature settings: switch each feature on or off and set its chance and timing
+
+- Test an event on me: trigger any trick right now to see how it looks
+
+Settings
+
+Setting
+What it does
+
+Master Switch
+Turns the whole add-on on or off
+
+Grace Period
+How many days stay completely normal (0 to 30)
+
+Full Haunting Day
+The day the full haunting starts (1 to 60)
+
+Global Intensity
+Multiplies every chance, from 10% to 300%
+
+Targeted Haunting
+In multiplayer, haunt one player 

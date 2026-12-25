@@ -1,0 +1,41 @@
+Hybrid Mobs
+
+Meet familiar Minecraft creatures in unexpected combinations. This public edition adds 18 hybrid mobs, each with a custom Blockbench model, texture and spawn egg, plus biome-based natural spawning for Survival.
+
+Get the complete 35-mob edition and installation guide on tdgl.codes
+
+What's included
+
+- 18 hybrid mobs and 18 individually textured spawn eggs.
+
+- Natural spawning in suitable Overworld, Nether and End habitats, with small groups and local density limits.
+
+- Basic walking, hovering or swimming behavior, with passive, neutral or hostile encounters.
+
+- Native Bedrock behavior/resource packs. No Beta APIs or experiment toggles are needed.
+
+The public roster includes SkeletonZombie, SpiderCreeper, GhastBlaze, SlimeMagma, CowSheep, CreeperEnderman, Iron GolemWarden, FoxWolf, BeeCreeper, AxolotlGuardian, ChickenParrot, TurtleMooshroom, StriderMagma, ArmadilloSilverfish, BreezeBlaze, EndermiteShulker, HorsePhantom and DolphinGlow Squid.
+
+Finding the hybrids
+
+Explore matching biomes with Mob Spawning enabled. Surface animals need sufficient light; hostile Overworld hybrids prefer darkness and require Easy difficulty or higher. Aquatic hybrids spawn in matching water habitats, Nether hybrids stay in Nether habitats, and EndermiteShulker spawns in the End. Existing mob populations affect encounter frequency.
+
+In Creative, search the mob names to find their eggs. Place swimming hybrids in water. In a command-enabled world you can also try /summon mob_lai:moc_xuong.
+
+Installation
+
+- Download and open the .mcaddon file with Minecraft Bedrock.
+
+- Enable both Hybrid Mobs Lite packs in the world's Behavior Packs and Resource Packs.
+
+- Play in Survival to find natural encounters, or use the Creative spawn eggs.
+
+- Enable only one edition per world. Lite and Full use the same mob identifiers.
+
+Public beta notes
+
+Tested directly in Minecraft Bedrock for Windows 26.60. The manifest minimum is 1.21.80. All 35 Full-edition models and representative movement cases were viewed in the client, the SkeletonZombie egg was used, and natural spawning was observed for selected Overworld species. Every species in every biome, phones, consoles and multi-device multiplayer have not yet been tested individually.
+
+Behavior is currently basic: Creeper explosions, Ghast fireballs, taming, breeding and custom loot are not implemented. The screenshot shows real add-on entities positioned in a separate Minecraft photo world; it is not a naturally spawned mixed herd.
+
+Created by CGM. This is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.

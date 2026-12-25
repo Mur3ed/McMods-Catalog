@@ -1,0 +1,29 @@
+Teleport Requests
+
+Teleport requests between players, the easy way.
+
+Send a request to teleport to a friend, or ask a friend to come to you. Open the menu with the TPA Menu clock (you get one when you join), pick a player, and they can accept or deny. Requests expire after 90 seconds, with a 3-second cooldown between requests. Your request history is kept per player, so the people you teleport with most are always one tap away. That's the whole add-on: one small script, no experiments. Achievements stay on: stable Script API only. Made for Realms, dedicated servers and local worlds.
+
+What it does
+
+- Send TPA Request ask to teleport to another player. They accept or deny.
+
+- Request Them To You ask another player to come to you instead.
+
+- Pending Requests see every request waiting for you, and accept or deny each one.
+
+- Player History your past teleport partners, one tap to send a new request.
+
+- Help explains the menu in-game, and Exit closes it.
+
+- Operators get two extra buttons: Teleport to Them and Bring Them to Me, instant teleports with no request needed.
+
+How it is built
+
+Script API only: @minecraft/server 2.8.0 and @minecraft/server-ui 2.1.0, both stable. No Beta APIs, no experiments, no cheats. The TPA Menu clock is handed out when a player joins; if you lose it, it comes back on your next join.
+
+Install
+
+Open the .mcaddon, then add the behaviour pack to your world, or put it in your server's behavior_packs folder and list it in world_behavior_packs.json. Needs Minecraft 1.26.30 or newer.
+
+Not affiliated with Mojang or Microsoft.

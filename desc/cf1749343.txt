@@ -1,0 +1,40 @@
+# ReplayForge Mobile
+
+ReplayForge Mobile is an add-on project for Minecraft Bedrock Edition that brings gameplay recording, replay playback, and cinematic camera controls to Bedrock players.
+
+Its designed to make it easier to capture gameplay, revisit memorable moments, follow players, and create cinematic shotsall from within Minecraft Bedrock Edition, including on mobile devices.
+
+## Features
+
+- **Gameplay Recording** Capture player movement and key gameplay events for later review.
+- **Replay Playback** Revisit recordings to see what happened during a session.
+- **Free Camera** Explore recorded scenes from different angles with independent camera movement.
+- **Player Tracking** Follow players throughout a replay.
+- **Timeline Bookmarks** Mark key moments so you can find them easily.
+- **Timeline Scrubbing** Move through a recording and jump to different moments.
+- **Camera Speed Controls** Adjust camera speed for precise positioning and cinematic shots.
+- **Replay Tools** Use dedicated in-game tools to manage recording, playback, player tracking, and camera behavior.
+
+## Designed for Bedrock
+
+ReplayForge Mobile is being developed specifically with Minecraft Bedrock Edition in mind, with mobile-friendly controls as a key goal. Compatibility may vary depending on your Minecraft version, available Script API features, and device.
+
+## Installation
+
+1. Download the `.mcaddon` file.
+2. Open it with Minecraft to import the add-on.
+3. In your world settings, enable the imported Behavior Pack and Resource Pack.
+4. Enable beta api.
+5. Enter the world and follow the in-game instructions to access the available tools.
+
+## Important Information
+
+ReplayForge Mobile is an ongoing project, so available features may change between releases. Some replay features may require further development and testing.
+
+Minecraft Bedrocks add-on system has limitations compared with dedicated replay tools on other platforms. Exact recreation of player skins, animations, block changes, combat, and other interactions may not always be possible. Replaying actions that change the world may also affect the current world rather than restore it automatically.
+
+Please report bugs, compatibility issues, and suggestions in the project comments.
+
+## Credits
+
+ReplayForge Mobile is an independent community project and is not affiliated with or endorsed by Mojang or Microsoft. Minecraft is a trademark of Microsoft Corporation.

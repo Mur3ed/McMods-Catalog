@@ -1,0 +1,73 @@
+# Helium Mod FPS Optimization Addon for Low-End PCs and Phones
+
+Texture-only "FPS packs" all do about the same thing. **Helium goes further:** an in-game book (the **OptiBook**) controls entity limits and cleanup, and two optional packs add visual presets to the pack **gear menu**.
+
+Tested on a **Samsung Galaxy A20 (3 GB RAM)**, where it held a steady 60 FPS while flying fast in Creative inside a jungle, and on PC at 72 chunks.
+
+## Features
+
+**OptiBook (behavior pack)**
+
+- Presets: **Vanilla, Low, Low+, Retro (PS3/Xbox 360), Super Low**.
+
+- Manual limits for dropped items, XP orbs, arrows, passive mobs and hostile mobs (per type).
+
+- Remove hostile mobs that are far away from you.
+
+- "Clean now" button, session stats, and video-settings tips for each preset.
+
+- Menus in **English and Portuguese (BR)**.
+
+- You get the book on first join. Crafting: **Book + Feather**. Commands: /scriptevent helium:book and /scriptevent helium:menu.
+
+**Helium Visual (resource pack, gear menu)**
+
+- **Low:** all 83 texture animations frozen (water, lava, fire, portals, kelp, sculk...).
+
+- **Low+:** Low + no clouds + 68 decorative particles removed + invisible tall grass and ferns.
+
+- **Super Low:** Low+ + no rain/snow + 69 heavy particles removed (smoke, flames, explosions, falling dust, potion swirls...).
+
+- **Vanilla:** no changes.
+
+**Helium Fog (resource pack, gear menu)**
+
+- Limits how far you can see with fog: 3, 4, 6, 8 or 12 chunks. Helps older GPUs; the in-game render distance still matters for RAM.
+
+## Installation
+
+1. Import Helium_Mod_1.3.0.mcaddon (or the four .mcpack files).
+
+2. Activate **Helium Mod [Behavior]** and **[Resources]** on your world.
+
+3. Optional: activate **Helium Visual** and **Helium Fog**, tap the **gear icon** on each pack and pick an option. **Leave and re-enter the world** after changing it.
+
+4. Turn **Fancy Leaves** off in Video settings (the game then uses its own opaque leaves).
+
+Android tip: if your file manager doesn't offer Minecraft, open the file from the Samsung "My Files" app or from the browser's download list, or import the .mcpack files one by one.
+
+## Safety and permissions
+
+- Mobs with a name tag, tamed or leashed mobs, bosses and valuable items are **never** removed.
+
+- Unnamed farm animals above the limit **can** be removed. Use a looser preset if you have big farms.
+
+- Only the **world owner (first player to join), operators, or players with the tag helium_admin** can change settings. To allow someone: /tag <name> add helium_admin.
+
+## Compatibility
+
+- Minecraft Bedrock Edition. Tested on the **latest Bedrock release** (December 2026), on Android and Windows.
+
+- Uses only stable Script API modules (@minecraft/server 2.1.0, @minecraft/server-ui 2.0.0). If the book does not open the menu, try enabling **Beta APIs** in the world's Experiments.
+
+- Bedrock updates can break addons. Please report problems with your game version.
+
+## Credits
+
+- Made by **Norizin**.
+
+- Fog technique inspired by Render Distance Limiter by **Risab Gamerz** (files written from scratch).
+
+- Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+
+- Please do not re-upload without permission; link to this page when sharing.

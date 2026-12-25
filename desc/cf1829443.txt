@@ -1,0 +1,120 @@
+Every few minutes, a supply balloon floats down from the sky right next to you, carrying a crate full of random loot.
+Watch it fall, follow the beam of light to the spot where it landed, and open it before it disappears. Four colors, four kinds of loot the rarer the color, the better the treasure.
+
+Achievements stay enabled No cheats No experimental toggles Worlds, Realms & Servers English & Spanish
+
+Features
+
+- Hot air balloon drops a striped balloon carrying a wooden crate, falling slowly and swaying in the wind.
+
+- Always near you every drop lands 8 to 20 blocks from the player it was sent to.
+
+- Beacon-style light when it lands, the balloon lets go and flies away, and a tall beam of light in the drop's color shoots into the sky, with a glowing ring on the ground. You can spot it from far away.
+
+- 4 colors, 4 kinds of loot always random, never the same crate twice.
+
+- Distance on screen your action bar shows the color of your drop and how many blocks away it is.
+
+- Custom sounds incoming balloon, landing, the balloon letting go, opening, and a special sound for the Gold drop.
+
+- Made for multiplayer every player gets their own drops.
+
+The 4 drops
+
+Color
+Type
+How often
+What it brings (always random)
+
+Green
+Supplies
+Common
+Food, seeds, saplings, logs, torches, bone meal
+
+Blue
+Mining
+Uncommon
+Coal, iron, gold, copper, redstone, lapis, enchanted tools, sometimes a diamond
+
+Red
+Combat
+Rare
+Arrows, enchanted bow and sword, shield, armor pieces, ender pearls, golden apples
+
+Gold
+Treasure
+Legendary
+Diamonds, emeralds, golden apples, totem, enchanted diamond gear... and a small chance of an enchanted golden apple
+
+How it works
+
+- You get a message and a sound: "A Red Drop (Combat) is falling near you."
+
+- The balloon floats down slowly from high in the sky.
+
+- It lands, the balloon flies away and the beam of light marks the spot.
+
+- Right-click or hit the crate to open it. The items pop out around it.
+
+Fair for everyone
+
+- Every 815 minutes of playtime time only counts while you're online, so nobody piles up drops while away.
+
+- Claim time for the first 15 seconds, only the player it fell for can open it. After that, anyone can grab it.
+
+- No drops in caves if you're underground, it waits until you're back on the surface.
+
+- No clutter unopened drops disappear after 5 minutes, and there's a limit of active drops per player and per world.
+
+- No cheating, even in single player test drops never give items, and drops can't come faster than every 5 minutes, not even for the world owner.
+
+Command
+
+/rg42x:drops
+
+Everyone: see when your next drop arrives and turn your own drops on or off.
+
+Operators also get:
+
+- Test drop launch any color to see how it looks. It falls, lights up and opens like a normal one, but gives no items.
+
+- Settings automatic drops on/off, time between drops, claim time, how long drops stay on the ground, and whether everyone gets notified.
+
+- Clear drops remove every drop in the world.
+
+Installation
+
+- Download the .mcaddon file and open it. Minecraft imports it automatically.
+
+- Create or edit a world Behavior Packs activate Sky Drops by RG42X (the resource pack is added with it).
+
+- Play! Your first drop arrives within a few minutes.
+
+Requirements
+
+- Minecraft Bedrock 1.21.100 or newer.
+
+- Works on Windows, mobile, consoles, Realms and dedicated servers.
+
+- No experimental toggles needed.
+
+FAQ
+
+Does it disable achievements?
+No. It uses no cheats and no experimental features.
+
+Can I use it on my server or Realm?
+Yes. Each player gets their own drops, and operators can change the settings in-game.
+
+Can players cheat with the menu?
+No. Test drops never give items, and drops can't be set faster than every 5 minutes.
+
+I don't want drops right now.
+Use /rg42x:drops and press "Disable my drops". You can turn them back on anytime.
+
+Where do drops fall?
+Only in the Overworld, always on the surface near the player.
+
+More content at rg42x.com Version 1.0.0
+
+Cada cierto tiempo, un globo de suministro baja del cielo justo a tu 

@@ -1,0 +1,57 @@
+I know MCPE already has a resource pack that makes item frames invisible, but I don't like it because it overwrites the original item frame texture, so I created a new addon that adds more item frame without overwriting the vanilla item frame in the game.
+
+What's new in V2?
+
+-You can still earn achievements while using the addon.
+
+-Updated Poplar Item Frame
+
+-Supports displaying enchanted items:
+
+-The role of the breeze rod has now been transferred to block dirt, making it easier for you to find.
+
+-Added more 3D models for the armor:
+
+-Add item glowing mechanism:
+
+Use item frame in crafting table to craft a new oak item frame:
+
+To change the wood type of a new item frame, insert the oak item frame and select the corresponding wood type (poplar wood is not currently available):
+
+There is also a metal form(Note: The wooden item frame can be changed to another type of wood or upgraded to a metal frame, but the metal frame cannot be downgraded back to a wooden frame.):
+
+If you want the item frame to have a glass front, simply add "glass pane" to the recipe:
+
+Specifically, if you want to turn it into an invisible item frame, simply add a glass block to the item frame that has a glass front:
+
+To use it, hold the item you want and hover your cursor around the item frame until the text "Place..." appears:
+
+(Note:From V2 onwards, you can sit down and tap the item you want to place into the frame for quick placement)
+
+To remove it, simply look directly at the item and tap on it.
+
+Some special items with 3D models, such as the trident, shield, and spear, allow for multiple place options.If you stand and place them down, they will appear as items:
+
+(Note:From V2 onwards, you can hold the arrow in your right hand + sit down + tap the frame to quickly switch between item forms/3D mini/3D original-size. This can also be applied to swords, armor, ...provided they have multiple conversion forms)
+
+If you sit and place them down, they will appear as 3d models small size:
+
+Alternatively, if you sit down, hold the arrows in your left hand, and place them, they will appear as original-size 3D models:
+
+To rotate the orientation of an item in the frame, use the stick and sit down:
+
+To flip the shield inside the frame, use the breeze rod, sit down, and tap the frame:
+
+(Note:From V2 onwards, I will transfer the breeze rod flip mechanism to the dirt block.)
+
+In this new update, I've added support for displaying images for enchanted items, because in V1 they would lose their glint overlay when placed, but now they won't,You'll find the glint overlay looks a bit strange because they use their own special tetxure instead of the vanilla one:
+
+In addition, I added a mechanism to glow the item frame using glow ink,Stand + tap to glow both the frame and the item, sneak + tap to glow only the item in the frame:
+
+Here are a few decorating ideas I've thought of:
+
+If you find any errors or have any suggestions, please leave a comment.
+
+By the way, I got inspiration from the frames in the Furniture addon for XPGAMES,You can view it here,at 1:53:
+
+Okay,hope you like it <3

@@ -1,0 +1,47 @@
+In vanilla a sheep can stand through a thunderstorm and walk away looking freshly washed. Soaked lets the weather show: after rain or a swim, fur and wool turn dark, water drips off, and a wet sheep looks small and sorry for itself. Out of the rain, furry animals shake themselves dry, and a dozen or so seconds later everyone is dry again. This is the Bedrock Edition add-on of the Soaked mod for Java Edition.
+
+What it does
+
+- Wet fur turns dark. Rain soaks a mob in about ten seconds under the open sky. Water soaks it at once.
+
+- Wet wool clings. A soaked sheep loses its fluffy outline and looks thinner.
+
+- Drops run off. Water drips from the belly and the fur and leaves small splash rings on the ground.
+
+- Animals shake themselves dry. Out of the rain or water, sheep, cows, horses, foxes, cats, llamas, goats and other furry animals give one good shake.
+
+- They dry off in about 16 seconds under a roof or in the sun. Fire dries them quickly.
+
+- Covered: sheep, cows, mooshrooms, pigs, goats, wolves, llamas, trader llamas, polar bears, pandas, horses, donkeys, mules, camels, foxes, cats, ocelots, rabbits, villagers and wandering traders.
+
+Different from the Java version
+
+- Players and monsters don't get wet. Only the mobs listed above do.
+
+- The drops are particles. Hot biomes and the Nether don't dry mobs faster.
+
+- No config file.
+
+How to use it
+
+- It's a resource pack only, with no behavior pack. Open the .mcaddon file and Minecraft imports it, then turn on Soaked under Resource Packs (in the world settings or globally).
+
+- No experimental toggles and no cheats needed.
+
+- Movement, AI and hitboxes stay vanilla. Only what you see changes.
+
+Compatibility
+
+To darken fur and play the shake, the pack replaces the client entity files and render controllers of the mobs above. Any other resource pack or add-on that replaces the same files wins or loses depending on its place in the list. Only the pack higher up works for that mob.
+
+With Drowsy Herds: if you use both, also download the extra file Drowsy Herds + Soaked from the Files tab of this project. Turn it on in the Resource Packs list and place it above both Drowsy Herds and Soaked. It joins the shared animal files, so the animals sleep and get wet at the same time.
+
+Versions
+
+Minecraft Bedrock 1.21.90 or newer. Tested on 1.26.70.
+
+Modpacks: go ahead.
+
+Community
+
+Questions, bug reports and ideas: join the Discord.

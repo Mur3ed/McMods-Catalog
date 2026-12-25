@@ -1,0 +1,63 @@
+OrePop Vein Mining Addon
+
+Sneak, mine... Pop! The whole vein drops!
+
+Mine entire ore veins instantly! When you sneak and break a single ore block with a pickaxe, OrePop automatically finds and mines all connected ore blocks of the same type. Supports Fortune, Silk Touch, and Unbreaking enchantments.
+
+Features
+
+- Vein Mining: Break one ore while sneaking the entire connected vein is mined at once
+
+- Fortune Support: Increases drop rates when using a Fortune-enchanted pickaxe
+
+- Silk Touch Support: Drops the ore block itself instead of raw materials
+
+- Unbreaking Support: Reduces durability consumption per block mined
+
+- Pickaxe Tier System: Respects vanilla mining levels Wood/Gold Stone Iron Diamond Netherite
+
+- 22+ Ore Types:
+
+- Coal, Iron, Gold, Diamond, Lapis, Redstone, Copper, Emerald, Nether Quartz, Nether Gold
+
+- Deepslate variants and lit redstone ore
+
+- Obsidian and Crying Obsidian (Diamond/Netherite pickaxe required)
+
+- XP Drops: Experience orbs for ores that normally grant XP
+
+- Durability Aware: Stops mining when the tool reaches its limit won't break your pickaxe
+
+- EdgeRender Support (Optional): Install EdgeRender for wireframe outline preview of ore veins before mining
+
+Installation
+
+- Download the .mcaddon file
+
+- Open the file with Minecraft Bedrock Edition to import it
+
+- Create or edit a world, go to Settings Behavior Packs
+
+- Apply OrePop to your world
+
+- Enter the world and enjoy!
+
+How to Use
+
+- Hold any pickaxe (wooden, stone, iron, gold, diamond, or netherite)
+
+- Sneak and break an ore block the entire connected vein will be mined instantly
+
+Compatibility
+
+- Minecraft 1.21.80 and above
+
+- Uses stable @minecraft/server@1.18.0
+
+- Achievements supported
+
+Related Addons
+
+- ChopPop Instantly chop down entire trees
+
+- EdgeRender Wireframe outline highlights for block preview

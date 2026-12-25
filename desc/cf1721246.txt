@@ -1,0 +1,95 @@
+TC Magnet
+
+Version 1.1.0 Minecraft Bedrock Addon By ToanCao
+
+Bring nearby drops to you with five upgradeable 3D magnets. Higher tiers offer a wider attraction radius, stronger pulling power and a larger held model, from the classic Iron Magnet to the orbital Singularity Magnet.
+
+Features
+
+- Automatic dropped-item attraction while a magnet is in an eligible hotbar or offhand sloteven while holding another tool.
+
+- Optional experience-orb attraction.
+
+- Five tiers with animated energy details and separate first-person/third-person hold poses.
+
+- Slot selection: Hotbar + Offhand, Hotbar Only, or Offhand Only.
+
+- Item filters: All Items, Ignore Mining Junk, or Valuables Only.
+
+- Configurable sneak-to-pause behavior and attraction VFX.
+
+- English and Vietnamese settings and item text.
+
+- Solid-wall checks and a five-second grace period for manually dropped items.
+
+- Item attraction can continue into matching partial stacks when no empty inventory slots remain.
+
+Magnet tiers
+
+Magnet
+Attraction radius
+Held size
+Upgrade ingredients
+
+Iron
+16 blocks
+100%
+6 iron ingots + 1 redstone
+
+Gold
+20 blocks
+110%
+Iron Magnet + 4 gold ingots
+
+Diamond
+24 blocks
+120%
+Gold Magnet + 4 diamonds
+
+Netherite
+28 blocks
+130%
+Diamond Magnet + 4 netherite ingots
+
+Singularity
+32 blocks
+140%
+Netherite Magnet + 4 nether stars
+
+The strongest eligible magnet is selected; carrying multiple magnets does not combine their radii. Held-size percentages describe relative scale, not attraction strength.
+
+How to use
+
+- Craft an Iron Magnet at a crafting table.
+
+- Place it in your hotbar or offhand, according to your selected slot mode.
+
+- Nearby eligible drops move toward you when the path is clear. Normal item pickup still applies.
+
+- Upgrade the magnet to increase its range and pulling power.
+
+- Use the Magnet Controller or run /tc:magnet to open the settings menu.
+
+Sneaking pauses attraction by default; this can be changed in settings. Remove magnets from all eligible slots to stop attraction. Attraction is limited to Survival and Creative players and is disabled for players with the tc:no_automation tag.
+
+Crafting
+
+The Iron Magnet uses iron ingots in both outside columns and redstone in the bottom-center slot. For each upgrade, place the previous magnet in the center and four upgrade ingredients above, below, left and right. The Magnet Controller uses redstone above an iron ingot in the center column.
+
+Installation and compatibility
+
+Import TC_Magnet_v1.1.0.mcaddon and activate both linked Behavior and Resource Packs for your world.
+
+The current manifests require Minecraft Bedrock 1.26.50 or newer, with stable @minecraft/server 2.8.0 and @minecraft/server-ui 2.1.0 dependencies. No Beta API experiment is declared. Older versions and achievement eligibility are not verified.
+
+The images above are studio renders and recipe illustrations, not Minecraft screenshots. Blockbench and static asset checks do not confirm in-game rendering, crafting or multiplayer behavior.
+
+Support ToanCao
+
+- Ko-fi: https://ko-fi.com/toancao
+
+- YouTube: https://www.youtube.com/@toancaomc
+
+- Discord: https://discord.gg/9rch87H9yM
+
+- CurseForge: https://www.curseforge.com/members/toancao/projects

@@ -1,0 +1,71 @@
+About
+
+Carry a villager to a new trading hall without losing its trades. The same reusable catcher can transport a farm animal or your own tamed pet.
+
+Craft a Mob Catcher, use it on a supported creature, then release it where there is room. The filled catcher tells you which creature is inside.
+
+Features
+
+- One reusable catcher capture one creature, move it in your inventory, release it, and use the catcher again.
+
+- Villager-friendly transport move villagers while keeping their professions, trade progress, and offers.
+
+- Preserves mob state keeps names, health, age, colors, variants, tame ownership, equipment, and animal inventories.
+
+- Safe release checks prevents release inside solid blocks, liquids, dangerous surfaces, or occupied space.
+
+- Clear item tooltip the filled catcher shows which creature is stored inside.
+
+- Multiplayer protection only a pet's owner can capture it, and simultaneous capture attempts are blocked.
+
+- Lightweight design no menus, commands, settings screens, or external add-on dependencies.
+
+How to use
+
+- Craft an empty Mob Catcher at a crafting table.
+
+- Hold it and press Use on a supported villager or animal.
+
+- Carry the Filled Mob Catcher to the destination.
+
+- Press Use on a block with enough free space beside it to release the creature.
+
+- The catcher becomes empty and can be used again.
+
+Crafting
+
+Recipes use the ingredients and quantities shown below.
+
+Mob Catcher
+
+Notes
+
+- Supports villagers, cows, mooshrooms, sheep, pigs, chickens, rabbits, goats, horses, donkeys, mules, llamas, camels, cats, wolves, parrots, foxes, pandas, turtles, armadillos, and sniffers.
+
+- Remove leads and dismount riders before capture.
+
+- Move overlapping creatures apart before trying to capture one.
+
+- A tamed pet can only be captured by its owner.
+
+- Keep filled catchers safe. Destroying or permanently losing one also loses access to the creature stored inside.
+
+- Villagers find new beds and job-site blocks naturally after release; those blocks are not moved with them.
+
+- No experimental toggles are required.
+
+Related add-on
+
+Save the village and your destination with Farpoint before moving a villager.
+
+Languages
+
+Item names, tooltips and capture messages are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French, German, Italian, Polish, Japanese and Korean.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.60 or newer
+
+- Mob Catcher Lite Behavior Pack and Resource Pack must both be active
+
+- No external add-on dependencies required

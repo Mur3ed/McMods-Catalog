@@ -1,0 +1,93 @@
+Assisted Survival BE
+
+Fell a whole tree or mine a full ore vein with one sneak-break. Tap ripe crops to harvest and replant. Never lose your death spot. Get warned before your tools break. Pure survival help, no new blocks, items or mobs.
+
+Made for Minecraft Bedrock 1.26.x (initial target 1.26.32.2). Uses stable Script API modules only: no Beta APIs, no experimental toggles.
+
+What it is
+
+Assisted Survival BE removes the boring chores of survival (chopping every log, mining every ore, replanting every crop, hunting for your own grave) and leaves the rest of Minecraft exactly as it is. Every feature can be switched off, every limit can be changed, and every player has their own settings.
+
+Controls at a glance
+
+What you want
+
+What you do
+
+Chop a whole tree
+
+Sneak + break a log with any axe
+
+Mine a whole ore vein
+
+Sneak + break an ore with a pickaxe that can mine it
+
+Harvest and replant a crop
+
+Tap a fully grown crop with an empty hand or a hoe
+
+See where you died
+
+Shown when you respawn, or /asbe:death
+
+Find dropped items nearby
+
+/asbe:items
+
+Open menu and settings
+
+Sneak + use a Clock, or /asbe:menu
+
+Controls and help
+
+/asbe:help or the Help button in the menu
+
+Tree Chop, Vein Mining and Smart Harvest work in Survival mode only.
+
+Auto Tree Chop
+
+How to use: sneak and break a log with an axe. The log you break behaves exactly like vanilla; the rest of the tree comes down over the next few moments, top first, with normal log drops.
+
+It only chops real trees:
+
+Logs of the same wood type that touch each other (diagonals count, so acacia trunks and large oak branches work). Different wood types never get mixed up.
+
+The tree must have at least 3 leaf blocks touching it.
+
+If anything crafted touches the tree (planks, stripped logs, wood blocks, doors, fences, chests, torches, beds, signs, bookshelves, lecterns, beehives and similar), the tree is left alone. Your house and treehouse stay safe.
+
+Search area: 10 blocks sideways, 40 up, 3 down from the log you broke.
+
+Tool care: every extra log costs 1 durability (Unbreaking works). With Protect tool on (default), the add-on stops while a few uses remain, so assisted chopping can never break your axe.
+
+Supported: oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry and pale oak logs.
+
+Good to know: two trees of the same type whose logs touch diagonally count as one tree. A free-standing build made only of plain logs and decorated with leaves can look like a tree. Leaves are left to decay normally.
+
+Vein Mining
+
+How to use: sneak and break an ore with a pickaxe that is strong enough for it. Connected ore of the same type is mined too (stone and deepslate versions join into one vein).
+
+Supported ores: coal, copper, iron, lapis, gold, redstone, diamond, emerald, nether gold, nether quartz, ancient debris.
+
+Vanilla rules stay in place: pickaxe tiers are enforced (for example a stone pickaxe cannot vein-mine diamonds). Search area is 8 blocks in every direction. Every extra ore costs 1 durability (Unbreaking works) and Protect tool applies here too.
+
+Drops:
+
+Fortune I, II, III: every extra ore is rolled on its own, so you get a mix of results instead of a fixed amount per block. For diamonds: Fortune I gives 1 or 2, Fortune II up to 3, Fortune III up to 4 (average about 2.2). Coal, emerald, quartz, raw iron and raw gold use the same rule. Copper, lapis and nether gold are multiplied the same way. Redstone gives a random amount from 4 up to 5 plus the Fortune level. The numbers follow the ore rules from the Minecraft Wiki.
+
+Silk Touch: the ore block itself drops, once per block.
+
+No enchantment: normal vanilla drops.
+
+Experience: for Fortune-rolled ores the add-on adds the usual XP amount straight to you (not as orbs). Fortune never increases XP.
+
+Ancient debris is not affected by Fortune, so it drops as normal.
+
+The ore you break yourself is always plain vanilla, so the game applies your Fortune to it.
+
+Smart Harvest
+
+How to use: tap a fully grown crop with an empty hand or a hoe.
+
+Cr

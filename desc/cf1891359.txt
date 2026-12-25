@@ -1,0 +1,29 @@
+survival items powered by the Script API.
+
+Key Features
+
+Dynamic Limb & Debris Physics: Defeated mobs break apart into physical 3D parts (heads, torsos, arms, legs, and internal organs) with custom textures tailored to different mob types (zombies, pigs, skeletons, iron golems, and more).
+
+Persistent Blood & Footprints: Battles leave a mark on the world. Experience multi-sized blood splatters, dripping particles, dynamic screen splatter effects, and bloody footprints as you walk through combat zones.
+
+Custom 3D Weapons & Items:
+
+3D Combat Knife: A fully animated 3D knife with custom attachables and crafting recipe.
+
+Blood Collection: Use a Cup or Bucket to gather blood directly from the environment.
+
+In-Game Guide Book: Craftable manual that explains all mechanics and recipes right inside your world.
+
+Script API Powered: Smooth performance and advanced combat logic built with modern Minecraft Bedrock scripting.
+
+Installation & Requirements
+
+1. Download the .mcaddon file and open it to import both the Behavior Pack (BP) and Resource Pack (RP) into Minecraft.
+
+2. Create or edit a world and activate both packs in the settings.
+
+3. Important: Enable Beta APIs in the Experiments tab of your world settings for the scripts to work properly.
+
+Content Advisory
+
+This addon contains stylized voxel gore, blood effects, and combat physics intended for mature players looking for a hardcore survival experience.

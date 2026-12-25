@@ -1,0 +1,237 @@
+MTR MOD Railway Transit for Minecraft Bedrock
+
+MTR MOD is an ambitious Minecraft Bedrock Edition add-on project inspired by modern railway and public transportation systems.
+
+The project aims to bring a large-scale transit experience to Bedrock Edition, featuring railway infrastructure, trains, stations, routes, and future automation systems designed specifically for the Bedrock engine.
+
+Current status: Early Prototype / Beta
+
+This project is under active development. Some features are experimental and may not yet work like the final version.
+
+Features
+
+Railway Infrastructure
+
+- Custom railway blocks
+
+- Rail nodes and track components
+
+- Railway construction elements
+
+- Custom textures and models
+
+- Support for large railway layouts
+
+- Experimental railway geometry
+
+Trains
+
+The project includes custom train models converted for Minecraft Bedrock.
+
+The current development system includes multiple railway vehicle models and an expandable framework for future train types.
+
+Planned train features include:
+
+- Train spawning
+
+- Train movement
+
+- Configurable speed
+
+- Acceleration and braking
+
+- Railway route following
+
+- Multiple train types
+
+- Train doors
+
+- Passenger areas
+
+- Train headlights
+
+- Station stopping
+
+- Automatic operation
+
+Stations
+
+Future versions are planned to introduce a complete station system.
+
+Planned features include:
+
+- Station blocks
+
+- Platforms
+
+- Station entrances
+
+- Passenger areas
+
+- Station names
+
+- Train arrival detection
+
+- Automatic stopping
+
+- Route destinations
+
+- Station announcements
+
+- Platform indicators
+
+Railway Routes
+
+A major goal of MTR MOD is to create a proper railway network system.
+
+The planned route system will allow trains to detect railway paths and travel between different destinations.
+
+Future versions may include:
+
+- Route creation
+
+- Multiple lines
+
+- Railway junctions
+
+- Automatic route selection
+
+- Destination systems
+
+- Train traffic management
+
+- Signals
+
+- Track switching
+
+Signals & Traffic
+
+A future railway traffic system is planned to make large networks more realistic.
+
+Possible features include:
+
+- Railway signals
+
+- Automatic block sections
+
+- Train detection
+
+- Junction control
+
+- Safe train spacing
+
+- Automatic traffic management
+
+- Red / yellow / green signal states
+
+Technical Architecture
+
+MTR MOD is being developed specifically for Minecraft Bedrock Edition using Bedrock's add-on architecture.
+
+The project uses:
+
+- Behavior Packs
+
+- Resource Packs
+
+- Bedrock entities
+
+- Custom block definitions
+
+- Custom geometry
+
+- Render controllers
+
+- Animations
+
+- Minecraft Bedrock Script API
+
+- Functions and scoreboards
+
+The development architecture is designed to allow the project to grow into a much larger railway simulation system.
+
+Custom Assets
+
+The project contains custom railway assets including:
+
+- Train models
+
+- Railway textures
+
+- Track-related models
+
+- Block geometry
+
+- Animations
+
+- Resource-pack definitions
+
+Assets are being adapted to work with the Bedrock Edition resource-pack and behavior-pack system.
+
+Prototype Status
+
+This release is an early development prototype.
+
+Some systems are currently experimental or incomplete.
+
+The prototype focuses on establishing the technical foundation for:
+
+Railway Train Route Station Signals Automation
+
+The final goal is to connect these systems into one complete transit network.
+
+Planned Roadmap
+
+Phase 1 Foundation
+
+- [x] Bedrock resource pack
+
+- [x] Bedrock behavior pack
+
+- [x] Custom railway assets
+
+- [x] Railway block prototype
+
+- [x] Train entity framework
+
+- [x] Initial train geometry
+
+- [x] Basic Script API framework
+
+Phase 2 Trains
+
+- [ ] Train movement
+
+- [ ] Acceleration
+
+- [ ] Braking
+
+- [ ] Speed control
+
+- [ ] Train doors
+
+- [ ] Passenger system
+
+- [ ] Multiple train configurations
+
+Phase 3 Railway Network
+
+- [ ] Rail graph
+
+- [ ] Junctions
+
+- [ ] Route calculation
+
+- [ ] Track switching
+
+- [ ] Signals
+
+- [ ] Automatic traffic control
+
+Phase 4 Stations
+
+- [ ] Station detection
+
+- [ ] Platforms
+
+- [ ] Automatic 

@@ -1,0 +1,175 @@
+Four bosses. Four altars. Beat one to unlock the next.
+
+Build an altar, place the right item in the middle, right-click it and
+something very large comes out of the ground. Each boss drops what you need
+to summon the one after it, so there is a proper order to work through.
+
+The Golem King 200 hearts
+
+Fifteen blocks of stone with obsidian fists and a spiked mace. He shakes the
+ground when he walks. At half health he calls up Corrupted Iron Golems.
+
+- Mace Slam a shockwave that launches you
+
+- Laser Eyes twin burning beams that track you, but stop at walls
+
+- METEOR SLAM he leaps into the sky and lands like 20 sticks of TNT.
+A ring of fire shows where. Move.
+
+Corrupted Herobrine 150 hearts
+
+Fast, player-sized, and he plays dirty. The sky goes dark when he arrives.
+
+- Blink Strike vanishes and reappears behind you
+
+- Darkness blows out every torch near you and blinds you
+
+- Void Bolts dodgeable if you keep moving
+
+- Holograms rings you with eight perfect copies of himself, then hides
+among them. Hit one and it puffs into smoke.
+
+- At half health he splits into shadow clones
+
+The Corrupted Samurai 175 hearts
+
+The fastest of them, and he picks his weapon by how far away you stand, so
+camping at one range does not work.
+
+- Far a fan of throwing stars, and a barrage of 14 real arrows
+
+- Mid draws a line of fire on the ground, then dashes along it
+
+- Close a nunchuck flurry
+
+- Sword Slice his main attack, and it only lands in front of him, so
+getting behind him is worth doing
+
+- At half health he drops the nunchucks and draws a second sword
+
+The Corrupted Mutant Warden 1000 hearts
+
+Twenty-five blocks tall, with a ten-block sculk sword. He hunts by
+sound, so hiding does nothing, he moves faster than you can sprint, and he
+never stops attacking.
+
+- SONIC BOOM goes straight through walls
+
+- Every attack the other three have, all of them
+
+- At half health he summons iron golems and shadows at once
+
+Weapons
+
+Each boss drops its own, and they are craftable too. Right-click for the
+boss's own move.
+
+Weapon
+Right-click
+
+Giant's Mace
+Slam the ground everything within 7 blocks goes flying
+
+Samurai Sword
+Dash forward, cutting everything you pass through
+
+Warden Ultra Sword
+A huge sweeping arc in front of you
+
+Sonic Blaster
+A beam that goes through walls, 30 blocks
+
+Armour
+
+Four full sets. Wear all four pieces of one and you get that boss's power.
+
+Set
+Protection
+Full-set bonus
+
+Golem King
+20
+Resistance II + Strength
+
+Corrupted Herobrine
+15
+Speed II + Night Vision
+
+Samurai
+18
+Speed + Jump Boost II + Haste
+
+Warden
+24
+Resistance II + Strength II + Health Boost
+
+Mixing two sets gives no bonus pick a boss and commit.
+
+How to summon them
+
+Boss
+Altar block
+Key item
+
+Golem King
+Golem Stone (8 stone + redstone)
+Boss Core (8 obsidian + diamond)
+
+Corrupted Herobrine
+Cursed Stone (8 blackstone + ender pearl)
+Cursed Eye (8 blackstone + eye of ender)
+
+Corrupted Samurai
+Shrine Stone (8 deepslate + gold)
+Broken Blade (8 iron + netherite scrap)
+
+Corrupted Mutant Warden
+Sculk Stone (8 deepslate + sculk)
+Echo Heart (8 sculk + netherite ingot)
+
+Lay a 33 of the altar block on the ground, then right-click the middle
+one while holding the key item.
+
+Commands
+
+Command
+What it does
+
+/scriptevent boss:help
+The full guide, in game
+
+/scriptevent boss:summon
+Summon the Golem King here
+
+/scriptevent boss:herobrine
+Summon Corrupted Herobrine here
+
+/scriptevent boss:samurai
+Summon the Corrupted Samurai here
+
+/scriptevent boss:warden
+Summon the Corrupted Mutant Warden here
+
+/scriptevent boss:minion
+One Corrupted Iron Golem
+
+/scriptevent boss:shadow
+One Herobrine Shadow
+
+/scriptevent boss:holo
+Ring yourself with holograms
+
+/scriptevent boss:meteor
+Make the King do his Meteor Slam now
+
+/scriptevent boss:laser
+Make the King fire his Laser Eyes now
+
+/scriptevent boss:debug
+What the mod can see if a boss looks stuck
+
+Requirements please read this one
+
+You MUST turn on Experiments Beta APIs in your world settings.
+
+Without it, Minecraft installs the packs and everything looks perfec

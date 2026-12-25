@@ -1,0 +1,59 @@
+BEDROCK WORLD BORDER 4.1.0 JAVA GOT WORLD BORDERS. NOW YOU DO TOO.
+
+PUT DOWN THE BARRIER BLOCKS. STOP BUILDING WALLS ROUND YOUR WORLD. DRAW THE LINE PROPERLY.
+
+You set up a lovely spawn. You built the roads. You made a world worth living in. Then one player decided to walk 50,000 blocks in a straight line "just to see what's out there."
+
+Now your world file is enormous, your Realm is crawling, and there's a trail of half-generated chunks stretching off into nowhere. Java Edition solved this years ago with a world border. Bedrock never got one.
+
+Now it has. A towering, animated wall at the edge of your world, in every dimension, that players can see coming and can't get past. Unless you say they can.
+
+WHAT IT DOES
+
+A WALL YOU CAN'T MISS
+
+The border is a 384-block-tall animated wall, from the bottom of the world to the top, drawn right where the edge is. It stops exactly at the corners, it appears as you get close, and only the players near it see it, so nobody's screen fills up with particles from the other side of the map.
+
+Players get a countdown above the hotbar as they get close: Approaching the world border: 12 blocks remaining. Nobody hits the edge without fair warning.
+
+THREE WAYS TO SAY NO
+
+- TELEPORT BACK straight back inside, facing the same way. Miners stay underground, flyers stay in the air, and nobody gets dumped on the Nether roof
+
+- PUSH BACK a knockback straight off the wall they crossed. Great for minigame arenas
+
+- DAMAGE the Java Edition way. Players can go past the border, but beyond a safe zone they start taking damage, and the further they go, the more it hurts. You set the safe zone and how hard it hits
+
+LOCK DOWN THE OUTSIDE
+
+Turn on Protect blocks outside and players can't break, place or use anything beyond the border. No emptying buckets over the line. No chest raids in the wilderness. TNT set off inside the border can't blow a hole in anything outside it either.
+
+EVERY DIMENSION, ITS OWN BORDER
+
+The Overworld, the Nether and the End each get their own size, centre, action and look. Want the Nether to work like Java? Switch on Follow the Overworld and the Nether border becomes the Overworld's divided by 8, so a portal built inside the Overworld border always leads inside the Nether one.
+
+SHRINKING BORDERS THE BIG ONE
+
+IT CLOSES IN. SLOWLY. MENACINGLY.
+
+Tell the border to go from 64 chunks to 2 over twenty minutes and it does exactly that: smoothly, block by block, just like Java's /worldborder set. The wall turns red while it shrinks and green while it grows, so everyone knows what's coming.
+
+Pair it with the Damage action and you've got a battle royale. UHC. Last one standing. A survival world that gets a little smaller every day. It's all a couple of clicks.
+
+SEE IT BEFORE YOU START
+
+The Resize over time screen tells you exactly what you're about to do: Shrinks from 64 to 2 chunks over 20m: each wall moves 0.8 blocks a second. Running? Watch the countdown, stop it where it is, or finish it now.
+
+And it carries on after a restart. Shut the server down halfway through and it picks up right where it left off. Time the world's closed doesn't count.
+
+CUSTOM AREAS
+
+Your survival world is a 10,000-block border around spawn. Your PvP arena is a few hundred blocks wide and 10,000 blocks away.
+
+So make it a Custom Area: a completely separate border with its own full set of settings. The arena can push players back with pink hearts while the main world teleports them with classic blue stripes. Players are always returned to the area they were last inside, so stepping out of the arena puts you back in the arena, not 10,000 blocks away at the main border.
+
+Messages use the area's name, so players know exactly which border they've hit: Approaching the edge of PvP Arena. Make as many as you like. Overlap them. Turn the main border off and keep just the areas for an arena-only world.
+
+MAKE IT YOURS
+
+11 styles. 10 colours. Any opacity. Animated or still. Default stripes, hexagons, hearts, glyphs, glass circles and 

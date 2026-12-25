@@ -1,0 +1,49 @@
+Bedrock Advancements+ is a dual-pack add-on (Behavior Pack and Resource Pack) that brings a Java Edition-style advancement experience to Minecraft Bedrock Edition without requiring experimental toggles. Its core goal is to reward survival milestones visually and audibly while adding a sense of progression through chat announcements in single-player or multiplayer worlds.
+
+1. How It Works & Architecture
+
+The add-on consists of two linked components:
+
+Behavior Pack (Bedrock_Advancements_BP): Targets minimum engine version 1.21.0 and uses @minecraft/server (1.14.0) to run the server/world logic. scripts/main.js scans active players once every 20 ticks (once per second). It checks item counts in the player's inventory and their current dimension to detect newly unlocked advancements.
+
+Resource Pack (Bedrock_Advancements_RP): Targets engine version 1.21.0. Using ui/hud_screen.json and the textures/ui/advancement_toast.png texture, it renders notifications inside a custom frame in the top-right corner of the screen.
+
+Tag-Based Tracking: When an advancement triggers, the player receives a tag matching the advancement's id (player.addTag(adv.id)), preventing the same advancement from triggering repeatedly.
+
+2. Advancement Types, UI & Sound Effects
+
+Each advancement belongs to one of three categories and triggers with a specific color code, header text, and sound effect:
+
+Type (type)Color CodeToast HeaderTriggered Sound (playSound)Example Advancement
+
+normale (Yellow)Advancement Made!random.orbStone Age (Mine your first cobblestone)
+
+goala (Green)Goal Reached!random.levelupDeepslate Hoarder (Collect 100 Cobbled Deepslate)
+
+challenged (Purple)Challenge Complete!ui.toast.challenge_completeThe End? (Enter The End dimension)
+
+When an advancement unlocks:
+
+A title prefixed with advtoast_ is sent to the player via player.onScreenDisplay.setTitle(...).
+
+The rule in hud_screen.json detects advtoast_, strips the prefix, and displays the text inside the 160x32 advancement_toast panel in the top-right corner instead of the center of the screen, leaving normal /title commands unaffected.
+
+The matching sound plays and a public advancement message is broadcast in chat.
+
+3. Included Advancements (25 Total)
+
+main.js includes 25 advancements spanning early-game progression, dimensions, and rare items:
+
+Early Game & Mining: Stone Age, Getting an Upgrade, Acquire Hardware, Suit Up, Hot Stuff, Isn't It Iron Pick, Deepslate Hoarder (100 minecraft:cobbled_deepslate), Diamonds!, Cover Me with Diamonds, Enchanter, Ice Bucket Challenge.
+
+The Nether: We Need to Go Deeper, Into Fire, Local Brewery, Hidden in the Depths, Country Lode, Take Me Home, Cover Me in Debris.
+
+The End: Eye Spy, The End?, The Next Generation, Sky's the Limit.
+
+Farming & Adventure: A Seedy Place, Not Today, Thank You, Overpowered, Postmortal.
+
+4. Installation & Customization
+
+Installation: Opening the .mcaddon package imports both the Behavior Pack and Resource Pack into Minecraft Bedrock, with no Experimental toggles required in world settings.
+
+Adding Custom Advancements: You can expand the ADVANCEMENTS array inside scripts/main.js by adding an entry with a unique id, title, desc, type, and check condition.

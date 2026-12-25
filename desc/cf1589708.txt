@@ -1,0 +1,32 @@
+Tooltip HWYLA Real-Time Block & Entity Inspector
+
+Ever wanted to instantly know what block or entity youre looking at? Tooltip HWYLA (Here's What You're Looking At.) Addon brings a clean and useful HUD to Minecraft Bedrock Edition, inspired by the classic Java mods WAILA / HWYLA.
+
+FEATURES
+
+Block Info
+- Live position, name, and required tool + tier (Wood+, Stone+, Iron+, Diamond+, Netherite)
+- Color-coded tool names (Pickaxe, Axe, Shovel, Hoe, Sword, Hand)
+- Instant "Safe: Yes/No" status with hazard banners for lava and other dangers
+
+Smart Context Detection
+- Crops show live growth percentage and whether they're planted on valid farmland
+- Furnaces display their current input item and stack count
+- Chests show slot usage at a glance (e.g. 7/54, 47 Free)
+
+Entity Info
+- Real-time HP bar with current/max health
+- Type classification (Passive / Hostile / Neutral)
+- Hostile mobs get a flashing "HAZARD TARGET" banner so you never get caught off guard
+
+Performance-Friendly
+- Tick-throttled raycasting (configurable interval, default ~0.15s)
+- Smooth fade-out when you look away no flicker, no popping
+- Fully client-side, zero impact on world state
+
+COMPATIBILITY
+- Minecraft Bedrock 1.21.0+
+- Script API powered (@minecraft/server 1.13.0)
+- Works in Survival, Creative, and Adventure modes
+
+Whether you're mining, farming, or fighting off a Pillager raid, Tooltip HWYLA keeps you informed without cluttering your screen.

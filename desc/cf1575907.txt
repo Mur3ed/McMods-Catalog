@@ -1,0 +1,138 @@
+Epic Tombstones | Achievements Friendly
+
+Never lose your loot again. Every time you die, a tombstone rises with your items and experience, waiting for you to come back. No one else can touch it while it's protected, and anyone who tries may regret it.
+
+v2.0: Reworked is here!
+We rebuilt the add-on from the ground up with new items, a floating marker that guides you back to your grave, reworked curses, and more!
+
+Compatibility
+
+- 26.70 or newer: No experiments required. Achievements stay enabled.
+
+- 26.51 to 26.63: Experiments must be enabled.
+
+- Older than 26.51: The add-on will not work correctly.
+
+Features
+
+Your tomb
+
+- A tombstone appears where you die, holding your items and experience
+
+- Floating text with the owner, cause of death and time left
+
+- Saved experience shown in levels and points
+
+- Sneak and right-click to take everything at once, armor goes straight back on
+
+- Safe platforms when you die over water, lava or the End void
+
+Protection and curses
+
+- For a set time, only you can open your tomb
+
+- Intruders get cursed, with 4 difficulties and 4 types: Reanimated, Mummified, Water Condemned and Swamp Curse
+
+- Get an alert when someone tries to open your tomb
+
+Finding your way back
+
+- Soul Ledger, you get it when you respawn, right-click it to open the tracker
+
+- Floating marker that points to your tomb, only you can see it
+
+- Animated waypoint on the locator bar
+
+- One-use teleport to your tomb, earned on death with Low, Medium or High chance
+
+For servers
+
+- Soul Rod and Soul Scythe to open protected tombs without getting cursed
+
+- Tomb limit per player, destroy the oldest, drop its contents or skip the new one
+
+- Death announcements for nobody, the owner or everyone
+
+- All Tombs menu for operators, with a teleport button
+
+Showcase
+
+Death
+
+Floating Text
+
+Floating Marker
+
+Curses
+
+Recover
+
+Items
+
+Item
+How to get it
+What it does
+
+Soul Ledger
+Given when you respawn
+Opens the tomb tracker
+
+Soul Rod
+Stick + Echo Shard
+Opens one protected tomb, then breaks
+
+Soul Scythe
+3 Amethyst Shards + 2 Soul Rods
+Opens protected tombs, loses durability on use
+
+Settings
+
+Open the menu with /ets and set it up your way. You can also jump straight to a section, like /ets tracker
+
+Preferences
+
+- Alerts when someone tries to open your tomb
+
+- Teleport chance tier, Low, Medium or High
+
+- Tomb indicator, off, floating marker or locator bar
+
+- Which tomb to track, most recent, nearest or a specific one
+
+World Settings (operators)
+
+- Death announcements
+
+- Tombs per player and what happens at the limit
+
+- Experience kept on death and how long an opened tomb stays
+
+- Teleport mode, off, by chance or always
+
+- Protection and its duration
+
+- Curse difficulty, type and effect
+
+- Operators bypass protection and curses
+
+Tracker
+
+- Track your most recent, nearest or any specific tomb
+
+- See its dimension, location, protection time and saved experience
+
+- Floating marker or animated locator bar waypoint
+
+- Teleport to your tomb when it's available
+
+Before updating
+
+- Tombs from v1.x are not compatible with v2.0, recover them before updating.
+
+- Requires Minecraft Bedrock 1.26.60 or newer.
+
+Thank you!
+
+Thank you so much to everyone who has installed it, played it and shared their feedback. Your support is what keeps Epic Tombstones growing.
+
+Found a bug or have a suggestion? Come say hi on Discord!

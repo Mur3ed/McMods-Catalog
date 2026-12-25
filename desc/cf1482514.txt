@@ -1,0 +1,39 @@
+RR Tool Ping
+
+A durability HUD for the tool in your hand, with warnings and reports that tell you when to stop before your gear shatters. Script-based, no experiments needed.
+
+What you get
+
+- A live HUD on the action bar: tool name, colored durability bar and exact percent while you hold any tool, weapon, shears, shield, rod or elytra.
+
+- Warning pings: one clear beep when you cross your threshold (default 20 percent, adjustable from 5 to 50), a sharper one at 10 percent and another at 5 percent with a SWAP NOW line.
+
+- A spare check the first time a tool goes low: it tells you whether a healthy spare of the same tool is in your inventory, or that you have none.
+
+- A break report: when a tool really breaks you hear the break sound, see TOOL BROKEN and get a chat line naming the anvil material that repairs it, or saying the item has no anvil repair.
+
+- Mending feedback: a soft chime and a short HUD flash when XP repairs a Mending tool.
+
+- Elytra and offhand shield watch, with their own low-durability ping.
+
+- The Tool Ping Panel: a small dark gadget from your first join. Tap to open settings. It survives death and comes back if lost.
+
+- A tool analyzer that scans your whole inventory: each tool with its percent, the weakest one pointed out, and a full card for any tool you tap.
+
+- Tool stats: broken count, warnings, best tool life, milestones from 10 to 500 breaks, and a top-five list of the tools you break most.
+
+How to use it
+
+Tap the Tool Ping Panel to open settings, or sneak and use a Book. Sneak and use a Bone toggles the HUD. Settings cover display, sounds, the warning threshold, the analyzer, stats and a reset. Everything is per player and saved with your world.
+
+Install
+
+Import RR_Tool_Ping_v3.0.0.mcaddon and enable it under Behavior Packs; the small resource pack that draws the panel icon comes in the same file and switches on with it. No experiments and no Beta APIs are needed, and achievements stay enabled.
+
+Updating from 2.0.0
+
+Remove the old Tool Ping pack first, then enable this one. Your v2 settings and stats use the same save keys and carry over; the new per-tool breakdown starts empty.
+
+AI Disclaimer
+
+Some of the images in this Add-on, including the cover and gallery screenshots, were created or enhanced with AI tools for better presentation.

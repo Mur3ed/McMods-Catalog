@@ -1,0 +1,127 @@
+# Ultimate Missile System
+
+Build your own missile base in Minecraft Bedrock. Place a missile, open a control device, type in **X / Y / Z coordinates**, confirm, and watch it launch, fly across the sky and hit the target with a unique effect.
+
+Everything runs on Behavior Pack scripts and normal add-on files. No Experimental Gameplay toggles are used.
+
+---
+
+## Main Feature: Coordinate Targeting System
+
+Interact with a missile or any control device to open an in-game menu:
+
+- Enter **X, Y and Z** coordinates (numbers or `~` relative offsets, e.g. `~100`)
+
+- Pick a preset: your position, your saved target, or a saved waypoint
+
+- Save named **waypoints** (up to 8 per player)
+
+- Review the target, distance and estimated flight time
+
+- Press **LAUNCH** to confirm, or **Cancel**
+
+- A 5-second **countdown with warning alarm**, which can be aborted
+
+- Live **flight status** on your screen: stage, distance left, ETA and target
+
+- Self-destruct a missile while it is in flight
+
+- A **"Target Reached"** title, message and sound when it arrives
+
+Flight stages: Countdown, Ascending, Cruising, Terminal Dive.
+
+---
+
+## 10 Missiles
+
+Every missile has its own 3D model, texture, inventory icon, spawn egg, trail and arrival effect.
+
+| Missile | Style |
+
+|---|---|
+
+| **Basic Missile** | Classic red and white rocket with a fiery blast |
+
+| **Fire Missile** | Flame-colored with boosters and a spreading fire storm |
+
+| **Ice Missile** | Crystal warhead with a frost burst and ice shards |
+
+| **Lightning Missile** | Storm-charged with a lightning column on impact |
+
+| **TNT Missile** | Heavy red and white payload with expanding blast rings |
+
+| **Nuclear Fantasy Missile** | Fantasy mushroom cloud with a green and orange glow |
+
+| **Rainbow Missile** | Rainbow trail and expanding rainbow rings |
+
+| **Advanced Missile** | Sleek, fast, guided look with cyan energy rings |
+
+| **Heavy Missile** | Slow, massive, with twin boosters and a smoke column |
+
+| **Mini Missile** | Small and fast pocket rocket |
+
+---
+
+## Control Devices
+
+All devices have 3D models and custom interfaces.
+
+- **Missile Control Computer** - launch wizard, missile status, abort
+
+- **Launch Control Panel** - quick launch with a saved target, new coordinates, abort, self-destruct, alarm test
+
+- **Radar Screen** - flight status, contact scan (players, hostiles, missiles) and live tracking
+
+- **Missile Launcher** - a silo frame that holds a missile upright; load, launch or unload
+
+- **Launch Platform** - a low launch pad for standing missiles
+
+- **Advanced Control Station** - everything above, plus **salvo launches**, waypoints and system settings
+
+- **Coordinate Targeting Device** (handheld) - aim at a block and use it to lock coordinates
+
+- **Remote Control** (handheld) - link a missile and launch it from a distance
+
+Devices rotate to face you when placed.
+
+---
+
+## Effects and Sounds
+
+- Smoke trails, flame exhaust, glow particles and launch smoke
+
+- A unique arrival effect for each missile type
+
+- Custom sounds: preparation, warning alarm, launch, engine loop, flight loop, explosions (small, normal and big), radar ping, UI sounds, target-reached chime, plus special ice, thunder, fire and rainbow sounds
+
+---
+
+## How to Play
+
+1. Get a missile (Creative inventory or crafting).
+
+2. **Right-click a block** with the missile to place it. For the best look, place it on a **Missile Launcher** or **Launch Platform**.
+
+3. Open a **Control Computer**, **Launch Control Panel** or **Advanced Station**, or just right-click the missile.
+
+4. Choose the missile, enter coordinates, and confirm.
+
+5. Watch the countdown, lift-off and flight.
+
+Tips:
+
+- Sneak-use the Targeting Device for its full menu.
+
+- Sneak while right-clicking a device to place blocks against it.
+
+- Use the Radar Screen to track every flight.
+
+---
+
+## Safe by Default
+
+Arrival effects are **visual only** by default, so your world stays safe.
+
+Operators can enable real damage:
+
+- `/scriptevent ums:config damage on` - real explosions and lightning

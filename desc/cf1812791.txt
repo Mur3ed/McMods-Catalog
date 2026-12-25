@@ -1,0 +1,61 @@
+Face of Horror Bedrock Edition
+
+Add-on version 0.1.0 | Minecraft Bedrock 26.40 or newer
+
+Face of Horror brings atmospheric, unpredictable horror to Minecraft Bedrock. Strange faces appear in dark corners, voices whisper nearby, and sudden sounds interrupt the silence. Ordinary survival becomes tense when you can never be certain that you are alone.
+
+A dynamic jumpscare system searches the area around each player for suitable hiding places and darker locations. A Face may wait until you notice it, while peeping encounters emerge from behind nearby cover. When a scare triggers, configurable paralysis can briefly lock your movement and camera as the horror sounds play.
+
+Ambient whispers, giggles, and unsettling voices keep the tension alive between encounters. The optional Spirit of the Harvest Moon event adds a more dangerous night, with an offering to make and a hunt to survive if you fail.
+
+Jumpscare types
+
+Simple jumpscare
+
+A Face appears nearby, often in a darker location, and turns toward its target. Looking at it triggers the scare, followed by a disappearance animation. In multiplayer, ordinary Face encounters are visible only to the player they target.
+
+More encounters
+
+Peeping jumpscare
+
+A Face slides out from a visible wall edge, doorway, or opaque column. Even a single column two blocks high can conceal it when there is enough clear space beside it. The image stays attached to the selected edge, slides for about 1.7 seconds, and holds for about 2.5 seconds.
+
+Screamer jumpscare
+
+If the automatic sequence cannot complete a placed Face encounter, a sudden particle scare can appear close in front of the player. Bedrock renders this image in the world, so it remains affected by the scene and does not create a depth-independent full-screen overlay.
+
+Disappearance animations
+
+Ordinary Faces use six disappearance animations: Vanish, Mocking Shake, Screamer Lunge, Curious Tilt, False Disappearance, and Stuttering Approach. Peeping Faces use their own fixed slide and hold instead.
+
+Confront the Face
+
+Touching an ordinary Face outside Creative or Spectator mode grants 15 XP. After ten confrontations, a one-time message and 100 bonus XP mark the milestone. This is a scripted challenge rather than an Xbox achievement; peeping Faces do not grant touch rewards.
+
+Customization
+
+Choose which of the 11 bundled Face textures can appear and which horror sound groups you hear. Every texture starts enabled. If you disable them all, Face 1 remains available so encounters can still display a Face.
+
+Bedrock customization uses an in-world preferences form.
+
+Player preferences
+
+Open /face_of_horror:preferences to toggle Face 111 and seven sound groups: Ambience, Jumpscares, Face voices, Giggles, Death sounds, Stingers, and Harvest Moon audio. This command does not require cheats. Select Save to keep your choices for this player in the current world.
+
+In-game player preferences. Scroll down for the remaining Face textures and sound groups.
+
+World configuration
+
+Administrators can open /face_of_horror:config to change the settings shared by everyone in the world. The form controls automatic scares, timing, paralysis, sounds, and the Harvest Moon event. Scroll through its sections and select Save; the settings persist when the world reloads.
+
+In-game world settings. Scroll down for the remaining scare settings and the Harvest Moon section.
+
+Default settings
+
+Automatic encounters are enabled, with a normal interval of 5 minutes, a special full-moon interval of 2 minutes, and 15 seconds of random timing variation. Special full-moon timing and increasing the normal interval as days pass are enabled.
+
+Paralysis is enabled for 40 ticks, or 2 seconds. Disappearance animations and sounds are enabled, with ambient audio scheduled around a 5-minute interval. The Harvest Moon event is disabled by default; when enabled, its interval is 8 Minecraft days.
+
+Adding custom assets
+
+The Bedrock forms provide texture and sound-group toggles. Additional PNG textures 

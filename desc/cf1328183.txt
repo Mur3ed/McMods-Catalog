@@ -1,0 +1,73 @@
+Leny's Amped Bots v1.0.101
+
+Bedrock Edition Add-on Behavior + Resource Pack
+
+Drop a troupe of helpful bots into your world and turn survival into a lighthearted, partmusical adventure. They build, farm, mine, trade, and sometimes break into songtriggering moody weather, curious visitors, and hushhush encounterswhile you explore and play.
+
+Public Test Server Playtesters Wanted
+
+We're actively seeking playtesters to help polish features, balance, and performance. Come help us build! Jump in, share feedback, and report bugs on Discord.
+
+Server: 15.235.31.111 Port: 21613
+
+Included Bots
+
+- Portal Bot 2 per player. Throw items at one, they appear at the other (across chunks and dimensions). Tiny portal FX + XP tinkle. Deposits into nearby chests at the destination (tries adjacent first, then within 4 blocks vertically); if none can accept, drops at the portal's feet.
+
+- Farmer Bot Cocoa, Cactus, Sugar Cane (Paper), Bamboo, and Crops; trims/harvests and deposits into a chest. Supports Better on Bedrock crops.
+
+- BeeKeeper Bot Harvests honey/honeycomb. With bottles in a chest, makes honey bottles; else honeycomb. Now searches multiple nearby chests (including 4 vertical) when depositing.
+
+- Miner Bot Corridor/Stairs/Corkscrew; hazard & POIaware; drops a sign and offers to return when it finds trouble.
+
+- Fisher Bot Spawns a chest, quietly fills it with catches, pings you when it's full, then bows out.
+
+- Shroom Bot Groovy mushroom helper.
+
+- Treasure Bot Finds points of interest and marks them.
+
+- StoreKeeper Bot Player-run shop. Put item in hotbar slot 1, set price, deposit; linked per-player.
+
+- Chef Bot Scans nearby chests for ingredients, offers craftable and cookable foods (vanilla + Better on Bedrock samples), places a chest and a furnace on spawn, and plays a cheerful kitchen theme.
+
+- Butler Bot Follows, defends, auto-pickup, quips; routes ore to Smelter when possible.
+
+- Smelter Bot Manages up to 4 furnaces; exports only ledgerbacked ingots, then flushes what's left at the end.
+
+- Redstone Bot Spins/particles at waypoints; can force power pulses with temporary redstone blocks; improved path finish (Soul Torch, lever/button, or auto-finish).
+
+- Control Bot Keeps a chunk ticking; now persists across reboots via ticking areas.
+
+- Trash Bot Stationary junk disposer: eats nearby items forever, plays silly sounds, burps slime, spins, and throws confetti every 1000 items.
+
+Quick Tips
+
+- LABS Menu: Access the main LABS menu by tapping any stick on the ground or wall. This opens the central hub for all bot management and features.
+
+- Portal Bot: place two portals anywhere; throw items at one to send to the other. Use chests to catch items at the destination.
+
+- BeeKeeper: Place in a ~2020 fenced area with a chest. Empty bottles make honey bottles; otherwise honeycomb.
+
+- StoreKeeper: Put item to sell in hotbar slot 1, then use a stick Shop Menu to set price and deposit. Stock/prices are shared per-player.
+
+World Events (Musical)
+
+- Chicken Storm a 3minute skystorm with thunder, fog, and a choice to tithe; refuse and the heavens rain chickens (and a few riders). Features the original track "Chicken Storm".
+
+- The End is Waiting a daily omen: darkness, fog, portal motes and whispers; a moody custom theme sets the tone.
+
+- Creeper Love Fest & Golem March neighborhood musical moments with particles, pacing, and percussion.
+
+- Secret Celebration a surprise party with fireworks and visitors. Bring earplugs and a smile.
+
+Storylines & Musical Mode
+
+Leny's Amped Bots plays like a partial musical: original songs trigger during events and milestones, while chat quips and onscreen cues weave light story threads through everyday play. Expect absurd lore (Clucktopia!), tiny decisions (tithe or tempt fate), and recurring characters (Justice, Eugene, Butler) to pop in with comedic timing.
+
+Systems & Economy
+
+LenyCoins (soft currency)
+
+- Earn by selling through StoreKeeper and event payouts.
+
+- Spend in the Shop Menu and on certain services (e.g., str

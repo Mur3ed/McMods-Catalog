@@ -1,0 +1,35 @@
+RB Guide Book
+
+One in-game book for the guides and settings of your RB add-ons.
+
+The Guide Book adds a single item. Open it, pick an installed add-on, then read its guide or change its settings in one place. Supported add-ons appear automatically. The book has no content of its own, so install it alongside an add-on that supports it.
+
+Features
+
+- Guides: pages with Previous and Next, plus a contents list
+
+- Settings: one form per add-on. Some settings apply instantly, others when you press Save
+
+- World and player settings: anyone can change player settings. World settings, marked [World], are admin only
+
+Supported add-ons
+
+- Build Your Vehicle (1.1.0 or later): guide pages, plus settings for campfire smoke, vehicle hits and horn volume
+
+How to use
+
+- Get the book: /give @s rb_gb:guidebook, then use the item
+
+- Or open it without the item: /scriptevent rb_gb:open
+
+Admins: you need the GameDirectors permission level or higher, or the tag rb_gb.admin (/tag @s add rb_gb.admin).
+
+Requirements
+
+Minecraft Bedrock Edition 1.26.50 or later.
+
+Bugs and suggestions
+
+Join the Discord. Please include your Minecraft version and platform, what happened, what you expected, and steps to reproduce it.
+
+Created by RigidBlock.

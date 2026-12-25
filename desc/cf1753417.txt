@@ -1,0 +1,119 @@
+HartXPVault
+
+Store Raw XP Repair Mending Gear Carry It Anywhere
+
+HartXPVault is a portable personal experience bank for Minecraft Bedrock. Instead of storing artificial levels, it stores the exact raw XP points you deposit. Place a vault wherever you are, access your balance, break it, carry it somewhere else, and continue using the same personal XP bank.
+
+Raw XP Not Levels
+
+Level 1 and level 60 are not worth the same amount of XP.
+HartXPVault stores the real raw XP value, so higher levels are preserved correctly instead of being squeezed into an arbitrary level-based capacity.
+
+The vault does not impose a gameplay storage cap. Your stored balance is separate from the XP you are currently carrying.
+
+Features
+
+Feature
+Behavior
+
+Raw XP Storage
+Stores exact experience points instead of level counts.
+
+Portable Personal Vault
+Any HartXPVault you place accesses your same personal balance.
+
+Deposit
+Deposit 100, 500, 1,000, or all carried XP.
+
+Withdraw
+Withdraw 100, 500, 1,000, or all stored XP.
+
+Repair Held Item
+Repair the damaged Mending item in your hand directly from stored XP.
+
+Repair All
+Repairs damaged Mending items across equipped slots, hotbar, and inventory.
+
+Vanilla Mending Economy
+1 stored XP repairs up to 2 durability.
+
+Cross-Dimension Access
+Use the same personal balance in the Overworld, Nether, and End.
+
+Carry It Anywhere
+
+The HartXPVault block itself is only an access point. Your XP is stored with you, not inside that particular placed block.
+
+- Place the vault and deposit XP.
+
+- Break it and carry it with you.
+
+- Travel somewhere else even to another dimension.
+
+- Place it again and access the same balance.
+
+Banked XP remains separate from carried XP and has been validated through block break/place cycles, dimension travel, death/respawn, and server restarts.
+
+Mending Repair
+
+Repair Held Mending Item repairs only the item currently in your main hand.
+
+Repair ALL Mending Items checks equipped armor, main hand, offhand, hotbar, and the rest of your inventory. It repairs items in sequence until everything is repaired or the vault runs out of XP.
+
+The repair cost follows Minecrafts normal Mending economy: 1 raw XP repairs up to 2 durability.
+
+Crafting Recipe
+
+O O O
+O E O
+O B O
+
+Ingredient
+
+O
+Obsidian 7
+
+E
+Ender Pearl 1
+
+B
+Bottle o' Enchanting 1
+
+Upgrading from XP Vault Test Builds
+
+Compatibility is intentionally preserved.
+HartXPVault keeps the technical block identifier, player-storage property, and pack UUIDs used by the validated XP Vault test builds. Existing placed vaults and stored XP are intended to carry forward.
+
+For manually configured Bedrock Dedicated Servers upgrading from the old 2.0.2-compatible manifests, update the XP Vault entries in both world_behavior_packs.json and world_resource_packs.json to:
+
+"version": [2, 2, 0]
+
+Keep the existing pack_id values unchanged.
+
+Tested
+
+HartXPVault 2.2.0 was validated on Bedrock Dedicated Server 1.26.51.1.
+
+- Exact raw-XP deposit and withdrawal
+
+- Large-balance Deposit All / Withdraw All round trips
+
+- Break/place persistence
+
+- Overworld, Nether, and End travel
+
+- Emergency BDS termination and restart
+
+- Death/respawn persistence
+
+- Held-item Mending repair
+
+- Repair All across equipped and non-equipped inventory items
+
+- Final HartXPVault block skin in normal in-game lighting
+
+Current Scope
+
+Version 2.2.0 focuses on reliable portable XP storage and Mending repair. Automatic collection from furnaces or other nearby XP sources is not included yet.
+
+HartXPVault is part of the HartMods family of Minecraft Bedrock add-ons.

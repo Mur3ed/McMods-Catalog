@@ -1,0 +1,21 @@
+1. SMARTMOBS - COMPLETE AI REVOLUTION [CORE]
+
+Makes your world feel alive.
+
+Villager & Illager Personalities (12+ personalities):
+
+Jagoan (Hero), Pengecut (Coward), Pemalas (Lazy), Ceria (Cheerful), Galak (Grumpy), Kepo (Nosy), Serakah (Greedy), Filsuf (Philosopher), Arogan (Arrogant), Ramah (Friendly), Introvert, Jenaka (Joker), Antagonis
+
+Each personality has unique dialogs, emoticons ^_^ <3 T_T, mood system, and different reactions when attacked, seeing monsters, or seeing player flying.
+
+Smart Behaviors:
+
+Passive (Cow, Sheep, Chicken, Horse): Herd behavior, fear of player, zigzag when fleeing, fear radius Villager: Run to home when threatened, scream for help, alert Iron Golem, remembers threats in 10-22 blocks radius Hostile: Horde (zombies swarm), Kite (skeletons step back while shooting), Stalker (creeper sneaking), Hit & Run (spider), Retreat when low HP Illager Squad Tactics: Real coordination - Flank from behind!, You go left I go right!, Focus one target!
+
+Support Features: Memory system, Actionbar dialog, Chat radius 20 blocks, Illager bubble chat, Custom idle sounds, Target highlight.
+
+2. NEURO - NEURAL BRAIN FOR ALL MOBS [NEW]
+
+Not just AI, this is real machine learning inside Minecraft!
+
+Every mob has a brain with N_OUT decisions: flee, hold, graze, rest, shelter, regroup, investigate, hunt, call, fight, retreat, socialize Perception Inputs: hostileNear, predator, rain, thunder, night, blast, allyHurt, deathNear, playerAggro, noise and more Reward Learning System: Mobs learn from damage, successful escape, successful hunt. The longer they live, the higher their Level Mood & Hormones: ne (norepinephrine), cort, da, ox - decides if brave or scared Squad & Culture: Illagers remember global threats, animals update trust to player All mobs can freeze / panic / seek shelter during thunderstorm 3. SEA ANGEL - FLYING SEA PET 2 Variants: angel:sea_angel (Blue - common) & angel:sea_angel_purple (Purple - rare 2.5% chance) Tame: Use Lapis Lazuli Auto Mode: Flies on land, swims in water. Stable hover 1-3 blocks above ground Smart Follow: Detects owner speed, sprint = it sprints, teleports if >8 blocks, follows across dimensions (Nether/End) Aura Effects: Blue tamed: Regeneration Lv1 radius 5 for 2 sec Purple wild: Water Breathing 10 sec radius 5 Purple tamed: Water Breathing 15 sec + Regeneration 3 sec radius 8 4. DESERT MUMMY & GRAND PYRAMID - NEW DUNGEON Grand Pyramid Structure auto-generates in Desert & Mesa biomes using Jigsaw system Manual Spawn: /function spawn_pyramid Desert Mummy mummy:desert_mummy: 80 HP, 0.23 speed. Switches mode: Melee if distance <5 blocks, Ranged if >9 blocks. Shoots bandage_wrap giving Slowness 9 Mummy Boss mummy:mummy_boss: 400 HP, 4 blocks tall, Bossbar, 10 armor-pierce override damage, boss wrap slowness 5 sec Spawner System: pyramid_spawner loads structure, boss_spawner summons 1 boss, nest_marker spawns mummies every 12-18 seconds Guard System: Guard mummies patrol 14 blocks radius Loot: Leather, Golden Apple, 2% Enchanted Golden Apple, XP 5 / 50 5. WIZARD ACADEMY - SCHOOL OF MAGIC Wizard Academy Structure generates in Overworld Y=84, size 128x128, hundreds of room variations t0_0_2, t1_2_3, t4_4_1 etc. New Block: academy:paving - purple paving with spawn_pad feature Wizard academy:wizard: 26 HP, can be tamed as Companion via interaction 7 Magic Elements: Earth: Knockback 0.6 Fire: Set on fire 4 sec Lightning: Vertical lightning visual + thunder sound Water: Slowness Ice: Slowness amplifier 2 Wind: Knockback 1.7 Vine: Total stun 160 tick (slowness 255, jump_boost 200, weakness) Magic Bolt academy:magic_bolt: Homing projectile 50 ticks, speed 0.55, lead-aim prediction (chases moving target), range 16 blocks, AoE 1.5 blocks Insane Visual FX: Magic Circle, Helix, Orb, Ring, Spark, Burst, Spiral, Ground Ring - different color per element Wizard AI: Reflex scan every 2 ticks, seeks monster & academy_enemy tag, repositions (vantage) if shot blocked, approaches if target far, element cooldown 80

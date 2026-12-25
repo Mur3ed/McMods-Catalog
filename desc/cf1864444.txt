@@ -1,0 +1,101 @@
+# Better Fast Totem
+
+### One tap. Totem in your offhand.
+
+Equipping a Totem of Undying on a touchscreen means opening your inventory and dragging it across, which is slow in a fight. **Better Fast Totem** adds a **totem button** to your screen. Tap it and a totem goes straight to your offhand.
+
+Made for **Minecraft Bedrock on mobile / touch devices**.
+
+---
+
+## Features
+
+- **Totem button.** Always on screen, one tap to equip.
+
+- **Searches hotbar and inventory.** It finds a totem wherever it is.
+
+- **Movable, resizable, adjustable.** Set the position, size and transparency of the button to suit your thumb.
+
+- **Built-in editor.** Change the settings in-game with sliders, no file editing needed.
+
+- **Inventory toggle next to your hotbar** to open and close your inventory with one tap.
+
+- **Lightweight.** UI-only pack with no effect on gameplay or performance.
+
+---
+
+## How it works
+
+Tap the **totem button**. The pack looks through your hotbar and inventory for a **Totem of Undying** and moves it into your **offhand**.
+
+- If you have a totem, it goes to your offhand.
+
+- If you have no totem, or your offhand already holds one, tapping does nothing.
+
+---
+
+## Installation
+
+1. Download the `.mcpack` file.
+
+2. Open it with Minecraft. It imports automatically.
+
+3. Go to **Settings Global Resources** and activate **Better Fast Totem**.
+
+4. Join a world and look for the totem button.
+
+**Requires Minecraft Bedrock 1.21.100 or newer.**
+
+---
+
+## Customization
+
+Put the totem button wherever you like.
+
+1. Tap the ** gear icon** in the top-left corner.
+
+2. Move the sliders:
+
+- **Totem X**: moves the button left or right
+
+- **Totem Y**: moves the button up or down
+
+- **Totem Size**: makes it smaller or bigger
+
+- **Totem Transparency**: makes it more or less see-through
+
+3. Tap the gear again to close the editor.
+
+You see the changes live as you move the sliders.
+
+---
+
+## FAQ
+
+**Does it work on PC or console?**
+
+No. It's made for touch / pocket UI.
+
+**Why does the button show even when I have no totem?**
+
+The button is always on screen so you can place it where you want. Tapping it without a totem does nothing.
+
+**Can I hide the button?**
+
+Turn the Transparency slider all the way down.
+
+**The button isn't equipping my totem.**
+
+Check that your offhand doesn't already hold a totem, and that the pack is active in Global Resources.
+
+**Will it conflict with other UI packs?**
+
+Packs that change the inventory or HUD screen may conflict. Put Better Fast Totem above them in your resource pack list.
+
+**Does it work on servers and Realms?**
+
+Yes. It's a client-side resource pack.
+
+---
+
+**Credits:** UI framework by SynielMC.

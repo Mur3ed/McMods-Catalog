@@ -1,0 +1,51 @@
+Mace Cooldown v1
+
+Take control of your gameplay balance with the Mace Cooldown addon. This lightweight Bedrock utility introduces a customizable cooldown system for the Mace, preventing spam and adding a layer of strategy to combat.
+
+How it Works
+
+Once installed, the Mace will have a global cooldown period.
+
+-
+
+Check Status: Simply Right-Click while holding the Mace to see your current status if you are on cooldown.
+
+-
+
+Status Updates: The addon will send a message directly to your chat letting you know if the Mace is Ready or exactly how many minutes and seconds remain before you can use its full power again.
+
+Note: The cooldown only triggers when the mace is used on players.
+
+Administrative Controls
+
+Server owners and admins can fully customize the addon.
+
+-
+
+Permission System: To prevent unauthorized changes, you must have the "Admin" tag to run configuration commands. If it does not work, make sure the "A" in Admin is capitalized and try again.
+
+Use: /tag @s add Admin
+
+-
+
+Custom Timing: Change the cooldown length instantly to suit your server's needs (Default is 180 seconds).
+
+Use: /setmacecooldown <seconds>
+
+Features
+
+-
+
+Real-time Chat Feedback: Accurate countdowns provided directly to the player.
+
+-
+
+Persistent Settings: Changes made via commands are saved to your world.
+
+-
+
+Lightweight Performance: Built with optimized Script API logic to ensure zero lag.
+
+Author Note
+
+Created by cubane.0. Join the community for support or updates: Discord Link

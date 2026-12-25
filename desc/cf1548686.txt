@@ -1,0 +1,31 @@
+Camera+ is an advanced perspective modification for Minecraft Bedrock Edition. It introduces a custom-crafted, high-tech handheld device that allows you to seamlessly switch between 11 unique cinematic camera angles. Whether you are recording a cinematic project, playing in a specific style (like 2D side-scrolling), or looking for a "vlog" aesthetic, this addon gives you full control over your field of view.
+
+Key Features
+
+Dynamic Tracking: Cameras are tethered to your player vectors, meaning the camera follows you perfectly through the world.
+
+Persistent Perspectives: Once you choose a mode, the camera will maintain its position and angle even if you put the Camera Changer item away.
+
+Intuitive UI: Access a full menu of 11+ custom camera modes with a simple long-press or right-click.
+
+Reset Capability: Need to return to your normal view? Simply open the menu and hit "Reset Camera".
+
+Craftable Tech: The device is fully craftable in-game using 3 sticks.
+
+How to Use
+
+Crafting: Open your crafting table and place 3 sticks in a horizontal row to craft your Camera Changer.
+
+Accessing the Menu: While holding the Camera Changer, Long-Press (mobile) or Right-Click (PC/Console) to open the camera selection interface.
+
+Selecting a View: Use the UI buttons to cycle through the 11 available camera modes.
+
+Resetting: To revert to your standard Minecraft camera, reopen the menu and click the "Reset Camera" button.
+
+Installation Requirements
+
+To ensure Camera+ functions correctly, you must enable the following settings in your World Experiments:
+
+Beta APIs: Required for the script-driven camera and UI interface.
+
+Upcoming Creator Features: Required for the custom item registration.

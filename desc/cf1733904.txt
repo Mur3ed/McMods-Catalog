@@ -1,0 +1,67 @@
+Ready for realistic siege cannons?
+
+Build forts, castles and sophisticated traps. Fire from castle walls, boats and minecarts. Go all-in on redstone, or keep it simple: that's up to you. Use the mortar to troll your friends (hint: it fires more than mortar shells). And if things get too messy, turn off block damage with a command.
+
+New in 1.27.0
+
+- Climb on and aim where you look. Right-click any cannon with an empty hand. It turns smoothly to wherever you look and the barrel tilts with you. Fire from the seat, then sneak to climb off, and it stays aimed.
+
+- One set of controls for every cannon. Sneak + right-click raises the barrel a step, and sneak + left-click lowers it.
+
+- Redstone tilts every gun, the Swivel Gun included.
+
+- Your cannon is yours. Pick up your own cannon with an empty hand, or capture an enemy's with an iron pickaxe.
+
+- Enemy weapons and TNT damage cannons. An Iron Ingot repairs them.
+
+- Bug fixes: angled shots no longer slide off walls, and Mortar shells fired from the seat fly properly.
+
+- A rewritten Cannoneer's Manual, with step-by-step pages on using your cannons.
+
+The cannons
+
+- Heavy Siege Mortar: lobs shells high over walls. Mortar Shells break walls, and Incendiary Shells set fires.
+
+- Garrison Cannon: flat, hard-hitting shots. Its cannonballs punch through a whole line of mobs.
+
+- Swivel Gun: a fast-firing grapeshot turret. It even rides in a boat.
+
+- Volley Gun: eleven barrels fired in a rolling ripple.
+
+- Thunder Mug: a hand cannon with a big kick, deadly up close.
+
+- Cannon Emplacement: wire it to fire, aim and feed any cannon with redstone and hoppers.
+
+Siege or Skirmish
+
+In Siege mode (the default) cannon fire breaks walls, and stronger guns break stronger blocks. In Skirmish mode it never does.
+
+/jb_cann:siege <action> [player]
+
+Action
+Effect
+Who
+
+on
+Siege Mode: cannon fire breaks blocks
+Host, operators, approved players
+
+off
+Skirmish Mode: cannon fire never damages blocks
+Host, operators, approved players
+
+status
+Current mode and your own standing
+Anyone
+
+list
+Who is approved to switch it
+Anyone
+
+allow <player>
+Approve an online player to switch it
+Operators only
+
+deny <player>
+Withdraw that approval
+Operators only

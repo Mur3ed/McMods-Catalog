@@ -1,0 +1,86 @@
+This addon uses the Brazilian Portuguese language.
+
+This addon adds a simple RPG-style class system to your world. There are 4 classes in total, each featuring 2 sub-classes that alter the player's playstyle by adding passive and active effects. To help balance the gameplay, every class comes with a debuff.
+
+Classes:
+
+Warrior
+
+Buff: Increased melee damage
+
+Debuff: Reduced movement speed
+
+Special - Critical Sub-class: Teleports the player to the nearest monster, dealing 20 damage (10 hearts) and increasing movement speed for 10 seconds.
+Cooldown: 180 seconds
+
+Special - Steel Arm Sub-class: Significantly increases melee damage for 12 seconds.
+Cooldown: 420 seconds
+
+Tank
+
+Buff: Increases health by +4 HP (2 hearts)
+
+Debuff: Reduced melee damage output
+
+Absorb Sub-class Buff: Grants 2 hearts of absorption every 60 seconds (stacks up to a maximum of 8 absorption hearts)
+
+Resilient Sub-class Buff: Grants 20% damage reduction
+
+Special - Absorb Sub-class: Instantly restores all absorption hearts and provides 20% damage reduction for 15 seconds.
+Cooldown: 600 seconds
+
+Special - Resilient Sub-class: Grants damage immunity for 5 seconds.
+Cooldown: 600 seconds
+
+Mage
+
+Buff: Fire resistance
+
+Debuff: Reduced block-breaking speed
+
+Special - Energy Renewal: Increases block-breaking speed for 60 seconds. This brings the Mage's block-breaking speed closer to the game's standard, compensating for their inherent reduction in breaking speed. Cooldown: 120 seconds
+
+Support Subclass Specials
+
+Total Heal: Heals the player and all allies, while providing constant regeneration and a 20% damage reduction for everyone for 10 seconds; however, the mage cannot deal melee damage during this period.
+Cooldown: 300 seconds
+
+Combat Boost: Grants the player and all allies increased melee damage, increased speed, night vision, fire resistance, water breathing, and slow falling for a few seconds; however, the mage cannot break blocks for 30 seconds and has reduced movement speed for 20 seconds.
+Cooldown: 600 seconds
+
+Weaken: Immobilizes land-based creatures for 3 seconds and significantly reduces their melee damage for 8 seconds; however, the mages own melee damage is slightly reduced for 15 seconds.
+Cooldown: 300 seconds
+
+Attack Subclass Specials
+
+Thunder: Strikes the nearest monster with a bolt of lightning.
+Cooldown: 120 seconds
+
+Wind Blast: Launches monsters into the air, causing them to take fall damage.
+Cooldown: 600 seconds
+
+Magic Trap: Creates a trap beneath all monsters, dealing damage and immobilizing them for 3 seconds.
+Cooldown: 300 seconds
+
+Looter
+
+Buff: Discounts when trading with villagers.
+
+Debuff: Increases hunger.
+
+Special: Grants the player a random item. Cooldown: 300 seconds
+
+"Rapid" Sub-class: Reduces the special ability's cooldown by 50%.
+
+"Duplicate" Sub-class: The special ability grants a duplicate of the item.
+__
+
+All itemsincluding buffs and debuffsstart at a base level (Level 1) and can be upgraded for greater potency. Upgrading also reduces the cooldown for the class's special ability. This is done using three specific "Upgrade" items.
+
+Forest Upgrade: Advances the class from Level 1 to Level 2.
+
+Nether Upgrade: Advances the class from Level 2 to Level 3.
+
+End Upgrade: Advances the class from Level 3 to Level 4 (the maximum level).
+
+All upgrades can be crafted at a workbench; you must use the interaction button to apply an upgrade to your class. Attempting to use an upgrade that is incompatible with your current class level will have no effect.

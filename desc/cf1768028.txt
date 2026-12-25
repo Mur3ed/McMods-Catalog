@@ -1,0 +1,59 @@
+# Easy Menu creator for Bedrock menus
+
+Make your own custom menus right inside your world. No coding and no files to edit. Everything is done in game with simple menus.
+
+## Getting started
+1. Import the add-on and turn it on in your world.
+
+2. Type `/function menumaker` to open the editor (operators only).
+
+3. Make a menu, add buttons, and press Preview to try it.
+
+## Menu types
+
+- **Buttons:** a list of buttons with icons and descriptions
+- **Yes / No:** great for rules or confirm screens
+
+- **Forms:** text boxes, sliders, switches and dropdowns
+
+## What buttons can do
+- Run any command
+- Open another menu, or go back to the last one
+- Teleport the player (or use the spot you're standing on)
+- Give an item (or use the item in your hand)
+- Play a sound
+- Send a chat message
+- Show big text on screen
+
+Buttons can do as many of these as you want, in order.
+
+## How players open menus
+- A command you pick, like `/open shop`
+- Using a linked item, like a compass
+- Tapping a linked mob or NPC
+- When they join (first time only, or every time)
+- `/open` on its own opens your main menu
+
+## Shops and locked buttons
+- Give any button a price using a scoreboard. Players need enough to press it, and it gets taken away.
+- Show or hide buttons and whole menus based on player tags.
+
+## Templates
+Start in seconds with ready-made menus you can change:
+- Warps
+- Shop (with coins)
+- Kits (claim once)
+- Rules (shows on first join)
+- World settings form (admins only)
+- Everything at once, linked to a main menu
+
+## Text tricks
+- Colors with `&a`, `&c`, `&e` and more
+- Fill-ins like `{name}`, `{x} {y} {z}`, `{health}`, `{level}` and `{score:coins}`
+
+## Share your menus
+Copy any menu as a share code and paste it into another world that has the add-on.
+
+## Requirements
+- Minecraft Bedrock 1.21.100 or newer
+- Players don't need cheats to use menus

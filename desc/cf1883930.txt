@@ -1,0 +1,47 @@
+Custom Guns Add-on (Minecraft Bedrock 1.21+)
+
+Expand your survival combat arsenal with four craftable firearms and three custom ammunition types. Built entirely with the stable @minecraft/server Script API, this add-on works out of the box with no experimental toggles required.
+
+Arsenal & Stats
+
+- 9mm Pistol: Reliable semi-automatic sidearm with a fast fire rate. Fires 9mm Ammo (8 damage per shot).
+
+- 12-Gauge Pump Shotgun: Close-quarters powerhouse that fires a 6-pellet spread per shot. Uses 12-Gauge Shotgun Shells (4 damage per pellet, up to 24 total damage).
+
+- 5.56mm Assault Rifle: Tactical mid-range rifle that fires a rapid 3-round burst per trigger pull. Uses 5.56mm Rifle Ammo (10 damage per round).
+
+- Heavy Sniper Rifle: Long-range, zero-spread precision rifle with high projectile velocity. Uses 5.56mm Rifle Ammo (24 damage per shot).
+
+How It Works
+
+- Firing: Hold any firearm and use your Interact / Use Item button (Right-Click on PC, Tap/Hold on Mobile, or Left Trigger on Controller) to shoot.
+
+- Ammunition System: In Survival mode, firing automatically consumes matching ammunition from anywhere in your inventory. If you run out, you will hear a dry-fire click and see an action bar warning. Creative mode players have unlimited ammo.
+
+- Fire Rate & Cooldowns: Each weapon features balanced firing cooldowns, projectile speeds, and bullet dropfrom the rapid-fire pistol to the heavy bolt-action cooldown of the sniper rifle.
+
+Crafting Recipes
+
+All firearms and ammunition are fully craftable at a standard Crafting Table:
+
+- 9mm Pistol: 4 Iron Ingots + 1 Flint and Steel
+
+- 12-Gauge Pump Shotgun: 4 Iron Ingots + 3 Wooden Planks + 1 Flint and Steel
+
+- 5.56mm Assault Rifle: 4 Iron Blocks + 2 Iron Ingots + 1 Flint and Steel
+
+- Heavy Sniper Rifle: 1 Spyglass + 3 Iron Ingots + 2 Iron Blocks + 1 Flint and Steel
+
+- 9mm Ammo (x16): 1 Copper Ingot + 1 Gunpowder + 1 Iron Nugget
+
+- 12-Gauge Shells (x8): 1 Iron Nugget + 1 Gunpowder + 1 Redstone Dust
+
+- 5.56mm Rifle Ammo (x24): 1 Copper Ingot + 2 Gunpowder + 1 Iron Ingot
+
+Installation
+
+- Download the .mcaddon file and open it to automatically import both the Behavior Pack and Resource Pack into Minecraft Bedrock.
+
+- Create or edit a world and activate Custom Guns Add-on under Behavior Packs (the Resource Pack will link automatically).
+
+- Load into your worldno experimental gameplay settings needed!

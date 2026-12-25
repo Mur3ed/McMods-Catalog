@@ -1,0 +1,23 @@
+A comprehensive teleportation system for Minecraft Bedrock Edition, built with the Script API. Designed for Realms and multiplayer servers.
+
+Features:
+
+- Player TP Requests Send teleport requests with `/bri:tpto <player>`. The target can accept (`/bri:tpac`) or decline (`/bri:tpds`). Requests expire after 1 minute 20 seconds with a queue system.
+
+- Home System Set your home with `/bri:sethome` and teleport back anytime with `/bri:home`.
+
+- Custom Waypoints Save up to 4 personal waypoints with `/bri:set <name>` and teleport to them with `/bri:tp <name>`.
+
+- Dimension Support Teleport between Overworld and Nether. The End is restricted for safety.
+
+- No Conflicts Uses the `bri:` namespace to avoid clashing with vanilla commands.
+
+Requirements:
+
+- Minecraft Bedrock 1.21.100+
+
+- Beta APIs experiment enabled
+
+Commands:
+
+`/bri:tpto` `/bri:tpac` `/bri:tpds` `/bri:sethome` `/bri:home` `/bri:set` `/bri:tp` `/bri:delwp` `/bri:wps` `/bri:tphelp`

@@ -1,0 +1,49 @@
+Survival Tweaks
+
+A lightweight survival quality-of-life add-on for Minecraft Bedrock 26.50+.
+
+Faster mining, smarter farming, and fewer chores, without changing the soul of vanilla survival. Script-only, no experiments needed, achievements stay enabled.
+
+Mining & Farming
+
+Tree Capitator: fell a whole tree with an axe, with saplings replanted from your inventory and leaves fading away fast.
+
+Vein Miner: mine whole ore veins with a pickaxe. Respects Silk Touch, Fortune and Unbreaking.
+
+Hoe Harvest: harvest connected mature crops and hay bales, with automatic replanting.
+
+Items go straight to your inventory.
+
+Crops grow 40% faster.
+
++60% ore generation in new chunks.
+
+Quality of Life
+
+Dynamic Light: torches, lanterns and more light up your surroundings while held.
+
+Offhand Torch: click in the air with a torch to move it to your offhand.
+
+Item Magnet: nearby drops fly to you (sneak to turn it off).
+
+Durability Alerts: warning and sound when tools or armor are about to break.
+
+Death Location: your coordinates are shown in chat after you respawn.
+
+World & Mobs
+
+Shorter nights and sleeping with 50% of players skips the night.
+
+No phantoms and creepers no longer destroy blocks (they still deal damage).
+
+Tamed wolves deal double damage and have double health.
+
+Enchanted Golden Apple recipe is back (8 gold blocks + 1 apple).
+
+Lodestone Chunkloader: each Lodestone keeps nearby chunks loaded (up to 10 per world).
+
+Notes
+
+Every feature can be turned on or off in config.js.
+
+Sleeping percentage and phantom spawning are changed through world rules, which stay set even if you remove the pack.

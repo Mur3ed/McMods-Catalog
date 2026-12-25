@@ -1,0 +1,153 @@
+Simple Script Editor Addon 1.0.0
+
+Add custom logic to your Minecraft world no need more commands, no need more mods, just simple scripts and make your function.
+
+## What is Simple Script Editor?
+
+Simple Script Editor is a Bedrock Edition behavior pack that lets you program your own custom logic directly inside your Minecraft world using a special **Script Block**. Place the block, open the editor, write your script and watch your world come alive.
+
+No external tools. No complicated setup. Just place, write, and run.
+
+## How It Works
+
+1. Get a Script Block using `/scriptevent simplescript:give`
+
+2. Place it anywhere in your world
+
+3. Right-click to open the editor
+
+4. Write your script using simple readable syntax
+
+5. Submit your script runs instantly
+
+The block changes color to show its current state:
+
+- **Default** no script loaded
+
+- **Green (Running)** script is active
+
+- **Red (Error)** something went wrong in your script
+
+## The 5 Core Concepts
+
+### Events
+
+Events are **triggers** they tell the script *when* to run. Every script starts with an event. Think of it as "listen for this moment."
+
+Examples: when a player breaks a block, joins the world, sends a chat message, dies, jumps, picks up an item, and 30+ more.
+
+on break block:
+
+on player join:
+
+on chat:
+
+on player die:
+
+### Filters
+
+Filters are **conditions that must be true** before actions run. They narrow down *who* or *what* triggers the script.
+
+Think of filters as "but only if..." they sit right below the event line and check things like block type, player gamemode, health level, tags, items in hand, and more.
+
+on break block:
+
+type = minecraft:diamond_ore
+
+gamemode = survival
+
+send message You found a diamond!
+
+### Actions
+
+Actions are **what actually happens** when the event fires and all filters pass. They are the effect the thing your script *does*.
+
+Actions can send messages, run commands, teleport players, give items, apply effects, play sounds, set scores, change weather, summon entities, and much more.
+
+on player join:
+
+send message Welcome {player}!
+
+effect give speed 30 2
+
+play sound random.levelup
+
+### Variables
+
+Variables are **temporary memory slots** that store values during a session. You can create, update, read, and delete them on the fly.
+
+Use them for counters, flags, combo trackers, or any value you want to remember and reuse. Variables are player-specific and reset on world reload.
+
+on hit entity:
+
+variable add combo 1
+
+send message Combo: {combo}
+
+### Conditions
+
+Conditions are **logic control structures** that let you build smarter scripts. They control the *flow* of your script branching, looping, waiting, and randomizing.
+
+Available structures: `if / else if / else`, `repeat`, `while`, `for each player`, `delay`, `cooldown`, `chance`, `switch / case`, `math set`, `random set`, `break`, `continue`.
+
+on chat:
+
+message = !heal
+
+if health below 10:
+
+set health 20
+
+send message Healed!
+
+else:
+
+send message You are already healthy.
+
+## Variables & Placeholders
+
+Use `{placeholders}` anywhere in messages, commands, or action values:
+
+| Placeholder | Description |
+
+|---|---|
+
+| `{player}` | Player's name |
+
+| `{x} {y} {z}` | Player's coordinates |
+
+| `{health}` | Current HP |
+
+| `{level}` | XP level |
+
+| `{gamemode}` | Current gamemode |
+
+| `{block}` | Block involved in event |
+
+| `{entity}` | Entity involved in event |
+
+| `{item}` | Item involved in event |
+
+| `{cause}` | Damage / death cause |
+
+| `{score:objective}` | Live scoreboard value |
+
+## Multi-Page Editor
+
+Scripts are split across **8 pages** of 100 lines each giving you up to **800 lines** of script per block. Use the slider at the bottom of the editor to navigate between pages.
+
+The editor shows live stats:
+
+Current Page: 1 | Total Pages: 8 | Filled Pages: 2 | Lines: 34 | Events: 5 | Selected Page: 1
+
+## Commands
+
+| Command | Description |
+
+/scriptevent simplescript:give` | Get a Script Block |
+
+/scriptevent simplescript:guide` | Get the Guide Book |
+
+## Guide Book
+
+A full in-game **Gu

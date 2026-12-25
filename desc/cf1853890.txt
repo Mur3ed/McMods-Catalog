@@ -1,0 +1,17 @@
+About the Addon
+
+Mine Block Spread is a fun and game-changing utility addon designed for Minecraft Bedrock Edition (1.26.50+). Whenever you mine or break a single block, it instantly triggers a chain reaction: 6 identical blocks will spread out in all directions (Up, Down, North, South, East, and West)!
+
+The center block where you mined will stay empty, while all surrounding target blocks (including air, liquids, and even Bedrock) will be overwritten with the exact same block type and its original states (like rotation, colors, or growth stages)!
+
+Features
+
+6-Directional Spread: Breaks 1 block \rightarrow Spreads 6 identical blocks instantly!
+
+Preserves Block States: Keeps block orientations, colors, and properties intact as much as possible.
+
+No Block Restrictions: Overwrites almost everything in its path, including liquids and bedrock.
+
+Lightweight & Smooth: Built using stable Script API v2 for modern Minecraft Bedrock versions (1.26.50+).
+
+No Experimental Toggle Needed: Works easily without turning on heavy experimental gameplay settings.

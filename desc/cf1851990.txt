@@ -1,0 +1,103 @@
+What it is
+
+SmartAI Companions adds AI players to Minecraft Bedrock that live in your world on their own. You can follow, command, befriend and even marry them.
+
+Survival and smarts
+
+- Daily life: bots gather, craft, mine, farm, cook, build houses and fight monsters. They gear up as they go.
+
+- Movement: they swim, path around obstacles and get themselves unstuck. They avoid lava, cliffs and other hazards.
+
+- Modes: a bot can follow you, stay put or roam freely.
+
+Personality and relationships
+
+- Memory: bots remember how you treat them. Affection grows with kindness and drops with insults.
+
+- Chat: they answer questions and follow orders in English or Russian, including love questions like "do you love me?".
+
+- Households: you can gather bots into a household where each has a home. They cuddle, sit together and form friendships and rivalries.
+
+- Lazy bots: they lounge in one favourite bed and only get up when given a job.
+
+- Standing up: jump three times to make a seated bot stand.
+
+Marriage
+
+Bots can marry you, another bot, or a character from another add-on. They craft and use rings (8 sticks make 2). Weddings are a visual ceremony, and bots remember them and talk sweetly to their spouse. A bot that gets turned down waits 10 minutes before trying again.
+
+Clothes and weather
+
+Over 240 clothing items give armour, and female bots prefer clothes over normal armour. Clothes help bots stay comfortable in extreme weather.
+
+Civilizations
+
+Bots can found kingdoms and cities, trade, handle diplomacy and go to war. Everything goes into a history you can read back.
+
+Compatibility
+
+The pack works alongside Cryptid, It Learns and Temperature Bar Lite.
+
+Commands
+
+Type these in chat with the !ai prefix. They also work as /ai.
+
+Basics
+
+- !ai help: shows the command list.
+
+- !ai list: lists your bots.
+
+- !ai spawn [name]: creates a bot.
+
+- !ai remove <name>: deletes a bot.
+
+Bot details
+
+- !ai info <name>: general details on a bot.
+
+- !ai personality <name>: shows one bot's character.
+
+- !ai memory <name>: shows what a bot remembers.
+
+- !ai friendship <name>: shows how a bot feels about you.
+
+- !ai personalities: every bot says its personality out loud.
+
+- !ai marriages: shows who is married to whom.
+
+- !ai roster: shows your household.
+
+Control
+
+- !ai team [name]: manages teams.
+
+- !ai behavior <name> [key value]: changes behaviour. The keys are pvp, afk, mode and talk.
+
+- !ai hire <employer> <mercenary> [minutes]: hires an ally for emeralds.
+
+- !ai remote: gives you a compass that opens a menu.
+
+- !ai gear [off|catchup|schedule]: sets how bots get equipment.
+
+- !ai deaths: lists recent bot deaths.
+
+- !ai debug [on|off]: turns diagnostics on or off.
+
+Civilization
+
+- !ai civilization, !ai kingdom, !ai city, !ai economy, !ai diplomacy, !ai war and !ai history.
+
+- !ai sell, !ai buy and !ai market handle trade.
+
+In game
+
+- Right-click a bot with an empty hand to start a proposal.
+
+WARNING needs Beta APIs and is still buggy recommended with cheats but you can do it in a normal survival world
+
+this took a lot of work thanks for any support
+
+WARNING
+
+SmartAI Companions includes optional clothing and skin overlay items for bots, such as everyday outfits, seasonal wear, swimwear and wedding outfits. All of them are non-sexual and meant for dressing characters. No overlay goes beyond bikini-level coverage, and the whole pack is built around friendship and companionship. The clothes also have a practical use: they give armour and help bots stay comfortable in hot and cold weather. This is a work in progress, and I'd love feedback on anything that looks off.

@@ -1,0 +1,103 @@
+Cataclysmic Arsenal & Orbital Strikes
+
+Big explosions for Minecraft Bedrock, built so your world survives them. Charges in three tiers, mega bombs, ICBMs, orbital strikes, 3D weapons, grenades, and bunkers to hide in.
+
+Every blast is applied in slices between ticks, at most 2000 blocks a tick, so the world keeps running. Blocks shadow each other, so a concrete wall really does protect what is behind it. All of the add-on's items are in two creative groups, Explosives and Equipment. No experiments needed.
+
+Mega bombs
+
+Place one, set the timer in its keypad form (10-60 s) and run.
+
+- Doomsday Device: flattens 10 chunks (radius 160) into a lens-shaped crater. Obsidian and magma form at its heart, with lava, fire, rubble and charcoal everywhere and long-lasting fallout.
+
+- Antimatter Bomb: cuts straight through bunker blocks.
+
+- MIRV Cluster Nuke: splits into 8 ICBM warheads that rain down 40-150 blocks around it.
+
+- Cobalt Bomb: fallout three times as wide that lasts 10 minutes.
+
+- Planetary Detonator: bores a shaft down to the bottom of the world, then sends rings of shock across the land.
+
+On Bedrock, nuclear blasts other than the Doomsday Device are capped at radius 96 (the script engine has less memory).
+
+Explosives in three tiers
+
+The Thermobaric Bomb, Singularity Charge, Incendiary Bomb, Suitcase Nuke, C4 and Proximity Mine each come in Mk I, Mk II (x1.5 radius) and Mk III (x2.2). The Mk III Suitcase Nuke is the Tsar H-Bomb.
+
+- Thermobaric, singularity and incendiary charges: set them off with redstone. They glow while armed.
+
+- C4: link it with the Remote Detonator, then set off every linked charge at once.
+
+- Proximity Mine: arms after 3 s and goes off when something steps close.
+
+Nuclear weapons and strikes
+
+- ICBM Silo: load an ICBM Warhead, choose the distance (up to 2000 blocks) and bearing in its form and launch.
+
+- Tactical Nuke Launcher: fires mini-nukes.
+
+- Deployable Mortar: shells, including a tactical nuke shell.
+
+- Orbital Designator: a red targeting laser, then a glowing beam from orbit that melts the ground into lava.
+
+- Kinetic Strike Beacon: a tungsten rod from space.
+
+- Satellite Swarm Strike: twelve cruise missiles on one area.
+
+Hand weapons and grenades
+
+- Weapons: the Quad Rocket Launcher, Siege Gauss Cannon, Orbital Designator and Tactical Nuke Launcher are held as 3D models. Sneak for a steadier aim.
+
+- Grenades stack to 16 and are thrown with a click:
+
+- Frag and Sticky explode;
+
+- Incendiary bursts into a pool of fire;
+
+- Smoke makes a thick cloud;
+
+- Flashbang blinds, but does no damage.
+
+Every blast leaves its mark
+
+- Fire and smoke. Our own fireball, smoke, ember, dust and ash particles, and a staged mushroom cloud for nuclear blasts.
+
+- The ground goes in batches. Smoke and dust hang over the breaking ground, and you hear it rumble and crumble as it goes.
+
+- Aftermath. Scorched ground, fire, rubble and charcoal are left behind the front. Once the blast is done, nothing is left floating.
+
+- Fallout. Nuclear blasts leave a radiation zone. Hazmat suits protect you and Iodine Pills help; the Geiger Counter clicks near it.
+
+Bunkers and protection
+
+- Reinforced Concrete (with slabs, stairs and walls), Blast Plating and Armored Glass all have blast resistance 1200.
+
+- Blast doors keep you safe.
+
+- Blast Suit takes less blast damage.
+
+- Hazmat Suit keeps radiation out.
+
+- Ear Defenders stop the ringing.
+
+- Early-Warning Radar lights up and sounds an alarm when a strike is coming.
+
+- Air-Raid Siren wails while powered.
+
+Server-friendly and safe
+
+Operators (players with the cataclysm_admin tag) get a settings form with /scriptevent cataclysm_arsenal:admin. It sets the block damage, the radius and block caps, the blocks per tick, operator-only heavy weapons, fallout and the screen effects.
+
+Languages
+
+English and Spanish.
+
+Requirements
+
+- Minecraft Bedrock (behavior pack and resource pack). No experiments needed.
+
+Also available for Minecraft Java (Fabric and NeoForge).
+
+License
+
+MIT. Made by Elthisboy.

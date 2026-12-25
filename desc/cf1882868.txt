@@ -1,0 +1,313 @@
+ANIMALS WORLD COMPLETE ADDON DESCRIPTION
+
+Animals World is a massive Minecraft Bedrock wildlife expansion featuring 200 real-world animal species, bringing an enormous variety of wildlife into Minecraft.
+
+The addon includes an extensive ecosystem of land animals, marine creatures, birds, reptiles, amphibians, and other wildlife.
+
+1. Animal Diversity
+
+The addon features 200 different animal species, including:
+
+Mammals
+
+- Lions
+
+- Tigers
+
+- Leopards
+
+- Jaguars
+
+- Cheetahs
+
+- Wolves
+
+- Foxes
+
+- Bears
+
+- Pandas
+
+- Elephants
+
+- Rhinoceroses
+
+- Hippopotamuses
+
+- Giraffes
+
+- Zebras
+
+- Gorillas
+
+- Chimpanzees
+
+- Kangaroos
+
+- Koalas
+
+- Deer
+
+- Moose
+
+- Camels
+
+- Otters
+
+- Raccoons
+
+- Sloths
+
+- Capybaras
+
+Marine Animals
+
+- Blue Whales
+
+- Humpback Whales
+
+- Orcas
+
+- Dolphins
+
+- Beluga Whales
+
+- Narwhals
+
+- Seals
+
+- Walruses
+
+- Sharks
+
+- Manta Rays
+
+- Stingrays
+
+- Octopuses
+
+- Squids
+
+- Jellyfish
+
+- Sea Turtles
+
+- Swordfish
+
+Birds
+
+- Eagles
+
+- Falcons
+
+- Owls
+
+- Ravens
+
+- Macaws
+
+- Toucans
+
+- Flamingos
+
+- Penguins
+
+- Ostriches
+
+- Peacocks
+
+- Swans
+
+- Ducks
+
+- Pelicans
+
+- Hummingbirds
+
+Reptiles and Amphibians
+
+- Crocodiles
+
+- Alligators
+
+- Komodo Dragons
+
+- Iguanas
+
+- Chameleons
+
+- Cobras
+
+- Pythons
+
+- Anacondas
+
+- Turtles
+
+- Tortoises
+
+- Frogs
+
+- Salamanders
+
+The addon also includes numerous other animal species.
+
+2. Individual 3D Animal Models
+
+Every animal has its own custom 3D geometry model.
+
+The addon contains:
+
+- 200 individual geometry files.
+
+- 200 individual animal textures.
+
+- Different body proportions.
+
+- Individual anatomical structures.
+
+- Separate model bones.
+
+- Species-specific appearances.
+
+Animals have their own shapes, sizes, body structures, heads, legs, tails, wings, fins, and other anatomical features.
+
+3. Animal Animations
+
+The addon contains 200 individual animation files.
+
+Its animation systems include:
+
+- Walking animations.
+
+- Running animations.
+
+- Idle animations.
+
+- Swimming animations.
+
+- Flying animations.
+
+- Body movement.
+
+- Head movement.
+
+- Tail movement.
+
+- Wing movement.
+
+- Movement-based animations.
+
+Different animals have different animation configurations depending on their anatomy and movement style.
+
+4. Animal Intelligence and AI
+
+Animals have different AI behaviors depending on their species.
+
+The addon includes:
+
+- Random walking.
+
+- Random looking.
+
+- Looking at nearby players.
+
+- Following and avoiding other entities.
+
+- Panic behavior.
+
+- Melee attacks.
+
+- Swimming behavior.
+
+- Flying behavior.
+
+- Floating.
+
+- Environmental interactions.
+
+- Feeding behavior.
+
+- Temptation behavior.
+
+Different animals have different personalities and behavior configurations.
+
+Predators, prey, herbivores, aquatic animals, and flying animals do not all behave identically.
+
+5. Animal Life Cycle
+
+The addon includes animal breeding and aging systems.
+
+Features include:
+
+- Baby animals.
+
+- Adult animals.
+
+- Age progression.
+
+- Growing-up events.
+
+- Breeding configurations.
+
+- Food-based breeding.
+
+- Baby spawning.
+
+- Individual feeding configurations.
+
+- Animal-specific ageable behavior.
+
+The addon contains ageable and breedable configurations across its 200 animals.
+
+6. Natural Wildlife Spawning
+
+All 200 animals have individual natural spawning configurations.
+
+The spawning system includes:
+
+- Biome restrictions.
+
+- Environmental filters.
+
+- Surface spawning.
+
+- Water spawning.
+
+- Brightness conditions.
+
+- Individual spawn weights.
+
+- Group spawning.
+
+- Different herd sizes.
+
+- Species-specific spawning conditions.
+
+Animals can naturally appear in appropriate environments according to their configured spawning rules.
+
+7. Individual Loot Systems
+
+The addon contains 200 individual loot table files.
+
+Each animal has its own loot configuration, alongside its own death and gameplay-related entity components.
+
+8. Addon Architecture
+
+The addon is divided into two main packs.
+
+WildlifeBehavior
+
+- Animal AI.
+
+- Entity configurations.
+
+- Natural spawning.
+
+- Loot tables.
+
+- Health and movement.
+
+- Breeding.
+
+- Age progres

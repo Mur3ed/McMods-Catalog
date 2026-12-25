@@ -1,0 +1,11 @@
+Description
+
+Shields are extremely useful to have, but after awhile it gets really annoying to have to loose almost 1/4 of the screen. This addon is here to solve this issue!
+
+By shrinking the shield base texture (not including the handle, its still the same size) by a couple pixels, the shield now looks significantly smaller and takes up less space! The first person view of the shield has also been shifted down even further.
+
+See the following comparisons (vanilla on left, modded on right):
+
+Note 1: This mod shifts the 3rd person position of the shield slighly to fix the misalignment bug in MCPE-185151
+
+Note 2: Due to bug MCPE-171470, shield banner patterns don't show as the geometry of this shield is has been modified to be smaller. Hopefully this will be fixed in a future update.

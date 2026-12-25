@@ -1,0 +1,87 @@
+ExtraBiomes, A Minecraft biome mod for Java and Bedrock
+
+ExtraBiomes is a world generation mod and addon for Minecraft Java and Bedrock Edition. It adds 26 new biomes to the overworld, with the mobs, blocks and structures to fill them, from burnt forests and jellyfish-filled oceans to a floating Sky City above the mountains.
+
+Read the ExtraBiomes wiki for biomes, mobs, blocks and recipes. A move to wiki.gg is planned, to make it easier for people to edit.
+
+What's in it
+
+- 26 new overworld biomes, plus new cave biomes
+
+- The Sky City, floating above the mountains
+
+- New mobs, from rideable Puckoos to piranhas and harpies
+
+- Around 100 new blocks and 30+ items, including three wood sets
+
+- PBR textures on Bedrock, ready for RTX resource packs and the new shader system
+
+Requirements
+
+Java
+
+- Minecraft: 1.20.1, 1.20.2, 1.20.4, 1.20.6, 1.21.1, 1.21.3, 1.21.4, 1.21.5, 1.21.8, 1.21.10, 1.21.11, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1
+
+- Loaders: Fabric, NeoForge (1.20.2 and up) or Forge (1.20.1 and 1.20.2 only)
+
+- Dependencies: Architectury API, TerraBlender and GeckoLib
+
+You can also compile it from source by cloning the GitHub repo.
+
+Bedrock
+
+Turn on these experiments:
+
+Overworld Surface Biomes
+
+Cold Mesa
+
+Ever wondered what would happen to a mesa biome over the winter? Well, this is it, the frozen mesa, and it is just that, in most ways, it is very similar to the regular mesa, just in a cooler climate, and also the underground mesa generates here.
+
+Cold Mesa Plateau
+
+These frozen mountain biomes were once mesa plateaus, but as glacial erosion wore them down they became stunning peaks.
+
+Cold Mesa Bryce
+
+Also like the frozen mesa plateau, this is a variant of the frozen mesa, but instead of being a big flat hill, this is essentially the regular frozen mesa, but with the Bryce pillars.
+
+Desert Bryce
+
+A desert biome with towering Bryce pillars.
+
+Deep Dark Forest
+
+The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
+
+Jungle Marsh
+
+The jungle marsh is a swamp-like biome found inside jungles. Mushrooms, and swamp trees will spawn here, as well as tiny jungle trees in shallow areas, tree stumps below the water level and lots of piranhas spawn here, so watch out in the water!
+
+Jungle Pillars
+
+This biome is a jungle with gigantic pillars of stone shooting up through the skyline.
+
+Lush Mesa
+
+When a mesa becomes humid enough to support a jungle biome, a jungle can start to spread over the mesa to form a lush mesa. In this biome, there is a lower section where a jungle spawns; however, at higher levels, it is still too dry for a jungle to spread.
+
+Lush Mesa Bryce
+
+The lush mesa Bryce is one of my favourite biomes so far in ExtraBiomes, it is very similar to the regular lush mesa; however, this has the Bryce pillars from mesa Bryce biomes, as well as lots of little lakes throughout the biome, which look really nice!
+
+Floating Jungle
+
+The floating jungle is a jungle biome found at the tallest peaks of the world, and above those peaks the jungle floats: sky islands of grass and stone hang in the air with vines, roots and waterfalls trailing from their undersides, wisps of cloud drifting beneath them. Some islands are joined by giant log canopy bridges, and on the rarest archipelagos an overgrown ruin holds a chest of loot.
+
+Fungle Jungle
+
+The fungal jungle emerges when a jungle meets a Mushroom Island, with patches of mycelium spread across the ground letting hoppleshrooms and mushrooms live here, and the dense jungle around their clearings contains large numbers of new mushrooms.
+
+Future Desert
+
+The future desert is a rare custom desert biome with white concrete being used as sand with little futuristic trees. This biome was the first biome added before I was even planning to make it into what ExtraBiomes is today. since initially adding this biome, it now has a circuit board like pattern on the floor and custom desert temples now spawn here.
+
+Glacier
+
+The glacier is an extremely deep block of ice stretching from the top of

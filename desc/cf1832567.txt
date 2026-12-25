@@ -1,0 +1,42 @@
+Turn Bedrock survival into a full RPG adventure. Roll a random origin on your first spawn and master its kit 15 completely unique character origins, each with 4 signature abilities, a branching skill tree, and its own playstyle.
+
+Features
+
+15 Unique Origins
+Fireborn, Waterborn, Shadow, Frostborn, Earthborn, Lightning, Beast, Windwalker, Specter, Angel, Demon, Titan, Symbiote, Chaos, and the legendary Demigod (5% spawn rate). Origins roll randomly with weighted odds use /sr:chance to see your chances.
+
+60 Unique Abilities
+Every origin has 4 ability slots: Basic (click), Movement (double-click), Secondary (sneak + click), and Ultimate (sneak + double-click, 60130 s cooldown). Each ability has its own mana cost, cooldown, visual effects, and cinematic cast moment.
+
+Skill Trees
+Earn Essence by fighting and spend it on branching skill trees 3 paths per ability with 3 upgrade tiers each, plus a universal Progression tree. Re-spec anytime with a Nether Star.
+
+Trust System
+Manage trusted allies with /sr:trust. Friendly-fire protection keeps your abilities from hitting friends, with per-ability ally/foe splits.
+
+4 Languages
+English, Czech, German, and French. The UI auto-detects your language on first spawn.
+
+Slash Commands
+Native /sr: commands with tab autocomplete: /sr:menu, /sr:skilltree, /sr:vieworigin, /sr:chance, /sr:trust, /sr:help, and admin commands such as /sr:setorigin and /sr:give_essence. Legacy /scriptevent commands still work.
+
+How to Play
+
+1. Create a new world and enable both packs (Behavior + Resource).
+2. Enable Beta APIs and Holiday Creator Features in world settings.
+3. Spawn in pick your language, then your origin rolls automatically.
+4. Pick up your Ability Trigger from your inventory.
+5. Click for Basic, double-click for Movement, sneak combos for Secondary and Ultimate.
+6. Craft a Menu Book (1 dirt block) to open the full UI.
+
+Requirements
+
+Minecraft Bedrock Edition 1.21.100 or newer. Beta APIs and Holiday Creator Features must be enabled in world settings. Works on mobile, PC, and console, including Realms.
+
+Compatibility
+
+Designed for Minecraft Bedrock 1.21.100+. This is a content-heavy scripting add-on: larger servers may want to tune the per-player particle level with /sr:particle_set.
+
+Changelog v1.0.0
+
+Initial SepWorks release: origin-based RPG system with 15 origins, 60 abilities, branching skill trees, trust system, 4 languages, and slash commands. Mana capacity raised to 180 and mana regeneration raised to 7 per second.

@@ -1,0 +1,89 @@
+Aoki Mob Enhance
+
+Monsters get levels and traits. The more you fight, the more dangerous your world becomes for Minecraft: Bedrock Edition.
+
+English version available (new in 1.2.0). Download the file ending in _EN for English, or _JP for Japanese. Use only one of them in a world.
+
+Update Log
+
+ver1.3.0
+
+ver1.3.0
+
+- Settings commands: change how Danger rises and falls, how strong monsters get, and more, without editing files. Type /aoki_mob:status to see every setting (see "Commands" below)
+
+- Opposite traits no longer appear on the same monster (Gravity / Low Gravity, Repelling / Pulling, Homing Shot / Grenade)
+
+- A monster can have only one Tier 8 trait
+
+- Monsters created by Split, Summoner or Vengeful no longer get traits that create more monsters (Split, Summoner, Vengeful)
+
+- Higher trait levels now use more of a monster's trait budget, so some monsters get a few strong traits and others get many weak ones. Budgets were raised to match. Kill points are the same as before
+
+- Monsters at Lv100 and above always have traits
+
+- Name tags now show the monster's name and each trait's level (e.g. "Zombie Lv.110" / "Fiery 1, Freezing 3"). Names are shown for vanilla monsters and Magic Sword monsters
+
+- Lighter: trait effects (Regenerate, auras, Invisible and more) now run only for monsters within 40 blocks of a player. Monsters farther away start again when you get close
+
+ver1.2.0
+
+- English version: the add-on now comes in two files, Japanese (JP) and English (EN)
+
+- Killer Aura and Doom Herald now grow with the monster's level (gentler early, still dangerous late)
+
+- Mirror Shell: reflected damage is capped by the monster's level
+
+- Grenade: the explosion no longer gets bigger on higher-tier monsters
+
+- Spell traits: Spell Bolt, Grand Spell and Forbidden Spell damage adjusted
+
+- Protection and Speedy come back a while after being removed (for example by Magic Sword's Dispel)
+
+- Fixed on-hit traits (Growth, XP Leech, Doom Herald, Ragnarok and more) triggering on every tick of a spell. They now trigger only on melee and projectile hits
+
+- Fixed Time Warp replacing a stronger Speed effect
+
+ver1.1.0
+
+- Biome Danger: where a monster spawns now matters. Dangerous biomes like the Deep Dark, Basalt Deltas and Pale Garden spawn higher-level monsters. The Book shows the biome bonus where you stand
+
+- 6 new spell traits (only when Magic Sword: Spells & Elements is also installed): Spell Bolt, Hex, Mana Leech, Healing Spell, Grand Spell and Forbidden Spell. Monsters cast spells of their element
+
+- Killer Aura, Doom Herald and Mirror Shell damage now works better together with other add-ons
+
+ver1.0.0
+
+- First release
+
+Features
+
+World Danger
+
+- Your world has a Danger value (01000) shared by everyone in it
+
+- Every monster you kill adds kill points. Every 20 points raises Danger by 1. Monsters with stronger traits give more points
+
+- Visiting the Nether and the End for the first time adds +10 Danger each
+
+- Defeating the Wither (+5) or the Ender Dragon (+10) raises Danger
+
+- Dying lowers Danger: you lose half of what you gained since your last death (up to 10 Danger per death)
+
+- Use a Book to see the current Danger, the distance bonus, the biome bonus and the dimension multiplier
+
+- All of these can be changed with the settings commands (new in 1.3.0): lock Danger, set a cap, make it rise faster or slower, turn off the death penalty, and more
+
+Monster Levels
+
+- Every hostile mob spawns with a level. Its name, level and traits are shown above its head (e.g. "Zombie Lv.110" / "Fiery 1, Freezing 3")
+
+- The level is based on Danger, how far you are from the world origin, the biome, and the dimension (Nether 1.2, End 1.5)
+
+- Higher levels mean much more HP and damage (up to about 420 HP and 60 damage at Lv1000), plus more movement speed
+
+- Higher-level mobs wear armor and carry weapons more often, from leather and wood up to netherite. They almost never drop them
+
+Biome Danger (new in 1.1.0)
+
+- Each biome adds a bonus to the Danger used for spawn

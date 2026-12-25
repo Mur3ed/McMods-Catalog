@@ -1,0 +1,49 @@
+Description
+
+How to do trade?
+
+Part 1: Command Guide
+
+(Command Guide)
+
+Description:
+
+Everything you need to start and manage a trade.
+
+/trade:trade [player]: Sends a trade request. Leave it empty to open the player list.
+
+/trade:close: Cancels your current trade or trade request.
+
+/trade:check: Shows which inventory items can be traded, and why others can't.
+
+/trade:help: Shows how to use the addon in chat.
+
+Clock Shortcut: Sneak and use a Clock to open the player list or your trade menu.
+
+How to trade: Add items, both players press Accept, then the 10-second countdown swaps them.
+
+What's happend if i open trading menu ?
+
+What is the feature ?
+
+Part 2: Feature List
+
+(Feature List)
+
+Description:
+
+Players Trade lets two players swap items safely, without dropping anything on the ground.
+
+Secure Trading: Nothing moves until both players review the offers and press Accept.
+
+Trade Countdown: After both players accept, a 10-second countdown starts. Either player can cancel it.
+
+Item Integrity: Items are moved, not replaced, so enchantments, durability, lore and potion effects are kept.
+
+Scam Protection: Changing an offer resets both accepts, and renamed items are clearly flagged.
+
+Safe Rollback: If a swap fails, every item is put back, with no loss and no duplicates.
+
+Easy To Start: Use /trade:trade or sneak while holding a Clock to send a request.
+
+Requires Minecraft Bedrock 1.21.100 or newe

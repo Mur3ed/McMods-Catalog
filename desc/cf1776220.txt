@@ -1,0 +1,27 @@
+God Larp Wither Spoon Addon
+
+The Spoon Has Become a Weapon. Nothing Can Escape It.
+
+Introducing the "God Larp Wither Spoon", an addon featuring a mysterious and extremely persistent entity capable of launching spoons at its targets while continuously damaging anything unfortunate enough to encounter it.
+
+But don't think you can simply get rid of it.
+
+Features
+
+Spoon Shooter: The Witherspoon shoots spoons as projectiles to attack its targets.
+
+Continuous Damage: Anything caught by its abilities receives repeated damage over time.
+
+Teleportation Ability: Its spoon shooters can teleport almost anything, with specific exceptions.
+
+Persistent Entity: Removing it using `remove()` or teleporting it to the Stripe Lands won't permanently get rid of it. It will come back.
+
+Special Exceptions: The spoon shooters will not teleport the Witherspoon itself or the player.
+
+Beware of the Spoon Shooters
+
+The spoon shooters are not just ordinary projectiles. They have their own teleportation behavior, making them an additional threat to anything around them.
+
+Can You Escape the Witherspoon
+
+Probably not

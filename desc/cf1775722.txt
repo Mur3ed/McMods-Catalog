@@ -1,0 +1,99 @@
+# Useful Plus
+
+A big pack of quality-of-life tools, skills, items and mob powers for **Minecraft Bedrock Edition**. Everything is controlled from the **Gear** item, and **every feature starts turned OFF**: you choose what you want.
+
+**Made by VoxelbyteMC Version 1.1.0**
+
+Version 1.1.0 will be released very soon.
+
+> **Important:** like any behavior pack, this addon disables achievements in the world where it is activated. This is a Minecraft limitation. If you care about achievements, use it in a separate world.
+
+---
+
+## Support the project
+
+If you like this addon, please help me by visiting this link. It costs you nothing and really helps me keep making addons:
+
+Help Me
+
+---
+
+## Getting started
+
+1. Open the `.mcaddon` file (Minecraft imports both packs).
+
+2. Activate the **Behavior Pack** and the **Resource Pack** in your world.
+
+3. Craft the **Gear**: 5 iron ingots in an X. It is never lost on death (`/scriptevent uv:gear` gives you a new one).
+
+4. Right-click the Gear and turn on only what you want.
+
+---
+
+## The Gear menu (all OFF by default)
+
+** Quick**
+
+- **Treecapitator**: chop one log, the whole tree falls (axe; sneak = normal chop).
+
+- **Vein Miner**: sneak + pickaxe breaks the whole ore vein.
+
+- **Auto-Smelt**: ores drop smelted. **AutoCook**: mob meat drops cooked.
+
+- **Auto-Replant Saplings**: the right sapling goes back after chopping.
+
+- **Auto-Shear**: shears + sneak cuts all connected leaves.
+
+** Farming**
+
+- **Auto-Replant Crops**: harvest with a hoe and the crop is replanted.
+
+- **Scythe Mode**: a hoe harvests all mature crops in 5x5 (and replants them if Auto-Replant Crops is on).
+
+- **Auto-Fertilize**: hold bone meal and sneak to fertilize crops and grass in 5x5 around you. Uses 1 bone meal.
+
+** Inventory**
+
+- **Auto-Replenish Blocks**, **Auto-Replace Tools**, **AutoTool**
+
+- **Auto Eat** (eats when 3+ drumsticks are missing, uses your food), **Auto Totem**, **Auto Armor**
+
+** Survival**
+
+- **Auto MLG** (water bucket, cobweb, slime, honey or hay; one method per fall, the item comes back)
+
+- **AutoTorch**, **DeathCompass**, **DeathChest** (only the items from your death go into the chest)
+
+- **Anvil Repair**: right-click a damaged anvil with an iron ingot.
+
+** Xray tab**: turn Xray on/off, pick the radius (up to **20 blocks**) and choose which ores are shown (coal, iron, copper, gold, redstone, lapis, diamond, emerald, quartz, nether gold, ancient debris). Ores show as bright icons that are visible through walls.
+
+** Tools tab**: Excavator area (3x3 / 5x5) and the Block Counter.
+
+** AutoClean**: pick an item and delete all of it from your inventory.
+
+---
+
+## Items and recipes
+
+| Item | What it does | Recipe |
+
+|---|---|---|
+
+| **Excavator** | Pickaxe that breaks 3x3 or 5x5 (sneak = one block) | `_ Iron Block _ / _ Stick _ / _ Stick _` |
+
+| **Silk Spawner Pickaxe** | Collects mob spawners | `_ Diamond Pickaxe _ / _ Sticky Piston _` |
+
+| **Phaxel** | Pickaxe + axe + shovel + hoe in one. 2132 durability and faster than netherite. Right-click: till, strip logs, make paths (sneak) | Shapeless: iron pickaxe + diamond sword + stone axe + copper hoe |
+
+| **Portable Backpack** | A real 27-slot inventory (see below) | `L _ L / L Chest L / L L L` (L = leather) |
+
+| **Waypoint** | Save places with names and teleport to them (your own list, with sounds and particles) | `_ I _ / I Ender Pearl I / _ I _` (I = iron ingot) |
+
+| **Egg Again** | Right-click a mob to turn it into a spawn egg (1 use). Not for the Ender Dragon or villagers | `J J J / J Composter J / J Stonecutter J` (J = iron bars) |
+
+| **Block Counter** | Counts blocks placed and broken on the action bar. Resets every time it is turned on | `P P P / P Observer P / P Music Disc P` (P = glass pane) |
+
+| **Porter Gloves** | Pick up a whole chest or barrel with everything inside, carry it, and put it down | `L _ L / L I L / I _ I` (L = leather, I = iron ingot) |
+
+| **Structure Compass** | Choose a structure and the nearest one is searched | `_ Eye of Ender _ / I Compa

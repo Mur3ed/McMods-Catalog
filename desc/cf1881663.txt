@@ -1,0 +1,15 @@
+Line of Sight Crosshair is a lightweight Minecraft Bedrock resource pack that customizes the crosshair and HUD elements for clearer aiming feedback during gameplay.
+
+Features:
+
+- Custom crosshair and HUD textures (crosshair_normal, crosshair_hit, crosshair_corners, and icons.png) paired with custom UI layouts (ui/crosshair/main.json and ui/hud_screen.json).
+
+- Client-side .mcpack resource pack with no behavior pack required.
+
+Gameplay impact:
+
+- Makes aiming and target alignment easier to read at a glance without cluttering the screen.
+
+- Place near the top of your active Resource Packs list if another UI or HUD pack overrides the sam
+
+e files.

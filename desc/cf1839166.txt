@@ -1,0 +1,55 @@
+Moon's NightVision
+
+Permanent night vision (fullbright) on every graphics setting and device.
+
+Caves, nights and ocean depths are no longer dark. Join your world and it activates automatically.
+
+Features
+
+- Automatic, permanent night vision as soon as you join
+
+- Comes back after death, respawn and dimension changes
+
+- Restored within 5 seconds if something removes it (for example, drinking milk)
+
+- Extremely lightweight: one small script, a simple check every 5 seconds, no extra assets
+
+- No particles and no flickering (the effect is applied with its maximum duration)
+
+- No configuration needed
+
+- Achievement-friendly: tested on 1.26.70, where achievements stay enabled
+
+- Stable Script API only. No experiments and no cheats required
+
+Installation
+
+- Open the .mcaddon file. Minecraft imports both packs automatically.
+
+- Edit your world and activate Moon's NightVision [BP] under Behavior Packs (the Resource Pack activates with it).
+
+- Join the world. That's it!
+
+Realms and servers: the packs must be added to the world.
+
+Compatibility
+
+Minecraft Bedrock 1.21.90 and newer (including 1.26.x). Windows, Android, iOS and consoles.
+
+FAQ
+
+Do I need to enable experiments or cheats? No. Will it flicker? No, the effect uses the maximum duration and is refreshed long before it ends. Does it conflict with other packs? No. It does not change any vanilla files. How do I turn it off? Deactivate the pack in your world settings. Drink milk to clear any remaining effect.
+
+Achievement-Friendly
+
+Moon's NightVision is built to be achievement-friendly. It uses only the stable Script API, needs no experiments and no cheats, and is packaged as a proper add-on.
+
+- Minecraft Bedrock 1.26.70: Achievements are not disabled. This version has been tested, and achievements keep working while the pack is active.
+
+- Other versions: To be fully honest, Mojang has changed how achievements work with behavior packs over time, so on some other versions achievements may be disabled in worlds that use this pack. If achievements matter to you, test it in a separate world first.
+
+Changelog
+
+1.0.0: First release.
+
+Created by moonsifir

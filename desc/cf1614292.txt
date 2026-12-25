@@ -1,0 +1,39 @@
+DonutSMPTools [26.1+]
+
+A Minecraft Bedrock script addon for your world or realm featuring Amethyst tools with 3x3 mining, tree chopping, 5x5 soil tilling, 24-hour self-destruct timers, and custom give commands.
+
+Features
+
+- Amethyst Toolkit Pre-enchanted netherite tools (Efficiency V, Unbreaking III, Mending I) with lore and live countdowns.
+
+- 3x3 Drill & Excavator Breaks a 3x3 area based on your view plane, with soil/dirt filtering on the shovel.
+
+- Tree Chopper Clears connected wood blocks up to 160 logs per chop.
+
+- 5x5 Soil Plow Tills nearby dirt and grass patches into farmland on right-click.
+
+- Sound Feedback Plays hit.amethyst_block (pitch 1.62.0, volume 1.2) on mining/chopping/tilling, random.orb (pitch 1.5, volume 0.8) when tools are given, and random.fizz (pitch 0.9, volume 1.0) on self-destruct (tried my best tuning them, though Bedrock sound support can still be finicky).
+
+- 24-Hour Self-Destruct Tracks expiry via dynamic properties, updates tool lore on sync, and removes expired items.
+
+- Custom Commands Operator commands to give individual tools or the full kit to yourself or target players.
+
+Commands
+
+- /donutsmptools:drill [target] Gives the Amethyst Pickaxe.
+
+- /donutsmptools:excavator [target] Gives the Amethyst Shovel.
+
+- /donutsmptools:treechopper [target] Gives the Amethyst Axe.
+
+- /donutsmptools:plow [target] Gives the Amethyst Hoe.
+
+- /donutsmptools:toolkit [target] Gives all four Amethyst tools at once.
+
+How to Use
+
+- Enable Beta APIs on your world or realm and load the pack.
+
+- Run /donutsmptools:toolkit (or an individual tool command) as an operator to hand out tools.
+
+- Have fun with itdrop suggestions or bug reports in the comments and I'll patch them fast.

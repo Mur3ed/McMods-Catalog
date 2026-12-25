@@ -1,0 +1,35 @@
+OptiMax (previously Alpha's Optimizer) is a lightweight performance and FPS optimization resource pack designed to deliver smoother, more stable gameplay across a wide range of devices, from budget phones to high-end PCs.
+
+Instead of completely changing how Minecraft looks, it focuses on reducing unnecessary visual workload. Particles are optimized, animated textures are simplified, fog is adjusted, and optional visual elements are removed to help reduce rendering demands.
+
+With 16 different performance configurations, you can customize your experience depending on your device and preferences. Whether you want to preserve Minecraft's familiar appearance or prioritize maximum performance, OptiMax gives you the flexibility to choose.
+
+Features
+
+16 Performance Configurations - Choose from 16 different combinations of render distance, sky visibility, particle settings and liquid optimization. Mix and match the available options to find the right balance between visual quality and performance.
+
+Two Render Distance Options - Choose between Normal Render Distance and Low Render Distance. Normal keeps the regular Minecraft fog behavior, while Low uses custom short-range fog to reduce how far the environment remains visible. The default air fog fades out at approximately 32 blocks.
+
+Two Sky Options - Select Better Sky to keep the sun and moon for a more familiar Minecraft experience, or Optimized Sky to remove the visible sun, moon and clouds for a cleaner and more minimal appearance.
+
+Two Particle Options - Choose between Important Particles Only and No Particles. Important Particles Only keeps selected gameplay effects while removing many unnecessary particle effects. No Particles provides a more aggressively simplified experience by disabling the selected particle systems.
+
+Optimized Liquid - An optional configuration that replaces water and lava textures with extremely lightweight 1x1 textures. This significantly simplifies their appearance and reduces texture complexity.
+
+Frozen Animated Textures - 77 animated texture entries are reduced to a single frame. This includes water, lava, kelp, seagrass, bubble columns, portals, sea lanterns, campfires, lanterns, command blocks, sculk-related textures and various other animated blocks. This helps reduce unnecessary texture animation workload.
+
+Custom Short-Range Fog - Low Render Distance includes custom fog definitions for different environments, including the Overworld default, Nether biomes and The End. This creates a shorter viewing distance without requiring you to change your world's settings.
+
+Reduced Particle Workload - Multiple particle systems are modified or removed depending on your selected configuration. This includes various visual effects from gameplay, environmental interactions, mobs and other particle emitters.
+
+Optimized Visual Elements - Several visual assets, including sky textures, weather textures and particle textures, are simplified or removed depending on your selected configuration.
+
+Full Grass Textures - Includes full grass textures from Bedrock Tweaks, providing a consistent grass appearance on block sides.
+
+Lightweight Block Textures - Includes selected optimized block textures and visual adjustments to help maintain a lightweight resource pack.
+
+Vibrant Visuals Performance Optimization - OptiMax is designed to help reduce unnecessary visual workload through its particle, animation, fog and texture optimizations. This gives you additional options for balancing performance and visual quality when playing with Vibrant Visuals enabled. You don't necessarily have to turn off Vibrant Visuals to use OptiMax. Choose the performance configuration that best suits your device and keep the enhanced graphical experience if your hardware can handle it.
+
+Actual performance improvements depend on your device, graphics settings, world complexity and other running applications. These results are from a particular gameplay test and are not a guaranteed FPS increase.
+
+Best Fo

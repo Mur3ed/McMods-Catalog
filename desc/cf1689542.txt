@@ -1,0 +1,57 @@
+About
+
+Place your last torch and the next matching stack moves straight into the same hotbar slot.
+
+Auto Hotbar Refill works with stackable items in Minecraft Bedrock. Keep spare blocks, food or torches in your main inventory. The rest of your hotbar stays in place.
+
+Features
+
+- Automatic hotbar refills replaces a selected stack as soon as its slot becomes empty.
+
+- Works with everyday items supports stackable blocks, torches, food, projectiles, and other consumable items.
+
+- Exact stack matching respects custom item data and only chooses a stack that can genuinely combine with the item that ran out.
+
+- Stable hotbar layout refills the same slot without rearranging the rest of the hotbar.
+
+- Inventory-safe sourcing takes replacements from the main inventory and leaves other hotbar slots untouched.
+
+- Multiplayer friendly tracks each player's selected slot independently.
+
+- Lightweight no menus, commands, custom items, recipes, or visual changes.
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate the Auto Hotbar Refill Behavior Pack for your world.
+
+- Keep matching stacks in the main inventory below your hotbar.
+
+- Select and use a hotbar stack normally. When it runs out, the matching inventory stack moves into that slot.
+
+Notes
+
+- Only stackable items with a matching stack in the main inventory can be refilled.
+
+- Items already assigned to another hotbar slot are not moved.
+
+- A slot is refilled only after its current stack becomes completely empty.
+
+- No experimental toggles are required.
+
+Languages
+
+Behavior pack name and description are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French and German.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.30 or newer
+
+- Auto Hotbar Refill Behavior Pack must be active
+
+- No Resource Pack or external add-on dependency required
+
+Related add-on
+
+Back at base, Quick Chests Deposit moves matching supplies into your storage chests.

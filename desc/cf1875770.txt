@@ -1,0 +1,61 @@
+Workstations in vanilla sit still while they work. A furnace full of ore looks the same as an empty one, and a brewing stand gives no hint it's doing anything. This add-on makes them look and sound busy. It is the Bedrock Edition add-on of the Busy Workshops mod for Java Edition.
+
+Bedrock Edition: a loom, grindstone, smithing table, stonecutter, anvil and crafting table, idle and in use.
+
+What each one does
+
+- Furnace, smoker, blast furnace (while lit): smoke from the top, embers popping out of the fire, a warm glow in front and a quiet crackle. The smoker gives off thick pale smoke, the blast furnace dark smoke with sparks.
+
+- Brewing stand (while brewing): the bottles bubble and steam.
+
+- Anvil: sparks when you repair, rename or combine.
+
+- Grindstone: a spray of sparks off the wheel.
+
+- Stonecutter: chips and dust in the colour of the stone being cut.
+
+- Enchanting table: when you enchant, glyphs rush in from the bookshelves all at once, motes of light rise from the book and it chimes.
+
+- Crafting table: wood shavings and sawdust when you craft.
+
+- Cartography table: scraps of paper and specks of ink.
+
+- Fletching table: feathers and flint chips.
+
+- Smithing table: the new piece gets quenched, with a hiss of steam and white-hot sparks.
+
+- Loom: loose threads in the colour of your dye, and wool lint in the air.
+
+Only workstations within 24 blocks of a player get effects, at most 16 at a time.
+
+Different from the Java version
+
+- Bedrock gives add-ons no event for "item crafted" or "item repaired". The workstation effects start when, after you open a workstation, you get a new item or pay XP. Mostly it looks the same, but now and then an effect can come a moment late.
+
+- No effects for villagers working at their job sites, and none for the barrel.
+
+- No config file. Switch it off and on with /scriptevent busy_workshops:off and /scriptevent busy_workshops:on.
+
+How to use it
+
+- Open the .mcaddon file and Minecraft imports it. In the world settings, turn on the Busy Workshops behavior pack. Its resource pack is added with it.
+
+- No experimental toggles needed. It uses the stable Script API.
+
+- Blocks work exactly as in vanilla. Only what you see and hear changes.
+
+- On a world you host, players who join get the packs automatically.
+
+Compatibility
+
+It doesn't replace any vanilla files, so it works next to other add-ons.
+
+Versions
+
+Minecraft Bedrock 1.21.90 or newer. Tested on 1.26.70.
+
+Modpacks: go ahead.
+
+Community
+
+Questions, bug reports and ideas: join the Discord.

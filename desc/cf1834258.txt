@@ -1,0 +1,33 @@
+Deepglow: glowing ores for vanilla Minecraft
+
+Deepglow keeps Minecraft looking vanilla but makes ores shine in the dark. It does not change the sky, sun, moon, clouds, fog, water or lighting, and it adds no bloom.
+
+What glows
+
+Copper, iron, gold, lapis, redstone, diamond and emerald ore, including their deepslate versions
+
+Nether gold ore and nether quartz ore
+
+Ancient debris
+
+Coal ore does not glow, and no other blocks do
+
+What stays vanilla: sky, sun and moon, clouds, weather, water, fog, grass and foliage colors, terrain lighting, and all non-ore blocks, including torches and lanterns.
+
+Requirements
+
+Android with MB Loader, because this is a RenderDragon shader
+
+Minecraft Bedrock 26.60 or newer, tested on 26.66 through LeviLauncher
+
+Installation: import the .mcpack into MB Loader, then enable it under Global Resources.
+
+Notes
+
+It will not work without a shader loader.
+
+Minecraft updates can break shaders.
+
+It has not been tested on Windows or iOS.
+
+Credits: based on Newb X by devendrn and the Newb Shader contributors (MIT license). Source: https://github.com/devendrn/newb-x-mcbe

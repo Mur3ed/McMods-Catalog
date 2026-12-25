@@ -1,0 +1,56 @@
+# SACS VISUALS
+
+**SACS VISUALS** is a Vibrant Visuals shader for Minecraft Bedrock Edition that gives every biome its own light. Instead of one colour mood for the whole world, the sun, sky, fog, ambient light and water change tint depending on where you stand.
+
+## Features
+
+- **Vivid days**: a deep cobalt-blue sky that fades into a pale, colourful haze at the horizon.
+- **Dusty pink sunrises and sunsets**: the whole sky warms to rose and peach, with a soft glowing sun.
+- **Indigo nights**: a dark blue-violet sky with a lavender moonlight that shows terrain edges clearly.
+- **Coloured fog**: every biome has its own haze colour, so distant hills fade into the atmosphere.
+- **Tinted water**: water colour follows each biome's palette.
+- **Crimson Nether** and a **warm, glowing End**.
+- **Richer colour grading** with filmic tone mapping and sharper shadows (2048 shadow resolution).
+
+## Biome colour groups
+
+88 biomes are sorted into 13 colour groups, each with its own light, sky and fog:
+
+| Group | Look |
+|---|---|
+| Default (plains, forest, taiga, hills) | cobalt days, pink dusks |
+| Cherry grove | rose-pink light |
+| Jungle | teal-green haze, yellow-green sunrise |
+| Ocean, river, beach | deep blue |
+| Snowy biomes | icy blue |
+| Swamp | olive haze |
+| Mushroom island | violet-pink |
+| Desert, mesa, savanna | amber |
+| Lush and dripstone caves | emerald |
+| Deep dark | eerie teal |
+| Pale garden | ghostly violet-grey |
+| Nether | ember-red |
+| The End | warm violet-magenta glow |
+
+## Requirements
+
+- Minecraft Bedrock Edition **1.21.100 or newer**
+- **Vibrant Visuals** enabled in *Settings > Video* (and any experimental toggle your version requires)
+- Place the pack at the **top** of your resource pack list, and do not stack it with other shaders
+
+## Good to know
+
+- The pack contains **no textures**, only lighting, sky, fog, water and colour settings, so it works with any texture pack.
+- It is not compatible with versions that do not have Vibrant Visuals, such as 1.20.x.
+- Cloud shapes, aurora lights, shooting stars and the rain-streak look come from the game's own renderer or other packs and are not changed by this pack.
+
+## Installation
+
+1. Download the `.mcpack` file.
+2. Open it, and Minecraft will import it.
+3. Go to *Settings > Global Resources* and activate **SACS VISUALS**.
+4. Turn on Vibrant Visuals in *Settings > Video*.
+
+## Credits
+
+Created by **lifeigniter**. All light, sky, fog and colour values are original.

@@ -1,0 +1,91 @@
+A blade forged in the depths of the Nether, the Demonic Sword is a powerful weapon that comes at a cost. It hits hard, sweeps with fire, but it feeds on your hunger as long as it rests in your hand. Use it wisely.
+
+Demonic Sword Skill Update 2.0
+
+Damage Stack System
+
+The sword features an internal power system that accumulates with each kill. Every milestone reached permanently adds bonus damage to all normal attacks, with no upper limit.
+
+Two variants are available:
+
+PvP Variant Only player kills count toward stacking
+
+Every 6 players killed +1 damage per hit
+
+PvE+PvP Variant Both mob and player kills count
+
+Every 6 players killed or 60 mobs killed +1 damage per hit
+
+Skill: Demon Aura
+
+Activation:Hold Sneak for 4 consecutive seconds while holding the sword.
+
+A burst of infernal energy erupts from the wielder, sending six writhing soul-flame tentacles crawling outward from the center in a twisting spiral pattern.
+
+Effects on activation:
+
+- Deals 4 damage to all entities within a 7 block radius, doubled to 8 if the target is below 50% HP
+
+- Applies Slowness II to all nearby enemies for 5 seconds
+
+- Applies Wither II to all nearby enemies for 4 seconds
+
+- Grants the wielder Speed II for 6 seconds
+
+- Restores 1.5 HP per entity hi
+
+*Requires Beta APIs enabled in world settings.*
+
+1.0
+
+STATS
+
+Attack Damage: 7
+
+Durability: 763
+
+Attack Speed: Fast (0.3s swing)
+
+Enchantable: Yes (sword slot)
+
+HOW TO CRAFT
+
+Place the following items at a Crafting Table in a diagonal pattern:
+
+Top-right: Netherite Ingot
+
+Middle: Netherite Ingot and Nether Wart Block
+
+Bottom-left: Netherite Sword and Nether Wart Block
+
+Required materials: 2 Netherite Ingots, 2 Nether Wart Blocks, 1 Netherite Sword
+
+SPECIAL PROPERTIES
+
+Fire Sweep: Attacks release a sweeping flame that hits surrounding enemies.
+
+Hunger Drain: While the sword is held in your main hand, your hunger slowly depletes. This is not a bug. The sword feeds on its wielder.
+
+Custom Model: Fully custom 3D model with unique first-person and third-person animations.
+
+Unbreaking Compatible: The Unbreaking enchantment works correctly with the custom durability system.
+
+Repairable: Two Demonic Swords can be combined at an anvil to restore durability.
+
+REQUIREMENTS
+
+Minecraft Bedrock Edition 1.21.0 or higher
+
+Enable Experimental: Holiday Creator Features (if prompted)
+
+Both behavior pack and resource pack must be applied
+
+NOTES
+
+The Hunger effect while holding the sword is intentional. Managing your food supply is part of using this weapon.
+
+This sword will soon be updated with additional skills and special features.
+
+This addon is designed as a standalone sword pack and can be layered into existing worlds.
+
+Made by YTAUN-VIETNAM

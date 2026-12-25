@@ -1,0 +1,52 @@
+Lightning Overhaul
+
+Vanilla lightning gets old fast. Time to swap it out.
+
+Every time lightning strikes, the default bolt disappears and a 50-block particle lightning tears straight down from the sky instead. Every strike has its own shape, and no two look alike.
+
+What's New
+
+- 50-block-tall lightning: a jagged path you can see from far away
+
+- Random branches: they fan out in all directions, each at a different size
+
+- Blue glow around the bolt, plus a bright flash where it hits the ground
+
+- Thunder still sounds: the thunder and impact sounds are kept
+
+- Every source is replaced: thunderstorms, Channeling tridents, lightning rods, /summon lightning_bolt
+
+How It Works
+
+The minecraft:lightning_bolt entity is removed the moment it spawns, so the old model never shows up. The oxygen:lightning particle is played at the exact same spot instead.
+
+Compatibility
+
+- Minecraft Bedrock 1.21 and above
+
+- No Experiments or Beta APIs needed. It only uses stable script APIs, so achievements keep working
+
+- Manifest declared as an addon
+
+Installation
+
+- Open the .mcaddon file and Minecraft imports it automatically
+
+- In your world settings, enable both the Resource Pack and the Behavior Pack of Lightning Overhaul
+
+- Load the world, then wait for a thunderstorm or run /summon lightning_bolt to try it out
+
+What's Inside
+
+Pack
+Job
+
+Resource Pack
+Holds the lightning particle
+
+Behavior Pack
+Removes the default bolt and triggers the particle on every strike
+
+The storm is coming. Go watch it.
+
+Watch Lightning Overhaul in Action

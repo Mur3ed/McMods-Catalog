@@ -1,0 +1,39 @@
+Ultimate Item Stacker
+
+Tired of full inventories? Ultimate Item Stacker merges duplicate stacks of the same item into a single slot and keeps the extras in a hidden reserve of up to 10,000 per item. Your slots stay free, and the stack refills automatically as you use it.
+
+Highlights
+
+- Totem of Undying: carry spares in one slot. When a totem pops, the next one is restored from your reserve.
+
+- Water and lava buckets: stack them in one slot. Use one and a full bucket is restored.
+
+- Firework rockets: keep thousands in one slot, refilled as you fly.
+
+- Everything else: blocks, food, ores, and other normal stackables merge too.
+
+How it works
+
+- Hold duplicate stacks and they merge into one slot after about half a second.
+
+- The item tooltip shows Stored: N, your total including the hidden reserve.
+
+- Fast building is protected: the reserve tops up once you pause.
+
+- Named, locked, keep-on-death, and custom-lore items are left alone.
+
+Commands
+
+Type /scriptevent aivan:stacker followed by:
+
+- on / off: turn stacking on or off (off returns everything to you)
+
+- (nothing): see what you have stored
+
+Notes
+
+- Works on Realms (stable APIs only).
+
+- If you die without keepInventory, your reserve drops where you died.
+
+- Requires Minecraft 1.26.40 or newer.

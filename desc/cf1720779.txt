@@ -1,0 +1,7 @@
+Feather Creative Inventory is a Minecraft Bedrock add-on that provides a custom Creative-style item browser.
+
+When the player holds a Feather, the custom item browser can be accessed without changing the player's game mode. Players can browse available items, search for items, navigate through the item list, and obtain items directly from the interface.
+
+The add-on uses Minecraft's Script API to dynamically detect available item types instead of relying entirely on a manually maintained item list.
+
+The goal is to provide a simple and convenient way to access items while keeping the player's original game mode unchanged.

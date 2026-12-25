@@ -1,0 +1,87 @@
+Bring the iconic high-flying mobility of Fortnite directly into Minecraft Bedrock Edition!
+
+Whether you want to pull off insane MLG trickshots, escape a horde of creepers, launch your friends off cliffs, or completely change the flow of PvP maps, the Fortnite Impulse & Shockwave Grenades Add-on delivers smooth, accurate knockback physics powered by the official Minecraft Script API.
+
+Key Features
+
+-
+
+True Vector Physics (Script API): Uses custom JavaScript knockback calculations to smoothly propel players and mobs away from the blast point based on distance and angleno clunky teleportation or vanilla TNT lag.
+
+-
+
+Custom Visuals & Emissive Models: Features faithful 16x16 pixel-art item textures and custom 3D throwable entity models with glowing emissive textures that stand out in the dark.
+
+-
+
+Authentic Audio: Includes custom sound definitions for throwing, priming, and the signature kinetic detonation.
+
+-
+
+100% Survival Friendly: Fully craftable in survival mode, or easily accessible in the Creative Inventory and via /give commands.
+
+-
+
+No Player.json Required: Built with modern Bedrock scripting, making it completely compatible with almost any other add-on!
+
+The Grenades
+
+1. Impulse Grenade (fn:impulse_grenade)
+
+-
+
+Effect: Medium knockback pulse.
+
+-
+
+Details: Launches players and mobs at high speed without destroying terrain. Watch your landingfall damage is still active when using the standard Impulse Grenade!
+
+2. Shockwave Grenade (fn:shockwave_grenade)
+
+-
+
+Effect: Massive kinetic blast.
+
+-
+
+Details: Sends you flying much further and higher than the standard Impulse Grenade. Best of all, it grants temporary fall damage immunity so you can land safely after a massive jump.
+
+Crafting & Commands
+
+You can find both grenades in the Equipment / Items tab in the Creative Menu, craft them in a standard Crafting Table (insert screenshot of your crafting recipes here), or obtain them via commands:
+
+-
+
+/give @s fn:impulse_grenade
+
+-
+
+/give @s fn:shockwave_grenade
+
+Installation & Requirements
+
+-
+
+Download the .mcaddon (or both .mcpack files).
+
+-
+
+Open the file with Minecraft Bedrock Edition to import automatically.
+
+-
+
+Activate both the Behavior Pack (BP) and Resource Pack (RP) in your world settings.
+
+-
+
+Experimental Toggles: Make sure Beta APIs is enabled in the Experiments tab if your version requires it for custom scripts.
+
+Terms of Use
+
+-
+
+You MAY: Use this add-on in your survival worlds, servers, realms, and YouTube/TikTok videos (just make sure to leave credit and link back to this MCPEDL page!).
+
+-
+
+You MAY NOT: Redistribute this add-on via direct download links (MediaFire, etc.), claim the code/models as your own, or republish it on other websites/apps without permission.

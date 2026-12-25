@@ -1,0 +1,73 @@
+Encountered a structure but forgot to save it's coordinates and now you don't know where it is? Well look no further, this addon adds a brand new system of mechanics making exploration fresh and more fun to do!
+
+This addon introduces a brand-new item called the Journal. A book-like item that allows you to create records of places you've visited. This allows you to keep track of places within your world. The Journal records the coordinates, dimension, time of creation, and the biome automatically.
+
+Unlike the traditional Book and Quill, you dont need to manually write every detail, because the Journal already does that for you.
+
+Recipe
+
+The Journal is crafted from 1 Copper Ingot, 1 Amethyst Shard, and 1 Book and Quill in any order in a crafting table.
+
+How it works
+
+The Journal has two different interact uses: When Sneaking, opens the recording UI which allows you to create a record. When not Sneaking, opens the journal's UI which shows all of the records within the journal.
+
+The Journal has also two blocks it can interact with: the Cartography Table and the Lodestone.
+
+Creating your first record
+
+Creating a record is very simple. Sneak + Interact will open the Recording UI. Within the UI, you can set the name and description, but these are optional and can be edited later. Simply click "Create" and it will create a new record in your Journal.
+
+Viewing records
+
+Once you've made your record, you can view it by clicking Interact without Sneaking and it will open the journal's UI. In there, you can see all of the records within the journal so far as well as the options button. To view a record, simply click the record of choice and it will show you all of the details about the record. Details go in this order:
+
+- Name
+
+- Coordinates and Direction(Relative to (0,0))
+
+- Elevation(Y-level)
+
+- Dimension and Biome
+
+- Day and Time of creation.
+
+- Day and Time of Last Update.
+
+- Description/Note
+
+Below this, you can see multiple buttons which allows you to use the record in many different ways.
+
+- Share - allows you to share records privately among other players or publicly to everyone.
+
+- Navigate - allows you to navigate to the selected record. Showing you the coordinates, direction, and distance.
+
+- Edit - Only available in unlocked journals. Allows you to edit the name and description of the record. You can also relocate the record to your current position updating the dimension, coordinates, biome, etc. Every change updates the Last Updated time of the record.
+
+- Delete - Only available in unlocked journals. Deletes the record. Forever.
+
+Journal Options
+
+Within the journal's home UI, an options button can be seen which is available only in unlocked journals. Includes options:
+
+- Password - allows you to set an 8-32 character password for your journal(retains when locked and for the other copies).
+
+- Locking - locks the journal(equiavelent of Signing a Book and Quill).
+
+- Sorting - allows you to change the order of the records from either newest to oldest, alphabetical, etc.
+
+Cartography Table UI
+
+Interacting a Cartography Table with a journal opens another UI. For Unlocked Journals, you can choose to clear all the records within the held journal. For Locked Journals, you can choose to create copies of the same locked journal, retaining everything.
+
+It also includes an Abouts section which you should check out to see a full depth description on how the add-on works.
+
+Warping
+
+Tired of walking to the records? You can just teleport there! Interact with a Lodestone while holding the journal of choice to see all of the records you want to teleport to. Simply choose a record and the warp there. But, warping costs experience points so this is not free transportation.
+
+Colorful Journals
+
+You can color journals using cauldrons. Similar to how you dye leather armor. Put some dye on a cauldron then dip your journal in. You can have different journals with different colors with different themes!
+
+Check out the Abouts page in the Cartography Tab

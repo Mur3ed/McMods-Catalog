@@ -1,0 +1,29 @@
+Gravestones
+
+Never lose your gear to lava, the void or a bad fight again. When you die, everything you were carrying is stored in a gravestone where you fell, and a marker on your locator bar leads you back to it.
+
+Features
+
+- Your items are kept safe. Your whole inventory, hotbar, armour and offhand go into a gravestone at your death location.
+
+- Everything goes back where it was. Interact with the grave to collect it: items return to the exact slots they were in, and your armour goes back on. Anything that doesnt fit drops on the floor.
+
+- Theres a locator bar marker. A custom gravestone icon on your locator bar points to your grave, even after you leave and rejoin the world.
+
+- Owner protection. Only you can collect your grave for the first 5 minutes. After that it unlocks and anyone can loot it.
+
+- Graves dont last forever. They despawn after 15 minutes, and a live countdown above each grave shows whether its protected or unlocked and how long it has left.
+
+- Graves cant be destroyed. Theyre immune to damage, fire, lava and explosions, and hoppers cant take items from them.
+
+- It works everywhere. Graves work in the Overworld, Nether and End, and a void death puts the grave safely inside the world.
+
+- Graves dont spawn when you die with nothing on you.
+
+Notes
+
+- This addon turns on the keepInventory game rule, so the gravestone can store your items instead of them scattering.
+
+- Requires a recent version of Minecraft Bedrock with Script API locator bar support.
+
+- Apply both the behavior pack and the resource pack to your world.

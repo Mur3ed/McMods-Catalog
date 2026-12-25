@@ -1,0 +1,14 @@
+Live Stats Actionbar (Bedrock Script Addon)
+Live Stats Actionbar is a lightweight and useful script-based behavior pack for Minecraft Bedrock Edition. It helps players keep track of their core gameplay statistics in real-time without opening any menus or chat screens!
+Features:
+Real-time Tracking: Displays your current stats directly on the Actionbar (just above your hotbar).
+Blocks Broken Counter: Tracks how many total blocks you have mined/broken during your session.
+Mob/Player Kills Counter: Keeps a live count of your total kills.
+Clean UI: Designed to be minimal so it doesn't block your view or ruin game immersion.
+Multiplayer Friendly: Uses the official Minecraft GameTest/Script API, making it stable and performance-friendly.
+Important Setup Instructions:
+Since this addon uses the official Minecraft Script API, you MUST enable the following settings in your World Settings for it to work:
+Go to your World Settings.
+Scroll down to the Experiments tab.
+Turn ON the Beta APIs toggle.
+Activate the behavior pack under the Behavior Packs section.

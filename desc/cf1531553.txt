@@ -1,0 +1,129 @@
+Halal Survival
+
+A faith-friendly Minecraft Bedrock add-on for clean, halal-conscious survival adventures.
+
+Halal Survival is made for players, families, Realms, and servers who want a more permissible Minecraft experience while keeping the heart of vanilla survival intact. Mine, build, explore, trade, fight mobs, and progress through your world as usual with restricted items and systems automatically kept out of gameplay.
+
+Features
+
+Pork-Free Survival
+
+- Removes raw porkchop and cooked porkchop
+
+- Deletes pork from inventories and dropped items
+
+- Disables pork cooking in furnaces, smokers, campfires, and soul campfires
+
+Anti-Pork Farming
+
+- Prevents pig breeding
+
+- Removes pig and hoglin drops
+
+- Helps keep pork farming out of survival worlds
+
+No Magic-Based Progression
+
+- Removes enchanting tables
+
+- Removes books, enchanted books, writable books, written books, bookshelves, and chiseled bookshelves
+
+- Blocks restricted magic-related items and blocks where possible
+
+Fair Survival Rules
+
+- Removes Totems of Undying
+
+- Keeps survival more grounded and challenge-focused
+
+Automatic Loot Cleanup
+
+- Cleans restricted items from nearby chests, trapped chests, barrels, and shulker boxes
+
+- Removes restricted dropped items from the world automatically
+
+Clear Player Messages
+
+- Shows simple in-game messages when restricted items are removed
+
+Perfect For
+
+Muslim players
+
+Family-friendly worlds
+
+Realms and survival servers
+
+Community SMPs
+
+Anyone who wants a cleaner halal survival experience
+
+Survive, Build, Explore Your Way
+
+Halal Survival does not replace Minecraft or make the game feel unfamiliar. It simply adjusts survival gameplay so your world feels cleaner, more comfortable, and better aligned with halal-friendly rules.
+
+Enjoy the adventure, keep the challenge, and play Minecraft with peace of mind.
+
+Compatibility
+
+- Minecraft Bedrock Edition
+
+- Minimum engine version: 1.21.60
+
+- Works as a behavior add-on
+
+Respectful Purpose
+
+Halal Survival is created as an optional faith-friendly gameplay add-on for players who want this style of survival experience. It is not intended to insult, attack, or disrespect any religion, belief, culture, or player preference. Minecraft is for many kinds of players, and this add-on simply offers one optional way to play with halal-conscious rules.
+
+Changelog
+
+1.2.1 (Music Removal)
+
+- Added Halal Survival Music Mute resource pack.
+
+- Muted menu music, in-game music, music discs, jukebox sounds, and note block sounds.
+
+- Added jukebox and note block removal.
+
+- Added recipe overrides for jukebox and note blocks.
+
+- Updated Halal_Mod.mcaddon so it installs both the behavior pack and resource pack.
+
+- Added Halal_Mod_Resources.mcpack for enabling the mute pack in Global Resources.
+
+- Updated install instructions for muting main menu music.
+
+1.1.0
+
+- Added hoglin pork and leather drop removal.
+
+- Added targeted pig and hoglin leather drop cleanup.
+
+- Added custom messages for specific banned items.
+
+- Added admin config in scripts/config.js.
+
+- Removed pork drops from pigs with a pig loot table override.
+
+- Added pig breeding prevention.
+
+- Added nearby container cleanup for chest, barrel, and shulker box loot.
+
+- Disabled automatic function ticking so config-driven script enforcement controls the pack.
+
+- Added marketplace-style docs, credits, license, and changelog.
+
+1.0.0
+
+- Initial release.
+
+- Added pork and cooked pork restrictions.
+
+- Added totem of undying restrictions.
+
+- Added enchanting table restrictions.
+
+- Added book and bookshelf restrictions.
+
+- Added icon and importable package files.

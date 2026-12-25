@@ -1,0 +1,23 @@
+Introducing Xali's Potions, an extraordinary texture pack that revolutionizes the world of Minecraft. Say farewell to the mundane as every potion undergoes a mesmerizing transformation, breaking free from the uniformity of default textures. Immerse yourself in a realm where creativity knows no bounds, as each potion radiates with distinct and captivating designs. From the ethereal glow of the night vision potion to the fiery essence of strength, experience a visual feast that brings enchantment to life. Unleash your brewing prowess and embark on a thrilling journey where every sip becomes an immersive and magical adventure. Upgrade your Minecraft experience with Xali's Potions and redefine the art of potion-making in truly mesmerizing ways.
+
+Proof of permission
+
+This pack is not claiming ownership over the original version by xalixilax. This is an independent port that was not developed by the original author.
+
+Overview
+
+Introducing an unofficial port for Bedrock of Xali's Potions, an extraordinary texture pack that revolutionizes the world of Minecraft. Say farewell to the mundane as every potion undergoes a mesmerizing transformation, breaking free from the uniformity of default textures. Immerse yourself in a realm where creativity knows no bounds, as each potion radiates with distinct and captivating designs. From the ethereal glow of the night vision potion to the fiery essence of strength, experience a visual feast that brings enchantment to life. Unleash your brewing prowess and embark on a thrilling journey where every sip becomes an immersive and magical adventure. Upgrade your Minecraft experience with Xali's Potions and redefine the art of potion-making in truly mesmerizing ways.
+
+How it works
+
+Along with giving a unique texture to every potion depending on their effect and type, this version of Xali's Potions tries to circumvent Bedrock limitations by having detailed textures as UI overlays: unique textures that depend even on the duration or the strength of the potion.
+
+However, since this is normally not possible in Bedrock, detailed potions have their limitations, and will lose temporarily their appearance in favour of base textures, which differ from each other in the potion type and effect only:
+
+- clicking in an inventory slot will cause the potions to revert to their base texture
+
+- potions dropped on the ground and the ones that will have their base texture
+
+- detailed textures will appear only if the potion is selected in the hotbar
+
+Detailed potions can be disabled by choosing the Performance mode subpack in the pack settings. As the name suggests, this should give a slight performance improvement compared to the Full features subpack (the default one).

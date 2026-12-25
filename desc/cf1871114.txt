@@ -1,0 +1,105 @@
+# Boss Altars CurseForge listing (v1.9.6)
+
+## Upload checklist
+
+- **Main file:** `BossAltars-1.9.6.mcaddon` (contains both packs). The two `.mcpack` files are optional extras.
+
+- **Logo:** `CurseForge_Logo.png` (400400); alternative design: `CurseForge_Logo_2.png`
+
+- **Release type:** Beta
+
+- **Game:** Minecraft Bedrock Edition Category: Addons
+
+- **Suggested tags (if offered):** Adventure, Combat, Bosses, Weapons, PvP, Magic
+
+-
+
+## Project name
+
+Boss Altars
+
+Summon four custom bosses at an altar, collect their drops, and forge 13 mythic weapons and armor pieces at the Mythics Table. Every forge takes 5 minutes, then the whole server is told where it happened.
+
+# Boss Altars
+
+Summon bosses at an altar, collect what they drop, and forge **mythic weapons** at the Mythics Table.
+
+## How it works
+
+1. Craft a **Boss Altar** and a **sigil**, then use the sigil on the altar (operators only) to start a ritual and summon a boss.
+
+2. Defeat the boss. It drops a special material plus loot.
+
+3. Hold a base item and tap the **Mythics Table** (or the Boss Altar) to forge a mythic. **Anyone can craft.**
+
+4. Forging takes **5 minutes**. When it finishes, you get the mythic and **the whole server is told the coordinates**.
+
+## Bosses
+
+| Boss | Health | Special drop | Abilities |
+
+|---|---|---|---|
+
+| Whitecrust Golem | 400 | White Shard | Frost Nova, freezes a player solid, summons strays when enraged |
+
+| Devil Lord | 600 | Devil's Horn | Hellfire, Soul Drain (heals itself), summons wither skeletons when enraged |
+
+| Ancient Wyrm | 800 | Dragon's Scale | Leaps, Dragon Breath, Tail Sweep, Wing Gust when enraged |
+
+| Saber-Tooth Terror | 500 | Saber Tooth | Pounce, lightning strikes, Rending Roar when enraged |
+
+Every boss has a boss bar and becomes enraged at 50% health.
+
+## Crafting the altar and sigils
+
+- **Boss Altar:** 8 obsidian around 1 nether star
+
+- **Mythics Table:** 4 diamonds + 4 obsidian around a crafting table
+
+- **Whitecrust Sigil:** white concrete, diamonds, 1 gold block in the middle
+
+- **Devil Sigil:** blaze rods, gold blocks, 1 netherite ingot in the middle
+
+- **Wyrm Sigil:** crying obsidian, diamonds, 1 ender eye in the middle
+
+- **Saber-Tooth Sigil:** bone blocks, diamonds, 1 netherite ingot in the middle
+
+## Mythics and their recipes
+
+Hold the item in the "Hold" column and tap the Mythics Table. **Crouch-tap to see the recipe** (it also shows your progress). Placed mythics show their recipe floating above them.
+
+| Mythic | Hold | Materials |
+
+|---|---|---|
+
+| Light Shield | Shield | 27 Diamond, 64 Gold Block, 45 Nether Star |
+
+| Mythic Diamond Helmet | Diamond Helmet | 25 Diamond Block, 64 Diamond, 3 Player Head |
+
+| Mythic Diamond Chestplate | Diamond Chestplate | 64 Diamond, 10 Sculk Shrieker |
+
+| Mythic Diamond Leggings | Diamond Leggings | 6 TNT Minecart, 64 Diamond |
+
+| Mythic Diamond Boots | Diamond Boots | 64 Diamond Block, 60 Diamond, 45 Gold Ingot |
+
+| Whitecrust | White Shard | 40 White Concrete, 10 Player Head, 2 Nether Star, 60 Gold Ingot, 40 Diamond |
+
+| Divine Sword | Netherite Sword | 1 Mace, 64 Gold Ingot, 64 Diamond, 64 Quartz Block, 45 Ancient Debris |
+
+| Poseidon's Trident | Trident | 2 Water Bucket, 5 Player Head, 45 Diamond, 64 Gold Ingot, 34 Ancient Debris, 1 Heart of the Sea |
+
+| Dragon's Spear | Netherite Spear | 10 Player Head, 1 Dragon's Scale, 3 Nether Star, 35 Obsidian, 45 Crying Obsidian |
+
+| Eternal Bow | Bow | 1 Arrow, 43 Diamond, 37 Gold Ingot, 1 Nether Star |
+
+| Breeze Blade | Breeze Rod | 64 Breeze Rod, 100 Wind Charge, 100 Diamond, 24 Netherite Ingot |
+
+| Saber | Saber Tooth | 64 Gold Block, 64 Diamond, 10 Netherite Block, 4 Nether Star |
+
+| Ultimate Smash | Mace | 10 Heavy Core, 5 Player Head, 64 Nether Star, 64 Copper Block |
+
+## Abilities
+
+Every mythic weapon hits for **10 damage** (5 hearts, ignores armor), and Eternal Bow arrows deal 10 as well.
+
+- **Whitecrust** (grows with kills): 1 Strength I 2 Speed II 3 Auto Crit 4 Locator 5 Teleport to the nearest player within 100 blocks (righ

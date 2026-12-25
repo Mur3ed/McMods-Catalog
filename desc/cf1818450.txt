@@ -1,0 +1,87 @@
+Rebirth
+
+Reborn as an elf, dwarf, vampire, or child of the sun. Origins-style RPG Add-On for Minecraft Bedrock featuring 14 races, 18 classes, and 114 fully functional active abilities (4 per race, 3 per class): projectile spells, sacred zones, instant bridges, portable smelting, wall climbing, origin diets, stone walls, wolf packs, dimensional blinks, and backstabs. Includes relics like the Shadow Pouch and the Philosopher's Stone (capable of consuming any item in the game), with a 100% bilingual (en_US & pt_BR) dynamic HUD grid and ability wheel.
+
+Author: Eduardp (Luiz Eduardo) Version: 1.9.2
+
+How to Play
+
+- Upon joining the world for the first time, choose your Race and Class in the starter menu. Your starting profile relics will be delivered to your inventory.
+
+- Double-crouch quickly to open the ability wheel. If the wheel cannot open, the classic ability list opens instead.
+
+- Commands:
+
+- /rebirth:menu: Change or choose your race and class.
+
+- /rebirth:habilidade: Open the full active ability list.
+
+- /rebirth:pagina: Cycle through active ability pages on the on-screen HUD grid.
+
+- /rebirth:itens: Recover lost race and class relics.
+
+- HUD Grid & Ability Wheel:
+
+- The left on-screen display renders 4 abilities per page with unique pixel art icons and real-time cooldown overlays.
+
+- A glowing golden border indicates that an ability is ready to cast.
+
+- Use /rebirth:pagina or the next page button to cycle between your abilities.
+
+- The ability wheel shows the 4 abilities of the current page in its title, numbered 1 to 4. Press 1-4 to cast one, for the next page, and to close.
+
+Races (14)
+
+Each race features 4 active abilities, unique biological traits, and environmental trade-offs:
+
+Race
+Passives
+Actives
+
+Human
+Resilient and versatile. Once every 5 minutes, cheats death with instant HP recovery.
+Rallying Cry: Cleanses and heals yourself and nearby allies for 6s.
+Second Wind: Reduces damage taken by 40% and heals 30% of damage taken for 6s.
+Will to Live: Cleanses weaknesses and grants speed and dodge for 5s.
+
+Elf
+Agile and sharp: night vision, fall immunity, 10% dodge. Takes +25% damage from fire and explosions.
+Elven Volley: Fires a fan of 7 enchanted arrows.
+Voice of Trees: Reveals enemies in 24 blocks (+25% damage taken for 10s).
+Windstep: Acrobatic forward leap with safe glide and landing.
+
+Dwarf
+Stone skin: 15% damage reduction. Mines faster underground ($Y < 60$).
+Stone Wall: Raises a 5x3 stone wall in front of you for 10s.
+Dwarven Forge: Repairs gear and sharpens weapons (+25% damage for 20s).
+Mineral Quake: Slams the ground, stunning and knocking back enemies in a 6-block radius.
+
+Orc
+Brute force: 10% lifesteal; +30% damage below 40% HP. Voracious hunger.
+Fury: For 8s, +50% damage and 20% lifesteal per hit.
+War Cry: Pushes enemies back and inflicts vulnerability (+25% damage taken) for 6s.
+Brutal Charge: Dashes forward trampling and launching foes.
+
+Halfling
+Nimble and lucky: 20% dodge, fall immunity, invisible while sneaking. Reduced max HP.
+Smoke Bomb: 6s smoke screen that blinds enemies; grants 50% dodge.
+Stone Throw: Throws a rock that damages and stuns for 2s.
+Elusive Leap: Backward evasion dash, invulnerable during escape.
+
+Dragonborn
+Dragon blood: fire/lava immunity; melee attacks ignite. Carries Heart of Fire.
+Dragon Breath: Breathes fire in a cone for 2s.
+Dragon Wings: Leaps high and crashes down in flames.
+Dragon Roar: Roar that ignites and repels enemies with heavy knockback.
+
+Vampire
+20% lifesteal; +20% damage in darkness. Burns in sunlight without a helmet.
+Bite: Lunges at targeted enemy, bites, and heals for 100% of damage dealt.
+Mist Form: Becomes intangible for 4s (immune to all damage).
+Crimson Blink: Instantly blinks up to 6 blocks in look direction.
+
+Triton
+Infinite water breathing, Conduit Power, and maximum swim speed underwater.
+Tide Jet: Launches a pressurized water projectile that damages and pushes.
+Healing Wave: Cleanses and heals nearby allies for 4s.
+Maelstrom: Pulls all nearby enemies t

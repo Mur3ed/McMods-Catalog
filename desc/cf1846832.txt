@@ -1,0 +1,91 @@
+Mike GPT V1 ChatGPT Inside Minecraft Bedrock
+
+What if you could chat with an AI without ever leaving your Minecraft world?
+
+Mike GPT brings AI-powered conversations directly into Minecraft Bedrock Edition. It allows players to interact with an AI assistant through an in-game terminal and a dedicated chat panel.
+
+No complicated setup in-game. No need to leave your world. Just rename an item, open the terminal, and start chatting!
+
+Features
+
+- AI-Powered Chat: Ask questions and receive AI-generated responses directly inside Minecraft.
+
+- Custom Chat Terminal: Rename any item to mike_terminal to turn it into your personal access point to Mike GPT.
+
+- Shared Global Chat: All players can participate in the same conversation and see messages sent by other users.
+
+- Admin System: Set an administrator and authorize other players to help manage the add-on.
+
+- Chat Management: Administrators and authorized managers can clear the shared chat history.
+
+- External AI Backend: Connects to an external server to process messages and generate AI responses.
+
+How to Use
+
+Getting started is simple!
+
+- Open an anvil.
+
+- Place any item inside.
+
+- Rename it to mike_terminal.
+
+- Take the renamed item.
+
+- Click or interact with the item to open the Mike GPT panel.
+
+- Type your prompt and send it!
+
+You can now chat with Mike directly from your Minecraft world.
+
+Administration & Commands
+
+Mike GPT includes a simple command system for managing the add-on.
+
+1. Set the Administrator Password
+
+Use the following command:
+
+!admin {gamertag} {password}
+
+Replace {gamertag} with the administrator's Minecraft gamertag and {password} with your chosen password.
+
+2. Add a Manager
+
+Use:
+
+!manage {gamertag}
+
+Replace {gamertag} with the Minecraft gamertag of the player you want to authorize as a manager.
+
+Managers are trusted players who can help administer the add-on.
+
+3. Clear Global Chat History
+
+Use:
+
+!clear
+
+This clears the shared global chat history.
+
+Note: Only the administrator and authorized managers can use the !clear command.
+
+Important Notes
+
+- Shared Conversation: All players use the same global chat. Messages sent by one player are visible to everyone participating.
+
+- No Conversational Memory: Mike GPT does not currently remember previous conversations as persistent personal context.
+
+- Internet Required: An active internet connection is necessary for AI functionality.
+
+- External Server Required: The add-on communicates with an external backend to process AI requests.
+
+What's Coming Next?
+
+Mike GPT V1 is only the beginning. Future updates may introduce individual conversations, persistent chat memory, and more ways to interact with AI inside Minecraft.
+
+Have suggestions or found a bug? Leave a comment and help shape the next version!
+
+Developed by MK | Mike GPT Project
+
+Bring AI into your Minecraft world. Meet Mike GPT!

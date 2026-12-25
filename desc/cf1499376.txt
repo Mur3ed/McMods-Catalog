@@ -1,0 +1,23 @@
+BSHOP (NPC Shop Add-on)
+
+BSHOP is a dedicated add-on for Minecraft Bedrock Edition, designed to create a professional NPC-based shop system. It allows players to buy and sell items conveniently, making it an essential tool for Hub or BoxPvP servers looking for an intuitive shopping experience without the need for complex scripts or plugins.
+
+Key Features:
+
+Dynamic Interaction: NPCs automatically track and look at players within an 8-block radius, creating a more immersive and realistic interaction.
+
+Custom Nametags: Server owners can fully customize the NPCs display name with various colors and text to distinguish between different shop types.
+
+Flexible Economy: Easily adjust item quantities, prices, and shop parameters to fit your server's unique economy.
+
+User-Friendly Interface: When a player clicks an NPC, a clean shop UI appears, allowing for direct transactions and replacing clunky command-based systems.
+
+Efficient Management: Includes streamlined tools to spawn or remove NPCs, ensuring your server remains organized and lag-free.
+
+Admin System:
+
+BSHOP features a secure administration mode controlled via player tags. To gain access to management functions, use the command:
+
+/tag @s add admin
+
+Once authorized, admins can sneak and click on any NPC to open the Admin Menu. From there, you can edit the shop's inventory, change pricing, or adjust advanced settings.

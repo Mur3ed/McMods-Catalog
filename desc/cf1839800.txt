@@ -1,0 +1,100 @@
+Jump Loot Chat
+
+Every jump drops a random item. Type jump in chat to turn it on, unjump to turn it off. No items to craft, no setup, just jump.
+
+Features
+
+- Chat toggle: type jump to start, unjump to stop. Your choice is saved, even after you leave and rejoin.
+
+- Rarity tiers with colour-coded drops:
+
+- Common (55%): dirt, sticks, wool and other everyday items
+
+- Uncommon (27%): food, wooden and stone tools, building blocks
+
+- Rare (12%): iron and gold gear, redstone, spawn eggs, potions
+
+- Epic (5%): diamond and emerald items, shulker boxes, ender pearls
+
+- Legendary (1%): netherite, elytra, totems, nether stars. Everyone in the world sees an announcement when someone gets one.
+
+- No annoying repeats: items are drawn from a shuffled pool, so you won't get the same item again until the whole tier has been used.
+
+- Bad-luck protection: after 30 jumps without a Rare or better, your next jump is guaranteed to be Rare or better.
+
+- Random amounts: common items can come in stacks, rare ones in small amounts, and legendary items one at a time.
+
+- Sounds and particles for Rare, Epic and Legendary drops.
+
+- Inventory-friendly: when your inventory is full, the mod pauses and warns you. Nothing is dropped or wasted.
+
+- Multiplayer ready: every player has their own on/off switch.
+
+- Only real jumps count. Swimming, flying, gliding and climbing are ignored.
+
+- Uses the game's own item list, so new items appear in the loot automatically after Minecraft updates.
+
+How to use
+
+- Create or open a world and activate Jump Loot Chat under Behavior Packs.
+
+- Join the world. A message in chat confirms the mod loaded.
+
+- Type jump in chat.
+
+- Jump and collect your loot.
+
+- Type unjump when you want to stop.
+
+Which file should I download?
+
+File
+When to use it
+
+Standard
+Try this first. No experiments needed.
+
+Beta APIs
+Use this if typing jump in chat does nothing. Turn on Beta APIs under Experiments when creating the world. This disables achievements for that world.
+
+Install only one of the two. Do not activate both.
+
+Commands
+
+If the chat words don't work in your version, these always work:
+
+Command
+What it does
+
+/scriptevent jl:jump
+Turn jump loot on
+
+/scriptevent jl:unjump
+Turn jump loot off
+
+/scriptevent jl:debug
+Show live jump data on screen (for troubleshooting)
+
+Requirements
+
+- Minecraft Bedrock Edition 26.40 (works on Windows, mobile and console where add-ons are supported)
+
+- Cheats must be enabled for the /scriptevent commands
+
+FAQ
+
+Nothing happens when I jump.
+Make sure you typed jump first, the pack is active in the world, and your inventory has a free slot. Try /scriptevent jl:debug to check that jumps are detected.
+
+I don't see "jump" appear in chat.
+That's normal. The word is hidden so it doesn't spam chat.
+
+Does it work with other add-ons?
+Yes. It only gives items and doesn't change any game rules, mobs or blocks.
+
+Can I use it in survival?
+Yes. It works in any game mode.
+
+Credits
+
+Made by Clarence. Feedback and bug reports are welcome in the comments.

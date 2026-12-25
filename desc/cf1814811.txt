@@ -1,0 +1,163 @@
+Smooth Tiled Terrain
+
+A smoother, more detailed way to experience Minecraft's terrain.
+
+Ever wished Minecraft's terrain had more natural transitions instead of everything being restricted to full-block heights?
+
+Smooth Tiled Terrain introduces a new way of shaping the Minecraft world using thin, stackable terrain layers. Inspired by the natural layering of snow, this addon brings that same concept to multiple terrain materials, allowing for smoother elevation transitions and more detailed landscapes.
+
+Instead of having every terrain surface jump by an entire block, you can now work with layers as thin as 1/8 of a block!
+
+Features
+
+1. Smooth, Layered Terrain
+
+Forget the limitations of traditional full-block terrain. Each tile block supports 8 different thickness levels, allowing you to create gradual elevation changes and smoother terrain transitions.
+
+-
+
+1 layer = 1/8 block
+
+-
+
+2 layers = 2/8 block
+
+-
+
+4 layers = 1/2 block
+
+-
+
+8 layers = 1 full block
+
+2. Multiple Terrain Materials
+
+The addon introduces six terrain tile variants:
+
+-
+
+Grass Block Tiles
+
+-
+
+Dirt Tiles
+
+-
+
+Stone Tiles
+
+-
+
+Gravel Tiles
+
+-
+
+Sand Tiles
+
+-
+
+Red Sand Tiles
+
+Each material has its own textures, destruction particles, and appropriate vanilla sound effects.
+
+3. Stackable Like Snow
+
+Tiles aren't limited to being placed individually!
+
+Place another tile of the same material on top of an existing tile to increase its thickness. You can build up to eight layers before creating a full block, just like stacking snow layers.
+
+4. Natural Terrain Integration
+
+The addon includes terrain-generation features that introduce tiled terrain transitions into the Overworld.
+
+It also includes support for frozen biome terrain through its snow tile generation feature.
+
+5. Material-Aware Mining
+
+Different terrain materials have appropriate mining tools and destruction behavior.
+
+-
+
+Shovels for soil, sand, and gravel materials.
+
+-
+
+Pickaxes for stone.
+
+-
+
+Material-specific breaking particles and sounds.
+
+-
+
+Normal drops correspond to their vanilla block counterparts.
+
+6. Silk Touch Support
+
+Want to collect your carefully constructed terrain?
+
+Silk Touch allows you to recover the custom tile blocks themselves. The amount dropped corresponds to the tile's thickness, preserving its layer quantity.
+
+7. Texture Pack Compatible
+
+Unlike most terrain addon, this one takes its texture from what you're using, allowing you to use other resource packs with the addon.
+
+Installation & Requirements
+
+Minecraft Bedrock Edition
+
+-
+
+Minimum supported engine version: 1.26.20
+
+-
+
+Both Behavior Pack and Resource Pack are required.
+
+How to Install
+
+-
+
+Download the .mcaddon file.
+
+-
+
+Open it with Minecraft Bedrock Edition.
+
+-
+
+Wait for both the Behavior Pack and Resource Pack to finish importing.
+
+-
+
+Create a new world or open an existing world.
+
+-
+
+Navigate to the world's Behavior Packs settings and activate Smooth Tiled Terrain BP.
+
+-
+
+Navigate to Resource Packs and activate Smooth Tiled Terrain RP.
+
+-
+
+Enter your world and allow newly generated terrain to populate.
+
+Important: Terrain-generation features primarily affect newly generated chunks. For the best experience, consider creating a new world or exploring previously unexplored areas.
+
+Compatibility Notes
+
+-
+
+Requires Minecraft Bedrock Edition 1.26.20 or newer.
+
+-
+
+Both addon packs must be enabled together.
+
+-
+
+This addon is designed for the Bedrock Edition addon system.
+
+Smooth Tiled Terrain - Because terrain doesn't always need to be a full block.

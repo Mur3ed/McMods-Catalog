@@ -1,0 +1,53 @@
+Aerographene FPS Booster (MCPE / Bedrock)
+
+Aerographene FPS Booster is a lightweight Behavior Pack engineered to eliminate server lag, stop entity buildup, and deliver smoother gameplay on Minecraft Bedrock Edition. Named after the world's lightest material, it runs a background script that automatically clears excess entities and XP orbs before they can tank your frame ratewith zero experimental toggles required.
+
+Key Features
+
+15-Second Auto-Cleanup: Runs an automated optimization check every 15 seconds to keep your world running smoothly without manual lag-clearing.
+
+Smart Entity Limiter (Max 150): Monitors active entitiesincluding dropped itemsand automatically removes any excess entities above the 150-entity cap.
+
+XP Orb Limiter (Max 60): Prevents massive XP farms or mob grinders from freezing your game by deleting excess orbs once the count goes over 60 XP orbs.
+
+Live Status Command: Check your optimization status anytime in-game using a built-in script event command.
+
+No Experiments Needed: Uses stable Bedrock Script APIs, meaning you do not need to enable Beta APIs or experimental toggles.
+
+In-Game Commands
+
+To check the pack's live status in your world:
+
+Command: /scriptevent aero:status
+
+Requirement: Cheats must be enabled in your world settings to run this command (the automatic 15-second cleanup works regardless).
+
+Who Is This Pack For?
+
+Low-End & Budget Devices: Built specifically to prevent lag spikes and crashes on phones and tablets with limited RAM (2GB4GB).
+
+Survival & Mob Farm Builders: Keeps worlds playable around heavy mob grinders, automatic farms, and large mining areas.
+
+Content Creators: Helps maintain steady frame rates while screen recording gameplay on mobile.
+
+How to Install
+
+1. Download the .mcpack or .mcaddon file from the Files tab.
+
+2. Tap the downloaded file to automatically import it into Minecraft.
+
+3. Open your world settings (Pencil icon) and go to Behavior Packs > My Packs.
+
+4. Select Aerographene FPS Booster and click Activate.
+
+5. (Optional) Turn Cheats ON in your world settings if you want to use /scriptevent aero:status.
+
+Compatibility & Notes
+
+Supported Platforms: Android, iOS, and Windows (Minecraft Bedrock Edition).
+
+Experimental Gameplay: Not required (works out of the box on standard worlds).
+
+Achievements: Activating a Behavior Pack or enabling cheats will disable Xbox achievements for that world.
+
+Found a bug or have a suggestion? Leave a comment below to help improve future updates!

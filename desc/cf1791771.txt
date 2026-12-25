@@ -1,0 +1,28 @@
+Can be revoked
+
+Players place and destroy blocks
+Bucket/Lava Bucket: Placing water, placing lava, and scooping water with an empty bucket will all be recorded as one step; undoing will restore water sources, waterlogged blocks, as well as attached blocks such as railings, buttons, torches, crops, vines, and rails that were washed away by water
+Falling Blocks: After placing items such as sand, gravel, concrete powder, and anvil, they will fall down. Undoing will remove the blocks that have fallen and restore their original position
+Attached block chain drop: When the supporting block is dug out, the torches, rails, levers, buttons, crops, vines, ladders, etc. that are knocked down within a 333 range will be merged into the same step and restored together when undone
+Terrain destroyed by explosions such as TNT, Creepers, and Ender Fireballs
+The contents of chests (including chests, barrels, shadow boxes, smelters, hoppers, and other blocks with item slots) that are destroyed by explosions or by players
+Place container: When the container is empty, it can be undone; when there are items inside, the undo operation will be rejected and a prompt will be displayed asking to empty the container first, without deleting the items
+The complete state of the block: orientation, stair shape, half-brick type, log direction, moisture content, etc
+Multiple blocks that are consecutively placed or destroyed in a single operation will be combined into a single step (for example, blocks like doors that can be placed two squares at a time)
+Each player has an independent history, which can be directly used in the single-player world; there will be no record interference in the multiplayer world
+Before undoing or redoing, it will check whether the contents of blocks and chests have been changed by subsequent operations; if they have, it will skip and not overwrite new items
+Customize the save time or step count
+When the target block is not loaded, a prompt will be displayed to approach, and historical data will not be lost
+
+/:,;(waterlogged),
+:,,
+:, 333 ,
+TNT
+()
+:;,
+:
+/()
+,;
+;,
+
+,

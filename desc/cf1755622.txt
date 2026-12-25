@@ -1,0 +1,49 @@
+Save and equip reusable kits containing your inventory, armor, and offhand. Preserve enchants, durability, custom names, lore, and potion effects. Share kits or auto-equip one on respawn. By Rift (Discord: reflexcooked).
+
+Rift Kits
+
+Made by Rift | Discord: `reflexcooked`
+
+Save your inventory, armor, and offhand as a named kit, then equip it whenever you need it. Your items keep their enchantments, durability, custom names, lore, and potion effects.
+
+Share kits with other players, choose whether to clear their inventory first, or set a kit to equip automatically when you respawn.
+
+Commands
+
+- ` /rift:createkit <name>` Save your current inventory as a kit.
+
+- `/rift:givekit <name> [players] [clear]` Equip a kit on yourself or other players. Use the optional `clear` argument to clear the recipients inventory first.
+
+- `/rift:deletekit <name>` Delete a kit. Only its creator or an operator can do this.
+
+- `/rift:listkits` List all available kits.
+
+- `/rift:autokit <name|off>` Equip a kit automatically when you respawn, or use `off` to disable it.
+
+- `/rift:credits` i See who made the addon.
+
+Features
+
+- Saves your inventory, armor, and offhand.
+
+- Preserves enchantments, durability, custom names, lore, and potion effects.
+
+- Equip kits yourself or give them to other players.
+
+- Kits are saved to the world and remain available after restarts.
+
+- Great for PvP practice, SMPs, and events.
+
+Installation
+
+1. Open the `.mcaddon` file to import it.
+
+2. Add the **Rift Kits** behavior pack to your world.
+
+3. Requires Minecraft **1.21.100 or newer**.
+
+If kits dont save, enable the **Beta APIs** experiment in your world settings.
+
+Support
+
+Found a bug or have a suggestion? Send a message to Rift on Discord: `reflexcooked`.

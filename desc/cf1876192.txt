@@ -1,0 +1,107 @@
+Trade Addon
+
+Player trading with VirtualContainer. No chests, no commands to move items: two players open the same kind of screen, fill their nine slots, press Ready, and the offers are swapped.
+
+v1.5.0 Minecraft Bedrock 26.70+ Script API (Beta APIs)
+
+Features
+
+- 9 + 9 slots. Every player gets 9 offer slots on the left, the partner's offer is shown on the right.
+
+- Custom trade screen. An OreUI-style layout with a Ready / Unready button, a Leave button and a notice line that explains what is going on.
+
+- Partner status. Select the partner's name to see whether they are ready and how many slots they offer.
+
+- Anti-scam. Any change to an offer resets both confirmations, so nobody can swap an item after the other player confirmed.
+
+- 3-second countdown. Both players press Ready, then the trade goes through. Either player can still cancel before it ends.
+
+- Inventory check. If a player's inventory cannot take the incoming items, the trade is held back and nothing drops on the ground. Confirming is refused while there is no room, and a confirmation is withdrawn if the space runs out during the countdown.
+
+- Items stay safe. Offered items come back if a player leaves, dies, or the server stops in the middle of a trade.
+
+- Two languages. English and Bahasa Indonesia, picked from each player's game language.
+
+How it works
+
+- Send a request. Use /trade <player>. The request stays open for 30 seconds.
+
+- Accept or deny. The other player answers with /tradeaccept or /tradedenied.
+
+- Fill your slots. Move items from your inventory into the nine slots on the left. A notice appears when they are full (9/9).
+
+- Check your partner. Their offer appears on the right and updates live.
+
+- Press Ready. When both players are ready, a 3-second countdown starts.
+
+- Done. Both offers are swapped automatically and each player gets a confirmation message.
+
+Closing the screen or pressing Leave cancels the trade and returns every item to its owner.
+
+Commands
+
+Commands live in the ess: namespace and also work without the prefix when the name is unique.
+
+CommandDescription
+
+/trade <player>Send a trade request.
+
+/tradeaccept [player]Accept a request. Without a name, the newest request is answered.
+
+/tradedenied [player]Deny a request. Without a name, the newest request is answered.
+
+Requirements
+
+- Minecraft Bedrock 26.70 or newer.
+
+- Beta APIs turned on in the world settings (the add-on uses @minecraft/server 2.13.0-beta and its VirtualContainer API).
+
+- Both packs active: the behavior pack runs the trade logic, the resource pack draws the trade screen and holds the translations.
+
+Installation
+
+- Import TradeAddon_1_5_0.mcaddon. Both packs are installed together.
+
+- Create or edit a world, then activate the behavior pack and the resource pack.
+
+- Turn on Beta APIs under Experiments.
+
+- Join the world and run /trade <player>.
+
+On a dedicated server, enable the Beta APIs experiment for the world and add both packs to it.
+
+Configuration
+
+Settings live in scripts/config.js inside the behavior pack.
+
+OptionDefaultDescription
+
+namespace"ess"Prefix of the commands (ess:trade, ess:tradeaccept, ess:tradedenied).
+
+allowSelffalseAllow trading with yourself. Useful for solo testing, the items come back to you.
+
+cooldownRequest30How long a request stays valid, in seconds.
+
+countdown3Countdown after both players are ready, in seconds.
+
+titleFlag"trd"Marks the container title so the resource pack can draw the custom screen. Must match $tradeui_flag in the resource pack.
+
+Trade screen notices
+
+The line under the slots tells players what is happening.
+
+NoticeMeaning
+
+Waiting for partner...The partner is still in another menu.
+
+Not enough inventory!The incoming items do not fit. Free some slots to confirm.
+
+Trade slots full (9/9)All nine offer slots are in use.
+
+That is not your slotAn item was put in a slot that is not yours and was returned.
+
+Offer changed, redo!An offer changed, both confirmations were reset.
+
+Countdown cancelledThe partner is no longer ready.
+
+Localizati

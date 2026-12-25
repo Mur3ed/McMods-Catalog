@@ -1,0 +1,75 @@
+Auto Max Enchant Pro (v6.3.0)
+
+Every tool, weapon, and armor piece in your inventory enchanted to MAX level, automatically. No enchanting table. No XP cost. No chat spam. Just play, and your gear takes care of itself.
+
+In a hurry? Read this:
+
+- Auto max-enchants everything (inventory + armor + offhand) and upgrades weaker enchants
+
+- NEW Native /ame:* Slash Commands with autocomplete (no more broken chat commands!)
+
+- NEW Automatic Starter AME Wand given once on first join (Sneak + Use = Menu)
+
+- True God Mode: Combine All 4 Protections on armor + Density V & Breach IV on a Mace (/ame:mace)
+
+- Free villager trades (Hero of the Village V) 8 Full Kits 12 Quests Custom Item Builder
+
+- Full English + UI Zero Beta APIs / No Experiments / Works with Cheats OFF
+
+What's New in v6.3.0 "Native Commands & True God Mode"
+
+- Native /ame:* Slash Commands (ZERO Beta APIs!): Upgraded to stable @minecraft/server 2.0.0. Simply type /ame: in chat to see all 18 commands with native Minecraft autocomplete works even with Cheats OFF!
+
+- Automatic Starter AME Wand: New players automatically receive their AME Wand once on first join Sneak + Use opens the full GUI menu with zero typing (perfect for Console, Mobile & PC).
+
+- New /ame:mace Command + Kit Button: Instantly summon the maxed God Mace (Density V + Breach IV + Wind Burst III + Fire Aspect II + Smite V + Bane V + Unbreaking III + Mending).
+
+- True God Mode Engine: Stacks Protection IV with live script-powered Fire, Blast & Projectile Protection IV (real damage mitigation + auto fire-extinguish), plus Breach IV + Density V and Sharpness + Smite + Bane combat bonuses.
+
+- 1-Tap "Enchant All Now" Button: Added right at the top of /ame:menu for instant manual enchanting alongside background auto-enchanting.
+
+- Fixes & Stability: Fixed enchant upgrades on 1.21.90 26.52+, fixed Hero of the Village (village_hero), fixed Bedrock potion IDs, added >30KB safe chunked storage, fixed Offhand custom item effects, and 100% EN/AR UI parity.
+
+Features
+
+Smart Auto Max Enchant
+
+- Enchants your whole inventory, armor, and offhand to maximum level and upgrades lower levels instead of skipping them.
+
+- Precise per-item tables: a Crossbow never gets Bow enchants; Maces, Spears (Lunge), Tridents, Shields, and Elytras each get their exact enchantments.
+
+- Scan modes: Everything / Hotbar + Armor + Offhand / Held item only.
+
+- Speed presets: Fast (2s) Normal (3s) Slow (6s) lightweight single scheduler, zero lag.
+
+- Vanilla conflict rules respected by default (one Protection type, Fortune or Silk Touch...).
+
+True God Mode (/ame:god) Break the Rules
+
+Toggle God Mode in /ame:menu or with /ame:god to combine conflicting enchantments:
+
+- All 4 Protections on Armor: Protection IV + active Fire Protection IV + Blast Protection IV + Projectile Protection IV on every piece.
+
+- Breach IV + Density V Mace: Run /ame:mace or grab it from /ame:kit anytime!
+
+- Sharpness V + Smite V + Bane of Arthropods V on Swords, Axes, and Maces.
+
+- Infinity + Mending, Fortune + Silk Touch, Multishot + Piercing... works everywhere: auto-enchant, the Wand, /ame:enchant, and the Custom Item Builder.
+
+XP-Scaled Mode (optional)
+
+Enchant power grows with your XP level through 7 tiers Novice (25%) at level 0 up to Grandmaster (100%) at level 100. Perfect for survival progression.
+
+Free Villager Trades (/ame:trade)
+
+Permanent Hero of the Village V, refreshed automatically maximum villager discounts, zero effort.
+
+8 Ready-Made Kits & 12 Quests
+
+- 8 Full Kits (/ame:kit): Warrior Miner Archer Explorer Nether Farmer PvP Endgame fully max-enchanted gear sets, each with a named Purple Shulker Box (plus a direct God Mace button!).
+
+- 12 Progressive Quests (/ame:quest): Mining, hunting, and boss quests (credits both melee & bow/trident kills) with item, enchantment, and kit rewards. Track up to 3 at once with a rotating progress HUD and manual Claim Reward button.
+
+Custom Item Builder (/ame:item)
+
+Build your own dream item: 26 base items, custom name & 13 colors, 

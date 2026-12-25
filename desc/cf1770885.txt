@@ -1,0 +1,21 @@
+JJBA by Temu v2.1.3
+An adventure and combat addon for Minecraft Bedrock inspired by JoJo's Bizarre Adventure. Awaken your Stand, level it up, find boss bases, and survive the story.
+
+Features
+24 different Stands, each with its own model, passive ability, and 6 skills.
+5 fighting styles: Emerald Spin, Pure Speed, Colossus, Sealed Palm, and Vital Breath. You can have 1 Stand + 1 style and switch between them from the menu.
+Levels up to 150, stats, and a branching skill tree.
+4-hit combo with unique animations for each Stand and style, and a guard when crouching.
+Complete story: a meteor, Stand-wielding mobs, Stand quests, and a journal where bosses appear as ??? until you defeat them.
+6 bosses with their own bases: a map marks the location of the next one with an X, and it builds when you approach. Each character has their own Stand, which can only be obtained with the Boss Arrow (rare drop).
+Final Mansion, Jimothy, and other mysteries.
+Races: a long track of over 1000m with 10 racers, a dangerous shortcut through a grove, a C-shaped turn, and a steep descent. There's also a 4-lap challenge with Naolla.
+Target menu to attack only mobs, all mobs, or only players.
+How to start: Obtain the Stand Arrow and awaken your Stand.
+Tap the icon to summon or store it. Crouching + tapping the icon opens the menu.
+Level up, improve your abilities, and search for boss bases.
+Installation: Download the .mcaddon file and open it with Minecraft.
+Activate the Behavior Pack (BP) and Resource Pack (RP) in your world.
+Requirements: Minecraft Bedrock Edition 1.26.60 or higher. Does not work in Java. Test commands
+
+/scriptevent jjba:meteor, jjba:stand <id>, jjba:boss <name>, jjba:race and others.

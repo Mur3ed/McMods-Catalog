@@ -1,0 +1,68 @@
+How to enable admin features:
+do first /scoreboard objectives add Money dummy
+Use /tag @s add admin or /tag @s add op for extra customization and admin-only commands.
+
+I WILL BE UPDATING THIS ADDON ON MY DISCORD
+
+REQUIRED: Enable this first in Experiments
+Upcoming Creator Features
+
+Auction House + Shop V6.5 Features
+Shop reworked across all six standard Vanilla categories, with clearer pricing, progression, and late-game money sinks.
+Added editable Early Game, Mid Game, and End Game Saved Vanilla Layouts.
+Improved Shop Export/Import: plain Vanilla categories, including renamed/created and hidden categories, can now be restored safely. Custom/NBT data remains protected.
+Reworked /sellall with an item selector: turn OFF items you want to keep before selling selected non-Shulker items.
+The full Guide Book now fits in one signed book, Guide Book 2 and /zyd:guidebook2 were removed. Added the new Changelog V6.5 book.
+
+Shop Rework Highlights
+Rebalanced the six standard Vanilla Shop categories:
+Minerals
+Farms
+Mob Drops
+Foods
+Building Blocks
+Miscellaneous
+
+Progression layouts now help prevent Shop shortcuts from bypassing intended resource gathering and late-game goals.
+
+Mid Game and End Game restrict direct Gold-form purchases while keeping Golden Apples and Golden Carrots as premium convenience purchases.
+
+End Game adds stronger premium purchases and high-value currency sinks for late-game progression.
+
+Auction House + Shop V4.6 Features
+Added Changelog
+More Bug Fixes for performance
+Compatibility to Zyd Commands Addon
+
+Auction House + Shop V4.4 Features
+Balance Increased to Quadrillion
+My Balance in Shop and Auction House
+My Balance Viewer Updated Full Amount
+
+Auction House + Shop V4.4 Features
+Duplication Bug Fix Fixed the duplication issue in the Auction House.
+Lock/Unlock Removal Removed the lock and unlock mechanics for a smoother experience.
+Enhanced Security Improved security for Auction House buy and reclaim actions to prevent exploits.
+Quick Sell Command Added a new command: /ahsell 500 lets you instantly place the item youre holding into the Auction House in a quick session.
+New Icon Registry Introduced a registry for items without dedicated icons, expanding from 75 unique icons to 102.
+Shop Item Icon Improvement If an item youre trying to put in the shop has no icon, you can now manually choose one from the preset icons.
+
+Auction House + Shop V4.3 Features
+Auto Storage Entity Automatically spawns a storage entity, no need to manually add it.
+Auto Currency Setup Automatically adds the default currency scoreboard (Money) without typing /scoreboard objectives add money dummy.
+Currency Viewer Viewer is off by default, but operators can enable it in /ahmenu.
+Bug Fix Fixed the Auction House issue present in V4.2.
+
+Auction House + Shop V4.2 Features
+Auction House Chest Grid UI Added(Chest UI by Herobrine643928) you can switch back in /ahmenu.
+Auction House Timer Items placed in the Auction House are no longer permanent. A timer is now applied (default: 10 minutes per item). This can be configured in /ahmenu Auction Settings.
+Auction House Settings New settings menu inside /ahmenu for managing timers, reputation, and statistics.
+Listing Slot Customization Configure how many items a player can list by default. You can also set a base price if you want extra slots to be buyable.
+Search & Sort System Auction House now supports sorting by Newest, Oldest, Lowest Price, Highest Price, Reputation, and Most Popular.
+Reputation Mechanic Reputation is used only for sorting, but the more players buy from you, the higher you rank when Reputation sort is active.
+Reputation Leaderboard You can view which player has the highest reputation in /ahmenu Auction Settings.
+Most Bought Item Tracker Auction Settings also shows the most purchased item in the Auction House.
+
+Auction House + Shop V4.1 Features:
+Test Mode for Secret Settings Added a new test mode in the ZYD Item Shops secret settings, allowing you to test your own shop setup.
+Enchanted Book

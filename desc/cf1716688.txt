@@ -1,0 +1,39 @@
+Magical Experience is a Minecraft Bedrock addon focused on transforming experience into a new form of magical progression.
+
+Collect and use Magi, evolve Pure equipment, discover scrolls...
+
+The addon was developed to work alongside vanilla progression, adding content without replacing the core game experience.
+
+Interface Notice
+
+Magical Experience uses a Server To avoid visual interference with the game's main UI, Magical Experience itself moves the default "server_form" to a position far from the screen, currently "[1000, 0]".
+
+Because of this, other add-ons, Resource Packs, or systems that also use the standard "server_form" may have their own windows pushed off-screen while the Magical E Resource Pack is displayed.
+
+Therefore, if another addon's interface appears not to open, this does not necessarily mean that the other addon is broken. The behavior may be caused by a UI change made by the other addon.
+
+This effect only affects the display of interfaces that depend on the default "server_form"; it does not, by itself, mean that the internal functionality of the other addon has stopped working.
+
+Magical Experiencie 1.1.1 What changed since 1.0.0
+
+-
+A complete Accessory System was added. Players can now find and equip accessories with their own effects. New accessories include the Vampire Cloak, Spring Clown Shoes, Flame Bracelet, Brass Knuckles With Claws, Fragile Wings, Water Shoes, Lava Shoes, Straw Hat, six elemental/special rings, the Tool Belt, Miner Pendant, Ancient Heros Shield, and six Lost Magi Relics.
+
+The Vampire Cloak grants great strength and resistance, but direct sunlight burns the wearer. Spring Clown Shoes greatly improve jumping, prevent fall damage and help the player stay afloat in water. Flame Bracelet protects against fire and lava. Brass Knuckles With Claws make enemies bleed after being hit. Fragile Wings give slow falling and allow repeated mid-air boosts. Water Shoes let the player run across water, while Lava Shoes allow running across lava and provide protection from the heat.
+
+The new rings also have individual abilities: the Incendiary Ring burns enemies, the Glacial Ring heavily slows them, the Gale Ring sends them flying backward, the Earth Ring helps the wearer resist knockback, the Death Ring inflicts Wither, and the Holy Ring constantly restores health.
+
+The Tool Belt automatically brings out a suitable tool when the player starts breaking a block. The Miner Pendant improves mining by temporarily giving Fortune II when appropriate and can occasionally produce extra minerals from ordinary stone. The Ancient Heros Shield acts as an additional protective barrier with 100 points of protection and can recover after taking damage.
+
+Six Lost Magi Relics were also added: Magi Essence Tiara, Necklace with Magi Crystal, Magi-Forged Essence Bracelet, Magi-Imbued Ring, Ancient Magi Scepter and Pure Magi Lantern. They increase the players maximum Magi and Magi recovery, and their bonuses can combine up to the current limit of 10,000 Magi.
+
+- Accessories are now part of world exploration. They can be found in different chests and structures depending on their rarity and theme. Some accessories have location-based chances, while the Lost Magi Relics use their own much rarer treasure pool.
+
+-
+The Magic Bag was added. Every player receives their first Magic Bag when joining a world for the first time, and additional Bags can be crafted. A Bag can be placed in the players personal Bag Slot, making that Bag the active one.
+
+Opening the Bag brings up a dedicated accessory screen with specialized places for things such as rings, bracelets, headwear, boots, necklaces, relics and other accessory types. Accessories continue working even after the Bag screen is closed.
+
+Each Magic Bag keeps its own accessories, so changing Bags also changes the set of accessories being used. The Bags contents are kept safely even when its menu is closed.
+
+The Bag button is available directly during gameplay, and the accessory scre

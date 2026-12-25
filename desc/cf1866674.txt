@@ -1,0 +1,109 @@
+Every enchanted book in Bedrock, at any level up to 32,767
+
+All 42 enchantments. Every level from 1 to 32,767. Real enchanted books, goes into your inventory from an in-game menu or a command.
+
+Join the Discord for support, updates and suggestions.
+
+Overview
+
+Enchanted Books gives admins any enchanted book in the game. Pick one from the Book Menu or type one command, and a real enchanted book goes into your inventory. Apply it with an anvil like any other book. You get the book, not an item.
+
+What it does
+
+- Every enchantment. All 42 Bedrock enchantments, including Wind Burst, Density, Breach and Lunge.
+
+- Every level. Any level from 1 to 32,767 for every enchantment.
+
+- Real books. Plain vanilla enchanted books that work with an anvil like any other book.
+
+- A menu sorted by gear. Browse by Weapons, Bows & Crossbows, Armor, Tools and more. Each list shows what that item can actually take in your version of the game.
+
+- One command. /givebook sharpness 32767 for yourself, or add a player to give it to someone else.
+
+- The Book Menu compass. Opens the menu with one tap.
+
+- Admins only. The menu, compass and command only work for operators with the admin tag.
+
+- Lightweight. Nothing runs in the background, no timers and nothing every tick. Work only happens at the moment a book is given, and nothing is placed or broken in your world.
+
+- No experiments. A single behavior pack that works on a normal world.
+
+The Book Menu
+
+Open it with the Book Menu compass or /bookmenu. Pick a category, a piece of gear, an enchantment, then type a level.
+
+CategoryGear
+
+All Weapon EnchantsSword, Axe, Mace, Spear, Trident
+
+All Bow & Crossbow EnchantsBow, Crossbow
+
+All Armor EnchantsHelmet, Chestplate, Leggings, Boots
+
+All Tool EnchantsPickaxe, Axe, Shovel, Hoe, Shears
+
+All Fishing Rod EnchantsFishing Rod
+
+All Other Gear EnchantsElytra, Shield, Flint and Steel, Carrot on a Stick, Brush
+
+CursesCurse of Binding, Curse of Vanishing
+
+Every EnchantmentAll 42 enchantments in one list
+
+- The same enchantment can show up under several pieces of gear. Sharpness is under Sword and Axe, Mending is almost everywhere.
+
+- Enchantments are color-coded by type, and each one shows its vanilla max level.
+
+- The level box takes any whole number from 1 to 32,767. Spaces and commas are fine, so 32,767 works too.
+
+Enchantments
+
+TypeEnchantments
+
+DamageSharpness, Smite, Bane of Arthropods, Power, Impaling, Density, Breach
+
+CombatKnockback, Fire Aspect, Looting, Punch, Flame, Infinity, Multishot, Piercing, Quick Charge, Loyalty, Riptide, Channeling, Wind Burst, Lunge
+
+ProtectionProtection, Fire Protection, Blast Protection, Projectile Protection, Thorns
+
+MovementFeather Falling, Depth Strider, Frost Walker, Soul Speed, Swift Sneak, Respiration, Aqua Affinity
+
+Tools & FishingEfficiency, Fortune, Silk Touch, Luck of the Sea, Lure
+
+DurabilityUnbreaking, Mending
+
+CursesCurse of Binding, Curse of Vanishing
+
+Every book carries the line brought to you by JediKEAnight134.
+
+Commands
+
+CommandWhoWhat it does
+
+/bookmenuAdminOpens the Book Menu.
+
+/givebook <enchantment> <level>AdminGives you a book, for example /givebook sharpness 32767.
+
+/givebook <enchantment> <level> <player>Admin, command blocks, consoleGives the book to other players, for example /givebook protection 1000 @p.
+
+/give @s ebook:book_menuAdminGives you the Book Menu compass. It's also in the Creative inventory under Equipment.
+
+Admin means an operator with the admin tag. The command suggests every enchantment name as you type, and the full names /ebook:bookmenu and /ebook:givebook work too.
+
+Getting Started
+
+- Import the .mcaddon and activate Enchanted Books BP on your world. No experiments needed.
+
+- As the world owner or an operator, run /tag @s add admin.
+
+- Run /give @s ebook:book_menu and use the compass, or run /bookmenu.
+
+- Take your book to an anvil.
+
+FAQ
+
+Do I need experiments turned on?
+No. Enchanted Books runs on a normal world with no experiments.
+
+Who can use it?
+Only operators who also have the admin tag.

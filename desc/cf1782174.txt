@@ -1,0 +1,91 @@
+Craftastrophe: Recipe Roulette
+
+You know how to craft a torch. But what if those ingredients gave you a cake instead?
+
+Craftastrophe shuffles crafting results while keeping the familiar ingredients and patterns. Discover unexpected combinations, remember your best finds, and work out how to survive when your crafting knowledge suddenly stops helping.
+
+Each new world generates its own shuffle. Once you discover a combination, it stays consistent until you choose to enable timed reshuffling.
+
+Features
+
+-
+
+Over 1,600 randomized crafting and stonecutting recipes.
+
+-
+
+A fresh shuffle for each new world, saved when you leave and restored when you return.
+
+-
+
+Shared multiplayer recipes, so everyone in the world discovers the same combinations.
+
+-
+
+Optional ten-minute reshuffles for an extra chaotic challenge.
+
+-
+
+A visible countdown, 30-second warning and shuffle announcements.
+
+-
+
+A shared discovery journal that records the combinations players uncover.
+
+-
+
+Optional discovery notifications when someone finds a new result.
+
+-
+
+An optional starter crafting table to help your world get going.
+
+Already-crafted items stay as they are when recipes reshuffle.
+
+How crafting works
+
+Use the normal crafting grid or stonecutter with familiar ingredients. The output slot displays a purple Mystery Craft item. Collect it to reveal your worlds shuffled result.
+
+Alternative recipes that normally produce the same item share one randomized destinationincluding sticks made from planks or bamboo.
+
+To open your Recipe Roulette Journal, hold it and sneak/crouch. Lost it? Craft one dirt on its own to make a replacement.
+
+Choose your challenge
+
+Fixed Shuffle default: Explore and learn your worlds crafting combinations at your own pace.
+
+Timed Shuffle: Enable Reshuffle recipes every 10 minutes in the behaviour packs settings. Discover useful recipes and gather what you need before the next shuffle!
+
+Installation and requirements
+
+-
+
+Import the .mcaddon file into Minecraft.
+
+-
+
+Activate the Craftastrophe behaviour pack and matching resource pack.
+
+-
+
+Enable Beta APIs in your worlds experiments.
+
+-
+
+Adjust the options using the behaviour packs settings button.
+
+-
+
+Enter your world and start discovering recipes.
+
+For Minecraft Bedrock Edition 26.60 / 26.61. This release requires the @minecraft/server 2.12.0-beta API and support for experimental custom pack settings.
+
+Current limitations
+
+This public beta focuses on crafting-grid and stonecutting recipes. Smelting, cooking, brewing and smithing remain normal. Some special recipes, including tool repairs, armour dyeing and map/banner operations, are outside the current coverage.
+
+The output preview shows a mystery item rather than the final reward. Automatic crafting chains are not fully supported, and unrestricted shuffles can make progression difficult or block it entirely.
+
+Other add-ons that change recipes may conflict with Craftastrophe.
+
+An unofficial Minecraft add-on, not affiliated with Mojang or Microsoft.

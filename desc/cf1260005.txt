@@ -1,0 +1,97 @@
+HOW TO USE
+
+1. Craft the Items
+
+Use Iron Ingots, Redstone, and Hoppers to craft:
+
+Item Pipes - for connecting inventories.
+
+Chest Coupler - to send items through the pipe
+
+Item Pipe Dropper
+
+2. Place Your Chests
+
+Keep two inventories (like chests or barrels) at a distance.
+
+One will act as the source, and the other as the receiver.
+
+3. Add a Chest Coupler
+
+Place the Chest Coupler next to the source chest.
+
+Make sure it's facing toward where the pipes will go.
+
+4. Connect with Item Pipes
+
+Place Item Pipes in a line between the Chest Coupler and the destination chest.
+
+Pipes automatically connect and align themselves.
+
+5. Automatic Item Transfer
+
+Once connected, the system will:
+
+Pull items from the source chest.
+
+Send them through the pipes.
+
+Place them into the first chest it finds withspace.
+
+6. Expand Freely
+
+You can make longer or branched pipe paths.
+
+Pipes will find the correct route automatically.
+
+V1.3.0
+
+add filter
+
+V1.4.0
+
+Item Pipe Dropper
+
+V2.1.0
+
+Preview
+
+New Wrench Tool
+
+Before Optimization
+
+After Optimization
+
+V2.2.0
+
+Item Pipe Addon (v2.2.0)
+
+This addon lets you move items automatically between chests and containers in Minecraft Bedrock Edition.
+
+Blocks & Items
+
+- Item Pipe: Connects to chests, other containers, and pipes to carry items from one place to another.
+
+- Chest Coupler: Place this facing away from a chest or container to pull items out of it and send them through connected pipes.
+
+- Item Pipe Dropper: Attach this to the end of a pipe to drop incoming items onto the ground.
+
+- Wrench: Use this on any side of an Item Pipe to connect or disconnect that side.
+
+Chest Coupler Filter Menu
+
+When you open a Chest Coupler, you get 4 filter slots to choose which items should pass through, plus a Filter Settings button in the bottom-right corner.
+
+Clicking the Filter Settings button opens a menu with these options:
+
+- Toggle Mode: Switch between Whitelist (only allow matching items) and Blacklist (block matching items).
+
+- Block (Global) Configuration: Set rules that apply to all items when the 4 filter slots are empty, or to any slot using Block Config:
+
+- Durability Filter: Filter items by exact, minimum, maximum, damaged, or undamaged durability.
+
+- Name Rules: Add one or more custom name filters (exact or contains) using AND / OR logic, view their details, or remove them.
+
+- Enchantment Rules: Add one or more enchantment filters (any level or exact level 15) using AND / OR logic, view their details, or remove them.
+
+- Slot 14 Settings: Configure an individual slot to either follow the Block Configuration or use its own durability, name, and enchantment rules.

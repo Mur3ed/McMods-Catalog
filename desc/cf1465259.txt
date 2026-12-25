@@ -1,0 +1,51 @@
+RR Totems Unleashed
+
+A Totem of Undying saves you once and that is all it does. With this addon you craft a rune and bind it to yourself. From then on every totem that pops also blasts the monsters around you, calls lightning, freezes them, teleports you out, or heals you up. No menu, no commands.
+
+How it works
+
+- Craft a Blank Rune: 4 Stone around 1 Amethyst Shard. You get 2.
+
+- Craft it into one of the power runes below.
+
+- Hold the rune and use it. It is used up and its power is bound to you.
+
+- When a Totem of Undying pops in your hand or off hand, the power goes off.
+
+The power stays bound until you use a different rune. A Blank Rune wipes it.
+
+The 5 runes
+
+- Blast Rune (Blank Rune + 2 Gunpowder): hurts every monster within 7 blocks and throws them back. Does not break blocks.
+
+- Storm Rune (Blank Rune + Lightning Rod): lightning on every monster within 12 blocks.
+
+- Frost Rune (Blank Rune + Snow Block): monsters within 10 blocks cannot move for 10 seconds.
+
+- Warp Rune (Blank Rune + Ender Pearl): moves you 14 to 28 blocks away onto safe ground.
+
+- Healing Rune (Blank Rune + Glistering Melon Slice): full health, removes poison and wither.
+
+Good to know
+
+- Powers only hit monsters. Villagers, pets, farm animals and other players are left alone.
+
+- The Storm Rune uses real lightning, but never next to a villager, an animal or a creeper. Fire left by the bolts is put out.
+
+- Monsters killed by a rune drop XP. No experiments needed.
+
+- In creative the runes are not used up: /give @s rrtotems:storm_rune
+
+Updating from the old version
+
+I removed the book menu, combos, titles and stats. If you had TNT Blast, Thor Strike, Ice Freeze, Warp Escape or Heal Burst selected, it stays bound as the matching rune. The other menu powers (Fire Aura, Tornado and so on) never did anything, so they are gone.
+
+Known issue
+
+- Warp Rune: with no safe ground nearby you get Speed and Invisibility for 10 seconds instead.
+
+Install: one .mcaddon file with a behavior pack and a resource pack. Turn on both. Minecraft Bedrock 1.21.130 and newer.
+
+Some thumbnails and gallery images on this page were made or edited with AI tools.
+
+Made by Racing Raftaar

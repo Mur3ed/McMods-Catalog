@@ -1,0 +1,138 @@
+AFK Detector: Auto Idle Tag & Protection
+
+Standing still? You're protected. Everyone can see it.
+
+Who is AFK on your server? AFK Detector notices when a player goes idle, gives them an AFK tag, makes them safe from damage and draws a white outline around them, like the glowing effect in Java, but without seeing through walls.
+
+Join the Discord community for updates, bug reports and sneak peeks!
+
+Features
+
+- Automatic AFK detection: players go AFK after 2 minutes without doing anything (you can change the time)
+
+- AFK tag: AFK players get the afk tag, so you can use it in command blocks and selectors like @a[tag=afk]
+
+- [AFK] name tag: a grey [AFK] shows in front of the player's name
+
+- Protection: AFK players take no damage from mobs, players, fire, lava, drowning and explosions
+
+- White outline: AFK players glow white so you can find them fast
+
+- No wallhack: the outline is hidden behind walls and only shows when you are 50 blocks or closer
+
+- Chat messages: the server is told when someone goes AFK and when they come back
+
+- Manual AFK: go AFK on purpose with one command
+
+- Smart wake-up: a single push from a mob doesn't wake you, but walking, looking around or doing anything does
+
+- Admin settings: change the AFK time and turn each feature on or off, saved in the world
+
+- Multiplayer ready: every player is tracked on their own
+
+How AFK is detected
+
+The pack checks every player twice a second. A player counts as active when they do any of this:
+
+Action
+Counts as active
+
+Moving
+Walking, running, falling, swimming
+
+Looking around
+Turning the camera
+
+Jumping, sneaking, sprinting
+Any change in these
+
+Hotbar
+Changing the selected slot
+
+Building and fighting
+Breaking or placing blocks, hitting mobs or players, using items
+
+Interacting
+Opening chests, doors, talking to villagers
+
+Chatting
+Sending a message in chat
+
+If a player does none of these for 120 seconds, they go AFK. Any of these actions takes them out of AFK right away.
+
+The white outline
+
+AFK players get a clean white outline around their body that works like the glowing effect in Java, with one big difference: you can't see it through walls.
+
+- It only shows when you are 50 blocks or closer
+
+- Blocks hide it, so nobody can use it to find players through the ground or a base
+
+- It stays bright in dark caves and at night
+
+- You don't see your own outline
+
+- It is not shown for spectators, invisible players, sleeping players or players gliding or swimming
+
+- Nobody can hit it, click it or collide with it
+
+Protection
+
+While a player is AFK, they get Resistance V, Fire Resistance and Water Breathing. That means they take no damage from mobs, other players, fire, lava, drowning or explosions. The effects have no particles, so nothing looks different.
+
+The protection stays on for about 3 seconds after waking up, so you are never hit the moment you come back.
+
+Protection does not stop falling into the void or the /kill command.
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft Bedrock. It imports automatically.
+
+- Create or edit a world and activate both the Behavior Pack and the Resource Pack.
+
+- Load into your world. AFK detection starts right away.
+
+Requires Minecraft Bedrock 1.21.60 or newer. If something doesn't work, turn on the Beta APIs experiment in your world settings.
+
+Commands
+
+Commands use /scriptevent, so they need cheats turned on or operator permission. Everything else works without any command.
+
+Command
+What it does
+
+/scriptevent afk:toggle
+Puts you in or out of AFK
+
+/scriptevent afk:list
+Shows who is AFK
+
+/scriptevent afk:config
+Shows the current settings
+
+/scriptevent afk:time 120
+Sets the seconds of idle time before AFK (10 to 3600)
+
+/scriptevent afk:set protection off
+Turns a feature on or off
+
+/scriptevent afk:help
+Shows all the commands
+
+Settings
+
+Use /scriptevent afk:set <option> <on|off> with one of these options:
+
+Option
+What it controls
+
+protection
+Damage protection for AFK players
+
+outline
+The white outline
+
+nametag
+The [AFK] in fr

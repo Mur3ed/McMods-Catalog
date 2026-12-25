@@ -1,0 +1,130 @@
+Naked and Afraid: BE
+
+The Ultimate Hardcore Minecraft Survival, made by FransLDLIVE.
+
+Naked and Afraid: BE brings the rules of the Naked and Afraid Minecraft YouTube series to Bedrock Edition. Each player has one life, cannot wear armor and cannot regenerate health naturally. The objective is simple: survive for as long as possible.
+
+This is an unofficial, fan-made add-on. It is not affiliated with the creators of the original series or with Mojang.
+
+The Rules
+
+One Life
+
+Each player has only one life. A player who dies is eliminated from the challenge.
+
+No Armor
+
+Wearing armor is not allowed, including helmets, chestplates, leggings, boots and elytra. A player wearing any armor receives Wither III, Slowness and Darkness until it is removed. Mob heads and carved pumpkins are not considered armor.
+
+No Natural Regeneration
+
+Health does not regenerate naturally, even with a full hunger bar. Health can only be restored through golden apples, potions, suspicious stew and beacons. The difficulty is locked to Hard.
+
+Hidden Nametags and Coordinates
+
+Nametags are visible in the lobby and hidden once the game begins. Coordinates are disabled, so players must rely on landmarks to find one another. Join and leave messages are hidden as well.
+
+Anonymous Deaths
+
+Deaths are anonymous, and no death messages are shown. Instead, every player hears a sound whenever someone dies.
+
+PvP Disabled
+
+Players cannot damage one another. Phantoms are also disabled.
+
+Features
+
+Sky Lobby
+
+Players wait in a sky lobby until everyone is ready. While waiting, players can try the sky parkour and compete on its leaderboard, or sit down with their friends. Once every player presses Ready, a 15-second countdown begins.
+
+Two Start Modes
+
+- Scatter (default): each player drops in alone, 300 to 500 blocks from spawn and at least 300 blocks from one another.
+
+- Sky Drop: all players fall together from the lobby.
+
+The first landing never causes fall damage.
+
+Late Joiners
+
+Players who join after the game has started can drop into the running challenge. They are invisible for the first 15 seconds.
+
+Two Elimination Modes
+
+- Reviving Mode (default): eliminated players remain as spectators at the spot where they died until an admin revives them.
+
+- Kick Mode: a player who dies is kicked one second later and is kicked again whenever they rejoin, until an admin revives them. Admins are never kicked.
+
+Admin Panel
+
+Admins can manage the challenge without commands:
+
+- View, eliminate and revive players
+
+- Control the lobby: start the game early, cancel the ready check, and admit late players
+
+- Choose the start mode and elimination mode
+
+- Lock the recommended world settings and show or hide nametags for everyone
+
+- Add or remove admins
+
+Player Preferences
+
+Each player can choose their own settings:
+
+- Low Health Heartbeat: a heartbeat sound when health is low
+
+- Low Health Vignette: a faint red glow around the screen when health is low
+
+- See Nametags When Looking at Players: shows the name of the player you are looking at, only to you
+
+Also Included
+
+- Hardcore hearts
+
+- A How to Play guide that explains every rule in game
+
+- Custom sounds for the countdown, the start and each death
+
+Recommended: No Chat
+
+In the original series, chat is disabled and players can only communicate in person. To recreate this:
+
+- Enable Education Edition in the world's Cheats settings.
+
+- Run /ability @a mute true.
+
+Installation
+
+- Download and open the .mcaddon file. Minecraft will import both packs.
+
+- Create or edit a world and activate the Naked and Afraid: BE behavior pack. The resource pack is added with it.
+
+- Load the world. The challenge settings are applied automatically.
+
+No experimental features are required.
+
+Which version should I download?
+
+Add-on version
+Minecraft: Bedrock Edition
+
+v1.0.2
+26.70 or newer
+
+v1.0.0
+26.50 to 26.60
+
+Updating from v1.0.0? Remove the old packs first, then install the new version.
+
+Commands
+
+Command
+Description
+
+/hardcore:info
+Open How to Play
+
+/hardcore:sett

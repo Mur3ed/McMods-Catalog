@@ -1,0 +1,162 @@
+Nether Structure Detector v1.0.2
+
+Find nearby Nether Fortresses and Bastion Remnants while exploring the Nether!
+
+Nether Structure Detector is a Minecraft Bedrock Edition add-on that helps players discover nearby Nether structures using block and mob detection.
+
+It displays the direction, distance, and height difference of possible Nether Fortresses and Bastion Remnants directly on your HUD.
+
+No map, external application, or /locate command is required.
+
+Languages: English / Japanese
+
+Features
+
+- Detect nearby Nether Fortress candidates.
+
+- Detect nearby Bastion Remnant candidates.
+
+- Display direction, distance, and vertical difference.
+
+- Use eight relative directions (Front, Back, Left, Right, and diagonals).
+
+- Optionally display compass directions (North, South, East, West).
+
+- Adjustable scan radius from 1 to 16 chunks.
+
+- Save discovered structure candidates for later navigation.
+
+- Access settings through the detector item.
+
+- Receive a guidebook when joining the world for the first time.
+
+- Craft the detector and guidebook in Survival Mode.
+
+- Designed for use without cheats or experimental features.
+
+How Does Detection Work?
+
+Unlike Chunkbase or the Minecraft /locate command, this add-on does not calculate structure locations from the world seed.
+
+Instead, it examines available blocks and entities in loaded areas of the Nether.
+
+Nether Fortress Detection
+
+The detector searches for clues including:
+
+- Monster spawner blocks (potential Blaze spawners).
+
+- Nether Wart.
+
+- Wither Skeletons.
+
+- Nearby Nether Brick blocks, fences, stairs, and structural patterns.
+
+These clues are combined to identify possible Nether Fortress locations.
+
+Bastion Remnant Detection
+
+The detector searches for:
+
+- Gilded Blackstone.
+
+- Supporting Blackstone blocks and structural patterns associated with Bastion Remnants.
+
+When relevant clues are detected, the add-on records a possible structure location.
+
+Important: Detection is based on clues, not direct access to Minecraft's internal structure-location system. A result marked with high confidence is still a candidate, not a guaranteed structure.
+
+Adjustable Scan Range
+
+Choose a scan radius that suits your device.
+
+Setting
+Maximum Radius
+
+Minimum
+1 chunk (16 blocks)
+
+Light
+2 chunks (32 blocks)
+
+Low Load
+4 chunks (64 blocks)
+
+Standard
+8 chunks (128 blocks)
+
+Wide
+12 chunks (192 blocks)
+
+Maximum
+16 chunks (256 blocks)
+
+The default setting is 8 chunks.
+
+The selected scan radius is an upper limit, not a guaranteed detection distance.
+
+The add-on can only scan areas that are currently loaded and accessible to Minecraft's scripting API.
+
+Increasing the scan radius does not force distant chunks to load.
+
+How to Use
+
+- Craft the Nether Structure Detector.
+
+- Place it anywhere in your hotbar.
+
+- Enter the Nether to activate structure detection.
+
+- Follow the HUD's directional guidance.
+
+- Use the detector item to open its settings.
+
+- Adjust the scan radius according to your device's performance.
+
+The detector searches only while operating in the Nether.
+
+Crafting Recipes
+
+Nether Structure Detector
+
+- 4 Cobblestone
+
+- 1 Glass
+
+- 1 Iron Ingot
+
+Guidebook
+
+- 1 Paper
+
+- 1 Wood material (supported planks or logs)
+
+The guidebook is also given automatically when a player first joins a world with the add-on enabled.
+
+Advantages
+
+Explore without external tools
+
+You do not need to enter a world seed into a website or use a cheat command.
+
+Find structures hidden by terrain
+
+The detector may discover useful clues behind walls, cliffs, or other obstacles within loaded areas.
+
+Easy navigation
+
+Directional HUD guidance helps you approach detected locations without constantly checking coordinates.
+
+Adjustable performance
+
+Choose a shorter scan radius for lighter operation or a wider radius when appropriate.
+
+Remember discovered locations
+
+Previously recorded candidates can remain available for navigation even after you move beyond the active scan radius.
+
+Limitations
+
+Please read these limitations before installing:
+
+-

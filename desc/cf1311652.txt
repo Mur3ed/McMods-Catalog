@@ -1,0 +1,144 @@
+Dont Punch Trees!!
+
+EN - English (V1.2.0)
+
+Tired of starting every world by punching trees?
+
+This addon makes the early game more realistic and challenging: you can no longer break logs or trees with your bare hands. Gather primitive materials like loose rocks, flint shards, and plant fiber to craft your first survival tools.
+
+Main Changes
+
+Log-Breaking Restrictions
+
+- Cannot break logs with bare hands or non-axe tools.
+
+- Logs must have the minecraft:logs tag.
+
+Loose Rocks (NEW!)
+
+Struggling to find stone? Look at the ground!
+
+- Generation: Small rocks (Stone, Andesite, Diorite, Granite) generate naturally on the surface.
+
+- This is the safest way to gather your first cobblestone without hurting your hands breaking stone blocks.
+
+New Primitive Materials & Tools
+
+Flint Shards
+
+- Strike a Stone block while holding Flint in your hand to obtain shards. There is a chance the flint will break into sharp pieces.
+
+- Your first crafting material.
+
+Flint Knife
+
+- Used for gathering fibers and early materials.
+
+- Recipe: 1 Flint Shard + 1 Stick.
+
+Plant Fiber & String
+
+- Obtained by cutting grass with the Flint Knife.
+
+- Used to craft Fiber String, essential for all primitive recipes.
+
+Advanced Wood Processing (UPDATED)
+
+The Axe is now the ultimate woodworking tool. Use any axe (Flint or Vanilla):
+
+- Strip Logs: Right-Click a log.
+
+- Chop into Planks: Sneak (Shift) + Right-Click a Stripped Log (Yields 2 Planks).
+
+- Make Sticks: Sneak (Shift) + Right-Click Planks (Yields 2 Sticks).
+
+Primitive Tool Progression
+
+Craft tools using flint shards + fiber string + sticks:
+
+- Flint Axe First tool capable of chopping trees.
+
+- Flint Pickaxe Early mining tool.
+
+- Flint Hoe Primitive farming tool.
+
+- Flint Shovel Lets you dig soft blocks properly.
+
+- Flint Hammer Crushes blocks into finer materials (Stone Cobble Gravel Sand Dirt).
+
+Guide Book
+
+Players receive a Guide Book on their first spawn to help understand the new mechanics.
+
+Hard & Soft Block System
+
+Soft Blocks
+
+Grass, dirt, sand, gravel, small rocks, etc.
+Safe to break by hand.
+
+Hard Blocks
+
+Stone, logs, dense materials.
+Breaking them by hand deals damage.
+Encourages proper tool progression.
+
+Technical Features
+
+- Does NOT use player.json
+
+- No experimental toggles needed
+
+- Optimized script for better performance and compatibility
+
+Works on Minecraft Bedrock 1.21.300+
+
+No golpees los arboles!!
+
+ES - Espanol (V1.2.0)
+
+Cansado de empezar cada mundo golpeando arboles?
+
+Este addon hace que el inicio del juego sea mas realista y desafiante: ya no podras romper troncos ni arboles con tus manos desnudas. Recolecta materiales primitivos como rocas sueltas, fragmentos de silex y fibra vegetal para fabricar tus primeras herramientas de supervivencia.
+
+Cambios principales
+
+Restricciones para romper troncos
+
+- No se pueden romper troncos con las manos desnudas ni con herramientas que no sean hachas.
+
+- Los troncos deben tener la etiqueta minecraft:logs.
+
+Rocas sueltas (NUEVO!)
+
+Te cuesta encontrar piedra? Mira al suelo!
+
+- Generacion: Rocas pequenas (Piedra, Andesita, Diorite, Granito) se generan naturalmente en la superficie.
+
+- Esta es la forma mas segura de recolectar tu primer empedrado sin lastimarte las manos al romper bloques de piedra.
+
+Nuevos materiales y herramientas primitivas
+
+Fragmentos de pedernal
+
+- Golpea un Bloque de piedra mientras sostienes Pedernal en tu mano para obtener fragmentos. Existe la posibilidad de que el pedernal se rompa en trozos afilados.
+
+- Tu primer material de fabricacion.
+
+Cuchillo de pedernal
+
+- Se usa para recolectar fibras y materiales iniciales.
+
+- Receta: 1 Fragmento de pedernal + 1 Palo.
+
+Fibra vegetal e hilo
+
+- Se obtiene cortando hierba con el Cuchillo de pedernal.
+
+- Se usa para fabricar Hilo de fibra, esencial para todas las recetas primitivas.
+
+Procesamiento de madera avanzado (ACTUALIZADO)
+
+El hacha es ahora la herramienta definitiva para el trabajo de la madera. Usa cualquier hacha (de Pedernal o de Minecraft base):
+
+- Descortezar troncos: Clic derecho

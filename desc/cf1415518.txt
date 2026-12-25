@@ -1,0 +1,89 @@
+--------------------------------------------------------------------------------------------------------------------------
+
+LuckRanks is an advanced rank and chat formatting addon for Minecraft Bedrock Edition. It lets you manage ranks, chat and player appearance fully in game, without any external config files or constant reloading.
+
+Whats new in v1.3?
+
+- Added Notifying toggle to ranks - notifies all players when somebody receives it
+
+- Added Player Info - view basic user data and owned ranks
+
+- Added Global Statistics - see how many players hold each rank
+
+- Added Command Block & NPC support for rank management
+
+- Add rank: /scriptevent ty:rank_add <selector> <rank value>
+
+- Remove rank: /scriptevent ty:rank_rmv <selector> <rank value>
+
+- Added tag support for rank detection
+
+- @p[tag=ty:rank_<rank value>:ty]
+
+- Added Action Logging - tracks who performed which action (viewer W.I.P)
+
+- Added support for following languages
+
+- Spanish
+
+- German
+
+- Polish
+
+- Russian
+
+- Fixes & Improvements
+
+- Optimized performance
+
+- Fixed various small bugs
+
+What this addon does
+
+- Create unlimited ranks with custom names, brackets, colors and text formats
+
+- Use rank weights to control order, including negative weights that are always shown first
+
+- Automatically decide which ranks are displayed based on weight rules
+
+- Edit or delete ranks later, changes apply instantly to all players
+
+Chat and name formatting
+
+- Fully custom chat format using placeholders
+
+- Custom nametag format shown above players
+
+- Change nickname and message colors separately
+
+- Optional repeating color patterns using ...
+
+- Control whether players can use formatting codes in chat
+
+- Built-in chat cooldown to reduce spam
+
+Player features
+
+- Custom display names per player
+
+- Individual color and format settings
+
+- Works with online and offline players
+
+- All data is saved automatically
+
+How to use
+
+- Enable BetaAPIs in Experimental Settings
+
+- Run /rank to open the main menu
+
+- Create, edit and manage ranks through UI forms
+
+- Add or remove ranks from players
+
+- Open the format editor to customize chat and nametags
+
+- Adjust cooldown and other settings in the settings menu
+
+LuckRanks is made for servers that want full control over ranks and chat without messy configs. Everything is handled through menus, updates instantly, and stays simple to manage even on bigger servers.

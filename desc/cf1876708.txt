@@ -1,0 +1,73 @@
+Lively Plants
+
+I wanted the grass to do something when you walk through it. With this add-on, plants lean out of your way, short ones get squashed when you jump or fall on them, and they bounce back after you leave.
+
+It works with grass, ferns, flowers, mushrooms, saplings, tall plants, sugar cane, berry bushes and tall grass towers up to 16 blocks. Tall plants don't just tip over, each block bends a bit more than the one below it.
+
+They should still feel like normal plants:
+
+- They stay where the block was and keep the biome colour.
+
+- You can break them and pick-block them as usual.
+
+- Berry bushes keep their growth stage.
+
+- Fences don't connect to them.
+
+- While you're holding bone meal, shears or a plant, the plants around you turn back into regular blocks, so planting and growing work like they always do.
+
+Only the plants close to a player are animated. Everything else stays a normal block.
+
+Supported plants
+
+From
+Plants
+
+Vanilla
+45
+
+Core Craft
+36
+
+Biomes O' Plenty
+52
+
+Core Craft and Biomes O' Plenty are optional. This add-on doesn't include any of their files, so get them from their creators if you want those plants.
+
+If you've made an add-on with plants and want them to move too, leave a comment and ask.
+
+Installing
+
+Open the .mcaddon file and add both packs (behavior and resource) to your world. No experimental toggles needed. Made for Minecraft Bedrock 1.26.60.
+
+Settings
+
+With cheats on, open the menu and change how far plants lean, how flat they get, whether jumping or only long falls trample them, how close you need to be, and how bright they look with Vibrant Visuals and without. Tall plants have their own settings.
+
+Command
+What it does
+
+/scriptevent lp:menu
+Opens the menu
+
+/give @s lp:menu_item
+Gives you an item that opens the menu
+
+/scriptevent lp:split
+Plant faces move together or separately
+
+/scriptevent lp:auto
+Turns the effect on or off
+
+/scriptevent lp:back
+Turns it off and puts all the normal blocks back
+
+Run /scriptevent lp:back before you remove the add-on, or you'll be left with invisible blocks where the plants were.
+
+What doesn't work
+
+- Sunflowers, crops, vines, hanging plants, sweet berry bushes, flat things like petals and lily pads, and underwater plants like seagrass and kelp don't move.
+
+- Picking from a moving berry bush takes two taps. The first one brings the real bush back.
+
+- After a Minecraft update some plants may sit a little too high or low until I update the add-on.

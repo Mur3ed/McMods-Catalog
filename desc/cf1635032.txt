@@ -1,0 +1,57 @@
+LockSystem is a lightweight Bedrock addon that lets you protect your chests, barrels, doors, and trapdoors with craftable locks and keys keep your valuables safe from griefers and thieves!
+
+Features:
+
+Lock chests, barrels, doors, and trapdoors
+
+Unique key for each lock only key holders can access
+
+Duplicate keys for trusted players using a blank key
+
+Lockpick with 5% chance to break the lock
+
+Admin crowbar to remove any lock instantly
+
+Double chest and double door support
+
+Works in all dimensions (Overworld, Nether, End, and custom)
+
+Locked blocks cannot be broken by non-owners
+
+Keys become blank if the lock is removed or destroyed
+
+Auto-cleanup locks are removed if the block disappears
+
+Data persists after world reload
+
+Installation:
+
+1. Download addon
+
+2. Enable Beta APIs in world experiments
+
+3. Add the pack to your world and enjoy!
+
+How to use:
+
+Place lock hold lock item + interact with block key appears
+
+Open locked block hold the key + interact
+
+Remove lock sneak + interact with matching key (owner only)
+
+Duplicate key hold blank key + interact with your locked block
+
+Lockpick hold lockpick + interact with locked block (5% chance)
+
+Admin remove hold crowbar + interact with any locked block
+
+Items:
+
+arniteling:lock Lock
+
+arniteling:key Key (blank or bound)
+
+arniteling:picklock Lockpick (5% chance)
+
+arniteling:crowbar Admin tool (removes any lock)

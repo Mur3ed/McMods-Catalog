@@ -1,0 +1,82 @@
+hount3rs Economy (v1.0.0) English Description
+
+A complete, balanced, and anti-exploit economy framework for Minecraft Bedrock Servers and Worlds.
+
+hount3rs Economy is an all-in-one financial ecosystem designed to transform your survival world or multiplayer server into a thriving economy. Say goodbye to hyperinflation caused by raid farms and broken villager trades!
+
+Xbox Achievements Friendly!
+This add-on is optimized to run without disabling Xbox achievements in your world, allowing players to keep unlocking trophies while enjoying a full economy system.
+
+Key Features
+
+Physical Coins & Scoreboard Display
+
+- Physical & Tangible Items: Coins exist as real items in the gameplayers can carry them in their inventory, store them in chests, or hand them directly to other players.
+
+- Scoreboard Support: Full scoreboard display support with personal player controls. Can be enabled globally by admins or toggled ON/OFF individually by each player to customize their HUD.
+
+- 3 Currency Tiers: Fully supports Copper, Silver, and Gold coin tiers.
+
+- Custom Names & Values: Customize the names and conversion ratios of all three currencies to fit your server's lore.
+
+- API / ID Customization: Configurable namespace and item identifiers for seamless compatibility with external add-ons.
+
+Offline Trading & Persistent Delivery
+
+- Offline Market Sales: Post items on the market with complete peace of mind. If you make a sale while offline, your earnings will be safely stored and delivered to you the moment you reconnect.
+
+- Persistent Mail & Admin System: Letters, player-to-player messages, and administrative support notes (complaints/suggestions) are stored in-game persistently. Whether players or admins are online or offline, messages will never be lost.
+
+Bank & Currency Exchange
+
+- Emerald Auto-Conversion: Intercepts emerald drops from mobs and automatically credits them to the player's wallet balance.
+
+- Exchange House: Convert your physical emeralds into digital/item currency and vice versa at any time.
+
+- Mineral Buyback: Sell high-value mined resources (Diamond and Netherite) directly to the system for instant cash flow.
+
+Anti-Exploit & Anti-Raid Security
+
+- Raid Farm Cooldowns: Intelligent detection system that monitors kill rates. Earnings are only granted when final kills are performed directly by the player, preventing AFK farm exploits from ruining the economy.
+
+- Custom Villager Trading: Replaces vanilla villager trade menus with a balanced interface to prevent players from becoming instant millionaires using stick trades. Custom villager screens can be freely toggled ON or OFF by admins.
+
+Player-to-Player & Global Market
+
+- P2P Marketplace: Trade directly with other online players.
+
+- Global Server Shop: Buy essential items with a dynamic 15% server mark-up.
+
+Banking Services: Loans & Credit
+
+- Personal Loans: Take out loans with variable interest rates adjustable by the server setup.
+
+- Dynamic Due Dates: Payment schedules calculate repayment periods based exclusively on actual in-game active days played, ensuring fairness.
+
+- Late Payment Interest: Penalty rates automatically apply to overdue accounts.
+
+Social Mailbox & System Support
+
+- P2P Mail: Send letters, messages, and trade notes directly to other players.
+
+- Admin Mailbox: Built-in player support system for complaints and suggestions.
+
+Universal UI & Multi-language
+
+- Custom & Native UI: Seamlessly switch between the custom retro/sci-fi interface (Billetera Perrona) and native forms.
+
+- 14 Languages Available: Built-in localization support for 14 languages (including Spanish, English, and more).
+
+Admin Configuration (Libro Admin)
+
+Admins have access to an in-game setup panel to tune:
+
+- Currency multipliers, conversion ratios, and global scoreboard settings.
+
+- Anti-farm sensitivity, cooldown delays, and custom villager UI toggle (ON/OFF).
+
+- Variable interest rates for loans and default penalties.
+
+- Language preferences (14 available) and custom item ID tags.
+
+Installation 

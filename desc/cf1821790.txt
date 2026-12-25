@@ -1,0 +1,70 @@
+Infinite Chunk Mirror
+
+Build Once, Repeat Forever
+
+By yogamerz Minecraft Bedrock & Pocket Edition 1.21.80+
+
+What is it?
+
+Every block you place, break or change is copied into every chunk around you. Build one house and watch the whole world fill with copies, nearest chunks first. Walk somewhere new and the pattern follows you. Everything is saved with your world.
+
+Features
+
+- Copies everything you do: placing, breaking, opening doors, hoeing, buckets, flint & steel and more
+
+- Two-block objects done right: doors, beds and tall plants are always copied in one piece
+
+- Two modes: Chunk Columns (X/Z) or 3D Cells, which also repeats every 16 blocks up and down
+
+- Lag-free engine: works a little each tick with 4 speed options (Gentle for phones up to Turbo)
+
+- Live progress on the action bar
+
+- Auto-fill: chunks that aren't loaded yet are filled as soon as they load
+
+- Verify pass: torches, flowers and doors are re-checked and fixed automatically
+
+- Waterlogged blocks stay waterlogged
+
+- Safe: never places a block inside a player and skips command/structure blocks
+
+- Undo your last edit
+
+- Crash-safe saving: closing the game mid-save never breaks your world
+
+How to Use
+
+- Activate the Behavior Pack (the Resource Pack is added automatically). No experiments needed.
+
+- You get the Chunk Mirror Controller when you first join.
+
+- Place or break any block and watch it spread across the chunks around you.
+
+- Use the Controller (in the air or on a block) to open Settings, Pause, Status, Undo and Clear.
+
+Commands (optional)
+
+/scriptevent icm:menu icm:status icm:on icm:off icm:undo icm:give
+/scriptevent icm:radius 8 icm:speed fast icm:mode cube icm:clear all
+
+To lock settings to admins: /tag <name> add icm_admin
+
+Good to Know
+
+- Only loaded chunks can be changed. Far chunks fill in when you get close.
+
+- Up to 40,000 recorded blocks per world, with a radius of 116 chunks.
+
+- Not copied: redstone/piston movement, sign text and chest contents.
+
+- On phones, use Gentle speed for huge builds.
+
+Author
+
+yogamerz
+All code, icons and textures are original work made from scratch.
+Please do not re-upload this add-on. Share the official CurseForge link instead.
+
+Found a bug or have an idea? Leave a comment. Feedback is always welcome!
+
+If you enjoy it, don't forget to like and follow for more add-ons!

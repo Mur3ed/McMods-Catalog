@@ -1,0 +1,23 @@
+Stand still for 10 seconds and a life-size cat takes your place!
+
+When a player stays still for 10 seconds, they are replaced by a standing cat the same height as the player. Moving, jumping, attacking or taking damage brings the player back.
+
+Features
+
+- Cat is the same size as the player
+
+- Works in multiplayer: everyone who has the pack sees AFK players as cats
+
+- Light resource pack (under 1 MB)
+
+Notes
+
+- Third-person view only (not shown in first person)
+
+- For other players, the 10 seconds start counting when they come into your view
+
+- Modifies the player's client entity, so it may conflict with other packs that change the player model. Put it at the top of the pack list
+
+- Made for Minecraft Bedrock 26.52
+
+Credits: [add the source of the cat image here]

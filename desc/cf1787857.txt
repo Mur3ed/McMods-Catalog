@@ -1,0 +1,57 @@
+Twelve of our single survival add-ons in one pack. Each one has its own switch, saved in the world, so you keep the ones you like and turn the rest off without editing files or reloading. Achievements stay on: stable Script API only, no experiments, no custom blocks, items or entities, cheats stay off. Made for Realms, dedicated servers and local worlds; tested on the dedicated server, not yet on a real Realm or a real game client.
+
+Features
+
+On when you add the pack:
+
+- Graves: your items and XP wait in a chest at the death spot until you tap it; nobody else can open or break it. /grave, operators /graves, /gravedrop, /graveconfig.
+
+- Harvest and Replant: tap or break a ripe crop and it plants itself again. /harvest turns it off for yourself; operators /harvestconfig.
+
+- Sleep Vote: skip the night when enough players are in bed or vote. /sleepvote, /sleepno, /sleepstatus; operators /sleepconfig.
+
+- Pets Can't Die: tamed wolves, cats, parrots and horses take no damage, and are lifted back out of the void. /safepets; operators /safepetsconfig.
+
+- No Phantoms: phantoms never come. /nophantoms; operators /nophantomsconfig.
+
+- Fast Leaf Decay: chop a tree and its leaves fall in seconds, with the usual drops. Operators /leafdecayconfig.
+
+- Death Location Note: tells you where you died, keeps the distance on screen, remembers your last five. /lastdeath; operators /deathnoteconfig.
+
+Off until an operator turns them on:
+
+- Keep Inventory Plus: keep everything, gear only or the hotbar on death, per player. /keepinv; operators /keepinvfor, /keepinvconfig. It starts off because with it on nothing drops, so Graves has nothing to keep. Turning it on while Graves is on says so once in chat.
+
+- Java Combat: Java's attack cooldown and sweep, with a charge bar. /combat; operators /combatconfig.
+
+- Always Day: holds the clock at midday. /dayclock; operators /dayclockconfig.
+
+- Unbreakable Tools: tools and armour never wear out. /unbreakable; operators /unbreakableconfig. Turning it off later leaves items it already made unbreakable as they are.
+
+A pack setting, not a switch:
+
+- Richer Ore Generation: more ore in new chunks. Choose Off, Light, Medium or Heavy in the pack's settings (the gear icon) when you add the pack to a world. Off is the default. Feature rules can't be changed by a script, so /tweaks only shows which one the world uses; to change it, change the pack setting. It only affects chunks generated after that.
+
+Switches
+
+- /tweaks lists every feature, on or off, with its commands. Anyone can use it.
+
+- /tweaks graves off, /tweaks keepinventory on and so on change one feature. Operators only, and it works from the server console too.
+
+- An operator who types /tweaks alone also gets a menu: tap a feature to switch it.
+
+- A switch works at once, no /reload needed. A switched-off feature stops reacting straight away, and its commands answer that it is off. Switching on Always Day, No Phantoms or Keep Inventory Plus sets the game rule it uses; switching it off gives the rule back.
+
+- Switching Graves off leaves graves already in the world as ordinary chests anyone can open; collect them first, or switch Graves back on and they are protected again.
+
+- Every feature's own settings work as in the single pack (/graveconfig keepXpPercent 50 and so on), saved in the world.
+
+Upgrading from the single packs
+
+Remove the old single packs from the world first (Graves, Harvest and Replant, Sleep Vote, Keep Inventory Plus, Pets Can't Die, Java Combat Tweaks, Richer Ore Generation, No Phantoms, Always Day, Fast Leaf Decay, Death Location Note, Unbreakable Tools). If both are in a world, every command is there twice and clashes. Before removing them:
+
+- Collect your graves. The bundle can't see data saved by the single Graves pack, so old graves become plain chests.
+
+- Settings changed with the single packs' config commands start from the defaults again in the bundle.
+
+- If you used Keep Inventory Plus, Always Day or No Phantoms, the world's game rules

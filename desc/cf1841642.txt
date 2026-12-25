@@ -1,0 +1,66 @@
+Ever wished Bedrock's effect icons looked better? Aspects Core replaces them with a cleaner HUD. Good and bad effects get their own groups, sorted by time left, with a thin timer bar under each icon.
+
+It started as a toolkit for add-on developers who needed custom status effects that look native. It turned out to be just as good for regular players who want a nicer HUD. You don't need to be a developer to use it.
+
+Requires Minecraft Bedrock 26.60 or newer. Experimental toggles are not required. However, the mod does disable achievements. This is a Minecraft change that applies to every add-on not from the Marketplace, not something specific to this mod.
+
+Features
+
+Good and Bad groups: Beneficial and harmful effects are split into their own groups, so you can read your status at a glance.
+
+Timer bars: Every effect gets a thin bar under its icon that shrinks as time runs out. Infinite effects don't have one.
+
+Sorted by time left: The effect closest to running out comes first, and infinite effects come last.
+
+Three layouts: Choose Rows, Lines or Combo, which picks the best layout for your platform.
+
+Vanilla effects included: Speed, Strength, Night Vision and the rest are tracked automatically with the same icons you know.
+
+Custom effects for add-ons: Other add-ons can register their own effects with an icon, a color and a good or bad type. They sit in the same HUD as vanilla effects.
+
+Saved across logins: Custom effects survive relogging and time counts down only while you're online. They clear on death and milk, unless the add-on opts out.
+
+Room for lots of effects: It holds up to 128 effects per group, and extras wait in a queue until a slot opens.
+
+No gameplay changes: Aspects Core only displays and tracks effects. Nothing gets stronger, weaker or faster.
+
+For Players
+
+Turn on both packs and your effect icons change. That's it. To change the layout, open your world's Behavior Packs, tap Aspects Core, then tap the gear icon. The default is Combo, and changes apply within about 5 seconds. The setting belongs to the world, so the world owner picks it.
+
+Custom effects only appear when another add-on uses Aspects Core, like Blood Magic. On its own, it upgrades how vanilla effects look.
+
+For Developers
+
+Aspects Core is a free framework for adding custom status effects to your own add-ons. Everything runs through /scriptevent, so you don't import anything from it.
+
+Register and apply: Register an effect once, then apply it with a duration in ticks.
+
+Events: You get applied, expired and removed events, so your own logic knows when an effect ends.
+
+HUD text lane: Aspects Core owns the title channel. Send your HUD text through it to avoid clashes.
+
+Hide vanilla effects: If you use a vanilla effect as a tool, hide its icon so players don't see two.
+
+Stable API: The commands, events and settings won't be renamed or changed.
+
+Built in a real mod: Aspects Core grew out of Blood Magic (Unofficial), which uses the framework for custom effects like flight and Obsidian Cloak. The HUD text lane and effect hiding were added because Blood Magic needed them.
+
+/scriptevent aspects_core:register {"id":"mymod:frost","icon":"mymod/frost","color":"cyan","type":"harmful"}
+
+/scriptevent aspects_core:apply {"id":"mymod:frost","duration":200}
+
+Full documentation: Developer Notes
+
+Add-ons that use Aspects Core
+
+Blood Magic (Unofficial): Its own effects, like flight and Obsidian Cloak, show up as proper icons in this HUD. It's a sister mod, released alongside Aspects Core. Neither one requires the other.
+
+Making an add-on that supports Aspects Core? Message me and I'll list it here. If you can, add a link back to this page and list it as a related project so players can find it.
+
+Good To Know
+
+Custom effects don't appear in Bedrock's effects menu. Vanilla effects still show there, but custom effects only appear in the Aspects Core HUD. This is a Bedrock limitation.
+
+Instant effects have no icon. Instant Health, Instant Damage and Saturation are never shown.
+

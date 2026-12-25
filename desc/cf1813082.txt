@@ -1,0 +1,61 @@
+Block-Bay
+
+A player-to-player marketplace. Players list items for sale, others buy them with in-game money, and sellers get paid even when offline.
+
+Setup
+
+- Enable both packs (BP + RP) on your world.
+
+- As an operator, run /setup.
+
+- Enter the money scoreboard name (default blockbucks) and press Save.
+
+Until /setup is run, the shop tells players an operator must set it up first. You can re-run it any time to change the scoreboard.
+
+If item icons look wrong because of other add-ons, run /calibrate and adjust the offset until the icons match their labels.
+
+Commands
+
+Command
+Who
+What
+
+/shop
+everyone
+Browse, buy and sell items
+
+/listings
+everyone
+View and cancel your listings
+
+/balance [player]
+everyone (others: op)
+Show a balance
+
+/setup
+op
+Run the setup wizard
+
+/calibrate
+op
+Fix item icons
+
+/addmoney <player> <amount>
+admin
+Give money
+
+/removemoney <player> <amount>
+admin
+Take money
+
+How it works
+
+- Money is a scoreboard objective. Give it out with /addmoney, or players earn it by selling.
+
+- Selling: open /shop, choose Sell Items, pick an item and set a price (max 1,000,000). Each player can have 15 listings, and the shop holds 120. Bundles and shulker boxes can't be listed.
+
+- Buying: choose Buy Items, pick a listing and confirm. You need enough money and inventory space, and you can't buy your own listing.
+
+- Payouts: sellers are paid instantly if online, otherwise when they next join.
+
+- Cancelling: My Listings returns a listing to your inventory.

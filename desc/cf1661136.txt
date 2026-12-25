@@ -1,0 +1,73 @@
+Taming a pet takes time, and losing it to a creeper, a lava pool or a bad fall is the worst. With Immortal Pets, every animal you tame becomes immune to all damage. No items, no commands, no setup. Tame it and it's safe.
+
+- How It Works
+
+As soon as an animal is tamed, it stops taking damage from anything: mobs, players, explosions, lava, fire, falling, drowning, potions and even /kill. Wild animals still take damage like normal until you tame them.
+
+If a pet falls into the void, it's teleported back to you instead of falling forever.
+
+- Protected Pets
+
+- Wolves, cats and parrots
+
+- Horses, donkeys, mules and zombie horses once tamed
+
+- Skeleton horses once their skeleton rider is gone
+
+- Llamas, plus trader llamas you tame yourself
+
+- Camels and camel husks once saddled
+
+- Happy ghasts
+
+- Nautilus and zombie nautilus once tamed
+
+- Pets from other addons that use Minecraft's normal taming
+
+- What Stays Killable
+
+To keep the game fair, some mobs that count as "tamed" are left alone:
+
+- Skeleton horses and camel husks while a hostile mob is riding them
+
+- Wild camels until you put a saddle on them
+
+- Llamas still led by a wandering trader
+
+- For Server Owners
+
+Need to make a pet killable again, for PvP or to remove it? Give it the mortal tag and it loses its protection:
+
+/tag @e[type=wolf,r=5] add mortal
+
+Remove the tag to protect it again. Typing commands needs cheats enabled, which turns off achievements for that world.
+
+- Features
+
+- Achievement-safe - Does NOT disable achievements or trophies
+
+- No experiments needed - Works on a normal world
+
+- Multiplayer ready - Every player's pets are protected
+
+- Lightweight - A single small script, no new mobs or items
+
+- Works with existing worlds - Pets you already have are protected right away
+
+- Compatibility
+
+- Minecraft Bedrock Edition 26.20+
+
+- Works on Android, iOS, Windows, Console
+
+- Behavior Pack only, no Resource Pack needed
+
+- Compatible with other addons
+
+- Installation
+
+- Download the file and import it into Minecraft
+
+- Apply the pack to your world under Behavior Packs
+
+- Tame your pets and stop worrying about them

@@ -1,0 +1,19 @@
+Addon Darkenous: Sedikit menggelapkan lingkungan, menciptakan bayangan yang lebih gelap. Namun, kegelapan yang dihasilkan hanya sedikit agar permainan lebih nyaman.
+
+Addon MoreFoggy: Dibandingkan dengan versi 1.3, Seraphic 1.5 memiliki kabut yang sedikit lebih tipis, dan dalam addon ini, kami membuatnya lebih tebal, bahkan lebih tebal dari versi 1.3. Namun, kabut hanya akan menimbulkan bayangan di sekitar matahari, bukan menyebabkan kabut di seluruh langit dan daratan seperti pada versi 1.3.
+
+PixPhic: Kami telah mengadopsi add-on Pixelate dari Vibrant Visuals ke dalam add-on PixPhic (Pixelate dari SeraPhic) dengan ukuran texel 32. Pixelate mencakup tidak hanya bayangan tetapi juga pantulan.
+
+StayWater: Addon ini awalnya dirancang untuk PixPhic karena kami lupa menonaktifkan file gelombang air di PixPhic. Dengan addon ini, PixPhic akan terlihat lebih baik tanpa gelombang. Namun, jika Anda menyukainya, Anda juga dapat menginstalnya di paket utama Seraphic!
+
+SeraphicAddonPack - ZzaAddon - v1.7.X
+
+Changelog 1.7.X :
+
+1. Darkenous : Since the default setting already felt dark, "Darkenous" has been made even darker to ensure the dark atmosphere is much more impactful! (Change notes: Contrast adjusted to 1.45 and Midtone Gamma adjusted to 1.2 (previously Contrast 1.35 and Gamma 1.55). Highlights Gamma changed to 1.8 (previously 1.9), and Shadows Gamma changed to 1.55 (previously 1.9))
+
+2. MoreFoggy : Increased volumetric fog density to 0.34 in the air, as the default Volumetric Fog was also increased to 0.11 in ZZA1 (MoreFoggy was previously 0.22 and the previous default was 0.09)
+
+3. PixPhic : Adjusted texel size to 16 to make the pixelated look more prominent (previously 32)
+
+4. StayWater : --- No changes to StayWater ---

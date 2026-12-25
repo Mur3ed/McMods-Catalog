@@ -1,0 +1,98 @@
+Dynamic Kit Creator
+
+The ultimate, fully in-game UI kit builder for Minecraft Bedrock Realms and Servers.
+Subscribe trying to reach 500 subs all your support means alot :)
+
+You May Also Enjoy The Addon Below!!
+[Realm Compatible] RPG Skills & Prestige: Evolved - Minecraft Bedrock Addons - CurseForge
+
+Tired of spending hours hardcoding item IDs and amounts into scripts or command blocks? Dynamic Kit Creator completely revolutionizes how you make kits on your server. Build Starter Kits, Daily Rewards, and VIP bundles entirely in-game using a stunning user interface.
+
+Simply put the items you want into your inventory, open the menu, and click "Create from Inventory". The addon will instantly read your items, custom names, and lore, saving it perfectly to your realm's database!
+
+Core Features
+
+- Create from Inventory: The fastest way to make kits! Arrange your inventory with swords, armor, and food, and the addon reads it automatically.
+
+- In-Game Manual Editor: Prefer typing? Use the "Manual Entry" mode to add, remove, and edit items one by one. You can even set custom Item Names and Lore directly in the UI!
+
+- Smart Cooldown System: Prevent players from spamming items. Set presets like Daily (24h), Weekly, 1-Hour, or One-Time Use. Players see a live countdown timer when a kit is on cooldown.
+
+- VIP Permission Locks: Easily restrict kits to specific players. If you set a required tag (e.g., vip), players without the tag will see the kit locked in their menu!
+
+- The Kit Hub: A beautiful, clean player-facing menu where users can view and claim their available kits with satisfying sound effects and visual feedback.
+
+How to Use
+
+For Admins (Setup):
+
+- Give yourself the admin tag: /tag @s add admin
+
+- Hold a Stick and interact (Right-Click/Long Press) to open the Admin Panel.
+
+- Click "Create New Kit" and follow the UI prompts!
+
+- alternatively use /scriptevent dynamic:kits
+
+For Players:
+
+Players can open the Kit Hub by holding the Stick, or you can trigger the menu using an NPC/Command Block with the command:
+/scriptevent dynamic:kits
+
+Important Requirements & Realms Setup
+
+For this massive addon to function without errors, you MUST enable Cheats and the following experimental world setting:
+
+- Beta APIs
+
+Playing on a Server or Realm?
+Because Bedrock does not allow direct activation of script experiments on active Realms, follow this specific deployment process:
+
+- Create a new world (or download your current active Realm) to your local device.
+
+- Navigate to World Settings, and toggle on Cheats and Beta APIs.
+
+- Activate the Addon Behavior Pack and Resource Pack under your world settings.
+
+- Upload this newly configured world file directly back to replace your active Realm slot!
+
+Our Socials
+
+- Nasaremix Studios Discord: https://discord.gg/6rjTGkRBzP
+
+- YouTube Channel: https://www.youtube.com/@Nasaremixstudios
+
+- Twitch Profile: https://www.twitch.tv/nightvorn
+
+Usage Guidelines
+
+What You Can Do:
+
+- Use this addon for worlds, servers, realms, exploration, or learning.
+
+- Share feedback and suggestions to help improve the addon.
+
+- Enjoy its features freely within these guidelines.
+
+- Produce and share gameplay media videos images etc, showcase videos, or live streams (Please credit Nasaremix Studios! and provide direct links do not create own).
+
+What You Cant Do:
+
+- Do not create separate download links for the addon.
+
+- Do not steal or copy any part of the addon for personal projects.
+
+- Do not redistribute the addon as your own work.
+
+- Do not edit or share modified versions of the addon.
+
+Note
+The ONLY official pages to download my addons are:
+
+- Modbay (nasaremix)
+
+- https://mcpedl.com/user/nasa-x-remix/
+
+- https://www.curseforge.com/members/nasaremix/projects
+
+Any other site or repost is unauthorized and may contain stolen or unsafe files.

@@ -1,0 +1,141 @@
+SMP Manager Complete SMP Management Addon
+
+SMP Manager is an all-in-one management addon designed for Minecraft Bedrock SMP servers. It brings together essential multiplayer features in one interactive menu, making server management easier and providing players with a better survival experience.
+
+Main Features
+
+Economy System
+
+- Player bank and money transfers
+
+- Daily rewards
+
+- Buy and sell items
+
+- Player balance management
+
+Shop System
+
+- Interactive shop menu
+
+- Buy and sell items
+
+- Shop management for administrators
+
+Homes & Teleportation
+
+- Up to 5 homes per player
+
+- Custom warps
+
+- Server spawn teleportation
+
+- TPA requests to teleport to other players
+
+Teams
+
+- Create your own team
+
+- Invite other players
+
+- Team management
+
+- Friendly fire settings
+
+Player Statistics
+
+- Player profiles
+
+- Kill and death statistics
+
+- Player leaderboards
+
+Administration Tools
+
+- Set and manage the server spawn
+
+- Create and manage warps
+
+- Freeze players
+
+- Kick and ban players
+
+- Unban players
+
+- View player inventories
+
+- Manage player money
+
+- Send server announcements
+
+- Manage player reports
+
+- Customize the spawn protection radius
+
+- Customize the sidebar name
+
+Protection Systems
+
+SMP Manager includes several protection features to improve multiplayer gameplay:
+
+- Spawn protection with a configurable 30-block radius by default.
+
+- PvP disabled inside the protected spawn area.
+
+- Fall damage disabled at spawn.
+
+- Blocks protected at spawn.
+
+- Teleportation disabled during combat for 15 seconds.
+
+- Combat logging penalty: players who disconnect during combat receive a death and a 10% money fine when they return.
+
+Multilingual Support
+
+The interface automatically adapts to each player's Minecraft language.
+
+7 supported languages:
+
+- French
+
+- English
+
+- Spanish
+
+- Brazilian Portuguese
+
+- German
+
+- Russian
+
+- Simplified Chinese
+
+Installation
+
+1. Open the ".mcaddon" file to import it.
+
+2. Activate SMP Manager in the world's Behavior Packs settings.
+
+3. Activate SMP Manager in the Resource Packs settings.
+
+4. Join your world.
+
+Getting Started
+
+1. Give yourself the admin tag using "/tag @s add admin".
+
+2. Open the SMP Manager menu using the SMP Manager compass or type "/menu" in chat.
+
+3. Go to Administration and select Set Spawn Here.
+
+Important Information
+
+- Requires Minecraft Bedrock version 26.10 or newer.
+
+- Land claiming is not currently supported.
+
+- Both the Behavior Pack and Resource Pack of SMP Manager must be enabled.
+
+---
+
+Enjoy managing your SMP server with SMP Manager!

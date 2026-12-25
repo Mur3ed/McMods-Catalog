@@ -1,0 +1,175 @@
+DEVELOPMENT TASK: ADVANCED THROWING DISC ENCHANTMENT SYSTEM
+
+https://throwing-discs-two.vercel.app/
+
+Minecraft Bedrock Edition Addon
+
+You are a senior Minecraft Bedrock Edition Addon Developer specializing in Script API, custom weapons, projectile physics, enchantment systems, multiplayer combat, and survival gameplay.
+
+I already have a Throwing Disc Addon project with five weapon variants:
+
+1. Copper Throwing Disc
+
+2. Iron Throwing Disc
+
+3. Gold Throwing Disc
+
+4. Diamond Throwing Disc
+
+5. Netherite Throwing Disc
+
+Your task is to implement a complete, functional, balanced enchantment system specifically designed for these weapons.
+
+IMPORTANT:
+
+Do not create a separate addon. Integrate everything into my existing Throwing Disc Addon project. First inspect the existing source code and understand its architecture before making modifications.
+
+1. COMPLETE ENCHANTMENT LIST
+
+Implement all 20 enchantments.
+
+CORE ENCHANTMENTS
+
+Enchantment| Max Level| Effect
+
+Sharpness| V| Increases damage by 0.5 per level.
+
+Piercing| IV| Allows the disc to pass through additional enemies.
+
+Ricochet| III| Increases the number of block bounces.
+
+Returning| III| Increases projectile return speed.
+
+Power| V| Increases throwing velocity and slightly improves impact damage.
+
+Unbreaking| III| Reduces durability consumption.
+
+Mending| I| Repairs the disc using collected XP.
+
+Aerodynamic| III| Increases maximum flight distance.
+
+COMBAT ENCHANTMENTS
+
+Enchantment| Max Level| Effect
+
+Fire Aspect| II| Sets enemies on fire.
+
+Knockback| II| Increases knockback on impact.
+
+Looting| III| Improves eligible mob drops when killed by the disc.
+
+Multishot| I| Launches three discs in different directions.
+
+Critical Strike| III| Provides a chance of bonus damage.
+
+Crippling| II| Applies Slowness to enemies.
+
+Lifesteal| II| Restores a small amount of owner health on successful hits.
+
+Shieldbreaker| II| Briefly disables an opponent's shield when successfully striking a blocking player.
+
+ADVANCED ENCHANTMENTS
+
+Enchantment| Max Level| Effect
+
+Tracking| II| Slightly guides the disc toward nearby enemies.
+
+Wind Burst| II| Creates a wind knockback effect on impact.
+
+Spectral| II| Makes hit enemies glow temporarily.
+
+Combo| III| Consecutive hits on different enemies increase subsequent damage.
+
+2. SIGNATURE FEATURE: COMBO THROW
+
+This is the most important feature.
+
+Create a complete multi-target throwing system.
+
+Example:
+
+A player throws a Netherite Disc toward five enemies.
+
+- Enemy 1 gets hit.
+
+- Disc continues through Enemy 2.
+
+- Disc continues through Enemy 3.
+
+- Disc hits a wall and ricochets.
+
+- Disc hits Enemy 4.
+
+- Disc hits Enemy 5.
+
+- Disc automatically returns to the original thrower.
+
+The disc must feel like a real returning weapon.
+
+Combo Throw Rules
+
+1. Maximum five unique enemy hits per throw.
+
+2. Each enemy can only be damaged once per throw.
+
+3. Piercing allows the disc to pass through targets.
+
+4. Ricochet changes the disc's direction after hitting suitable surfaces.
+
+5. Returning activates after the outbound journey or when the five-target limit is reached.
+
+6. The disc must return to its original owner.
+
+7. The owner must be immune to their own disc.
+
+8. Prevent repeated-hit exploits.
+
+9. Prevent item duplication.
+
+10. Preserve all enchantments when the disc returns.
+
+3. COMBO ENCHANTMENT
+
+Implement Combo I, II and III.
+
+Each successful hit on a new enemy increases the damage of the next hit.
+
+Level| Damage bonus per consecutive hit
+
+Combo I| +0.5
+
+Combo II| +1.0
+
+Combo III| +1.5
+
+For Combo III, the maximum accumulated bonus is +6 damage.
+
+Example:
+
+Enemy| Additional damage
+
+Enemy 1| +0
+
+Enemy 2| +1.5
+
+Enemy 3| +3
+
+Enemy 4| +4.5
+
+Enemy 5| +6
+
+Rules:
+
+- Combo only activates against unique targets.
+
+- Repeated hits against the same entity cannot increase the bonus.
+
+- Reset the combo after the throwing cycle finishes.
+
+- Make the combo system work correctly in multiplayer.
+
+4. PIERCING SYSTEM
+
+Implement the following target progression:
+
+Enchantment| Maximum uniqu

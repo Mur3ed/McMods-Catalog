@@ -1,0 +1,50 @@
+Apex Mobs_Custom Hard Mode
+
+Fewer monsters. Deadlier nights. A lighter world.
+
+Apex Mobs turns survival into a real challenge without flooding your world with
+mobs. Hostile mobs spawn less often and in smaller groups, but every one of them
+is better equipped, faster and far more dangerous. With fewer entities loaded,
+worlds and servers run smoother, and every encounter really counts.
+
+FEATURES
+- Rarer hostile mobs: smaller groups and lower limits for each type of mob.
+Drowned are especially rare.
+- Better equipped mobs: zombies, skeletons and their variants spawn with vanilla
+armor and weapons much more often, right from the first night.
+- Gear stays rare: armor is seldom dropped, so the world does not fill up with
+free equipment.
+- Faster threats: hostile mobs that cannot wear gear move faster.
+- Greater rewards: hostile mobs drop more experience.
+- Tougher Nether: Blazes, Ghasts, Magma Cubes, Zombified Piglins, Wither
+Skeletons and Soul Sand Valley Skeletons are harder to kill, and Blaze attacks
+and Ghast fireballs hit harder.
+- Better Wither: more health, stronger skulls, more speed and a much bigger
+experience reward.
+- Better Ender Dragon: a massive health boost, stronger attacks and breath, more
+speed, and a huge experience bonus shared among the players who defeat it.
+
+THREE DIFFICULTY MODES
+Choose your mode with the gear icon of the pack in your world settings:
+- Hard- (Easier): a lighter step up from vanilla.
+- Hard+ (Recommended): the full Apex experience. Default mode.
+- Hard++ (Extreme): even better equipped mobs, a deadlier Nether and the
+strongest bosses.
+
+SERVERS
+Includes a separate server pack for each mode. On a Bedrock Dedicated Server you
+change the mode by editing a single line in world_behavior_packs.json. Full
+instructions in English and Spanish are in the included README.txt.
+
+PERFORMANCE
+- Behavior pack only. No experimental features required.
+- Fewer entities means less lag, made with multiplayer servers in mind.
+- The only script runs once, when the Ender Dragon dies. No constant loops and
+no extra experience orbs.
+
+NOTES
+- Mob spawners, structures and raids keep their vanilla spawning. Illagers are
+unchanged.
+- This add-on replaces vanilla mob files and may conflict with other add-ons
+that edit the same mobs.
+- Requires Minecraft Bedrock 1.26.60 or newer.

@@ -1,0 +1,80 @@
+Only for servers
+
+You can play this add-on only 2 ways: by joining someone server hosting with this add-on or joining your own server (limitation due to server-net module).
+
+SpeakCraft currently supporting only English, Russian, Ukrainian, Polish, German, French and Spanish as foreign language same as game(native) languages.
+
+Connection managing via web interface (any your browser) on site https://speakcraft.bambas.xyz/p/6-digit_code. None of your data is stored and all speech recognition is done by basic speach recognition function for web search via Google Services. I don't use your voice data to train AI or sell it to third party or big tech companies.
+
+=============================================================
+
+SpeakCraft - Complete Connection Guide
+
+---
+
+Method 1 - Installing on Your Own Minecraft Bedrock Server (BDS / Endstone)
+
+Use this method if you host **your own server** (on your PC or a BDS / Endstone hosting provider) and want to connect it to `https://speakcraft.bambas.xyz`.
+
+Step 1.1 - Install `SpeakCraft.mcaddon` and Enable Beta APIs
+
+1. [1] Extract `SpeakCraft.mcaddon` (it is a standard ZIP archive) and copy both packs into your server folders:
+
+- `SpeakCraft_BP` `behavior_packs/`
+
+- `SpeakCraft_RP` `resource_packs/`
+
+2. Enable both packs in your world (`worlds/<World_Name>/`):
+- In `world_behavior_packs.json`, add `pack_id: "9a4f3b10-6c8e-4d21-8f5a-1b2c3d4e5001"` (`version: [1, 6, 0]`).- In `world_resource_packs.json`, add `pack_id: "9a4f3b10-6c8e-4d21-8f5a-1b2c3d4e5101"` (`version: [1, 6, 0]`).
+3. In `server.properties`, require players to download the resource pack automatically:
+
+properties
+texturepack-required=true
+4. [2] Enable the Beta APIs (`gametest`) experiment** in your world settings (via Minecraft world settings or `level.dat`), as `@minecraft/server-net` requires Beta APIs to be active.
+
+---
+
+Step 1.2 - Allow Network Module & Auto-Connect to `https://speakcraft.bambas.xyz`
+
+1. [1] Allow the server network module** in `config/default/permissions.json` by adding `"@minecraft/server-net"`:
+{
+"allowed_modules": [
+"@minecraft/server-gametest",
+"@minecraft/server",
+"@minecraft/server-ui",
+"@minecraft/server-admin",
+"@minecraft/server-editor",
+"@minecraft/server-net"
+]
+}
+2. [2] Automatic connection:** on first world startup, the addon automatically registers your server with `https://speakcraft.bambas.xyz`, receives a unique isolated `apiSecret`, and saves it permanently inside the world's `DynamicProperty`. *(You only need `config/default/variables.json` if you want to override the default domain or use a custom master key.)*
+
+3. Restart the server. You should see confirmation lines in the console with zero errors:
+[Scripting] [SpeakCraft] Registered custom commands: /qr, /learn, /native. [Scripting] [SpeakCraft] Auto-registered server (srv_...) on https://speakcraft.bambas.xyz
+---
+
+Step 1.3 - Choose Your Native and Learning Languages
+
+Join your server and set your preferred languages in chat:
+
+1. [1] Native UI language (translates in-game chat, the Ore UI QR modal, and the entire mobile website):
+/native en
+2. [2] Learning language (the language in which item names appear and pronunciation is checked):
+/learn de
+Supported short codes for both commands: `en`, `ru`, `uk`, `pl`, `de`, `fr`, `es`. Languages are saved per player and apply immediately (even if an item exam is already active).
+
+---
+
+Step 1.4 - Link Your Phone via QR Code & Start Speaking
+
+1. [1] Run /qr in chat a dark Ore UI modal opens displaying a QR code and a 6-character pairing code.
+
+2. [2] Point your phone camera at the QR code (opens `https://speakcraft.bambas.xyz/p/XXXXXX`) or enter the 6-character code manually at `https://speakcraft.bambas.xyz`, then allow microphone access.
+
+3. Pick up any unlearned item in Minecraft the Ore UI topbar displays the word and its Latin transcription. Tap Speak on your phone and pronounce the word!
+
+---
+
+Method 2 - Joining an Existing Server That Already Has SpeakCraft
+
+Use this method if you are 

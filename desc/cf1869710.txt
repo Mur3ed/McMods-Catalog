@@ -1,0 +1,33 @@
+ShowHealth
+
+See other players' health above their heads, shown as a heart icon and a number (20-0).
+
+Features
+
+- Resource pack only, no behavior pack needed
+
+- Heart and number display above players
+
+- Hidden while a player is sneaking or invisible
+
+Installation
+
+- Download ShowHealth.mcpack
+
+- Open the file to import it into Minecraft
+
+- Activate it under Resource Packs and move it to the top
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.0 or newer
+
+Known Issues
+
+- May change player skins to Steve and hide capes
+
+- May conflict with other packs that edit player.entity.json
+
+- Servers that force their own resource packs may override it
+
+- Absorption (golden) hearts are not shown

@@ -1,0 +1,47 @@
+No More Skeleton
+
+Removes every skeleton-type mob from your Minecraft Bedrock world and stops them from spawning again.
+
+REMOVED MOBS
+
+- Skeleton
+
+- Stray
+
+- Wither Skeleton
+
+- Bogged
+
+- Parched (including the Parched Spawn Egg)
+
+- Skeleton Horse
+
+HOW IT WORKS
+
+- Any of these mobs is removed as soon as it spawns, whatever the source: natural spawns, spawners, spawn eggs, /summon and trap spawns.
+
+- Mobs that already exist in your world are cleared automatically within a couple of seconds after their chunk loads.
+
+- Removal drops no items (no bones, arrows or bows) and does not count as a kill.
+
+BEFORE YOU INSTALL
+
+- Achievements: this is a third-party add-on, not a Marketplace add-on. Achievements are disabled in any world where it is active. If you want to keep earning achievements, use a separate world without this add-on.
+
+- Wither: without wither skeletons you cannot get Wither skulls, so the Wither cannot be summoned in survival.
+
+- Skeleton Horse is included. To keep them, edit scripts/main.js and remove that line from BLOCKED_TYPES.
+
+- Requires Minecraft Bedrock Edition with Script API support.
+
+INSTALLATION
+
+1. Open SemEsqueletos.mcpack. It imports into Minecraft automatically.
+
+2. In your world settings, go to Behavior Packs > My Packs and activate "No More Skeleton".
+
+3. Enter the world and check that skeletons do not appear.
+
+CUSTOMIZATION
+
+The list of blocked mobs is at the top of scripts/main.js. Delete a line from BLOCKED_TYPES to allow that mob again.

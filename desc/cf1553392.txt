@@ -1,0 +1,85 @@
+Crop Tap Replant is a lightweight Minecraft Bedrock add-on that streamlines farm work. When a crop is fully grown, interact with it (right-click / tap) or use a break action the block stays in place, loot drops, and one seed is consumed from your inventory to replant automatically.
+
+No complex menus. No extra items. Just faster harvesting.
+
+Features
+
+Tap / right-click harvest mature crops drop items without destroying the farmland setup
+
+Auto-replant consumes 1 seed (or equivalent) from your inventory and resets growth to stage 0
+
+Break-action support punching mature crops works the same way (with replant protection)
+
+Single toggle command /cropreplant:toggle on / off (operator permission)
+
+Bilingual messages follows the player's game language (English / Japanese)
+
+Supported Crops
+
+<colgroup><col><col></colgroup>
+
+Crop
+
+Replanted with
+
+Wheat
+
+Wheat Seeds
+
+Carrots
+
+Carrot
+
+Potatoes
+
+Potato
+
+Beetroots
+
+Beetroot Seeds
+
+Nether Wart
+
+Nether Wart
+
+Requirements
+
+Experimental toggles: Beta APIs and Script API
+
+Behavior Pack + Resource Pack (included)
+
+Installation
+
+-
+
+Import the .mcaddon file
+
+-
+
+Edit your world enable Crop Tap Replant Behavior Pack and Resource Pack
+
+-
+
+Turn on experimental features listed above
+
+-
+
+Play feature is ON by default
+
+What's new in 1.1
+
+- Settings moved into a **DDUI** screen
+
+- Open with `/cropreplant:settings`
+
+- **No operator** and **no cheats** required
+
+- Old `/cropreplant:toggle on|off` removed
+
+Requires operator permission.
+
+Notes
+
+If you have no seeds to replant, you still harvest but the crop block remains at full growth
+
+Carrot, potato, and nether wart can use one item from the harvest drop to replant when your inventory is empty

@@ -1,0 +1,35 @@
+Craft Randomizer Craft Randomizer is a Minecraft Bedrock behavior pack that overhauls the standard survival experience by shuffling crafting table recipes. Every standard recipe yields a completely different, unpredictable item, creating a challenging new way to play the game.
+
+Technical Features Permutation-Based Shuffling: Over 1,100 shaped and shapeless crafting recipes have been modified. The pack uses a strict permutation system, meaning every original craft output is reassigned exactly once within the recipe pool. No items are completely removed from the game.
+
+Optimized Performance: The randomization is handled entirely through static JSON recipe modifications rather than active scripts or tick handlers, maintaining native client and server performance.
+
+Plug and Play: Functions as a standard behavior pack. It smoothly replaces built-in crafts without requiring complex setup.
+
+Protected Mechanics (Anti-Softlock) To maintain core game progression and prevent permanent softlocks, essential utility stations and fundamental mechanics have been excluded from the randomizer:
+
+Core utility blocks (Crafting tables, Furnaces, Smokers, Blast furnaces, and Smithing tables) craft normally.
+
+Furnace, Smoker, and Blast furnace smelting outputs remain unchanged.
+
+Smithing table upgrades, armor trims, Stonecutter recipes, and Brewing stand potions retain their vanilla behavior.
+
+Installation Instructions Download the provided .mcpack file.
+
+Open the file to automatically import the behavior pack into Minecraft.
+
+Navigate to your World Settings -> Behavior Packs.
+
+Activate Craft Randomizer.
+
+Load into your world. The modified recipes will apply automatically.
+
+Compatibility Note: Works in standard Survival, Creative, local multiplayer, and Realms (ensure all players are prompted to download the pack upon joining).
+
+Developed by Timoxa Craft Studio.
+
+Community
+
+Beta builds, bug reports and voting on new features:
+
+Found a bug or have an idea? Leave a comment updates are driven by your feedback.

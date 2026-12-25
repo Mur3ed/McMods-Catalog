@@ -1,0 +1,43 @@
+Rick Armaments adds Rick and Morty-inspired sci-fi weapons to Minecraft Bedrock Edition. Every weapon has its own custom 3D model, sounds, beam effects and a craftable, rechargeable battery.
+
+This is an unofficial fan-made add-on. It is not affiliated with or endorsed by the creators of Rick and Morty.
+
+WEAPONS
+
+Rick's Laser Gun
+Hitscan laser (8 damage per shot, 30 shots per battery). Craft a Laser Color Gear to change the beam color.
+
+Rick's Plasma Pistol
+Hitscan plasma weapon (10 damage per shot, 30 shots per cartridge) powered by Plasma Cartridges.
+
+Rick's Freeze Ray
+Fire it at a mob or player to trap them in a 3x3x4 box of packed ice that sits on top of the ground and melts away after 10 seconds. The target is also slowed while frozen. Uses Mini Batteries.
+
+Rick Prime's Laser Pistol
+Red-beam pistol (9 damage per shot, 30 shots per battery) with its own Rick Prime Battery.
+
+HOW TO USE
+
+- Hold a weapon and use it to fire.
+
+- Sneak + use to reload with a battery from your inventory.
+
+- When a battery runs out you get a depleted one back. Recharge it in a crafting table with a Redstone Block and Glowstone Dust.
+
+CRAFTING (all weapons and batteries are craftable in Survival)
+I = Iron Ingot, C = Copper Ingot, R = Redstone, RB = Redstone Block, E = Emerald, D = Diamond, P = Ender Pearl
+
+Laser Gun: C I E / I R I / _ I _
+Plasma Pistol: I D Glass / C RB E / I P I
+Freeze Ray: _ _ Ice / _ I _ / I _ _
+Rick Prime's Pistol: I D Blaze Rod / C RB E / I P I
+Laser Color Gear: _ I _ / I R I / _ I _
+Laser Gun Battery: _ C _ / I RB I / I Lime Dye I
+Plasma Cartridge: _ C _ / I RB I / _ C _
+Mini Battery: _ C _ / I R I / I R I
+Rick Prime Battery: _ C _ / I RB I / I Blaze Powder I
+
+INSTALLATION
+Download the .mcaddon file and open it with Minecraft. The behavior pack and resource pack are installed together. Enable both on your world.
+
+Requires Minecraft Bedrock 1.26.50 or newer.

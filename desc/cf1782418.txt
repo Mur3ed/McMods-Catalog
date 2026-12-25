@@ -1,0 +1,104 @@
+Real Time Addon: World Clock
+
+Real sun. Real moon. Real weather. Your world finally lives in real time!
+
+Minecraft now runs on the clock of the real world. Sunrise and sunset happen when they really happen in your city, the moon shows its real phase, and the weather follows the real area you pick. Check the time in 35 cities, set an alarm and see it all on a clean clock on your screen.
+
+Ever wondered why Minecraft days are always 20 minutes? With World Clock a day lasts a real day. Long bright days in summer, short dark days in winter, a full moon when there is a full moon outside, and rain when it rains. Just use a clock and everything is one tap away!
+
+Join the Discord community for updates, bug reports and sneak peeks!
+
+Features
+
+- Real sunrise and sunset: the game sky follows the real sun for the city you choose, so summer days are long and winter days are short
+
+- Real moon phase: new moon, crescent, quarter, gibbous and full moon, just like outside
+
+- Real-world weather: clear, rain and thunderstorms that match the area (see the weather table below)
+
+- Clock on your screen: time, date, city, weather and temperature, with 12 or 24 hour format and optional seconds
+
+- 35 cities with automatic daylight saving time for the USA, Europe, Australia and New Zealand
+
+- World Clock screen: see the live time in every city at once, with day and night and a +1d / -1d marker
+
+- Alarm: pick a time and get a title and sound alert, once or every day
+
+- Sun, Moon and Weather screen: sunrise, sunset, daylight length, moon phase and current weather
+
+- 8 clock styles and a Fahrenheit / Celsius switch
+
+- Every player has their own clock: your city, your format, your style
+
+- Easy menu with no commands needed. Just use a Clock item
+
+- Light and fast: one behavior pack, no resource pack, no beta features on the normal version
+
+Real weather modes
+
+Admins pick the weather mode in World Settings:
+
+Mode
+What it does
+
+Auto
+Uses live weather when it is available, otherwise Smart Climate
+
+Smart Climate
+Works everywhere, even on phones. Uses the real date, season and the climate of your city to create the typical weather for that place and time. A tropical city gets a rainy season, a desert stays dry, and winters differ from summers
+
+Manual
+You set Clear, Rain or Thunderstorm to match what you see outside your window
+
+Live (Server version)
+Real current weather and temperature for any city on Earth, from a free weather service. Only for dedicated servers (see below)
+
+Off
+Weather works like normal Minecraft
+
+Good to know: Minecraft add-ons on phones, consoles and Realms cannot read the internet, so the normal version uses Smart Climate or Manual. It is a realistic estimate, not the exact forecast. For the exact real weather, use the Server version on a dedicated server.
+
+How the sky works
+
+The add-on maps the real sunrise and sunset of your world city to Minecraft's sunrise and sunset. When the sun rises in the real city, it rises in your world. The real daylight length is used, so the days change with the seasons all year long.
+
+Real world
+In Minecraft
+
+Real sunrise
+Game sunrise
+
+Real sunset
+Game sunset
+
+Real moon phase
+Moon phase in the night sky
+
+Real weather / climate
+Clear, rain or thunderstorm
+
+Because the time is real, sleeping cannot skip the night while Sky Sync is on. You can turn Sky Sync off in World Settings at any time.
+
+The Clock item
+
+You get a Clock when you first join a world. Use it (right-click or tap) to open the main menu. Lost it? Craft a normal Minecraft clock. On Minecraft versions that allow it you can also type !clock in chat.
+
+The menu
+
+Button
+What you can do
+
+My Clock
+Choose your city, 12 / 24 hour, show seconds, show date, show weather, Fahrenheit, clock style, sounds, and turn the screen clock on or off
+
+World Clock
+Live time in all 35 cities
+
+Sun, Moon and Weather
+Sunrise, sunset, daylight length, moon phase and weather
+
+Alarm
+On / off, hour, minute and repeat every day
+
+World Settings (admins)
+World city, Sky Sync, real mo

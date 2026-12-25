@@ -1,0 +1,77 @@
+About
+
+Smelt ore and cook food up to 20 faster in the furnaces you already own. Start at 10 and use /ff to check your worlds speed.
+
+The pack works with vanilla furnaces, smokers and blast furnaces. Your existing blocks, recipes and screens stay in place.
+
+At the default speed, continuous operation targets roughly one item per second in a furnace and two items per second in a smoker or blast furnace.
+
+Features
+
+- Three vanilla stations ordinary furnaces, smokers, and blast furnaces.
+
+- 10x speed by default a noticeable boost for smelting and cooking.
+
+- Adjustable from 1x to 20x choose the pace for your world; 1x restores normal processing.
+
+- More efficient fuel use fuel burns for its normal duration while more items are processed.
+
+- Familiar recipes smokers still cook food, blast furnaces still process their supported materials, and ordinary furnaces handle their usual recipes.
+
+- No new blocks or items activate the Behavior Pack and use your existing furnaces.
+
+- Saved world settings your chosen speed stays after restarting the world.
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate Fast Furnaces Lite under your world's Behavior Packs.
+
+- Add a supported ingredient and fuel to a furnace, smoker, or blast furnace, then stay nearby while it works.
+
+World owners/operators can change the speed with these commands:
+
+- /ff check the current speed.
+
+- /ff status show speed, tracked furnace count, working range, and a warning when the 512-furnace limit is reached.
+
+- /ff 5 set 5x speed.
+
+- /ff 10 set the default 10x speed.
+
+- /ff 20 set the maximum 20x speed.
+
+- /ff 1 turn off extra processing.
+
+Any whole-number speed from 1 to 20 is accepted. Settings apply to the whole world. The command requires operator permission but does not require cheats.
+
+Notes
+
+- Experience: extra processed items do not award XP. Only normal Minecraft smelting contributes furnace XP, so a stack can give less XP than it would without acceleration. This add-on is intended for faster production, not XP farming.
+
+- Progress display: the vanilla progress arrow shows normal smelting progress and does not track the extra processing. Individual item timings can vary.
+
+- Working range: acceleration works within 24 blocks horizontally and 16 blocks vertically of players, with up to 512 tracked furnaces across the world. Existing furnaces may take a few seconds to be detected. Discovery frees places from furnaces that are out of range or unavailable, and begins immediately when acceleration is re-enabled. Outside this range, beyond the limit, or in unloaded chunks, furnaces receive no extra processing.
+
+- Output space: extra processing pauses when the output slot is full or contains an incompatible item. Acceleration requires a burning furnace.
+
+- Compatibility: supports vanilla smelting recipes. Recipes added or changed by other add-ons are not automatically supported and may conflict.
+
+- Included stations: campfires, soul campfires, brewing stands, and other processing blocks are not included.
+
+Related add-on
+
+For collecting ore in bulk, Hammer Lite mines a 33 area in Survival.
+
+Languages
+
+Pack details about speed, fuel and experience are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French and German. Command help and replies remain in English and Russian.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.60 or newer
+
+- Fast Furnaces Lite Behavior Pack active in the world
+
+- No Resource Pack, external add-on dependency, or Beta APIs experiment required

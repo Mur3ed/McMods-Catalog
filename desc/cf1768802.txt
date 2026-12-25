@@ -1,0 +1,33 @@
+Glowing Double Hunger
+
+Add a second, glowing layer to your hunger bar! Eat food and your drumsticks light up with a golden glow, giving you bonus hunger that drains first while your normal bar stays full.
+
+Features
+
+Glowing hunger bar: a custom HUD overlay that shows up to 10 glowing drumsticks on top of your vanilla hunger bar.
+
+Eat to fill it: nearly every vanilla food adds glow points. Cooked meats, stews, and pies give the most, while raw foods give a little.
+
+Glowing Drumstick: a new enchanted-looking food item worth 8 points, stackable up to 16.
+
+Simple recipe: craft it by combining 1 Cooked Beef + 1 Glowstone Dust (shapeless).
+
+Smart draining: the glow drains slowly while idle (about 10 minutes for a full bar) and faster when sprinting. Your vanilla hunger stays topped up until the glow runs out.
+
+Resets on death: the glowing bar clears when you respawn.
+
+Commands (for testing)
+
+/scriptevent glowhunger:fill fills the glowing bar
+
+/scriptevent glowhunger:set 10 sets it to a specific amount (0-20)
+
+Installation
+
+- Download the .mcaddon file and open it with Minecraft.
+
+- Create or edit a world, then enable both the Behavior Pack and Resource Pack.
+
+- Make sure Beta APIs / Script API is enabled if your version requires it.
+
+Compatibility: Minecraft Bedrock Edition. Works with most other add-ons, though it may conflict with packs that also change the hunger HUD.

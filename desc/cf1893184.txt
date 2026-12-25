@@ -1,0 +1,115 @@
+Night's Essentials
+
+Night's Essentials is an all-in-one Minecraft Bedrock addon designed to improve server management, player convenience, moderation, and gameplay. It includes custom chest-style GUIs, teleportation systems, homes, warps, player management, moderation tools, and much more.
+
+The addon is still actively being worked on, so more features, improvements, fixes, and updates will be added over time.
+
+Main Features
+
+- Custom main menu and admin panel GUIs.
+
+- Player teleport requests.
+
+- Home and warp systems.
+
+- Wild location system.
+
+- Player inventory viewer.
+
+- Player Ender Chest viewer.
+
+- Ban and unban system.
+
+- Warning and mute systems.
+
+- Custom ranks and rank permissions.
+
+- Admin spawn configuration.
+
+- Mace and spear configuration.
+
+- Ender Pearl and Wind Charge cooldown configuration.
+
+- Combat settings.
+
+- Dupe protection and item integrity tools.
+
+- Gamemode management.
+
+Commands
+
+All commands use the /nm: prefix.
+
+Main Menu
+
+- /nm:menu Open the main menu.
+
+- /nm:commands Display the command list.
+
+- /nm:adminpanel Open the admin panel.
+
+Teleportation
+
+- /nm:tpa <player> Request to teleport to a player.
+
+- /nm:tpaccept Accept a teleport request.
+
+- /nm:tp <player> Teleport yourself to a player (permission required).
+
+- /nm:tphere <player> Bring a player to you (permission required).
+
+- /nm:spawn Teleport to spawn.
+
+Homes
+
+- /nm:sethome <name> Set a home.
+
+- /nm:home <name> Teleport to a saved home.
+
+- /nm:delhome <name> Delete a saved home.
+
+Warps
+
+- /nm:warp <name> Teleport to a warp.
+
+- /nm:setwarp <name> Set a warp (staff).
+
+Wild Locations
+
+- /nm:wild <1-10> Teleport to a configured wild location.
+
+- /nm:setwild <1-10> Set a wild location (staff).
+
+- /nm:rtprange <blocks> Configure the RTP range.
+
+- /nm:rtprangeinfo View RTP range information.
+
+Moderation
+
+- /nm:mute <player> Mute a player.
+
+- /nm:unmute <player> Unmute a player.
+
+- /nm:warn <add|remove|get> <player> [amount] [reason] [announce] Manage player warnings.
+
+- /nm:ban <player> Ban a player.
+
+- /nm:unban <playerName> Unban a player.
+
+Ranks and Administration
+
+- /nm:setrank <player> <rank> Change a player's rank.
+
+- /nm:gmc Switch to Creative.
+
+- /nm:gms Switch to Survival.
+
+- /nm:gmsp Switch to Spectator.
+
+Important Notice
+
+<PRIVATE_PERSON>s Essentials is still under development. Some features may change, receive improvements, or be fixed in future updates.
+
+RTP NOTICE: Random Teleport (RTP) is currently not working yet. This feature is still being worked on and will be fixed in a future update.
+
+Thank you for using Night's Essentials!

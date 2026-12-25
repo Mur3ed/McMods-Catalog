@@ -1,0 +1,15 @@
+## Combat Log Essentials
+
+Combat Log Essentials adds configurable PvP combat logging, cooldowns, and combat restrictions to Minecraft Bedrock.
+
+### Setup
+
+Activate the add-ons Behavior Pack and Resource Pack in your world. To open the settings, give yourself the exact `Admin` tag with `/tag @s add Admin`, then run `/pvpcore:config` in chat. Only players with that tag can open the configuration form.
+
+### What it does
+
+When one player damages another, both players receive a combat tag. Further hits refresh the timer, but the warning appears only when combat starts. If a tagged player leaves and rejoins before the timer expires, the add-on applies the combat-log death penalty. If the timer runs out while they are offline, they are not penalized.
+
+The settings form lets you configure the combat duration and enable or adjust ender pearl, Lunge spear, and mace cooldowns. Pearl and Lunge cooldowns each have their own option to apply only during combat. Lunge cooldowns activate on the spears **Attack** actionnot the Use action. Cooldown timers appear in the actionbar; the add-on does not change player XP.
+
+You can also restrict Elytras during combat, disable mace attacks, block attacks with enchanted maces, disable Elytra rocket boosts generally, or disable rocket boosting only during combat. Mace restrictions block hit damage; depending on the Bedrock API version, the swing animation may still play. Rocket restrictions apply when using a firework rocket while gliding, not when using fireworks on the ground.

@@ -1,0 +1,13 @@
+Animal Bracelet adds a single enchanted item that turns you into the wildlife around you.
+
+Record and transform: Hold the bracelet and right-click any mob. It is added to your collection and you instantly transform into it.
+
+Collection menu: Sneak and use the bracelet to open a full-screen list of every mob you've recorded. Tap one to transform into it, or choose "Return to Human Form" to change back.
+
+Persistent collection: Your collection is saved to your player, so it stays with you between sessions.
+
+Disguise, not a model swap: Bedrock scripting can't replace a player's model, so you become invisible and a copy of the mob follows you, matching your position and rotation. Your punches are passed on to whatever you're looking at, within 4 blocks.
+
+Mob blacklist: Creepers, ghasts, wardens, withers and ender dragons are blocked by default. You can edit the list in the BLACKLIST section of scripts/main.js.
+
+Getting the item: Craft it with 8 gold ingots around 1 ender pearl, or use /give @s ani:animal_bracelet.

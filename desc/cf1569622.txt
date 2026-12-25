@@ -1,0 +1,179 @@
+ClearLag Pro v2.0 Clear Lag with Clear Monster
+
+by KokoUGly24
+
+Deskripsi Singkat
+
+Server kamu lemot? Penuh item? Monster numpuk? Addon ini solusinya.
+
+ClearLag Pro membersihkan server kamu secara otomatis ringan, cerdas, dan profesional.
+
+Tentang Addon Ini
+
+ClearLag Pro v2.0 adalah addon Minecraft Bedrock yang dirancang khusus untuk menjaga
+
+performa server tetap stabil dan nyaman dimainkan. Addon ini bekerja secara otomatis
+
+di latar belakang, membersihkan item drop, XP orb, dan monster yang berlebihan
+
+tanpa perlu perintah manual dari admin.
+
+Dibuat dengan pendekatan zero-lag scripting setiap proses dioptimasi agar
+
+tidak membebani TPS (Tick Per Second) server, sehingga gameplay tetap smooth
+
+meskipun server diisi banyak pemain.
+
+Fitur Utama
+
+Auto ClearLag Setiap 13 Menit
+
+Secara otomatis menghapus semua item drop dan monster liar di seluruh
+
+dimensi (Overworld, Nether, The End) setiap 13 menit sekali.
+
+Dilengkapi countdown warning agar pemain punya waktu mengamankan barang berharga.
+
+Sistem Warning Bertahap
+
+Pemain akan mendapat notifikasi di action bar beserta efek suara pada:
+
+5 menit sebelum clear
+
+3 menit sebelum clear
+
+1 menit sebelum clear
+
+30 detik siap-siap!
+
+10, 5, 3, 2, 1 detik hitung mundur final!
+
+Mob Spawn Limiter (Fitur Eksklusif v2.0!)
+
+Fitur baru yang membatasi jumlah mob di setiap dimensi secara real-time.
+
+Jika monster atau hewan melebihi batas yang ditentukan, kelebihan mob
+
+akan otomatis dihapus dalam hitungan detik.
+
+Total 55+ jenis mob terdaftar dengan limit seimbang, termasuk mob terbaru:
+
+| Mob | Limit |
+
+|---|---|
+
+| Zombie, Skeleton | 12 per dimensi |
+
+| Creeper, Spider | 10 per dimensi |
+
+| Enderman | 8 per dimensi |
+
+| Pillager, Blaze | 8 per dimensi |
+
+| Breeze, Bogged (MC 1.21+) | 610 per dimensi |
+
+| Creaking, Armadillo (MC 1.21+) | 48 per dimensi |
+
+| Warden | 2 per dimensi (sangat kuat, dibatasi ketat) |
+
+| Villager | 20 per dimensi |
+
+| Sapi, Domba, Ayam | 15 per dimensi |
+
+Mob dengan nama tag (peliharaan/tamed) TIDAK akan dihapus 100% aman!
+
+Performa Super Ringan
+
+Batched Kill System monster dihapus 64 per tick, tidak freeze server
+
+Throttled Loop script hanya aktif penuh saat countdown kritis, hemat CPU
+
+Dimensi di-cache tidak query ulang setiap tick
+
+Zero world.sendMessage notifikasi pakai action bar, tidak spam chat
+
+Mob Limiter cek tiap 10 detik bukan tiap tick, sangat hemat resource
+
+Info Teknis
+
+Detail
+
+Nilai
+
+Versi Addon
+
+v2.0
+
+Platform
+
+Minecraft Bedrock Edition
+
+Versi MC Minimum
+
+1.21.0
+
+Dimensi yang Didukung
+
+Overworld, Nether, The End
+
+Interval Clear
+
+13 menit
+
+Jeda Antar Siklus
+
+5 detik
+
+Mob Limiter Check
+
+Setiap 10 detik
+
+Total Mob Terdaftar
+
+55+ jenis
+
+Author
+
+KokoUGly24
+
+Cara Install
+
+Download file .mcpack
+
+Tap/klik file tersebut Minecraft akan otomatis terbuka
+
+Masuk ke Settings Storage lalu aktifkan addon di world kamu
+
+Pastikan Beta API / Experiments diaktifkan di pengaturan world
+
+Selesai! Addon langsung aktif saat world dibuka
+
+FAQ
+
+Q: Apakah item di chest/inventori aman?
+
+A: Ya, 100% aman. Hanya item yang drop di tanah yang akan dihapus.
+
+Q: Apakah mob peliharaan saya akan ikut dihapus?
+
+A: Tidak. Mob yang sudah diberi nama tag tidak akan dihapus oleh sistem apapun.
+
+Q: Apakah addon ini bisa dipakai di Realms?
+
+A: Ya, selama Realms kamu mengizinkan addon/behavior pack.
+
+Q: Apakah lag saat proses clear?
+
+A: Tidak. Sistem batched kill memastikan tidak ada spike lag saat proses berlangsung.
+
+Catatan dari Author
+
+"Addon ini saya buat karena server saya sering lag akibat terlalu banyak mob dan item drop.
+
+Setelah panjang riset dan testing, akhirnya lahirlah ClearLag Pro addon yang benar-benar
+
+ringan, fungsional, dan bisa diandalkan. Semoga bermanfaat untuk server kalian juga!"
+
+KokoUGly24
+
+ClearLag Pro v2.0 KokoUGly24 Bebas dibagikan dengan mencantumkan nama author.

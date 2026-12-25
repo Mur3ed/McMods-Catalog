@@ -1,0 +1,74 @@
+Mob Health Bars
+
+See every mob's exact health bar, combat damage numbers, and status tags in real timeright in your Survival world without enabling cheats or experiments! Whether you are fighting bosses, hunting in caves, or checking on tamed pets, Mob Health Bars gives you instant, customizable combat clarity and a craftable Bestiary Lens for deep mob inspection.
+
+- Minecraft Version: Bedrock Edition 1.21.70+ / 26.60+
+
+- Experimental Toggles: None required (Achievement-Friendly)
+
+- Multiplayer & Realms: Supported (per-player HUD settings & combat stats)
+
+- Included Packs: Behavior Pack (BP) + Resource Pack (RP)
+
+Features
+
+- Instant Look-At Health Bars: Look at any mob or player within range (default 16 blocks) to see a color-coded health bar in your ActionBarshifting from Green (>50% HP) to Yellow (25%50% HP) to Red (<25% HP).
+
+- Combat Damage Indicators: Every melee or ranged hit flashes the exact damage dealt (-8.5 DMG), remaining HP, and a SLAIN! callout on lethal hits.
+
+- Smart Status Badges: Automatically highlights [Boss] (Ender Dragon, Wither, Warden, Elder Guardian), [Elite] (40+ Max HP), [Baby], and [Tamed] entities.
+
+- 3 Selectable Bar Styles: Switch between Blocks (), Hearts (), or Compact Numeric (18/20 HP (90%)) anytime.
+
+- Personal Bestiary & Kill Tracker: Tracks your total damage dealt, total mobs slain, and your top hunted mob types per player.
+
+- Craftable Scout's Lens & Bestiary Lens: Customize your HUD toggles, scan range (8 / 16 / 24 / 32 blocks), passive/player visibility, and perform deep mob scans.
+
+How to Use
+
+- Automatic HUD: Works immediately after activating the packssimply look at a mob or hit an enemy in combat.
+
+- Use (Right-Click / Tap) with a Lens: Opens the Mob Health Bars Console to toggle the Look-At Bar, Damage Indicators, Bar Style, Scan Range, Passive/Player filters, and view your Bestiary Stats.
+
+- Sneak + Use with a Lens: Performs a Deep Scan on the mob you are looking at:
+
+- Scout's Lens: Reports exact HP, percentage, distance, and status badges.
+
+- Bestiary Lens: Unlocks 32-block scan range (just by carrying it) and reveals the mob's Category (Undead, Arthropod, Hostile, Passive) plus Active Status Effects with remaining durations.
+
+Items & Crafting Recipes
+
+Item
+Range Bonus
+Special Ability
+Main Materials
+
+Scout's Lens
+Up to 24 Blocks
+Opens HUD Console; Quick Mob Scan
+Copper Ingots, Glass Pane, Redstone
+
+Bestiary Lens
+Up to 32 Blocks
+Grandmaster Scan (Category & Active Effects)
+Amethyst Shard, Gold Ingots, Glow Ink Sac
+
+All recipes auto-unlock in your Crafting Table Recipe Book when you collect the required materials.
+
+Installation
+
+- Download mob-health-bars.mcaddon.
+
+- Open the .mcaddon file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+- In World Settings Add-Ons, activate both Mob Health Bars BP and Mob Health Bars RP.
+
+- Make sure no Experimental Toggles are turned onyour world remains 100% Achievement-Friendly!
+
+Compatibility & FAQ
+
+- Do achievements stay enabled? Yes! This add-on uses zero experimental toggles and works in pure Survival with Allow Cheats turned OFF.
+
+- Can I add this to an existing world or Realm? Yes, it can be safely added to existing Survival worlds and multiplayer Realms. Each player has their own independent HUD settings and combat stats.
+
+- Does it conflict with other add-ons? No. It does not modify player.json or vanilla entity files, so it stacks cleanly with other survival add-ons and texture packs.

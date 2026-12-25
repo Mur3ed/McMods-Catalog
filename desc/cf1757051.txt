@@ -1,0 +1,29 @@
+CHARACTERISTICS
+
+This add-on has 2 fun phases
+
+can break blocks
+
+You can give him bones by crouching down and getting closer
+
+and her things that you have to discover for yourself.
+
+COMMANDS
+
+/scriptevent stalker:day1: goes to the day 1. Silvina Stalker only watches you from afar and vanishes at 7 blocks.
+
+/scriptevent stalker:day2: goes to day 2. The watching Silvina gets angry and chases you (Silvina Angry) if you get within 7 blocks.
+
+/scriptevent stalker:day3: goes to day 3. Silvina Ultimate appears after a "Silvina is coming 10" countdown.
+
+/scriptevent stalker:day4: goes to day 4. Everything appears more often, up to two Silvina Stalkers at once, and Silvina Ultimate returns every 2 minutes.
+
+/scriptevent stalker:ultimate: starts the countdown right now. At 0, Silvina Ultimate appears.
+
+/scriptevent stalker:spawn: spawns Silvina Stalker (the one that watches you) 20 blocks away.
+
+/scriptevent stalker:angry: spawns Silvina Angry 20 blocks away, already chasing you.
+
+/scriptevent stalker:door: Silvina knocks on the closest closed door (3 to 16 blocks away). The knocks get faster, and if you don't open the door in time she breaks it.
+
+/scriptevent stalker:status: shows the current day, your game mode, the difficulty and how many Silvinas exist.

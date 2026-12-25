@@ -1,0 +1,49 @@
+This addon adds one item, the Celestial Wand. Right-click it to play a full-screen cutscene with sound. The cutscene shows Earth glowing in space, a green celestial dragon flying past the planets, and the dragon diving toward Earth. When the video ends, the screen flashes white and a massive explosion hits the block you were looking at.
+
+Features
+
+- Celestial Wand: a glowing green-orb wand, available in the creative Equipment tab or craftable in survival.
+
+- Cinematic cutscene: a 10-second full-screen video with its original audio, played as a flipbook of frames inside the game's UI.
+
+- Layered explosion:
+
+- a core flash, a ground shockwave ring and a tall light pillar
+
+- a spark burst, an expanding fireball and a rising smoke column
+
+- falling embers, three blast waves that dig a crater, and aftershocks
+
+- shockwave knockback on nearby mobs, plus layered thunder and dragon sounds
+
+- Repeat protection: a short cooldown after each use stops accidental re-triggers.
+
+How to use
+
+- Craft or take the Celestial Wand.
+
+- Aim at where you want the blast.
+
+- Right-click and watch the cutscene.
+
+Recipe
+
+Dragon's Breath | Nether Star | Dragon's Breath
+| End Rod |
+| End Rod |
+
+Requirements
+
+- Minecraft Bedrock 1.21.60 or newer.
+
+- Activate both the resource pack and the behavior pack in the world.
+
+- Turn off the "Beta APIs" experiment, which isn't needed.
+
+Notes
+
+- The explosion breaks a lot of blocks and spawns many particles, so it may lag on weak devices.
+
+- You get a few seconds of damage and fire protection right after the cutscene so your own blast doesn't kill you.
+
+Don't reuse ,or modify this addon

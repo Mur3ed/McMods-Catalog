@@ -1,0 +1,62 @@
+I know I previously said that Fantasy Beginner Class would be the only add-on I planned to release. However, considering how successful that add-on turned out to be (327 downloads for something as simple as it is seems like quite a lot, at least in my opinion), I decided to release another one. This time, it's a race add-on inspired by the races found in D&D books.
+
+Originally, I had kept this add-on for personal use because I wasn't particularly fond of how races were implemented in Realms & Races. So, I decided to create my own version of this type of add-on, featuring the things I personally enjoy. However, I eventually decided to share it here as well.
+
+This add-on introduces over 21 playable races, each with their own passive abilities, special abilities, and drawbacks. Originally, I only intended to include 10 races, but I got carried away and, before I knew it, the number had grown to 21!
+
+I've also added a special item that allows you to switch between races while in Creative Mode, making it much easier to experiment with all the available races without having to create multiple new worlds.
+
+Before we get into the details of each race, there are two things you should know.
+
+Compatibility
+
+I made sure this add-on would be compatible with other add-ons. For example, races that have weaknesses in cold biomes will also experience those weaknesses in custom biomes, provided they have the "Cold" tag. Similarly, smaller races that struggle with heavy weapons can also experience those drawbacks when using weapons from other add-ons, provided their names are associated with something large. The same applies to the Leonin's magic intolerance, allowing it to interact with compatible items from other add-ons.
+
+Limitations
+
+Each race has its own height, but unfortunately, I couldn't make these height differences affect the player's first-person perspective. This means that a race that is supposed to be shorter will still have the game's standard first-person viewpoint.
+
+Additionally, the different race scales also affect the size of the player's hands in first person. As a result, larger races may have disproportionately large hands, while smaller races might not even display their hands at all. Unfortunately, I couldn't fix these issues due to Minecraft's own limitations.
+
+For this reason, I'll try to provide an alternative version without custom height scaling, although I can't guarantee that I'll be able to make it work.
+
+With all that explained, let's move on to the races!
+
+Human (1.80 m, 10 hearts)
+
+- Who they are: A balanced race with no particular strengths or weaknesses. A great starting choice for players who want to learn the system.
+
+- Passive: None.
+
+- Ability: Human Spirit. When your health drops to 3 hearts, you gain Regeneration I for 20 seconds. This ability can trigger again after a 60-second cooldown.
+
+- Drawback: None.
+
+Elf (1.76 m, 8 hearts)
+
+- Who they are: Graceful forest dwellers, known for their quick movements and exceptional archery skills.
+
+- Passives: Quick Feet (Speed I) and Eagle's Eye (+25% arrow damage).
+
+- Ability: None.
+
+- Drawback: Reduced maximum health and 15% more damage taken from melee attacks. It's best to keep your distance from enemies.
+
+Dwarf (1.48 m, 8 hearts)
+
+- Who they are: Sturdy miners and skilled blacksmiths, known for their resilience and craftsmanship.
+
+- Passives: Ironhide (Resistance I) and Master Forge (improved repairs when using an anvil).
+
+- Ability: None.
+
+- Drawback: Reduced maximum health and Slowness I while in water.
+
+Orc (2.07 m, 12 hearts)
+
+- Who they are: Powerful warriors capable of surviving attacks that would normally prove fatal.
+
+- Passives: Relentless Force (Strength I) and Fearsome Presence (weakens nearby hostile mobs that are weaker than you).
+
+- Ability: Relentless Endurance (automatic). When an attack would reduce your health to 1 or less, you survive with 1 health instead and become completely immune to damage for 5 seconds. Recharges after 60 seconds.
+

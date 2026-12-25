@@ -1,0 +1,31 @@
+Senja Puppet Player
+
+Spawn a controllable fake player a player doll with a custom name, a Steve or Alex skin, and a full 36-slot inventory then command it like a puppet: move, jump, crouch, look, attack, and use items.
+
+Features
+
+- Summon a puppet player !player spawn [name] [steve|alex] summons a fake player one block in front of you, facing you, with the name and skin you choose.
+
+- Full command set !player list, !player <name> move (forward, back, left, right, stop, follow, or to coordinates), jump, crouch, look, hit, use, inv, drop, and despawn.
+
+- Inventory and equipment menu open a puppet player's inventory from the menu, give it items from your hand, or equip its offhand. Sneak-interact with a puppet player to open the menu directly.
+
+- Native command too /scriptevent senjacraft:player <args...> runs the same commands from command blocks and other packs.
+
+- Steve and Alex skins pick the skin at spawn time or switch it later; the doll looks, walks, sneaks, and attacks like a real player.
+
+- No cheats required the chat command works in survival, on Realms, and on servers.
+
+How to use
+
+- Open the .mcaddon to import it, then turn on the Senja Puppet Player behaviour and resource packs when you create the world.
+
+- Type !player spawn Bob in chat to summon a puppet player named Bob, then !player Bob move follow to make it follow you.
+
+- Works in single player, on Realms and on servers that carry the pack.
+
+Requirements
+
+- Minecraft Bedrock 1.21.90 or newer (Windows, Android, iOS).
+
+- No experiments required.

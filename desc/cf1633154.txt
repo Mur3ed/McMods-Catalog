@@ -1,0 +1,31 @@
+Welcome to the ultimate arena tool for Minecraft Bedrock!
+
+Have you ever wondered who would win in a fight: a Warden or a Wither? A custom boss or an army of zombies? The Mob Clash Stick allows you to force almost any two mobs to battle to the death using just a simple wooden stick.
+
+Features:
+
+Simple to use: No complicated commands or special items. Just use a standard Minecraft Stick.
+
+Works with Custom Mobs: Powered by the JavaScript API, this addon bypasses standard AI behavior, allowing you to clash entities from other addons together!
+
+Epic Visuals: Features sound effects, chat notifications, and explosion particles when a battle begins to make it feel like a true arena match.
+
+Behavior Pack Only: No custom textures or models are required, making it extremely lightweight and compatible with almost any addon pack.
+
+How to use:
+
+Equip a standard Stick (minecraft:stick) in your main hand.
+
+Hit the first mob. You will hear a level-up sound, see green particles, and get a chat message confirming Fighter 1.
+
+Hit a second mob.
+
+An explosion particle will appear between them, a dragon growl will play, and the fight will begin!
+
+Important Notes & Limitations:
+
+Strict Filters: While this addon forces combat via the Script API, it might not work on certain custom mobs if their creator has hardcoded strict family filters blocking damage from their own kind. However, it works perfectly on about 90% of all vanilla and custom mobs.
+
+Experimental Features: Make sure to enable ALL Experimental Features in your world settings to ensure the addon and scripts run correctly and without any issues!
+
+Priority: For the best performance, place Mob Clash Stick at the very top of your Behavior Packs list! This ensures the script catches hit events instantly before other addons process them.

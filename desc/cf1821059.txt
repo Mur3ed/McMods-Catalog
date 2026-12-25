@@ -1,0 +1,85 @@
+# Infinity Gauntlet Addon
+
+**Craft the six Infinity Stones, forge the Infinity Gauntlet, then climb through SEVEN tiers of ever-more-absurd power, and fight three Thanos bosses along the way.**
+
+Every gauntlet has **no cooldowns**, makes you virtually unstoppable while held, and includes a **SNAP** that can erase life across entire dimensions. Millions of Wardens? Gone.
+
+---
+
+## Controls
+- **Crouch + Right-click (Use)** on air, a block or a mob opens the **stone selection menu**
+- **Right-click (Use)** on anything uses your **selected ability**
+- Each gauntlet remembers its own selected stone
+
+---
+
+## The 7 Gauntlets
+All gauntlets are found in the **Equipment** tab. All stones are in the **Items** tab.
+
+| Tier | Gauntlet | Power | Stones needed |
+|---|---|---|---|
+| 1 | **Infinity Gauntlet** | 1x | 6 Infinity Stones |
+| 2 | **Dark Gauntlet** | Weaker | 6 Dark Stones (easier, still very hard) |
+| 3 | **Ultimate Gauntlet** | 3x | 9 Ultimate Stones (6 upgraded + 3 brand-new) |
+| 4 | **End Gauntlet** | 9x | 9 End Stones |
+| 5 | **Death Gauntlet** | 27x | 9 Death Stones |
+| 6 | **Wither Gauntlet** | 81x | 9 Wither Stones |
+| 7 | **Omni-Gauntlet** | 243x | 9 Omni Stones |
+
+Each tier's stones are crafted from the previous tier's matching stone, so you have to climb the whole ladder.
+
+---
+
+## Stone Abilities
+- **Power**: lightning and a massive explosion where you aim
+- **Space**: teleport to where you look
+- **Reality**: rewrite nearby creatures into random harmless mobs
+- **Soul**: harvest every soul in range and fully heal yourself
+- **Time**: freeze everything around you
+- **Mind**: telekinesis, hurling foes into the sky
+- **Chaos** *(Ultimate+)*: a rain of lightning and explosions
+- **Void** *(Ultimate+)*: a black hole that pulls in and deletes everything, then carves out the terrain
+- **Genesis** *(Ultimate+)*: summons iron golem and allay guardians, heals all players, grants XP
+- **Omega** *(End+)*: unleashes every power at once
+- **Death** *(Death+)*: slays every living thing in range
+- **Wither** *(Wither+)*: a lethal wither on all life in range
+- **Omni** *(Omni)*: kills everything in range, sets the time to day, heals you
+- **SNAP**: erases half (Infinity/Dark) or all (Ultimate and above) of all loaded life
+
+Higher tiers multiply range, radius, blast count and effect duration.
+
+---
+
+## Boss Fights
+Spawn each boss with its **Spawn Egg** (Creative menu) or `/summon`.
+
+| Boss | Command | HP | Drops |
+|---|---|---|---|
+| **Thanos** | `/summon inf:thanos` | 3,000 | **Infinity Gauntlet**, nether stars, a random Infinity Stone |
+| **Red Thanos** | `/summon inf:red_thanos` | 10,000 | **End Gauntlet**, nether stars |
+| **Green Thanos** | `/summon inf:green_thanos` | 30,000 | **Death Gauntlet**, nether stars |
+
+- Custom models, boss health bars and darkened sky
+- They wield the Infinity Gauntlet's powers against you: Power, Space, Time, Reality, Soul, Mind, and a Snap in the final phase
+- Red Thanos adds **Chaos, Void Pull and Death Waves**. Green Thanos adds **Meteors, Ground Stomp and Decay** and casts up to 3 abilities at once
+- They get faster and more dangerous as their health drops
+- **Each boss has its own looping boss music**, which plays near the boss and stops when you leave or it dies
+
+---
+
+## Installation
+1. Download the `.mcaddon` file and open it. Minecraft will import both packs.
+2. Create or edit a world, then activate **both** the Behavior Pack and Resource Pack.
+3. If the abilities don't work, turn on **Beta APIs** in Experiments.
+4. Use the creative menu (or the recipes) to get your first stones.
+
+**Requires:** Minecraft Bedrock Edition 1.21.70 or newer.
+
+---
+
+## Notes
+- Holding a gauntlet makes you immune to nearly all damage (but not the void or `/kill`).
+- Many abilities are extremely destructive (Void, Chaos, Power). **Back up your world first.**
+- Snap and mass-kill abilities only affect loaded chunks.
+- Very high tiers can cause lag in worlds with huge numbers of entities.
+- While holding a gauntlet, right-cl

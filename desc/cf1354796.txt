@@ -1,0 +1,119 @@
+Mini Golems+
+
+Tiny golems, big personality. Mini Golems+ adds 15 tameable mini golems, each built from a single block. They have custom models, textures, spawn eggs, sounds and creation particles. Several of them have unique abilities.
+
+How to Build a Mini Golem
+
+Mini Golem Spell
+
+Mini Golem Head
+
+- Craft a Mini Golem Spell: feather and glowstone dust on the top row, paper and ink sac on the bottom row.
+
+- Combine the spell with a Carved Pumpkin to get an Enchanted Carved Pumpkin.
+
+- Place one block on the ground, then put the Enchanted Carved Pumpkin on top of it.
+
+- The block breaks into material particles, a creation sound plays and your mini golem appears.
+
+Each golem uses the sound and particles of its own block. You can also get all of them from their spawn eggs in creative mode.
+
+Taming and Behavior
+
+- Feed a wild mini golem its tame item. Each attempt has a 33% chance of success.
+
+- Tamed golems follow you, fight your enemies and defend you.
+
+- Right-click with an empty hand to make your golem sit or stand.
+
+- Heal your golem by feeding it the same item.
+
+- Golems crack visually as they lose health, with a sound for each crack stage.
+
+- On death they get knocked back with a red death animation.
+
+- All golems have a movement speed of 0.25 and follow range of up to 48 blocks.
+
+- Damage is random between a minimum and a maximum on every hit.
+
+The 15 Mini Golems
+
+GolemBuild blockHealthDamageTame item
+
+IronIron Block40410Iron Ingot
+
+GoldGold Block3038Gold Ingot
+
+DiamondDiamond Block60512Diamond
+
+EmeraldEmerald Block444.510.5Emerald
+
+AmethystBlock of Amethyst454.510.5Amethyst Shard
+
+RedstoneBlock of Redstone504.510Redstone Dust
+
+LapisBlock of Lapis Lazuli45410Lapis Lazuli
+
+TNTTNT303.58TNT
+
+CakeCake3025Cookie
+
+NetheriteBlock of Netherite100816Netherite Ingot
+
+ObsidianObsidian90613Obsidian
+
+Ancient DebrisAncient Debris80613Netherite Scrap
+
+BedrockBedrock120714Bedrock
+
+Azalea LeavesAzalea Leaves3537Azalea Leaves
+
+Flowering AzaleaFlowering Azalea Leaves3537Flowering Azalea Leaves
+
+Healing from food: Gold heals 7.5, Emerald heals 11, Iron heals 10 and every other golem heals 15. The Iron mini golem is always tamed on the first try.
+
+Special Abilities
+
+- Mini TNT Golem: right-click it with Flint and Steel. The fuse lights and it explodes after 1.5 seconds. The explosion is small (radius 2.5) and does not destroy blocks.
+
+- Mini Redstone Golem: it constantly emits redstone dust particles. When it hits, it gains Speed II and Strength I for 5 seconds.
+
+- Mini Lapis Golem: each hit applies a random potion effect to the target: Levitation, Night Vision, Weakness, Slowness, Blindness, Poison, Nausea, Mining Fatigue, Hunger, Speed or Jump Boost.
+
+- Mini Cake Golem: it gives Regeneration to nearby players who are hurt. About every 2 minutes it also gives them a Cake or Cake Crumbs (a new snack item).
+
+- Mini Azalea and Flowering Azalea Golems: they heal themselves with a constant Regeneration II effect.
+
+- Mini Amethyst Golem: it makes crystal chime sounds.
+
+Durability
+
+- Fire and lava immune: Netherite, Ancient Debris, Obsidian and Bedrock.
+
+- Mini Bedrock Golem is immortal: it takes no damage from hits, explosions, lava or falls. Only the void and /kill can remove it.
+
+- Extra knockback resistance: every golem has 0.5, and the Bedrock golem has 1.0.
+
+Features Summary
+
+- 15 mini golems built from a single block
+
+- Custom models, textures and spawn eggs
+
+- Custom head details on Amethyst, Redstone and TNT golems
+
+- Material-based building and breaking sounds
+
+- Unique particle effects when they are created
+
+- Crack stages that change with health
+
+- Random damage ranges
+
+- Taming, sitting, healing and following
+
+- New items: Mini Golem Spell, Enchanted Carved Pumpkin and Cake Crumbs
+
+Requirements
+
+Minecraft Bedrock Edition with Beta APIs not required and scripting enabled (uses @minecraft/server 2.7.0). Use both the Behavior Pack and Resource Pack.

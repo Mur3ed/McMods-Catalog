@@ -1,0 +1,60 @@
+TC Pearl Ride
+
+TC Pearl Ride allows you to attach your camera view directly to thrown ender pearls, smoothly following their flight trajectory with optional view-direction steering.
+
+Features
+
+- Dynamic Pearl View: When you throw an ender pearl, your camera smoothly transitions to follow the pearl in flight.
+
+- View Direction Steering: Steer the flying pearl by looking around in your desired direction.
+
+- In-game Settings Menu: Configure steering on/off, steer speed multiplier, and maximum flight duration via an in-game menu.
+
+- Native Landing: When the pearl lands, you teleport to the destination as usual in vanilla Minecraft and your view returns immediately.
+
+How to Use
+
+- Throw an Ender Pearl.
+
+- Your camera view will smoothly attach to the flying pearl.
+
+- If steering is enabled, look around to guide the pearl toward your destination.
+
+- When the pearl hits a block or entity, you will land and teleport normally.
+
+- To configure settings, type the command /tc:pearl in chat to open the settings menu.
+
+In-Game Settings Menu
+
+Type the following command in chat to open the menu:
+/tc:pearl
+
+The menu allows you to adjust:
+
+- Steer with Look Direction: Enable or disable steering while riding the pearl.
+
+- Steer Speed: Adjust flight steering sensitivity between x0.5 and x3.0.
+
+- Max Flight Duration: Set the maximum flight timeout between 5 and 30 seconds.
+
+Installation
+
+- Download [AF] TC_PearlRide_BP_v1.0.0.mcpack.
+
+- Import the pack into Minecraft Bedrock Edition.
+
+- Apply the Behavior Pack to your world.
+
+Notes
+
+- Works in survival and creative modes.
+
+- Does not require cheats to open the menu or ride pearls.
+
+- Clean session handling prevents memory leaks.
+
+Support & Links
+
+- Ko-fi: https://ko-fi.com/toancao
+
+- YouTube: https://www.youtube.com/@toancaomc

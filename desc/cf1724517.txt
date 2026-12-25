@@ -1,0 +1,89 @@
+Thirst
+
+Adds a thirst system to Minecraft Bedrock: a water meter next to the hunger bar, dehydration effects, and a real need to drink. New: refillable water canteens, so you dont have to fill your inventory with water bottles.
+
+Features
+
+Thirst bar. Ten water droplets above the hunger bar that empty from left to right. There are 20 levels in total, with one droplet equal to two.
+
+Activity matters.
+
+- Thirst drains slowly while idle.
+
+- Sprinting drains it faster, and jumping faster still.
+
+- Thirst drains 1.5x faster in the Nether.
+
+- The bar doesnt drain while youre in water.
+
+Dehydration.
+
+- At 3 droplets or fewer you get Slowness.
+
+- At 1.5 droplets or fewer you also get Weakness and Mining Fatigue.
+
+- With an empty bar you take periodic damage.
+
+Water canteens. Three refillable canteens, so one item replaces a stack of bottles:
+
+Canteen
+Sips
+Recipe
+
+Small (green)
+5
+String, 2 Leather, Glass Bottle
+
+Medium (blue)
+10
+Iron Ingot, 3 Leather, Glass Bottle
+
+Large (purple)
+15
+Gold Ingot, 2 Iron Ingots, 3 Leather, Glass Bottle
+
+- A new canteen is empty. Look at water (up to 5 blocks away) and use the canteen to refill it.
+
+- Use it anywhere else to take a sip. One sip restores 1 droplet.
+
+- The remaining sips are shown in the items description, and each canteen keeps its own amount.
+
+- You cant sip when your bar is full, so no sips are wasted.
+
+- Refilling from cauldrons is not supported yet.
+
+- Crafting recipes are shaped (crafting table). Canteens are also in the Creative inventory under Equipment.
+
+What restores thirst:
+
+Item
+Restores
+
+Potion / Water Bottle
+3 droplets
+
+Milk Bucket
+2.5 droplets
+
+Honey Bottle
+2 droplets
+
+Beetroot, Mushroom and Rabbit Stew
+1.5 droplets
+
+Melon Slice
+1 droplet
+
+Canteen sip
+1 droplet
+
+Apple, Carrot, Sweet Berries, Glow Berries
+0.5 droplet
+
+Detailed droplet icons. Outlined, shaded, with a highlight, and dark-filled when empty.
+
+Game modes. The bar is hidden and thirst is disabled in Creative and Spectator.
+
+Respawn. The bar is fully restored after death.
+
+Languages. Item names and messages in English, Russian and Ukrainian.

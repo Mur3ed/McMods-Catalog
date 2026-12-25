@@ -1,0 +1,39 @@
+No Nametags
+
+No Nametags is a lightweight Minecraft Bedrock behavior pack designed to hide player nametags in multiplayer worlds.
+
+Using the Minecraft Script API, it continuously clears player name tags to keep them hidden, even if another system attempts to set them again.
+
+Features
+
+-
+
+Hides player name tags above their heads.
+
+-
+
+Automatically checks and clears name tags while players are in the world.
+
+-
+
+Designed for multiplayer environments.
+
+-
+
+Lightweight JavaScript implementation.
+
+Installation
+
+-
+
+Import the behavior pack into Minecraft Bedrock Edition.
+
+-
+
+Activate it in your world's Behavior Packs settings.
+
+-
+
+Make sure the required Minecraft Script API is available.
+
+Note: This pack targets player name tags. It does not necessarily hide player names displayed in other interfaces, such as the player list.

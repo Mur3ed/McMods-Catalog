@@ -1,0 +1,79 @@
+Just Dire Things - Bedrock Edition (Unofficial Port)
+
+Version 1.0.0 First public release
+
+This is an unofficial port of the popular Minecraft Java mod Just Dire Things to Minecraft Bedrock Edition.
+
+The goal is to bring as many of the original mods mechanics, blocks, tools, armor, automation systems and progression as possible to Bedrock, while adapting them to the platforms limitations.
+
+Important: This project is still actively in development. Version 1.0.0 is the first public release and may contain bugs, missing features and performance issues.
+
+Important Notes
+
+- Performance: Performance has been one of the biggest challenges of this port due to Bedrocks technical limitations. On mid-to-low-end devices or with many other addons loaded, the addon may run slowly. Optimization work is ongoing, but smooth performance cannot be guaranteed on all devices.
+
+- This is the first version, so expect some problems. Please report any bugs you find so they can be fixed in future updates.
+
+- The project is still under active development and more content + fixes will come in later versions.
+
+Whats Included (so far)
+
+- 4 resource tiers (Ferricore Blazegold Celestigem Eclipse Alloy) with progression across dimensions
+
+- Tiered tools and armor with unique abilities
+
+- Automation machines: Block Breakers & Placers, Fluid Collectors & Placers, Item Collectors, Generators, Clickers, Droppers, Swappers and more
+
+- Goo blocks and processing systems
+
+- In-game Guide Book
+
+- Many of the core automation and progression systems from the original Java mod
+
+(Not everything from the Java version is present yet this is still an early port.)
+
+Credits & Licenses
+
+Bedrock Port
+
+- Port by: locobacc3089
+
+- License of this addon (own code & content): MIT License
+
+Original Java Mods
+
+Just Dire Things
+
+- Author: Direwolf20 (Direwolf20-MC)
+
+- Artist: Ridanisaurus
+
+- License: MIT
+
+- Original mod: https://www.curseforge.com/minecraft/mc-mods/just-dire-things
+
+Patchouli (used as reference for the Guide Book)
+
+- Authors: Vazkii, Williewillus and contributors
+
+- License: Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0)
+
+- Original mod: https://www.curseforge.com/minecraft/mc-mods/patchouli / https://github.com/VazkiiMods/Patchouli
+
+License note:
+
+The code and the majority of this ports content are under the MIT license.
+
+However, the Guide Book textures and references are based on Patchouli and remain under CC BY-NC-SA 3.0 (attribution + non-commercial + share-alike). They cannot be used commercially.
+
+Acknowledgements
+
+- Direwolf20 for creating Just Dire Things and releasing it under MIT.
+
+- Vazkii and the Patchouli team for the book system and textures used as reference.
+
+- Everyone who tests the addon and reports issues.
+
+Ported by locobacc3089
+
+Version 1.0.0 Still in development.

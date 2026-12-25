@@ -1,0 +1,89 @@
+Description:
+
+Overview
+
+Ender Teleport Anchor adds a craftable Ender Anchor block and its companion item, the Eye of Recall. Together they form a personal waypoint network: place an Anchor anywhere in the world, and it's instantly saved to your own private teleport list. Open the Eye of Recall to see every Anchor you can access and teleport to any of them with a single tap across any dimension, any distance, no exceptions.
+
+It's built to double as an emergency escape tool. Falling, drowning, cornered by mobs pull up the Eye of Recall and get out immediately.
+
+Kofi Link:
+
+Crafting Recipe
+
+Ender Anchor:
+
+Eye of Recall:
+
+How It Works
+
+Teleport System:
+
+Place an Anchor, and you're automatically given an Eye of Recall (only once placing more Anchors won't hand out duplicates). Open it any time to see your full list of Anchors and teleport instantly to any one of them, no matter how far away or which dimension it's in.
+
+Recharge System:
+
+Teleporting to an Anchor uses it up its floating pearl core and particles vanish, and it goes Inactive. To bring it back online, walk up to it in person and interact with it while holding a plain Ender Pearl. That consumes 1 pearl from your inventory and restores the Anchor to full charge.
+
+Personal and Multiplayer Anchor:
+
+Every Anchor is private by default only you can see it or teleport to it in your Eye of Recall, even in a shared multiplayer world. From Settings, you can:
+
+- Make an Anchor Public, so any player can see it and teleport to it.
+
+- Share/Link it with specific players individually, without making it fully public.
+
+Anchors are also protected from griefing: by default, only the owner can break or recharge their own Anchor. Two additional toggles let an owner optionally allow Linked/Public players to break or edit it too off by default, entirely opt-in.
+
+Settings:
+
+Opening Settings on any of your Anchors gives you full control:
+
+- Rename it, and change its Visibility (Private/Public) from one screen.
+
+- Toggle Show Coordinates to display its exact location in the menu.
+
+- Share/Link access to specific online players individually.
+
+Features
+
+- Craftable Ender Anchor block with a custom animated flipbook texture
+
+- Eye of Recall remote item with its own crafting recipe
+
+- Instant teleport to any Anchor, any dimension, any distance
+
+- Active/Inactive charge system using Ender Pearls
+
+- Fully private per-player Anchor lists in multiplayer
+
+- Public and Shared/Linked visibility options per Anchor
+
+- Owner-protected breaking and editing, with optional opt-in sharing of those permissions
+
+- Rename, visibility, and coordinate-display settings per Anchor
+
+- Purple portal-style teleport particle burst and sound effect
+
+- Server-wide notification when an Anchor is made Public; personal notification when a player is Linked
+
+- Achievement Friendly
+
+Bug Reports & Suggestions
+
+Please report any bugs you encounter and share your suggestions in the comments. Your feedback helps me improve the addon and fix issues in future updates.
+
+Credits
+
+Creator & Developer: MrDavid13
+
+Tools & Resources:
+
+Blockbench Custom model creation and editing
+
+Minecraft Bedrock Edition Addon development and testing
+
+Special Thanks:
+
+To everyone who downloads, tests, reports bugs, and shares suggestions. Your feedback helps improve the addon in future updates.
+
+All custom content and addon development by MrDavid13.

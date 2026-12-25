@@ -1,0 +1,91 @@
+Sentinel Turrets
+
+Guard your survival base, perimeter walls, and villager trading halls with craftable automated defense turrets! Sentinel Turrets adds three tiered, sculpted 3D turrets that automatically lock onto hostile mobs in line of sight, fire elemental energy beams, and can be tuned or overcharged through a custom Sentinel Turret Console.
+
+- Minecraft Version: Bedrock Edition 1.21.50+ (26.60 / 26.63+ compatible)
+
+- Experimental Toggles: None required (Achievement-Friendly)
+
+- Multiplayer & Realms: Supported
+
+- Included Packs: Behavior Pack (BP) + Resource Pack (RP)
+
+Features
+
+- Automated Base Defense: Placed Sentinel Turrets scan their perimeter for hostile monsters (Zombies, Skeletons, Creepers, Phantoms, Pillagers, Spiders, and more) and fire aimed energy beams with real line-of-sight checks.
+
+- Friendly-Fire & Pet Safe: Turrets never target players, tamed pets, villagers, wandering traders, iron golems, snow golems, or allays.
+
+- Three Survival Tiers:
+
+- Copper Sentinel (Early Game): 14-block range, 6 HP (3 hearts) kinetic bolt every 1.0s (0.5s when Overcharged).
+
+- Amethyst Sentinel (Mid Game): 22-block range, 8 HP (4 hearts) frost shard every 1.0s (0.5s when Overcharged), inflicts Slowness II for 3s.
+
+- Netherite Sentinel (Late Game): 30-block range, 12 HP (6 hearts) solar lance every 0.75s (0.4s when Overcharged), ignites targets for 4s and unleashes a 3-block Solar Shockwave (4 HP splash to nearby hostiles).
+
+- Overcharge Fueling (2x Fire Rate): Feed an Amethyst Shard (+60s) or Blaze Powder (+90s) to double a turret's firing speed for up to 10 minutes.
+
+- Custom Sentinel Turret Console: Interact with any turret to toggle Online / Standby, cycle Target Priority (Nearest Threat, Lowest Health, Creepers & Flyers, or High Threat / Bosses), preview its Range Halo, check Total Eliminations, or Overcharge it.
+
+How to Use
+
+- Place: Craft a Sentinel Turret and place it on walls, towers, or corners around your base. It activates immediately.
+
+- Open Sentinel Console: Use (Right-Click / Tap) on any placed turret to open its management console.
+
+- Quick Overcharge: Sneak + Use while holding an Amethyst Shard or Blaze Powder to instantly fuel Overcharge without opening the menu.
+
+- Visual Indicators: Active turrets glow and emit light; Standby turrets dim their core and conserve power.
+
+Turret Tiers & Crafting Recipes
+
+Tier
+Range
+Damage
+Fire Rate (Normal / Overcharged)
+Special Effect
+Main Material
+
+Copper Sentinel
+14 blocks
+6 HP (3 Hearts)
+1.0s / 0.5s
+Kinetic Bolt
+Copper & Dispenser
+
+Amethyst Sentinel
+22 blocks
+8 HP (4 Hearts)
+1.0s / 0.5s
+Frost Shard (Slowness II)
+Amethyst & Diamond
+
+Netherite Sentinel
+30 blocks
+12 HP (6 Hearts)
+0.75s / 0.4s
+Solar Lance (Fire + 3m Splash)
+Netherite & Blaze Rod
+
+Recipes automatically unlock in your Crafting Table Recipe Book as you gather the required materials.
+
+Installation
+
+- Download sentinel-turrets.mcaddon.
+
+- Open sentinel-turrets.mcaddon with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+- Open World Settings Add-Ons and activate both Sentinel Turrets BP and Sentinel Turrets RP.
+
+- Leave all Experimental Toggles turned OFF and launch your world.
+
+Compatibility & FAQ
+
+- Are Achievements preserved? Yes! No experimental toggles are needed, so Survival Achievements remain enabled.
+
+- Can I add this to an existing world? Yes, it is safe to add to existing Survival worlds and Realms, and does not modify vanilla mobs or player behavior.
+
+- Do turrets shoot through walls? No. Sentinel Turrets check line of sight before firing so they will not waste shots into solid blocks.
+
+- Will turrets hurt my pets or villagers? Never. Players, tamed companions, villagers, and golems are strictly protected.

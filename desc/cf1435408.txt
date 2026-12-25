@@ -1,0 +1,84 @@
+Let your players report griefers, cheaters and rule-breakers and never miss a report again. A clean in-game form for players, instant alerts and a dashboard for staff. Made for Minecraft Bedrock servers, Realms and SMPs.
+
+Built on the stable Script API for Minecraft Bedrock 1.26.60+ no Beta APIs, no experiments.
+
+What's New in v1.1.0
+
+- Reports are saved in the world. Before, every report disappeared when the server restarted. Now they stay until staff close them.
+
+- Instant staff alerts every online admin gets a chat message and a sound when a new report arrives.
+
+- Pick a player from a list choose an online player from a dropdown instead of typing the name (you can still type the name of an offline player).
+
+- More context for staff each report stores the time and the coordinates where it was filed.
+
+- Feedback for players the reporter is told when staff have reviewed the report.
+
+- Operators are admins world operators and Realm owners can open the dashboard without the admin tag.
+
+- Anti-spam 30 second cooldown between reports, and you cannot report yourself.
+
+- Everything is localized now (the dashboard used to be English-only).
+
+Features
+
+- Simple report form offender (dropdown or name) and reason.
+
+- Admin dashboard list of active reports, newest first; open one to see who reported, when, where and why; close it with one click.
+
+- Staff notifications in real time.
+
+- Persistent up to 60 active reports are stored in the world.
+
+- Secure the dashboard button is only shown to operators and players with the admin tag.
+
+- Auto-localization English and Ukrainian, chosen from each player's game language.
+
+How to Use
+
+Players
+
+- Hold an Emerald and use it (right-click / long press).
+
+- Choose Create Report, pick the player and describe what happened.
+
+Staff
+
+- Be a world operator, or run /tag @s add admin.
+
+- Use an Emerald Admin Dashboard.
+
+- Open a report, check the details, and Delete/Close it when it is handled.
+
+Installation
+
+- Open the .mcaddon Minecraft imports both packs.
+
+- Enable the Behavior Pack and the Resource Pack (the resource pack contains the texts it is required).
+
+- Done. No experiments needed.
+
+Requirement
+Details
+
+Game version
+Minecraft Bedrock 1.26.60 or newer
+
+Experiments
+None
+
+Multiplayer
+Realms, dedicated servers, LAN
+
+Vibrant Visuals
+Compatible
+
+***
+
+Community
+
+Beta builds, bug reports and voting on new features:
+
+Found a bug or have an idea? Leave a comment updates are driven by your feedback.
+
+Pairs well with Admin log (chest and grief logging) for a complete moderation toolkit.

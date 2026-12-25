@@ -1,0 +1,91 @@
+RPG Skill Tree adds a full class-based progression system with three distinct branchesWarrior, Mage, and Assassincomplete with skill ranks, mission objectives, skill points, a regenerating Mana pool, and a live action bar tracker.
+
+How to Get Started & Open the Menu
+
+-
+
+RPG Upgrader (rpg:upgrader): You automatically receive the RPG Upgrader when joining the world, and it is restored if lost or if you respawn without it.
+
+-
+
+Open the Skill Tree: Use the RPG Upgrader item to open the main menu, or run /scriptevent rpg:menu if you prefer opening it via command (if your chat is open, it will wait briefly or prompt you to close chat and run it again).
+
+-
+
+Action Bar HUD: While playing, your action bar displays your current Mana, Active Spell, Skill Points, and Class Levels.
+
+Classes, Skills & Missions
+
+To unlock or rank up a skill, open its branch in the skill tree, accept its mission, complete the objective, and spend Skill Points once ready:
+
+-
+
+Warrior (Red)
+
+-
+
+Iron Skin (Ranks 13): Grants ongoing Resistance and bonus max health per rank. Missions: Defeat Zombies, Husks, and Drowned across ranks.
+
+-
+
+Heavy Cleave (Ranks 13): Adds bonus melee damage and knockback per rank. Mission: Land melee hits on creatures.
+
+-
+
+Seismic Slam (Rank 1): Sneak while hitting to trigger a shockwave that damages and knocks back nearby monsters. Mission: Defeat hostile monsters.
+
+-
+
+Mage (Blue)
+
+-
+
+Restorative Pulse (Ranks 13): Heals health and grants Regeneration when cast. Mission: Mine Lapis Lazuli/Amethyst ore or defeat Witches, Endermen, or Blazes. First-time unlock reward: Grants the Magical Grimoire (rpg:grimoire).
+
+-
+
+Arcane Fireball (Ranks 13): Launches an explosive burst of fire at the first block or non-protected entity along your aim. Mission: Cast spells using the Magical Grimoire.
+
+-
+
+Thunder Wrath (Rank 1): Calls down a lightning bolt where you aim (costs 45 Mana). Mission: Earn Mage XP.
+
+-
+
+Assassin (Green)
+
+-
+
+Shadow Step (Ranks 13): Increases movement speed while sprinting based on rank. Mission: Sprint for a set total number of seconds.
+
+-
+
+Backstab Edge (Ranks 13): Deals bonus critical damage when attacking while sneaking or from behind a target. Mission: Perform sneak or backstab attacks.
+
+-
+
+Phantom Veil (Rank 1): Sneaking grants temporary Invisibility and Speed with a cooldown. Mission: Hit enemies from behind.
+
+Using the Magical Grimoire (rpg:grimoire)
+
+-
+
+Cast Selected Spell: Use the Magical Grimoire normally to cast your currently selected unlocked spell (if you have enough Mana).
+
+-
+
+Switch Spells: Sneak + Use the Magical Grimoire to cycle through your unlocked spells and see your active spell in chat and on the action bar.
+
+-
+
+Death Protection: Both the RPG Upgrader and the Magical Grimoire are protected from dropping/being lost on death and are restored on respawn if missing.
+
+Required Experiments & Setup
+
+-
+
+Activate Both Packs: Enable both the Behavior Pack and Resource Pack in your world settings.
+
+-
+
+Experiments: This add-on uses the @minecraft/server and @minecraft/server-ui script APIs; make sure Beta APIs (and any script/holiday/creator experiment toggles required by your Bedrock build/version) are enabled in World Settings > Experiments before creating or loading the world.

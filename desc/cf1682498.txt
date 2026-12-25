@@ -1,0 +1,67 @@
+Balanced Lifesteal [Damage Based]
+
+Balanced Lifesteal is a carefully tuned Behavior Pack for Minecraft Bedrock Edition that introduces a scaling healing mechanic. Instead of giving you an overpowered, fixed amount of health per hit, this add-on calculates your healing based on the actual damage you inflict on your target.
+
+Whether you are defending yourself with your bare hands on night one or sweeping through the Nether with a fully enchanted sword, your lifesteal scales naturally with your progression.
+
+Key Features
+
+-
+
+Achievement Friendly: Play with peace of mind! The manifest has been specially modified so you can continue earning Xbox Live achievements while using this add-on in your survival world.
+
+-
+
+Dynamic 25% Scaling: You heal for exactly 25% of the damage you deal. Hit a mob for 10 damage? You instantly recover 2.5 health points.
+
+-
+
+Player-Exclusive: The lifesteal effect is strictly granted to players. Hostile mobs like Zombies, Skeletons, or Wardens will not steal your health when they attack you.
+
+-
+
+Vanilla Friendly & Balanced: There are no broken mechanics like infinite durability or auto-repair. You still need to manage your armor, durability, and hunger. The add-on simply rewards aggressive, calculated combat.
+
+-
+
+Supports Enchantments: Weapons enchanted with Sharpness or Smite deal more damage, which naturally results in higher healing returns. Critical hits also boost your lifesteal!
+
+-
+
+Lag-Free: Built using the modern @minecraft/server Scripting API, ensuring background calculations run smoothly without impacting your world's performance.
+
+How The Math Works
+
+-
+
+Bare Hands (1 Damage): Heals 0.25 points (accumulates in the background until it forms half a heart).
+
+-
+
+Wooden Sword (4 Damage): Heals 1 point (Half a heart).
+
+-
+
+Netherite Sword (8 Damage): Heals 2 points (1 Full heart).
+
+-
+
+Netherite Sword + Sharpness V + Crit: Massive damage yields massive healing, rewarding your late-game grind!
+
+Compatibility
+
+-
+
+Requires Minecraft Bedrock Edition 1.26.0 or higher.
+
+-
+
+Works smoothly in single-player and multiplayer (Realms/Servers).
+
+-
+
+Fully supports Xbox Live Achievements.
+
+-
+
+Compatible with other add-ons (as long as they do not aggressively overwrite core player damage event listeners).

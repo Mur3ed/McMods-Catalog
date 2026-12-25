@@ -1,0 +1,51 @@
+NanoMurimScan is a Murim-style "Nano Machine" system. You get a Nano Core item on spawn (plus 3 Qi Pills), and it comes back if you lose it. Hold it to use the system.
+
+Scanning and the Archive
+
+Scan a creature in sight (about 14 blocks) or an item in your off hand. The scan takes 3 seconds and cancels if you move or get hit. This is where the new HUD frame shows.
+
+Scanning records the creature's attacks, weaknesses and rank, or the item's weapon or skill signature, into an Archive. It works with any installed pack, not just vanilla.
+
+Scanned enemies give Nano XP, and you can browse them in the menu.
+
+Nano AI
+
+Passive recorder: it quietly logs skills, swords, abilities and bosses it sees.
+
+Smart attack detection: it warns you before melee, ranged and projectile attacks land, and at Nano Lv.4 it forecasts the enemy's next attack.
+
+Ask Nano: you can ask things like "how do I beat the Sealed One?" in a menu, in chat, or with /scriptevent mscan:ask. It gives boss briefs and suggestions based on your own data, with no internet or hidden model.
+
+Voice lines with subtitles, which you can change in settings.
+
+Combat help (unlocks by Nano level)
+
+Counters: land a hit inside the warning window for bonus damage and a Qi refund.
+
+Qi Barrier (Lv.4): short Resistance just before a hit lands.
+
+Nano Evade (Lv.5): automatic sidestep or retreat.
+
+Autopilot (Lv.6): it fights enemies it has studied enough, using Qi.
+
+Growth
+
+Qi: it is used for most abilities and regenerates over time.
+
+Cultivation: crouch to meditate and gain Qi faster.
+
+Body Enhancement (up to 10 levels each): Strength, Durability, Recovery, Qi Capacity, Movement, Reaction Speed, Effect Resistance. These cost Nano Points.
+
+Ranks: 9 ranks, from Third-Rate Warrior up to Heavenly Master. Each needs combat power, Qi Pills, Spirit Cores, Nano level and a quest.
+
+Items: Qi Pills raise your Qi, and Spirit Cores (rare drops, about 0.4% from hostile kills) go toward rank-ups.
+
+Training
+
+Training Dummy: it has three simulations. Combo Practice chains hits for 30 seconds, Timed Counterattack asks you to hit inside the flash window, and Movement Challenge is a 5-waypoint run. Each gives a grade from F to S.
+
+Martial Instructors: four NPC fighters (Combat, Blade, Ice Palace, Demon Sword). Defeating one gives Qi Pills and sometimes a Spirit Core.
+
+Quests: there are quests like "Know Your Enemy" (analyze 15 enemies) and "Still Waters" (cultivate 180 seconds). They give Nano Points, combat power, XP and items.
+
+Add-on API: other add-ons or command blocks can use /scriptevent mscan:..., for example mscan:qi_spend 20, to spend Qi.

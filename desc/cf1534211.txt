@@ -1,0 +1,43 @@
+For a long time, cloud resource packs in Bedrock Edition have all just been skyboxes. They don't really move or change and they're just kinda sitting there no matter how much time passes. This resource pack is not like them.
+
+This adds clouds that actually move, appear, disappear, and change how many they are depending on the day or time, and even become very dense when it rains. They are made up of multiple layers rather than being a single layer that just moves through the sky. You can even fly between the clouds if you want to!
+
+This also works on multiplayer and servers, so you can join your friend's world or The Hive and the clouds will be there. This also works with Vibrant Visuals.
+
+There are three cloud modes you can choose from:
+
+- Consistent Weather - the amount of clouds never changes throughout the day or time.
+
+- Daily Weather - the amount of clouds changes throughout the day, but repeats the same weather pattern every day.
+
+- Continuous Weather - the amount of clouds changes throughout the day without repeating.
+
+Cloud Timelapse (recorded in v2.0 with Vibrant Visuals)
+
+Flying in-between the clouds (recorded in v1.1)
+
+This resource pack is customizable in the settings:
+
+You can tweak how the clouds generate by adjusting the values in the Cloud's Graph Settings. It's hard to visualize though, so here's a desmos graph to help you make your own settings if you want. You can toggle the folders for the Daily and Continuous Weather to see what each one will look like.
+
+Special thanks to BigGamers4u for helping me fix the broken spear and fist animations!
+
+Bugs/Issues
+
+Unfortunately, due to how this was made combined with the hard limitations of Bedrock Edition, there are issues and quirks which will never be fixed or will have to use a janky work-around. This includes the following:
+
+- Clouds render in front of water, glass, and other translucent blocks when looking through them. Clouds do render properly when you're underwater though.
+
+- Sometimes a few clouds at the back will render in front of clouds in the front, and vise versa.
+
+- [FIXED IN V2.2] Clouds generate in all dimensions instead of only generating in the overworld.
+
+- Denser clouds during rain uses a work-around of triggering only when the player is being rained on. This is due to resource packs currently having no way to directly detect the weather.
+
+Incompatibilities
+
+- Due to using the player.entity.json file, it will not work properly with other resource packs and add-ons that also use the player.entity.json file. For example, this is not compatible and will not work with Actions & Stuff.
+
+Usage
+
+You can share and modify this however you want and even publish your own version of this as long as you credit me and this resource pack. Credit is all I ask.

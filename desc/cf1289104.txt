@@ -1,0 +1,43 @@
+Trading Remastered CurseForge Description
+
+What This Does
+
+Villager trades in vanilla Bedrock have a use limit once you hit it, the trade locks until the villager restocks, which takes time and requires them to reach their workstation. This add-on removes that cap entirely. Every trade from every villager profession is set to 99999 uses, which for all practical purposes means you won't run out.
+
+Prices have also been adjusted across all professions to be more reasonable. Nothing extreme just rebalanced so trading feels like an actual option rather than something you do once or twice and forget about.
+
+The wandering trader has been reworked too. His trade pool is much wider now, including all wood types, most flowers and plants, and a bunch of items that are normally annoying to farm in bulk.
+
+What's Covered
+
+All 14 villager professions are included:
+
+Armorer Butcher Cartographer Cleric Farmer Fisherman Fletcher Leather Worker Librarian Shepherd Stone Mason Tool Smith Wandering Trader Weapon Smith
+
+Villager Trade Rebalancing (Experimental)
+
+Minecraft Bedrock has an experimental toggle called Villager Trade Rebalancing you can find it in your world settings under Experiments. When this is turned on, the game swaps to a different set of trade tables that Mojang designed to make trades more biome-dependent (for example, Mending books only available from certain villager types in certain biomes).
+
+This add-on covers that too. There's a separate set of trade tables for when that experiment is active, so the infinite trades and price adjustments carry over regardless of whether you're playing with the toggle on or off.
+
+Installation
+
+- Download the .mcaddon file
+
+- Open it Minecraft will import it automatically
+
+- Apply the behavior pack to your world
+
+- No resource pack needed
+
+Works on Minecraft Bedrock 1.21.80 and above.
+
+Notes
+
+- This is a behavior pack only no textures or visual changes
+
+- Existing worlds are fine; trades update when the villager refreshes
+
+- Compatible with most other add-ons unless they also override trade tables
+
+- Made by eyrae

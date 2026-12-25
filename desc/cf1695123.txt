@@ -1,0 +1,55 @@
+Golther Fly : complemento de vuelo para Minecraft Bedrock Edition.
+
+Introduccion
+
+Golther Fly anade un sistema de vuelo estacionario al modo Supervivencia de Minecraft Bedrock Edition. Se diseno teniendo en cuenta tres aspectos: que el control fuera intuitivo, que funcionara sin afectar al rendimiento y que no interfiriera con nada mas en tu mundo. Disfrutaras de un movimiento aereo preciso sin alterar la experiencia de juego base.
+
+Como usarlo
+
+Primero, activa el complemento en tu mundo. Luego, pulsa dos veces el boton de salto para activar el vuelo. Usa las teclas de movimiento para desplazarte, salta para ascender y agachate para descender. Para aterrizar, pulsa dos veces el boton de salto de nuevo. Te llevara unos diez segundos acostumbrarte.
+
+Panel de configuracion
+
+El complemento incluye un panel de configuracion que puedes abrir desde dentro del juego. Para abrirlo, consigue una pluma, cambiale el nombre a "Golther Fly" en un yunque, luego agachate y haz clic derecho mientras la sostienes. El panel te ofrece cuatro opciones:
+
+- Vuelo: encender o apagar todo el sistema.
+
+- Particulas: activa o desactiva los efectos visuales durante el vuelo.
+
+- Impulso de sprint: elige si el sprint te da velocidad extra
+
+- Multiplicador de impulso: ajusta el multiplicador de velocidad de 1.0x a 3.0x.
+
+El panel tambien muestra el estado actual de la API y el estado de compatibilidad de los logros de tu mundo.
+
+Caracteristicas principales
+
+Este complemento es completamente independiente. No requiere otros paquetes ni dependencias externas.
+
+Funciona con el sistema de logros de Minecraft. Utiliza unicamente la API de scripts estables, por lo que tus logros se conservaran intactos.
+
+Es compatible con tres idiomas: ingles, espanol y tailandes.
+
+Funciona tanto en mundos para un jugador como en mundos multijugador.
+
+El motor interno incluye un regulador de carga que ajusta la frecuencia de ejecucion segun la carga actual del servidor. Si el mundo tiene muchos jugadores o muchos complementos activos, el sistema se ralentiza automaticamente para mantener la estabilidad. No deberias notar ninguna disminucion en el rendimiento.
+
+Requisitos
+
+Minecraft Bedrock Edition version 1.21.70 o superior.
+
+Este complemento no requiere activar los experimentos. Tu mundo conserva sus logros activos. Utiliza unicamente la API de script estable, no la beta.
+
+Licencia
+
+Todos los derechos reservados. Copyright 2026 Golther.
+
+Apoyo
+
+Para informar de errores, sugerir mejoras o hacer preguntas, utilice la seccion de comentarios de la pagina del proyecto. Todos los comentarios se revisan y se tienen en cuenta para futuras versiones.
+
+Una nota para la comunidad
+
+Si este complemento te ha resultado util, considera dejar una valoracion y un comentario. Tu opinion ayuda a otros jugadores a encontrar el proyecto y tambien me ayuda a decidir en que trabajar a continuacion. Cada descarga y cada comentario son un pequeno impulso para que el desarrollo continue. Gracias por formar parte de esto.
+
+El equipo de Golder Fly

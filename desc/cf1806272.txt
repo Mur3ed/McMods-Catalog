@@ -1,0 +1,81 @@
+Mortal: Live. Age. Fade.
+
+You are no longer immortal. Every Minecraft day is a year of your life. Grow old, get sick, and try to survive until the end.
+
+Aging
+
+You start at 1 year old and gain 1 year every Minecraft day, with a birthday title and sound.
+
+Every 5 years you catch a random sickness that fits your age.
+
+At 80 you get fatigue, slowness and darkness, and it gets worse at 90.
+
+At 100 you die of old age and are reborn at age 1.
+
+Your age shows above the XP bar.
+
+Pee and poop
+
+A pee bar (left) and a poop bar (right) sit beside your age.
+
+Pee: hold sneak and stand still.
+
+Poop: hold sneak while looking down. You can only poop in a forest or inside a house.
+
+If a bar hits 100%, you have an accident.
+
+If you stay dirty for 50 seconds, you smell terrible and get nausea.
+
+Clean yourself with a leaf or by jumping in water.
+
+The 4 leaves
+
+Breaking tree leaves can drop 4 new leaf items: Broad Leaf, Fern Frond, Heart Leaf and Jagged Leaf. Two of them are secretly itchy, and you won't know which until you try. The itchy ones are chosen at random in each world.
+
+54 sicknesses
+
+About 25 are temporary and about 28 are chronic. Some use brand new effects:
+
+Your crosshair wanders on its own.
+
+You forget your held item and your own age.
+
+You have seizures, faint or have a stroke.
+
+Your hands slip and drop your item.
+
+You get vertigo near heights.
+
+You cough when you sprint with asthma.
+
+You hear fake sounds (hallucinations).
+
+You get brittle bones (extra damage).
+
+Your hearing cuts out.
+
+Sickness pain never kills you. Only old age does.
+
+Cures
+
+Milk: cures all temporary sicknesses
+
+Golden apple: cures 1 chronic sickness
+
+Enchanted golden apple: cures everything
+
+Medical Journal
+
+Right-click your Medical Journal (given when you spawn) to see your age, your pee and poop bars, every sickness, and the cures.
+
+Commands (for testing)
+
+/scriptevent mt:age <n> mt:birthday mt:sick <id> mt:cure mt:pee <0-100> mt:poop <0-100> mt:journal mt:help
+
+Notes
+
+Works with Minecraft Bedrock 1.21.90+.
+
+Turn on Beta APIs is not required, but Cheats are needed for the test commands.
+
+Plays well with other add-ons, but some may also show their own text above the XP bar.

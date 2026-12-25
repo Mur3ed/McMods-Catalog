@@ -1,0 +1,17 @@
+Survive the Ultimate Bedrock Nightmare
+
+Think you are safe when the sun goes down? Think again. This Bedrock Add-On turns every single Minecraft night cycle into a high-intensity, terrifying survival challenge. The moment the clock hits 13,000 ticks and dusk sets in, the world transforms into a hostile environment designed to hunt you down. No more hiding in holesyou must stay alert and fight to see the dawn!
+
+Nightmare Mechanics & Features
+
+- Creeping Visual Blindness: As soon as nighttime begins, a heavy, suffocating darkness blankets your vision. Permanent blind and dark status visual parameters apply automatically, rendering standard torches nearly useless and forcing you to rely on sound.
+
+- Aggressive Siege Spawning: The script continuously monitors your player coordinate vectors. Every 10 seconds, there is a high probability that an elite phantom raiding squad will warp directly into the airspace right above your exact location.
+
+- Movement Debuffs: The sheer terror of the night inflicts a subtle slowness effect, preventing you from easily sprinting away from the airborne monsters tracking your scent.
+
+- Automatic Dawn Reset: The second the time cycle hits 23,000 ticks and morning arrives, the darkness lifts, the status effects vanish, and the world returns to normalleaving you to scramble and prep for the next nightmare.
+
+Critical World Setup Note
+
+To ensure the real-time tick monitoring loops, darkness visual adjustments, and dynamic entity coordinate tracking systems run correctly on your Bedrock world, you MUST enable the Beta APIs experimental toggle inside your world generation settings before hitting play!

@@ -1,0 +1,33 @@
+Senja Second Wind
+
+Vanilla regeneration is slow and easy to miss. Senja Second Wind gives you a healing buffer instead: eating food and taking damage both heal you back gradually, one heart at a time, with a small bar above the hotbar showing how much healing is still queued.
+
+Features
+
+- Food Regeneration eating food adds health to a healing buffer based on the food's nutrition and saturation, then heals you gradually until the buffer runs out.
+
+- Hurt Regeneration taking damage also adds part of the damage back as a healing buffer, so you catch a second wind after a fight.
+
+- Healing Buffer Bar a small bar above the hotbar shows how much healing is still queued.
+
+- Fully Configurable regeneration speed, food ratio and hurt ratio can be tuned from the in-game config menu (sliders and toggles).
+
+- Works With Any Food a built-in database covers all vanilla foods, and modded foods with a food component work too.
+
+Requirements
+
+- Minecraft Bedrock 1.21.90 or newer (Windows, Android, iOS).
+
+- UI Queue is required it drives the HUD healing indicator.
+
+- Kamii's Script Configuration is required it provides the in-game config menu.
+
+- Enable the Beta APIs experimental toggle when you create the world.
+
+How to use
+
+- Install this add-on together with UI Queue and Kamii's Script Configuration.
+
+- Eat food or take damage watch your health tick back up over time.
+
+- Open the config menu to tune the regeneration speed and ratios to your liking.

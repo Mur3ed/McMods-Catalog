@@ -1,0 +1,129 @@
+Rimefang Ice Greatsword
+
+Overview
+
+The cold remembers everything it touches.
+
+A frost greatsword that feeds on the cold. Every hit builds a Chill stack, and a five-part kit lets you slow, freeze and shatter everything around you, ending in Absolute Zero, a storm of icicles that locks a whole area in ice.
+
+It is a close-quarters blade: three-swing combos, a freezing burst, a dash that cuts through enemies, and one ultimate that decides the fight.
+
+- Detailed 3D frost greatsword model with a glowing ice blade.
+
+- A 3-swing Glacial Slash combo that ends in an eruption of ice spikes.
+
+- Chill stacks: the 3rd stack Shatters the target.
+
+- Frozen enemies are locked in ice.
+
+- Hand-drawn pixel-art particles for every skill, plus custom skill animations.
+
+- Optional on-screen skill buttons with their own icons.
+
+- Item: rimefang:rimefang_sword
+
+- Attack damage: 8
+
+- Durability: 2800
+
+- Enchantable: yes (sword enchantments)
+
+- Skills: 1 passive + 4 active (one ultimate)
+
+-
+
+Controls (holding the sword)
+
+Control
+Skill
+
+Hit
+Frostbite (passive)
+
+Right-click
+Glacial Slash
+
+Sneak + right-click
+Frost Nova
+
+Sprint + attack (or sprint + right-click)
+Ice Dash
+
+Sneak + jump
+Absolute Zero (ultimate)
+
+On phones, right-click means tap and hold, or the Use button.
+
+Skill Buttons (optional)
+
+Prefer tapping on screen? Install the YTAUN Skill Buttons pack (v1.2.0 or newer) next to Rimefang. Tappable skill buttons appear while you hold the weapon, with their own icons drawn for this weapon and a dimmed ring while a skill recharges. The icons are stored inside this add-on. On PC the same buttons are the hotbar number keys 48 (see the table): press the key to cast, and the weapon stays in your hand. The Skill Buttons pack also adds a Dash button on key 9. Without the Skill Buttons pack everything works exactly as before with the controls above; the two packs do not depend on each other.
+
+Touch button (icon)
+PC key
+Skill
+
+Button 1
+4
+Glacial Slash
+
+Button 2
+5
+Frost Nova
+
+Button 3
+6
+Ice Dash
+
+Button 4
+7
+Absolute Zero (ultimate)
+
+Frostbite is passive and needs no button
+
+Skills
+
+Frostbite (passive)
+Every wound is a seed of winter.
+Every hit adds a Chill stack. The 3rd stack Shatters the target for 6 damage and a 1.2 s freeze. Stacks fade after 6 s.
+
+Glacial Slash (right-click)
+Three cuts. The last one breaks the ground.
+A 3-swing combo: a right sweep, a left sweep, then the overhead Rimebreak. Each swing hits for 7 and slows. The third swing erupts a line of ice spikes 6 blocks ahead for 10 damage, launching and freezing enemies.
+
+Frost Nova (sneak + right-click 12 s cooldown)
+Winter, all at once.
+A sigil blooms under your feet, then rings of frost freeze everything within 6.5 blocks for 2.5 s. 8 damage and knockback.
+
+Ice Dash (sprint + attack, or sprint + right-click 6 s cooldown)
+Gone before the frost settles.
+Dash forward leaving frozen afterimages and cut through enemies on the way for 6 damage and Slowness.
+
+Absolute Zero (sneak + jump, ultimate 60 s cooldown)
+Nothing moves at absolute zero.
+Channel for 1 s while a sigil spreads and the cold gathers on the blade. Then for 2.6 s a storm of icicles falls over a 9-block radius (4 damage each), and a final blast of 12 damage freezes everything caught for 3 s.
+
+Crafting
+
+On a crafting table:
+
+[ empty ] [ Blue Ice ] [ empty ]
+[Netherite Ingot] [ Diamond Sword ] [Netherite Ingot]
+[ empty ] [Heart of the Sea] [ empty ]
+
+Installation
+
+- Open the .mcaddon file. Minecraft imports both packs.
+
+- Turn on the behavior pack and the resource pack in your world.
+
+- Craft the weapon (recipe above), find it in the creative inventory, or use /give @s rimefang:rimefang_sword.
+
+- Optional: install YTAUN Skill Buttons (v1.2.0 or newer), enable it in the same world, and the on-screen skill buttons appear.
+
+- When updating, remove the old version of the packs first, then install the new one.
+
+i Notes
+
+- Requires Minecraft Bedrock 1.21.90 or newer. It uses only the stable Script API, so no Beta APIs are needed.
+
+- Works in multi

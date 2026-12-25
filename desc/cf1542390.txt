@@ -1,0 +1,141 @@
+Animated Nametags
+
+Give any entity a living, breathing nametag
+
+Tired of boring static nametags? This addon lets you slap 100+ animations onto any entity or player, from smooth rainbow color flows and fire effects, to glitch, typewriter, galaxy sweeps, and way more. Everything is configured in-game through a clean UI no JSON editing, no resource packs, no hassle. Whether you're building an RPG server, a minigame world, or just want your mob farm to have some personality, this one's for you.
+
+Feature List
+
+- 100+ built-in animations across three categories text movement, color effects, and hybrid (movement + color simultaneously)
+
+- Works on any entity players, mobs, armor stands, anything with a nametag
+
+- In-game configuration UI name, animation, and speed all adjustable without leaving the game
+
+- Custom commands /an:set_animation and /an:remove_animation with entity selector support
+
+- Animations persist across relogs, server restarts, and chunk reloads via dynamic properties
+
+- Speed control per entity each animation can run at its own pace
+
+- Multi-entity support target multiple entities at once with a single selector
+
+- Command block compatible fully automatable via block commands
+
+- No resource pack required pure behavior pack, works on any world
+
+- Uses only stable Bedrock Script API no experimental toggles needed (beyond scripting)
+
+How to Use Animated Nametags
+
+There are three ways to set animations: the nametag item (easiest), commands (flexible), and command blocks (automation). All three are covered below.
+
+Method 1 Nametag Item (In-Game UI)
+
+This is the easiest method. No commands needed.
+
+Step 1 Get a name tag
+
+Craft or obtain a regular Minecraft name tag item.
+
+Step 2 Rename it to $an
+
+Open an anvil, place the name tag in, and rename it exactly to:
+
+$an
+
+This is the special trigger name the addon listens for.
+
+Step 3 Use it on any entity
+
+Hold the $an name tag and right-click / interact with any mob or entity (not a player).
+
+A configuration screen will open with three options:
+
+Field
+What it does
+
+Name
+The text that will be animated on the entity's nametag
+
+Name Effect
+A dropdown of all 100+ animations to choose from
+
+Effect Speed
+A slider controlling how fast the animation runs (in ticks per frame)
+
+Fill in your choices and confirm the animation starts immediately.
+
+Step 4 Remove an animation
+
+Hold the $an name tag, sneak (crouch) + right-click the entity.
+
+The animation stops and the entity's original name is restored.
+
+Note: In Survival mode, using the name tag consumes one item, just like a regular name tag. In Creative mode it is not consumed.
+
+Method 2 Commands
+
+Commands give you full control and work on any entity including players.
+
+Permission required
+
+You must have Game Director permission level (operator) [and cheats turned on due to a bug] to run these commands.
+
+/an:set_animation Set an animation
+
+Full syntax:
+
+/an:set_animation [entity] [nametag] [animation] [speed]
+
+All parameters are optional depending on how you run it.
+
+Run with no arguments (opens UI for yourself):
+
+/an:set_animation
+
+Opens the same configuration screen as the nametag item, targeting yourself.
+
+Open UI targeting specific entities:
+
+/an:set_animation @e[type=cow]
+
+Opens the UI and applies whatever you choose to all matched cows.
+
+Set a full animation directly (no UI):
+
+/an:set_animation @e[type=cow] "Bessie" RainbowRoll 5
+
+Argument
+Example
+Notes
+
+entity
+@e[type=cow]
+Any valid entity selector
+
+nametag
+"Bessie"
+The display name use quotes if it has spaces
+
+animation
+RainbowRoll
+Must match an animation name exactly (case-sensitive)
+
+speed
+5
+Ticks per frame lower = faster. Recommended range: 120
+
+More examples:
+
+/an:set_animation @a "Steve" FireTypewriter 3
+
+Sets the FireTypewriter animation at speed 3 on all players.
+
+/an:set_animation @e[name=Boss] "BOSS" GalaxyShift 8
+
+Sets GalaxyShift on the entity named "Boss".
+
+/an:set_animation @s "" PrestigeGlow 4
+
+Sets PrestigeGlow on yourself with no custom name (uses your current name)

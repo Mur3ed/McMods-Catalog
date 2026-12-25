@@ -1,0 +1,57 @@
+Cataclysm NEXUS
+
+Turn your Minecraft Bedrock world into a stage for catastrophes. Open the Cataclysm Tablet, pick a disaster and survive. Or switch on automatic mode and let the world decide for you.
+
+Disasters (18)
+
+Earthquake Thunderstorm Meteor shower Tornado Blizzard Flood Sandstorm Heat wave Acid rain (new) Solar storm (new) Nuclear bomb Black hole Volcano Tsunami Supernova Planetary collision Galaxy collision Orbital railgun
+
+Each disaster has an opening animation, a cinematic camera, screen shake and particle effects. After a supernova, you unlock the Barren Earth dimension.
+
+Whats new in v6
+
+HD 64x64 textures on all entities, blocks and items
+
+Animated black hole, with 4 variants
+
+8 Nexus blocks: Metal, Crystal, Light Panel, Obsidian, Lamp (right-click to toggle), Barren Earth, Scorched Rock and Meteorite
+
+3 items: Nexus Crystal, Meteor Fragment and Solar Core
+
+Survival recipes for the blocks, the Tablet and the NEXUS Gear
+
+Text in Brazilian Portuguese, European Portuguese and English
+
+How to use
+
+Enable both packs (Resource and Behavior) in your world.
+
+Get the Tablet with /scriptevent desastre:item or craft one.
+
+Right-click to open the menu.
+
+Use the NEXUS Gear (/scriptevent desastre:engrenagem) to adjust duration, speed, graphics, camera and language.
+
+Commands
+
+/scriptevent desastre:<name> with: terremoto, tempestade, meteoros, tornado, nevasca, enchente, areia, calor, chuvaacida, tempestadesolar, nuclear, buraconegro, vulcao, tsunami, supernova, colisao, galaxia, railgun.
+
+Also available: menu, config, aleatorio, auto, parar and ajuda.
+
+Main recipes
+
+Nexus Crystal: 4 amethyst shards, 4 redstone and 1 diamond, which make 2 crystals.
+
+Tablet: 4 iron ingots, 1 Nexus Crystal, 1 glass pane and 3 redstone.
+
+NEXUS Gear: 4 iron ingots, 4 Nexus Crystals and 1 Solar Core.
+
+Warning
+
+Disasters like the nuclear bomb, black hole and supernova destroy blocks. Back up your world first. To turn the destruction off, change the destruir blocks
+
+constants at the top of main.js.
+
+Suggested tags: Bedrock, Addon, Disasters, Natural Disasters, Gameplay, HD Textures, Technology.
+
+Category: Addons.

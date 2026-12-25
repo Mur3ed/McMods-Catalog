@@ -1,0 +1,85 @@
+Hello, this is a vehicle add-on that incorporates a nearly finished version of the XK Engine, which was under development as the successor to the fLUX Engine. While the engine is almost fully functional, it is not yet complete, and development has been discontinued. We are releasing it in its current state based on its current functionality. There are no plans for future updates.
+
+The instructions below are from the fLUX Engine era. While they are still largely compatible, some features have changed, and the Discord invite link no longer works.
+
+What is SsangYong(KGM) Chairman?
+
+In 1997, SsangYong Motorthen known for SUVs and commercial vehiclesdefied expectations by unveiling Koreas first rear-wheel-drive full-size sedan: the Chairman. At a time when no domestic automaker dared enter the F-segment luxury sedan market, SsangYong boldly stepped in through a technical partnership with Mercedes-Benz.
+
+The first-generation Chairman was built on the Mercedes-Benz E-Class W124 platform, with design input from chief designer Karl-Heinz Gallehendorfer. It wasnt just a copy of German engineeringit was Koreas first limousine sedan infused with elegance and national pride. Soon, it became the vehicle of choice for political and business elites, earning the title of Koreas prestige sedan.
+
+However, the Chairman faced turbulence when SsangYong was acquired by the Daewoo Group, briefly wearing the Daewoo badge. After Daewoos financial collapse, SsangYong regained independence and made a bold move to reclaim its identity and dignity.
+
+Then in 2003, the Chairman was reborn as the New Chairman. With a more refined exterior, upgraded safety and convenience features, and a high-displacement engine, it outclassed rivals like the Hyundai Equus. This wasnt just a faceliftit was a triumphant return, a symbol of SsangYongs pride and resilience.
+
+This legacy is still regarded as a symbolic milestone, even now as SsangYong Motor has transformed into KGM.
+
+This photo shows former Queen Elizabeth II of the United Kingdom riding in a SsangYong Chairman, the official state vehicle provided during her visit to South Korea in 1999.
+
+How does it work?
+
+What is fLux Engine?
+
+fLux Engine is a fundamental add-on that transforms a basic vehicle add-ononce limited to boarding and movementinto a fully immersive driving experience with realistic features.
+
+Vehicle System Overview
+
+Vehicle Boarding & Ignition System
+
+- Boarding a Vehicle
+
+- Interact with the vehicle and press the board button to enter.
+
+- You must hold the car key item after boarding.
+
+- Ignition System
+
+- Vehicles can be started and turned off.
+
+- You cannot exit the vehicle while the engine is running.
+
+- Turning off the engine allows you to exit the vehicle.
+
+- Seatbelt System
+
+- After boarding, interacting with the car key opens a UI with ignition and seatbelt options.
+
+- Seatbelt usage is optional
+
+- You can start the engine without wearing it.
+
+- If worn, it reduces external damage from attacks.
+
+Automatic Transmission Controls
+
+- P (Park) The vehicle moves at a limited speed.
+
+- R (Reverse) The vehicle moves backward.
+
+- N (Neutral) Allows pushing the vehicle.
+
+- D (Drive) Enables normal-speed driving; speed adjustments available in the main UI.
+
+Speed Control & Fuel Management System
+
+- Vehicles can adjust speed in 5 stages, from 30 to 220.
+
+- Gradual accelerationRPM increases slowly before reaching the set speed.
+
+- The higher the speed, the more fuel is consumed.
+
+- When idle, fuel consumption is minimal, but the engine still uses a small amount.
+
+- High-speed driving depletes fuel quickly, so efficient speed control is essential.
+
+Engine Oil System
+
+- Vehicles have an engine oil condition, requiring regular maintenance.
+
+- If engine oil level reaches 0%, fuel consumption increases drastically.
+
+- Engine oil must be refilled at a charge item on gas station.
+
+- Poor engine oil condition reduces vehicle performance and fuel efficiency.
+
+- Routine engine oil maintenance is necessary for safe d

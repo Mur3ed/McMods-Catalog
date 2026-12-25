@@ -1,0 +1,35 @@
+One-Click Break No Delay in Creative
+
+Even with "Delayed Block Breaking" turned off, Creative mode on touch controls still makes you hold your finger on a block before it breaks. That little delay gets in the way when you're building and fixing mistakes.
+
+One-Click Break removes it. One click on a block, and it disappears. No holding, no waiting, no delay.
+
+Because every click breaks instantly, you can click rapidly and remove a huge amount of blocks in seconds, excellent for Creative builders who need to demolish parts of a construction, reshape a build, fix large mistakes or clear terrain block by block, with full control over exactly which blocks disappear.
+
+How it works
+
+One click = one block broken instantly. If you click and hold instead, blocks break normally, the vanilla way.
+
+Empty hands, or an item with no use on that click: click to break. Holding an iron ingot or seeds over plain dirt still breaks the block, because the item does nothing there.
+
+Item with a function works normally:blocks, bells and signs still place, a hoe still tills dirt for planting and decoration, a shovel still makes paths, nothing with a job to do is hijacked.
+
+Anything in your off-hand turns one-click breaking off: a torch or block there places normally, with no block breaking alongside it.
+
+Usable blocks like chests, doors, buttons, beds and furnaces still open/work when clicked instead of breaking.
+
+Creative only. Survival mining is completely untouched.
+
+Requirements
+
+Minecraft Bedrock 26.60+
+
+No experimental features needed
+
+Compatible with Vibrant Visuals
+
+Notes
+
+Blocks broken by the click disappear without drops, particles or sound, just like removing a block in Creative.
+
+Works in worlds where Creative is the default game mode, not only when your personal mode is set to Creative

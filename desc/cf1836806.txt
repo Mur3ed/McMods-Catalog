@@ -1,0 +1,110 @@
+A crisp, customizable HD minimap for Minecraft Bedrock & Pocket Edition
+
+By lifeigniter
+
+Super Minimap puts a clean, detailed live map in the corner of your screen. Biomes, water, trees, hills, caves, mobs and your own waypoints are drawn in sharp pixels with smooth shading, and a smooth cursor shows exactly where you are looking. Everything is original: all textures, colors, cursors and code were made from scratch for this add-on.
+
+Main Features
+
+- Round or square map, sharp pixels, no stripes or seams
+
+- Placed at the top-right by default; 6 screen positions available
+
+- 4 color styles: Vibrant, Natural, Parchment, Midnight
+
+- Biome-aware colors, readable trees, water depth, 3D height shading
+
+- Smooth rotating cursor (32 directions), 5 cursor designs, 3 sizes
+
+- Compass letters N / E / S / W on the frame
+
+- Full map (big map) with one tap of the item
+
+- Waypoints (up to 24, 8 colors) with distance tracking
+
+- Death point marker, player / hostile / passive mob markers
+
+- Info lines under the map: coordinates, direction, biome, time, day, tracked waypoint
+
+- Cave view, chunk grid, brightness options, 4 performance levels
+
+- Works on Pocket Edition and Bedrock, designed not to cover your GUI
+
+How to Use
+
+The map is controlled with one item: Super Minimap (lifeigniter:minimap_settings).
+
+Action
+Result
+
+Tap / use the item
+Opens the full map; use it again to close
+
+Sneak + tap / use the item
+Opens the settings menu
+
+Note: Minecraft does not let add-ons make the HUD itself clickable, so the full map is opened through the item instead of tapping the map directly.
+
+If you lose the item, run /scriptevent super_minimap:menu to open the settings, /scriptevent super_minimap:toggle to show or hide the map, or /scriptevent super_minimap:full for the full map.
+
+How Each Feature Works
+
+Live map
+
+The add-on scans the terrain around you and draws the top surface of every column of blocks as a colored pixel. Water, grass, sand, snow, stone, ores, wood and leaves each get their own color. Trees are detected so they appear as readable canopies instead of a flat green blob.
+
+4 Color Styles
+
+Color styles
+
+- Vibrant bright, saturated, easy to read at a glance
+
+- Natural softer, realistic earth tones
+
+- Parchment warm old-map look
+
+- Midnight dark, calm look for night play
+
+Biome colors
+
+Grass, foliage and water are tinted by biome, so a desert, a jungle, a swamp and a snowy plain look different on the map. Biome borders are blended with dithering so they look smooth, not blocky. You can turn biome colors off in the menu.
+
+Height shading (3D look)
+
+Choose Off, Soft, or Strong 3D. Slopes facing the light are brighter and slopes facing away are darker, so hills, cliffs and valleys pop out. Tree edges get a small rim so leaves stand out from the ground. Extra options: pixel texture, brighter map, and water depth (deeper water is darker).
+
+Cave view
+
+In Auto mode, when you are underground the map shows the cave around you instead of the ground above, so it is useful for mining.
+
+Smooth rotating cursor
+
+Cursors
+
+Your cursor turns in 32 steps, so it follows your view smoothly. Pick from Classic Arrow, Compass Needle, Gold Chevron, GPS Dot, and a retro Pixel Arrow, in 3 sizes.
+
+Rotate map or fixed north
+
+- Fixed north: the map stays still and the cursor rotates.
+
+- Rotating map: the map turns with you and the cursor points up. Compass letters (N / E / S / W) are drawn small on the frame so they never hide the map.
+
+Round or square, with frames
+
+Frames
+
+Choose a round or square map and a border: Classic, Gold, Dark, or None.
+
+Size, detail and zoom
+
+- Map size: 5 sizes, from compact to large
+
+- Detail: 3 levels (Normal / High / Ultra). Higher detail means sharper pixels but more work for the device. Start with the default on phones.
+
+- Zoom: 0.5, 1, 2, 4
+
+- Performance: 4 levels that trade update speed for smoothness
+
+Full map
+
+Tap the item and the map jumps to the center of the screen, bigger, with fixed north and compass letters on. A line under the map re

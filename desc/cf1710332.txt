@@ -1,0 +1,139 @@
+Emerald Essentials is a continuation of Minecraft Essentials (MCE), rebranded with permission from Pao (MCE's original creator) to avoid a naming conflict with Essentia, Pao's own from-scratch rewrite of this addon. Emerald Essentials fills the gap until Essentia is ready, and will be discontinued once Essentia ships in a completed state
+
+Every command works two ways: the classic ! chat-prefix form, and a real Minecraft slash command (/commandname, auto-suggested as you type). Use whichever you prefer they do the exact same thing.
+
+You can use Minecraft's player-picker format to select a player.
+
+Example: !money "Test Player" or !money Paoeni or use a short name !money Pao
+
+General Command:
+
+- !back (Teleport to last died location)
+
+- !calculate <math> (Calculate basic math)
+
+- !credit (Credits of addons)
+
+- !help (Provides help/list of commands)
+
+- !info (Shows information set by the server owner)
+
+- !message <player_name> <message> (Send private message to Player)
+
+- !playerlist (List of Online Players)
+
+- !reply <message> (Reply private message to another player)
+
+- !report (Create/View report)
+
+- !rtp (Random Teleport)
+
+- !tps (World Tick per Second)
+
+Floating Text Command:
+
+- !floatingtext-add <type: text/scoreboard> (Add Floating Text)
+
+- !floatingtext-clear (Clear all Floating Text)
+
+- !floatingtext-edit (Edit Floating Text)
+
+- !floatingtext-remove (Remove Floating Text)
+
+- !floatingtext-duplicate (Duplicate / Clone Floating Text)
+
+Home Command:
+
+- !delhome <home_name> (Removes a home)
+
+- !home <home_name> (Teleport to your selected home)
+
+- !listhome (Provides list of your homes)
+
+- !sethome <home_name> (Create a new home in your current location)
+
+Land Command:
+
+- !land <options> (Land Claim)
+
+- !landsetting (Setting Land System)
+
+Money Command:
+
+You can get money from selling items, killing mobs and players, or trading with other players.
+
+- !auctionhouse (Open the auction house)
+
+- !money <player_name?> (States the current balance of a player)
+
+- !pay <player_name> <amount> (Pays another player from your balance)
+
+- !sell (Sell items)
+
+- !shop (Open the main shop)
+
+- !topmoney (List players by top balances)
+
+- !withdraw <amount> (Withdraw your money into banknote)
+
+Ranks Command:
+
+- !addranks <player_name> (Give Rank to Player)
+
+- !createranks (Create ranks)
+
+- !deleteranks (Delete Ranks)
+
+- !editranks (Edit Ranks now with quick cycling buttons instead of dropdowns for every permission)
+
+- !removeranks <player_name> (Remove Rank from Player)
+
+TPA Command:
+
+- !tpa <player_name> (Request to teleport to the specified player)
+
+- !tpacancel <on/off> (Cancel all or specific outstanding teleport requests)
+
+- !tpaccept <on/off> (Accept a tpa request from a player)
+
+- !tpahere <player_name> (Request that the specified player teleport to you)
+
+- !tpasetting <on/off> (Set your tpa setting if off, you can't send/receive tpa requests)
+
+Warp Command:
+
+- !warp <place_name> (Teleport to selected warp)
+
+- !spawn (Shows up if you have a warp named "spawn")
+
+- !listwarp (List of available warps)
+
+Admin Command: (requires the admin tag)
+
+Use /tag @s add admin to give yourself admin command access.
+
+- !adminpanel (Open admin panel)
+
+- !ban <player_name> <reason> (Bans a player)
+
+- !broadcast <message> (Broadcasts a message to the world)
+
+- !claimblocks <give/take/set/reset> <player_name> <amount> (Grant, take, set, or reset a player's claim blocks directly no need to hand them claim-block items)
+
+- !delwarp <place_name> (Removes a warp)
+
+- !economy <give/take/set/reset> <player_name> <amount> (Manages the server economy)
+
+- !inventorysee <player_name> (See the inventory of other players)
+
+- !kick <player_name> <reason> (Kick a specified player with a reason)
+
+- !log (Open Logs)
+
+- !mobmoney (New in-game editor for how much money each mob drops on death; one box per mob, plus a "Clear ALL to 0" option)
+
+- !mute <player_name> (Mutes a player)
+
+- !resetdata (Reset all or specific data)
+
+- !sellsetting (Setting items in sell, Join Discord f

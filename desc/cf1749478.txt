@@ -1,0 +1,27 @@
+Minecraft, But Your XP = Your Ore Multiplier!
+
+Inspired by popular gaming challenge videos, this lightweight Bedrock Edition addon introduces a chaotic twist to your survival world: Your current XP level directly multiplies your ore dropsbut theres a massive catch!
+
+How It Works
+
+- The Zero XP Curse: If you mine any ore block while at Level 0 XP, the block vanishes into thin air and drops absolutely nothing. You must get your first points of XP from mobs, cooking, or achievements before you can touch a single ore!
+
+- The Levels to Loot Multiplier: Once you have XP, the drop rates scale seamlessly with your current level.
+
+- Level 5 XP? You get 5x the drops.
+
+- Level 64 XP? You get 64x the drops from a single block!
+
+- Strictly Ores Only: To keep the game challenging and lightweight, this script targets only vanilla ores. Breaking standard blocks like logs, stone, or dirt functions completely normally.
+
+- Lag Protection Built-In: Mining at high XP levels won't crash your game. The script automatically bundles massive item counts into clean stacks of 64 on the ground to prevent visual stuttering and frame drops.
+
+Supported Blocks
+
+This pack dynamically monitors all 18 standard and Deepslate variant ore blocks, including:
+
+- Diamond, Iron, Gold, and Coal Ores
+
+- Copper, Lapis Lazuli, Redstone, and Emerald Ores
+
+- Nether Quartz and Nether Gold Ores

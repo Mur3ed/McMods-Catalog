@@ -1,0 +1,63 @@
+Highly recommended: turn on the Off-hand Parity experiment in your world settings to use shields Java-style, holding right-click to block.
+
+Main Features
+
+Cooldown: weapons need to recharge after every hit. Attack too soon and the hit will be weaker, so timing matters.
+
+Attack Speed: swords recharge in about 0.6 seconds and axes in around 1 second. Axes are slower, but each hit deals more damage, as in Java.
+
+Sweep Attacks: a fully charged sword hit while standing still also deals light damage to mobs around your target. Useful for crowds and mob farms.
+
+Sprint Knockback: a fully charged hit while sprinting knocks your target back further than usual. Useful for combos.
+
+Shields: hold right-click to block like in Java (requires the Off-hand Parity experiment), or sneak like in Bedrock if you prefer or have issues with the experiment.
+
+Mobile players: the PvP shield only works by sneaking for now. If you'd rather use the shield button, switch to the vanilla shield in the settings.
+
+Like in Java, blocking a hit doesn't knock the attacker back.
+
+Saturation: Java's saturation and natural regeneration, shown on an AppleSkin-style HUD. Holding any food previews how much saturation it will give you.
+
+Exhaustion meter: a bar behind your saturation bar shows how close you are to losing saturation.
+
+Additional Features
+
+- Achievements stay enabled: this addon doesn't disable them.
+
+- Cobwebs can be broken with a water bucket, as in Java.
+
+- Bow ding: landing an arrow on another player plays Java's "ding" sound.
+
+- Armor stands aren't destroyed by sweep attacks, which is useful for farms.
+
+Attribute Swapping
+
+Recreated from scratch since Bedrock doesn't support it natively. Switch items as you attack to combine both in one hit: you keep the first item's damage and cooldown, plus the second item's enchantments and abilities. For example, sword to axe keeps the sword's fast cooldown but disables shields like an axe!
+
+All swap techniques
+
+Axe Swap: switch to your axe right as you attack with any item to disable your target's shield, while keeping that item's damage and cooldown.
+
+Breach Swap: switch to your Breach mace right as you attack with your sword or axe. The hit keeps your weapon's damage but gains the mace's Breach, reducing the target's armor effectiveness.
+
+Reach Swap: start an attack with your spear and switch to another weapon at the same moment. The hit keeps the spear's extended reach (up to 4.5 blocks) while using the other weapon's abilities and enchantments, like mace smash attacks, axe shield disabling or Fire Aspect.
+
+Stun Slam: break your target's shield with an axe and instantly follow up with a mace smash attack. Combine it with a Reach Swap to disable shields from further away!
+
+Dashing: attack with any item that recharges faster than your spear, and switch to your Lunge spear at the same moment. The Lunge triggers without waiting for the spear's cooldown, letting you chain dashes much faster. An empty hand is the best option, since it recharges the fastest!
+
+Mace Swap: swap from a stronger weapon to your mace to land smash attacks with that weapon's higher base damage.
+
+Note: these are just some examples! Most items can be combined: the hit takes the base damage of the item you attacked with and the abilities and enchantments of the item you switched to, except Sharpness, which doesn't carry over. For example, attack with a high-damage weapon and switch to one with Fire Aspect to keep the high damage and set your target on fire.
+
+Practice Dummy
+
+Your new training partner! A fully customizable punching bag, perfect for practicing combos or testing anything in the addon. Every hit shows its damage, crits and swaps, so you can compare weapons and perfect your combos.
+
+Use /combat:dummy to spawn one and choose its armor, Protection level, shield, and whether it chases you or takes knockback.
+
+Dummy settings
+
+- Armor: Netherite, Diamond, Iron, Copper, Gold or Chainmail, with adjustable Protection level.
+
+- Shield: choose 

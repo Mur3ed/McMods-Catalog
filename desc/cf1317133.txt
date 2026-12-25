@@ -1,0 +1,176 @@
+!!Please Read!!, There are 2 files:
+1. java combat support (fewer features like no sidebar)
+2. regular add-on
+
+Also for some reason vibrant visuals causes the sidebar to flicker extremely badly for some reason
+Features:
+
+Moderation:
+
+- Inventory viewer
+
+- Ender Chest viewer
+
+- Freeze System
+
+- Mute system
+
+- Ban/unban system even offline
+
+- Spy lets you view global player data or watch what players are doing while being invisible to tracers.
+
+- Item Ban
+
+- Basic warning systems, anti-fly, anti-kill aura, high cps, anti reach, and excessive items protections (toggleable)
+
+- Anti Bundle Dupe (toggleable)
+
+Customization:
+
+- Home System
+
+- Set the default language; players can also set a personal language (English, Spanish, Portuguese).
+
+- Warp System
+
+- Broadcast system
+
+- Disable specific entities from spawning
+
+- Toggles for the End, Nether
+
+- Custom chat tag system
+
+- Customizable settings
+
+- Admin Land Claim
+
+- Hologram system (text or leaderboards and also is /kill proof)
+
+- Toggle wither spawning
+
+- Custom Items: Miner Helmet, Farmer Boots, Sell Wand, Auto Hoe
+
+- Customizable death system: make custom particles, commands, or sounds run on the attacker/dead entity
+
+- Customizable code system, that players can redeem
+
+- World Border (toggleable) (adjustable)
+
+- Item NameTags (toggleable) (invisible behind walls)
+
+- Random teleport (toggleable) (adjustable)
+
+- Customizable Crate System (toggleable)
+
+- Anti-Combat Log (toggleable)
+
+- Player Land Claim (toggleable)
+
+- TPA system (toggleable)
+
+- Economy system (toggleable)
+
+- World Entity Item Clearer (toggleable)
+
+- Bounty System (toggleable)
+
+- Stackable Mobs (toggleable)
+
+- Rank next to name (toggleable)
+
+- Health below name (toggleable)
+
+- Proximity Text Chat (toggleable)
+
+- Auction house (toggleable)
+
+- Bazaar (toggleable)
+
+- Custom Spawners: lets you stack the custom spawners only obtainable through player menu (toggleable)
+
+- Simple Spawners: works like DrDonuts' spawners, where mobs dont spawn; it's just a UI with immediate drops (toggleable)
+
+- Private Vault system (toggleable)
+
+- Menu NPC's
+
+- itemSets
+
+Custom Commands
+
+- /admin gives the admin menu item
+
+- /menu opens the player menu (if enabled)
+
+- /menuitem gives the player menu item (if enabled)
+
+- /helper opens the helper menu (if enabled)
+
+- /helperitem gives the helepr menu item (if enabled)
+
+- /spystop stops the spy ability
+
+- /sc <msg> hidden chat only admins can see (broken on realms atm)
+
+- /tpa <name> teleports you to the requested user and is cancelled when you move
+
+- /shop gives the shop item (if enabled)
+
+- /sellhand sells held item if in sell shop
+
+- /sellall sell all sellable items in inventory
+
+- /bal <target> <scoreboard> displays how much of the scoreboard someone has
+
+- /baltop <scoreboard> displays top 10 balances of online players
+
+- /back teleports you back to your last death, toggleable, and expires after 10 min
+
+- /pay <target> <scoreboard> <amount> send currency
+
+- /buy <item> <amount> buy set items
+
+- /rtp <dimension teleport to various dimensions randomly
+
+- /warp <name> warp to set locations
+
+- /spawn teleport to world spawn
+
+- /home <name> teleport to your set homes
+
+- /tpahere <name> teleport someone to your location
+
+- /ah spawns the ah NPC
+
+- /ahitem gives the item to spawn the ah NPC
+
+- /ahsell <price> <amount> <currency> <time> list a item on the ah
+
+- /bazaar spawns the bazaar NPC
+
+- /bazaaritem gives the item to spawn the bazaar NPC
+
+- /pv spawns the private vault entity
+
+- /pvitem gives the item to spawn the pv entity
+
+- /order <item> <buy/sell> <amount> <price> <currency> creates a bazaar order
+
+- /code <code> redeem a set code
+
+- /crate <name> <amount> open mass amounts of a crate quickly
+
+- /helper opens the helper menu
+
+- /helperitem gives the item to open the helper menu
+
+- /invsee view someone's inventory
+
+- /party <accept/create/invite/leave/msg> <target> manage your party
+
+- /resetspawners resets spawner data
+
+- /sidebar toggles the sidebar for you
+
+- /spawner <entity> <am

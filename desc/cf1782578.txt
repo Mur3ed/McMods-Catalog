@@ -1,0 +1,29 @@
+What it does
+
+SepWorks Render Distance Limiter boosts FPS by capping how far the game renders. Fixed fog distances replace the default far view, so weaker devices render less terrain and keep a smoother frame rate.
+
+Features
+
+- Five render-distance subpacks 0.5, 1, 2, 3 and 4 chunks, chosen in the pack settings.
+
+- Fixed fog distances each subpack sets a fixed render distance type with matching fog start and end points.
+
+- All dimensions covered matching fog settings for the Overworld, Nether biomes and the End.
+
+- Lightweight resource pack fog settings only, no scripts and no behaviour changes.
+
+How to use
+
+- Activate the resource pack in your world.
+
+- Before starting the world, pick a render-distance subpack in the pack settings start with 2 chunks and go lower if you still need more FPS.
+
+- Play as normal; the capped render distance applies automatically.
+
+Compatibility
+
+- Minecraft Bedrock 26.50 and 26.40.
+
+- No Beta APIs or experimental gameplay required.
+
+- A resource pack only it works alongside your existing behaviour packs.

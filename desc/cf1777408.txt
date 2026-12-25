@@ -1,0 +1,161 @@
+CobbleDrock Shiny Orbs
+
+A Shiny Pokemon Summoning Add-on for CobbleDrock
+
+Overview
+
+CobbleDrock Shiny Orbs adds two unique craftable orbs to CobbleDrock, allowing you to summon random shiny Pokemon or choose your favourite shiny Pokemon directly.
+
+Explore the excitement of shiny hunting with custom textures, magical sound effects, rarity-based rewards, and special summoning animations!
+
+Features
+
+1. Shiny Summon Orb
+
+- Summons a random shiny Pokemon.
+
+- Uses rarity-based chances:
+
+- Common: 60%
+
+- Uncommon: 25%
+
+- Rare: 12.5%
+
+- Legendary: 2.2%
+
+- Mythical: 0.3%
+
+- Higher catch-rate Pokemon have a greater chance of appearing within their rarity.
+
+- Pokemon levels depend on their rarity.
+
+- Legendary and Mythical Pokemon receive special effects and chat announcements to all players.
+
+2. Shiny Select Orb
+
+- Opens a searchable Pokemon selection menu.
+
+- Search Pokemon by name or Pokedex number.
+
+- Filter Pokemon by generation and type.
+
+- View Pokemon sprite icons.
+
+- Confirm your selection before summoning.
+
+- Choose any shiny Pokemon except Legendary and Mythical Pokemon.
+
+Special Effects
+
+- Custom textures for both orbs.
+
+- 9 original sound effects.
+
+- Magical charge-up and summoning sounds.
+
+- Different arrival sounds for each rarity.
+
+- Unique particle effects for every rarity.
+
+- Special light pillars for Legendary and Mythical summons.
+
+- Server-wide chat announcements for Legendary and Mythical summons.
+
+How to Use
+
+Step 1: Craft the Orbs
+
+Craft the Shiny Summon Orb or Shiny Select Orb using their respective crafting recipes.
+
+Step 2: Choose Your Orb
+
+- Use the Shiny Summon Orb for a random shiny Pokemon.
+
+- Use the Shiny Select Orb to choose a specific shiny Pokemon.
+
+Step 3: Activate the Orb
+
+Right-click or use the interaction button while holding the orb.
+
+Step 4: Summon Your Pokemon
+
+- Wait for the magical summoning animation.
+
+- Enjoy the rarity-specific effects and sounds.
+
+- Your shiny Pokemon will appear in the world.
+
+Step 5: Battle and Catch
+
+All summoned Pokemon are normal wild shinies. Battle and catch them using any Poke Ball.
+
+Configuration
+
+The following settings can be customized in "scripts/config.js":
+
+- Rarity chances.
+
+- Pokemon level ranges.
+
+- Guaranteed perfect IVs.
+
+- Chat announcements.
+
+CobbleDrock Shiny Orbs V1.1 changelog
+
+Fixes
+
+Regional forms and the custom Creppy Pokemon no longer show the base Pokemon's sprite. They use their own sprites, and names are shorter, such as "Raichu (Alolan)".
+
+Golurk, Charcadet, Armarouge and Ceruledge were missing and are now included.
+
+The region filter now lists regional forms (Alolan, Galarian, Hisuian, Paldean) under their own region. Hisui is its own region, and there is a new "Special (Creppy)" region.
+
+New
+
+Search by one letter: type A to see every name starting with A. A new First letter dropdown does the same, and results are alphabetical.
+
+New Ultra Beast rarity, Summon Orb only, with its own sound, portal particles and chat announcement.
+
+Changes
+
+Legendary chance in the Summon Orb lowered from 2.2% to 1.0%.
+
+Mega forms are not offered by either orb.
+
+The Select Orb offers only Common, Uncommon and Rare Pokemon.
+
+Important Notes
+
+- Legendary and Mythical Pokemon can only be obtained through the Shiny Summon Orb.
+
+- Mega forms are excluded.
+
+- Golurk, Charcadet, Armarouge, and Ceruledge are excluded because their shiny textures are unavailable in the base pack.
+
+- Failed summons refund the orb.
+
+- Orbs are not consumed in Creative Mode.
+
+Requirements
+
+- CobbleDrock Core (Behavior Pack and Resource Pack).
+
+- Minecraft Bedrock Edition 1.21.120 or newer.
+
+- Scripting Beta APIs are NOT required.
+
+Credits
+
+Requires CobbleDrock by lota882.
+
+Custom orb textures and original sound effects created specifically for CobbleDrock Shiny Orbs.
+
+And created by Claud AI. All credits to AI
+
+Enjoy shiny hunting!
+
+https://discord.com/channels/1533548702633955398/1566274975206473899
+
+You can report bugs in here

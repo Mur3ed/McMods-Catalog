@@ -1,0 +1,93 @@
+Mobs get stronger the farther you travel from world spawn. Every mob gets a level, random buffs, special abilities antd an always-visible name tag.
+
+Levels
+
+- +1 level per 60 blocks from world spawn, up to Lv.200
+
+- The Nether counts distance x4
+
+- Lv.1-9 mobs are weak (low health, slow, weak hits)
+
+- Stats scale smoothly with level, with +/-10% random variation per mob
+
+- Ender Dragon, Wither and Elder Guardian have a minimum level of 30, extra buffs and abilities
+
+Buffs
+
+Random, never duplicated on one mob, more at higher levels.
+
+- Effect buffs: Speed, Strength, Resistance, Regeneration, Fire Resist, Absorption, Jump Boost, Slow Falling, Water Breathing, Health Boost
+
+- On-hit buffs: Thorns, Vampiric, Fiery, Venomous, Frost, Withering, Blinding, Heavy, Explosive
+
+- Defensive: Knockback Resist
+
+Abilities (Lv.100+)
+
+- Fireball: a visible, dodgeable flame projectile that explodes without breaking blocks
+
+- Blink: teleports behind you
+
+- Thunder: calls lightning on your position after a short delay
+
+- Summoner: calls 3 minions at 50% health
+
+- Enrage: faster and stronger below 30% health
+
+- Second Wind: heals once when nearly dead
+
+- Every ability mob gets at least one active ability. Higher levels unlock more, up to 4.
+
+- Works on Enderman, Iron Golem, Piglin, Hoglin and Illager as well as normal monsters
+
+Animals
+
+- Lv.30+ animals fight back when hit
+
+- Lv.60
+
+- animals attack as a herd
+
+Name tags
+
+Alw
+
+v3.3.1
+
+Added
+
+- Armored mobs: zombies, skeletons, piglins and similar mobs can spawn with random armor pieces. Higher levels mean higher chances and better materials, up to netherite (rare)
+
+- Armor drops mostly turn into scrap materials, sometimes the armor itself
+
+- Colored particle auras on mobs Lv.30+, matching their level tier
+
+- Mobs Lv.100+ drop more of their normal loot, scaling with level (up to x3 at Lv.200). Armor, held gear and special items are not multiplied
+
+Changed
+
+- Levels now increase every 60 blocks (was 30)
+
+Fixed
+
+- Name tags no longer show through walls
+
+- Name tags no longer take damage or make hurt sounds in tight spaces
+
+- Gold-tier aura is now a subtle candle flame and aura density is lower
+
+#Mob Addon Compatibility
+
+- Compatible with most other Minecraft Bedrock Mob Addons.
+
+- Add more mobs to your world and enjoy new challenges together with Frontier Mobs!
+
+Note: Compatibility may vary depending on other addons and their features.
+
+Bug Reports & Feedback
+
+If you encounter any bugs, issues, or compatibility problems while using this addon, please leave a comment below.
+
+Your feedback helps us improve Frontier Mobs and make the addon better for everyone!
+
+Thank you for your support!

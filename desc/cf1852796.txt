@@ -1,0 +1,169 @@
+Addon Developed By ADERUONS
+
+ABOUT
+
+Medicine adds twelve medicines and first aid items to Minecraft: Bandage, Antibiotic, Painkiller, Medkit and more. Each one cures a specific negative effect or gives a useful boost.
+
+This addon is achievement-friendly, so achievements stay enabled as long as you don't turn on cheats or other experimental toggles in your world.
+
+MEDICINES
+
+ANTIBIOTIC
+
+- Cures: Poison and Fatal Poison.
+
+- Recipe: Rotten Flesh + Sugar (makes 2).
+
+REST TONIC
+
+- Cures: Weakness and Mining Fatigue.
+
+- Gives: Haste I for 60 s.
+
+- Recipe: Apple + Sugar (makes 2).
+
+SPLINT
+
+- Cures: Slowness.
+
+- Gives: Jump Boost I for 3 min.
+
+- Recipe: Stick + Paper (makes 2).
+
+BANDAGE
+
+- Instantly heals 3 hearts.
+
+- Recipe: Paper + Paper (makes 2).
+
+BURN OINTMENT
+
+- Puts out fire on you.
+
+- Gives: Fire Resistance for 45 s.
+
+- Recipe: Cactus (makes 2).
+
+PAINKILLER
+
+- Cures nothing. It numbs the pain instead.
+
+- Gives: Resistance I for 60 s.
+
+- Recipe: Bone Meal + Sugar (makes 2).
+
+MEDKIT
+
+- The universal medicine: removes every negative effect (including Wither and Levitation) and fully restores your health.
+
+- Gives: Regeneration II for 10 s and Absorption for 60 s.
+
+- Recipe: Bandage + Antibiotic + Painkiller (makes 1).
+
+ADRENALINE SHOT
+
+- Emergency boost for fights and escapes.
+
+- Gives: Speed II and Strength I for 30 s.
+
+- Recipe: Redstone + Sugar (makes 1).
+
+VITAMIN
+
+- Cures: Hunger.
+
+- Gives: Health Boost I for 5 min.
+
+- Recipe: Apple + Bone Meal (makes 2).
+
+EYE DROPS
+
+- Cures: Blindness and Darkness.
+
+- Gives: Night Vision for 3 min.
+
+- Recipe: Spider Eye + Sugar (makes 2).
+
+OXYGEN CAPSULE
+
+- Cures nothing. It lets you breathe underwater.
+
+- Gives: Water Breathing for 5 min.
+
+- Recipe: Kelp + Sugar (makes 2).
+
+HERBAL TEA
+
+- Cures: Nausea.
+
+- Gives: Regeneration I for 20 s.
+
+- Recipe: Dandelion + Sugar (makes 2).
+
+CURE GUIDE
+
+Not sure which medicine you need? Each negative effect has its own cure:
+
+- Poison and Fatal Poison: Antibiotic
+
+- Weakness and Mining Fatigue: Rest Tonic
+
+- Slowness: Splint
+
+- Hunger: Vitamin
+
+- Blindness and Darkness: Eye Drops
+
+- Nausea: Herbal Tea
+
+- Wither and Levitation: Medkit only
+
+The Medkit cures all of the effects above at once.
+
+GENERAL FEATURES
+
+- Easy recipes: only 1 or 2 cheap ingredients (3 for the Medkit). No glass bottles or rare items needed.
+
+- Every medicine has its own job: each negative effect is cured by exactly one specialised medicine, and only the Medkit cures everything.
+
+- Items only: this version only adds items. It does not give you any negative effects of its own.
+
+- Vanilla effects only: everything uses the normal Minecraft effects.
+
+- Easy to use: eat or drink a medicine like any food. You can use it even when your hunger bar is full.
+
+- Cure first, boost after: a medicine removes its negative effects first, then gives its boost.
+
+- Use time: from 0.8 s (Adrenaline Shot) to 3.2 s (Medkit). You move slower while using one.
+
+- Stack size: most medicines stack to 16. Adrenaline Shot and Medkit stack to 8.
+
+- Find all medicines in the Creative inventory, in the Equipment tab.
+
+HOW TO USE
+
+- Craft the medicine you need at a Crafting Table.
+
+- Hold it and use it, like eating food.
+
+- When you finish, it cures the matching negative effects and gives its boost.
+
+- Not sure which one you need? Craft a Medkit (Bandage + Antibiotic + Painkiller) and it cures everything.
+
+CUSTOMIZATION
+
+Every medicine can be tuned in the file scripts/config.js inside the Behavior Pack. You can change which effects it cures, how much health it restores (2 HP = 1 heart), which effects it gives, how long they last and how strong they are, and turn effect particles on or off. Back up the file before editing it.
+
+LANGUAGES
+
+English, Bahasa Indonesia, Espanol, Francais, Portugues (Brasil), .
+
+INSTALLATION
+
+Download the .mcaddon file and open it with Minecraft. Then enable both the Behavior Pack and the Resource Pack on your world.
+
+REQUIREMENTS
+
+- Minecraft Bedrock 1.26.50 or newer.
+
+- No additional Experi

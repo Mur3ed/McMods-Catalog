@@ -1,0 +1,97 @@
+La Procesion
+
+A horror addon for Minecraft Bedrock. A procession of wax walks through the night. Hold out in the refuge, gather the lost pages and descend to the End to face La Madre Reptante.
+
+Features
+
+- The Refuge an abandoned shelter near spawn with an old lectern and its book: your safe place... for now.
+
+- The lost pages 12 pages hidden around the world. Every page you place in the book reveals more of the story and makes the world grow darker.
+
+- La Procesion & its creatures El Visitante, Monaguillos, Apagavelas, Wax Larvae, Candle Rats, the Compass Shadow and more. In the Nether: the Wax Drowned, the Reliquary, Las Bocas and the Lacre Smelter; in the End: the Custodians.
+
+- Final boss: La Madre Reptante a giant crawling mother waiting in the End, with her brood. She climbs and leaps to reach you on the pillars.
+
+- Weapons against the dark Rib Bow, Belfry Mouths, Stained-Glass Reliquary, Fuse Bell, Salt Sack, Candle of the Sleeping Eye and the Bell of the Flower, all craftable.
+
+- El Misal an in-game guide book with chapters, recipes and the pages you have found.
+
+- Refuge Compass always points the way back.
+
+- Corrupted villages and animals the world changes as corruption rises.
+
+- Dark textures included a dark texture set comes inside the resource pack; the addon's own textures are kept.
+
+Recipes (crafting table)
+
+Item
+Recipe
+
+Candle of the Sleeping Eye
+2 sticks + 2 gunpowder + 1 torch (shapeless)
+
+Fuse Bell
+2 iron nuggets + gunpowder + string (shapeless)
+
+Salt Sack
+leather + 3 sugar, or leather + 3 quartz (shapeless)
+
+Rib Bow
+bones, string and a spider eye
+
+Belfry Mouths
+3 iron ingots, gunpowder and a bell
+
+Stained-Glass Reliquary
+gold nuggets around tinted glass
+
+Bell of the Flower
+iron, gold and a poppy
+
+Full patterns are shown in the Misal.
+
+Details & compatibility
+
+- Minecraft Bedrock, min engine version 1.21.100 (tested on Windows). Stable Script API only (@minecraft/server 2.10.0, @minecraft/server-ui 2.0.0) no experimental toggles needed.
+
+- One behavior pack + one resource pack (the .mcaddon imports both).
+
+- In-game texts are in Spanish.
+
+- Replaces the vanilla player file and some vanilla animals/villagers, so it may conflict with addons that change them.
+
+- Updating from El Visitante (0.8.x)? Remove the old packs in Settings Storage first. Starting a new world is recommended.
+
+Installation
+
+- Download the .mcaddon and open it; Minecraft imports both packs.
+
+- Create a world and activate La Procesion under Behavior Packs (the resource pack is added automatically).
+
+- Enter the world and find the refuge.
+
+Credits: made by Ocra. Unofficial addon, not affiliated with Mojang Studios or Microsoft.
+
+La Procesion (Espanol)
+
+Addon de terror para Minecraft Bedrock. Una procesion de cera recorre la noche. Resiste en el refugio, reune las paginas perdidas y baja hasta el End para enfrentarte a La Madre Reptante.
+
+Caracteristicas
+
+- El Refugio: un refugio abandonado cerca del punto de aparicion, con un atril antiguo y su libro.
+
+- Las paginas perdidas: 12 paginas escondidas por el mundo. Cada una que colocas en el libro desvela mas historia y oscurece el mundo.
+
+- La Procesion y sus criaturas: El Visitante, monaguillos, apagavelas, larvas de cera, ratas de vela, la Sombra de la brujula... En el Nether: Ahogado de Cera, Relicario, Las Bocas y el Fundidor de Lacre; en el End, los Custodios.
+
+- Jefa final: La Madre Reptante, en el End, con sus crias. Trepa y salta para alcanzarte en los pilares.
+
+- Armas: Arco del Costillar, Bocas de Campanario, Relicario de Vidriera, Cascabel de Mecha, Saco de sal, Vela del Ojo Dormido y Campana de la Flor.
+
+- El Misal: libro guia con capitulos, recetas y las paginas encontradas.
+
+- Brujula del Refugio, aldeas y animales que se corrompen, y texturas oscuras incluidas (sin tapar las del addon).
+
+Instalacion: abre el .mcaddon y activa La Procesion en los paquetes de comportamiento del mundo. Bedrock 1.21.100 o superior, sin experimentos.
+
+Addon de Ocra. No oficial, sin relacion con Mojang 

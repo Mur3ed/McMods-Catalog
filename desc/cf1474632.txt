@@ -1,0 +1,40 @@
+Palette Jumble - The Ultimate Builder's Randomizer
+
+Tired of manually swapping blocks just to get that perfectly detailed, organic texturing? Palette Jumble is an incredibly powerful, fully customizable Bedrock Edition Addon designed specifically to make texturing and randomizing palettes effortless.
+
+Whether you're building a massive mountain, a rustic medieval wall, or detailing a path, Palette Jumble instantly shuffles the blocks in your hotbar as you place them, giving your builds an organic, chaotic beauty without you ever pressing a button.
+
+Key Features
+
+True Randomization
+The moment you place a block, Palette Jumble instantly selects a random slot from your designated hotbar range and swaps it into your hand. It uses a rigorous randomization algorithm to ensure maximum chaos and zero patterns.
+
+The Settings Menu (/pj:menu)
+Type /pj:menu to open an intuitive, per-player configuration menu. Settings persist across sessions and apply only to the player who set them, meaning you can build alongside friends who prefer different setups!
+
+Smart Jumble (Weight-Based Toggling)
+Toggle this on to transform the raw randomizer into a proportional algorithm. The script will mathematically calculate the physical amount of blocks in your hotbar. If you have 64 Stone and 1 Dirt, it practically guarantees you will place mostly Stone, organically sneaking in Dirt exactly as rarely as you stocked it. Smooth, beautiful gradients instantly!
+
+Never Run Out (Break Prevention)
+Placing the very last block of a super rare material by accident? Never again. With this enabled, if you place down the final block of a stack, the script will instantly rip it out of your hotbar and safely stash it inside your main inventory to preserve your palette.
+
+Auto-Refill
+Placing thousands of blocks? Why open your inventory? When enabled, if a hotbar slot runs completely dry, the addon instantly scans your main inventory and instantly restocks the depleted slot with the same material.
+
+Customizable Slot Range
+Don't want your tools randomized? Use the slider in the menu to restrict the Jumble effect to specific slots (e.g., Slots 1-4 only). The rest of your hotbar will be completely secure!
+
+Quiet Mode
+Disable all audio feedback and low-block Actionbar warnings for a completely clean, distraction-free creative session.
+
+How to Use
+1. Apply both the Behavior Pack and Resource Pack to your world.
+2. Ensure you have "Beta APIs" enabled in your world's experiments settings (required for @minecraft/server and @minecraft/server-ui).
+3. No cheats required! This addon works perfectly in pure vanilla survival without disabling achievements (if cheats are off).
+4. Put the blocks you want to texturize with into your hotbar (e.g., Cobblestone, Andesite, Tuff).
+5. Type /pj:menu in chat to configure your settings and turn the randomizer ON.
+6. Start placing blocks!
+
+Notes & Disclaimers
+Requires Minecraft Bedrock 1.21.0+
+Compatibility: This is an API-based add-on. Because it does not modify player.json, it is highly compatible with most other add-ons!

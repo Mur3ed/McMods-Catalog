@@ -1,0 +1,41 @@
+Litematica Bedrock brings a Litematica-style workflow to Minecraft Bedrock. Activate copy mode, aim at any house, and the add-on detects the whole building and saves it automatically. You get a Blueprint item in your inventory. Hold it, and a ghost preview outline (made of particles) shows where the build will land. Use the item again to place the entire house instantly.
+
+How to use
+
+Press Shift 4 times quickly to enable copy mode.
+
+Aim at any block of the house and keep your crosshair on it for 1 second.
+
+The house is saved and a Blueprint appears in your inventory.
+
+Use the Blueprint to show the ghost preview, and aim where you want it.
+
+Use the Blueprint again to build. Shift + use cancels the preview.
+
+Features
+
+Automatic house detection (ground, grass, stone, sand, water and leaves are ignored)
+
+Blueprint item that stores the saved build
+
+Ghost preview outline that follows your aim
+
+Instant placement of the whole structure
+
+English in-game messages
+
+Limits
+
+Maximum size is about 63 blocks per dimension.
+
+Houses touching other buildings or fences may be copied together with them.
+
+Entities (mobs, villagers) are not saved, only blocks.
+
+The ghost preview is made of particles, since Bedrock has no real transparent blocks.
+
+Requirements
+
+Minecraft Bedrock 26.x (minimum engine 1.21.100).
+
+Link to the original mod:https://www.curseforge.com/minecraft/mc-mods/litematica

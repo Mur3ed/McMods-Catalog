@@ -1,0 +1,74 @@
+Use a tool and it gets better. Ten levels, real enchantments, no grinding menus. Stable Script API, no experiments, no custom items, so achievements stay on.
+
+How it works
+
+- XP: 1 per block broken with a tool, 4 per ore, 5 per hostile mob killed with a weapon (2 for other mobs), 100 for a boss (Wither, Ender Dragon, Warden, Elder Guardian). Grass, flowers and other one-hit plants give nothing.
+
+- Levels: 25 XP for level 1, then 75, 150, 250 ... 1,375 XP for level 10.
+
+- Each level adds the next enchantment on that tool's path and repairs 25% of its durability. Level 10 also adds Mending.
+
+- The level, XP and next upgrade show in the tool's lore, so they travel with it: swap tools, drop them, put them in a chest.
+
+Tool
+Path to level 10
+
+Pickaxe
+Efficiency V, Unbreaking III, Fortune II
+
+Axe
+Efficiency IV, Sharpness III, Unbreaking III
+
+Shovel
+Efficiency V, Unbreaking III, Fortune II
+
+Hoe
+Efficiency IV, Unbreaking III, Fortune III
+
+Sword
+Sharpness V, Unbreaking III, Looting II
+
+Mace
+Density V, Unbreaking III, Wind Burst II
+
+Bow
+Power V, Unbreaking III, Punch II
+
+Crossbow
+Quick Charge III, Unbreaking III, Piercing IV
+
+Trident
+Impaling IV, Loyalty III, Unbreaking III
+
+Shears
+Efficiency V, Unbreaking III (then repairs)
+
+- A step that can't be added (already at its top level, or it clashes, like Fortune on a Silk Touch pickaxe) moves on to the next one that can.
+
+- Enchantments already on the tool count: a level only ever raises one.
+
+Commands and settings
+
+- /tool: the level, XP, path and enchantments of the tool in your hand. Anyone can use it.
+
+- Operators: /toolxp amount adds XP to the tool in your hand.
+
+- Operators: /toolconfig lists the settings; /toolconfig setting number or /toolconfigtext setting on changes one, saved in the world. They also sit at the top of scripts/main.js.
+
+- Settings: maxLevel (10), xpScale (1; 0.5 levels twice as fast), blockXp (1), oreXp (4), killXp (5), bossXp (100), repairPercent (25), mendingAtMax (on), announce (on).
+
+Tested
+
+Tested on Bedrock Dedicated Server 1.26.63; not yet seen in a real game client.
+
+- 30 checks with a simulated player in a Beta-APIs test world (the add-on itself uses no beta API): 24 stone mined with a diamond pickaxe give 24 XP and level 0; one iron ore adds 4 (28 XP) and reaches level 1 with Efficiency I; the lore reads "Level 1 Pickaxe", "XP 28/75" and "Next: Unbreaking I"; grass broken with the pickaxe gives nothing; a level up repairs 25% of a worn pickaxe; level 10 is the top, with Efficiency V, Unbreaking III, Fortune II and Mending; a Silk Touch pickaxe at level 4 gets no Fortune and moves on; at level 5, swords, bows, axes, crossbows, tridents, maces, shovels, hoes and shears each get exactly their path's enchantments; a stick takes no XP; a zombie kill with a sword gives 5 XP, a cow 2, and killXp 50 gives 50 and a level with Sharpness I.
+
+- In the real-client run: /tool with an empty hand explains it, /toolxp 100 at xpScale 0.5 reaches level 3 with Efficiency II and Unbreaking I, and the tool keeps its level and XP after a restart.
+
+- 60 checks with real network clients in a world with no experiments and cheats off, shared by all five wave 7 add-ons: every command reaches the client, operator-only commands refuse other players, settings and saved data survive a restart and /reload. After the run, level.dat still shows cheats off, no experiment ever used and never loaded in creative.
+
+- 15 checks with all 41 of our Bedrock packs in one world (the five wave 7 add-ons and 36 others; 40 behaviour and 10 resource packs, 314 commands): every command still registers and answers, a meteor runs, no script errors, level.dat clean.
+
+- Checks on the shipped file: manifest, stable API only, no beta module, the settings block at the top of the script, particle and sound names found in the installed game's own lists, images, and a scan for other creators' and franchises' names.
+
+Not tested: a real phone, console or PC client, or a real Realm. Nobody has seen the lore lines or th

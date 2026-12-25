@@ -1,0 +1,93 @@
+Bedrock Speedrun Pro (BS Pro)
+
+A complete speedrunning toolkit for Minecraft Bedrock Edition, built to bring Java-style speedrun features straight into Bedrock.
+
+Created by Eyrae, Bedrock Speedrun Pro gives you tick-accurate dual timers, a live coordinates/angles HUD, automatic split tracking with personal bests, built-in practice kits, and run verification, all running smoothly inside Bedrock using the official Scripting API.
+
+Dual Timers (IGT & RTA)
+
+Official leaderboards care about real game performance. BS Pro tracks both timers simultaneously:
+
+- In-Game Time (IGT): Counted directly in engine ticks (20 ticks = 1 second). If the game lags or freezes during loading screens, IGT stays accurate to the engine.
+
+- Real-Time Attack (RTA): Tracks absolute wall-clock time from the moment your run starts, so you can see how much real time has passed.
+
+Precision HUD (Action Bar)
+
+No need to open debug menus or guess angles. BS Pro renders a lightweight, zero-flicker HUD right above your hotbar every tick:
+
+- Live Coordinates (XYZ): See exact X, Y, and Z coordinates updated in real time.
+
+- Pitch & Yaw Angles: Crucial for Nether portal math, blind travel, triangulation, and perfect Ender Pearl throws.
+
+- Live Timer: Displays current IGT and RTA side-by-side during your run.
+
+- Toggleable: Turn the HUD on or off anytime with /bs:hud.
+
+Smart Auto-Splitter & PB Tracking
+
+Never worry about pressing split keys manually. The addon automatically detects major milestones:
+
+- Auto-Splits: Automatically records splits when you enter the Nether, enter the End, and defeat the Ender Dragon.
+
+- Personal Bests & Deltas: Compares your current segment against your best time and displays the difference in chat (e.g., a(-00:15.20) or c(+00:05.10)).
+
+- Split Summary: When the dragon dies, the timer freezes instantly and prints a clean breakdown of all your splits in chat.
+
+- Configurable: Toggle delta comparisons on/off or reset saved PBs using /bs:config.
+
+Anti-Cheat & Verification Key
+
+To keep runs fair and verifiable for leaderboards and tournaments:
+
+- Automatic World Setup: When starting a run, the engine automatically sets Survival mode, clears inventory, resets illegal effects, and enforces standard gamerules (keepInventory: false, doDayLightCycle: true, randomTickSpeed: 1).
+
+- Active Cheat Detection: Constantly checks for illegal actions during a runincluding switching to Creative/Spectator, obtaining unobtainable blocks (bedrock, barriers, command blocks, spawn eggs), overstacked items, illegal potion amplifiers, creative flight, and instant teleportation.
+
+- Verification Key: Completing a legitimate run generates a unique hex verification key (e.g., BSPRO-4947543a30303a). Leaderboard moderators can use this key to confirm the run was completed legitimately on the addon.
+
+Built-In Practice Kits & Fast Reset
+
+Practice specific parts of your run without having to manually set up chests or command blocks:
+
+- /bs:practice bastion - Gives you standard Bastion routing gear (gold ingots, iron pickaxe, bread).
+
+- /bs:practice end - Gives you End fight supplies (eyes of ender, 8 beds).
+
+- /bs:reset - Clears your inventory, resets timers and splits, and teleports you straight back to world spawn so you can start a fresh attempt immediately.
+
+Controls & Commands
+
+You can control everything using native slash commands or a hands-free crouch gesture.
+
+Hands-Free Gesture (No Cheats / Commands Needed)
+
+- Look straight down and crouch/sneak 3 times quickly (within 1.5 seconds) to instantly start or stop your run. Great for controller, mobile, or pure gameplay without opening chat!
+
+Slash Commands
+
+All commands use Bedrock's native custom command system:
+
+-
+
+/bs:start
+
+- Clears old run data, wipes inventory, resets integrity, and starts the IGT and RTA timers from 00:00.00.
+
+-
+
+/bs:stop
+
+- Stops the running timer.
+
+-
+
+/bs:reset
+
+- Resets the run, wipes inventory, and teleports you back to spawn.
+
+-
+
+/bs:practice <bastion|end>
+
+- Gives you the selected practice 

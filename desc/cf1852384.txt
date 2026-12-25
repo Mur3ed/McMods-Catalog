@@ -1,0 +1,121 @@
+Phone Empire 2: Cyber Wars, full contents
+
+What was changed in your original files
+
+Nothing was deleted or edited in your game logic.
+
+- main.js: one line added (import "./expansion.js";).
+
+- Manifests: version bumped from 2.0.0 to 2.1.0 so Minecraft treats it as an update.
+
+- Texture and language files: new entries appended at the end.
+
+- New script file: all new logic is in expansion.js, with its own save data, so it can't corrupt your existing progress.
+
+1. New phone models (Concept Studio block)
+
+There are 14 signature models. Each needs a company level and a one-time license. Licensing adds the model to your catalog with 5 launch units. After that it works with stands, PhoneHub, ads and the Phone Lab.
+
+ModelTypeLevelLicense
+
+Brick 2000Classic brick (+10% fan demand)1$1,500
+
+Kid Safe Jr.Kids phone (fewer customers defect to rivals)1$2,500
+
+Flip MiniFlip phone2$5,000
+
+Rugged XRugged3$9,000
+
+Business ProSecure business phone (+8% malware block)3$12,000
+
+Gamer Beast G1Gaming4$16,000
+
+Slimline AirUltra-thin4$18,000
+
+ProCam MaxCamera phone5$24,000
+
+Eco SolarEco phone (+10% fan demand)6$30,000
+
+Foldo ZFoldable6$36,000
+
+Satellite ExplorerSatellite phone7$48,000
+
+Rollable VisionRollable9$70,000
+
+Holo EliteHolographic flagship (+10% fan demand)12$120,000
+
+Quantum ZeroUltimate flagship, all parts max (+15% fan demand)15$250,000
+
+2. Living rivals (Market War Room block)
+
+Five new rivals: Pineapple Inc., Galaxion Electronics, Xiaoming Mobile, Nokio Classic and Pixelo Labs. Each has its own power, aggression and mood toward you (Friendly, Rival, Hostile, At war).
+
+What the rivals do each day:
+
+- Launch new models.
+
+- Run ad blitzes and price wars, which make more of your customers defect for 2 days.
+
+- Suffer scandals, which weaken them.
+
+- Sign partnerships.
+
+- File patent lawsuits against you.
+
+- Send hackers at your business when they're hostile.
+
+Customer defection: some customers at your stands walk out and buy from a rival. The rate is shown in the War Room.
+
+- Pushes it up: strong rivals, Spyware, Adware, and rival campaigns.
+
+- Pushes it down: loyalty program, brand reputation, active ads, and Kid Safe Jr.
+
+Your counter-moves:
+
+- Rival Report: shows each rival's latest model and mood. Power and revenue stay hidden until you run Espionage on that rival.
+
+- Espionage: 55% success. Success reveals the rival's power and weakens it. Failure costs a fine and makes the rival angrier.
+
+- Counter-campaign: weakens a rival by 10 power for 2 days.
+
+- Loyalty Program: 5 levels, each cuts defection by 2.5%.
+
+- Legal Cases: settle, or fight in court. Winning weakens the rival; ignoring the case costs extra.
+
+- Acquire a Rival: buy one whose power is 30 or less. It pays you daily dividends and stops its pressure on you.
+
+- Market ranking: you're ranked against the rivals by daily revenue.
+
+3. Malware (7 types)
+
+Malware enters through your Customer Entrance as named bats (). Killing every bug of an infection removes it.
+
+MalwareEffectHidden?
+
+Trojan.SkimmerSteals money over timeYes
+
+Worm.ReplicatorEats phones from your stands and multipliesNo
+
+Adware.PopupSpams fake ads on your screen, drains money, scares customersNo
+
+Spyware.LeakLeaks secrets to rivals, so more customers defectYes
+
+Ransom.LockdownEncrypts 1535% of your balance with a deadlineNo
+
+LogicBomb.TimerExplodes in 35 days for a big loss, then spawns worm fragmentsYes
+
+Rootkit.PhantomMakes scans fail more and escalates other malwareYes
+
+- Severity: Low, Medium or Critical.
+
+- Hidden malware: its bugs are invisible until you scan them.
+
+- Ransomware options: hunt the Ransom Daemons by hand for a full refund, decrypt with antivirus, or pay a 50% ransom. If the deadline passes, you lose the funds.
+
+- Attack sources: random hackers, hostile rivals (traced if your antivirus is level 3 or higher), and phishing emails.
+
+4. Defenses
+
+- Antivirus (5 levels): Basic Shield, Heuristic Scan, Cloud Defense, AI Sentinel, Quantum Guard.
+
+- Higher levels block more attacks, detect more, and clean hard

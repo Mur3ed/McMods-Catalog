@@ -1,0 +1,45 @@
+PayToKill | Minecraft Bedrock
+
+PayToKill is a hireable AI mercenary system for Minecraft Bedrock, built around custom TerminatorPlayer entities. Players can hire groups of automated hunters to track down, pursue and eliminate assigned targets.
+
+Features
+
+- Player Tracking: Automatically locates and tracks assigned targets.
+
+- Hunting AI: Pursues targets and engages them in combat.
+
+- Combat System: Uses available weapons, including swords, axes, maces and spears.
+
+- Equipment Kits: Supports Iron, Diamond and Netherite equipment tiers.
+
+- Mace & Spear Hunters: Specialized equipment kits using Netherite armour.
+
+- Hire System: Mercenaries are hired using configurable resource costs.
+
+- Hunter Quantity: Adjustable hiring slider supporting 140 hunters.
+
+- Health Debugging: Displays Terminator health through the scoreboard.
+
+- Performance Debugging: Displays server TPS, Terminator count and player rotation.
+
+- Contact Debugging: Includes block-contact detection for debugging environmental interactions.
+
+Hiring Costs
+
+Kit| Cost
+
+Iron| 24 Iron Ingots
+
+Diamond| 24 Diamonds
+
+Netherite| 24 Diamonds + 4 Netherite Ingots
+
+Mace| Netherite kit cost
+
+Spear| Netherite kit cost
+
+Technical Design
+
+Uses custom Terminator entities rather than relying entirely on SimPlayer. This allows a dedicated AI-based implementation, but certain native player mechanics and special interactions, such as Riptide Trident movement and Wind Burst Mace behaviour, may require separate implementation.
+
+Core concept: Hire an army of AI-controlled mercenaries to turn player rivalries into automated bounty hunts.

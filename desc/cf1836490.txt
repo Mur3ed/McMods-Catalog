@@ -1,0 +1,37 @@
+SepWorks Loot Multiplier
+
+Break a block and watch its loot multiply. Every time you break a block, its normal loot is generated again and again a random number of times so one diamond ore can drop a whole shower of diamonds.
+
+What it does
+
+- Multiplied block drops: every broken block can yield its loot many times over, up to 32x by default.
+
+- Random every time: each block break rolls its own multiplier, so mining never feels the same twice.
+
+- Smart scaling: set the config to 'default' and the multiplier scales with your device's memory tier (SuperLow 10x, Low 30x, Mid 50x, High 100x, SuperHigh 255x).
+
+- Fully configurable: set your own fixed minimum and maximum in scripts/config.js (SepWorks_Loot_Count).
+
+- Universal: works with any block that has a loot table, including blocks from other add-ons.
+
+- Compatible: does not interfere with Silk Touch or Fortune, and works in multiplayer.
+
+How to use
+
+- Import the pack and activate SepWorks Loot Multiplier in your world (Behavior Packs).
+
+- Enable the Beta APIs experimental toggle the pack runs on the Script API.
+
+- Break blocks and enjoy the multiplied loot.
+
+To change the multiplier, open scripts/config.js and edit SepWorks_Loot_Count: set max and min to numbers for a fixed range, or to 'default' for automatic memory-tier scaling.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.20.50 or newer
+
+- Beta APIs experimental toggle enabled
+
+Changelog v1.0.0
+
+Initial SepWorks release: random loot multiplier on every block break, configurable range, memory-tier auto-scaling.

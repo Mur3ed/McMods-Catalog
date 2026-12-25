@@ -1,0 +1,34 @@
+Better Vanilla Bundle View
+
+Minecraft's vanilla bundle tooltip shows only the first 12 different item types. Better Vanilla Bundle View expands that preview so you can see every different item stored inside the bundle, while keeping a clean, vanilla-inspired look. You can select and pick up all the items that can be viewed.
+This addon doesn't add new bundles, it only modifies the behavior of vanilla bundles.
+
+What it does
+
+- Displays up to 64 different item types in a bundle preview.
+
+- Works with the regular bundle and every dyed bundle color.
+
+- Keeps bundle name, item icons, stack counts, slot spacing, the storage bar, and the background scaled together.
+
+- Offers compact layouts that help keep large bundle previews from covering your inventory.
+
+- Includes interface text in English, Portuguese (Brazil), and Spanish.
+
+Interface settings
+
+Open the Resource Pack settings to choose one of 14 presets. Every available scale has both a Fixed and a Dynamic position:
+
+- 100%, 90%, 85%, 80%, 75%, 70%, or 60%
+
+- Fixed: keeps the bundle interface centered near the top of the screen.
+
+- Dynamic: uses the vanilla-style position near the cursor.
+
+Choose a larger preset for easier reading or a smaller one when a bundle contains many different items.
+
+Compatibility
+
+- Made for Minecraft Bedrock 26.40.
+
+Created by Andre Campos.

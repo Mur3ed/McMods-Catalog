@@ -1,0 +1,91 @@
+Instant Grand Fort & Survival Base
+
+Use the Castle Builder Orb to place a large fortress with a farm and animal pen in front of you. Everything is built automatically, so you can start surviving right away.
+
+HOW TO USE
+
+1. Right click the Castle Builder Orb. A particle outline shows the build area.
+
+2. Right click the orb again within 10 seconds to confirm. The fort builds in small batches.
+
+3. Stay near the build area while it builds. Progress messages appear in chat.
+
+WHAT GETS BUILT
+
+- Fortress with stone brick walls, dark oak and nether brick bands, and two floors
+
+- Two corner watchtowers with iron bar windows, battlements and front doors
+
+- Central staircase to the main doorway, and two interior staircases up to the roof
+
+- Roof shrine with an active Nether portal in an obsidian frame
+
+- Interior rooms with chests (starter items), crafting tables, furnaces, beds and lanterns
+
+- Checkered pathway, two stone guard huts and courtyard lanterns
+
+- Left: fenced animal pen with cows and sheep
+
+- Right: irrigated farm with water channels and mature wheat and carrots
+
+- Two pedestals with gold armor (left) and diamond armor (right) on armor stands
+
+- Oak fence perimeter with a sandstone gate
+
+REQUIREMENTS
+
+- Minecraft Bedrock Edition 26.60 or newer
+
+- Uses the stable Script API (@minecraft/server 2.11.0). No experimental toggles needed.
+
+- Works in survival and creative. The orb needs /give or the creative inventory.
+
+INSTALLATION
+
+1. Open the .mcaddon file. Minecraft imports both packs.
+
+2. Edit a world and activate both packs under My Packs in World Settings.
+
+3. Get the orb with /give @s instantfort:castle_orb (Cheats ON).
+
+HOW TO TEST (for reviewers)
+
+1. Stand on flat ground. Right click the orb once. A particle outline should appear.
+
+2. Right click again within 10 seconds. Progress messages should appear, then "Fort complete!".
+
+3. Walk into the fort. Check the chests, beds and the portal on the roof.
+
+4. Check the animal pen, farm, armor stands and the watchtowers.
+
+SETTINGS (scripts/config.js)
+
+- gateDistance, budgetPerTick (build speed), confirmWindowTicks, previewTicks
+
+- spawnAnimals, spawnArmorStands, fillChests
+
+- facing (stair, door and bed direction)
+
+- materials (change any block used in the fort)
+
+KNOWN LIMITATIONS
+
+- The build replaces blocks in its area (about 43 x 53 blocks). Use it on open ground.
+
+- The gate is a simple sandstone gate, not a curved arch.
+
+- Interior staircases are inside the fortress. There are no outside staircases.
+
+- Watchtowers are decorative and have no ladders.
+
+- Stair, door and bed facing may need a swap in config.js on some versions.
+
+- Stay within render distance so all chunks load.
+
+CHANGELOG
+
+1.0.0: First release. Fortress, watchtowers, farm, animal pen, armor stands, roof portal, orb with preview and confirmation, batched build.
+
+Found a bug? Comment with your Minecraft version, your device, and what you saw.
+
+Made by MineMods Team.

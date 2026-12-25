@@ -1,0 +1,36 @@
+About:
+
+A Minecraft Bedrock addon that displays the predicted trajectory of arrows and throwable projectiles to help with aiming and in range hitbox calculations for close attack visibility.
+
+Features:
+
+Length/Landing Mark, Distance Visuals(Trajectory) - for Bow,Trident,Splash Potion,Pearl,Egg
+
+Entity/Player Attack Range Visuals - it displays in range calculation meter and hitbox on player/entity when using close range mechanics
+
+Customizable Trajectory Positions & Particles Menu - the default trajectory when once 1 submit it will reset the DEFAULT positions so it needs to be reposition manually using the notice text default values and it has Different Trajectory Particles Selections to open the menu you need to quickly press sneak 3x
+
+Admin Control - it is for disabling the trajectory features for your members in a lan world to become admin type /tag @s add traj_admin to add a 2nd admin type /tag "PlayerName" add traj_admin
+
+How to Use or Open the Menu:
+
+Quickly press sneak button 3x
+
+To Disable The Features or Projectiles Trajectory for Member/Friends in Lan World:
+
+Type command /tag @s add traj_admin to have admin access only the host
+
+Type command /tag "PlayerName" add traj_admin to add your member/friends as 2nd admin
+
+==Then Open the menu press sneak button 3x you will have the buttons for admin access only to configure members features==
+
+make sure to active or if want deactivate both Resource pack and Behaivior pack
+====To Open The Menu for Customizable Trajectory Settings Press Sneak 3x====
+
+Notice - Please Report Bugs and if you have any Map/Item/Fix Suggestions just leave it on comment sections i will look forward to it thank you!
+
+Permissions & Usage (made for noticing about my projects uses)
+
+Modpacks: Free to use in public or private modpacks with proper credit and a link back to this official CurseForge page.
+Videos & Streaming: Feel free to feature this project in your YouTube videos, TikToks, or live streams. Please credit vyuxfell or include a link back to this page in your video description.
+Re-Uploading & Redistribution: Strictly prohibited. Do not re-upload, re-host, or distribute modified versions elsewhere. All downloads must originate exclusively from this official CurseForge project page by vyuxfell.

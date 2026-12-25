@@ -1,0 +1,122 @@
+Nichirin Armory
+
+A Demon Slayerinspired equipment add-on for Minecraft Bedrock Edition. Dig up rare Nichirin ore, forge crimson Nichirin blades, and craft the Demon Slayer Corps Uniform armor that is tougher than Netherite and protects you from fire, lava and freezing.
+
+This add-on adds equipment and materials only. There are no new mobs, demons, bosses, or breathing styles.
+
+Requirements (please read)
+
+- Minecraft Bedrock Edition 1.26 or newer. Older versions will not load it.
+
+- Turn on the "Custom Biomes" experiment when creating the world, otherwise Nichirin Ore and Raw Nichirin Blocks will not generate naturally (you can still get them in creative or with /give).
+
+- Natural ore only appears in newly generated chunks, so use a new world or explore new terrain.
+
+Features
+
+Materials
+
+- Nichirin Ore rare, small veins in the Overworld (rarer than diamond). Needs a diamond or netherite pickaxe to drop Raw Nichirin.
+
+- Raw Nichirin Block generates naturally underground. It cannot be smelted as a block: craft it into 9 Raw Nichirin first.
+
+- Raw Nichirin Nichirin Ingot in a furnace or blast furnace.
+
+- Nichirin Nugget, Nichirin Block, and Enhanced Fabric (1 Nichirin Nugget + 1 Leather).
+
+Weapons
+
+Weapon
+Damage
+
+Wooden / Golden Katana
+6
+
+Stone Katana
+7
+
+Iron Katana
+8
+
+Diamond Katana
+9
+
+Netherite Katana
+10
+
+Nichirin Sword (red)
+10
+
+Nichirin Katana
+12
+
+Katanas deal 2 more damage than the sword of the same material and use a diagonal recipe. The Nichirin Sword and Nichirin Katana are stronger than Netherite and have very high durability.
+
+Demon Slayer Corps Uniform black jacket with a white collar, gold buttons, white belt, and the mark on the back. Four pieces, all crafted from Enhanced Fabric.
+
+- Wearing the full set gives: fire protection, lava protection, freeze immunity, extra toughness, and reduced knockback.
+
+- Full-set protection equals Netherite armor points, with about 1.5 the durability.
+
+Recipes
+
+Item
+Recipe
+
+Nichirin Ingot
+Smelt Raw Nichirin (furnace / blast furnace)
+
+Raw Nichirin 9
+1 Raw Nichirin Block
+
+Raw Nichirin Block
+9 Raw Nichirin
+
+Nichirin Nugget 9 / Ingot
+1 Ingot 9 Nuggets
+
+Nichirin Block / Ingots 9
+9 Ingots 1 Block
+
+Enhanced Fabric
+1 Nichirin Nugget + 1 Leather
+
+Uniform Helmet / Chestplate / Leggings / Boots
+5 / 8 / 7 / 4 Enhanced Fabric (vanilla armor shapes)
+
+Nichirin Sword
+2 Nichirin Ingots + 1 Stick (vertical)
+
+Nichirin Katana
+2 Nichirin Ingots + 1 Stick (diagonal)
+
+Wooden ... Diamond Katana
+2 material + 1 Stick (diagonal)
+
+Netherite Katana
+Diamond Katana + Netherite Ingot + Netherite Upgrade Template at a smithing table
+
+Installation
+
+- 1. Remove any older copy first: Settings Storage Behavior Packs / Resource Packs delete "Demon Slayer" entries.
+
+- 2. Open DemonSlayer_Equipment.mcaddon Minecraft imports both packs.
+
+- 3. Create or edit a world, activate both the behavior pack and the resource pack, and enable the Custom Biomes experiment.
+
+Known limitations
+
+- Bedrock cannot set armor toughness or knockback resistance directly, so the full set approximates them with the Resistance effect and a best-effort knockback reduction.
+
+- Freeze immunity restores freezing damage rather than preventing it.
+
+- A Silk Touch pickaxe will still drop the ore block itself.
+
+Disclaimer
+
+This is an unofficial fan-made add-on. It is not affiliated with, endorsed by, or connected to Mojang Studios, Microsoft, or the creators and publishers of Demon Slayer: Kimetsu no Yaiba. All trademarks belong to their respective owners.
+
+Credits
+
+Created by Roaround.
+https://www.youtube.com/@Roaround

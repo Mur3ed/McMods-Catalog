@@ -1,0 +1,93 @@
+WIND CHARGE BOOST V1
+
+Turn the wind charge into a real launcher! Throw a wind charge so it bursts next to you and get launched into the sky: 6 blocks up when you are not jumping, 12 blocks up when you jump. Made for Minecraft Bedrock Edition 26.60.
+
+WHAT IT DOES
+
+- Wind charge burst next to you, not jumping: you are launched about 6 blocks up.
+
+- Wind charge burst next to you while jumping (jump button held, in the air): you are launched about 12 blocks up.
+
+- Works only for players. Breeze wind charges from Trial Chambers and wind charges shot by dispensers (redstone) are not changed at all.
+
+- Wind charges that hit mobs work exactly like normal Minecraft, so mobs get their usual knockback.
+
+REAL WIND CHARGE FALL DAMAGE
+
+- Land at or above the height you launched from: no fall damage.
+
+- Fall below your launch height: you only take damage for the extra distance below it, just like a real wind charge.
+
+- This only applies to you. Other entities are not touched, so they take fall damage like normal.
+
+WORKS LIKE VANILLA
+
+- The launch only happens if the burst really reaches you (within about 2.4 blocks). If you throw the wind charge too early or too far away, nothing happens to you, just like in normal Minecraft.
+
+- You cannot chain launches in the air. After a launch you must land before you can be launched again, so you cannot fly with wind charges.
+
+- When the addon launches you, the wind charge burst is absorbed so the normal wind charge boost does not stack on top of the 6 or 12 blocks. Because of this, a wind charge that bursts right next to you will not press buttons or open doors.
+
+HOW TO INSTALL (MOBILE AND PC)
+
+1. Download WindChargeBoost_V1.mcaddon.
+
+2. Open the file with Minecraft. It imports on its own and shows a message when it is done.
+
+3. Create a new world or edit an existing one.
+
+4. Go to Add-Ons, then Behavior Packs, and activate Wind Charge Boost V1.
+
+5. Make sure no older Wind Charge Boost version is active in the same world.
+
+6. Load the world, hold a wind charge, and throw it at the ground next to your feet.
+
+HOW TO PLAY
+
+- Stand still and throw a wind charge at the ground next to you: about 6 blocks up.
+
+- Jump and throw a wind charge at the ground below you: about 12 blocks up.
+
+- Throwing it far away does nothing to you, so aim close.
+
+- After you land you can launch again.
+
+TROUBLESHOOTING
+
+- Nothing happens: check that the behavior pack is activated in your world, and that you are throwing the wind charge at a block close to you.
+
+- Still nothing: open the world settings, go to Experiments, and turn on Beta APIs.
+
+- Two Wind Charge Boost packs active at once will conflict, so remove the old one.
+
+- Heights are calculated, so they can be a little off in the game. Report it in the comments with what you did and I will fix it.
+
+SETTINGS FOR ADVANCED USERS
+
+You can change these at the top of scripts/main.js inside the pack:
+
+- NORMAL_HEIGHT: launch height without jumping (default 6).
+
+- JUMP_HEIGHT: launch height while jumping (default 12).
+
+- BURST_REACH: how close the burst must be to launch you (default 2.4).
+
+- SUPPRESS_NEAR_BURST: true or false, absorbs the normal wind charge boost so it does not stack.
+
+- DEBUG: true shows the real height you reached on the action bar.
+
+COMPATIBILITY
+
+- Minecraft Bedrock Edition 26.60.
+
+- Behavior pack with the Script API, no resource pack needed.
+
+- Works on mobile, Windows, console and other Bedrock platforms that support add-ons.
+
+CHANGELOG
+
+V1 - First release.
+
+Made by: Darke_Vertex
+
+If you like it, leave a comment and tell me what to add next!

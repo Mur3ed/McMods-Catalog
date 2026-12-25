@@ -1,0 +1,117 @@
+Adds the numbers Minecraft does not tell you to item tooltips: formulas, per-level values and command IDs.
+
+Works in every language
+
+Since 1.1.0 the descriptions are shown in all 29 languages Minecraft offers, in whatever language your game is set to. Enchantment, effect and item names use the game's own official names for that language.
+
+The English and Japanese texts were written by me. The other languages were translated with care, but if a word sounds unnatural in your language, tell me in the comments.
+
+What it adds
+
+Enchantments: the formula, the value at every level, when it applies, downsides, which enchantments it cannot be combined with, the max level and the command ID. The game adds the level of the item after it, so you can read the matching value.
+
+Status effects and potions: the formula and values per level, plus the ID.
+
+Weapons: real damage, critical hits and special effects, such as the mace smash formula and the axe disabling shields.
+
+Armor: full-set defence, armor toughness and a guide to how much damage is reduced.
+
+Food: hunger, hidden saturation and the effects each food gives. Flowers show the effect they give in suspicious stew.
+
+Blocks and tools: how much fall damage they reduce (hay bale, slime, water, ladders and more), and what the anvil, grindstone, beacon, glow ink sac and other items do.
+
+Every item and block: its command ID after the name, about 1,900 in total. Banners and beds include their color data value.
+
+In Japanese, it also fixes the mistranslation in the shulker box tooltip.
+
+Settings
+
+Pick a level in the pack settings (gear icon). The last one is selected automatically.
+
+ID only.
+
+Simple. One short line per enchantment and effect.
+
+Detailed (recommended, the default).
+
+If the tooltip of a fully enchanted item is too tall for your screen, choose Simple.
+
+When you switch items
+
+By default, the name that appears above the hotbar shows only the first line (name and ID), faded to 30%, for about one second, so the long descriptions don't cover your screen. The full text is shown in the inventory.
+
+To change this, turn on any of the three small add-on packs that come in the same download, and place them above Detailed Tooltips. Each one has a single slider in its settings, and they can be combined freely:
+
+Show: name only or the full text.
+
+Opacity: 0 to 100%.
+
+Duration: 1, 2, 3, 4, 5, 6, 8 or 10 seconds.
+
+An add-on starts at its last step (full text, 100% or 10 seconds). Move its slider to the value you like. The sliders appear when you open the settings from the title screen, not inside a world.
+
+Notes
+
+Resource pack only. No behaviour pack, no scripts, no commands. Achievements are unaffected, and it works on servers.
+
+A resource pack can only change the text, not the logic. It cannot show only the value for your current level, change the text per item, or show live numbers such as remaining durability.
+
+Values are taken from the Minecraft Wiki for Bedrock Edition and checked in game where possible. If you find a wrong number, tell me in the comments.
+
+Other packs that change the language files or the HUD may conflict. Put this pack above them.
+
+Installation
+
+Download the .mcaddon and open it. Detailed Tooltips and the three add-ons (Show, Opacity, Duration) are installed at once. Enable Detailed Tooltips under Global Resources in settings. The add-ons are optional: enable only the ones you want and put them above Detailed Tooltips. It follows your game language automatically.
+
+If you had an older version, Minecraft keeps it next to the new one. Enable 1.3.5 and remove the old one.
+
+Author: kentotukun
+
+Minecraft ID
+
+1.1.0 Minecraft 29
+
+: ID
+
+:ID
+
+:( )
+
+:
+
+:
+
+:( )
+
+: ID(1,900)
+
+()
+
+ID
+
+:1
+
+()
+
+1( ID)30%1
+
+31
+
+:/
+
+:0100%
+
+:123456810
+
+(100%10)()
+
+Minecraft Wiki
+
+(HUD)
+
+.mcaddon 3()
+
+Minecraft 1.3.5
+
+:kentotukun

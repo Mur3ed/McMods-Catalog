@@ -1,0 +1,143 @@
+The Lost Myths
+
+Survival Psychological Horror Add-on for Minecraft Bedrock
+
+14 classic myth, creepypasta, and SCP entities, an adaptive Horror Director, and slow-burn terror that builds with the time, the cave, the weather, and the water around you.
+
+Achievement Friendly
+Bestiary
+Horror Director
+Horror Events
+Loot
+Myth Codex
+Installation
+Changelog
+
+The Lost Myths brings 14 classic myth, creepypasta, and SCP entities to your survival world, together with an adaptive Horror Director, 6 contextual horror events, custom animations and audio, a dynamic fog system, and the Myth Codex item for Survival and Showcase play.
+It is designed for pure Survival. When you start a new world there are no automatic items and no tutorial spam. Terror builds slowly based on the time of day, cave depth, weather, and nearby water, while every Showcase feature stays inside the craftable Myth Codex.
+
+Achievement Friendly
+
+Face the horror without losing your achievements and trophies. The Lost Myths needs no experimental toggles on Minecraft Bedrock 1.21.50+, so your survival world stays fully achievement-enabled.
+
+The Bestiary (14 Entities)
+
+Every entity has a custom model, full-resolution texture, complete animations (idle, walk, attack), delayed_attack AI behavior, and its own survival loot table.
+
+Stalkers: Psychological Watchers
+
+Long-distance observation, disturbing auras, lightning, and ambushes when attacked.
+
+Entity
+HP
+DMG
+Min Tension
+Abilities
+
+Herobrine
+80
+7
+50
+Can appear as a Watcher. Calls lightning strikes 5 to 12 blocks from you when within 25 blocks (12s cooldown).
+
+Null_00
+70
+6
+48
+Can appear as a Watcher. Emits a Darkness aura (3s) when within 16 blocks.
+
+Veil Stalker
+65
+7
+48
+Can appear as a Watcher. When attacked, turns Invisible (2s) and teleports next to the attacker with a portal sound and roar (or gains Speed II in tight spaces).
+
+Night Walker
+110
+8
+58
+A four-armed SCP anomaly with a 90-bone model and custom animations. Can appear as a Watcher and lets out a sharp shriek (Speed II on itself and Slowness on you when within 12 blocks, 11s cooldown).
+
+Phantasms: Anomalies & Tricksters
+
+Sensory effects, illusion clones, physical shakes, and close-range ambushes.
+
+Entity
+HP
+DMG
+Min Tension
+Abilities
+
+Error 422
+60
+6
+55
+Triggers memory-glitch messages on the actionbar and creates a temporary Weakness clone (gone after 12s) when within 15 blocks.
+
+Giant Alex
+120
+10
+60
+A giant entity (2.5x scale). Triggers camera shake and heavy footstep sounds within 16 blocks.
+
+Hollow Villager
+50
+5
+42
+Can appear as a Watcher. Within 5 blocks it causes Blindness (2s), plays a roar, and chases with Speed II (15s cooldown).
+
+Mimic Oak
+75
+8
+42
+Ambushes from within 5 blocks with a loud wood-snap sound and a Speed II burst (12s cooldown).
+
+Encounters: Bosses & Aquatic Threats
+
+Advanced threats and territory rulers that appear in high-tension phases or in water.
+
+Entity
+HP
+DMG
+Min Tension
+Abilities
+
+Entity 303
+110
+9
+75
+Within 12 blocks, triggers an explosion at your location (9s cooldown) that is building safe: it never destroys blocks or sets fires.
+
+Corrupted Notch
+160
+12
+85
+Boss Bar with a darkened sky (40-block radius). Strikes 2 random lightning bolts 4 to 10 blocks away and plays Wither sounds within 18 blocks (11s cooldown).
+
+Enderbrine
+100
+9
+70
+From 6 to 14 blocks away, blink-teleports 2 to 4 blocks from you with a brief Blindness (1.5s, 8s cooldown).
+
+The Overlord
+140
+10
+78
+Boss Bar (36-block radius). Summons up to 2 temporary minions (Husk / Phantom) that vanish after 15s (14s cooldown).
+
+Abyssal Mauler
+90
+8
+48
+Water only: it joins the Director's spawn list only when you are in water (3x spawn weight). Applies Slowness III (3s) and Blindness (2s) with an Elder Guardian curse sound within 10 blocks.
+
+Ancient Slayer
+150
+11
+82
+Boss Bar (36-block radius). A horned SCP hunter with two blade arms. Performs a shadow flank teleport next to you with slash particles, Speed II, and a brief Weakness I (10s cooldown).
+
+Survival Horror Director
+
+The core of the exp

@@ -1,0 +1,65 @@
+Siren Head: Hollow Alert
+
+Please stop saying my Add-on is "Siren Head Stranded"! Does it become "Stranded" just because it has an attack animation and eats? I really love this game, but please stop comparing my original work to it!!!
+
+Content Warning: This addon contains intense camera shake and horror execution effects. Players sensitive to screen motion or sudden visual stimuli should adjust in-game "Screen Shake" settings before playing.
+
+It doesn't even bother to eat you. Instead, it clamps onto you and tightens the grip the more it takes. Until you die
+
+Powerful sound waves!
+
+When the number of targets exceeds 5, a sound wave will be released. It will continuously inflict 2 points of damage on you! So, please be careful.
+
+i Note on Camera Shake: The camera shake effect relies on vanilla commands and requires cheats to be enabled. If you prefer a pure survival experience without screen effects, simply keep cheats disabled the grab-and-crush execution will still function normally, just without the shake.
+
+Overview
+
+Siren Head: Hollow Alert adds a single, highly specialized hostile entity to Minecraft Bedrock Edition: the Hollow Siren. It does not spawn naturally and must be summoned via commands or external spawners. When it engages valid targets, it performs a cinematic grab-and-crush execution with synchronized area-wide camera shake designed purely for immersive horror moments rather than general combat.
+
+Key Features
+
+Grab & Crush Execution
+
+The Hollow Siren lifts valid targets 16 blocks into the air, holds them immobilized for 3.5 seconds, then crushes them with lethal damage accompanied by a custom blood particle burst (sh:siren_blood). This is not a standard attack animation it is a scripted, server-authoritative sequence that cannot be interrupted or dodged once initiated.
+
+Area Camera Shake (20-Block Radius)
+
+Upon execution trigger, all players within 20 blocks of the Hollow Siren experience 4 seconds of positional camera shake. The effect is applied natively via camerashake and only affects player cameras; non-player entities are unaffected. A red warning message will appear in chat if cheats are disabled, reminding players to enable them for the full effect.
+
+Selective Targeting
+
+The Hollow Siren ignores most mobs. It exclusively targets players and villagers (including wandering traders and zombie villagers). All other entities are completely ignored, making it safe to use in farms, animal pens, or NPC-heavy builds without unintended aggro.
+
+No Natural Spawning
+
+The entity has zero natural spawn rules. It will never appear randomly in any dimension. This ensures full creator control over when and where the horror experience occurs, preventing accidental encounters in survival worlds.
+
+Technical Notes
+
+API: @minecraft/server 1.9.0 (Stable)
+
+Min Game Version: 1.20.50
+
+Dependencies: Companion resource pack required (UUID-bound)
+
+Cheats Required: Camera shake uses vanilla commands; disable cheats = no shake (execution still works)
+
+Adjustable: LIFT_HEIGHT (16), SHAKE_RADIUS (20), DAMAGE_TICK (70) are top-level constants in the script for easy tuning
+
+FAQ
+
+Q: How do I spawn it?
+
+A: Use /summon sh:hollow or integrate with your own spawner system. No natural spawns exist.
+
+Q: Why no shake even with cheats on?
+
+A: Ensure you are within 20 blocks of the execution point. Shake is positional, not global. Also verify that no other addons override the camerashake command.
+
+Q: Does it attack iron golems / wolves / pets?
+
+A: No. Only players and villager-type entities are valid targets.
+
+Q: Can I disable the shake permanently without disabling cheats?
+
+A: Yes. Set SHAKE_DURATION to 0 in the script, or simply turn off "Screen Shake" in your games accessibility/video set

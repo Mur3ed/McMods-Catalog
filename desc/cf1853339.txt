@@ -1,0 +1,45 @@
+Senja Vital Bars
+
+Extra vital bars above the hotbar for Minecraft Bedrock. See the numbers that matter armor toughness, saturation, exhaustion and more right where you play.
+
+Features
+
+- Overloaded Armor Bar extra bars when your armor goes above 20 (works with custom armor; vanilla caps at 20).
+
+- Armor Toughness Bar shows the toughness of the armor you are wearing.
+
+- Food Hunger Preview a preview of the hunger you will gain from the food you are holding.
+
+- Saturation Bar exposes your current saturation.
+
+- Exhaustion Bar shows your current exhaustion.
+
+- Thirst Bars thirst saturation and food thirst preview (requires Adventure Condiment).
+
+- Target Indicator shows block or entity details of what you are looking at.
+
+- Pickup Notification shows which item you just picked up.
+
+- Biome Notification shows the name of your current biome.
+
+- Direction Indicators step direction and hurt direction: see where you are moving and where you were attacked from.
+
+- Screen Effects damage overlay, explosion flash, potion screen effect, Enderman glitch effect and glow squid hypnotize effect.
+
+Every feature can be toggled in the settings (needs Kamii's Script Configuration, see Requirements).
+
+Requirements
+
+- Minecraft Bedrock 1.21.90 or newer (Windows, Android, iOS).
+
+- UI Queue is required for the bars to display.
+
+- Kamii's Script Configuration is needed to open the settings menu.
+
+- Adventure Condiment is optional it enables the thirst bars.
+
+- Enable the Beta APIs experimental toggle when you create the world.
+
+- Put the resource pack at the top of the other resource packs.
+
+- Note: this add-on uses the title command to draw the UI, so the title command will not work while this add-on is active.

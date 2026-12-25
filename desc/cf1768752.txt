@@ -1,0 +1,65 @@
+Don't look back.
+
+A creepy meme-inspired add-on for Minecraft Bedrock. A Wandering Trader silently appears behind you, and he follows you everywhere you go. The moment you turn around, you'll know
+
+How it works
+
+A Wandering Trader teleports in right behind you and stands there, staring at your back
+
+He makes no sound while he's behind you. If you walk away, he teleports back behind you
+
+Turn around and look at him: a jumpscare sound plays instantly, and he stops following you
+
+If you never look back, he vanishes after 2 minutes
+
+Cave sounds
+
+Go deep underground (below Y=20, under cover) and you'll sometimes hear cave sounds
+
+1st time: just a cave sound
+
+2nd time: just a cave sound
+
+3rd time: he comes
+
+Then the counter starts over
+
+Random visits
+
+Even on the surface, he can show up at random every 1 to 3 minutes
+
+Test commands
+
+/scriptevent trader:spawn summons him right now
+
+/scriptevent cave:event triggers one cave event (use it 3 times to see him)
+
+Installation
+
+Download the .mcaddon file and open it with Minecraft
+
+Create or edit a world and enable both the Behavior Pack and the Resource Pack
+
+No experimental toggles are required
+
+Requirements
+
+Minecraft Bedrock Edition 1.21 or newer
+
+Customizable
+
+Open the pack and edit the settings at the top of scripts/cave.js and scripts/main.js to change the depth, chance, cooldown, spawn timing, and detection sensitivity
+
+Notes
+
+Works in multiplayer. He picks one random player at a time
+
+Wandering Traders are muted only while stalking you, so other traders sound normal
+
+Credits
+
+Made by [dvoraku878] with help from:
+
+sappylotus1831
+
+Thanks to helped make this add-on possible!

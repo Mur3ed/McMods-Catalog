@@ -1,0 +1,47 @@
+Petrik Rabbit Meme Mod
+
+Feed a rabbit and it turns into the Petrik hare meme, with the original audio from the video.
+
+HOW IT WORKS
+
+Feed any rabbit a carrot, golden carrot or dandelion. The moment you do:
+
+- The rabbit freezes in place. It can't hop or move until the meme is over.
+
+- The rabbit turns invisible and is replaced by the hare from the meme, standing where the rabbit was.
+
+- You turn invisible too and become the kid from the meme, who is feeding the hare. The kid follows you as you walk around.
+
+- The meme audio plays the whole time.
+
+The meme lasts about 20 seconds. When it ends, the rabbit and you go back to normal.
+
+DETAILS
+
+- The green background from the original video is removed, so the hare and kid appear as clean cut-outs in your world.
+
+- Only the rabbit is frozen. You can walk around freely and aren't slowed down or zoomed.
+
+- The only effect you get is invisibility, which is what hides you so you can become the kid.
+
+- The kid is about 2 blocks tall and the hare is about 2 blocks tall.
+
+- Feeding the same rabbit again while the meme is playing does nothing. You can trigger it again once it finishes.
+
+- The pack icon is the hare.
+
+TESTING
+
+Stand near a rabbit and run: /scriptevent petrik:test
+
+This starts the meme without needing a carrot.
+
+SETTINGS
+
+Open BP/scripts/main.js to change the kid height (KID_BLOCKS_TALL) and the hare height (HARE_BLOCKS_TALL).
+
+REQUIREMENTS
+
+Minecraft Bedrock Edition 1.21 or newer, with Beta APIs turned off.
+
+Add both packs (Behavior and Resource) to your world.

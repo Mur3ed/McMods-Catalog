@@ -1,0 +1,123 @@
+Jobs+
+
+Jobs+ adds a full jobs, progression, and economy system to Minecraft Bedrock Edition. Pick a profession, earn currency through normal survival play, and level up your career over time.
+
+Choose from roles like Miner, Crafter, Farmer, Fisherman, Hunter, Explorer, Builder, and more. Every job pays out for what you already do in survival mining ores, harvesting crops, catching fish, hunting mobs, placing blocks, crafting gear, and exploring new terrain. Higher levels unlock better rewards, stronger bonuses, and bigger payouts.
+
+Behind the scenes, Jobs+ includes an in-game jobs GUI, daily quests, achievements, salary payouts, upgrades, activity tracking, career history, multilingual support, and a configurable scoreboard economy. You can swap the currency objective away from money whenever your server needs a custom unit.
+
+Built for survival worlds, SMPs, Realms, and Bedrock servers looking for an economy system that fits naturally into survival gameplay.
+
+How to Set It Up
+
+- Import Jobs+ and enable both the Behavior Pack and Resource Pack in your world.
+
+- Turn on the required experimental toggles for your Bedrock version.
+
+- Run the setup function to create the default economy scoreboard:
+/function setup_jobs
+
+- Open the jobs menu with:
+/jobs:gui
+
+- From the menu, players can pick a profession, track progress, complete daily quests, buy upgrades, check achievements, and switch languages.
+
+- Optional: switch the economy scoreboard objective with:
+/jobs:currency <objective> <copy|move|empty>
+
+Example: /jobs:currency coins copy this switches the active currency objective from money to coins.
+
+Key Features
+
+- Professions: Miner, Crafter, Farmer, Fisherman, Hunter, Explorer, Builder, and more
+
+- Progression: Levels, upgrades, reward multipliers, and long-term career growth
+
+- Daily Content: Daily quests, achievements, and regular salary payouts
+
+- Activity Tracking: Tracks job actions and rewards normal survival play
+
+- Economy: Scoreboard-based currency system with configurable objective names
+
+- Currency Management: Switch the active economy objective from money to any custom scoreboard
+
+- GUI System: Clean in-game menu for managing jobs, progress, upgrades, and settings
+
+- Multilingual Support: Built-in language options for international servers
+
+- Server Friendly: Built for survival servers, SMPs, Realms, and economy worlds
+
+Commands
+
+Command
+Description
+
+/jobs:gui
+Open the Jobs+ menu
+
+/jobs:balance
+View your current currency balance
+
+/jobs:pay <player> <amount>
+Send currency to another player
+
+/jobs:currency <objective> <copy|move|empty>
+Change the active economy scoreboard objective
+
+/jobs:admingive <player> <amount>
+Give currency to a player
+
+/jobs:admintake <player> <amount>
+Take currency from a player
+
+/jobs:adminreset <player>
+Reset a player's currency balance
+
+/jobs:adminsave
+Force-save Jobs+ data
+
+Currency Objective
+
+Jobs+ tracks player balances using a scoreboard objective. By default, that objective is money, though admins can switch it to any valid objective name such as coins, bank, cash, or servercoin.
+
+Example: /jobs:currency coins copy
+
+Migration modes:
+
+Mode
+Description
+
+copy
+Copies balances from the old objective to the new one
+
+move
+Moves balances to the new objective and clears the old one
+
+empty
+Uses the new objective without copying old balances
+
+Valid objective names can only contain letters, numbers, and underscores.
+
+Legacy Commands
+
+Older chat commands are still supported for backwards compatibility:
+
+Command
+Description
+
+!jpay <player> <amount>
+Send currency to another player
+
+!jadmin give <player> <amount>
+Give currency to a player
+
+!jadmin take <player> <amount>
+Take currency from a player
+
+!jadmin reset <player>
+Reset a player's balance
+
+!jadmin currency <objective> <copy|move|empty>
+Change the active currency objective
+
+Use the newer slash commands whenever possible for the smoothest experience.

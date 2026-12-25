@@ -1,0 +1,111 @@
+X-Ray Pickaxe: See
+
+About this add-on
+
+Mining can take forever. You dig tunnel after tunnel, use up your tools and still come home without a single diamond. The X-Ray Pickaxe changes that.
+
+Hold it, and the natural blocks around you turn into glass. Ores stay solid and visible, so you can see where to dig. Switch to another item, and the terrain is restored. There are no commands to run for each use and no menus to set up.
+
+It works with a custom item and a crafting recipe, so you can earn it in Survival like any other tool.
+
+What's new in v2.0.0
+
+Latest version support: Built for Minecraft Bedrock 26.70 and later.
+
+Adjustable range: Three modes to suit your device and mining style.
+
+Rare ore alert: A sound tells you when more Diamonds or Ancient Debris come into range.
+
+Enchantable: Add pickaxe enchantments to your X-Ray Pickaxe.
+
+Repairable: Use diamonds to restore durability.
+
+More transparent blocks: Basalt, Soul Sand, Soul Soil, Moss Block and Terracotta.
+
+Under the hood: Updated Script API, item format, tool tags and Creative mode detection.
+
+Main features
+
+X-ray vision: Stone, Deepslate, Dirt, Gravel, Sand, Netherrack, End Stone and more turn transparent.
+
+Ore tracker: The action bar shows nearby ore counts and the nearest ore's distance, direction and height.
+
+Night vision: Dark caves become easy to explore.
+
+All dimensions: Use it in the Overworld, Nether and End.
+
+Block memory: Changed blocks are recorded so they can be restored after rejoining.
+
+How to use
+
+1. Hold the X-Ray Pickaxe.
+
+2. Wait a moment for the surrounding blocks to turn to glass.
+
+3. Look around and check the action bar for the nearest ore.
+
+4. Double-tap sneak to change the range.
+
+5. Switch items to restore the terrain.
+
+Choose your range
+
+Small (5 blocks): Lightest on performance.
+
+Normal (7 blocks): A good balance, selected by default.
+
+Large (10 blocks): The widest search, but the most demanding.
+
+Crafting recipe
+
+Use a Crafting Table:
+
+Top: Diamond, Eye of Ender, Diamond
+
+Middle: Empty, Stick, Empty
+
+Bottom: Empty, Stick, Empty
+
+Installation
+
+1. Download the .mcaddon file.
+
+2. Open it with Minecraft and wait for the import to finish.
+
+3. Create or edit a world.
+
+4. Activate X-Ray Pickaxe under Behavior Packs.
+
+5. Enter the world and craft your pickaxe.
+
+For a quick test with cheats enabled, type /give @s xray:xray_pickaxe.
+
+FAQ
+
+Are the blocks permanently changed?
+
+No, they are designed to be restored when you put the pickaxe away or move out of range.
+
+Why are some blocks not turning into glass?
+
+Only supported natural blocks change. Blocks next to some objects, such as torches, plants or chests, are left alone to protect them.
+
+Why is my game lagging?
+
+Switch to the Small range.
+
+Before you play
+
+Back up your world before installing or updating.
+
+Put the old pickaxe away before updating, so blocks can restore.
+
+Avoid using it near important builds.
+
+Check your server's rules before using it in multiplayer.
+
+Enjoying the add-on?
+
+Leave a comment with your best find and share the ideas you'd like in the next update. Happy mining!
+
+This is an unofficial add-on and is not approved by or associated with Mojang or Microsoft.

@@ -1,0 +1,73 @@
+PlayZer MC's Ultimate Chat & Name Ranks
+
+PlayZer MC's Ultimate Chat & Name Ranks is an advanced Scripting API add-on for Minecraft Bedrock (1.21.0+ / 1.26.0+) that brings dynamic overhead name ranks, auto-colored chat messages, live decimal heart health displays, and smart anti-spam protection to your worlds, realms, or servers.
+
+Key Features
+
+- Dual Rank Hierarchy System: Show a main group rank alongside an operator/staff title simultaneously.
+
+- Smart Auto-Color Chat: Chat messages dynamically match your rank's color code while filtering out text style and formatting codes.
+
+- Live Decimal Health Indicator: Tracks real-time player hearts with exact half-heart (0.5) precision, auto-scaling with Health Boost effects.
+
+- Time-Based Anti-Spam Engine: Blocks repeated identical messages within a 3-second window.
+
+- Staff Bypass Integration: Whitelisted staff members can chat freely without cooldown restrictions.
+
+Tag Codes & Rank Configuration
+
+Manage all ranks and permissions in-game using native /tag commands.
+
+1. Primary Rank (PMC:tag_name)
+
+- Display Position: Front slot in bold gray square brackets: 7l[Rank]r7l]
+
+- Command Example: /tag @s add "PMC:eVIP"
+
+- Auto-Override: Adding any new PMC: tag automatically replaces the previous rank.
+
+- Default Value: If no tag is assigned, players automatically display as l2Member.
+
+2. Operator Badge (OP:tag_name)
+
+- Display Position: Second slot in bold quartz curly brackets: hl{Badge}rhl}
+
+- Command Example: /tag @s add "OP:cOWNER"
+
+- Color Priority: The color code inside the OP: tag overrides the primary color and tints the entire chat text.
+
+- Default Value: Leaves the second slot completely hidden if no OP: tag exists.
+
+3. Anti-Spam Bypass Tag (staf)
+
+- Function: Completely bypasses the 3-second chat anti-spam delay.
+
+- Give Bypass: /tag <player> add staf
+
+- Revoke Bypass: /tag <player> remove staf
+
+Command Quick Reference
+
+- Add VIP Rank: /tag @p add "PMC:eVIP"
+
+- Add Staff/Owner Rank: /tag @p add "OP:cOWNER"
+
+- Grant Anti-Spam Bypass: /tag @p add staf
+
+- Remove Primary Rank: /tag @p remove "PMC:eVIP"
+
+- Revoke Anti-Spam Bypass: /tag @p remove staf
+
+Installation & World Settings
+
+- Import the .mcaddon or .mcpack files into Minecraft.
+
+- Activate both the Behavior Pack and Resource Pack in your world settings.
+
+- Turn ON the Beta APIs toggle inside World Settings Experiments.
+
+Credits & Creator Info
+
+- Add-on Developer: PlayZerMc (PawanBhai 333519)
+
+- Compatibility: Minecraft Bedrock Edition (Android, iOS, Windows, Xbox, PlayStation)

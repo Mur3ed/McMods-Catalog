@@ -1,0 +1,73 @@
+About
+
+Aquafill Wand fills small enclosed spaces with water in one use, making ponds, pools, and reservoirs easier to build in Minecraft Bedrock.
+
+Aim at the inside wall or floor of a basin. A blue outline previews every block that will be filled, and the wand stops if it encounters a boundary that does not hold water or exceeds its volume or range limit.
+
+Features
+
+- Fill up to 64 connected air blocks with water at once
+
+- Block-by-block blue preview visible only to the player holding the wand
+
+- Adjustable fill limit and preview toggle in the in-game settings
+
+- Free to use in Survival and Creative; no water buckets or inventory materials needed
+
+- Undo the latest fill from the settings or with sneak + jump
+
+- Keep up to five recent fills in the per-player undo history
+
+- English and Russian localization
+
+- Vibrant Visuals compatible
+
+How to use
+
+- Activate both the Behavior Pack and Resource Pack in your world.
+
+- Craft the Aquafill Wand and hold it.
+
+- Aim at a block face inside a small basin. The selected air block sets the top water level.
+
+- Check the blue preview, then use the wand on that block face to fill the basin.
+
+- Sneak + use to open the settings, or run /aquafill.
+
+- Sneak + jump while holding the wand to undo the most recent fill. This also works while flying or in water.
+
+Crafting
+
+Craft the Aquafill Wand at a crafting table using Prismarine Crystals, a Copper Ingot, and a Stick.
+
+Aquafill Wand
+
+Screenshots
+
+Notes
+
+- The default maximum is 64 blocks; the settings can lower it to 16.
+
+- The basin can span up to 13 blocks along each horizontal axis and 7 blocks down from the selected water level, within the volume limit.
+
+- The space must have walls and a floor below the chosen water level. An open top is fine.
+
+- The wand fills air only; it does not replace blocks or other liquids.
+
+- Existing water is preserved, so you can fill a basin gradually by raising the selected water level. Only newly filled air blocks count toward the volume limit and the latest undo.
+
+- A boundary containing lava or blocks that let water pass is rejected.
+
+- Undo leaves blocks alone if they no longer match the water placed by the wand.
+
+- If some blocks cannot be checked or removed during undo, they remain available for another attempt. Return to the basin and undo again.
+
+- Undo history lasts for the current play session and is cleared when you leave the world.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.50 or newer
+
+- Both the Behavior Pack and Resource Pack must be active
+
+- No external dependencies or experimental settings required

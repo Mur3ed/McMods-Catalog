@@ -1,0 +1,98 @@
+Villager trading in Bedrock is kind of annoying by default. Trades lock out after a few uses, you have to wait for the villager to restock, they need to reach their workstation, and half the prices feel way too high for what you're getting. Most people just trade once or twice and then forget about it entirely.
+
+This pack removes the use limits on every single villager trade, rebalances the prices to be actually reasonable, and completely reworks the wandering trader so he's not useless anymore. All 13 professions plus the wandering trader are covered.
+
+What's Different
+
+Every trade across every profession is set to 99,999 uses. You'll never hit the cap. No more waiting for restocks.
+
+Prices have been adjusted across the board. Nothing crazy, just fairer costs so trading actually feels worth doing. Diamond gear, enchanted books, maps, ender pearls, all more accessible.
+
+v1.21 and v26+ items are added to the right professions. Clerics buy breeze rods and armadillo scutes. Weapon smiths sell the mace. Librarians offer Wind Burst and Density enchanted books. Stone masons sell tuff and copper variants.
+
+Cartographers now sell maps to Trial Chambers and Ancient Cities alongside the usual ocean monument and woodland mansion maps.
+
+Wandering Trader Rework
+
+The wandering trader in vanilla is mostly a waste of time. He shows up, offers you some saplings and a dye, and then despawns. This pack turns him into someone you actually want to see.
+
+His trade pool is split into 5 groups, and every time he spawns he picks a few from each:
+
+Rare 1.21 Items trial keys, wind charges, breeze rods, bundles, armadillo scutes
+
+All Wood Types every log variant including mangrove, cherry, and pale oak
+
+Plants & Dyes flowers, moss, bamboo, cactus, all dye colors, pale garden items
+
+Seeds guaranteed to offer at least one crop or ancient seed every visit
+
+Rare Curios nautilus shells, heart of the sea, corals, fish buckets, saddles, sponges, name tags
+
+Filler trades like saplings, sand, and plain dirt have been removed. He actually carries useful stuff now.
+
+Professions Covered
+
+All 13 villager professions are included, plus the wandering trader. Every single one has rebalanced prices and infinite uses.
+
+Armorer
+Butcher
+Cartographer
+
+Cleric
+Farmer
+Fisherman
+
+Fletcher
+Leather Worker
+Librarian
+
+Shepherd
+Stone Mason
+Tool Smith
+
+Weapon Smith
+Wandering Trader
+
+Villager Trade Rebalancing (Experimental)
+
+Bedrock has an experimental toggle called Villager Trade Rebalancing in your world settings. When it's turned on, the game uses a completely different set of trade tables where trades are more biome-dependent and structured differently.
+
+This pack covers both. There's a full separate set of trade files for when that toggle is active, so the infinite trades and rebalanced prices work regardless of whether you play with it on or off. You don't need to think about it.
+
+Requirements
+
+Minecraft Bedrock Edition 1.21.80 or later
+
+Behavior Pack only, no resource pack needed
+
+Works in Singleplayer and Multiplayer
+
+No experimental toggles needed (but works with Trade Rebalancing if you have it on)
+
+Installation
+
+1. Download the .mcaddon file and open it, Minecraft imports it automatically
+
+2. Apply the behavior pack to your world
+
+3. Done. Trades update when the villager refreshes
+
+Works on existing worlds too. You don't need to cure or re-profession your villagers. The new trades kick in the next time they restock.
+
+Good To Know
+
+This is a behavior pack only. No textures, no models, no visual changes.
+
+Compatible with most other add-ons unless they also override villager trade tables.
+
+No scripts, no commands, no dependencies. It just replaces the trade table files.
+
+Please Read
+
+Do not copy, reupload, or repost this addon on your own account or on any other website. That's not cool.
+
+If you make a YouTube video about it, thank you! Just please link to the original CurseForge or MCPEDL page.
+
+For any problems, bugs, or questions, reach out on Discord.
+
+Join the Discord: di

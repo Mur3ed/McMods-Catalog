@@ -1,0 +1,202 @@
+YOUR INVENTORY IS ALIVE
+
+YOUR ITEMS HAVE A MIND OF THEIR OWN!
+
+What if your inventory could move by itself?
+
+Imagine reaching for your Diamond Sword, only to discover that it has moved somewhere else. Your food changes position, your tools get rearranged, and your carefully organized inventory turns into complete chaos!
+
+Welcome to Your Inventory Is Alive, a fun and unpredictable Minecraft Bedrock add-on that brings your inventory to life!
+
+YOUR INVENTORY IS NO LONGER UNDER YOUR CONTROL.
+
+FEATURES
+
+01. AUTOMATIC INVENTORY SHUFFLE
+
+Your inventory automatically rearranges itself every 10 SECONDS.
+
+The addon shuffles all 36 regular inventory slots.
+
+- 9 Hotbar Slots
+
+- 27 Main Inventory Slots
+
+- Up to 35 swap operations per shuffle cycle
+
+Your items can move into completely different positions, including previously empty slots.
+
+Never assume your items will stay where you left them!
+
+02. COMPLETE INVENTORY CHAOS
+
+Your entire regular inventory participates in the shuffle.
+
+Examples:
+
+- Your Diamond Sword might move to another Hotbar slot.
+
+- Your Pickaxe could end up in your Main Inventory.
+
+- Your food might move to an unexpected position.
+
+- Your building blocks could end up in your Hotbar.
+
+Even an organized inventory can become a complete mess!
+
+03. HOTBAR SHUFFLE
+
+Your Hotbar is included in the automatic rearrangement system.
+
+Your selected equipment and frequently used items may change positions unexpectedly.
+
+Be prepared before entering combat!
+
+04. EMPTY SLOT SHUFFLING
+
+Empty inventory slots are also included.
+
+Items can move into previously empty positions, meaning your inventory layout can change dramatically with every shuffle.
+
+05. MULTIPLAYER SUPPORT
+
+Play with your friends and experience the chaos together!
+
+- Each player has their own inventory shuffle.
+
+- Every player's inventory is handled independently.
+
+- Multiple players can participate in the same world.
+
+CAN YOU SURVIVE WHEN EVERYONE'S INVENTORY IS CONSTANTLY CHANGING?
+
+HOW DOES IT WORK?
+
+The gameplay is simple:
+
+- Enter your Minecraft world.
+
+- The addon accesses your regular inventory.
+
+- Every 10 seconds, the addon shuffles all 36 inventory slots.
+
+- Your items move into new positions.
+
+- Try to find your equipment and survive!
+
+The shuffle repeats automatically while the addon is active.
+
+INVENTORY RULES
+
+Inventory Section
+Affected?
+
+Hotbar (9 slots)
+YES
+
+Main Inventory (27 slots)
+YES
+
+Armor Slots
+NO
+
+Offhand Slot
+NO
+
+IMPORTANT: The addon rearranges existing item stacks rather than recreating them. This is designed to preserve item quantities, enchantments and existing item data.
+
+PERFORMANCE & OPTIMIZATION
+
+Designed with lightweight gameplay in mind.
+
+- Stable Minecraft Script API.
+
+- Native inventory slot swapping.
+
+- No continuous world scanning.
+
+- Inventory shuffle runs every 10 seconds.
+
+- Up to 35 swap operations per shuffle cycle.
+
+- No unnecessary rapid repeating operations.
+
+- No experimental gameplay features required.
+
+- No additional Resource Pack required.
+
+- No per-move Title or Action Bar notifications.
+
+LIGHTWEIGHT GAMEPLAY. MAXIMUM INVENTORY CHAOS.
+
+INSTALLATION GUIDE
+
+- Download the .mcpack file.
+
+- Open the file with Minecraft Bedrock Edition.
+
+- Wait for the import process to finish.
+
+- Create a new world or edit an existing world.
+
+- Navigate to World Settings Behavior Packs.
+
+- Activate Your Inventory Is Alive.
+
+- Enter your world and experience the chaos!
+
+No additional configuration is required.
+
+ADDON INFORMATION
+
+Information
+Details
+
+Addon Name
+Your Inventory Is Alive
+
+Version
+1.0.1
+
+Minecraft Edition
+Bedrock Edition
+
+Minimum Version
+1.21.0
+
+Pack Type
+Behavior Pack
+
+Script API
+@minecraft/server 1.11.0
+
+Shuffle Interval
+10 Seconds
+
+Inventory Slots
+36
+
+Swap Operations
+Up to 35 per cycle
+
+Multiplayer
+Supported
+
+Language
+English
+
+Experimental Features
+Not Required
+
+Resource Pack
+Not Required
+
+FREQUENTLY ASKED QUESTIONS
+
+Q: How often does my inventory shuffle?
+
+Every 10 seconds.
+
+Q: Does it affect my Hotbar?
+
+Yes! All 9 Hotbar slots 

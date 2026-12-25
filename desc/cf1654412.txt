@@ -1,0 +1,98 @@
+About the Addon
+
+Achievement Friendly!
+
+Block Shapes (formerly Wooden Shapes) adds a big set of custom block shapes that blend right into the vanilla style: vertical slabs, ramps, panels, posts, mini cubes, connectors and more.
+
+Every shape is available for all 14 wood types and 22 brick types, and most of them adjust automatically to where you click, so one block can be placed in many positions. No experimental toggles needed: play with achievements on!
+
+Update V2.0: Block Shapes!
+
+- Bricks are here! Every shape now comes in 22 brick variants, from classic Bricks and Stone Bricks to Deepslate, Nether, End Stone, Prismarine, Mud, Tuff, Resin and the new Cinnabar, Sulfur, Packed Ice, Polished Calcite and Snow Bricks.
+
+- New wood: Poplar, with every shape.
+
+- New shapes: Ramp, Ramp Inner Corner, Ramp Outer Corner, Gentle Ramp, Panel and Panel Intersection.
+
+- Smart placement: Cubes, Posts, Connectors and Panels snap to the side, edge or corner you are aiming at.
+
+- New tool: Shape Debug, a debug stick that rotates and adjusts the addon's blocks.
+
+- Cleaner creative menu: duplicated blocks were merged into one smart block (for example, Cube and Cube (Middle) are now a single Cube).
+
+i Blocks already placed in your worlds are kept: old versions still exist, they are just hidden from the creative menu.
+
+Quick Overview & Features
+
+Materials
+
+- Wood (14): Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Pale Oak, Poplar, Bamboo, Bamboo Mosaic, Crimson and Warped.
+
+- Bricks (22): Bricks, Stone, Mossy Stone, Cracked Stone, Deepslate, Cracked Deepslate, Nether, Cracked Nether, Red Nether, End Stone, Prismarine, Polished Blackstone, Cracked Polished Blackstone, Mud, Quartz, Tuff, Resin, Cinnabar, Sulfur, Packed Ice, Polished Calcite and Snow.
+
+All shapes use the vanilla texture of their block, so they match perfectly with your builds.
+
+Shapes (13 per material)
+
+ShapeWhat it does
+
+Vertical SlabA half block standing upright.
+
+Vertical Slab IntersectionTwo vertical slabs joined in an L corner.
+
+Slab IntersectionTwo bottom slabs joined in an L shape.
+
+PartA quarter block beam along an edge.
+
+Vertical PartA post: vertical on floors and ceilings, a horizontal beam on walls. Snaps to the center, edges or corners.
+
+Part ConnectorA post with an arm to join beams. Snaps to any corner and to the top or bottom of the block.
+
+CubeA mini cube (1/8 of a block) that can be placed in 26 positions.
+
+RampA 45 stepped ramp. Place it upside down for roofs.
+
+Ramp Inner / Outer CornerCorners to finish ramps and roofs.
+
+Gentle RampA half-height ramp in two parts (low and high) that you can walk up without jumping.
+
+PanelA thin 4-pixel wall, floor or ceiling.
+
+Panel IntersectionTwo panels joined in an L corner.
+
+Smart Placement
+
+Shapes with smart placement use the exact point you click: each face is split into a 33 grid, so clicking near an edge or corner places the piece there, and clicking the center places it centered.
+
+- Cube: place it in any corner, edge or center. Sneak to place it centered in the air.
+
+- Panel: goes to the side closest to your click (floor, ceiling or any wall). Sneak to place it horizontally, centered in the air.
+
+- Vertical Part: grows out of the face you click and snaps to its center, edges or corners.
+
+- Part Connector: snaps to any of the 4 corners and to the top or bottom of the block. Sneak to place it upside down.
+
+An action bar tip reminds you of each sneak function when you hold the block.
+
+Shape Debug
+
+A tool inspired by Java Edition's Debug Stick, to fine-tune the addon's blocks after placing them.
+
+- Right-click (use): change the value of the selected property (rotation, position, height...).
+
+- Hit (left-click): select the next property. Blocks are not broken while holding it.
+
+- Sneak: go backwards.
+
+It only works with Block Shapes blocks, never with vanilla blocks. It shines with an enchanted glint so you can tell it apart from a normal stick.
+
+Examples of buildings
+
+Farm
+
+Cozy Path Lamp
+
+Emojis
+
+And more!
+

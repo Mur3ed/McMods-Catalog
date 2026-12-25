@@ -1,0 +1,47 @@
+Spear Boost Dash With Every Jab
+
+Spear Boost turns every spear and trident into a fast way to travel. Jab left click with any spear or trident and you launch forward in the direction you are looking, with a burst of wind and a trail of particles behind you. Spears enchanted with Lunge fly even further, with the dash distance multiplied by the enchantment level. It works out of the box with newly crafted, non-enchanted spears too, so you can start dashing as soon as you find your first spear.
+
+Features
+
+- Dash on jab attack with any spear or trident wood, stone, copper, iron, gold, diamond, netherite or trident to launch forward.
+
+- Lunge scaling a Lunge-enchanted spear multiplies the dash distance by its enchantment level.
+
+- Adjustable power base multiplier from x2 to x20, set from the in-game settings menu or with quick preset commands.
+
+- Slow falling after the dash, so long flights end in a gentle glide instead of a hard landing.
+
+- Optional height boost that lifts the dash along your view pitch, capped at a height you choose.
+
+- Mid-air double boost for an extra dash while airborne handy for changing direction or recovering from a fall.
+
+- Safety shield option that protects you from fall and wall-crash damage after a dash.
+
+- Wind sound and particle trail options, plus a water and rain synergy that adds 30% launch power when wet.
+
+- Settings in English and Vietnamese, following your game language automatically.
+
+- No Beta APIs, no experimental toggles and no cheats runs entirely on stable Script APIs, so achievements stay enabled.
+
+How to use
+
+- Import Spear_Boost_v1.0.0.mcaddon.
+
+- Activate both the Behavior Pack and Resource Pack in the world.
+
+- Hold any spear or trident and jab (left click) to dash forward.
+
+- Use /senjacraft:spear to launch with your current settings, or /senjacraft:spearsettings to open the settings menu and tune the multiplier, slow falling, height boost, double boost, safety shield, sounds and particles.
+
+- Set the multiplier quickly with /senjacraft:spear2, /senjacraft:spear3, /senjacraft:spear5, /senjacraft:spear7 or /senjacraft:spear10.
+
+Requirements
+
+- Minecraft Bedrock 26.40+
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json. Needs Minecraft Bedrock 26.40 or newer.
+
+Not affiliated with Mojang or Microsoft.

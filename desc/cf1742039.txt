@@ -1,0 +1,13 @@
+Nether Spawn by PPTribalize
+
+Start your Minecraft Bedrock adventure in the Nether. This behavior pack teleports players to a Nether spawn when joining a world and after death. Working respawn anchors retain their normal behavior.
+
+The pack uses the Overworld world spawns X/Z coordinates as its Nether target, without dividing by eight. It searches nearby for suitable ground and clearance. If no suitable location exists, it creates an obsidian and netherrack landing platform with cleared headroom.
+
+Landing checks avoid nearby fire and lava. The pack clears movement velocity and verifies arrival after teleporting. Suitable landings are reused after rechecking them to reduce delays on subsequent joins.
+
+Installation
+Import NetherSpawn.mcpack, activate Nether Spawn under the worlds Behavior Packs, enable commands, and reload the world. No setup command, resource pack, or Beta APIs experiment is required.
+
+Requirements
+Minecraft Bedrock 1.21.90 or later. Uses vanilla blocks and can be used alongside Vibrant Visuals on supported devices.

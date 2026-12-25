@@ -1,0 +1,131 @@
+Ultimate Battle Pass System.
+
+Revolutionize your Realm or Server worlds with a fully functional Battle Pass System! Keep your players engaged with a robust progression system featuring both Free and Premium reward tracks. Earn XP by playing the game, level up through 50+ Tiers, and unlock powerful loot. Fully customizable in-game by admins!
+
+Please subcribe and help me reach 500 subs all support is appreciated
+
+You May Also Enjoy The Addon Below!!
+[Realm Compatible] RPG Skills & Prestige: Evolved - Minecraft Bedrock Addons - CurseForge
+
+Getting Started & Controls
+
+The menu system is versatile! You can open it via items or connect it to NPCs and Command Blocks.
+
+How to Open the Menu (Players)
+
+Option 1 (Items): Hold a Compass or Stick and Interact (Right-Click/Long Press). Option 2 (Commands): Type the following command in chat:
+
+/scriptevent nasabp:open
+
+Admin Controls
+
+Server owners can configure seasons, change rewards, and manage players using the Admin Dashboard.
+
+- Get Permission: You must give yourself the specific admin tag in chat:
+
+/tag @s add admin
+
+- Open Dashboard:
+
+- Method A: Hold a Compass or Stick, SNEAK (Crouch), and Interact.
+
+- Method B: Type /scriptevent nasabp:admin in chat.
+
+NEW: NPC & Command Block Support
+
+This addon now supports Minecraft's Script Events system, allowing map makers to create interactive lobbies!
+
+Available Commands:
+
+Command
+Description
+
+/scriptevent nasabp:open
+Force-opens the Battle Pass menu for the player. Perfect for NPC Buttons at spawn!
+
+/scriptevent nasabp:admin
+Opens the Admin Panel (Requires 'admin' tag).
+
+/scriptevent nasabp:add_xp <amount>
+Instantly gives XP to a player. Great for Command Blocks rewarding parkour or quests!
+
+For command blocks execute is needed /execute as @p run /scriptevent nasabp:open
+
+Player Features
+
+Progression System
+
+Earn Battle Pass XP automatically just by playing the game!
+
+- Mining: Gain XP for every block you break.
+
+- Combat: Earn XP for slaying mobs and players.
+
+- Playtime: Receive passive XP every minute you are online.
+
+- Visual Feedback: An Action Bar message displays exactly how much XP you gain in real-time.
+
+The Battle Pass Shop
+
+This addon integrates with scoreboard economy (objective: "money").
+
+- Buy Premium: Unlock the Premium Reward track for double the loot!
+
+- Gift Premium: Feeling generous? Buy the Premium Pass for a friend.
+
+- XP Boosters: Purchase a 2x XP Boost that lasts for 1 hour.
+
+- Tier Skips: Use in-game money to fast-track your progress.
+
+Rewards & Chat Ranks
+
+- Tiered Loot: Unlock Diamonds, Netherite, enchanted gear, and rare items as you level up.
+
+- Chat Ranks: Show off your status! Your chat messages will display your current Tier and Premium status.
+
+- Example: [Tier 42] [Premium] Steve: Hello!
+
+Admin Features
+
+Once you have the admin tag and open the dashboard, you can control everything:
+
+Season Management
+
+- Preset Seasons: Instantly load pre-configured seasons to save time!
+
+- Season 1: The Beginning (Starter Resources)
+
+- Season 2: Into the Nether (Potions & Gold)
+
+- Season 3: End Game (Elytras & Totems)
+
+- Season Timer: Set a countdown (in days) for when the season ends.
+
+- Season Reset: One-click button to end the season, wipe everyone's progress, and start fresh (perfect for SMP wipes).
+
+Reward Editor
+
+- Customize every single Tier directly inside the game.
+
+- Set the Item, Amount, and whether it is Free or Premium.
+
+- Adjust XP Scaling and Base XP requirements to balance the grind.
+
+Player Management
+
+- Reset a specific player's progress.
+
+- Grant free Tier Skips to players.
+
+- Manually give or revoke Premium status.
+
+Important Requirements & Realms Setup
+
+For this massive addon to function without errors, you MUST enable Cheats and the following experimental world setting:
+
+- Beta APIs
+
+Playing on a Server or Realm?
+Because Bedrock does not allow direct activation of script experiments on active Realms, follow this specific deployment process:
+
+- Create a new world (or download your current active Realm)

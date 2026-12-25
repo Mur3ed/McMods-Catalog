@@ -1,0 +1,18 @@
+This add-on provides a fully automatic Death Counter system for Minecraft Bedrock worlds.
+It uses the built-in scoreboard to track the number of times each player dies and keeps that value even after players leave or when the world is reloaded.
+
+How it works :
+
+- Every time a player dies, 1 point is added to their personal death counter.
+
+- By default the scoreboard is displayed in the Sidebar, but you can easily change the display slot to BelowName or List using standard Minecraft commands.
+
+- The add-on automatically removes players from the visible scoreboard when they leave the game, while safely saving their score in the world so that it is restored when they rejoin.
+
+You can also change the place where the scoreboard douarmc_simple_death_counter:death_counter will be displayed (Sidebar, Belowname, List).
+
+Custom Commands :
+
+You can use the /resetdeathscore command to reset the death scores for selected players.
+
+You can use the /showdeathscore command to show the death scores of selected players in the chat.

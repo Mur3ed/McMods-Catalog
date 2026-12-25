@@ -1,0 +1,121 @@
+# iPod Musix
+
+**Want to play some music in Minecraft?** Craft an iPod, hold it, and press use. Your music plays right inside the game, **fully offline, no internet needed.**
+
+Made by **@Petraxxmc**.
+
+---
+
+## Features
+
+- **Craftable iPod item** hold it and use it to open the player. You can also open it with the `/ipod` command, no cheats needed.
+
+- **Music library** browse all songs in the addon and play them in one tap.
+
+- **Playlists** create, rename and manage your own playlists.
+
+- **Now Playing screen** play / pause, next / previous, and **shuffle**.
+
+- **3D floating lyrics** lyrics appear as 3D text in the world while the song plays. Paste lyrics plain or with timestamps like `[0:12.0]`, and fine-tune the timing with an offset slider.
+
+- **Customizable top bar** show the current song with a music visualizer and an optional clock. Change the color, shape, position, text, scroll speed and 12 / 24-hour clock.
+
+- **Lyric settings** position, movement, text facing, size, color, outline, font, appear / disappear animations and how long lyrics stay on screen.
+
+- **Per-player data** your playlists, shuffle state and settings are saved on your player.
+
+- **3 built-in songs** to get you started (credits below).
+
+- **Add your own songs** with the free iPod MC web editor (tutorial below).
+
+---
+
+## Crafting recipe
+
+Craft the iPod at a crafting table:
+
+| | | |
+
+|---|---|---|
+
+| Iron Ingot | Iron Ingot | Iron Ingot |
+
+| Iron Ingot | Glass Pane | Iron Ingot |
+
+| Iron Ingot | Redstone | Iron Ingot |
+
+You can also find it in the creative inventory under **Equipment**.
+
+---
+
+## How to use
+
+1. Install the addon and enable **both** packs (Behavior Pack and Resource Pack) in your world.
+
+2. Craft or grab the **iPod** and use it (or type `/ipod`).
+
+3. Pick a song from the **Library**, or make a playlist.
+
+4. Open **Settings** to customize the top bar and the 3D lyrics.
+
+---
+
+## Add your own songs (iPod MC editor)
+
+Want your own music in the iPod? Use the free web editor **iPod MC**. It runs in your browser, and **your files are never uploaded anywhere.** No account needed.
+
+**Editor: https://ipodmc.netlify.app/
+
+Not sure where to start? Press the green **Tutorial** button on the website. The page plays a short demo by itself and shows you every step.
+
+### Step 1: Load the addon
+
+1. Open the website.
+
+2. Drop your **iPod Music** addon file (`.mcaddon` or `.zip`) into the box, or tap the box to choose it.
+
+3. The editor opens your song list automatically.
+
+### Step 2: Add a song
+
+1. Press **+ Add a song**.
+
+2. **Audio:** choose your song file (MP3 is easiest). It is converted automatically so Minecraft can play it. Press **Next**.
+
+3. **Song info:** type the **song title** only. The artist and lyrics are found automatically. Left the artist empty? It fills in by itself. If the wrong song was picked, choose the right one from the results list.
+
+4. **Cover:** the album cover is picked automatically. You can tap another one, upload your own image, or skip it.
+
+5. Check the summary and press **Add this song**. The new song shows up in the list with a **New** tag.
+
+Repeat for as many songs as you like.
+
+### Want to remove a song?
+
+Press **Delete** next to it. Changed your mind? Press **Undo delete**.
+
+### Step 3: Build and download
+
+1. Press **Continue to download**.
+
+2. Check the list of changes.
+
+3. Leave **Bump the addon version** turned on (recommended), so Minecraft replaces the old addon.
+
+4. Press **Build addon** and wait a moment.
+
+5. Press the **Download** button. Nothing downloads until you press it.
+
+### Install the new addon
+
+1. Open the downloaded `.mcaddon` file. Minecraft imports it automatically.
+
+2. Make sure the newest version is the one active in your world (Resource Pack and Behavior Pack).
+
+3. Enter the world, use the iPod, and enjoy your new songs!
+
+### Tips
+
+- **No lyrics found?** The song still works. You can paste your own lyrics inside the iPod later.
+
+- **Old lyrics still showing?** If you pasted lyrics through the iPod in 

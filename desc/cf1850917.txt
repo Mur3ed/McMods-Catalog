@@ -1,0 +1,29 @@
+Run your server from inside the game
+
+Everything a Bedrock server needs in one add-on: ranks, homes, warps, teleport requests, polls, AFK and playtime tracking, welcome messages and announcements. An operator sets it all up in game nothing to edit on disk, no experiments, achievements stay on.
+
+What it does
+
+- Ranks: /sepworks:setrank gives a player a rank, shown as a prefix above their head. Works for offline players who have joined before. /sepworks:ranks lists them. Default ranks: default, VIP, Mod and Admin, each with its own home limit and permissions.
+
+- Homes and warps: /sepworks:sethome, /sepworks:home, /sepworks:homes, /sepworks:delhome for players; /sepworks:setwarp, /sepworks:warp, /sepworks:delwarp and /sepworks:setspawn, /sepworks:spawn for the server.
+
+- Teleport requests: /sepworks:tpa and /sepworks:tpahere ask, /sepworks:tpaccept and /sepworks:tpdeny answer. Requests time out on their own, with a short delay and a move-cancels rule.
+
+- Polls: /sepworks:poll "Question" "Yes,No" 60 starts a timed poll, /sepworks:vote answers it, /sepworks:pollend closes it early. Votes survive a restart.
+
+- AFK and playtime: /sepworks:afk marks you away and moving clears it. /sepworks:playtime and /sepworks:playtimetop show time played.
+
+- Welcome messages: a first-join message to the new player and a broadcast to everyone else, with your own text. /sepworks:announce sends a message to everyone now, and timed announcements can run on their own.
+
+- Settings in game: /sepworks:serveradmin opens the settings form for operators. /sepworks:commands lists what you can use, and hides operator commands from everyone else.
+
+How it is built
+
+Script API only: @minecraft/server 2.11.0 and @minecraft/server-ui 2.3.0, both stable. Commands are real slash commands, so they show in the chat's command list. Data is stored in the world, so it comes with the world when you move it, and nothing is written outside the game. Tested on the official Bedrock Dedicated Server, in a world with no experiments and cheats off.
+
+Install
+
+Open the .mcaddon, then add the behaviour pack to your world, or put it in your server's behavior_packs folder and list it in world_behavior_packs.json. Needs Minecraft 1.21.100 or newer.
+
+Not affiliated with Mojang or Microsoft.

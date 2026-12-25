@@ -1,0 +1,27 @@
+Supported Minecraft versions: Bedrock 1.21.50+ including 26.x (1.26).
+
+Auto Fishing lets you fish AFK in Minecraft Bedrock. Hold a fishing rod, cast into water once, and the add-on takes over: catches, loot and XP are collected automatically while a visible bobber reels in and recasts itself after every catch.
+
+Features:
+
+- Cast once, then hands-free AFK fishing
+
+- Visible bobber that is pulled in and thrown back into the water after each catch, with a particle fishing line
+
+- Loot close to vanilla fishing: fish, junk and treasure (treasure only in open water)
+
+- Luck of the Sea, Lure, Unbreaking and Mending are respected
+
+- XP 1-6 per catch, rod durability decreases normally
+
+- Tap sneak while holding the fishing rod to toggle Auto Fishing on/off
+
+- No Beta APIs required
+
+How to use:
+
+1. Import the .mcaddon and enable BOTH the Behavior Pack and Resource Pack in your world (the Resource Pack is required so the bobber is visible).
+
+2. Hold a fishing rod and cast into water once.
+
+3. Stay within about 24 blocks of the bobber and keep holding the same rod. Loot goes to your inventory (overflow drops nearby).

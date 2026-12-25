@@ -1,0 +1,74 @@
+Apples In Trees
+
+A complete Minecraft Bedrock addon that adds naturally spawning apple trees, a unique custom trader, golden-apple trees, craftable saplings, placeable fruit blocks, and scripted growth mechanics designed for Bedrock 1.21.90+.
+
+Overview
+
+Apples In Trees brings organically integrated fruit mechanics into Minecraft: trees spawn across the world, a friendly trader offers unique deals, fruits grow through multiple visual stages, and players can harvest apples or collect entire fruit blocks for decoration. The addon combines feature rules, .mcstructure templates, and robust JS handlers to deliver a vanilla-friendly experience.
+
+Core Features
+
+- Natural tree generation: New apple_tree and apple_tree_grown structures spawn naturally via feature_rules and weighted_random_feature.
+
+- New Custom Mob: The Apple Wandering Trader, a friendly mob that spawns in plains biomes and offers unique, apple-themed trades.
+
+- Golden Apple Trees: Rare trees that yield golden apples targeted to mountain biomes using both mountain and mountains tags.
+
+- Placeable fruit blocks: Apple and golden-apple blocks (with block_placer) for decoration, storage and farming.
+
+- Craftable saplings: Recipes allow crafting apple_sapling and golden_apple_sapling (apple/golden_apple + oak sapling) so you can grow orchards.
+
+- Scripted growth system: JavaScript handlers manage random ticks, structure loading, fruit growth stages and drop cooldowns (e.g. appleintree:placer_de_estrutura, appleintree:growth_handler).
+
+- Three visual growth stages: Fruits visually progress from sprout mid ripe before they can be harvested.
+
+- Interactive harvesting: Right-click/tap to harvest ripe fruit; use shears to obtain the fruit block itself.
+
+The Apple Wandering Trader
+To complement the new apple economy, this addon introduces the Apple Wandering Trader. This custom mob brings the world to life, providing a way for players to buy and sell apple-related resources.
+
+Behavior & Spawning: Spawns naturally and randomly in plains biomes. He wanders the world like a standard trader but is designed as a simple and stable entity focused purely on trading, without complex villager AI like breeding or sleeping.
+
+Trading: Offers a custom trade table where players can sell apples, saplings, and wood for emeralds, or spend their emeralds on valuable items like Golden Apples.
+
+Items, Blocks & Recipes
+
+Items & blocks
+
+- appleintree:apple_block_item placeable apple block.
+
+- appleintree:golden_apple_block_item placeable golden-apple block.
+
+- appleintree:apple_sapling_item, appleintree:golden_apple_sapling_item saplings to plant trees.
+
+- appleintree:apple_wandering_spawn_egg spawn egg for the custom trader.
+
+Crafting
+
+- Shaped recipes: 8 apple + oak_sapling apple_sapling.
+
+- Shaped recipes: 8 golden_apple + oak_sapling golden_apple_sapling.
+
+Spawning & Biomes
+
+- Common apple trees: Spawn in forest, flower_forest, bee_habitat and plains via apple_tree_generation_rule with scatter_chance and jittered_grid.
+
+- Golden apple trees: Spawn in mountain biomes both legacy and modern tags (mountain and mountains).
+
+- Apple Wandering Trader: Spawns rarely in plains biomes, controlled by custom spawn_rules to ensure it's a special encounter.
+
+- Placement resilience: block_allowlist includes grass, dirt, moss, stone, gravel, and snow so trees can spawn on slopes and peaks (adjustment_radius helps find nearby flat spots).
+
+Growth & Harvesting Mechanics
+
+- Random-tick growth: JS handlers increment fruit growth state on random ticks until the maximum stage.
+
+- Harvest: Right-click/tap on ripe fruit to receive the item (minecraft:apple or minecraft:golden_apple). The fruit resets to stage 0.
+
+- Shears interaction: Using shears on a fruit block yields the corresponding block item instead of the fruit ideal for decoration.
+
+- Cooldowns & stability: Harvesting includes cooldown protections to avoid duplicate drops or abuse.
+
+Technical Implementation
+
+- Custom Entity: The appleintree:apple_wandering mob u

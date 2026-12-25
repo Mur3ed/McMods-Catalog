@@ -1,0 +1,91 @@
+Summary (CurseForge, max 256 characters)
+
+Powered quarries that dig to bedrock, plus ore-processing machines in three tiers, power networks, item pipes, storage crates with autocrafting, a reactor, powered gear and a Mining World. Built step by step, from iron plates to Deepcore alloy.
+
+Description
+
+Deepcore Quarry is a tech add-on for Minecraft Bedrock. Build powered quarries that dig all the way to bedrock, run your ore through a chain of machines for up to four times the ingots, and grow from a water turbine and a few iron plates into a reactor-powered factory with its own storage network.
+
+Full wiki, with every block, item and recipe: https://baseballr.github.io/Deepcore/
+
+Every player also gets the in-game Deepcore Guide Book on first join.
+
+Features
+
+Quarries
+
+- Three Quarry Controllers (Basic, Reinforced, Deepcore) dig a hole layer by layer, from just below the controller down to bedrock.
+
+- Set the dig area with Boundary Markers, up to 48 x 48 with Range Chips.
+
+- Upgrade chips: Speed, Efficiency, Range, Fortune, Silk Touch, Void Filter, Backfill, Magnet and Prospector (digs only ore, 8 times faster through stone).
+
+- A Geo Scanner counts the ore under it before you commit to a dig site.
+
+Machines and progression
+
+- A real tier ladder: Basic, Steel, Hardened and Deepcore casings, each crafted around the one below.
+
+- Plate Press, Gear Press, Wire Mill, Induction Smelter (alloys like Steel, Rose Gold and Hardened Steel), Electric Furnace, Assembler and more.
+
+- Ore processing: Crusher, Washer, Purifier and Sifter turn one ore into about four ingots, with byproducts and rare gems.
+
+- Steel and Deepcore machine upgrades add chip slots and factory lanes that work 3 or 5 stacks side by side.
+
+- Every machine opens a chest-style screen with an info tab and a chips tab.
+
+- Item Vacuum, Chunk Loader, Mob Repeller, Lava Pump and a Deepcore Crafting Table with a built-in recipe book.
+
+Power
+
+- Generators: Water Turbine, Fuel Generator, Solar Panel, Wind Turbine, Redstone Dynamo and Magma Generator.
+
+- The Core Reactor (up to 8,000 power a second) and the Induction Matrix (hundreds of millions of power stored).
+
+- Seven tiers of Battery Bank and six tiers of Power Cable.
+
+- A Power Meter and Power Meter Block that show what every network makes and uses.
+
+- Tesseracts send power and items to each other across dimensions.
+
+- Optional Power Converter that links to UtilityCraft's Dorios Energy, if you run both add-ons.
+
+Logistics and storage
+
+- Eight tiers of Item Pipes, set side by side with the Pipe Wrench, with Filter and Stock upgrades.
+
+- Deep Storage Crates holding up to 131,072 of one item, with the item shown on the front.
+
+- A Crate Network with Network Terminals, a Portable Terminal and the Deepcore Chest.
+
+- Network ordering: ask for 16 Steel Gears and the network works out the steps and runs your machines to make them.
+
+- Lava and water Tanks, plus Ender Tanks that share their contents by dye colour.
+
+Gear and worlds
+
+- Jetpack, Deepcore Drill (pickaxe, shovel and axe in one) and the four-piece Mining Suit with modules.
+
+- Chargepads that charge your gear, even wirelessly with Range Chips.
+
+- Teleporter Pads and the Robit, a little robot helper that follows you.
+
+- The Mining World: a dimension of its own with about twice the ores of the Overworld, reached through a Mining Portal you build.
+
+Requirements
+
+- Minecraft Bedrock 26.30 or newer (tested up to 26.60).
+
+- No experimental toggles needed.
+
+- Works in single player and on servers. On a server, every player needs the same version.
+
+Updating
+
+Updates keep your worlds safe: block and item IDs, pack UUIDs and saved machine data stay the same between versions, so you can drop a new version onto an existing world.
+
+Links
+
+- Wiki: https://baseballr.github.io/Deepcore/
+
+- Release notes and downloads: https://github.com/baseballr/Deepcore/releases

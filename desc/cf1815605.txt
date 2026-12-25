@@ -1,0 +1,107 @@
+Magic Reports
+
+Magic Reports is a complete reporting and feedback management system for Minecraft Bedrock servers, designed to give players an easy way to report rule-breaking users, submit bug reports, share feedback, and suggest improvements. With an interactive in-game menu, notification system, and dedicated administrator tools, server staff can manage community reports and player suggestions directly in-game.
+
+Reporting System
+
+Players can submit reports through an interactive menu, making it easy to report issues without having to use complicated commands.
+
+-
+
+Report players for rule violations.
+
+-
+
+Submit bug reports directly to the server staff.
+
+-
+
+Open the reporting menu by interacting with a dedicated NPC.
+
+-
+
+Use the /magic:report <player/bug> command to access reporting options.
+
+-
+
+All reports are handled through an organized in-game system.
+
+Feedback and Suggestions
+
+Give your community a direct way to communicate with server administrators through dedicated submission systems:
+
+-
+
+Feedbacks: Players can share opinions, experiences, and feedback using /magic:feedback.
+
+-
+
+Suggestions: Players can submit ideas and improvements for the server using /magic:suggest.
+
+These systems help administrators understand what the community thinks and collect ideas for future updates.
+
+Notification System
+
+Magic Reports includes a notification system to keep administrators informed about incoming reports and community submissions, helping staff stay up to date without constantly checking the management menu.
+
+Administrator Management
+
+A dedicated Admin Tag provides authorized staff members with access to report management features.
+
+Administrators can:
+
+-
+
+View submitted reports.
+
+-
+
+Read report details.
+
+-
+
+Delete reports when they have been handled.
+
+-
+
+Manage incoming reports through the in-game interface.
+
+-
+
+Access administrative features using the appropriate permissions.
+
+Configuration
+
+Magic Reports includes advanced configuration options, allowing server owners to customize different aspects of the addon to better suit their server.
+
+-
+
+Configure available system options.
+
+-
+
+Customize settings through config.js.
+
+-
+
+Adjust the addon to fit your server's management preferences.
+
+Commands and Entities
+
+The addon provides dedicated commands and entities for its reporting functionality:
+
+-
+
+/magic:report Opens the reporting system.
+
+-
+
+/magic:feedback Opens the feedback system.
+
+-
+
+/magic:suggest Opens the suggestions system.
+
+Designed for Minecraft Bedrock Servers
+
+Magic Reports provides an organized way to handle player reports, bug submissions, feedback, and suggestions, all within Minecraft itself. By combining interactive menus, administrator permissions, notifications, and configurable settings, it makes community management easier and more efficient for both players and server staff.

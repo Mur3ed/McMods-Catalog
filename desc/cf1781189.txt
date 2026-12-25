@@ -1,0 +1,67 @@
+The Original Herobrine Experience!
+
+Brings the legendary Alpha Minecraft creepypasta into Bedrock Edition. No cheesy boss bars or over-the-top mechanicsjust raw, atmospheric horror that makes you feel like you aren't playing alone ;)
+
+[GAMEPLAY]
+
+When you generate a new world with this addon enabled, normal survival proceeds as usual for the first 5 minutes. Shortly after, a message appears in the chat: "Herobrine joined the game."
+
+From that point on, the haunting begins:
+
+- The Summons: Herobrine will spawn within a short distance of players, usually alongside his classic summoning shrine. Dense, suffocating fog rolls in whenever he is near.
+
+- First Sightings: When you first catch a glimpse of him, he will turn, walk away into the distance, and vanish into thin air.
+
+- Stalking & Haunting: As you explore, he will peek from behind trees, stare from distant hilltops, disappear, or suddenly reappear right behind you. He will attack when you least expect it, accompanied by ambient noises.
+
+- World Anomalies: Keep an eye out for strange environmental signs left across your worldsand pyramids, 3x3 tunnels carved clean through mountains, and vertical shafts dug all the way down to bedrock (or even the void).
+
+[FEATURES]
+
+- Dynamic Stalking AI: Advanced entity behaviors that make Herobrine watch, approach, teleport, and vanish dynamically around players.
+
+- Classic Summoning Ritual: Build the iconic Herobrine altar using 9 Gold Blocks, 1 Netherrack, 4 Redstone Torches, and Fire (on top of the netherrack block).
+
+-
+
+- Warning: Manually summoning Herobrine in Survival mode will instantly aggravate him, resulting in a swift death for all nearby players.
+
+- Creative Tools: Includes a dedicated Herobrine Spawn Egg for testing, creative setups, or custom world building.
+
+- Atmospheric Fog & Audio: Custom visual fog effects and audio tracks that trigger based on proximity.
+
+- Multiplayer Support: Fully compatible with multiplayer worlds, letting you experience the haunting alongside your friends.
+
+[INSTALLATION & NOTES]
+
+- Ensure both the Behavior Pack and Resource Pack are enabled in your world settings.
+
+- NO Experimental Features are required to be enabled in your world options
+
+- Mountain tunnels stop at the edge of your loaded area. To see an extremely long one, raise the view distance in the world settings.
+
+[SPECIAL] (for addon testers)
+
+Following is the list for all the test commands for testing the entire addon:
+
+- /scriptevent horror:encounter first (first-type Herobrine + burnt trees, tunnels, altar; no chat messages)
+
+- /scriptevent horror:encounter stare
+
+- /scriptevent horror:encounter close
+
+- /scriptevent horror:pyramid small (or big)
+
+- /scriptevent horror:tunnel
+
+- /scriptevent horror:patch
+
+- /scriptevent horror:torch
+
+- /scriptevent horror:corrupt grove (or hamlet, glitch)
+
+- /summon horror:herobrine (or use the spawn egg; sword 50% of the time)
+
+- /kill @e[type=horror:herobrine] (clear him before starting another encounter; if it doesn't work, walk within 5 blocks)
+
+- /time set 0 /time set 9000 /time set 14000 (to test day, dusk and night fog)

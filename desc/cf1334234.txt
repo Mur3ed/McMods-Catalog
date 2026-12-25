@@ -1,0 +1,19 @@
+Tree Harvester is an addon which allows harvesting trees, warped trees and huge mushrooms instantly by chopping down one base block. This can be any part of the tree. There are checks in the addon to prevent accidental harvesting of houses made from logs to what leaves should decay.
+
+Harvesting only works while not crouching.
+
+- All trees, even custom ones can be harvested quickly by chopping down one block.
+- Leaves will decay quickly after harvesting a tree.
+- Warped trees, in the nether, can also be harvested quickly.
+- Huge mushrooms can also be harvested quickly
+- All axe types, even custom ones are supported
+- Checks to determine what is a tree and what isn't. No accidental destroying of houses.
+- When two types of trees are next to each other, only the leaves of the tree broken will decay.
+
+Configurable: (how do I configure?)
+
+Locate the folder in which the tree harvester addon is located in. (usually the com.mojang folder)
+
+It should look like this, then open the scripts folder and the main.js file
+
+There should be 5 configurable options at the top of the .js folder, which you can change easily to your liking:

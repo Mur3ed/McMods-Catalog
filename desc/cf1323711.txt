@@ -1,0 +1,23 @@
+Very small and useful commands.
+
+Run /nanocmds_help to display the in-game help menu.
+
+Best commands (not all of them):
+
+- /c: Clears items only from the hotbar.
+
+- /v: Toggles the night vision effect.
+
+- /s: Smarter alternative to the /gamemode command that remembers your last choice.
+
+Make your own commands:
+
+- /q <index: number>: Runs a user custom command.
+
+- /qs <index: number> [command: string]: Sets a user custom command. You can remove one by leaving the parameter 'command' unspecified..
+
+- /ql [index: number]: Logs a user custom command. You can list all entries by leaving the parameter 'index' unspecified.
+
+- /qxx: Clears all user custom commands.
+
+Installation instructions

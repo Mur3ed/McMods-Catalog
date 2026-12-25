@@ -1,0 +1,73 @@
+Infernal Mobs Bedrock Edition
+
+An authorized and independent Bedrock Edition port of AtomicStryker's Infernal Mobs, reimplemented from scratch in JavaScript using the stable Minecraft Bedrock Script API.
+
+Original project and authorization
+
+Infernal Mobs Bedrock Edition is an independent, unofficial and authorized Bedrock port of AtomicStryker's Infernal Mobs .
+
+The original Infernal Mobs mod and its design were created by AtomicStryker .
+
+AtomicStryker explicitly granted CesarDev permission to create and publish this independent Minecraft Bedrock Edition reimplementation as described in the original permission request.
+
+- Original project: AtomicStryker's Infernal Mobs on CurseForge
+
+- Original source repository: AtomicStryker's Minecraft Mods on GitHub
+
+- Original custom license: AtomicStryker's License / Copyright terms
+
+How this port differs from the original
+
+This project is not the original Java, Forge or NeoForge mod. It is an independent reimplementation written from scratch in JavaScript, JSON and other Minecraft Bedrock formats using the stable Bedrock Script API.
+
+The original Java source code was studied only as a behavioral reference for recreating the gameplay mechanics within Bedrock's technical limitations.
+
+No original Java source code, compiled binaries, textures, models, particles or other assets from the Java mod are included or redistributed in this project.
+
+All Bedrock code, configuration files, particles, interface systems, commands and other add-on resources were independently created for this project.
+
+The original gameplay concept and its 28 modifiers were recreated for Bedrock. Systems such as entity persistence, the HUD, custom commands, particles, combat targeting, configuration, multiplayer behavior and compatibility with other add-ons were independently implemented around Bedrock's APIs and technical limitations.
+
+License compliance
+
+The original Infernal Mobs project is distributed under AtomicStryker's custom license. This project acknowledges and respects AtomicStryker's ownership of the original Java mod.
+
+Because this Bedrock port does not contain or redistribute code, binaries, textures, models or other assets from the original Java project, the Bedrock implementation is distributed separately under its own custom license.
+
+AtomicStryker's authorization covers the creation and publication of the independent Bedrock Edition port described in the permission request. It does not transfer ownership of AtomicStryker's original work or grant third parties permission to redistribute it.
+
+Proof of permission
+
+AtomicStryker explicitly granted permission to create and publish this independent Minecraft Bedrock Edition port.
+
+Turn ordinary monsters into rare, unpredictable mini-bosses.
+
+Hostile creatures can spawn with multiple random modifiers, greatly increased health, unique names, a colored particle aura, bonus loot and special abilities that make every encounter different.
+
+All 28 modifiers are included, along with persistent mobs, tiered difficulty, a dedicated HUD, configurable generation, custom commands and compatibility with monsters from other add-ons.
+
+Main features
+
+- 28 functional modifiers based on the gameplay of the original Java mod.
+
+- Rare, Ultra and Infernal tiers with progressively more abilities.
+
+- Persistent infernal mobs: modifiers, health, generated names, cooldowns and special states survive chunk unloads and world reloads.
+
+- Generated names with stable prefixes and suffixes.
+
+- Dedicated HUD showing the mob's name, all modifiers, health bar and exact health.
+
+- Multicolor particle aura inspired by the classic Infernal Mobs appearance.
+
+- Bonus loot and experience based on the mob's strength.
+
+- Configurable rarity, health, damage, cooldowns, loot, XP, HUD and modifiers.
+
+- Custom player and administrator commands.
+
+- Multiplayer support with individual HUD preferences.
+
+- Compatibility with custom monsters from other Bedrock add-ons.
+
+- English and Spanish support: en_US

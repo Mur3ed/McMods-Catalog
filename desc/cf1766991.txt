@@ -1,0 +1,57 @@
+TimberPro: Universal Tree Capitator (Achievement Friendly)
+
+TimberPro is a lightweight, lag-free tree feller addon engineered for survival and Realms. Chop trees in seconds while keeping your worlds 100% achievement-compatible. Built with dynamic ID detection, it seamlessly supports vanilla trees and custom third-party addon trees right out of the box!
+
+How It Works
+
+- Toggle On: Sneak (Crouch) while holding any axe. Action-bar confirms: Tree Capitator: Activated.
+
+- Fell Tree: Break the bottom log of any natural tree to harvest wood and leaves.
+
+- Toggle Off: Stop sneaking or switch inventory slots (Tree Capitator: Disabled).
+
+Core Features
+
+1. Universal Addon Compatibility
+
+- Dynamic Suffix Identification: No hardcoded lists. Automatically detects any tool ending with _axe and wood blocks ending with _log, _stem, _wood, _hyphae, or _leaves.
+
+- Full Nether Support: Automatically breaks Crimson & Warped stems, Wart blocks, and embedded Shroomlights.
+
+- Custom Mod Friendly: Works instantly with custom axes and modded trees from other packs without configuration files.
+
+2. Smart Build Protection (Anti-Grief)
+
+- Leaves State Check: Inspects persistent_bit states. Player-placed leaves are completely ignored, keeping wooden houses and custom builds safe from accidental felling.
+
+- Nether Base Verification: Halts chain felling if stems are rooted on building materials (planks, stone, concrete) instead of natural terrain (Nylium, Netherrack, Dirt).
+
+- Instant Alerts: Triggers an action-bar alert ( Build Protected | Not a Natural Tree) and a note.bass sound when a non-natural structure is detected.
+
+3. Fair Durability & Vanilla Scaling
+
+- Logs-Only Wear: Axe durability drops only when breaking logs and stems. Leaves and wart blocks cost 0% durability.
+
+- Vanilla Unbreaking Support: Fully calculates standard unbreaking chances (1 / (Level + 1)) for Unbreaking I, II, and III.
+
+- Safe Tool Break: If durability reaches zero, the tool breaks naturally with vanilla sound effects and chain destruction safely halts.
+
+4. 26-Directional Branch Scanning
+
+- 3D 360 Traversal: Scans all 26 adjacent directions (orthogonal + diagonal), felling wide-canopy, twisted, and multi-branched trees cleanly.
+
+- Proximity Isolation Guard (2-Block): Automatically stops cutting if leaf canopies connect to an adjacent trunk within 2 blocks, preventing accidental chain destruction across dense forests.
+
+5. Zero-Lag Optimization
+
+- Tick-Based Processing: Spreads block destruction across game ticks (4 blocks/tick) to maintain steady 60 FPS and 20 TPS.
+
+- 400 Block Cap: Enforces a safe limit of 400 blocks per tree to protect against item-drop lag spikes and memory crashes.
+
+Compatibility & Notes
+
+- Achievements: 100% Achievement Friendly.
+
+- Multiplayer: Fully optimized for dedicated servers, LAN, and Realms.
+
+- Conflicts: Fully non-intrusive; safe to run alongside custom UI packs, furniture mods, and behavior packs.

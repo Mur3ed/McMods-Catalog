@@ -1,0 +1,69 @@
+VOLTRIM OPTIMIZATION FACTS
+
+A Culling-Based Optimization Replacement for LithiumReverse
+
+VOLTRIM OPTIMIZED
+
+A Minecraft Bedrock optimization pack focused on tightening existing culling and rendering rules to reduce unnecessary visual workload, improve rendering efficiency, and deliver smoother gameplay.
+
+PERFORMANCE PROFILES
+
+(LOW-END) - More aggressive culling, shorter rendering distances, and maximum focus on performance. Designed for older and weaker devices.
+
+(MID-END) - Less aggressive culling, better visibility, and a balance between performance and visual quality.
+
+(MAX-POTATO) - Most wildest aggressive culling, sacrifice mobs distance visibility for more performance every texture strip into potato.
+
+If you prioritize beautiful graphics, VOLTRIM may look visually simplified. If you prioritize smoother FPS and reduced rendering workload, VOLTRIM is designed for you.
+
+OPTIMIZATION FEATURES
+
+- Entity Occlusion Culling: Reduces rendering of entities hidden behind walls, floors, and solid blocks.
+
+- Container Render Limits: 7 blocks (LOW-END) / 10 blocks (MID-END).
+
+- Backface Culling: Reduces unnecessary rendering of surfaces facing away from the camera.
+
+- Smart Rendering: Focuses on reducing unnecessary rendering workload.
+
+- Entity Optimization: Targeted culling for Slimes, Magma Cubes, Camels, Sniffers, Frogs, Allays, and other supported entities.
+
+- Performance Focus: Aims to reduce rendering overhead and improve frame-time consistency.
+
+DEVICE RECOMMENDATIONS
+
+LOW-END
+
+- 7-block targeted container render limit
+
+- Most aggressive optimization profile
+
+- Recommended for older devices and 23 GB RAM devices
+
+MID-END
+
+- block targeted container render limit
+
+- More visibility with less aggressive culling
+
+- Recommended for 4 GB+ RAM devices
+
+MAX-POTATO
+
+- PRIORITY PERFORMANCE OVER VISUAL
+
+IMPORTANT
+
+- Visual appearance may be simplified due to aggressive culling.
+
+- Actual FPS improvements depend on device hardware and world complexity.
+
+- Culling should not intentionally disable gameplay mechanics such as AI, spawning, inventories, redstone, hopper transfers, or item drops.
+
+- Compatibility depends on Minecraft version and supported rendering features.
+
+VOLTRIM
+
+THE LITHIUMREVERSE OPTIMIZATION REPLACEMENT.
+
+Less unnecessary rendering. More focus on performance.

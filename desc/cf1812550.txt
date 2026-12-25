@@ -1,0 +1,97 @@
+# Structure Builder Sound Timelapse
+
+Turn your saved Minecraft structures into block-by-block building timelapses!
+
+Structure Builder is a Minecraft Bedrock Edition add-on that rebuilds structures saved with Structure Blocks. It places the saved blocks one at a time, with placement sounds and a camera that follows along, so you can record the whole construction as a timelapse. Made mainly for content creators who can't use a second account.
+
+## 1. Normal Timelapse
+
+Rebuild your saved structure with different placement patterns:
+
+- Layer Sweep: organized layer-by-layer building.
+
+- Clockwise Spiral: builds outward in a spiral.
+
+- Zigzag: a back-and-forth sequence.
+
+- Reverse mode: start from the full build and watch it disappear.
+
+Settings include adjustable build time (10600 seconds), structure rotation, placement sounds, particle effects, a natural rhythm option and camera options. Your settings are remembered between builds.
+
+## 2. POV & Natural Build
+
+- Natural Timelapse: a more human-like building order. Pick a category: House (complete), Tree / Organic (complete), General (beta), Statue / Pixel Art (beta), Tower (beta).
+
+- POV Tutorial Build: the camera moves to each block before it is placed, for a tutorial-style video. Pacing depends on camera movement, not a fixed time.
+
+## 3. Build Queue
+
+Line up several builds and run them one after another, each with its own structure, location, time and style. Great for villages, or for one large house built in parts.
+
+- Clear the area first, keep blocks that already match, or remove blocks that are not in the structure, so you can build in stages (for example, a tree trunk that stays while the leaves change colour).
+
+- A quick clean-up button to empty the queue.
+
+- Prepares the next build while the camera finishes, so there are no long dead pauses.
+
+## 4. Camera Paths
+
+Make your own camera route and have the camera follow it while the build runs.
+
+- One-tap waypoint tools appear in your hotbar, so you can place waypoints while looking at the build. A path line is drawn in the world.
+
+- Smooth or sharp curves, preview, undo last waypoint, and a clear-all-paths button.
+
+- Give each part of a queue its own camera path, with smooth hand-overs between builds.
+
+- Or run one camera path across the whole queue. The camera holds its position between builds, so you can cut the waiting time in your edit.
+
+- Custom camera field of view, so the timelapse view can match yours.
+
+- Cinematic, orbit and pull-back camera modes, plus an optional wide shot at the end.
+
+## 5. Replace Blocks & Undo
+
+Swap one block type for another inside a saved structure and place it in your world.
+
+- Pick the block to replace from a list, then search for the new block by typing part of its name (for example "brick").
+
+- Air is on the list too, to remove a block type.
+
+- Stairs, slabs, walls, fences, buttons and similar variants can be replaced together.
+
+- After each replacement the menu opens again, so you can keep replacing without selecting the structure again.
+
+- Undo Last Build restores the area from a backup taken before every build or replacement.
+
+## Structure Builder Wand
+
+- Opens the main menu.
+
+- Starts a build, pauses and resumes it, and cancels it.
+
+- Gives you a Structure Block from the menu.
+
+- An in-game "How to use" guide, plus a craftable guide item.
+
+## Placement Sounds
+
+Each block uses a placement sound that matches its material. Sounds carry across the build area, and newly placed blocks are louder so they are easy to hear in a timelapse.
+
+## Built For Real Builds
+
+- Beds, doors and other two-part blocks are placed correctly.
+
+- Hanging lanterns are placed last so they stay in place.
+
+- Lit Nether portals stay lit after a timelapse.
+
+- Saved entities (armor stands, paintings) can be restored, with an option to switch it off.
+
+## Recording-Friendly
+
+A small HUD button toggles the game interface for cleaner footage. Progress messages can also be switched off.
+
+## Requirements & Limitations
+
+- Minec

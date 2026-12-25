@@ -1,0 +1,47 @@
+Light the fuse and step back.
+
+The ground doesn't just vanish anymore. Grass, dirt and stone get thrown out of the crater, spinning end over end, smacking into the terrain, tipping over edges and finally rolling to a stop on their faces. For a few seconds, the aftermath of every explosion is something you actually watch.
+
+What it does
+
+When an explosion breaks blocks, Realistic Explosions launches a handful of those blocks as solid debris. Each piece is simulated as a real rigid body: it has its own speed and spin, collides with the world around it, and comes to rest wherever the physics puts it. After a few seconds the debris shrink away. Vanilla blocks and drops are untouched; the debris are a physical effect on top of the normal explosion.
+
+Features
+
+- Debris from the blast. Up to 12 pieces per explosion by default (6 to 18 in the settings), picked from the destroyed blocks, top layer first.
+
+- Thrown by the blast. Stronger explosions and blocks closer to the centre fly faster and farther, launched steeply upward like real ejecta.
+
+- Tumbling in all three directions. Every piece spins freely through the air, not just a flat yaw rotation.
+
+- Real collisions. Debris bounce, slide with friction, tip over edges and settle flat on one of their faces. They land on top of other resting debris instead of passing through them.
+
+- They look like what you blew up. Per-face textures for 863 block types: grass blocks keep their grass top, logs keep their rings. Impact sounds match the material.
+
+- Dust, not fog. A light dust cloud tinted to the colour of the destroyed blocks, plus a small puff and sound when debris hit the ground.
+
+- Optional debris damage. Flying debris hurt players and mobs they hit, and faster debris hit harder. Creative and spectator players are never hurt.
+
+- Cleans up after itself. Debris fade out after about 10 seconds (5 or 20 in the settings). A global limit keeps big TNT chains under control: late blasts spawn fewer pieces instead of deleting ones still in the air.
+
+- Settings menu. Operators type /corvora:explosions (then close the chat) to change debris amount, lifetime, dust, impact effects and damage. Settings are saved per world. Quick toggle: /corvora:explosions debris_damage true|false.
+
+- Stable Script API only. No experimental toggles needed.
+
+Why it's fun
+
+No two blasts look the same. Each one picks different blocks and throws them with different spins, so the crater you walk up to is always a little different. Blow up a hillside and watch the pieces bounce down the slope. Line up a TNT chain and the sky fills with tumbling blocks. Turn on debris damage, and standing next to a creeper becomes a much worse idea.
+
+Good to know
+
+- Debris are temporary. They don't drop items, don't place blocks, and don't change what the explosion itself destroys or drops.
+
+- Non-cube blocks (flowers, torches, rails, glass panes, doors and similar) don't become debris.
+
+- Debris don't push players or mobs around; with damage on, they hurt them instead.
+
+- On phones or busy Realms, pick Low debris amount. High is meant for strong PCs.
+
+- Requires Minecraft Bedrock 1.26.60 or newer. Enable both packs.
+
+Screenshots are taken in game with the add-on.

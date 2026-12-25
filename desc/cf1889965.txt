@@ -1,0 +1,23 @@
+BACKROOMS: LEVELS 020 + 37 (Minecraft Bedrock addon)
+
+Step out of reality and into the Backrooms. Every level is a huge generated region in the End dimension with its own look, fog, ambient sound, hazards and creatures. Find the exit, drop deeper, and try to stay sane.
+
+WHAT'S INSIDE
+21 levels: Level 0 (the Lobby) through Level 20, plus Level 37 (the Poolrooms). New in the latest update: Levels 1220 The Matrix, Infinite Apartments, Paradise, Futuristic Halls, Altered Topography, The Carrier, Desert and Oasis, The Abyss Inn and The Depot.
+Endless generation: levels are built around you as you explore. Every level has its own exits, usually far from where you arrive.
+Custom 3D decor: shelves, machines, pipes, plants, furniture and more are real blocks, not flat textures.
+Creatures: Smilers, Hounds, Faceless, Clumps, Deathmoths, M.E.G. workers, Bacteria and many more, plus custom mobs on the later levels (Blissful, Rimewalker, Imprint, Hatted Figure, Lingering Guest, Loader Bot...).
+Survival pressure: thirst with a water canteen (water on some levels is contaminated), low gravity on Level 16, darkness on Level 19, flooded passages and more.
+Exit guidance: a compass-style hint shows the direction and distance to the nearest exit.
+Translations: English, Russian, Ukrainian.
+
+HOW TO PLAY
+1. Install both packs (the .mcaddon contains the behavior and resource pack) and enable them on a world with experimental features / scripting as required by your game version.
+2. Start in Level 0 and look for the exit.
+3. Test commands: /scriptevent br:enter1 ... br:enter20, br:enter37, br:where, br:exit, br:tp_exit.
+
+REQUIREMENTS
+Minecraft Bedrock 1.21.100 or newer (tested on 1.21.121).
+
+NOTE
+Levels 9, 10, 11, 14, 16 and 18 may regenerate after an update. Please report bugs in the comments or issues.

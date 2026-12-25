@@ -1,0 +1,5 @@
+this addon automatically saves the death coordinates, shows a chat notification, and adds a waypoint to the locator bar so players can easily find their dropped items. The addon supports all dimensions (Overworld, Nether, End) with different waypoint colors per dimension, and includes automatic detection when a player reaches their death location. not for hardcore.
+
+How to use
+
+After you die, your death coordinates will be automatically saved and displayed via a message, and will add a visual to the location bar for easier navigation. The color of each waypoint in the locator bar will be different in each dimension, green for overworld, red for nether, purple for the end. If you die twice in the same dimension, 2 waypoints will appear in the locator bar with the same color.

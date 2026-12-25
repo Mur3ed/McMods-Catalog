@@ -1,0 +1,91 @@
+Floating Texts is a lightweight add-on that lets you place floating text anywhere in your world using a clean, easy-to-use in-game menu. It's built for people who just want good-looking floating labels and dynamic scoreboards without learning a complex system.
+
+What it does
+
+- Create floating texts right from the add-on's UI.
+
+- Edit any floating text after placing it.
+
+- Move floating texts to your current position or custom coordinates.
+
+- Delete floating texts safely from the menu.
+
+- Create dynamic scoreboards that automatically update based on in-game objectives.
+
+- Execute commands when players click on floating texts.
+
+- Supports multiline text using \n and colored text using formatting codes like e, 9, c, and l.
+
+Create New Floating Texts
+
+You can create texts using the "Text Creator" item in your hand or with the dedicated command:
+
+/floatingtext add "text you'd like"
+
+When creating a floating text, an actionbar notification and a sound will appear. You can also place texts directly on a block by right-clicking with the Creator.
+
+Normal Texts
+
+These are static floating texts that remain displayed in your world.
+
+They support multiline text using \n, colored text using formatting codes, and can be edited after placement through the editing menu.
+
+Scoreboard
+
+Floating Texts also supports dynamic scoreboards that automatically update based on an interval of 1 to 60 seconds.
+
+You can configure the objective, display mode (specific player, top players, or all participants), player, number of entries, sort order (ascending or descending), and line format using variables such as {rank}, {player}, {score}, and {objective}.
+
+You can also customize the title, header, footer, and colors for each part of the scoreboard.
+
+If the selected objective doesn't exist, the scoreboard will display "Objective not found".
+
+Colors
+
+Floating Texts supports Minecraft formatting codes such as e, 9, c, and l.
+
+You can also use color names or section codes, for example: red, blue, sectionc, and section9.
+
+Edit and Move
+
+You can open the editing menu by interacting with an existing floating text using the "Text Editor" item.
+
+From here, you can edit the text, change its position by entering custom coordinates (X Y Z), configure click commands, or delete it safely.
+
+Click Commands
+
+All floating texts can execute commands when clicked.
+
+You can enable command execution on right-click, left-click, or both. You can also configure a sequence of commands, with one command per line separated by \n.
+
+Commands are executed as the player who clicked the floating text.
+
+- Right-click: Interaction.
+
+- Left-click: Attack (damage is cancelled).
+
+Built to stay simple
+
+Despite its additional features, Floating Texts is designed to remain easy to use. Open the menu, create your text or scoreboard, customize it, and place it wherever you want.
+
+Made for map makers, server owners, and developers
+
+Good for:
+
+- Welcome signs and spawn labels.
+
+- Map titles and credits.
+
+- Area names, rules, and information points.
+
+- Decorative text in builds and lobbies / server hubs.
+
+- Dynamic server statistics and leaderboards.
+
+- Interactive menus and command shortcuts.
+
+Here's an example I made...
+
+Important
+
+Only operators can use the add-on's commands and items.

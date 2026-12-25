@@ -1,0 +1,89 @@
+Network Chest
+
+-----One shared, unlimited storage network for Minecraft Bedrock.-----
+
+Craft a Network Chest, place it anywhere and deposit your items. Everything you store goes into one big network, and you can search, browse and withdraw from any Network Chest in your world. No more running back to your storage room.
+
+What's new in 1.3
+
+- Grid screen (Experimental). A chest-style screen to browse and use your storage. See the section below.
+
+- All items view. One combined list of every chest you can use, in the chest menu and in the Network Remote.
+
+- Better stock alerts. Type any part of an item name (add-on items too), pick from a list if several match, or use the item in your hand. The minimum accepts 128, 2 stacks or 1.5k.
+
+- Spanish translation and a new guidebook chapter for the grid.
+
+- Shorter, clearer messages.
+
+Features
+
+- Unlimited shared storage. Every Network Chest is a door into the same network.
+
+- Grid screen (Experimental). Browse and use your storage in a familiar chest-style screen with pages, sort, search and categories.
+
+- Browse the whole network by player. Pick a player to see only their chests, or view all chests, with name, location and item count.
+
+- All items. See everything from every chest you can use as one list.
+
+- Find item. Search every chest at once by item name.
+
+- Where is it? Tap a result to track the chest with an on-screen arrow, distance and a particle beam.
+
+- Search, sort and categories in every list, plus favorites that pin your most-used items to the top, and Go to page to jump straight to any page.
+
+- Deposit options. Deposit everything, deposit everything except your hotbar, or Quick-Stack (only item types the chest already holds).
+
+- Network Remote. Browse, find and deposit from anywhere without opening a chest.
+
+- Presets & Restock. Save your hotbar or inventory as a preset, then top it up from the whole network in one tap.
+
+- Stock alerts. Get a message when an item runs low, or when a chest is nearly full. Alerts wait for you if you were offline.
+
+- Hopper support. Hoppers pointing into the chest deposit automatically. Turn on hopper output to push items into a hopper below the chest, with a multi-item filter (comma-separated) in "only these" or "everything except these" mode.
+
+- Auto-sort chests. Choose which item categories a chest accepts from hoppers. Other items are sent to your chest that does.
+
+- History log of recent deposits and withdrawals for each chest.
+
+- Lock and trust. Lock a chest so only you and the friends you trust can open it.
+
+- Rename any chest by tapping it with a renamed Name Tag, or from the menu.
+
+- Manage my chests. Rename, move contents between chests, or remove empty ones.
+
+- Network Admin menu for operators (or players with the ns_admin tag): overview, all chests, item totals, item limit, lock, transfer ownership.
+
+- Built-in guidebook. Every player gets a Network Storage Guide book the first time they join a world.
+
+- Multiplayer safe. Locks are checked again at the moment you withdraw or deposit.
+
+Crafting
+
+Network Chest: Iron Ingots in a ring (7) with a Redstone Torch on top in the middle:
+
+Network Remote: Redstone Torch in the top middle, Netherite Ingots in the middle column (2), and Diamonds on both sides (4).
+
+Quick start
+
+1. Craft and place a Network Chest.
+
+2. Tap (right-click) it to open the menu. Sneak and tap to place blocks against it instead.
+
+3. Choose Deposit here, pick an item, then choose how many to store.
+
+4. Open any other Network Chest later and use Browse network, All items or Find item to take items back out.
+
+Grid screen (Experimental)
+
+The grid screen is new and still being tested, so please try it and tell me what you find. The normal menus work exactly as before.
+
+How to open it
+
+1. Tap a Network Chest and choose Grid screen (Experimental).
+
+2. Tap the chest again to open the grid. Stay within 6 blocks. If you don't open it within 30 seconds, it closes by itself.
+
+How to use it
+
+- Take: tap an item. There is one slot p

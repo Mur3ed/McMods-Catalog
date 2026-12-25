@@ -1,0 +1,48 @@
+---English version---
+_____________________________________________________________________________________________________________________
+I've introduced an online shopping feature to Minecraft.
+A scoreboard called "balance" tracks users' balances, and if they have sufficient funds, they can purchase items online, anywhere in the world, at any time.
+
+However, this system does not allow users in the world to freely sell items; only users with OP privileges (e.g., server administrators) can sell items.
+Also, when I say "selling," it doesn't mean that items move from one place to another like in the real world; rather, items are created out of the void, and items never go out of stock, no matter how many users buy them.
+Also, the money paid by users does not transfer to the OP user.
+In other words, this is a transaction that is completed solely on the buyer's side, with no benefits or disadvantages for users selling items.
+
+Creating a Form
+1. Users with OP privileges can launch a form for creating a shopping form by right-clicking while holding a book in their right hand.
+First, you must specify four pieces of information: the "item to invoke the shopping form (details below)," "header name," "currency name," and "number of items to sell."
+Once you've completed the above steps, press the "Next" button.
+You will then be taken to the next form.
+
+*The header name is the name you give to the shopping form; by default, it is set to Online Shop.
+*The currency name is the name of the unit of currency used when shopping on that form (i.e., the value registered in the scoreboard named "balance").
+In short, it's the equivalent of yen or dollars.
+The default name is "G".
+*Regarding the number of each type of item you're selling, for example, if you want to sell four items - Netherite Sword, Netherite Axe, Netherite Pickaxe, and Netherite Shovel - the number should be 4.
+
+2In the form you'll be redirected to, specify the item name, item ID, and price of the item you want to sell.
+Once you've completed the above steps, press the "Create a form" button.
+If there are no problems with the information you entered, the form will be created successfully, and users will be able to actually purchase items on that form.
+The form information you create will be retained even if you reload the add-on.
+
+*When entering the name of an item, it's recommended that you enter the price as well as the name.
+For example, if you want to sell a Netherite Sword, you would enter "Netherite Sword 1000G."
+If you don't enter this, users using the shopping form won't know the price per item.
+*Please be careful not to make typos when entering the item ID.
+If you make a mistake, you won't be able to create the form and will have to re-enter everything, which can be quite a hassle.
+Also, when looking up item IDs, I think an add-on I created previously called "Convenient Functions" will be very useful, so please feel free to use it if you'd like.
+
+Initializing a Form
+Right-clicking while holding gunpowder in your right hand will initialize the form you created.
+
+Purchasing an Item
+1. The user can launch the shopping form created by the OP by right-clicking while holding the item specified by the OP in their right hand.
+2. Clicking the button with the name of the item they want to purchase will take them to the quantity selection screen.
+3. On this screen, they can specify the number of items they want to purchase.
+Once they're done, they press the button labeled "Go to Payment Screen."
+4. This will launch a confirmation screen listing the name of the item they want to purchase, the quantity, and the total price.
+Press the "Pay" button to complete the purchase of the item.
+
+*The item specified by the OP is the one specified by the OP when creating the shopping form, and by default is emeralds.
+When creating the form, there is an option called "Item to call up shopping form".
+If another user has the item corresponding to the ID entered there, they can launch the shopping for

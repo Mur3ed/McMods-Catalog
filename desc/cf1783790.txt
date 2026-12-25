@@ -1,0 +1,110 @@
+Divine Sentences
+
+Heaven watches every life you take.
+
+Bedrock Edition 26.50 Script API addon Behavior Pack + Resource Pack Singleplayer & Multiplayer
+
+What is Divine Sentences?
+
+Divine Sentences adds a karma system to Minecraft. Every innocent creature you kill fills a Sin bar on your screen. Fill it completely and the sky itself tears open: one of the six Archangels descends to pass sentence on you.
+
+Fight monsters to cleanse your soul, spare the innocent, or face divine judgment. The choice is yours.
+
+Features
+
+- Sin bar HUD that reacts to how cruel your kills are
+
+- 6 unique Archangels, each with its own look, particles, sounds and powers
+
+- New: Abadom hurls giant spears of violet energy and Lucifer dashes along a route he marks in the air
+
+- A cinematic judgment: giant rift in the sky, slow descent, trumpets and a hymn that grows louder as sin rises
+
+- Per-player karma: works in multiplayer, each player has their own bar
+
+- Cleanse your sin by killing hostile mobs, including mobs added by future game updates
+
+- Craftable Divine Guide book with a hand-made book-style menu that explains everything in game (English / Portuguese)
+
+- Works in the Overworld, Nether and End
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft (double-click on Windows, "Open with Minecraft" on mobile). It imports both packs automatically.
+
+- Create or edit a world, then go to Behavior Packs and Resource Packs and activate Divine Sentences in both.
+
+- Join the world. You receive a Divine Guide the first time you enter.
+
+Requirements: Minecraft Bedrock 26.50. Both the Behavior Pack and the Resource Pack must be active. If the Divine Guide menu or the Sin bar do not show up, make sure both packs are enabled and, if your version still asks for it, turn on Beta APIs in the world's Experiments.
+
+The Divine Guide
+
+A light-yellow book that opens a custom book-shaped menu with a quick summary of how the addon works.
+
+- How to get it: you receive one automatically the first time you join a world, or craft it: 1 Book + 1 Gold Nugget (shapeless).
+
+- How to use it: use the item (right-click on PC, tap on mobile) with it in your hand. Use the buttons at the bottom to turn pages, switch language (EN / PT) or close.
+
+- It also shows in the creative inventory (Items tab) and can be given with /give @s pa:divine_guide.
+
+How it works
+
+1. The Sin bar
+
+Killing peaceful or friendly creatures fills your Sin bar (0 to 10). The cuter and more helpful the victim, the worse the sin:
+
+Victim
+Sin added
+
+Fish, tadpoles
+0.1
+
+Squid, bats
+0.2
+
+Chickens, rabbits
+0.25
+
+Bees
+0.3
+
+Wolves (only if tamed)
+1.5
+
+Cows, sheep, pigs, goats, mooshrooms, snow golems
+0.5
+
+Horses, donkeys, mules, llamas, camels, striders, polar bears, copper golems
+0.8
+
+Cats, ocelots, parrots, foxes, axolotls, turtles, pandas, frogs, sniffers, allays, armadillos, dolphins, happy ghasts
+1.0
+
+Iron golems
+1.5
+
+Villagers, wandering traders
+2.5
+
+Modifiers: baby animals count 3x. Tamed pets add +1 extra.
+
+The bar warns you as it climbs: around 5 you feel a gaze upon you, near 8 the heavens stir and close to 9.5 the sky is about to open. A faint hymn grows louder as your sin rises.
+
+2. Cleansing your soul
+
+Killing hostile mobs (zombies, skeletons, creepers, spiders, witches, pillagers, Wardens, Withers, the Ender Dragon and more) removes 1 point of Sin per kill. Monsters added in future updates are detected automatically through the game's monster family.
+
+3. The Judgment
+
+- The sky opens. When the bar reaches 10, a giant rift of light opens above you.
+
+- The descent (~17 seconds). You are held in place while the camera follows the Archangel slowly coming down, with trumpets and the angel's own theme.
+
+- The hunt. "There is nowhere to run." The Archangel comes after you and passes sentence. It tears through blocks in its path. Abadom and Lucifer open with their own attack patterns first (see below).
+
+- Redemption. If you die during the judgment your soul is purified and your Sin goes back to 0.
+
+No

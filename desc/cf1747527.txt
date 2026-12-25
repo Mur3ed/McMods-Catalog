@@ -1,0 +1,55 @@
+Tornado Simulator
+
+Living supercells. Real chase gear. A storm that remembers you survived it.
+
+TORNADO SIMULATOR Version 8.1.0
+
+Living Supercells & Storm Command Update
+
+Tornado Simulator isn't a spawn-a-funnel toy. It's a full severe-weather simulation built on Minecraft Bedrock's modern Script API storms that organize, intensify, and decide for themselves whether to drop a tornado, a complete field kit for chasing them, and a warning system that treats your survival like it actually matters.
+
+This is the biggest update the addon has ever shipped.
+
+WHAT'S NEW IN 8.0 8.1
+
+Living Supercells
+
+Storms are no longer scripted events they're simulated organisms. Every supercell runs through a real lifecycle: ORGANIZING SUPERCELL MESOCYCLONE TORNADIC (cycling or OCCLUDING) DECAY and whether it ever drops a tornado is decided by an honest, hidden probability roll weighted against real instability and shear, not a scripted certainty. A wall cloud visibly lowers as the mesocyclone tightens. When the roll favors it, the director hands off into a true tornado sequence descent, touchdown, the whole event and the parent cloud keeps tracking it the entire time.
+
+Cells broadcast their own TORNADO WATCH and TORNADO WARNING messages as they cross real odds thresholds, sound every siren within 900 blocks, and can cycle through multiple tornadoes before finally decaying. This is weather with a mind of its own.
+
+Storm Forecast Map
+
+Craft it, hold it, open it: a radar-style command console showing every tracked storm and developing supercell in the dimension bearing, distance, verdict, and a running WATCH/WARNING status redesigned with a bordered radar frame, color-graded threat markers, and custom icon buttons so it actually looks like the centerpiece instrument it is.
+
+Storm Compass
+
+A menu can't move in 3D. So this doesn't use one. Hold the Forecast Map and a holographic particle ring blooms around you north marked in red, a live radar sweep, EF-colored chevrons rising toward every tracked storm, flaring to a white strobe the instant one turns toward you. It's a compass that feels like it's actually reading the sky.
+
+A Real Sky
+
+The cloud system was rebuilt from nothing: a decoupled spatial-grid simulation feeding four-pass render entities anvil, deck, wall, and internal lightning flash with boiling, phase-shifted lobes, counter-rotating layers, distance-LOD impostor puffs for clouds too far to render in full, shedding scud, and delayed thunder that actually arrives late. A lite rendering mode keeps it running on weaker devices.
+
+Multi-Vortex Destruction
+
+EF4+ tornadoes can now spin true satellite sub-vortices each one an independent source of destruction, not a visual trick layered on top.
+
+Weather Radio Now a Real EAS-Style Alert
+
+The Weather Radio always gave you a live distance-and-ETA readout. Now it interrupts itself: a distinct attention tone and bulletin cut in the instant a storm reaches WATCH, a sharper two-pulse alert for WARNING, and a clear all-clear tone when the danger passes a genuine emergency broadcast experience, not just ambient beeping.
+
+Storm Tracker, With Feel
+
+Every use now has weight. Cycling your lock gives an audible, pitch-shifted click; pulling up your storm log plays a page-turn. Small, but the device finally feels like a real instrument in your hands instead of a silent menu.
+
+Make It Yours
+
+A full Settings menu still controls the server-wide experience destruction, damage, difficulty, every visual and audio toggle. But now there's also My Settings: a personal layer every player controls independently your own HUD tracker, camera shake, announcer voice, thunder, the eerie pre-touchdown calm, the Storm Compass hologram, and Weather Radio alerts your preferences, without touching anyone else's experience.
+
+Supercells, From the Menu
+
+No Forecast Map in hand? The main menu now has its own Supercells panel the same live readout, one tap away.
+
+THE CORE EXPERIENCE
+
+- EF0 to EF5, with a destruction model that scales wind 

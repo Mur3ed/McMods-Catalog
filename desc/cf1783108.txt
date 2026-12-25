@@ -1,0 +1,29 @@
+What it does
+SepWorks Keep Inventory lets you keep everything in your inventory when you die, with one simple command. Turn it on before a risky trip and your items stay with you after death instead of dropping on the ground. Turn it off again whenever you want normal death drops back.
+Features
+
+- Simple on/off toggle for keep inventory, using the custom command sepworks:keepinventory on or sepworks:keepinventory off.
+
+- No vanilla cheats needed: the command is registered with cheats not required, so it does not switch your world to cheat mode.
+
+- Achievement-friendly by design: the original pack is built to keep inventory without disabling achievement progress.
+
+- Lightweight, standalone script pack: one behaviour pack, one script, no extra packs, menus, or dependencies to install.
+How to use
+
+- Add SepWorks Keep Inventory to your world as a behaviour pack and start the world.
+
+- Make sure you have operator (admin) permission in that world only an operator can run the toggle command.
+
+- Type sepworks:keepinventory on to keep your inventory after death, or sepworks:keepinventory off to return to normal drops.
+
+- A chat message confirms whether keep inventory has been enabled or disabled.
+
+- Use this pack on its own as a script pack, as the original author designed it to run alone rather than combined with other script packs.
+Compatibility
+
+- Works with Minecraft Bedrock 26.50 and 26.40.
+
+- Requires operator (admin) permission to run the toggle command.
+
+- No experimental toggles or Beta APIs required; it uses stable script APIs.

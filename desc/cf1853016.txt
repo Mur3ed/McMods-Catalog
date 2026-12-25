@@ -1,0 +1,71 @@
+Orbital Bow Mod by Hamzah
+
+Bring the Orbital Railgun's Starfall Bow to Minecraft Bedrock. Everything in this addon is made from scratch: the models, textures, sounds, particles and scripts.
+
+How it plays
+
+- Craft the Starfall Bow and a Starfall Arrow.
+
+- Draw the bow fully. A cyan blast ring appears on the ground where you aim.
+
+- Release. When the arrow lands, a targeting beam and rune rings open in the sky and the sky turns black.
+
+- A solar system appears: a glowing sun, eight orbit rings, and the planets circling it, including Earth with its moon.
+
+- The planets drop one by one from their orbits as fireballs with long tails, from Mercury to Neptune.
+
+- The sun falls last and detonates in a huge blast with shockwaves, a crater and a mushroom cloud.
+
+Features
+
+- 2D Starfall Bow held in the hand, with a draw animation
+
+- Planets with their own procedural textures
+
+- Layered effects: comet tails, shock rings, embers, sky lightning, camera shake and a flash
+
+- Custom sounds, an "obliterated by an Orbital Strike" death message, and a countdown on the action bar
+
+- Terrain modes: Safe, Crater and Obliterate
+
+- Settings menu: crouch and use the bow, type !orbital, or run /scriptevent hob:menu
+
+- Strike radius and duration
+
+- Cooldown
+
+- Effect quality
+
+- Damage to players
+
+- Spare the owner
+
+- Mob pull
+
+- Screen shake
+
+- Flash
+
+- Fog
+
+- Titles
+
+- Commands: /scriptevent hob:give, hob:strike, hob:cancel
+
+Crafting
+
+- Starfall Bow: amethyst shard, netherite ingot, nether star and a bow.
+
+- Starfall Arrow: 4 arrows, an amethyst shard and glowstone dust, which gives 4 arrows.
+
+Requirements
+
+- Minecraft Bedrock 1.21.90 or newer
+
+- Enable Beta APIs / Script API in the world settings
+
+- Install both packs (the .mcaddon adds the behavior and resource pack together) and activate them in the world
+
+Notes
+
+Large strikes destroy terrain in Crater and Obliterate modes, so use Safe mode if you don't want that. Lower the effect quality in the menu on slow devices.

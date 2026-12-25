@@ -1,0 +1,26 @@
+Anti-Xray Obfuscator (Free) Minecraft Bedrock
+
+Protect your Minecraft Bedrock server, Realm, or survival world from X-Ray texture packs and clients in real time no Beta APIs required!
+
+Features
+
+- Ore Obfuscation (Hide Mode): Automatically disguises buried valuable ores (Diamond, Emerald, Gold, Ancient Debris) as Stone, Deepslate, or Netherrack while underground (Y <= 64).
+
+- Decoy Ores (Anti-Xray Pollution): Places temporary fake ores deep inside solid stone/deepslate so X-Ray users see ores everywhere and cannot tell real ores apart.
+
+- No Visual Flash: Decoy ores are only generated 2+ blocks deep and are cleaned up before you reach them; real ores are restored instantly as you mine toward them.
+
+- Lightweight & Deterministic: Uses a fast tick-budgeted scanner with caching to keep server TPS smooth.
+
+Installation
+
+- Download and import Anti-Xray-Free.mcpack.
+
+- Enable Anti-Xray Free (Bedrock) under Behavior Packs in your world or server settings.
+
+- No experimental toggles are required.
+
+Owner / OP Verification
+
+When joining the world, OPs automatically receive a welcome message confirming the protection is active. You can also check status anytime in chat or server console with:
+/scriptevent ax:status

@@ -1,0 +1,109 @@
+Saturation and Regeneration like Java Edition
+
+Java-style fast saturation-based healing + visible saturation bar on hunger drumsticks.
+
+No cheats Achievements not disabled Multiplayer compatible
+
+What does this addon do?
+
+In Minecraft Java Edition, when your hunger bar is full and you have saturation, you heal very quickly. This mechanic does not exist in Bedrock: you only regenerate 1 every 4 seconds.
+
+Java Regeneration brings this mechanic to Bedrock and also shows you how much saturation you have, directly on your hunger bar drumsticks.
+
+Bedrock Vanilla
+
+Java Regeneration + Saturation
+
+Regeneration identical to Java
+
+ConditionEffect
+
+Hunger at 20 and saturation above 0Fast healing: heals according to your saturation every 0.5 s (up to 1 every 0.5 s)
+
+Hunger at 18 or 19Normal slow regeneration: 1 HP every 4 seconds
+
+Hunger below 18No natural regeneration
+
+- The more saturation your food provides, the faster and longer you heal.
+
+- Drumsticks stay full while you have saturation: they only decrease when it runs out.
+
+- Sweet berries and dried kelp use Java's saturation values.
+
+- Enchanted golden apples grant Regeneration II for 20 s, just like in Java.
+
+Visible saturation on hunger drumsticks
+
+A colored outline appears over each drumstick depending on your saturation: half a drumstick or a full drumstick. This lets you see at a glance how long your food will last.
+
+- RGB LED strip effect: a rainbow travels across all 10 drumsticks from one end to the other.
+
+- Compatible with classic and mobile/touch interface layouts.
+
+Command: /sv:regeneration
+
+Enables or disables the saturation display on the drumsticks.
+
+CommandResult
+
+/sv:regenerationToggles between enabled and disabled
+
+/sv:regeneration onEnables the drumstick display
+
+/sv:regeneration offDisables only the drumstick display
+
+- Cheats do not need to be enabled: any player can use it.
+
+- Does not disable achievements: your world can still earn them.
+
+- Each player chooses their own settings: on a server, your settings do not affect others.
+
+- Your choice is saved in the world. The display is enabled by default.
+
+What is the purpose of disabling it?
+
+The drumstick display sends its data through the actionbar. If you use another addon that also uses this channel to carry data for its own interface, run /sv:regeneration off: this addon will stop sending data and will not overwrite the other addon's data. Only the saturation outline on the drumsticks disappears: Java-style regeneration and saturation continue working exactly the same.
+
+Multiplayer
+
+- Each player has their own regeneration and display settings.
+
+- Optimized: data is only sent when something changes.
+
+- On servers, activate both packs (Behavior and Resource) in the world and mark the Resource Pack as required.
+
+Installation
+
+- Download the .mcaddon file and open it: Minecraft will import both packs.
+
+- Create or edit your world and activate both packs: Java Regeneration (Behavior) and (Resources).
+
+- Join and play! There is nothing to configure.
+
+To remove it: deactivate both packs from the world. Everything returns to normal Bedrock regeneration without commands or settings.
+
+Compatibility
+
+- Minecraft Bedrock 1.21.100 or higher, up to the latest version (26.70).
+
+- Windows, mobile, and servers. (Consoles may not support the custom interface Resource Pack).
+
+- No experiments or cheats required.
+
+Versions before 1.21.100 are not supported: the hunger and saturation functions from the Script API are not available in the stable version.
+
+Frequently asked questions
+
+Does it disable achievements?
+
+No. It only uses the stable Script API, and the command does not require cheats.
+
+Why does my saturation last so long?
+
+Just like in Java: saturation only decreases through exhaustion (running, jumping, mining, fighting). Walking or standing still uses almost none.
+
+Does it change hunger or damage?
+
+No. The addon does not modify the exhaustion caused by each action; it only adds fast healing and the saturation display.
+
+I

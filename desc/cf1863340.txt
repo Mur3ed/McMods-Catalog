@@ -1,0 +1,51 @@
+Furnace X2 X3 Double & Triple Your Smelting
+
+Furnace X2 X3 adds two custom furnaces to Minecraft Bedrock that multiply every smelted item: Furnace X2 doubles the output and Furnace X3 triples it. Smelt ores, raw food, kelp anything a furnace can smelt and get more out of every item and every piece of fuel.
+
+Features
+
+- Furnace X2 every smelted item comes out doubled.
+
+- Furnace X3 every smelted item comes out tripled.
+
+- Hopper support hoppers feed items and fuel in and pull finished items out, including hopper minecarts.
+
+- XP payout smelted items pay out experience, like a vanilla furnace.
+
+- Custom furnace UI with an animated fire, a progress arrow and animated furnace icons.
+
+- Stable Script API, no experiments needed. Achievements stay on.
+
+- Singleplayer and multiplayer/server support.
+
+Recipes
+
+Furnace X2 (crafting table): 2 Pale Oak Logs + 2 Blast Furnaces + 2 Pale Oak Trapdoors + 1 Iron Block + 2 Resin Clumps.
+
+Furnace X3 (crafting table): 4 Gold Blocks + 4 Gold Ingots + 1 Furnace X2.
+
+Commands
+
+- /senjacraft:furnace_x2 give one Furnace X2 block.
+
+- /senjacraft:furnace_x3 give one Furnace X3 block.
+
+No cheats required; anyone can run them.
+
+How to use
+
+- Import Furnace_X2_X3_v1.0.0.mcaddon.
+
+- Activate both the Behavior Pack and Resource Pack in the world.
+
+- Craft a Furnace X2, place it, and smelt or run the give command above.
+
+Requirements
+
+- Minecraft Bedrock 26.40+
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json. Needs Minecraft Bedrock 26.40 or newer.
+
+Not affiliated with Mojang or Microsoft.

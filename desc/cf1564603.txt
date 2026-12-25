@@ -1,0 +1,73 @@
+Hello everyone! I'm a Minecraft + BEN10 enthusiast from China. This is a BEN10 addon for Minecraft Bedrock Edition (International) version 1.26.21 that I spent 3 months making. Currently, there are 12 transformable alien heroes: Heatblast, Diamondhead, Ghostfreak, Cannonbolt, Way Big, XLR8, Grey Matter, Stinkfly, Upgrade, Ripjaws, Four Arms, and Ditto.
+
+It is currently in v0.45 beta and has many bugs, but feel free to try it out.
+
+There is other content as well, such as: Ascalon, the Mark-15 Plumber Pistol.
+
+Many features require form execution, but in this version I haven't translated the forms into English yet.
+
+---
+
+HOW TO PLAY
+
+After entering the game, you will receive a Summoner. Use it, and an Omnitrix will fall from the sky. Walk over to it, wait for the storage to open, and you can put it on directly. You will then receive a transformation item.
+
+Controls:
+
+- Right-click to open the next level of operation and switch hero selection.
+
+- Sneak + Right-click to open the form UI.
+
+The form UI has 4 options:
+
+1. Switch to the next row of heroes.
+
+2. DNA Scan Mode.
+
+3. Calibration.
+
+4. Enter command password.
+
+Option 1 is used to switch the hero arrangement that you can cycle through with a normal (non-sneaking) right-click. One arrangement contains 10 hero choices.
+
+Option 2, when clicked, will scan unknown creatures around you. Due to the lore, all vanilla Minecraft creatures are not in the Omnitrix, so all creatures can be scanned for DNA. The transformation operation is linked to Option 1. When you click four times and the screen displays "Stored Unknown DNA," pressing right-click in a non-sneaking state will enter a brand-new selection arrangement. In this arrangement, after you enter the next level, right-clicking again will open a dedicated form UI for storing dynamic DNA forms. Click on them to select and transform.
+
+Option 3 is not yet implemented; only the text has been created.
+
+Option 4 is a menu; you can explore it yourself.
+
+---
+
+BASIC TRANSFORMATION OPERATION
+
+Use the "Open Panel" item to select your hero arrangement, then right-click to enter the transformation selection operation. After choosing the hero you want to transform into, Sneak + Right-click to confirm. You can then right-click again to transform into the alien hero you selected.
+
+Note: If you accidentally select something you don't want to transform into or make a mistake, you can quickly sneak twice to return to the previous operation.
+
+---
+
+CURRENTLY COMPLETED DNA TRANSFORMATION: Iron Golem.
+
+Only by selecting the Iron Golem DNA can you transform.
+
+Since this is a beta version, your transformation time is only 60 seconds, after which there will be a 30-second cooldown.
+
+---
+
+INTRODUCTION: ASCALON
+
+This is an extremely powerful divine sword. Even without awakening, it possesses damage far exceeding vanilla weapons. After awakening, its base damage reaches 55 points, and it comes with a high-level Strength buff. One swing can almost kill any vanilla Minecraft creature! Of course, it has more than just base damage functions.
+
+When you Sneak + Right-click, you can open Ascalon's operation panel:
+
+- Option 1: Teleportation. In this interface, you can store your current coordinates or input unknown coordinates for teleportation. After the operation is complete, a portal will open. Left-click to attack the portal to teleport to the target location.
+
+- Option 2: Select the laser damage function. After selecting it, a non-sneaking right-click will shoot a defense-ignoring laser with very high damage.
+
+- Option 3: Area attack. Deals high melee damage to surrounding creatures and sucks drops or experience toward yourself.
+
+- Option 4: Test function, not truly complete. This is also a damage skill. After selecting it, using it in a non-sneaking state will shoot a sword beam that flies extremely fast and deals extremely high damage. It is currently in the testing phase, so the textures and models are quite ugly. Please forgive that.
+
+---
+
+Additionally, I hav

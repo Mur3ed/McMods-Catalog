@@ -1,0 +1,22 @@
+OpenBoatBE is the definitive utility for the Minecraft Bedrock racing community, transforming standard vanilla boats into high-performance vehicles. This lightweight addon integrates a real-time BPS speedometer directly into your HUD and adds dynamic exhaust particle effects for a more immersive feel. Optimized with the latest Scripting API, it ensures zero-lag performance during high-speed ice racing on mobile or PC. Please note that Beta APIs and MoLang Features must be enabled in world settings for all utilities to function correctly.
+
+### How to Get the Advanced Boat
+
+- Note: There is currently no crafting recipe for the Advanced Boat.
+- How to get: You can find the "Advanced Boat" spawn egg in the Creative Mode inventory.
+- Commands: You can also use the /summon command or /give @s openboatbe:advanced_boat to spawn it directly.
+
+### Troubleshooting & FAQ
+
+1. The Speedometer isn't showing up!
+- The Fix: This utility is ONLY compatible with the "Advanced Boat" entity. Ensure you are using the custom boat, not the vanilla Minecraft boat.
+- The Fix: Ensure "Beta APIs" and "MoLang Features" are toggled ON in your World Settings.
+
+2. I don't see the Exhaust Smoke.
+- The Fix: Check your Particle settings in Video options. The smoke only appears when the "Advanced Boat" is in motion.
+
+3. Does this work on Servers?
+- The Fix: Yes! But the Host/Server must have the Experimental Toggles enabled. It is optimized for low-latency racing.
+
+4. Can I use this with other boat mods?
+- The Fix: OpenBoatBE is designed specifically for its own "Advanced Boat" system. Placing OpenBoatBE at the top of your load order ensures the custom entity and UI load correctly.

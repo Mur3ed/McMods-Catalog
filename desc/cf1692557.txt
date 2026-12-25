@@ -1,0 +1,83 @@
+About
+
+Keep a farm or redstone machine running while you explore. Place one Chunk Loader to keep its 1616 chunk active.
+
+Place a Chunk Loader wherever a farm, redstone machine, or other ticking system needs to keep working. The loader covers exactly one 1616 chunk, and clean cyan border lines appear whenever you step inside an active chunk so you can see its precise limits. Each player can show or hide these borders in their own settings.
+
+Features
+
+- Exact one-chunk loading each Chunk Loader keeps only its own 1616 chunk active.
+
+- Place-and-forget operation place the block and the chunk activates automatically.
+
+- Visible chunk boundaries cyan lines show the complete border while you are standing inside an active chunk.
+
+- Personal border settings use /chunk-loader to show or hide borders for yourself. Borders are enabled by default, and your choice is saved between sessions.
+
+- No distant visual clutter borders are hidden when you leave the loaded chunk.
+
+- Persistent worlds registered loaders are restored whenever the world starts.
+
+- Reliable cleanup breaking or destroying the final loader in a chunk stops that chunk from being kept active.
+
+- Multiple loaders supported loaders placed in the same chunk safely share one active area.
+
+- Automatic recovery placed blocks can restore their registration when their chunk is visited again.
+
+- Safe activation if Minecraft cannot activate the chunk because of its active chunk limit or a loading error, the new loader is removed and its consumed item is returned in Survival.
+
+- Dimension support works in the Overworld, Nether, and End.
+
+- Vibrant Visuals compatible does not disable Vibrant Visuals for the world.
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate both the Chunk Loader Lite Behavior Pack and Resource Pack for your world.
+
+- Craft a Chunk Loader and place it anywhere inside the chunk you want to keep active.
+
+- Step inside that chunk to see its cyan 1616 boundary.
+
+- Use /chunk-loader to change your border visibility. Hiding borders does not stop chunk loading.
+
+- Break the loader when the chunk no longer needs to remain active.
+
+Crafting
+
+Recipes use the ingredients and quantities shown below.
+
+Chunk Loader
+
+Notes
+
+- The loader keeps the chunk ticking; it does not force distant terrain to render on a player's screen.
+
+- Keep the working parts of your machine inside the marked chunk. Machines spanning several chunks need a loader in each required chunk.
+
+- The world or server must remain running. Loaders do not keep a closed world active.
+
+- Game mechanics that normally require a nearby player, such as natural mob spawning, still follow Minecraft's normal rules.
+
+- Loaders in the same chunk share one active area. The chunk stops being kept active only after the last loader there is removed.
+
+- Minecraft controls the total ticking-chunk capacity available to the add-on.
+
+- No commands, cheats, or experimental toggles are required.
+
+Related add-on
+
+To plan a build before placing a loader, Chunk Borders Lite shows the boundaries of any chunk you stand in.
+
+Languages
+
+The Chunk Loader block name, activation messages and /chunk-loader settings are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French, German, Italian, Polish, Japanese and Korean.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.60 or newer
+
+- Both included Chunk Loader Lite packs must be active
+
+- No external add-ons required

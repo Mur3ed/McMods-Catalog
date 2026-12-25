@@ -1,0 +1,25 @@
+Lost your stuff and can't remember where? Player History keeps a list of where you died and where you set your spawn point.
+
+Commands
+
+Everyone can use these, even with cheats off:
+
+- /history:deaths lists your recent deaths, with the place, the cause and how long ago
+
+- /history:spawns lists the places you set your spawn
+
+Players only see their own history. Server operators can look up anyone from the server console with scriptevent history:deaths PlayerName.
+
+Good to know
+
+- The newest 50 deaths and 50 spawn points are kept for each player.
+
+- History is saved with the world and survives restarts.
+
+- It starts recording when you add the pack, so earlier deaths aren't listed.
+
+- History follows the gamertag, so changing your gamertag starts a new list.
+
+- It's a behavior pack only, with no textures to download.
+
+- Tested on Bedrock Dedicated Server 1.26.63 and 1.26.70.

@@ -1,0 +1,133 @@
+Platform: Minecraft Bedrock Edition
+
+Overview
+
+Obsidian Pack introduces a complete tier of obsidian-based equipment to Minecraft Bedrock, including two full armor sets, a full tool set, multiple weapon variants, crafting materials, and upgrade templates. All items are handcrafted with custom 3D models, textures, and scripted abilities, offering a meaningful progression step beyond Netherite.
+
+Obsidian Pack v4.0.0 Obsiamond
+
+Obsidian meets diamond. Version 4.0.0 adds a brand-new top-tier material, Obsiamond, with its own full armor set and a complete tool set.
+
+NEW MATERIAL: Obsiamond
+
+- ytaun:obsiamond: a cut gem of obsidian with a diamond core.
+
+- Recipe: 4 Obsidian Shards placed around 1 Diamond (crafting table).
+
+- Fire resistant: it will not burn in lava or fire.
+
+- Used to craft and repair every Obsiamond item. Each Obsiamond restores 25% durability.
+
+NEW ARMOR: Obsiamond Set
+
+A fully custom 3D armor set with a crystal crest, twin obsidian horns, an open visor with glowing eyes, hanging sode pauldrons and a diamond V-seam across the chest. The textures are hand-shaded, with a bevel on every plate.
+
+ARMOR
+
+Helmet : Protection 3 | Durability 480
+
+Chestplate : Protection 8 | Durability 700
+
+Leggings : Protection 7 | Durability 660
+
+Boots : Protection 3 | Durability 570
+
+Per piece bonuses
+
+- +2 Armor Toughness per piece (+8 for the full set). Big hits are reduced more, like Netherite.
+
+- 10% Knockback Resistance per piece (40% for the full set).
+
+- Enchantability 15, fire resistant, repairable with Obsiamond or by combining two pieces.
+
+Crafted with the vanilla armor shapes, using Obsiamond in place of the ingot.
+
+NEW TOOLS: Obsiamond Tool Set
+
+TOOLS
+
+Obsiamond Sword : Damage 10
+
+Obsiamond Axe : Damage 11
+
+Obsiamond Pickaxe : Damage 7
+
+Obsiamond Shovel : Damage 7
+
+Obsiamond Hoe : Damage 6
+
+- Durability 3600 on every tool.
+
+- Mining speed 10 (faster than Netherite), Netherite mining tier.
+
+- Enchantability 15, fire resistant, repairable with Obsiamond.
+
+- The axe strips logs, the hoe tills dirt and the shovel makes paths. Durability is used when mining, like vanilla tools.
+
+Crafted with the vanilla tool shapes: Obsiamond plus Sticks.
+
+Other Changes
+
+- /function Obsidian_Pack now also gives all Obsiamond items.
+
+- Pack renamed to Obsidian Pack 4.0.0.
+
+4.0.2: Armor balance
+
+All YTAUN armor add-ons now share one armor ladder (game armor caps at 20 points):
+
+- Obsidian armor: 3 / 8 / 6 / 3 (20), durability 450 / 650 / 610 / 530: as protective as netherite and more durable
+
+- Obsiamond armor: 3 / 8 / 7 / 3 (21), toughness +2 per piece, 10% knockback resistance per piece
+
+- Oberite armor: 3 / 8 / 7 / 3 (21), durability 500 / 720 / 680 / 590
+
+Obsidian Pack v3.5 Oberite Special Skills
+
+NEW: Active Skills for Oberite Weapons
+
+Right-click (use) with each Oberite weapon to trigger its unique skill (8s cooldown, varies by weapon):
+
+- ytaun:oberite_sword Molten Slash Fan-shaped fire burst in front of the player. Deals 6 damage, ignites (4s), and knocks back enemies in range (~4.5 blocks). Grants the user brief Fire Resistance.
+
+- ytaun:big_oberite_sword Magma Crash Ground slam AOE (5-block radius). Deals 9 damage, strong knockback + knock-up, and ignites (3s) all nearby enemies. Longer cooldown due to its heavy weight.
+
+- ytaun:long_semin_oberite_sword Shadow Flicker Dagger dash: teleports the player ~5 blocks forward in their look direction, dealing 7 damage to anything in the dash path. Shortest cooldown of the three.
+
+NEW: Full Set Bonus
+
+Wearing all 4 Oberite armor pieces (oberite_helmet + oberite_chestplate + oberite_legging + oberite_boot) grants a continuously refreshed passive buff:
+
+- Fire Resistance
+
+- Regeneration I
+
+- Absorption I
+
+- A subtle purple (dragon-breath) aura around the player as a visual tell.
+
+3.1
+
+NEW WEAPONS
+
+long semi Oberite sword DMG 8
+
+3.0
+
+Update new armor, weapons:oberite
+
+NEW WEAPONS
+
+Big Oberite sword DMG 9
+
+Oberite Sword DMG 8
+
+NEW UPGRADES
+
+Super Smitting Template upgrades
+
+Obsidian Oberite
+
+ARMOR
+
+Helm

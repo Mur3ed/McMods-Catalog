@@ -1,0 +1,15 @@
+Transform Minecraft Bedrock 26.52 (1.26.52) with AnshModer Lite Graphics [MAX ULTRA] featuring 512512 HD cloud skyboxes, glowing 3D-faceted ores, 32-frame animated caustic water, ACES filmic color grading, and dual-engine support for both Classic RenderDragon and Vibrant Visuals PBR.
+
+Full Release Showcase Description (Copy-Paste Ready for MCPEDL / CurseForge / YouTube):
+
+Overview: Created by AnshModer (anshpk), AnshModer Lite Graphics [MAX ULTRA] pushes Minecraft Bedrock visuals to their highest supported fidelity without requiring a patched APK or external shader loader. It supports both Classic RenderDragon on mobile devices (such as the Redmi Note 12 4G) and Vibrant Visuals (Deferred PBR) on supported hardware.
+
+512512 HD Volumetric-Style Skyboxes (overworld_cubemap): Renders multi-layered cumulus and cirrus clouds, golden-hour rim lighting, Rayleigh/Mie horizon scattering, and radial sun shafts (Bedrock Wiki Pack Structure).
+
+3 Switchable Subpack Modes: Select the pack's Gear icon in Global Resources to switch between Ultra Max Daylight Sky, Cinematic Golden-Hour Sunset Sky, and Dynamic Sky Max (vanilla day/night cycle).
+
+22 Glowing Emissive Ores & Precious Blocks (6464 HD + PBR): Includes baked emissive bloom rims for Classic RenderDragon plus _mer.png (Metalness, Emissive, Roughness) and _normal.png maps for Vibrant Visuals across all 14 Stone & Deepslate ores and 8 precious/light blocks (bedrock.dev Texture Sets Docs).
+
+HD Animated Caustic Water & 20-Octave Waves: Pairs 32-frame water_still_grey.png and water_flow_grey.png flipbooks with 1.21.120 physical water configurations for animated underwater caustics and 20-octave surface ripples (bedrock.dev Water Docs).
+
+ACES Filmic Color Grading, Point Lights & Volumetric Fog: Combines ACES tonemapping (color_grading/anshpk_cinematic_aces.json) (bedrock.dev Color Grading Docs), 1.26.0 keyframed sun/moon illuminance, 24 colored point/static lights (local_lighting/local_lighting.json) (Microsoft Learn Lighting Docs), and 17 biome fog presets with Henyey-Greenstein light shafts (Microsoft Learn Volumetric Fog Docs).

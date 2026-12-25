@@ -1,0 +1,163 @@
+# Combat Pulse: Live Mob Health & Damage Indicators
+
+Know exactly how much damage you deal and how much health your enemies have remaining. Combat Pulse adds clean, real-time combat feedback to Minecraft Bedrock Edition without changing the original survival experience.
+
+Fight zombies, skeletons, creepers, bosses, and other hostile creatures with useful damage information displayed directly on your screen.
+
+## At a Glance
+
+| Detail | Information |
+
+|---|---|
+
+| Minecraft Version | Bedrock Edition 26.60+ |
+
+| Difficulty | Easy |
+
+| Achievement Friendly | Yes |
+
+| Experimental Toggles Required | No |
+
+| Allow Cheats | OFF |
+
+| Survival Support | Yes |
+
+| Multiplayer Support | Yes |
+
+| Realms Support | Yes, subject to platform compatibility |
+
+| Included Packs | Combat Pulse Behavior Pack and Resource Pack |
+
+## Features
+
+### Real-Time Damage Indicators
+
+- See the damage dealt to enemies immediately after attacking.
+
+- View remaining enemy health.
+
+- See the enemy's maximum health.
+
+- Receive a visual health bar with 10 segments.
+
+- View the target's name above the combat information.
+
+### Lightweight Combat System
+
+- Event-driven combat detection.
+
+- No continuous entity scanning.
+
+- No additional commands required.
+
+- No changes to vanilla mob health or attack damage.
+
+- No changes to vanilla loot tables or drops.
+
+### Multiplayer Friendly
+
+Each player receives their own combat information when they attack an entity. Other players do not have their actionbars overwritten by someone else's attacks.
+
+## How to Use
+
+1. Import and activate both Combat Pulse packs in your world.
+
+2. Enter your Survival world.
+
+3. Find any damageable mob.
+
+4. Attack the mob using your preferred weapon.
+
+5. Watch the actionbar display its name, damage received, remaining health, and health bar.
+
+6. Continue fighting and monitor its remaining health after every successful hit.
+
+No commands, special items, crafting, or additional configuration are required.
+
+## Items & Crafting Recipes
+
+Combat Pulse is a lightweight combat information addon.
+
+| Tier | Item | Recipe |
+
+|---|---|---|
+
+| All tiers | No additional items | No crafting required |
+
+All features are available immediately after activating the packs.
+
+## Installation
+
+### Windows
+
+1. Download combat-pulse.mcaddon.
+
+2. Open the downloaded file.
+
+3. Minecraft Bedrock Edition will import the addon.
+
+4. Open your world settings.
+
+5. Activate Combat Pulse under Behavior Packs.
+
+6. Activate Combat Pulse under Resource Packs.
+
+7. Enter your world.
+
+### Android
+
+1. Download combat-pulse.mcaddon.
+
+2. Open the file using Minecraft.
+
+3. Wait for the import confirmation.
+
+4. Activate both packs in your world settings.
+
+5. Start your world.
+
+### iOS
+
+1. Download combat-pulse.mcaddon using Safari or your preferred browser.
+
+2. Open the downloaded file through the Files application.
+
+3. Use the Share option and select Minecraft.
+
+4. Wait for Minecraft to finish importing.
+
+5. Activate both packs in your world settings.
+
+6. Start playing.
+
+## Compatibility & FAQ
+
+### Does Combat Pulse disable achievements?
+
+No. The addon does not require experimental toggles or cheats. Achievement availability remains subject to the normal restrictions of your Minecraft version and world configuration.
+
+### Does it work in Survival?
+
+Yes. Combat Pulse is designed to work in ordinary Survival worlds.
+
+### Does it work in multiplayer?
+
+Yes. Each attacking player receives independent combat information.
+
+### Does it change mob health?
+
+No. Vanilla mob health and combat balance remain unchanged.
+
+### Does it work against bosses?
+
+The indicator works with damageable entities that expose the standard health component. Boss-specific health presentation may still be provided by Minecraft itself.
+
+### Does it require commands?
+
+No. Combat information appears automatically when you damage a mob.
+
+### Does it add custom weapons or armor?
+
+No. The addon focuses entirely on combat information and works with vanilla equipment.
+
+### Why might 

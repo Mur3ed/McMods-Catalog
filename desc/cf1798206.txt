@@ -1,0 +1,49 @@
+DPG Guild by DPGCore brings a complete guild system to Minecraft Bedrock worlds and servers. Players can create guilds, recruit members, complete quests, earn Guild XP, and level up from Level 1 to 10.
+
+Features include:
+
+- Guild creation with a 64 Diamond fee, custom name, description, and 10 custom 3D neon logos.
+
+- Owner, Manager, and Member roles with promotion, demotion, ownership transfer, and member removal with a reason.
+
+- Public and Private guilds with invitations and join requests.
+
+- Daily and weekly quests that reward Guild XP.
+
+- Guild leveling, rewards, and inactivity-based level decreases.
+
+- Private guild chat with anti-spam protection.
+
+- Guild names displayed above members' heads.
+
+- Attractive, mobile-friendly menus with neon icons, leaderboard, guild list, and search.
+
+- Admin panel for banning, unbanning, inspecting, and deleting guilds.
+
+- Permanent guild data saving and welcome messages on player login.
+
+- Configurable settings through "config.js".
+
+Commands:
+
+- "/dpg:guildmenu" Open the main Guild Menu.
+
+- "/dpg:g <message>" Send a guild chat message.
+
+- "/dpg:guildadmin" Open the admin panel.
+
+- "/dpg:guildban <guild>" Ban a guild.
+
+- "/dpg:guildunban <guild>" Unban a guild.
+
+- "/tag <player> add Admin_guild" Grant guild admin access.
+
+Requirements:
+
+- Minecraft Bedrock Edition 1.21.100 or newer.
+
+- Activate both the Behavior Pack and Resource Pack.
+
+Customize guild costs, limits, XP, quests, and rewards in "config.js".
+
+DPG Guild Created by DPGCore

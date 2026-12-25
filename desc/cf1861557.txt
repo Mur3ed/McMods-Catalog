@@ -1,0 +1,109 @@
+ModX Server Moderation and Protection
+
+ModX is an all-in-one moderation addon for Minecraft Bedrock servers and realms. It gives your staff the tools to keep the server safe, fair, and clean. Most things work through easy menus, so staff do not need to remember a lot of commands.
+
+Created by LittleXinn.
+
+Features
+
+Enforcement
+
+- Ban, temp ban, and unban players (by player or by name)
+
+- Warn players
+
+- Freeze players (permanent or for a set time)
+
+- Change player nicknames
+
+- Staff game mode commands
+
+Chat and Reports
+
+- Mute and temp mute players
+
+- Slow chat mode and chat lockdown
+
+- Clear chat
+
+- Staff-only chat
+
+- Broadcasts and server announcements
+
+- Players can send reports to staff
+
+Investigations
+
+- Moderation audit and activity log
+
+- Player stats, staff notes, and a watchlist
+
+- See a player's inventory and ender chest live
+
+- See inventory and ender chest snapshots of offline players
+
+- Vanish and spectate
+
+- Inspect blocks and roll back block changes
+
+- Inventory recovery (uses a special recovery dimension)
+
+Anti-Cheat
+
+- Bundle scan, to help catch bundle duplication
+
+- Mining scan, to help catch x-ray
+
+- Buried treasure checks with alerts for staff
+
+- Item rules and enchantment rules
+
+Server Tools
+
+- Maintenance mode (staff only)
+
+- Lock and unlock dimensions
+
+- Clear lag (removes extra items and mobs, with a countdown)
+
+- Check TPS and player ping
+
+- Server info and server rules pages
+
+- Server spawn setting
+
+- Account register and login, with account recovery
+
+- AFK protection
+
+Staff Roles and Menus
+
+- Staff roles such as Owner, Admin, Moderator, and Helper
+
+- A staff menu and a config menu
+
+- Every command group can be turned on or off
+
+- Normal players only get safe commands like report, stats, rules, ping, and AFK
+
+- A built-in ModX Guidebook item that teaches how to use the addon
+
+- A built-in help command: /xhelp
+
+Requirements
+
+- Minecraft Bedrock 1.26.60 or newer
+
+- Beta APIs must be turned on in the world's Experiments
+
+- Both packs must be active: the Behavior Pack and the Resource Pack
+
+Getting Started
+
+- The first OP player who joins the world gets the ModX Guidebook automatically.
+
+- Everyone else can use /xhelp to see the commands they can use.
+
+License
+
+ModX is released under the MIT License. You can use it, change it, and share it, but please keep credit to LittleXinn.

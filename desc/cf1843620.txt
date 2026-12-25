@@ -1,0 +1,99 @@
+Addon developed by ADERUONS
+
+ABOUT
+
+Chunk Anomalies is a lightweight survival addon that makes exploring unpredictable. Each time you step into a new chunk, there is a small chance it becomes an anomalous chunk. It gets one random event that affects everyone inside until it ends. Some anomalies help you, some make life harder, and the hard ones pay you back.
+
+This addon is achievement-friendly, so achievements stay enabled as long as you don't turn on cheats or other experimental toggles in your world.
+
+HOW IT WORKS
+
+- Entering a new chunk has a 5% chance to trigger an anomaly. After a roll, that chunk rests for 40 minutes.
+
+- Anomalous chunks are marked with a thin particle border.
+
+- Effects start 10 seconds after you spawn, teleport, or change dimension.
+
+- Leave the chunk or wait for the event to end and the effects are gone.
+
+- Anomalies are saved with your world.
+
+- Creative and Spectator players are ignored: they trigger nothing and get no effects or rewards.
+
+THE CHUNK ANOMALIES
+
+Positive (5 minutes)
+
+- Double Drops Chunk: every drop has a 10% chance to give 1 extra.
+
+- XP Orb Drops Chunk: every broken block has a 10% chance to drop an XP orb.
+
+Negative (10 minutes)
+
+- Blindness Chunk: Darkness and Blindness.
+
+- Slowness Chunk: Slow Falling, Slowness, and Mining Fatigue.
+
+- Toxic Chunk: Nausea and Poison.
+
+- Hunger Chunk: Hunger.
+
+- Heavy Gravity Chunk: fall damage x1.5.
+
+- Weakness Chunk: Weakness, and all damage you take is x1.25.
+
+Neutral (5 minutes)
+
+- Low Gravity Chunk: Slow Falling.
+
+Effect strength is random (level I to III where the effect allows it).
+
+REWARDS
+
+Negative anomalies are risky, but they pay off:
+
+- Keep moving inside one and you earn a loot roll every 60 seconds (up to 8 rolls).
+
+- Stay at least 3 minutes and still be inside when it ends to get a bonus roll one tier higher.
+
+- Rewards are vanilla items sent straight to your inventory (or dropped at your feet if it is full). There is no currency.
+
+- Mild anomalies (Hunger, Weakness): iron, gold, coal, redstone, lapis, cooked beef.
+
+- Medium anomalies (Slowness, Toxic, Heavy Gravity): diamond, emerald, ender pearl, XP bottles, golden carrots.
+
+- Severe anomaly (Blindness): diamonds, golden apple, emeralds, netherite scrap.
+
+- A level III effect can bump the loot up one tier.
+
+HOW TO USE
+
+Nothing to set up. Install it, enable the behavior pack, and explore. No commands, no menus.
+
+LANGUAGES
+
+English.
+
+INSTALLATION
+
+Download the .mcaddon file and open it with Minecraft. Then enable the behavior pack on your world.
+
+REQUIREMENTS
+
+Minecraft Bedrock 1.26.50 or newer.
+
+No additional Experimental Toggles required.
+
+COMPATIBILITY AND KNOWN ISSUES
+
+Not yet tested with other addons. If you try it with one, please tell me in the Comments tab whether it works.
+
+CREDITS
+
+Created by Aderuons.
+
+License: You may include this addon in modpacks and videos with credit. Do not re-upload it as your own.
+
+Tiktok: https://tiktok.com/@aderuons5
+
+How to report: Report bugs in the Comments. Please include your Minecraft version and what you were doing.

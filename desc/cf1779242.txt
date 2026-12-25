@@ -1,0 +1,99 @@
+# Heartbeat
+
+by Kreative Blocks
+
+Can you stay calm when something is hunting you?
+
+Heartbeat gives you a real heart rate. A heart monitor line sits at the bottom right of your screen, and you can hear every beat. The more scared you are, the faster it races.
+
+## The Heart Monitor
+
+- A moving ECG line with a glowing dot, just like a hospital monitor
+
+- Five levels: CALM, ALERT, FAST, RACING and PANIC
+
+- The line gets faster, taller and more jagged as your heart rate goes up
+
+- Custom heartbeat sound for every beat: quiet when calm, loud and fast when scared
+
+## What raises your heart rate
+
+- Hostile mobs near you (the closer they are, the faster it goes)
+
+- Sprinting and falling
+
+- Fighting and taking damage
+
+- Explosions
+
+- Low health
+
+- Deep caves, the Nether and the End
+
+## How to calm down
+
+- Crouch
+
+- Stand still
+
+- Get away from danger
+
+## Panic
+
+When your heart rate gets too high, things go wrong:
+
+- 150 BPM and above: the screen shakes with every beat
+
+- 170 BPM and above: waves of nausea
+
+- 185 BPM and above: your vision goes dark, you slow down and you gasp for air
+
+Crouch and stay still to bring it back down.
+
+## Features
+
+- Works with Script API
+
+- Animated heart monitor HUD with 5 levels
+
+- Custom heartbeat and gasp sounds
+
+- Heart rate reacts to mobs, damage, sprinting, falling and explosions
+
+- Panic effects at high heart rate
+
+- Custom title logo and pack icon
+
+- Test commands for creators
+
+## Test commands
+
+Turn on cheats and type these in chat:
+
+- /scriptevent hb:panic (force panic for 20 seconds)
+
+- /scriptevent hb:calm (force a calm heart for 20 seconds)
+
+- /scriptevent hb:bpm 150 (set a specific heart rate)
+
+- /scriptevent hb:show (see your exact BPM)
+
+- /scriptevent hb:help (all commands)
+
+- /scriptevent hb:ui static (still line, if the animation does not show)
+
+- /scriptevent hb:ui text (text only, if the monitor does not show)
+
+## How to install
+
+1. Download the .mcaddon file and open it with Minecraft
+
+2. Create a world and turn on BOTH the Behavior Pack and the Resource Pack
+
+3. Play in Survival mode (Creative and Spectator are not affected)
+
+Tip: works great with horror addons! Fight, sneak and hide and feel your heart race.
+
+Note: the heart monitor uses the same part of the screen as some other HUD addons, so it may not work together with addons that also use screen titles.
+
+Bugs or ideas? Leave a comment and I will fix it.

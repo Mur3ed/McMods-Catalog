@@ -1,0 +1,52 @@
+Welcome to the Hololive Add-on! Bring your favorite virtual idols straight into your Minecraft Bedrock world as powerful, customizable companions.
+
+Once tamed, you gain full control and customization over your idols. You can freely equip or unequip their armor and weapons, as well as power them up through a stat upgrade system. With fierce combat abilities and a special resurrection feature, your idols will always be ready to explore and fight alongside you!
+
+Summon characters
+Character summon eggs will drop randomly when using Random Character Spawn Egg. We can craft Random Character Spawn Egg at the crafting table (One bucket will be returned each time we craft).Additionally, you can craft a "character egg" to select a specific spawn egg when using the stonecutter.
+
+Tame character
+Items needed to befriend the character include: various types of flowers, cookies, pumpkin pie, apples, sweet berries, and glowing berries.
+
+Inventory
+After befriending a character, we can use that character's inventory, which can only be opened by the owner.
+
+Stand or sit
+If the owner crouch down and interacting with them, they will sit down or stand up.
+
+Healing
+When they don't have the regeneration effect, they will automatically activate regeneration effect 1. The owner can restore their health with food.
+
+Resurrection
+Once tamed, if they die, they will turn into ghosts. While in ghost form, they will not move, but you can still transport them using boats, etc. They are unaffected by gravity, unable to attack, and immune to all damage, but can still be killed via commands. They will resurrect once they pick up and use a golden apple.
+
+Equipment
+The character can be equipped with armor and various weapons. They will pick up equipment nearby while seated.
+The character will discard equipment to pick up other equipment with higher priority.
+
+(Note: When sitting in a boat or minecart, the character will display a sitting animation, but you must manually press the "Sit" interaction button for the mechanic to actually function. Additionally, when using cheats, the item pickup mechanic will not work if "mob griefing" is disabled.)
+
+Swords, axes or mace: They use melee attacks when wielding swords, axes, or maces.
+
+Bow and crossbow: When armed with a bow or crossbow, they will use ranged attacks along with arrows, but will switch to melee combat if the target gets too close, and will switch back to ranged attacks if the target is at a sufficient distance.
+
+Trident: When equipped with a trident, they will attack by throwing the trident if the target is outside of melee range (They use melee attacks if the target is within melee attack range).
+
+Spear: Similar to vanilla mobs capable of using spears, they will approach the target before activating the weapon and charging with it. If the target gets too close, they will retreat and reposition before charging again. They can enter a cooldown state and retreat before approaching again. Their damage will also scale with their charging speed towards the target.
+
+Magical attack: When holding a stick and having an Echo Shard in their inventory, they will attack with a 'sonic boom' ranged attack.
+
+To equip them with totems, we need to crouch down and interact while holding the totem in our main hand. To have them drop the equipment, the owner needs to open the UI.
+
+UI, life bar, behavior, sleep, drop equipment.
+The UI allows us to customize the character's actions. To open the UI, we need to crouch down and hit them (a character's UI can only be opened by the owner).
+
+Show or hide character life bar
+
+Movement Mode
+
+Attack mode
+
+Attack Monsters: Attacking monsters, entities that attack the owner and entities that are attacked by the owner. The monsters will see them as players and actively attack them.
+Attack the owner's target: Attacking entities that attack the owner and entities that are attacked by the owner. Most monsters will not actively attack them.
+Counterattack only: Only attack when attacked. Most monst

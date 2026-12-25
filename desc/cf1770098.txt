@@ -1,0 +1,27 @@
+Tired of spending hours repairing late-game gear or modded items with massive durability? This addon modifies the vanilla Mending enchantment behavior so it scales with your items!
+Instead of a flat vanilla repair rate (2 points per XP), Mending will now repair a percentage of the item's maximum durability for every XP point consumed. It's incredibly useful for high-tier swords, heavy armor, and custom modded equipment.
+Features:
+
+- Customizable: Fully configurable via the Addon Settings (Gear icon when applying the pack).
+
+- Flexible Scaling: Choose your preferred repair rate, from a balanced 0.05% up to a massive 0.50% per XP point (0.20% by default).
+
+- Full Coverage: Works flawlessly on Mainhand, Offhand (Shields), and all Armor slots.
+
+- Optimized: Lightweight script using the latest Bedrock @minecraft/server API.
+
+For Dedicated Server Owners: If you are applying this addon directly to a server via files (BDS), you need to specify the subpack manually since there is no graphical interface to use the slider. Open your world_behavior_packs.json file inside your world folder, locate this pack's entry, and add the "subpack" line with your preferred folder name (e.g., "pct_0_20" for the 0.20% default):
+
+{
+"pack_id": "a1b2c3d4-e5f6-7890-1234-56789abcdef0",
+"version": [
+1,
+0,
+0
+],
+"subpack": "pct_0_20"
+}
+
+(Available subpacks: pct_0_05, pct_0_10, pct_0_15, pct_0_20, pct_0_25, pct_0_30, pct_0_35, pct_0_40, pct_0_45, pct_0_50)
+
+(This mod was made with AI at the request of a friend (Uri lov u ^w^) who was spending ~2 hours farming just to repair his gear, so it likely won't receive long-term support.)

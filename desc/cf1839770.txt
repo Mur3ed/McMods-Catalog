@@ -1,0 +1,95 @@
+# Iron Man: Stark Industries (Bedrock Edition)
+
+Build, power, fly and repair three Iron Man suits: Mark 1, Mark 2 and Mark 3. Mine titanium, craft electronics at your own Stark Industries Table, assemble every piece of the suit on an Armor Assembly Table with animated robot arms, install an arc reactor and let J.A.R.V.I.S. run your HUD.
+
+## Short summary (for the summary field)
+
+Craftable Iron Man Mark 1, 2 and 3 suits with arc reactors, wearable suit parts, flight, repulsors, unibeam, shoulder guns, arm missiles, damage and repair, and a full J.A.R.V.I.S. HUD.
+
+## Highlights
+
+- Three suits: Mark 1 (rough and heavy), Mark 2 (silver, fast and strong), Mark 3 (red and gold, with shoulder guns and arm missiles)
+
+- 6 arc reactor tiers that power everything. No reactor, no power
+
+- Stark Industries Table, Armor Assembly Table (animated robot arms) and Suit Repair Station
+
+- Wear the suit piece by piece: helmet, chest, legs, and install arms and back jets
+
+- Real damage: every section of the suit can break, thrusters stop working, and the suit shorts out in water
+
+- Altitude icing: warning at 400 blocks, frozen at 500 blocks
+
+- J.A.R.V.I.S. HUD with radar, compass, damage avatar, weapon status lights and more
+
+- Titanium ore, a full electronics crafting chain and 60+ items with vanilla-style icons
+
+## Requirements
+
+- Minecraft Bedrock Edition 1.21.100 or newer
+
+- One .mcaddon file with a Behavior Pack and a Resource Pack. Activate both
+
+- The behavior pack uses the Script API (@minecraft/server 2.0.0)
+
+- If scripts do not run, try enabling the Beta APIs experiment in the world settings
+
+## Installation
+
+1. Open the .mcaddon file (Minecraft imports it)
+
+2. Create or edit a world and activate both the Behavior Pack and the Resource Pack
+
+3. Load the world
+
+## Getting started
+
+1. Find Titanium Ore underground in the Overworld (stone and deepslate). Mine it with an iron pickaxe or better
+
+2. Smelt Raw Titanium into Titanium Ingots. Smelt Quartz into Silicon Wafers
+
+3. Craft a Stark Industries Table in a normal crafting table (titanium ingots, glass pane, iron ingots, crafting table, redstone block). All electronics, chips, plates and arc reactors are crafted there
+
+4. Craft an Armor Assembly Table (titanium ingots, iron ingots and a Stark Industries Table). Suits and suit parts are crafted there
+
+5. Craft the suit, wear it, craft an arc reactor, hold it and use it to install it. All recipes are always shown in the recipe book
+
+## Machines
+
+- Stark Industries Table: crafting table for every electronic component, circuit, chip, plate and arc reactor
+
+- Armor Assembly Table: crafts suit parts and complete suits. Four animated robot arms work above it
+
+- Suit Repair Station: put a damaged suit or suit piece inside and wait. Repair takes up to one in-game day for a fully destroyed part, less for light damage, and costs titanium plates and chips
+
+## The suits
+
+Mark 1
+
+- Flamethrower (uses coal), missile launcher and thruster flight, all powered by the arc reactor
+
+- Heavy, slow to recharge while you walk, and it shorts out if you stay in water
+
+Mark 2
+
+- Speed II, Strength II and Resistance II while powered
+
+- Repulsor gauntlets: hold right-click to fire laser blasts from your raised palm
+
+- Unibeam: charges, then fires a wide beam from the chest
+
+- Flight: cruise and supersonic mode (Mach 1). Look where you want to go, sneak to hover, sneak on the ground to land
+
+- Thrusters on both hands, both feet and two on the back. Lose them and you fly slower or not at all
+
+Mark 3
+
+- Everything Mark 2 has, with higher stats, more energy and Jump Boost
+
+- Shoulder guns: shoulder plates open, barrels slide out and fire automatically at nearby hostile mobs, then close and need time to recharge
+
+- Arm missiles: pods open on both arms, you raise your arms, homing missiles launch, then everything closes and reloads
+
+## Wear the suit piece by piece
+
+- Helmet goes in the head slot, Chest Assembly in the chest slot, Right Leg in the leggings slot and Left Leg i

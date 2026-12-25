@@ -1,0 +1,133 @@
+Shop System: Server Economy
+
+Coins, a shop, a sell menu and a daily reward. Everything your server needs to run an economy.
+
+Want a real shop in your world without commands? This add-on gives every player a wallet, a shop with 200+ items, a sell menu, player-to-player payments, a daily reward and a richest players leaderboard. Admins can change every price from inside the game. It works on mobile, console and PC.
+
+Join the Discord community for updates, bug reports and sneak peeks!
+
+Features
+
+- 200+ items in 5 categories with simple menus built for touch screens
+
+- Buy 1, 16, a full stack or any amount you choose
+
+- Sell menu that only shows what is in your inventory, plus a Sell All button with a confirm screen
+
+- Safe selling: named, enchanted and damaged items are never sold by accident
+
+- Search any item by name
+
+- Daily reward with a streak bonus for coming back every day
+
+- Pay other players with an optional tax that you control
+
+- Richest leaderboard (top 10, offline players included) and a My Stats screen
+
+- Admin panel to give, take or set coins, edit any price, change the sell rate and open or close the shop
+
+- Shop Card item that cannot be dropped and stays with you when you die
+
+- Scoreboard support: coins are also saved to a scoreboard called money so other add-ons and tools can read them
+
+- Light on performance: nothing runs every tick, menus only check your inventory when you open them
+
+Shop categories
+
+Category
+What you can buy
+
+Blocks and Building
+Stone, wood, planks, glass, bricks, wool, concrete, obsidian and more
+
+Equipment
+Swords, pickaxes, axes, shovels, hoes, bows, shields and armor from leather to diamond
+
+Food and Resources
+Food, seeds, saplings, ores, ingots, gems and mob drops
+
+Combat and Special
+Arrows, TNT, ender pearls, totems, tridents, fireworks and more
+
+Redstone and Utility
+Pistons, hoppers, rails, chests, furnaces, anvils, enchanting tables and more
+
+How to use it
+
+Action
+What it does
+
+Sneak and tap an Emerald
+Opens the shop
+
+Tap the Shop Card
+Opens the shop (new players get one on their first join)
+
+Sneak and tap a Book
+Opens your stats
+
+Sneak and tap the Shop Card
+Opens your stats
+
+/tag @s add admin
+Gives you the Admin Panel (operators get it too)
+
+New players start with 500 coins. Admins can change this.
+
+Admin panel
+
+- Give, take or set coins for any online player
+
+- Edit the buy and sell price of any item
+
+- Settings: sell rate, payment tax, daily reward and starting balance
+
+- Open or close the shop with one tap
+
+- Reset all prices back to the defaults
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft Bedrock. It imports automatically.
+
+- Create or edit a world and activate both the Behavior Pack and the Resource Pack.
+
+- Load into your world, then sneak and tap an emerald.
+
+Requires Minecraft Bedrock 1.21.120 or newer.
+
+Updating from an older version: remove the old packs from your world, import the new file, then activate both packs again.
+
+Tips
+
+- Give your admins the admin tag before you open the server.
+
+- Lower the sell rate if players earn coins too fast.
+
+- Raise the payment tax to stop players from moving coins around for free.
+
+- Use the money scoreboard to show coins on a sidebar or sign.
+
+- Close the shop from the Admin Panel during events.
+
+FAQ
+
+Do I need experimental features?
+Usually no. If the Shop Card does not show up, tell us on Discord with your Minecraft version.
+
+Does it work on mobile and console?
+Yes, anywhere Bedrock supports add-ons with scripting.
+
+Does it work in multiplayer and on Realms?
+Yes. Every player has their own wallet and the prices are the same for everyone.
+
+Can I change the prices?
+Yes. Open the Admin Panel, tap Edit Item Price and pick an item.
+
+How do players earn coins?
+By selling items, claiming the daily reward and getting payments from other players. You can also give coins from the Admin Panel.
+
+I lost my Shop Card.
+It cannot be dropped and it stays when you die. If it is ever missing, it comes back when you respawn or

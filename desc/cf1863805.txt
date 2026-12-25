@@ -1,0 +1,29 @@
+How the Difficulty Scales
+
+Per dayMaximumReached
+
+Hostile mobs+2 %400 %Day 200
+
+Bosses+0,5 %100 %Day 200
+
+Affected mobs: all members of the hostile family, plus Hoglin and Zoglin.
+
+Excluded from mob scaling: Creepers and Wardens.
+
+Bosses: Ender Dragon, Wither, and Elder Guardian.
+
+What improves for each mob
+
+Damage: Each hit or arrow deals that percentage of extra damage to the player.
+
+Resilience: The mob gains extra health through the Health Boost effect. At +100%, it can withstand twice as much damage, and at +400%, it can withstand five times as much.
+
+Existing mobs: Their health is recalculated daily, preserving the health percentage they currently have.
+
+HUD
+
+Its a small text display in the bottom-right corner, for example: Day 63 Mobs +126% Bosses +31.5%.
+
+Requirements
+
+- No need to enable experiments.

@@ -1,0 +1,87 @@
+# Ender Storage
+
+Link your loot across bases, teammates, and dimensions with **color-coded Ender Vaults** and **portable Ender Pouches**! Pick any 3-color dye combination from 16 classic colors to unlock **4,096 shared cloud channels**plus **4,096 private personal channels** for every player on the server.
+
+- **Minecraft Version:** Bedrock Edition `1.21.90+` (including `26.60+`)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Fully supported (duplication-proof & owner/PIN locks included)
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **4,096 Shared Dye Channels:** Tune any Ender Vault or Ender Pouch to a 3-color frequency (e.g., *Red / Cyan / Yellow*) using all 16 Minecraft dye colors. Every vault tuned to the same code shares the exact same **27-slot cloud inventory** across the Overworld, Nether, and End.
+
+- **Personal Cloud Vaults:** Place a **Personal Ender Vault** (or toggle *Personal Cloud Scope* on an Ender Pouch) for a private, owner-only 4,096-channel cloud storage systemseparate from the vanilla Ender Chest.
+
+- **Portable Ender Pouch:** Open your linked vault channel from anywheredeep underground, in a Nether fortress, or fighting in the Endwith a single tap. Each pouch remembers its own color link and displays it right in its item lore.
+
+- **Ender Key & Channel Directory:** Copy a vault's frequency with one tap, paste it onto another vault with `Sneak + Use`, and browse your pinned and recent channels along with live slot fill counts (`X/27`).
+
+- **Full Item Fidelity:** Preserves custom names, lore, durability, stack amounts, and **all enchantments** with their exact levels.
+
+- **One-Tap Inventory QoL:**
+
+- **Quick-Stack Matching:** Deposit every item in your inventory that already exists in the vault with one button.
+
+- **Auto-Sort & Merge:** Combine partial stacks and sort alphabetically instantly.
+
+- **Channel Nicknames:** Label your channels (e.g., *"Base Ores"*, *"Nether Gear"*, *"Team Food"*).
+
+- **Channel Privacy Locks:** Shared channels can be set to **Open**, **Owner Only**, or protected with a **4-Digit PIN**.
+
+- **Lossless Breaking:** Breaking an Ender Vault drops the block back safelyall stored items stay intact in the cloud channel.
+
+- **Zero Lag & Mobile-Optimized:** 100% event-driven with crisp, touch-friendly menus and particle/chime feedback.
+
+---
+
+## How to Use
+
+| Action | Control | Result |
+
+| :--- | :--- | :--- |
+
+| **Open Ender Vault** | `Interact` on Vault | Opens the 27-slot linked cloud vault menu. |
+
+| **Open Ender Pouch** | `Use` with Pouch | Opens your linked channel from anywhere. |
+
+| **Tune Ender Pouch** | `Sneak + Use` with Pouch | Opens the 3-color frequency & scope tuner directly. |
+
+| **Copy Vault Code** | `Interact` on Vault with **Ender Key** | Copies the vault's 3-color frequency to your key. |
+
+| **Paste Vault Code** | `Sneak + Interact` on Vault with **Ender Key** | Tunes the vault to your key's saved frequency. |
+
+| **Channel Directory** | `Use` with **Ender Key** in air | View pinned/recent channels, fill counts, and edit clipboard. |
+
+---
+
+## Items, Blocks & Crafting Recipes
+
+All recipes auto-unlock in the Recipe Book when you gather their ingredients in Survival.
+
+| Item / Block | Capacity / Role | Main Materials |
+
+| :--- | :--- | :--- |
+
+| **Ender Vault** | 27-slot shared cloud chest (4,096 channels) | Obsidian, Eye of Ender, Gold Ingot, Chest, Ender Pearl |
+
+| **Personal Ender Vault** | 27-slot private cloud chest (4,096 channels per player) | Obsidian, Amethyst Shard, Ender Pearl, Ender Vault |
+
+| **Ender Pouch** | Remote handheld access to any linked channel | Blaze Powder, Leather, Chest, Eye of Ender |
+
+| **Ender Key** | Copy/paste frequencies & browse Channel Directory | Amethyst Shard, Gold Ingot, Ender Pearl |
+
+*Recipe visuals are included in the CurseForge media/description gallery.*
+
+---
+
+## Installation
+
+1. Download **`ender-storage.mcaddon`**.
+
+2. Open the file with Minecra

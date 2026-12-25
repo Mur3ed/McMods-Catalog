@@ -1,0 +1,88 @@
+BoFakeplayer
+
+A simulated-player management add-on for Minecraft Bedrock. You can create persistent fake players whose inventories and states are saved, manage them through graphical menus, and have them move, fight, mine, interact, and use items.
+
+Requirements
+
+- Minecraft Bedrock release 1.26.33.
+
+- The world must have the Beta APIs experiment enabled.
+
+- Both the behavior pack and resource pack must be enabled in the world.
+
+- Back up your world first. Changes to Beta APIs or the game version may affect the add-on.
+
+Installation
+
+- Download the .mcaddon file for your version from the project's Releases page.
+
+- Open the file with Minecraft and wait for both the behavior pack and resource pack to import successfully.
+
+- Create a world or edit an existing one, then enable "Xiaobo Fake Player" under both Behavior Packs and Resource Packs.
+
+- Enable Beta APIs under Experiments, then enter the world.
+
+- Enter /xiaobo:fpset in chat to open the management menu.
+
+Back up your world and read the release notes before updating the add-on. Do not install a package intended for another Minecraft version over an important world.
+
+Features
+
+- Manage up to 10 fake players. Each fake player has a stable ID such as fp0001, so duplicate names remain unambiguous.
+
+- Save each fake player's position, dimension, rotation, game mode, experience, inventory, equipment, offhand item, skin, respawn rule, and behavior settings.
+
+- Safely bring fake players online or offline, rename, respawn, teleport, recycle their resources, or permanently delete them.
+
+- Support all 41 item slots: inventory and hotbar slots 0-35, head/chest/legs/feet slots 36-39, and offhand slot 40.
+
+- Exchange inventories, equipment, mainhand items, offhand items, or individual slots between a real player and a fake player, and transfer items or experience.
+
+- Look, move, navigate, jump, sneak, attack, mine, use items, interact with blocks, and interact with entities.
+
+- Configure persistent behaviors including following, automatic attacking, automatic mining, automatic interaction, timed item use, and trident/arrow ownership.
+
+- Copy an online player's Persona appearance. The default skin is used when a classic skin texture cannot be copied.
+
+- Interact with an online fake player while empty-handed to open that fake player's settings directly.
+
+- Use the operator recovery center to resume interrupted item operations instead of overwriting items.
+
+Permissions
+
+Role/permission
+Capabilities
+
+Operator
+Always has full access, including permission management, recovery, and diagnostics
+
+can_place
+May only create fake players
+
+can_set
+May view and manage every fake player, including behavior, inventory, and lifecycle operations
+
+Unauthorized player
+Cannot create or manage fake players
+
+Permissions are granted by an operator and stored against each real player's PlayFab ID. Renaming a player neither removes nor bypasses permissions. Simulated players are not shown in the authorization target list.
+
+Command Guide
+
+The graphical menus are recommended for everyday management. The following 29 commands are all commands currently registered by this add-on.
+
+- <argument> indicates a required argument and [argument] indicates an optional argument. Do not type the angle or square brackets.
+
+- <id or name> accepts either a stable ID or a full name. Prefer an ID such as fp0001 shown by /xiaobo:fp_list. Wrap names containing spaces in straight double quotes.
+
+- Coordinates may be absolute or relative with ~. They use the command executor's current dimension, and the relevant chunks must be loaded.
+
+- <entity selector> must select exactly one valid entity, for example @e[type=minecraft:zombie,r=10,c=1].
+
+- <slot> ranges from 0 through 40: inventory and hotbar slots 0-35, head/chest/legs/feet slots 36-39, and offhand slot 40.
+
+- <block face> may be down, east, north, south, up, or west.
+
+- [speed] ranges from 0 through 1 and defaults to 1 when omitted.
+
+- Commands can only be executed by real players 

@@ -1,0 +1,49 @@
+Legacy Java Combat v3
+
+By Lleafzx
+
+Brings Java Edition's PvP feel to Bedrock. It's built for servers, realms and friends who want fights that play like Java.
+
+Features
+
+Attack cooldown: damage scales with weapon charge, so spam clicking is weak.
+
+Java damage values: swords, axes and tools use Java damage numbers, including Strength, Weakness and Sharpness.
+
+Critical hits: crit sparks and Java's crit multiplier.
+
+Sprint hits and knockback: Java-style base push, sprint-hit bonus and Knockback enchant, with the attacker slowing after a sprint hit.
+
+Hit invulnerability: Java's 10-tick window, where a new hit only lands if it does more damage.
+
+Sweeping edge: sword sweep attacks.
+
+Shields: hold to block, with axes disabling them and durability wear.
+
+Offhand: swap items to your offhand.
+
+Saturation: Java-style saturation and hunger behavior.
+
+Extras: mace, spear and wind charge tweaks, Java-style hit particles and sounds.
+
+Animations: Java-style swing and weapon animations.
+
+Install
+
+Import the .mcaddon.
+
+Turn on both the behavior pack and the resource pack in your world.
+
+Enable experimental features if your Minecraft version asks for them.
+
+Credits
+
+Add-on by Lleafzx
+
+Animations by Reficamon and ipkup
+
+Feedback
+
+Found a bug or something that doesn't feel like Java? Leave a comment with a short clip. Clips help a lot.
+
+If you post the sword and axe version, the swap build, you may want to add a known-issues line: the glint on swords and axes is blocky because they are custom items, and swords and axes can briefly change to the add-on's own versions a few seconds after pickup. I left that out so you can decide. Tell me which file you're posting and I'll adjust the text to match it.

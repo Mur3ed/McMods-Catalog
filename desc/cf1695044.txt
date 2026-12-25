@@ -1,0 +1,63 @@
+About
+
+Sort a mining haul into your existing chests with one sneak interaction per chest.
+
+Keep a tool in hand or use an empty hand. Sneak and interact with a chest or trapped chest to deposit matching items from your inventory and hotbar. Blocks and other placeable items keep their usual placement action.
+
+Features
+
+- No empty hotbar slot required sneak and interact while holding an ordinary item to sort matching items immediately.
+
+- Existing items only leaves unrelated inventory items untouched instead of filling the chest with new item types.
+
+- Exact stack matching respects names, enchantments, durability, potions, written books, dyed items, custom data, and storage contents.
+
+- Safe partial transfers deposits as much as the chest can accept and leaves the remainder in the player's inventory.
+
+- Preserves normal building blocks and placement items keep their vanilla sneak-interactions for placing blocks, signs, item frames, hoppers, and similar objects against chests.
+
+- Clear feedback reports successful transfers, missing matches, and full storage through the action bar and sounds.
+
+- Multiplayer friendly handles each player's interaction independently.
+
+- Lightweight requires no menus, commands, custom items, recipes, external add-ons, or experimental toggles.
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate both the Quick Chests Deposit Behavior Pack and Resource Pack for your world.
+
+- Hold an ordinary item such as a tool, weapon, food, or resource, or leave your hand empty.
+
+- Sneak and interact with a normal chest or trapped chest. If you are holding a block or another placement item, switch to an ordinary item first so Minecraft can preserve the vanilla placement action.
+
+Matching items move immediately without opening the chest. Interact normally when you want to open and manage it by hand.
+
+Notes
+
+- Both the hotbar and main inventory are checked for matching items.
+
+- An item must match a stack that was already inside the selected chest before the transfer began.
+
+- Special items are moved only when their relevant data matches, protecting differently enchanted, named, damaged, dyed, written, filled, or customized items.
+
+- If the chest becomes full, any untransferred items remain safely in the player's inventory.
+
+- No experimental toggles are required.
+
+Languages
+
+Deposit confirmations, full chest warnings and other feedback are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French and German.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.40 or newer
+
+- Quick Chests Deposit Behavior Pack and Resource Pack must both be active
+
+- No external add-on dependency required
+
+Related add-on
+
+While building, Auto Hotbar Refill keeps the selected slot stocked from your main inventory.

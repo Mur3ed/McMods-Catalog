@@ -1,0 +1,21 @@
+Sweep up loose drops as you move. If a run goes wrong, follow a pixel compass back to where you died.
+
+Item Magnet
+
+Loose items within range move toward you when the path is clear. The default range is 4 blocks and you can set it anywhere from 2 to 8. Sneak to pause the magnet while sorting or dropping items. The magnet icon appears while items are being pulled.
+
+Death Compass
+
+The compass remembers each player's last death and displays its direction and distance above the hotbar. An optional particle trail marks the nearby route. If you died in another dimension, the HUD names the dimension to return to. Guidance stops when you get close.
+
+HUD and settings
+
+Run /loot:menu to toggle the magnet, change its range, or show and hide guidance. The full menu also lets you turn automatic guidance and the particle trail on or off, choose Icons or a Text readout with coordinates, and switch between English and Vietnamese. Use /loot:guide to show the current waypoint again or /loot:guide false to hide it.
+
+Installation
+
+Open the .mcaddon in Minecraft Bedrock and enable its Behavior Pack and Resource Pack in your world. Tested in Survival on Bedrock for Windows 26.65.
+
+Lite on CurseForge
+
+The CurseForge download is Loot & Recovery Lite, with the magnet, the 28 block range control, and the compact pixel compass. Standard edition on TDGL

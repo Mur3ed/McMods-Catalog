@@ -1,0 +1,158 @@
+Create: EXT Fuels
+
+****__~~~~Ths Mod A Extend Mod For Create Bedrock Please Use Wth Create Bedrock
+
+Chemical fuels, portable Fuel Packs and five brand-new generators for the Create add-on.
+
+Mine it. Grind it. Bottle it. Burn it.
+Turn two new ores into chemical fluids, pour them into Fuel Packs and power your Create factory with five generators, from a humble Snow Generator to a mighty Boron Generator.
+
+Table of Contents
+
+- Overview
+
+- Feature Highlights
+
+- The Fuel Chain
+
+- Ores & Powders
+
+- Chemical Fluids
+
+- Fuel Packs
+
+- The Five Generators
+
+- Using a Generator
+
+- Illustrated In-Game Guide
+
+- Installation
+
+- Compatibility & Requirements
+
+- FAQ
+
+- Known Limitations
+
+- Credits & License
+
+Overview
+
+Create: EXT Fuels extends the Create (RE / BE) add-on for Minecraft Bedrock Edition with a complete fuel economy.
+
+Instead of only relying on windmills and water wheels, you can now mine custom ores, process them in Create's own Millstone, brew chemical fluids, seal them in portable Fuel Packs and feed them to generators that plug straight into your Create kinetic network. Shafts snap flush to the generator's output face, speed (RPM) and stress capacity (SU) scale with how fast you burn fuel, and everything works with Create's tanks, pipes, spouts and item drains.
+
+No Create files are modified. EXT Fuels connects through Create's public compatibility API.
+
+Feature Highlights
+
+Feature
+
+2 new ores: Expertil Ore (overworld) and Boron Ore (deep underground)
+
+Millstone recipes: grind ores into Expertil Powder and Boron Powder
+
+5 chemical fluids: Water, Milk, Snow, Lava and Boron, each with its own animated source block
+
+Fuel Packs: portable, reusable canisters; the empty pack is returned when a filled one is used
+
+5 kinetic generators: Snow, Milk, Water, Lava and Boron
+
+Adjustable burn rate: trade fuel life for RPM and stress capacity (10-100 points/min)
+
+Native Create integration: shafts snap flush to the output face, with rotating shaft animation synced to neighbouring shafts
+
+Two guides: an in-game book, plus an illustrated 3D-style tab inside Create's pause-menu guide
+
+Vanilla-style pixel art: bevelled, hand-shaded textures that sit naturally next to Minecraft and Create
+
+Fully tunable: every number lives in one config.js file
+
+The Fuel Chain
+
+Expertil Ore / Boron Ore
+Millstone (Create)
+
+Expertil / Boron Powder
+vanilla bucket + 8 powder (crafting table)
+
+EXT Chemical Bucket place EXT Source Block
+right-click with an Empty EXT Fuel Pack
+
+Filled Fuel Pack
+use on a generator
+
+EXT Generator Create shafts & machines
+
+Ores & Powders
+
+Expertil Ore
+Boron Ore
+
+Where
+Overworld stone, deepslate and tuff, Y -48 to 80
+Deepslate only, Y -63 to -1
+
+Mining
+Pickaxe drops an Expertil Ingot; Silk Touch drops the ore
+Drops itself
+
+Smelting
+Furnace / Blast Furnace gives an Expertil Ingot
+n/a
+
+Millstone
+9 Expertil Powder
+2 Boron Powder
+
+Used for
+Snow, Milk and Water fluids, generator crafting
+Lava and Boron fluids
+
+Tip: Expertil Ingots are needed to craft every generator, so keep some back before you grind all your ore into powder.
+
+Chemical Fluids
+
+Each chemical bucket is crafted shapeless from one vanilla bucket + 8 powder:
+
+Chemical Bucket
+Vanilla bucket
+Powder (8)
+
+Water
+Water Bucket
+Expertil Powder
+
+Milk
+Milk Bucket
+Expertil Powder
+
+Snow
+Powder Snow Bucket
+Expertil Powder
+
+Lava
+Lava Bucket
+Boron Powder
+
+Boron
+Water Bucket
+Boron Powder
+
+Chemical buckets can be placed as animated source blocks, and Create handles them like its own fluids: tanks, pipes, spouts and item drains all work.
+
+Fuel Packs
+
+An Empty EXT Fuel Pack is crafted from 4 Iron Sheet + 4 Glass Pane.
+
+Right-click a chemical source block while holding an empty pack to absorb the fluid and receive a filled pack of that type (Snow, Milk, Water, Lava or Boron).
+
+When a filled pack is used on a generator, the empty pack is returned to you, so a few packs go a long way.
+
+The Five Generators
+
+Craft any generator with this pattern (B is the matching chemical bucket):
+
+E I E E = Expertil Ingot
+I =

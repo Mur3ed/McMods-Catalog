@@ -1,0 +1,97 @@
+PLG's Sneaky Dismount
+
+Sneak and interact with boats, chest boats, or minecarts to make other mobs riding them get off!
+
+PLG's Sneaky Dismount is a lightweight quality-of-life add-on for Minecraft Bedrock Edition. It lets you quickly clear mobs out of vehicles.
+
+Features
+
+- Sneak-interact to request dismount for other mobs riding supported vehicles.
+
+- The interacting player does not board the vehicle when using the sneak-interaction request.
+
+- Other players are kept in the vehicle by default.
+
+- The interacting player is never forcibly ejected.
+
+- No experimental setting toggles required.
+
+How to Use
+
+-
+
+- Put a mob into a boat, chest boat, or minecart.
+
+- Hold Sneak.
+
+- Interact with the vehicle.
+
+- The other mobs riding it will be asked to dismount.
+
+- Release Sneak to ride or interact normally again.
+
+Languages
+
+The pack name, description, and action bar messages are localized in:
+
+- English
+
+- Espanol
+
+-
+
+-
+
+-
+
+Installation
+
+- Back up your world.
+
+- Import the .mcaddon file into Minecraft.
+
+- Enable the BP & RP in your world settings.
+
+- Enter the world and test it.
+
+The resource pack is used for localization, so both packs should be active.
+
+Compatibility
+
+- Minecraft Bedrock Edition 26.60 or newer
+
+- No Beta APIs or experimental gameplay required
+
+Notes & Limitations
+
+- This add-on overrides the vanilla boat, chest boat, and minecart behavior definitions to allow sneak interaction.
+
+- Other add-ons that override the same vehicles may conflict.
+
+- Vanilla vehicle pull-in behavior is still enabled, so a mob that stays too close may be pulled back in.
+
+- As with most behavior packs, enabling it may disable achievements in that world.
+
+FAQ
+
+Does it eject players?
+No. By default, only non-player passengers are ejected.
+
+Does it eject me when I use it?
+No. The interacting player is never forcibly ejected.
+
+Will I accidentally board the vehicle?
+Not when using the sneak-interaction dismount request. That interaction is canceled to prevent boarding.
+
+Can I still ride normally?
+Yes. Release Sneak and interact normally.
+
+Does it work on chest minecarts or hopper minecarts?
+No. Those are not rideable vehicles in vanilla Bedrock.
+
+Why you are so handsome?
+Who knows. :)
+
+Credits
+
+Created by PixelLingual (Fanconma).

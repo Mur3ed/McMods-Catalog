@@ -1,0 +1,105 @@
+Security Camera
+
+Turn your base into a monitored facility. This add-on adds black and white security cameras and a monitor tablet that lets you jump into any camera's view.
+
+Features
+
+- Black and white camera blocks
+
+- Click a camera to cycle its aim: north, east, south, west, up, down
+
+- The lens is drawn only on the aimed face
+
+- Hold the monitor and click a camera to set its name and toggle night vision
+
+- Use the monitor to open a list of cameras in the same dimension
+
+- Register up to 64 cameras per world, with camera list pagination (8 cameras per page)
+
+- While watching, the hotbar is replaced with five remotes: previous, next, night vision, exit, menu
+
+- Your original hotbar items are moved to the inventory and restored when you exit
+
+- Camera names, night vision settings, and up to 64 cameras are saved per world
+
+- In-game text automatically switches between Japanese and English based on your Minecraft language setting
+
+- Camera exit retries resetting the view briefly to prevent rare stuck camera perspectives
+
+- Fixed wall clipping: a camera placed with its lens against a wall no longer shows through the wall
+
+- Embedded cameras use a viewpoint near the lens face and centered, so they no longer look like peering through a 1x1 hole
+
+How to use
+
+- Craft the camera and the monitor, or take them from the creative inventory.
+
+- Place a camera and click it until the lens faces the area you want to watch.
+
+- Hold the monitor and click the camera to give it a name and enable night vision.
+
+- Use the monitor to open the camera list and select a camera.
+
+- Press sneak or run /security_camera:exit to stop watching.
+
+Notes
+
+- No video or images are recorded. Use your device's screenshot feature.
+
+- The camera view ends automatically after 60 seconds.
+
+- Up to 64 cameras per world.
+
+- Requires Minecraft Bedrock 1.26.70 or newer. No experimental toggles required.
+
+- See the GitHub releases page for the full changelog.
+
+License
+
+MIT
+
+Security Camera
+
+- /
+
+-
+
+-
+
+-
+
+-
+
+- 6418
+
+- 5( / / / / )
+
+- 64
+
+- /
+
+-
+
+-
+
+- ()
+
+-
+
+-
+
+-
+
+-
+
+- /security_camera:exit
+
+-
+
+- 60
+
+- 64
+
+- Minecraft 1.26.70
+
+- GitHub Releases

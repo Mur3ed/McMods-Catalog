@@ -1,0 +1,137 @@
+Adorable Mob Collectibles
+
+Turn a shelf, shop counter, or display room into a collection of miniature Minecraft mobs. Adorable Mob Collectibles adds 14 placeable figures to Minecraft Bedrock Edition, from the Chicken to the Legendary Elder Guardian. Open a daily parcel to build your collection, or find a boxed figure while exploring.
+
+Features
+
+- 14 collectible mob figures, each with a boxed and unboxed form
+
+- A 14-day Daily Mail calendar with progress saved per player
+
+- Boxed collectibles in unopened village and structure loot chests
+
+- Five rarity tiers with themed inventory tooltips
+
+- Placeable figures that play a sound, release a heart particle, and rotate on interaction
+
+The Collectible Figures
+
+Place either form on top of a block. Keep some figures in their display boxes and unbox others to show the full model.
+
+Rarity
+Figures
+
+Common
+Chicken, Pig, Cow, Sheep, Zombie
+
+Uncommon
+Goat, Skeleton, Snow Golem
+
+Rare
+Mooshroom, Villager, Endermite
+
+Epic
+Zombie Horse, Steve
+
+Legendary
+Elder Guardian
+
+Box, Rotate, and Pick Up
+
+- Box or unbox. Place one figure by itself in a crafting grid to switch forms. You can box it again any time.
+
+- Interact. Use a placed figure to play a sound and release a heart particle.
+
+- Rotate. Sneak and use the figure, or use it while holding a stick. Each interaction turns it 22.5.
+
+- Pick up. Break the figure in Survival to recover it in the form you placed.
+
+Chicken Figure Turntables
+
+Unboxed Chicken Figure
+
+Boxed Chicken Figure
+
+The Daily Mail Calendar
+
+When you first join a world with the add-on active, you receive Daily Collectible Mail. Use the mail item or run /amc:daily to open the calendar. Select an available parcel to claim its boxed figure, or select another day to preview its reward and rarity.
+
+Reward day
+Figure
+Rarity
+
+7
+Zombie Horse
+Epic
+
+13
+Steve
+Epic
+
+14
+Elder Guardian
+Legendary
+
+You can claim one parcel per real-world day. The claim window resets at midnight UTC. If you miss a day, your streak resets and your next parcel stays in place. Each cycle awards all 14 figures once. A new cycle starts after the next reset once you finish the set.
+
+Loot Chests
+
+Supported unopened chests can contain a boxed figure alongside their regular loot. The chance depends on the chest, and common figures appear more often.
+
+Chance per chest
+Examples
+
+2%
+Village houses
+
+2.5%3.5%
+Mineshafts, shipwreck supply chests, ruined portals, desert pyramids, and jungle temples
+
+5%
+Ancient Cities, buried treasure, bastion treasure, igloos, and woodland mansions
+
+6%
+End City treasure chests
+
+Hunting for the Legendary Elder Guardian? End City treasure is the only chest source. Day 14 of Daily Collectible Mail guarantees the figure.
+
+Tooltips
+
+Hover over a figure in your inventory to see its rarity and a reminder that you can switch forms in a crafting grid.
+
+The Chocolate frame marks Common and Uncommon, striped Love marks Rare, and Heart marks Epic and Legendary. The name and rarity line also use the tiers color.
+
+For Server Owners
+
+Calendar progress is saved separately for each player in the world. Players receive a chat reminder when a parcel is ready.
+
+Commands
+
+Any player can use both commands without enabling cheats.
+
+Command
+What it does
+
+/amc:daily
+Open the Daily Collectible Mail calendar
+
+/amc:mail
+Get a replacement mail item if you no longer have one
+
+Compatibility
+
+Adorable Mob Collectibles requires Minecraft Bedrock Edition 26.60 or newer and uses the stable Script API. Experimental toggles can stay off.
+
+If another add-on edits the same chest loot tables, inventory tooltips, or server-form screen, pack order can affect the feature those packs share.
+
+Installation
+
+- Open Adorable Mob Collectibles.mcaddon in Minecraft Bedrock to import the add-on.
+
+- Create or edit a world. Activate Adorable Mob Collectibles under Behavior Packs and confirm its linked Resource Pack is active.
+
+- Join the world and open your mail or enter /amc:daily to claim the first parcel.
+
+FAQ
+
+Where are the figures in Creative mod

@@ -1,0 +1,81 @@
+Soul Egg
+
+Soul Egg lets you collect mob blood, craft Bloodbound Eggs, and summon mobs using a candle ritual powered by liquid blood.
+
+How to Play
+
+- Hit any mob with an Empty Vial to collect a Blood Vial (each mob can only donate blood once).
+
+- Take an Empty Core to the Nether and use it on Soul Sand or Soul Soil to get a Soul Core.
+
+- Place the Soul Core and Blood Vial inside the Blood Altar to make Purified Blood.
+
+- Put Purified Blood and a regular Egg into the Crimson Converter to create a Bloodbound Egg.
+
+- Set up a Blood Extractor and Blood Bank, link them to a Ritual Circle with the Blood Connector, and summon mobs automatically.
+
+Items
+
+- Soul Egg Grimoire: Given to you when you first join the world (or crafted with a Book and Empty Vial). Use it to open the in-game guide with buttons for every item and block.
+
+- Empty Vial: Hit a mob to fill it with that mob's blood and max HP data.
+
+- Blood Vial: Holds blood from a specific mob.
+
+- Empty Core: Use on Soul Sand or Soul Soil in the Nether to turn it into a Soul Core.
+
+- Soul Core: Used in the Blood Altar to purify mob blood.
+
+- Purified Blood: Used in the Crimson Converter to infuse an Egg.
+
+- Bloodbound Egg: Can be used directly on the ground for a one-time spawn, or placed inside a Ritual Circle for repeated summoning.
+
+- Broken Egg: Occasionally drops when infusion fails in the Crimson Converter. Can be repaired back into a regular Egg with a Slime Ball.
+
+- Blood Connector: Links a Blood Extractor to a Blood Bank, and a Blood Bank to a Ritual Circle (up to 32 blocks apart).
+
+Blocks & Menus
+
+Blood Altar
+
+Purifies raw mob blood.
+
+- Slots: Top slot for Soul Core, bottom slot for Blood Vial.
+
+- Output: Turns the Blood Vial into Purified Blood and returns an Empty Core.
+
+Crimson Converter
+
+Infuses Purified Blood into an Egg to create a Bloodbound Egg.
+
+- Slots: Left slot for Purified Blood, right slot for an Egg.
+
+- Success Rates: 80% for vanilla mobs, 60% for custom mobs, and 30% for boss mobs (Ender Dragon, Wither, Warden). On failure, you get a Broken Egg.
+
+Blood Extractor
+
+Drains blood from nearby mobs within a 10-block radius (2 HP per second, where 10 HP gives 100 mB of blood) and sends it to a linked Blood Bank.
+
+- Menu: Shows a gauge of the linked Blood Bank. Hover over the gauge to check the exact mB.
+
+- Settings Button (gear icon): Opens the live status screen showing scan radius, drain rate, mobs in range, linked Blood Bank info, a Show Drain Particles toggle, and an Unlink Blood Bank button.
+
+Blood Bank
+
+Stores up to 20,000 mB of blood.
+
+- Menu: Shows the live blood tank gauge. Hover over the gauge to see the exact stored mB.
+
+- Settings Button (gear icon): Opens the live status screen with current mB, fill percentage, a Show Transfer Particles toggle, and an Empty Blood Tank button.
+
+Ritual Circle
+
+Summons mobs from a Bloodbound Egg using blood from a linked Blood Bank.
+
+- Setup: Place 4 candles on the diagonal corners around the circle and light them. Interact with a candle in hand to auto-place it on empty corners (missing spots glow with particles).
+
+- Speed Boost: Using 4 Red Candles or Black Candles makes the ritual run 2x faster.
+
+- Blood Cost: Each summon uses 3/4 (75%) of the blood you would extract from that mob's max HP (for example, a 10 HP Cow costs 75 mB, and a 100 HP Iron Golem costs 750 mB). Supports vanilla and custom mobs up to 100 Max HP.
+
+- Details Menu (Sneak + Interact): Shows candle status, loaded egg, blood cost, ritual progress, linked Blood Bank info, and an Unlink Blood Bank button.

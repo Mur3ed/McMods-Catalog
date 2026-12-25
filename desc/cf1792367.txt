@@ -1,0 +1,93 @@
+This addon attempts to revive some gameplay principles in early survival Minecraft in modern Bedrock Edition, while still maintaining the bulk of modern features.
+
+Main Components:
+
+- Inventory space
+
+- Slower pace of gameplay with a higher difficulty
+
+- Reliance on transportation infrastructure
+
+- De-focusing exploration & Structures
+
+Inventory Space
+
+It's well-known that Minecraft players' inventories are perpetually full. With 17 years of new items and no inventory expansions, it's no wonder players struggle to figure out where to put it all. This addon addresses this by removing certain items and lending their functionalities to other items. Here are the items which were removed or greatly curtailed:
+
+- Experience bottle
+
+- Rotten flesh
+
+- Pufferfish
+
+- Poisonous potato
+
+- Rabbit's foot
+
+- Rabbit's hide
+
+- Beef (raw & cooked)
+
+- Chicken (raw & cooked)
+
+- Spider eye
+
+- Fermented spider eye
+
+- Ghast tear
+
+- Metal nuggets (except gold, which was re-worked)
+
+- Magma cream
+
+- Glow ink sac (now used only for making signs glow, crafted from glowstone dust & an ink sac)
+
+- Leaf litter, pink petals, & wildflowers have been removed from world generation.
+
+- Echo shards
+
+In many cases, these clutter items have been replaced with other items in loot tables. Notably, you can find prismarine shards/crystals in a lot of chests & while fishing. You can buy froglights from clerics.
+
+Overly Fast Pace/Lack of Difficulty
+
+When the Adventure Update was released, players were given the ability to sprint. However, Overworld nighttime mob move speeds were not adjusted accordingly. As such, players can trivialize night just by sprinting. Additionally, health was made to regenerate automatically so long as the hunger bar was full. Food was made stackable, so a player could carry nye-unlimited food wherever they went. Thus, the player had an immense effective health pool.
+
+To reverse this, hunger/sprint was removed entirely. Now, food items grant the player the regeneration I effect. Most food items are stackable to only 4. Cakes now give a speed boost when a player eats a slice!
+
+Baby zombies & endermen were removed, as they don't really jive with a player that can't sprint.
+
+Additionally, the enchanting system has been removed. The following enchantments are always applied to items:
+
+- Netherite tools have silk touch.
+
+- Netherite sword has knockback.
+
+- Crossbow has piercing
+
+- Mace has density
+
+- Trident has loyalty
+
+- Netherite helmet has respiration
+
+- Netherite chestplate has thorns
+
+- Netherite leggings have swift sneak
+
+- Netherite boots have frostwalker
+
+I am also of the opinion that the ability to sleep to skip the night trivializes nighttime survival. We removed this ability, and made day/night cycles 3 times longer (1 hour, total). That way, you have enough time to build during the day.
+
+Transportation reliance on infrastructure
+
+Whenever Minecraft added sprinting, this greatly reduced the need for minecarts, as players could travel quite fast. Elytra rockets made this far worse, to a point where minecarts and boats are nearly obsolete. We removed sprinting and elytra rocket boosting. Build a Minecart, silly.
+
+De-focusing Exploration and Structures
+
+Over the years, Minecraft has added more and more structures to the game and created items specific to those structures. These features have generally been great, but the end results after all these years of compounding changes is that the player spends more and more of their time on structure hunting, and less on engaging with the strongest mechanics of the game -- creative building. This addon adds crafting recipes for items which are otherwise structure-specific.
+
+Structures will continue to spawn in your Minecraft world. They just won't be a necessary bottleneck for obtaining certain items.
+
+Recommendations:
+
+I recommend also downloading a mod called Zero XP Anvil on MCPEDL. This will probably be necessary if you want to name creatures using nametags, or name pieces of equipment.

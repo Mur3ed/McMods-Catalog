@@ -1,0 +1,129 @@
+Moneyz Economy v2.0
+
+Moneyz Economy is a modern, full-featured economy, roleplay, and player transaction platform for Minecraft Bedrock Edition powered by the Bedrock Script API (@minecraft/server v2.10.0 and @minecraft/server-ui v2.2.0).
+
+Moneyz powers player balances, dynamic shops, resource exchanges, player-to-player transfers, jobs and payroll, real estate, hotel room reservations, specialty products and pets, daily login rewards, quests, chance games, NPC terminals, world treasury liquidity, transaction ledgers, and developer API integrations.
+
+Table of Contents
+
+- Quick Start
+
+- Player Guide
+
+- Admin Guide
+
+- Economy Modes & Treasury Engine
+
+- Dynamic Shop Engine v3
+
+- ATM & Resource Exchanges
+
+- Jobs and Payroll
+
+- Real Estate & Hotels
+
+- Products, Bundles & Pets
+
+- Daily Rewards & Quests
+
+- Lucky Purchases & Chance Games
+
+- Commands Reference
+
+- NPC Services Setup
+
+- Developer SDK & Cross-Pack Integrations
+
+- Diagnostics & Troubleshooting
+
+Quick Start
+
+1. Enable the Behavior Pack
+
+Add Moneyz Economy to your Minecraft Bedrock world. Moneyz v2.0 uses the Bedrock Script API declared by the pack manifest (@minecraft/server v2.10.0 and @minecraft/server-ui v2.2.0).
+
+2. Initialize the World
+
+As a world operator/owner, execute:
+
+/moneyz:setup
+
+The setup command is idempotent and initializes the world economy:
+
+- Creates the authoritative Moneyz scoreboard objective if missing;
+
+- Initializes all online player balances;
+
+- Grants the caller the moneyzAdmin administrator tag;
+
+- Grants the Moneyz Menu item (zvortex:moneyz_menu);
+
+- Grants an NPC spawn egg where supported.
+
+3. Open Moneyz
+
+Players can open the main interface using the Moneyz Menu item or chat command:
+
+/moneyz:menu
+
+Admins can open the administrative control panel with:
+
+/moneyz:admin
+
+The in-game comprehensive user guide is accessible anytime via:
+
+/moneyz:help
+
+Player Guide
+
+Moneyz Balance
+
+Moneyz uses the Moneyz scoreboard objective as the player currency balance. View your balance in the Moneyz Menu, via the in-game action bar/HUD displays, or with:
+
+/moneyz:balance
+
+Main Menu Access
+
+Holding and using the Moneyz Menu item (zvortex:moneyz_menu) opens the central hub:
+
+- Shops Browse dynamic shop categories and listings with live prices.
+
+- ATM / Exchange Convert valuable resources into Moneyz or buy resources with Moneyz.
+
+- Send Moneyz Direct player-to-player funds transfers.
+
+- Jobs & Employment Apply for jobs, view employment status, or run banker payroll.
+
+- Real Estate & Hotels Rent or buy houses, pay recurring rent, or book hotel room stays.
+
+- Products & Pet Shop Purchase item bundles, pets, entitlements, and specialty products.
+
+- Quests & Daily Rewards Claim daily login bonuses and complete mining, farming, and slaying quests.
+
+- Feeling Lucky & Chance Games Play Lucky Purchase, Blackjack, Craps, Slots, and Test Your Luck.
+
+Admin Guide
+
+Access requires operator permission or the moneyzAdmin tag. Access the central dashboard via /moneyz:admin.
+
+Key Admin Systems
+
+- Setup Wizard Step-by-step diagnostic and world setup checklist.
+
+- Balance Manager Add, remove, or set Moneyz balances for online players.
+
+- Player Tag & Property Manager Toggle individual per-player feature flags (moneyzShop, moneyzATM, moneyzSend, moneyzDaily, moneyzQuest, moneyzLucky, moneyzChance).
+
+- Economy Treasury & Reserves Choose world economy modes, deposit/withdraw liquidity, and manage ATM item reserve backing.
+
+- Shop Manager Create and edit dynamic shop categories, item listings, bundle amounts, prices, and stock limits in real time.
+
+- Job Manager Edit job definitions, salaries, titles, and application requirements.
+
+- Property / Hotel Manager Register and configure map-specific house rentals and hotel rooms.
+
+- Exchange Manager Configure ATM resource exchange rates.
+
+- Product Manager Configure specialty products, bundles, pets, and entitlements.
+
+- Settings Global configuration toggles, daily reward amounts, game win chance percentages, payout multipliers, and logging l

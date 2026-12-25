@@ -1,0 +1,51 @@
+TC Never Hungry
+
+TC Never Hungry ensures that players never run out of food points or saturation, allowing seamless sprinting, mining, exploration, and combat without food management interruptions.
+
+Features
+
+Instant Food and Saturation Stabilization
+
+The addon continuously checks player hunger levels every half second (10 ticks). Whether sprinting, taking fall damage, fighting mobs, or swimming, food and saturation levels remain perpetually sustained at their maximum levels.
+
+Hunger Effect Immunity
+
+Negative hunger debuffs applied by Husks, spoiled meat, raw chicken, or poisonous pufferfish are automatically purged immediately, preventing blurred vision and shaking hunger bars.
+
+Fast Natural Healing Option
+
+When enabled in the configuration menu, having full food and saturation grants accelerated natural health regeneration, helping players recover quickly during intense survival gameplay.
+
+In-Game Configuration Menu
+
+Operators can customize all parameters through an interactive modal interface:
+
+- Master Addon Toggle (enable/disable without world reload)
+
+- Hunger Effect Immunity toggle
+
+- Fast Natural Healing toggle
+
+- Target Food Level slider (10 to 20)
+
+- Target Saturation Level slider (10 to 20)
+
+Access the configuration interface directly via:
+/tc:neverhungry or /tc:hunger
+Operators also receive a settings stick on their initial spawn in the world.
+
+Installation and Compatibility
+
+Add the behavior pack to your world. No experimental toggles or Beta APIs are required. Fully compatible with multiplayer worlds and realms.
+
+- Note: Achievement friendly on Minecraft Bedrock 1.26.40 and below.
+
+Links and Support
+
+- Ko-fi: https://ko-fi.com/toancao
+
+- YouTube: https://www.youtube.com/@toancaomc
+
+- Discord: https://discord.gg/9rch87H9yM
+
+- CurseForge: https://www.curseforge.com/members/toancao/projects

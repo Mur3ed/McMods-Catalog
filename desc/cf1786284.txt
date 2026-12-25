@@ -1,0 +1,46 @@
+What it does
+SepWorks Furnace X2 X3 adds two custom furnaces to your world. The SepWorks Furnace X2 doubles every smelted item, and the SepWorks Furnace X3 triples it same fuel cost and cooking speed as a normal furnace, just more output. Every vanilla smelting recipe works: ores, raw metal blocks, food, glass, stone and more.
+
+Craft the Furnace X2 at a crafting table from 2 blast furnaces, 1 iron block, 2 pale oak trapdoors, 2 pale oak logs and 2 resin clumps. Craft the Furnace X3 from 4 gold blocks, 4 gold ingots and 1 Furnace X2. You can also get one with the commands /sepworks:furnace_x2 and /sepworks:furnace_x3 no cheats required.
+
+Features
+
+- Double output: the Furnace X2 turns every smelt into 2 items.
+
+- Triple output: the Furnace X3 turns every smelt into 3 items.
+
+- Full vanilla recipe coverage, including ores, raw metal blocks, food and blocks.
+
+- Hopper automation: side hoppers auto-sort fuel to the fuel slot and smeltables to the input slot, and never fill the output slot. A top hopper feeds input, a bottom hopper drains output.
+
+- Hopper minecarts parked under the furnace pull finished output automatically.
+
+- Flame and burn state follow the remaining burn time and keep burning after the input is removed.
+
+- Custom furnace UI with an animated progress arrow, a burning flame and a synced x2 / x3 badge.
+
+- Works together with SepWorks Fast Furnace: when it is installed, these furnaces inherit its smelting speed.
+
+- Stable Script API only no Beta APIs and no experimental toggles required.
+
+How to use
+
+- Add the behaviour pack and the resource pack to your world.
+
+- Craft a Furnace X2 or Furnace X3, or use /sepworks:furnace_x2 or /sepworks:furnace_x3.
+
+- Place the furnace, add fuel and something to smelt, and open it like a normal furnace.
+
+- Take the doubled or tripled output from the output slot, or let hoppers and hopper minecarts handle it.
+
+- Sneak and punch the furnace to break it and pick it back up.
+
+Compatibility
+
+- Works on Minecraft Bedrock 26.50 and 26.40.
+
+- No Beta APIs, experimental gameplay or cheats required.
+
+- The original author notes achievement-friendly play on Bedrock 1.26.40 and below.
+
+- Compatible with other addons; if SepWorks Fast Furnace is installed, its smelting speed applies to these furnaces too.

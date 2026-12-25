@@ -1,0 +1,69 @@
+Quick Builder makes building in Minecraft Bedrock fast and easy. Pick a shape, click two points, and the whole structure appears. Walls, domes, stairs, hearts and more, with a live preview before anything is placed.
+
+Highlights
+
+- 25 build modes in a clean icon menu
+
+- Use any block in your hand. No need to keep switching tools
+
+- Air Build. Place points in the air in front of you, no block to click
+
+- Live preview with block outlines, box lines or sparks
+
+- Mirror and Array modifiers to build symmetric or repeated structures
+
+- Copy / Paste / Erase (Creative)
+
+- Undo / Redo
+
+- 3 block sources: the held block, random from your hotbar, or random from your whole inventory
+
+- 3 saveable presets, a status bar, and an ON/OFF switch for the whole builder
+
+- Works in Survival (blocks are taken from your inventory, and given back on undo) and Creative
+
+- Time-budgeted building, so large builds do not freeze the game
+
+Build modes
+
+- Lines and walls: Line, Wall, Diagonal Wall
+
+- Floors and stairs: Floor, Slope, Stairs
+
+- Solids: Box, Pyramid
+
+- Round: Circle, Sphere, Dome, Cylinder, Cone, Arch
+
+- Special: Ellipsoid, Torus, Hexagon, Spiral Stairs, Curve, Heart, Star
+
+- Tools: Single, Copy, Paste, Erase
+
+Most shapes can be Solid, Hollow, or Frame / Open.
+
+How to use
+
+- You get a Builder Wand the first time you join (it can also be crafted: diamond + 2 sticks, diagonal; or use /give @s qb:builder_wand).
+
+- Hold a block (or the wand) and right-click a block to set point A, then right-click again for point B.
+
+- Right-click the air to set a point in front of you (Air Build).
+
+- Sneak + right-click opens the menu (with a block in hand: sneak + right-click on the air).
+
+- Sneak + right-click on a block with a block in hand still places it normally.
+
+Installation
+
+Open the .mcaddon file with Minecraft. Then, in your world's settings, activate both the Behavior Pack and the Resource Pack named Quick Builder.
+
+Notes
+
+- Copy, Paste and Erase need Creative mode.
+
+- Copied structures are kept in memory only (they are lost when you leave the world).
+
+- If something looks missing (icons or outlines), check that the Resource Pack is active as well.
+
+Credits
+
+Everything in this add-on (code, textures, icons, particles) was created from scratch for this project. The idea of a building-helper tool was inspired by the Java mod Effortless Building.

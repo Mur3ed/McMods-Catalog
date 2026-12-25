@@ -1,0 +1,31 @@
+WorldClock is a lightweight Minecraft Bedrock addon that displays the current world time, player coordinates, and day count directly above the hotbar.
+
+It uses a 24-hour clock format and updates automatically, allowing players to check essential world information without opening chat or the debug screen.
+
+The addon also includes an optional Resource Pack that makes the Action Bar background transparent.
+
+WorldClock in-game HUD preview
+
+- 24-hour clock: Displays world time in 00:00 format.
+
+- Coordinates: Shows the player's X, Y, and Z position.
+
+- Day counter: Displays the current Minecraft world day.
+
+- Automatic updates: Refreshes the HUD periodically.
+
+- World time sync: Reads time directly from the Minecraft world.
+
+- Transparent Action Bar: Optional Resource Pack removes the Action Bar background.
+
+- Lightweight: Keeps essential information visible without additional menus.
+
+- WorldClock displays Minecraft world time, not your device's real-world clock.
+
+- The Action Bar is shared with other scripts and addons, so another addon may overwrite the display.
+
+- The optional UI Resource Pack changes the Action Bar background globally, including messages from other addons.
+
+- Achievement-friendly design: WorldClock does not change gameplay progression or provide gameplay advantages. However, Minecraft may disable achievements when custom Behavior Packs are active.
+
+Created by onlyvel

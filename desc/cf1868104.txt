@@ -1,0 +1,30 @@
+RC Squad
+
+This mod adds four vehicles to Minecraft,
+RC Car, RC Helicopter, RC Plane and RC Boat, plus the Remote Control that drives them.
+
+- Everything is crafted at a crafting table from iron, redstone and a few common extras. The boat takes two iron ingots, one redstone dust and an oak boat.
+
+- The RC Boat goes on water. W and S drive forward and back, A and D turn, and sneak ends the drive. It runs through seagrass and kelp and stops at the shore. On land it stays where you put it.
+
+- Use the Remote Control to take over your nearest vehicle, or click a vehicle to pick that one. The view moves to a camera on the vehicle while you drive.
+
+- A newly placed vehicle points the way you are looking, so forward drives away from you.
+
+- The plane has to be flown: it needs speed to take off, and it crashes if it hits something or lands too hard. A crashed plane drops as an item so you can try again.
+
+- At the edge of the loaded world the car and helicopter stop and the plane turns back.
+
+- English and Swedish.
+
+Known issues
+
+- A helicopter or plane left in the air sinks about one block per second while a player is within 48 blocks. Farther away it hangs in the air until someone comes near.
+
+- A newly placed vehicle can take a few seconds to appear (up to about 10 seconds in testing).
+
+- The control hints name keyboard keys.
+
+Requires Minecraft Bedrock 1.26.30 or later. Tested on 1.26.70.
+
+Turn on both the behavior pack and the resource pack.

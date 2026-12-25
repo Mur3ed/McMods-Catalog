@@ -1,0 +1,149 @@
+Java Advancements Bedrock Edition
+
+Version: 1.0.0
+
+Minecraft Edition: Bedrock Edition
+
+Minimum Engine Version: 1.26.30
+
+Target Game Version: 1.26.52
+
+Required Packs: Behavior Pack + Resource Pack
+
+Experiments: Not required according to the current implementation.
+
+Overview
+
+Java Advancements Bedrock Edition brings a Java-inspired advancement and progression system to Minecraft Bedrock.
+
+The objective of this project is to make survival gameplay more rewarding by introducing meaningful objectives, progression milestones, hidden discoveries, and personal challenges.
+
+Instead of relying on the standard account-wide achievement system, this add-on provides its own advancement progression, saved separately for every player and every world.
+
+Whether you are starting a new survival world, exploring the Nether, mining valuable resources, fighting hostile mobs, or completing difficult long-term challenges, there are objectives to work towards.
+
+The system includes 111 advancements, custom icons, an in-game menu, statistics, individual progression, and customizable notifications.
+
+1. 111 Unique Advancements
+
+The add-on includes 111 advancements organized into 9 categories.
+
+CategoryAdvancements
+
+Minecraft10
+
+Mining16
+
+Farming11
+
+Combat14
+
+Adventure17
+
+Nether13
+
+The End8
+
+Challenges11
+
+Secrets11
+
+Total111
+
+The advancements include three progression types:
+
+- Normal Advancements: Regular objectives completed through gameplay.
+
+- Goals: More substantial progression milestones.
+
+- Challenges: Longer-term objectives requiring additional effort.
+
+Every advancement has its own original title, description, and pixel-art icon.
+
+2. Java-Inspired Advancement Progression
+
+The add-on introduces a connected advancement progression system.
+
+Completing an advancement reveals its subsequent objectives.
+
+Advancements are organized into progression trees with parent-child relationships.
+
+The interface displays three main progression states:
+
+- Completed: The advancement has been earned.
+
+- Available: The advancement can be completed.
+
+- Locked: A previous advancement must be completed first.
+
+The interface uses a mobile-friendly form-based layout with text connectors rather than a free-form graphical advancement canvas.
+
+3. Hidden Secret Advancements
+
+Discover 11 secret advancements hidden throughout the system.
+
+Secret advancements remain undisclosed until they are earned.
+
+Before discovering them, the Secrets category displays only the number of discovered entries.
+
+After completing a secret advancement, its title and description become visible.
+
+These hidden objectives include unusual gameplay events and unexpected discoveries.
+
+4. Animated Advancement Notifications
+
+Completing an advancement can trigger three different notification types:
+
+Task Notifications
+
+- Standard advancement completion.
+
+- Custom icon.
+
+- Dedicated notification styling.
+
+Goal Notifications
+
+- Distinct visual appearance.
+
+- Separate notification heading.
+
+- Different sound pitch.
+
+Challenge Notifications
+
+- Special challenge styling.
+
+- Dedicated completion heading.
+
+- Distinct sound effect.
+
+The notification design features a top-right panel with a slide-in animation, approximately five seconds of display time, and a slide-out animation.
+
+Each notification includes an icon, title, and description.
+
+A queue system processes multiple notifications sequentially to prevent them from overlapping.
+
+5. Chat Messages and Sounds
+
+Every advancement can produce multiple forms of feedback:
+
+- Chat notification.
+
+- Animated toast notification.
+
+- Completion sound.
+
+The sound system uses existing Minecraft sounds rather than external audio files.
+
+Players can independently enable or disable each notification type through the settings menu.
+
+Unlock messages are sent only to the player who earned the advancement.
+
+Other players do not receive those unlock messages.
+
+6. Individual Player Progression
+
+Progression is tracked separately for every player.
+
+Each player's advancement record is stored

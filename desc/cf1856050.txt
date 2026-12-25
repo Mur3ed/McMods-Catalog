@@ -1,0 +1,95 @@
+BUSHIDO - Samurai & Ninja Addon
+
+Bring the way of the warrior to Minecraft Bedrock. Bushido adds two complete armor sets, a katana, and throwable kunai and shuriken that hit whatever you are aiming at and leave a glowing trail behind them.
+
+NOTE: This addon was made with AI assistance (Claude, by Anthropic). The code, models, most textures and recipes were generated with AI. The katana texture is the only hand drawn asset.
+
+WHAT IS INCLUDED
+
+11 new items in total: 1 sword, 2 throwable weapons and 8 armor pieces. All of them can be found in the Equipment tab of the creative inventory and can be crafted in survival.
+
+KATANA
+
+A sharp, fast-looking blade with 8 attack damage and 750 durability. It can be enchanted like any sword and repaired with iron ingots.
+
+KUNAI AND SHURIKEN
+
+Right click to throw. Instead of using physical projectiles, throws are instant and hit whatever you are looking at, so they never get stuck in invisible blocks or fall through the world.
+
+Kunai: 7 damage, 32 blocks of range, stacks up to 16. Leaves a steel and red trail. It also works as a short melee weapon (4 damage).
+
+Shuriken: 5 damage, 28 blocks of range, stacks up to 16. Leaves a steel trail.
+
+Details: if a block is in the way, the throw stops there and deals no damage. Each throw uses one item (except in creative mode). There is a short cooldown between throws.
+
+SAMURAI ARMOR
+
+Heavy red lacquered armor with lacing, gold details and real 3D parts: a horned kabuto helmet with neck guard and side flaps, layered shoulder plates, skirt plates on the legs and shin guards.
+
+Protection: helmet 3, chestplate 8, leggings 6, boots 3.
+
+Durability: helmet 363, chestplate 528, leggings 495, boots 429.
+
+Set bonus (full set): Resistance I.
+
+NINJA ARMOR
+
+Light dark armor with a hood, eye slit mask, red sash and steel bracers. Less protection, more mobility.
+
+Protection: helmet 2, chestplate 5, leggings 4, boots 2.
+
+Durability: helmet 165, chestplate 240, leggings 225, boots 195.
+
+Set bonus (full set): Speed II.
+
+Both sets can be enchanted and repaired with iron ingots.
+
+CRAFTING RECIPES
+
+All recipes are crafted in a crafting table and are unlocked from the start, so they appear in the recipe book.
+
+Katana: 2 iron ingots and 1 stick in a diagonal. Iron ingot in the top right, iron ingot in the center, stick in the bottom left.
+
+Kunai (makes 2): 1 iron ingot on top of 1 stick. Can be crafted in the 2x2 inventory grid.
+
+Shuriken (makes 4): iron ingot in the center and iron nuggets above, below, left and right (cross shape).
+
+Armor pieces use the same shapes as vanilla iron armor, with one iron ingot replaced by wool:
+
+Samurai armor uses iron ingots and red wool.
+
+Ninja armor uses iron ingots and black wool.
+
+Helmet: top row iron, wool, iron. Second row iron, empty, iron.
+
+Chestplate: top row iron, empty, iron. Middle row iron, wool, iron. Bottom row iron, iron, iron.
+
+Leggings: top row iron, wool, iron. Second and third rows iron, empty, iron.
+
+Boots: top row wool, empty, wool. Second row iron, empty, iron.
+
+HOW TO INSTALL
+
+1. Download the .mcaddon file and open it with Minecraft. It will import both the Behavior Pack and the Resource Pack.
+
+2. Create or edit a world and activate both Bushido packs.
+
+3. If throwing or set bonuses do not work, check that the behavior pack is active and that your Minecraft version supports scripting (Beta APIs or experimental toggles may be needed depending on your version).
+
+4. When updating, just import the new file over the old one. No need to delete anything.
+
+REQUIREMENTS
+
+Minecraft Bedrock Edition 1.21.60 or newer. Uses the Script API (@minecraft/server).
+
+KNOWN ISSUES
+
+The 3D parts of the samurai armor may look slightly different depending on your skin and game version. If you find anything weird, let me know in the comments with a screenshot.
+
+CHANGELOG
+
+1.0.3: Recipes now unlock from the start and show up in the recipe book.
+
+1.0.2: New samurai armor texture and 3D details.
+
+1.0.1: Fixed pack IDs so updates replace the old ver

@@ -1,0 +1,71 @@
+ORBITAL GOD STRIKE Call Down The Wrath Of The Heavens
+
+by YashuStudio | v1.0 | Minecraft Bedrock 1.26+
+
+Orbital God Strike adds a single, devastating spell to Minecraft Bedrock: the Spell Book. Lock onto a target, darken the sky, open a giant celestial portal, ignite a beam of pure energy and watch a colossal God Sword fall from the heavens.
+
+This is a fully cinematic, script-driven add-on built around one idea: one cast should feel like the end of the world.
+
+Showcase
+
+BEFORE YOU CAST
+
+The final strike destroys terrain and leaves a large crater at the impact point. Always test the add-on in a backup or test world first, and keep your distance from anything you want to keep.
+
+Both the Behavior Pack and the Resource Pack must be activated in your world. The spell will not work correctly with only one of them.
+
+THE SPELL
+
+Spell Book
+
+Craft the Spell Book, aim at your target and use it. The spell locks onto the entity or block you are looking at and begins its casting sequence. A cooldown prevents repeated casting.
+
+Casting Sequence
+
+The cast plays out as a cinematic event: orbital runes and swords form around you, the sky turns to night and every sword locks onto the target together.
+
+Celestial Beam & Portal
+
+A pillar of energy erupts at the target while a giant celestial rune opens in the sky above it, surrounded by rift anchors, god fragments and a swirling vortex.
+
+God Sword Strike
+
+The God Sword emerges from the portal, charges and descends in a final impact. Heavenfall blades rain down, shockwaves tear through the ground and rift eruptions leave a lasting crater.
+
+HOW TO USE
+
+1) Craft The Spell Book: Combine 1 Book, 1 Diamond and 2 Gold Ingots in a crafting table.
+
+2) Pick Your Target: Hold the Spell Book and aim at a target within range.
+
+3) Cast: Use the Spell Book and let the sequence play out.
+
+4) Stay Back: The impact zone is large and destructive.
+
+COMMANDS
+
+Visual Quality: Adjust the effects to suit your device.
+
+/scriptevent ys:quality high /scriptevent ys:quality medium /scriptevent ys:quality low
+
+Effect Previews: Preview individual stages of the spell without casting it.
+
+/scriptevent ys:runes /scriptevent ys:beam /scriptevent ys:portal
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.26+
+Behavior Pack + Resource Pack required
+Works in Survival & Creative Worlds
+Adjustable visual quality for lower-end devices
+Script-based, no experimental toggles required for the spell itself
+
+FUTURE UPDATES
+
+Orbital God Strike is an evolving project. Future updates are planned to add more spells, new effects and further options.
+
+CREDITS
+
+Created & Developed by: YashuStudio
+
+Made by YashuStudio Orbital God Strike v1.0 Bedrock Edition

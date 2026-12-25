@@ -1,0 +1,69 @@
+A MORE LIVING WORLD NATURAL SLAB GENERATION
+
+Have you ever felt that Minecraft's terrain looks too flat and repetitive?
+
+It's time to change that.
+
+Latest Update (Changelog)
+
+- Layer-by-Layer Breaking: Breaking a 16px slab now lowers its height step by step (16px -> 12px -> 4px -> removed) instead of breaking the whole block at once.
+
+- Craftable in Survival: Terrain slabs can now be crafted directly in Survival mode for building and terraforming.
+
+- New Cobblestone Slabs: Added Cobblestone Slabs, behaving just like regular cobblestone blocks.
+
+- Foliage Placement: Flowers can now be placed on Grass Slabs, and dry grass / dead bushes can be placed on Sand Slabs.
+
+Introducing a new environmental system designed to bring more natural details and variation to Minecraft Bedrock.
+
+1. Natural Ground Slabs
+
+Discover naturally generated slabs scattered across the world, creating subtle variations in terrain height and making the ground feel less flat.
+
+- Grass Slabs: Add natural vegetation, flowers, and small plants to grassy environments.
+
+- Sand Slabs: Bring additional surface details to deserts and beaches, now supporting dry grass and dead bushes in desert biomes.
+
+- Coarse Dirt Slabs: Create more varied ground surfaces in suitable biomes.
+
+- Stone Slabs: Add rocky details to mountainous and stone-rich environments.
+
+- Cobblestone Slabs: Provide rugged stone-slab variation with behavior matching regular cobblestone.
+
+- End Stone Slabs: Expand natural terrain details into the End dimension.
+
+2. Craftable, Stackable, Progressive Slabs & Foliage Placement
+
+Build and shape terrain your way with improved slab mechanics:
+
+- Progressive Breaking: Breaking a full-height (16px) slab reduces it layer by layer (16px -> 12px -> 4px -> completely broken), giving you precise control when sculpting terrain.
+
+- Craftable Recipes: Craft terrain slabs directly for survival building and custom terraforming.
+
+- Stackable Slabs: Place slabs on top of one another for smoother elevation transitions and custom layering.
+
+- Foliage Support: Flowers, grass, dry grass, and dead bushes can be placed naturally on their matching slabs without awkward gaps.
+
+3. Biome-Based Generation
+
+Each environment has its own characteristics.
+
+Slabs are distributed according to biome conditions rather than appearing randomly everywhere.
+
+- Grass slabs can generate throughout suitable Overworld biomes.
+
+- Sand slabs naturally appear in deserts and beaches, supporting dry grass and dead bushes in desert biomes.
+
+- Stone and cobblestone slabs fit rocky, mountainous, and selected savanna environments.
+
+- End stone slabs bring extra terrain variation to the End.
+
+- Snowy and frozen biomes receive special treatment to preserve their natural appearance.
+
+A SMALL CHANGE THAT TRANSFORMS THE WORLD
+
+From grassy plains to sandy beaches, rocky mountains, and the End, every surface gains additional details.
+
+A more natural terrain. More environmental variety. A world that feels alive.
+
+Note: I will be adding many new biomes in a future update; they are not yet available. Regarding compatibility with "Vibrant Visuals," I am currently looking for a solution.

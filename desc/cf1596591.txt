@@ -1,0 +1,55 @@
+EuForia Bedrock Debug
+
+A real-time diagnostic HUD overlay for Minecraft Bedrock Edition the F3 debug screen experience, rebuilt to feel like a native Bedrock feature.
+
+Achievement-friendly uses product_type: addon metadata; world achievements remain enabled
+
+Full wiki: [euforiaproject.com]https://www.euforiaproject.com/2026/07/euforia-bedrock-debug.html) If you want to request addons, leave suggestions, or give us direct feedback, feel free to visit our website!
+
+Get the latest updates on our official website first!
+
+About This Addon
+
+EuForia Bedrock Debug overlays a live stream of diagnostic data directly onto your Minecraft Bedrock screen. If you are familiar with the F3 debug screen from Java Edition, this is its Bedrock counterpart designed from scratch for the modern Scripting API with an emphasis on feeling like a native, built-in feature rather than a third-party mod.
+
+Every piece of data comes from the stable @minecraft/server module. There are no experimental toggles, no beta APIs, and no third-party dependencies. It runs on Windows, Xbox, PlayStation, Switch, iOS, and Android exactly the same way.
+
+What's new on V.1.2.0? Major Update
+
+Major updates:
+
+-
+Debug Stick (euforia:debug) open the debug menu by using the item (right-click, tap, or the on-screen Use button), no command typing needed. 1-second cooldown against double-opens. Craft it with redstone dust + clock + compass (shapeless, unlocks on redstone pickup), or /give @s euforia:debug, or the Creative Equipment tab.
+
+-
+Active Effects HUD item live status effects with level and remaining time, e.g. Speed II (45s) ( for permanent ones like beacons). Toggleable per-player, ON by default.
+
+-
+4 new HUD readouts Locator Waypoints (Player), Locale (System), Fog Stack (Environment), and Block Parts for multi-part blocks (Target).
+Also in this version:
+
+-
+Menu readability overhaul: high-contrast buttons with green ON / red OFF states, bold titles, and a live Display Mode + Sections ON summary.
+
+-
+Vanilla item icons on every menu button for faster navigation.
+
+What the HUD Displays
+
+Eight color-coded sections, each refreshed 10 times per second:
+
+[+] Player
+
+Shows your current coordinates (X, Y, Z) with 2-decimal accuracy, the cardinal direction you are facing along with your precise yaw angle, the name of the biome and dimension you currently occupy, your health and hunger as current-versus-maximum bars, your experience level plus progress percentage toward the next level and total lifetime XP earned, your movement speed derived from your velocity in blocks-per-second, and a snapshot of all nine player movement states simultaneously whether you are on the ground, flying, sprinting, sneaking, swimming, gliding with an elytra, standing in water, mid-jump, or climbing a ladder. It also surfaces which game mode you are in and what permission level you hold.
+
+[O] World
+
+Displays the total number of players currently connected, broken down by which dimension each one is in with per-dimension color coding, the number of in-game days elapsed alongside the current time-of-day tick, the active weather with a visual indicator for clear skies, rain, or thunder, the current phase of the moon from the full 8-phase cycle, and the world's difficulty setting.
+
+[@] System
+
+Surfaces server-side performance metrics: the raw tick counter converted into a human-readable runtime (hours, minutes, seconds since the world started), a real-time TPS measurement taken from wall-clock time and smoothed through exponential moving average green when the server is healthy, yellow when it dips, red when it struggles your device's platform type, the active graphics rendering mode, your hardware's memory tier classification, and the maximum render distance your GPU supports measured in chunks.
+
+[>] Target
+
+A raycasting system that fires two independent traces one for blocks, one for entities and shows whichever is closest. For blocks, it reveals the full namespaced typeId, which face of the block you are 

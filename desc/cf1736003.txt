@@ -1,0 +1,73 @@
+Item Unlocker Challenge
+
+Collect every item!
+
+Item Unlocker Challenge is a Minecraft Bedrock add-on that tracks every item a player unlocks, announces each new unlock, and displays collection progress against a fixed master list.
+
+- Author: PrimeStrat
+
+- Recommended Version: Minecraft Bedrock v1.26.50+
+
+Commands
+
+- /iuc:progress Displays your collection progress. When Global Counter is enabled, it displays the shared global total.
+
+- /iuc:collection [filter] Opens a paginated form showing collected [X] and uncollected [ ] items as body text. The optional filter can be:
+
+- all Shows every item (default).
+
+- collected Shows only items you have unlocked.
+
+- missing Shows only items you have yet to unlock.
+
+- /iuc:settings Opens the settings form with three toggles.
+
+- /iuc:reset Operators only. Opens a confirmation form before wiping all collection progress for every player and the global collection. Offline players will be reset the next time they join.
+
+Settings
+
+The add-on includes three configurable settings:
+
+- Global Counter (default: off) When disabled, progress is tracked separately for each player. When enabled, progress is shared across all contributing players.
+
+- Disable Unlock Sound Prevents the random.orb sound from playing when a new item is unlocked.
+
+- Disable Unlock Message Prevents the chat announcement from appearing when a new item is unlocked.
+
+By default, every new unlock broadcasts a chat message and plays the random.orb sound.
+
+What Counts as One Collectible?
+
+Collection progress is tracked by item type ID, meaning item metadata is generally ignored.
+
+- Durability and enchantments: Different durability levels, enchantments, and enchanted books all count as a single item entry.
+
+- Dyed leather armor: Armor colors do not create separate entries.
+
+- Custom names and flavor text: Items with different names or descriptions still count as the same item. For example, every Goat Horn counts as one entry.
+
+- Mob buckets: Buckets containing different mobs, such as axolotls and tropical fish, count according to their individual item IDs.
+
+- Anvils: Damaged and chipped anvils count as the base anvil entry.
+
+- Colored variants: Most colored items, including wool, concrete, shulker boxes, bundles, glazed terracotta, candles, carpets, and harnesses, have separate item IDs and count individually.
+
+- Beds and banners: Each of the 16 colors counts as a separate entry. Bedrock uses a shared item ID for each item type, so the color is determined from the item's localization key.
+
+- Potions: Potions are tracked by their base effect type using the potion component. Splash and lingering delivery types, as well as amplifier and duration differences, do not create additional entries. For example, Speed I, Speed II, and extended Speed count as one entry, while Strength and Night Vision each count separately.
+
+- Tipped arrows: Since tipped arrows share the minecraft:arrow item ID, their effects are identified through the localization key. Each distinct effect, such as Swiftness or Poison, counts once regardless of amplifier or duration. A regular arrow has its own single entry.
+
+License
+
+Copyright (c) 2026 Prime Software Development. All rights reserved.
+
+Videos, streams, and monetized content are welcome. You may use this add-on on your server or include it in a modpack, provided you credit PrimeStrat and link back to the original project.
+
+Selling the add-on, reusing its code, or re-uploading your own version is not permitted.
+
+Thanks
+
+Special thanks to EvidentP for the support!
+
+YouTube: https://www.youtube.com/@EvidentP

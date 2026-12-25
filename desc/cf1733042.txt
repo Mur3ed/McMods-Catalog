@@ -1,0 +1,39 @@
+# WorldEdit & Safe Zone by Sally
+
+A powerful, easy-to-use in-game terrain editor and safe zone protection system for **Minecraft Bedrock Edition (MCPE)**. Everything is controlled seamlessly with a simple **Wooden Axe**!
+
+* **Fill All Blocks:**
+* Fill the selected area instantly.
+* Supports block mixing! (e.g., enter `stone,sand,dirt` to generate a random blend of blocks).
+* Safe validation: Invalid block IDs are automatically blocked to prevent world corruption.
+
+* **Hollow Fill:**
+* Creates hollow boxes with customizable options for **Roofs** and **Floors**.
+* Also supports multiple mixed block types.
+
+* **Clear Area:**
+* Instantly clear all blocks within the selected region to air.
+
+* **Safe Zone Management:**
+* Automatically creates numbered safe zones (`Safe Zone 1`, `Safe Zone 2`, etc.) in just one click.
+* Applies **Weakness 255**, **Resistance 255**, and **Regeneration** to prevent all forms of PvP and protect players inside.
+* Built-in Sub-menu to:
+* Rename zones
+* Teleport directly to any zone
+* Delete zones
+
+---
+
+### How to Use
+
+1. Hold a **Wooden Axe** in your hand.
+2. Break a block to set **Pos 1**.
+3. Interact (Use / Right-click) on another block to set **Pos 2**.
+4. The interactive UI menu will open immediately. Choose the action you want to perform!
+
+---
+
+### Requirements
+* Make sure to enable **Beta APIs** / **Experiments** in your world settings for the scripts to work properly.
+
+**Created by Sally**

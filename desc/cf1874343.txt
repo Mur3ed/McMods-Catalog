@@ -1,0 +1,79 @@
+THE DEEP UNKNOWN Deep-Sea Horror & Living Underwater Ecosystem
+
+The ocean is no longer emptyor safe. THE DEEP UNKNOWN transforms Minecraft Bedrocks oceans, rivers, and deep inland lakes into a mysterious, reactive underwater food chain filled with bioluminescent life, ambush hunters, and a towering apex predator lurking in the abyss.
+
+Built with custom 3D models, emissive bioluminescent textures, bespoke animations, custom underwater audio, and zero experimental toggles, this expansion rewards brave explorers with rare deep-sea materials and functional underwater survival gear.
+
+Meet the Creatures
+
+1. The Abyssal Apex Predator
+
+- Size & Design: ~5-block-long ancient blue-black leviathan with an oversized hinged jaw, double rows of teeth, swept fins, dorsal spikes, glowing cyan bioluminescent markings, and sweeping sensory horns.
+
+- Behavior & AI: Hunts Glowfin, Lantern Stalkers, and submerged players. Pursuing prey through open water, it strikes with heavy melee bites (14 damage, 120 HP), enters a 5s feeding state after defeating prey (+14 HP), and never attacks its own kind.
+
+- Spawning: Extremely rare solitary encounter (max 1 per ~128128 ocean region). Spawns deep underwater across Ocean and Deep Ocean variants.
+
+- Drops:
+
+- Abyssal Scale (13, 100%)
+
+- Abyssal Meat (12, 75%) grants brief Resistance when eaten (with a chance of Nausea)
+
+- Deep Sea Fang (12, 40%)
+
+- Abyssal Core (1, 15%)
+
+2. The Lantern Stalker Ambush Predator
+
+- Size & Design: ~2-block-long dark purple-black deep hunter featuring sharp fangs, flowing fins, and an articulated glowing orange angler lure.
+
+- Behavior & AI: Prefers darker, deeper underwater areas (42 HP, 7 damage). Ambushes Glowfin and nearby players, feeds after a kill (+7 HP), and actively flees from The Abyssal (avoid_mob_type).
+
+- Spawning: Rare solo predator (max 4 per ~128128 region) found in Ocean, Deep Ocean, River, and deeper Overworld Lakes.
+
+- Drops:
+
+- Lantern Gland (1, 100%)
+
+- Dark Membrane (12, 65%)
+
+- Stalker Fang (12, 35%)
+
+- Echo Pearl (1, 10%)
+
+3. The Glowfin Passive Schooling Fish
+
+- Size & Design: ~1.5-block-long streamlined sapphire-teal fish with luminous cyan/turquoise patterns, reflective eyes, and translucent-looking sail fins.
+
+- Behavior & AI: Travels in schools (10 HP) using flocking behavior and flees rapidly when approached by The Abyssal, Lantern Stalkers, or players.
+
+- Spawning: Common pods of 36 (target 1530 per ~128128 water region) across Ocean, Deep Ocean, River, and Overworld Lakes (2+ blocks deep).
+
+- Drops:
+
+- Glowfin Scale (12, 100%)
+
+- Raw Glowfin (1, 50%) grants brief Night Vision when eaten
+
+- Bioluminescent Sac (1, 20%)
+
+Living Ecosystem & Dynamic Population Management
+
+- Real PredatorPrey Food Chain: Predators actively hunt, deal real damage, defeat prey, and heal while feeding; passive Glowfin schools scatter when danger closes in.
+
+- Balanced Regional Spawning: A lightweight player-centered population manager tracks ~128128 water regions, prevents terrain clipping or overcrowding, validates underwater depth & clearance for both oceans and inland lakes, and lets depleted populations recover naturally over time.
+
+- Atmospheric Deep-Sea Audio: Features custom OGG underwater calls, Abyssal proximity tremors, lure pulses, feeding sounds, and sonar pings designed for suspense without constant noise spam.
+
+Custom Loot, Equipment & Progression
+
+Collect deep-sea trophies to craft five functional survival tools at a Crafting Table:
+
+ItemRecipe MaterialsSurvival Function
+
+Abyssal Helmet5 Abyssal Scale + 1 Abyssal Core4 Armor (420 durability). Grants Water Breathing and flicker-free Night Vision while submerged.
+
+Deep Sea Chestplate8 Abyssal Scale8 Armor (520 durability). Grants Resistance I and Conduit Power while submerged.
+
+Deep Sea Lantern2 Lantern Gland + 1 Bioluminescent Sac + 2 Glass PanePortable underwater Night Vision + Conduit aura; active use triggers an Abyssal Flare that boosts Conduit Power and repels Lantern Stalkers within 12m (10s cooldown).

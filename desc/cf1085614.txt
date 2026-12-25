@@ -1,0 +1,41 @@
+Anti Combat Log in a nutshell
+
+Anti Combat Log kills players who combat logs and drops their items on the ground, the addon also adds an Anti Spawn Kill feature which prevents players who just died from getting killed for 30s (You can change the amount of time people are in combat for and how much time people are protected by Anti Spawn Kill)
+
+Commands
+
+Other (toggleable with the commands shown above) features:
+
+Mobs trigger combat (mobtriggerlog)
+
+When turned on, hostile mobs will trigger combat
+
+Disable TP in combat (disabletpcombat)
+
+When turned on, teleportation is disabled while in combat
+
+Pots in combat (potionsincombat)
+
+When turned off, potions will be disabled in combat
+
+Crystal PVP (crystalpvp)
+
+When turned off, crystal pvp will be disabled (obviously)
+
+Items drop on log (itemdroplog)
+
+When turned on, items and xp will drop immediately on combat logging, instead of after the logger joins again
+
+Disable elytra in combat (disableelytracombat)
+
+When enabled, elytras are disabled in combat
+
+Experimental Features
+
+- ACL Only requires Beta APIs
+
+OLD:
+
+NEW:
+
+If you still need more, go to this YouTube video!:

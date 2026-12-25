@@ -1,0 +1,105 @@
+RB Crop XP
+
+Earn experience points automatically when harvesting crops in Minecraft Bedrock Edition. Fully compatible as an optional standalone add-on or alongside harvesting automation packs.
+
+Overview
+
+RB Crop XP is a lightweight gameplay addon that rewards players with experience points when harvesting mature crops and fruits across their Minecraft Bedrock worlds.
+
+Designed with modularity in mind, it functions seamlessly whether you are farming manually by hand or using automated mass-harvesting tools.
+
+Want to harvest faster too? Check out RB Smart Harvest, the companion addon that mass-harvests and replants whole crop fields, and pairs perfectly with RB Crop XP.
+
+Key Features
+
+- Comprehensive Crop Support: Gain XP orbs dynamically when harvesting wheat, carrots, potatoes, beetroot, nether wart, cocoa pods, sweet berry bushes, melons, and pumpkins.
+
+- Flexible Harvesting Mechanics:
+
+- Block Breaking: Standard ground crops, nether wart, cocoa pods, melons, and pumpkins drop XP when broken at maturity.
+
+- Right-Click Interaction: Mature sweet berry bushes reward XP instantly when harvested via player interaction.
+
+- Natural Growth Verification: Experience points are reserved exclusively for naturally grown crops and fruits at full maturity.
+
+- Standalone or Cooperative: Works out of the box for standard farming, and features built-in cross-addon support to coordinate with automated harvesting packs such as RB Smart Harvest.
+
+- Achievement Friendly: Built without triggering cheat flags, keeping Xbox achievements active in your world.
+
+- Lightweight & Optimized: Built cleanly using modern Minecraft Script API standards with zero lag impact.
+
+How It Works
+
+- Plant and Grow: Cultivate your crops, bushes, stems, and jungle logs to full maturity.
+
+- Harvest:
+
+- Break mature ground crops, cocoa, melons, and pumpkins.
+
+- Right-click mature sweet berry bushes to pick their berries.
+
+- Collect XP: Gather the experience orbs dropped directly from your successful harvests.
+
+Experience amounts scale naturally based on the rarity and growth time of each crop type (ranging from 1 XP for basic crops up to 5 XP for naturally grown melons and pumpkins).
+
+Pairs Perfectly with RB Smart Harvest
+
+RB Smart Harvest is the companion addon for fast, hassle-free farming:
+
+- Mass Harvesting: Sneak and break a mature crop to harvest every connected crop of the same type, up to 512 at once.
+
+- Harvest and Replant: Press the interact button on a mature crop to harvest and replant it, or sneak and interact to replant the whole field.
+
+- Fortune Support: Fortune on your main-hand item increases drops, just like vanilla.
+
+- Automatic XP: When RB Crop XP is installed, every crop harvested by Smart Harvest rewards experience.
+
+Download on CurseForge
+
+Download on MCPEDL
+
+Feature Comparison
+
+Feature
+Vanilla Minecraft
+RB Crop XP
+
+Crop Break XP
+Fixed vanilla values per crop block
+Dynamic scaling by crop type
+
+Manual Harvest
+Supported
+Supported with mature check
+
+Automated Harvest
+Not supported natively
+Fully bridged via script events
+
+Growth Validation
+Standard vanilla drops
+Validates natural crop maturity
+
+Xbox Achievements
+Enabled
+Enabled
+
+Compatibility & Technical Notes
+
+- Minecraft Bedrock Edition: Works seamlessly across Single-Player, LAN worlds, and Bedrock Dedicated Servers (BDS).
+
+- Add-on Modularity: Can be installed independently for vanilla gameplay or paired with automated harvesting behavior packs via script events.
+
+- Scope: Focuses entirely on balanced crop experience distribution across all major farming types.
+
+Frequently Asked Questions
+
+Q: Do I get XP if I break immature crops?
+
+A: No. Experience is only granted when harvesting fully mature crops or interacting with mature berry bushes.
+
+Q: Does this work with automated harvesting packs?
+
+A: Yes! RB Crop XP includes cross-addon communication hooks that automatically trigger XP drops when used alongside compatible mass-harvesting add-ons, such as RB Smart Harvest.
+
+Q: Do I need experimental set

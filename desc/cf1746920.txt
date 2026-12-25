@@ -1,0 +1,139 @@
+Dark Multiverse 6.6.1 Powers & Crafting Cheat Sheet
+
+Short bullet-point reference: controls, crafting, and how to get and use every power.
+
+Controls
+
+Switch ability: double-tap Sneak
+
+Use ability: Sneak + Jump (charged abilities: hold, release to fire; hold-type abilities: keep Sneak held after starting)
+
+Flight: Sneak + Jump toggles, Jump = up, Sneak = down
+
+Melee abilities: Sneak + Punch
+
+Check your progress: /scriptevent vsp:check <power>; list all origins: /scriptevent vsp:paths all
+
+Crafting (Crafting Table)
+
+Guide, rings and lanterns
+
+Power Guide: Book, Diamond, Paper, Emerald. Pattern: B D B / P V P / B D B (V = Emerald)
+
+Lantern Rings (Orange, Blue, Red): A B A / B C B / A B A
+
+A = Amethyst Shard, B = Gold Ingot, C = Orange / Blue / Red Dye
+
+Orange Lantern: A = Gold Ingot, B = Iron Ingot, C = Orange Dye (same pattern)
+
+Blue Lantern: A = Lapis Lazuli, B = Iron Ingot, C = Blue Dye
+
+Red Lantern: A = Blaze Powder, B = Iron Ingot, C = Red Dye
+
+Lantern armor (shaped, unlocked by the matching ring)
+
+Material: Blue = Diamond, Orange = Gold Ingot, Red = Redstone
+
+Helmet: 5 material. AAA / A_A
+
+Chestplate: 8 material. A_A / AAA / AAA
+
+Leggings: 7 material. AAA / A_A / A_A
+
+Boots: 4 material. A_A / A_A
+
+Weapons and shields
+
+Blue Aegis Shield: T C T / T I T / _ T _
+
+T = Iron Block, C = Power Core Potion, I = Iron Ingot
+
+Power Core Potion: Brewing Stand, Potion + Amethyst Shard
+
+Darkness Sword: _ O _ / _ O _ / _ S _ (O = Obsidian, S = Amethyst Shard)
+
+Death Dagger: shapeless, Iron Ingot + Amethyst Shard + Echo Shard
+
+Dampening gear
+
+Power Dampening Block: I I I / I R I / I I I (I = Iron Ingot, R = Redstone)
+
+Death Dampening Block: ring of 8 Obsidian around a Power Dampening Block
+
+Heavy Dampening Block: I P I / P D P / I P I (I = Iron Block, P = Power Dampening Block, D = Death Dampening Block)
+
+Power-Dampening Cuffs: I _ I / R N R / _ I _ (I = Iron Ingot, R = Redstone, N = Netherite Scrap)
+
+Not craftable (summoned or from another add-on)
+
+Hope Hammer (30 s, Blue Lantern power), Rage Axe (20 s, Red Lantern power), Orange Mace (60 s), Hope Aegis (30 s): summoned with the matching power and ring energy
+
+Compound V items: from the Vought add-on
+
+Powers: how to get them and what they do
+
+All conditions in brackets must be true at the same moment. If a power lists several "Get" lines, any one of them works.
+
+Metahuman powers
+
+Blackout Harbinger [circuit]
+
+Get: Mine Redstone Ore (Haste, carry Copper Ingot)
+
+Does: High Jump, Armed and Dangerous, Circuit Gun
+
+Chromatic Despot [rainbow_defender]
+
+Get: Stand in rain (Resistance, near Prismarine)
+
+Does: Defensive Blasts, Toggle Shield, Toggle Blade
+
+Citrus Cataclysm [lemon_boy]
+
+Get: Hold at Y 120+ during the day (Speed, carry Golden Apple)
+
+Does: Lemon Transformation, SuperSpeed, Citrus Vision, Lemon Flight, Lemon Punch, Lemon Burst
+
+Gamma Requiem [gamma_radiation]
+
+Get: Take magic/poison/Wither damage (Poison, carry Fermented Spider Eye, Y 20 or lower)
+
+Does: Gamma Transformation, Thunder Clap, Ground Smash, Gamma Leap, Gamma Overdrive
+
+Graviton Aegis [graviton_aegis]
+
+Get: Land after a 24+ block fall (Slow Falling, carry Feather)
+
+Does: Mass Reversal, Vector Glide, Gravity Well
+
+Grim Velocity [speedforce]
+
+Get: Get struck by lightning (Speed) or sprint 30 s non-stop
+
+Does: Speed Burst, SuperSpeed, Speed Punch, Aerokinesis, Phase, Speed Healing, Time Dilation
+
+Heliocrown Vanguard [heliocrown]
+
+Get: Hold during the day (Fire Resistance, carry Gold Ingot, near Beacon)
+
+Does: Solar Lance, Radiant Guard, Sunfall Impact, Dawn Recovery
+
+Hex of Ruin [chaos_magic]
+
+Get: Take Wither damage (Poison, near Obsidian)
+
+Does: Mind Control, Astral Projection, Possession, Chaos Bolt
+
+Iron Revenant [redstone_mech]
+
+Get: Stand on Redstone Block (Haste, carry Compass)
+
+Does: Repulsor Blast, Redstone Grenade, Alter Size, Add Redstone
+
+Malcode Phantom [code_wraith]
+
+Get: Hold underground, Y 20 or lower (Night Vision, carry Compass, near Redstone Ore)
+
+Does: Wraith Shove, Leave Body, Hide Armor
+
+Negative Speedfor

@@ -1,0 +1,23 @@
+What's content in this pack:-
+
+*Block drops: every block a player breaks keeps its normal drop and also gives one CobbleDrock reward. The reward can be a Pokemon matched to the block type, a legendary from diamond, netherite or amethyst blocks, or an item such as balls, stones or candy.
+
+*Mob kills: killing a vanilla mob can also drop a Pokemon or item, with its own chance setting.
+
+*Rarity tiers: spawns use common, rare, epic and ultra tiers. Higher tiers show an action-bar message like "EPIC! appeared!" with a sound.
+
+*Shiny chance: it has a configurable shiny chance.
+
+*Spawn cap: it limits how many spawned Pokemon stay around. Extras are removed, except party Pokemon and ones in battle.
+
+*Pokemon spawning: it appears to hand spawn requests to the Cobblemon pack through a lota: bridge and waits for the result, so it needs the Cobblemon BP active.
+
+Settings (world owner only)
+
+*Settings item: a named nether star, "CobbleBreak Settings". Right-click it to open a menu with CobbleBreak Drops ON/OFF and Original Drops ON/OFF. With Original Drops off, you only get the Cobbledrock drop.
+
+*Commands: it uses /scriptevent commands: rcd:menu, rcd:item, rcd:status, rcd:enable, rcd:replace, rcd:creative, rcd:blockchance, rcd:mobchance, rcd:shiny and rcd:maxactive.
+
+*Defaults: drops don't trigger in creative mode unless you turn that on.
+
+Compatible:-working with the latest version of CobbleDrock

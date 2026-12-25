@@ -1,0 +1,199 @@
+This add-on introduces additional light blocks that can be crafted and used as decorative elements in your builds. It includes wooden lamps, copper lanterns, and various other light sources.
+
+(v1.12.6)
+
+NEW UPDATES:
+
+Version: 1.12.6
+
+Version: 1.12.6
+
+NOTE:
+
+- This update only works with Minecraft version 26.70 and higher.
+
+BLOCKS:
+
+- Added new stone-type lanterns:
+
+- Polished Calcite Brick Lantern
+
+- Polished Calcite Brick Soul Lantern
+
+- Packed Ice Brick Lantern
+
+- Packed Ice Brick Soul Lantern
+
+- Snow Brick Lantern
+
+- Snow Brick Soul Lantern
+
+- Custom blocks now produce vibrations and no longer obstruct vibration signals detected by Sculk Blocks and the Warden.
+
+- Walls, Fences, Bars, and Glass Panes now only connect to custom blocks when attached to a full solid block or the appropriate connection side of a block. They will no longer connect to non-full solid blocks.
+
+TECHNICAL CHANGES:
+
+- Added local lighting color subpack settings:
+
+- Apply lighting colors to both vanilla and custom light sources.
+
+- Apply lighting colors to custom light sources only.
+
+- Updated several files to 26.70 version.
+
+Version: 1.12.5
+
+Version: 1.12.5
+
+NOTE:
+
+- This update only works with Minecraft version 26.50 and higher.
+
+BLOCKS:
+
+- Added Poplar Wood Lamp.
+
+- Added Poplar Wood Lantern.
+
+- Custom blocks now have assigned instrument sounds when played by a Note Block.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.50 version.
+
+Version: 1.12.4
+
+Version: 1.12.4
+
+NOTE:
+
+- This update only works with Minecraft version 26.30 and higher.
+
+BLOCKS:
+
+- Added new Stone-type Lanterns:
+
+- Cinnabar Lantern
+
+- Cinnabar Soul Lantern
+
+- Cinnabar Brick Lantern
+
+- Cinnabar Brick Soul Lantern
+
+- Sulfur Lantern
+
+- Sulfur Soul Lantern
+
+- Sulfur Brick Lantern
+
+- Sulfur Brick Soul Lantern
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.20 version.
+
+Version: 1.12.3
+
+Version: 1.12.3
+
+NOTE:
+
+- This update only works with Minecraft version 26.20 and higher.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.20 version.
+
+BLOCKS:
+
+- Added local lighting effects to all custom light-emitting blocks.
+
+- Fixed Granite Lantern friction values.
+
+- Fixed the ambient occlusion of the Amethyst Lamp and Jack o' Soul Lantern.
+
+Version: 1.12.2
+
+Version: 1.12.2
+
+NOTE:
+
+- This version may no longer be able to update over older versions.
+
+- This update only works with Minecraft version 26.10 and higher.
+
+TECHNICAL CHANGES:
+
+- Changed the UUID to fix importing issues on Realms. (Note: This will prevent the add-on from updating over older versions.
+
+RECIPES:
+
+- Removed some of the extra recipe files.
+
+- Improved recipe unlocking: custom block recipes are now unlocked when any of their crafting ingredients are obtained.
+
+- Mossy Cobblestone Lantern recipes using Moss Carpets now require 1 instead of 2.
+
+- Mossy Stone Brick Lantern recipes using Moss Carpets now require 1 instead of 2.
+
+Version: 1.12.1
+
+Version: 1.12.1
+
+NOTE:
+
+- This update only works with Minecraft version 26.0 and higher.
+
+BLOCKS:
+
+- Fixed the missing textures of Birch Wood Lamp in Vibrant Visuals.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.0 version.
+
+Version: 1.12
+
+Version: 1.12
+
+NOTE:
+
+- This update only works with Minecraft version 1.21.130 and higher.
+
+TECHNICAL CHANGES:
+
+- Updated for compatibility with Minecraft versions 1.21.130.
+
+BLOCKS:
+
+- Custom blocks now support precipitation behavior.
+
+- Copper Lamps now have PBR texture support.
+
+- Improved the PBR texture support of Large Copper Lanterns, Amethyst Lamp, and Quartz Lamps.
+
+Version: 1.11
+
+Version: 1.11
+
+NOTE:
+
+- If youre updating from an older version, this add-on may not work properly in existing worlds.
+
+- This update only works with Minecraft version 1.21.120 and higher.
+
+TECHNICAL CHANGES:
+
+- Changed all identifiers.
+
+- Shortened several file names.
+
+- Rewrote all Script API event code.
+
+- Added language support for Spanish and Japanese.
+
+BLOCKS:
+
+- Adjusted the selection box, collision box, hardness, and blast resistance of most custom bloc

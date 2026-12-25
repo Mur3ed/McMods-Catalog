@@ -1,0 +1,59 @@
+# Pyrow's Dice SMP
+
+**Roll the dice. Collect Card Essence. Survive.**
+
+Pyrow's Dice SMP brings the Dice SMP experience to Minecraft Bedrock. Every player gets their own dice, a personal set of abilities that grow stronger as you rack up kills, and a life system built around Card Essence. Lose all of it and you're out, until someone gambles on a Joke of Life card to bring a fallen player back.
+
+---
+
+## The Dice
+
+- Every player spawns with an **Unrolled Dice**. It can't be dropped, and you keep it through death.
+- **Left-click** (or use) the dice to roll. The dice animation flips through the faces, slows down, and lands on your result.
+- The rolled dice stays in your hand until the ability ends. Then it resets to an unrolled dice after a short cooldown.
+- Each roll gives a different ability. **But beware:** there's a chance of rolling a *bad* effect that backfires on you.
+
+### Dice presets
+Every player is assigned a different **dice preset**, and each face of your dice maps to one ability in that preset. Roll and hope for the good one!
+
+**Inferno Stormcaller Frostbound Shadow Bloodline Titan Wanderer Gambler**
+
+Use `/pyrow:diceinfo` to see your preset, your level, and what each face gives you.
+
+### Abilities
+**Good rolls**
+Speed Surge Titan Skin Lifebloom Leap of Ages Phantom Step Inferno Aura Lightning Call Frost Nova Vampiric Fury Shockwave Hunter's Sight Dragon Dash Blink Thorns Aura Earthen Guard Wild Magic Soul Drain Warlord Aqua Lung Gravity Well
+
+**Bad rolls (backfires)**
+Cursed Chains Dizzy Dice Snake Eyes Butterfingers Fire Fumble Gravity Glitch Self Shock
+
+---
+
+## Card Essence & Levels
+
+- You start with **5 Card Essence** and can hold up to **25**.
+- **Killing a player gives you +1 Card Essence. Dying costs you 1.**
+- More Card Essence means a higher **level (15)**. Higher levels give longer, stronger abilities and a **lower chance of a bad roll**.
+- Card Essence can be withdrawn as an item with `/pyrow:withdraw [amount]`. Right-click one to absorb it back into your total.
+
+| Level | Card Essence needed |
+|:-----:|:-------------------:|
+| 1 | 1 |
+| 2 | 6 |
+| 3 | 10 |
+| 4 | 15 |
+| 5 | 20 |
+
+---
+
+## Elimination & the Joke of Life
+
+If you lose **all** your Card Essence, you're **eliminated** and put in spectator mode.
+
+The only way back is the **Joke of Life card**. Using one revives a **random** eliminated player, who returns with 3 Card Essence and brief protection. Want a specific friend back? Keep crafting cards until the dice land your way.
+
+---
+
+## Crafting
+
+**Card Essence**

@@ -1,0 +1,175 @@
+Advance Admin Log
+
+A lightweight administration addon for Minecraft Bedrock that helps server owners monitor players, detect suspicious activity, and protect their world using a simple Recovery Compass menu.
+
+Features
+
+Player List
+
+-
+
+View every player that has joined the world.
+
+-
+
+View player inventory.
+
+-
+
+View live location.
+
+-
+
+View last known location.
+
+-
+
+View last death coordinates.
+
+Dangerous Activity Detection
+
+-
+
+Detect TNT placement and crafting.
+
+-
+
+Detect TNT Minecart placement and crafting.
+
+-
+
+Detect players carrying TNT, TNT Minecarts, or Bundles.
+
+Banned Items
+
+-
+
+Ban or unban items with a toggle.
+
+-
+
+Instantly removes restricted items from player inventories.
+
+-
+
+Supports:
+
+-
+
+TNT
+
+-
+
+End Crystal
+
+-
+
+Bundle (All Colors)
+
+-
+
+Crafter
+
+-
+
+Slime Block
+
+-
+
+Honey Block
+
+-
+
+Elytra
+
+-
+
+Trident
+
+-
+
+Mace
+
+X-Ray Risk Detection
+
+-
+
+Detect suspicious diamond mining.
+
+-
+
+Automatically classifies players as:
+
+-
+
+Low
+
+-
+
+Medium
+
+-
+
+High
+
+-
+
+Extreme
+
+Container Logs
+
+-
+
+Records every player who opens a Chest or Barrel.
+
+-
+
+Saves player name, coordinates, date, and time.
+
+Admin Mode
+
+-
+
+Spectate any online player for 30 seconds.
+
+-
+
+Automatically returns you to your original location afterwards.
+
+Access Management
+
+-
+
+Grant or revoke Admin Log access.
+
+-
+
+Toggle whether everyone or only authorized players can use the menu.
+
+Requirements
+
+-
+
+Beta APIs must be enabled.
+
+-
+
+Pure Behavior Pack.
+
+-
+
+No Resource Pack required.
+
+-
+
+Achievement Friendly.
+
+-
+
+Multiplayer & Realms compatible.
+
+Credits
+
+Inspired by Timoxa_Craft_Studio's Admin Logs.
+
+This addon was developed independently while taking inspiration from their original project. I do not claim the original idea as my own. Huge thanks to Timoxa_Craft_Studio for creating an amazing addon that inspired this project.

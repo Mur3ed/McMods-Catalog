@@ -1,0 +1,81 @@
+AI Player Steve (v1.0.0)
+
+Ever felt lonely playing singleplayer Survival? With AI Player Steve, you get an intelligent, immortal, and interactive AI companion who talks with you using custom author phrases, builds houses, finds ores and villages, protects you from monsters, plays music, sleeps beside you, and solves math problems!
+
+Key Features
+
+Instant Starter Chest: As soon as you spawn in a new world, a chest automatically appears right next to you containing the Steve Spawn Egg and the Emerald Chat ( Steve) item.
+
+Interactive Emerald Chat: Hold and use the Emerald to open a clean chat window and talk directly to Steve using natural commands and questions.
+
+Immortal Bodyguard & Auto-Protection: Steve is completely invincible and cannot die. Whenever any hostile mob or enemy attacks you, Steve instantly teleports to the attacker, eliminates them, and says "Don't touch my friend!".
+
+Automatic House Builder: Ask Steve to build a shelter (building house steve) and he will construct a complete wooden and cobblestone house equipped with a crafting table, furnace, chest, and torch.
+
+Ore & Village Locator: Ask Steve for the exact X Y Z coordinates of nearby Villages, Diamonds, Iron, Gold, Coal, Emeralds, Redstone, Lapis, Copper, Quartz, or Ancient Debris.
+
+Built-in Math Calculator: Type any math equation into the Emerald Chat (such as 2+2, 10x5, 100:4, or 15+30*2) and Steve will instantly reply with the exact answer.
+
+Nighttime Sleep Companion: When you go to sleep in a bed at night, Steve places his own red bed nearby, wishes you "Good night", and tracks how many days you have slept.
+
+Author Texts & Custom Phrases
+
+Steve features unique custom dialogues and reactions written specifically for this addon:
+
+hi / hi steve "hi! Can I am help you?"
+
+how are you "nice! How are you too?" (Reply i'm nice too "Good!")
+
+are you nice "Yes, I'm good!"
+
+i hate you "Wo wo wo stop don't angry my friend!"
+
+sorry / i'm sorry "No problem"
+
+you ugly / you are ugly "Why? I am not ugly don't ask that. You need help?" (Supports yes / no replies)
+
+christmas skin "I don't know"
+
+need talk / need to talk "Talk ask me something!"
+
+going sleep "Okay Good night!"
+
+say <any text> Makes Steve repeat your exact words in global chat.
+
+Unknown messages Steve asks "you need help?" and responds to your yes or no answer.
+
+Actions, Items, Music & Calculator Commands
+
+follow me Steve follows you wherever you go (and teleports if you get too far).
+
+steve come here Calls Steve directly to your position.
+
+building house steve Builds a starter survival house right next to you.
+
+kill him! Steve teleports to nearby hostile monsters and eliminates them all.
+
+steve kill <mob> Eliminates a specific mob nearby (e.g., steve kill zombie).
+
+where village Gives the exact X Y Z coordinates of the nearest village.
+
+where iron / where diamond / where's <ore> Finds nearby ores (gold, emerald, coal, redstone, lapis, copper, quartz, ancient debris).
+
+give me <item> <amount> Steve gives you items (e.g., give me diamond 10, give me sword, give me iron).
+
+i'm hungry Steve gives you 64 Bread.
+
+days have i slept Tells you the total number of nights you have slept.
+
+play music / stop play music Plays or pauses the custom track Video 27 (asks "Continue?" when stopped).
+
+<math expression> Solves math problems automatically (supports +, -, *, x, /, :).
+
+Installation & Requirements
+
+1. Download and import both the Behavior Pack (BP) and Resource Pack (RP) into Minecraft Bedrock.
+
+2. Create a new world and activate both packs.
+
+3. Open Experiments in the world settings and enable Beta APIs (required for the AI scripts to run).
+
+4. Enter the world, open the starter chest, spawn Steve, and use the Emerald to start chatting!

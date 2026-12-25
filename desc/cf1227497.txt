@@ -1,0 +1,209 @@
+Nico's More Mineshafts is an add-on that introduces new mineshaft structures that generate naturally in your world. Each mineshaft varies in design, length, and loot. There are three types of mineshafts: oak wood mineshafts, spruce wood mineshafts, and ancient mineshafts.
+
+(v1.8.4)
+
+NEW UPDATES:
+
+Version: 1.8.4:
+
+Version: 1.8.4
+
+NOTE:
+
+- This update only works with Minecraft version 26.60 and higher.
+
+MINESHAFTS:
+
+- Mineshaft Rooms will now generate less frequently in custom mineshafts.
+
+MOBS:
+
+- Reworked all custom loot table pools.
+
+- Added the following vanilla items to structure loot tables:
+
+- Bundles
+
+- Copper Torch
+
+- Cushions
+
+- Filled Maps
+
+- Music Disc Bounce
+
+- Music Disc Lava Chicken
+
+- Music Disc Tears
+
+- Poplar Sapling
+
+- Red Shrub
+
+- Shelf Mushroom
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.60 version.
+
+Version: 1.8.3:
+
+Version: 1.8.3
+
+NOTE:
+
+- This update only works with Minecraft version 26.50 and higher.
+
+MINESHAFTS:
+
+- Reworked mineshaft generation to prevent structures from generating too close to or colliding with other structures.
+
+MOBS:
+
+- Skeleton Miner:
+
+- Will no longer regenerate health while sitting.
+
+- Will no longer be aggressive toward Villagers.
+
+BLOCKS:
+
+- Custom blocks now have assigned instrument sounds when played by a Note Block.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.50 version.
+
+Version: 1.8.2:
+
+Version: 1.8.2
+
+NOTE:
+
+- This update only works with Minecraft version 26.30 and higher.
+
+MINESHAFTS:
+
+- Improved mineshaft generation.
+
+- Oak Wood Mineshafts and Spruce Wood Mineshafts now generate only between Y levels 32 and -32 in the Overworld.
+
+TECHNICAL CHANGES:
+
+- Added structure generation subpack settings:
+
+- Normal Structure Spawn Rates
+
+- Lower Structure Spawn Rates
+
+- Higher Structure Spawn Rates
+
+- Updated several files to 26.30 version.
+
+Version: 1.8.1:
+
+Version: 1.8.1
+
+NOTE:
+
+- This update only works with Minecraft version 26.20 and higher.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.20 version.
+
+Version: 1.8:
+
+Version: 1.8
+
+NOTE:
+
+- This version may no longer be able to update over older versions.
+
+TECHNICAL CHANGES:
+
+- Changed the UUID to fix importing issues on Realms. (Note: This will prevent the add-on from updating over older versions.)
+
+MINESHAFT:
+
+- Reworked all mineshaft rooms and added more new pathways.
+
+- Improved custom mineshaft generation. Mineshafts are now generated using jigsaw structures.
+
+- Full mineshafts now generate more naturally and no longer rely on random ticks to generate extension sections.
+
+- Increased block variety in mineshafts.
+
+- Suspicious Sand, Suspicious Gravel, and Decorated Pots in mineshafts may now contain different types of items.
+
+- Mineshafts can now be located using the /locate command in Creative Mode with their identifier names:
+
+- ntk:ancient_wood_mineshaft
+
+- ntk:birch_wood_mineshaft
+
+- ntk:oak_wood_mineshaft
+
+- ntk:spruce_wood_mineshaft
+
+Version: 1.7.1:
+
+Version: 1.7.1
+
+NOTE:
+
+- This update only works with Minecraft version 26.0 and higher.
+
+MINESHAFT:
+
+- Spruce Wood mineshafts will no longer generate in Cherry Groves and Meadows.
+
+MOBS:
+
+- Skeleton Miner:
+
+- Decreased the chance of dropping equipment on death.
+
+- Will no longer be aggressive toward players tamed mobs, but can still retaliate if attacked.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.0 version.
+
+Version: 1.7:
+
+Version: 1.7
+
+TECHNICAL CHANGES:
+
+- Updated for compatibility with Minecraft versions 1.21.130.
+
+- Added PBR texture support for all the custom items, and entities.
+
+MOBS:
+
+- Skeleton Miner:
+
+- The Spawn Egg now has its own unique visual.
+
+- Can now spawn equipped with a Copper Pickaxe or a Copper Helmet.
+
+Version: 1.6:
+
+Version: 1.6
+
+NOTE:
+
+- If youre updating from an older version, this add-on will not work properly in existing worlds.
+
+"General"
+
+- Changed file identifiers.
+
+- Shortened several file names.
+
+- Added PBR texture support for all the custom blocks.
+
+- Added language support for Spanish and Japanese.
+
+- Revamped t

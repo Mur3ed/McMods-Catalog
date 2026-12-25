@@ -1,0 +1,27 @@
+SepWorks Immortal Mounts
+
+Your mounts can't die. Tamed, saddled or ridden horses, camels, llamas and more take no damage at all and a mount that falls into the void or lava comes back to where it last stood. One script, no experiments, achievements stay on.
+
+What it does
+
+- Immortal mounts: horses, donkeys, mules, skeleton and zombie horses, camels and camel husks, llamas and trader llamas, pigs, striders, nautiluses and happy ghasts are protected once they are tamed, saddled or carrying a player.
+
+- Rescue from the void: a protected mount that falls out of the world is teleported back to the last safe ground it stood on.
+
+- Rescue from lava: a protected mount in lava is lifted back to where it last stood (and put out, unless it is a strider).
+
+- Check any time: /sepworks:mounts shows which mounts are protected in this world.
+
+- Operators: tune everything in-game with /sepworks:mountsconfig and /sepworks:mountsconfigtext protect horses, camels, llamas or others separately, protect wild animals too, toggle void and lava rescue, or let /kill still work on mounts. Settings are saved in the world.
+
+Compatibility
+
+- Minecraft Bedrock 1.26.10+ (game versions 26.10 to 26.60).
+
+- Script API only no Beta APIs, no experiments, achievements stay on.
+
+- Works in single player, Realms and servers.
+
+Changelog v1.0.0
+
+- First SepWorks release: mounts that are tamed, saddled or ridden take no damage, with rescue from the void and lava back to their last safe spot; status command (/sepworks:mounts) and full in-game settings (/sepworks:mountsconfig). No experiments, achievements stay on.

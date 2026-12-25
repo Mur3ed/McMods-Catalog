@@ -1,0 +1,63 @@
+All-in-One Tools & Auto Farm
+
+By phantomXcraf
+
+Upgrade your survival experience with All-in-One Tools & Auto Farm! This lightweight, script-based add-on gives every vanilla tool and sword smart Sneak and Double Sneak abilities without needing any extra items, custom crafting recipes, or experimental toggles.
+
+How to Switch Modes
+
+Normal Mode (Standing): Works like regular vanilla tools and weapons.
+
+Sneak Mode (Hold Crouch): Activates primary utility skills (Vein Miner, Tree Capitator, 5x5 Farming & Tilling, 3-Block Area Slash).
+
+Double Sneak Mode (Tap Crouch Twice Quickly): Locks into heavy area-of-effect or vein skills (3x3 Mining, 3x3 Chopping, Vein Harvesting & Tilling, 6-Block Sweep Slash) with an audio cue and live Action Bar indicator.
+
+Tool & Weapon Abilities
+
+Pickaxe
+
+Sneak (VEIN ORE): Mines entire connected veins of any ore (up to 64 blocks), including mixed standard and deepslate variants, with built-in Auto-Smelt support for raw ores.
+
+Double Sneak (3X3 MINE): Excavates a clean 3x3 tunnel through stone, deepslate, netherrack, terracotta, and ores based on your view direction.
+
+Axe
+
+Sneak (TREE CAPITATOR & 3X3 STRIP): Fells an entire tree (up to 200 logs) and automatically clears connected leaves (up to 400 blocks) without draining extra durability on leaves. Interacting strips logs in a 3x3 area.
+
+Double Sneak (3X3 CHOP): Chops wood blocks, planks, and leaves in a 3x3 area.
+
+Shovel
+
+Sneak (VEIN DIG & 3X3 PATH): Digs connected clumps of dirt, grass, sand, gravel, clay, or snow (up to 48 blocks). Interacting creates a 3x3 dirt path.
+
+Double Sneak (3X3 EXCAVATE): Digs any diggable block in a 3x3 area.
+
+Hoe
+
+Sneak (5X5 AUTO FARM & TILL): Harvests mature crops (via breaking or interacting) and automatically replants seeds in a 5x5 area while protecting young crops. Interacting clears surface grass/ferns and tills soil into farmland in a 5x5 area.
+
+Double Sneak (VEIN HARVEST & TILL): Automatically harvests and replants an entire connected crop fieldor tills connected tillable groundup to 250 blocks at once!
+
+Shears
+
+Sneak & Double Sneak (3X3 SHEAR & SHEEP): Shears leaves, wool, cobwebs, vines, and grass in a full 3x3 cube, or shears all nearby sheep within a 4-block radius at once while dropping their matching wool colors.
+
+Sword
+
+Sneak (3-BLOCK AREA SLASH): Unleashes a Java-style sweep attack that damages all hostile mobs and enemies within a 3-block radius.
+
+Double Sneak (6-BLOCK SWEEP SLASH): Performs a wide area-of-effect sweep slash that strikes multiple enemies within a 6-block radius at once (tap crouch twice quickly to activate).
+
+Key Features
+
+Auto-Smelt Ores: Automatically smelts mined iron, gold, copper, and ancient debris directly into ingots and scraps (compatible with Fortune and Silk Touch).
+
+Low-Durability Tool Saver: Automatically locks your tool or weapon at 5 durability remaining with a warning alert (TOOL SAVER ACTIVE: LOW DURABILITY!) so you never accidentally break your favorite enchanted gear.
+
+Real-Time Durability Counter & Saving Skill: Displays live tool durability on your Action Bar and reduces durability drain during multi-block and area skills.
+
+Full Enchantment Support: Fully compatible with Unbreaking, Fortune (ores, gravel, clay, glowstone, and crops), Silk Touch, Sharpness, Smite, Bane of Arthropods, Fire Aspect, and Looting.
+
+Achievement Friendly: Built purely with Minecraft Bedrock Script API (@minecraft/server)requires no Experimental Toggles and keeps achievements enabled!
+
+Smooth Performance: Optimized multi-block and area processing ensures large vein mines, giant trees, massive farms, and crowd combat run smoothly without freezing your world.

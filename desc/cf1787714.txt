@@ -1,0 +1,95 @@
+Realistic Tornadoes Weather Remote Add-on (Bedrock)
+
+Bring real storm chasing to Minecraft Bedrock! Spawn tornadoes that drop from huge rotating supercells, tear through forests and towns, and fling debris into the sky. All of it is controlled from one easy Weather Remote.
+
+FEATURES
+
+Smooth 3D tornado funnel: a solid, rotating funnel with spiral streaks, not blocky particles. It slowly drops from the storm and touches down.
+
+8 tornado types: Cone, Bigger Cone, Biggest Cone, Needle, Rope, Wedge, Supergiant Wedge and Multi-Vortex. Wedges start as a cone and widen after touchdown.
+
+Full EF scale: pick any windspeed from 0 to 10000 mph. EF0EF5 work like the real scale, and anything above EF5 is custom (up to supersonic).
+
+Real destruction that depends on wind strength:
+
+Weak winds strip leaves, plants and glass
+
+EF1EF3 take down trees and wooden buildings
+
+EF4 scours the ground
+
+EF5 tears through stone buildings
+
+Custom winds dig craters
+
+Wind that reaches far beyond the funnel:
+
+Gusts push you harder the closer it gets
+
+Debris gets sucked in, spun around the funnel and thrown out
+
+Mobs and players take damage near it
+
+Huge supercell:
+
+A slowly rotating mesocyclone, a lowered wall cloud and a striated "mothership" base
+
+A wide anvil, rain and hail curtains, and scud clouds racing into the storm
+
+Big realistic sky clouds: towering cumulus clouds with sunlit sides and flat bases, drifting with the wind.
+
+Night storms: at night the tornado is hidden in the dark until lightning lights it up.
+
+Follows the terrain: the funnel slides down into ravines and climbs hills instead of floating over them.
+
+Realistic movement:
+
+Tornadoes weave, speed up and slow down, and lurch sideways
+
+They aim at you, then pass by and rope out when they die
+
+Wedges are slow enough to escape
+
+Creative mode friendly: wind and damage don't affect players in creative or spectator.
+
+Natural spawning (optional): EF0EF5 tornadoes can form on their own during storms.
+
+WEATHER REMOTE MENU
+
+Spawn a tornado and choose its type, windspeed, width (11200 blocks), spawn position (including right on top of you), distance, movement, speed, drop time and lifetime.
+
+Edit or remove active tornadoes.
+
+Settings for:
+
+visual quality
+
+cloud density and size
+
+spin and sway
+
+damage on/off, block destruction and destruction power
+
+lightning and sounds
+
+natural spawning
+
+render range
+
+HOW TO USE
+
+1. Import the .mcaddon and turn on BOTH the Behavior Pack and the Resource Pack in your world.
+
+2. Get the remote: /give @s tornado26:weather_remote
+
+3. Use the remote to open the menu and spawn a tornado.
+
+4. In Settings, set "Simulation distance in chunks" to match your world's setting for the best results.
+
+REQUIREMENTS
+
+Minecraft Bedrock 1.21.50 or newer. No experimental toggles needed.
+
+TIP
+
+EF5 and custom windspeeds destroy a LOT. Try them in a copy of your world first!

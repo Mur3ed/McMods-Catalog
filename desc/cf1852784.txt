@@ -1,0 +1,23 @@
+Note Block Pitch Inspector brings the convenience of Java Edition's F3 Note Block pitch info to Minecraft Bedrock Edition. No more losing track of how many times you tapped a Note Block while building redstone songs!
+
+Features
+
+Instant Action Bar Display: Look at any Note Block to immediately see its current click count (`0` to `24`) and musical pitch (`F#3` to `F#5`) right above your hotbar.
+
+Real-Time Updates: The counter updates automatically every time you tune a Note Block.
+
+Persistent World Data: Note Block pitches are saved to your world, so your counts stay accurate even after relogging.
+
+Achievement & Vanilla Friendly: Uses pure Script APIno Experimental Toggles required.
+
+How to Use
+
+1. Activate Note Block Pitch Inspector in your world's Behavior Packs settings.
+
+2. Place a Note Block (`0 F#3` will appear above your hotbar).
+
+3. Tap/interact with the Note Block to tune it (`1 G3`, `2 G#3`, ..., up to `24 F#5`).
+
+4. Point your crosshair at any placed Note Block anytime to check its exact count.
+
+Note: If you load this add-on into an existing world with Note Blocks placed *before* installation, it will show `? (replace block)`. Simply break and place those old Note Blocks once to sync them.

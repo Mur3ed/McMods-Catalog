@@ -1,0 +1,55 @@
+ORRUPTED ENERGISTICS 1.1.0
+Every screen has been rebuilt, there's a brand new ME Cell Terminal, and CE now works with UtilityCraft and Integrated Storage as well as Create. See the changelog in the Files tab for everything that changed.
+
+Heads up: 1.1.0 needs the Beta APIs experiment turned on in your world. This was always intended to be the case when 26.70 released. I was going to switch to using Virtual containers for the UI which needs beta apis on. It prevents items from being lost on vs the entity menus.
+1.0.0 is very stable and will continue to work. you can continue to use it no problem. that file will now be labled as alpha if you so wish to find it in the files area turn on the alpha toggle.
+
+For those of you that absolutely do not at all want beta apis turned on and want updated features on for what i originally posted then say so i commited that this addon will never have a update that prevents the old version from working with a new update and if beta apis is where you cross the line then i understand and will have 2 branches of the addon 1 using entity uis and the other using virtual containers. I just need feedback in the comments if that is what ANYONE wants even 1 person.
+
+Thank you to everyone who tested the betas and alphas with me.
+
+This add-on works with Create Bedrock by Vatonage. There is an alternator block that you can use with Create.
+
+THIS ADDON IS BEST ENJOYED WITH CORRUPTED VISUALS!! It's my own custom Vibrant Visuals pack. All screenshots were taken with it on.
+
+Have you ever played Applied Energistics 2 on Java and wished Bedrock had it? Tired of chest rooms and sorting systems that never keep up? Wishing you could just walk up to one terminal and get anything you own, or have your base craft it for you?
+
+This is Corrupted Energistics. It's built to be as close to AE2 as Bedrock allows: controllers, drives, storage cells, terminals, buses, autocrafting, all of it. It has my own tweaks and changes, but if you know AE2 you'll feel right at home, and if you don't, there's a handbook in game that walks you through it step by step.
+
+This add-on was also built specifically because another storage add-on I was using decided to update but not have the previous version's data carry over to its new update. THIS WILL NEVER HAPPEN WITH THIS ADDON.
+
+The ME Network
+
+- ME Controller powers your network. Wire up your drives, terminals and machines with ME Cable and everything is connected.
+
+- ME Drives hold up to 10 storage cells each, with lights on the front that show how full every cell is.
+
+- Storage cells from 1k up to 256k, plus fluid cells (1k to 64k) for water, lava and more.
+
+- Store enchanted, renamed and damaged gear, and other items with extra data, not just plain items.
+
+- No channels to plan. Just connect things and they work.
+
+- Four kinds of cable: ME Cable, Energy Conduit, Fluid Conduit, and Omni Cable, which carries all three at once. Outlets let you run a line through a wall or under a floor.
+
+Terminals
+
+- ME Terminal, Crafting Terminal and Pattern Encoding Terminal.
+
+- NEW in 1.1.0: ME Cell Terminal. See every storage cell in every ME Drive on your network from one screen, with each drive's bays drawn where they really are. Take cells out, put them in, or move them between drives without walking to each one.
+
+- Screens open on the first click, and everyone looking at the same block shares the same screen.
+
+- Search, sort, pages or one scrolling list, and a light and dark mode that themes the whole screen.
+
+- Wireless ME Terminal with the ME Wireless Access Point, so you can reach your storage from anywhere in range. Add more access points to the same network to cover more ground.
+
+- Item counts on every slot, with your whole network's totals, so you always know what you have.
+
+Autocrafting
+
+- Encode recipes onto Blank Patterns in the Pattern Encoding Terminal, in crafting or processing mode.
+
+- Put them in an ME Pattern Provider with Molecular Assemblers, and your network crafts for you.
+
+- P

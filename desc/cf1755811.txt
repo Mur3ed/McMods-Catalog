@@ -1,0 +1,18 @@
+Dynamic Cave Ore Generator
+
+Dynamic Cave Ore Generator introduces a dynamic ore generation system that allows ore blocks to spawn naturally within underground caves in Minecraft Bedrock.
+
+Every 5 minutes, the system checks eligible players and searches for valid stone blocks hidden within nearby cave walls. Selected stone blocks are then replaced with randomly generated ores based on their rarity, creating new opportunities for players to discover valuable resources while exploring underground.
+
+The system features multiple ore types, including Coal Ore, Copper Ore, Iron Ore, Gold Ore, Redstone Ore, Diamond Ore, and Ancient Debris. Common ores have a higher chance of appearing, while rare and valuable ores have significantly lower spawn chances.
+
+Addon Features:
+- Dynamic ore generation every 5 minutes.
+- Random stone block replacement near eligible players.
+- Cave detection using player height and surrounding blocks.
+- Weighted ore selection based on rarity.
+- Supports 7 ore types, including Ancient Debris.
+
+(Disclaimer: images are made using AI)
+
+REQUEST ADDON ON DISCORD

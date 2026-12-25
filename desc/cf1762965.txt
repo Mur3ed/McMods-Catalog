@@ -1,0 +1,85 @@
+Inventory Weight System
+
+Every item has a cost, and every journey has its limits! Inventory Weight System adds a weight-based inventory mechanic to Minecraft Bedrock Edition, making survival more immersive and resource management more meaningful. Carry too much, and your own supplies may slow you down!
+
+Features
+
+Weight-Based Inventory
+
+-
+
+Items and equipped armor contribute to your total carried weight.
+
+-
+
+Different resources have different weights, making every mining trip and supply run a little more strategic.
+
+-
+
+Choose what to carry and what to leave behind!
+
+Carrying Limits
+
+-
+
+Start with a default carrying capacity of 500 weight units.
+
+-
+
+Carrying too much triggers Slowness effects, with heavier loads bringing greater penalties.
+
+-
+
+Plan your journeys, manage your loot, and store excess resources before heading out on your next adventure.
+
+Live Weight Display
+
+-
+
+Keep an eye on your load with an on-screen indicator when your inventory approaches its capacity.
+
+-
+
+Know when it's time to lighten your load before your supplies become a burden.
+
+How to Use
+
+-
+
+Import the Behavior Pack into Minecraft Bedrock Edition.
+
+-
+
+Activate it in your world's Behavior Pack settings.
+
+-
+
+Make sure the required Script API dependency is available.
+
+-
+
+Collect resources, manage your inventory, and watch your weight!
+
+Pack smart, travel light, and make every item count.
+
+Compatibility
+
+-
+
+Game: Minecraft Bedrock Edition
+
+-
+
+Pack type: Script-based Behavior Pack
+
+-
+
+Dependency: @minecraft/server version 2.0.0, as declared in the manifest
+
+-
+
+Game version: Check the pack manifest for the supported version range.
+
+Credits
+
+Author: PigManPluss

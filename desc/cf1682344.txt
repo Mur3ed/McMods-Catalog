@@ -1,0 +1,212 @@
+Perimeter TNT
+
+Perimeter TNT adds 3 powerful and specialized TNT types to Minecraft Bedrock, designed for large-scale excavation, perimeter creation, TNT machines, flying machines, horizontal TNT cannons, and technical projects.
+
+Each TNT has a different purpose, allowing you to choose the right explosive for your build.
+
+Features
+
+-
+
+3 unique TNT types
+
+-
+
+All TNTs are infinite
+
+-
+
+Powerful custom block destruction
+
+-
+
+Bedrock is protected
+
+-
+
+Directional Horizontal TNT
+
+-
+
+Dispenser support
+
+-
+
+Great for perimeter projects
+
+-
+
+Useful for technical Minecraft builds
+
+-
+
+Optimized for better TPS performance
+
+-
+
+Does NOT disable achievements
+
+Infinite TNT
+
+The Infinite TNT is the simplest TNT in the addon.
+
+It works similarly to vanilla TNT, but it can be used infinitely without being consumed.
+
+You can use it as a normal placed TNT or with a dispenser.
+
+Dispenser behavior
+
+All TNTs in this addon have a safety behavior when used with dispensers:
+
+If there is a block directly in front of the dispenser, the TNT will not activate.
+
+This helps prevent unwanted TNT activation when building TNT machines or other technical systems.
+
+Best for
+
+The Infinite TNT is especially recommended when you need a large number of explosions while keeping performance as close as possible to vanilla TNT.
+
+Crafting
+
+A = Sand
+B = Redstone
+C = Gunpowder
+
+A A A
+B C B
+A A A
+
+Perimeter TNT
+
+The Perimeter TNT is designed specifically for large-scale excavation and perimeter creation.
+
+It behaves similarly to the Infinite TNT when activated, but instead of using a normal vanilla explosion, it uses a much more powerful custom explosion.
+
+After activation, the TNT waits a few seconds before exploding.
+
+If it encounters a solid or liquid block after its activation, it will explode and destroy blocks in its explosion area.
+
+The Perimeter TNT can destroy almost any block, including blocks that normally cannot be destroyed by vanilla TNT.
+
+Bedrock Protection
+
+Bedrock can never be destroyed by this TNT.
+
+This makes it particularly useful for creating large perimeters while keeping the world's Bedrock layer intact.
+
+Best for
+
+-
+
+Large perimeters
+
+-
+
+Farm perimeters
+
+-
+
+Clearing massive areas
+
+-
+
+Excavation
+
+-
+
+Technical projects
+
+-
+
+Large construction projects
+
+Crafting
+
+A = Block of Coal
+B = Gunpowder
+
+A B A
+B A B
+A B A
+
+Horizontal TNT
+
+The Horizontal TNT is designed for directional explosions and horizontal excavation.
+
+It shares the main behavior of the Perimeter TNT, including its powerful custom explosion and ability to destroy almost any block while keeping Bedrock intact.
+
+However, it has one major difference:
+
+Directional Launch
+
+When activated by a dispenser, the TNT receives a small forward push and launches out of the dispenser like a projectile.
+
+When activated as a block, the TNT launches in the opposite direction from the side where it was activated.
+
+Examples
+
+Activated from behind launches forward
+
+Activated from the front launches backward
+
+Activated from the top launches downward
+
+Activated from the bottom launches upward
+
+Activated from the left launches right
+
+Activated from the right launches left
+
+This allows you to control the direction of the TNT depending on how you activate it.
+
+Horizontal Explosion
+
+The explosion is specially designed to be more horizontal and directional.
+
+Instead of spreading its destructive power equally in every direction, the explosion focuses more of its power toward the front, while still affecting a smaller area around the TNT.
+
+This makes it useful for:
+
+-
+
+Long tunnels
+
+-
+
+Horizontal TNT cannons
+
+-
+
+TNT flying machines
+
+-
+
+Perimeter excavation
+
+-
+
+TNT machines
+
+-
+
+Large horizontal excavation projects
+
+Crafting
+
+A = Gunpowder
+B = Block of Coal
+C = Fire Charge
+
+A B A
+B C B
+A B A
+
+Made for Technical Minecraft
+
+These TNTs aren't only designed for explosions.
+
+They can be used as tools for large technical projects, including:
+
+Perimeters
+
+Create huge perimeters much faster than manually removing thousands or millions o

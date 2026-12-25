@@ -1,0 +1,45 @@
+SURVIVAL CHEATS
+
+SURVIVAL CHEATS is a Minecraft Bedrock add-on that gives players quick access to a small set of survival utilities through an in-game menu opened with a vanilla wooden axe.
+
+FEATURES
+
+- Night Vision toggle: tap once to turn it ON and tap again to turn it OFF.
+
+- Damage Resistance toggle: tap once to turn it ON and tap again to turn it OFF.
+
+- Fast Mining toggle: tap once to turn it ON and tap again to turn it OFF.
+
+- Gamemode selector: opens a separate menu where you can choose Survival or Creative.
+
+HOW TO USE
+
+1. Import the .mcaddon file into Minecraft Bedrock Edition.
+
+2. Open the settings of the world where you want to use the add-on.
+
+3. Activate both SURVIVAL CHEATS BP and SURVIVAL CHEATS RP.
+
+4. Enter the world and use a vanilla wooden axe to open the menu.
+
+5. Tap a utility to toggle it. The current ON/OFF result is displayed in chat.
+
+6. Select Gamemode to open the separate Survival/Creative selection menu.
+
+REQUIREMENTS
+
+- Minecraft Bedrock Edition.
+
+- The add-on uses the Bedrock Script API modules declared in its Behavior Pack manifest:
+
+- @minecraft/server 2.5.0
+
+- @minecraft/server-ui 2.0.0
+
+IMPORTANT NOTES
+
+- This release does not include flight or item spawning.
+
+- This is an external add-on. Achievement behavior may vary by Minecraft version and platform; achievement preservation is not guaranteed.
+
+- Back up your world before installing or testing add-ons.

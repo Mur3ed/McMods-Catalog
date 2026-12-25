@@ -1,0 +1,156 @@
+Coachbound
+
+Tap the map. Your carriage drives you there.
+
+Coachbound adds six horse-drawn carriages, from a simple hay cart to an armored coach. Open the Travel Map while riding, tap a spot, and the carriage plans a route and takes you there on its own around walls, up hills, through forests and along roads. Every tier adds something new: a second seat, storage, beds, speed and armor.
+
+Image: gallery_01_hero.png
+
+Features
+
+- Map travel a 99 grid map of the land around you (grass, forest, water, sand, snow, mountains, roads and stations). Tap a cell and the carriage sets off. Pan and zoom from 16 to 128 blocks per cell.
+
+- Smart routes the carriage looks for a path before it moves. It detours around walls and cliffs, climbs 12 block steps without stopping, avoids gaps between trees that are too narrow and prefers roads (dirt paths, gravel, cobblestone, bricks, planks and concrete).
+
+- Six tiers each upgrade is crafted from the previous carriage, so nothing is wasted.
+
+- Stations place a Carriage Station block, give it a name, and it appears on everyone's map.
+
+- Saved places save up to 20 places of your own. You can also go to your bed, the world spawn or typed coordinates.
+
+- Drive it yourself when you are not using the map, steer the carriage like a horse.
+
+- Bring a friend two-seat carriages carry another player, a villager or a wandering trader.
+
+- Dye the canopy use any of the 16 dyes on a Covered Wagon or Twin Buggy.
+
+- Hoof sounds and dust while the carriage is moving.
+
+- Emergency pack-up stuck? Turn the carriage back into an item from the map menu, even while riding.
+
+Image: gallery_02_map.png
+
+Carriage tiers
+
+Tier
+Carriage
+Seats
+Speed
+Health
+Special
+
+1
+Hay Cart
+1
+4 blocks/s
+20
+Map travel
+
+2
+Twin Buggy
+2
+4 blocks/s
+25
+Second seat, villagers can ride, dyeable hood
+
+3
+Covered Wagon
+2
+4 blocks/s
+30
+27-slot storage, dyeable canopy
+
+4
+Travel Coach
+2
+5 blocks/s
+40
+27-slot storage, sleep inside to skip the night
+
+5
+Swift Coach
+2
+8 blocks/s
+50
+54-slot storage, beds
+
+6
+Armored Coach
+2
+8 blocks/s
+200
+54-slot storage, beds, riders take half damage from attacks, the coach resists knockback
+
+Image: gallery_03_tiers.png
+
+How to play
+
+- Craft Carriage Wheels and a Hay Cart, then place the cart on the ground.
+
+- Ride it and use the Travel Map (hold it and press use / long-press).
+
+- Choose Pick on the map and tap where you want to go. You can also choose a station, a saved place, your bed, the world spawn or coordinates.
+
+- Use the map again to stop, rest in a bunk (Travel Coach and above, at night) or let villagers off.
+
+- To pick up an empty carriage, sneak and hit it.
+
+- Upgrade by crafting the carriage together with new materials.
+
+Image: gallery_04_routes.png
+
+Recipes (crafting table)
+
+Result
+Ingredients
+
+Carriage Wheel 2
+4 sticks around 1 iron ingot (plus shape)
+
+Travel Map
+8 paper around 1 compass
+
+Carriage Station
+Lantern, sign, carriage wheel (top to bottom)
+
+Hay Cart
+Lead, 3 hay bales, 2 carriage wheels
+
+Twin Buggy
+Hay Cart + 2 leather + 1 red wool
+
+Covered Wagon
+Twin Buggy + 3 white wool + chest
+
+Travel Coach
+Covered Wagon + 4 iron ingots + bed
+
+Swift Coach
+Travel Coach + 2 golden carrots + feather + 2 chests
+
+Armored Coach
+Swift Coach + 4 iron blocks + diamond
+
+Image: gallery_05_dye_station.png
+
+Contents
+
+- 6 carriages: Hay Cart, Twin Buggy, Covered Wagon, Travel Coach, Swift Coach, Armored Coach
+
+- 3 items: Carriage Wheel, Travel Map, and an item for each carriage
+
+- 1 block: Carriage Station
+
+- English and Japanese
+
+Image: gallery_06_getting_started.png
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.26.40 or later
+
+- Uses the Script API (no experimental toggles needed). Works with Vibrant Visuals
+
+- The grid map changes the server form screen only when its own map is open. Another add-on that also changes server forms may conflict.
+
+- Multiplayer: everyone sees the same stations. Saved places are per player. Sleeping in a coach skips the night when every player in the Overworld is ready.

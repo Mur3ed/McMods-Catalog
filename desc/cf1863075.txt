@@ -1,0 +1,85 @@
+# Grappling Hooks
+
+Zip across deep ravines, scale towering mountain cliffs, swing through Lush Caves, and reel in distant loot with **Grappling Hooks**! Built for pure Survival and Multiplayer, this addon adds four craftable hook tiers with automatic fall-damage cushioning and an in-game Hooksmith's Console.
+
+## At a Glance
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+` (including `26.60+`)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **4 Survival-Craftable Tiers:** Progress from the early-game **Iron Grappling Hook** (24m range) up to the **Gilded Grappling Hook** (32m), **Diamond Skyhook** (42m), and **Ender Warp Hook** (56m).
+
+- **4 Hook Modes (Hooksmith's Console):**
+
+- **Zip-Pull:** Fast, direct launch toward any solid block within range.
+
+- **Sky-Launch:** High upward arc designed for scaling cliffs, trees, and Nether fortresses.
+
+- **Snag Reel:** Pulls distant dropped items or mobs straight toward you.
+
+- **Ender Blink** *(Ender Warp Hook exclusive)*: Instant safe teleportation to the targeted block.
+
+- **Automatic Fall-Damage Cushion:** Active grapple flights automatically cushion your landing so you can rescue yourself from lethal drops or swing down into caves safely.
+
+- **Unbreaking & Anvil Repair Support:** Enchant your hooks with Unbreaking and repair them on an Anvil using their tier materials.
+
+- **Particle Tether & Audio Feedback:** Crisp particle tether beams and tier-specific sound effectsboth toggleable per player in the console.
+
+---
+
+## How to Use
+
+- **Use (Right-Click / Tap):** Aim at any solid block (or entity in Snag Reel mode) within range and use the hook to launch, snag, or blink.
+
+- **Sneak + Use:** Open the **Hooksmith's Console** to switch Hook Modes, toggle Particle Tethers, Sound Feedback, or Fall-Damage Cushioning, and view your lifetime grapple stats.
+
+---
+
+## Items & Crafting Recipes
+
+| Tier | Range | Cooldown | Durability | Repair Material |
+
+| :--- | :--- | :--- | :--- | :--- |
+
+| **Iron Grappling Hook** | 24 blocks | 1.8s | 250 | Iron Ingot |
+
+| **Gilded Grappling Hook** | 32 blocks | 1.1s | 350 | Gold Ingot |
+
+| **Diamond Skyhook** | 42 blocks | 0.7s | 800 | Diamond |
+
+| **Ender Warp Hook** | 56 blocks | 0.5s | 1500 | Ender Pearl / Netherite Ingot |
+
+All recipes auto-unlock in your Crafting Table Recipe Book as soon as you obtain their key ingredients.
+
+![Crafting Recipes](recipes_preview/recipes_grid.png)
+
+---
+
+## Installation
+
+1. Download `grappling-hooks.mcaddon`.
+
+2. Open `grappling-hooks.mcaddon` with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+3. Open your **World Settings Add-Ons** and activate **both** **Grappling Hooks BP** and **Grappling Hooks RP**.
+
+4. Leave all Experimental toggles **OFF**everything works out of the box with Achievements enabled!
+
+---
+
+## Compatibility & FAQ
+
+- **Are Achievements still enabled?** Yes! No experimental toggles or cheats are required.
+
+- **Does it work on existing worlds and Realms?** Yes, you can add it to any existing Survival world or Realm, and it does not modify vanilla player behavior or vanilla menus.
+
+- **Why isn't Ender Blink showing on my Iron Hook?** Ender Blink is exclusive to the **Ender Warp Hook** tier; lower tiers can switch between Zip-Pull, Sky-Launch, and Snag Reel.

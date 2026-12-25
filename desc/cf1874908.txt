@@ -1,0 +1,37 @@
+The Ouroboros
+
+The Ouroboros is a horror addon for Minecraft Bedrock Edition.
+
+Unlike ordinary hostile mobs, The Ouroboros uses a scripted encounter system that creates different experiences as its phases progress.
+
+Normal Phase
+
+The Ouroboros appears nearby and watches the player. After its appearance sequence, it begins chasing its target. During the chase, it can apply blindness and temporarily prevent the player from breaking or placing blocks. Getting caught results in damage.
+
+Death
+
+The Ouroboros enters a strange mutation sequence accompanied by unsettling sounds. During this phase, it coughs several times, affecting the player's health and shaking the camera. Its appearance changes throughout the encounter. He dies.
+
+Phase 3
+
+The encounter turns into a game of hide-and-seek. The Ouroboros searches for the player and attempts to discover their location. If it finds the player, a special finale sequence begins. If the player survives the search, the encounter ends with the message: "You survived for now."
+
+Features
+
+- Three unique encounter phases.
+
+- Custom animations and multiple texture variations.
+
+- Custom sounds for each phase.
+
+- Scripted chasing and hide-and-seek mechanics.
+
+- Player effects, camera effects, and special encounter sequences.
+
+- Automatic encounter progression and cooldowns.
+
+- Natural spawning in the Overworld.
+
+Important: Natural spawning requires mob spawning to be enabled and the world difficulty to be Easy, Normal, or Hard. (Not peaceful)
+
+Created by @Orange_Guy.

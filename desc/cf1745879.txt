@@ -1,0 +1,249 @@
+Monster Fishing Rod
+
+Transform the vanilla fishing rod into a versatile combat and mobility tool! Monster Fishing Rod V2 introduces four unique abilities that let you pull enemies closer, grapple across the terrain, swap positions with targets, and launch creatures into the air.
+
+Build combo chains to reduce cooldowns, master your timing, and discover new ways to approach combat in Minecraft Bedrock Edition.
+
+Features
+
+1. Pull Drag Your Target
+
+Turn your fishing rod into a tool for controlling enemy movement.
+
+-
+
+Pull hooked targets toward you.
+
+-
+
+Apply Slowness when the target reaches you.
+
+-
+
+Create opportunities for close-range attacks.
+
+-
+
+Use it to control the distance between you and your enemies.
+
+2. Grapple Move Through the World
+
+Use your fishing rod as a grappling hook to reach distant locations.
+
+-
+
+Launch yourself toward a hooked creature.
+
+-
+
+Grapple toward a terrain anchor when your hook lands on the ground.
+
+-
+
+Create a particle rope effect while moving toward your anchor.
+
+-
+
+Receive Slow Falling to help protect you after grappling.
+
+3. Swap Exchange Positions
+
+Reposition yourself instantly by swapping places with a hooked target.
+
+-
+
+Teleport yourself and the target to each other's positions.
+
+-
+
+Surprise enemies with unexpected positioning.
+
+-
+
+Use this ability to change the flow of combat.
+
+4. Launch Send Targets Flying
+
+Knock your target into the air to create new combat opportunities.
+
+-
+
+Launch hooked creatures upward.
+
+-
+
+Follow up with attacks while the target is airborne.
+
+-
+
+Add a powerful displacement effect to your combat strategy.
+
+Combo System
+
+Successful ability uses build your combo chain.
+
+-
+
+Consecutive successful actions increase your combo level.
+
+-
+
+Higher combo levels reduce your ability cooldowns.
+
+-
+
+The combo can reach a maximum level of 5.
+
+-
+
+Your combo resets when you go too long without another successful action.
+
+Keep your momentum going to make your abilities available more frequently!
+
+In-Game HUD
+
+The built-in HUD helps you keep track of your fishing rod's current state.
+
+It displays information such as:
+
+-
+
+Your current ability mode.
+
+-
+
+Your combo level.
+
+-
+
+Ability cooldown status.
+
+-
+
+Whether the ability is ready to use.
+
+The addon also provides in-game messages when you switch modes, hook a target, or activate an ability.
+
+Cooldowns and Durability
+
+Each ability has its own cooldown and durability cost.
+
+Ability
+Base Cooldown
+Durability Cost
+
+Pull
+1.5 seconds
+2
+
+Grapple
+2 seconds
+3
+
+Swap
+3 seconds
+4
+
+Launch
+2 seconds
+2
+
+Cooldowns can become shorter as your combo level increases. The Unbreaking enchantment can also reduce the durability lost during use.
+
+How to Use
+
+Switching Modes
+
+-
+
+Hold the vanilla fishing rod.
+
+-
+
+Make sure you do not have an active hook already cast.
+
+-
+
+Hold Sneak (Shift) and use the fishing rod to cycle through the available modes.
+
+The four modes are:
+
+-
+
+Pull
+
+-
+
+Grapple
+
+-
+
+Swap
+
+-
+
+Launch
+
+Activating an Ability
+
+-
+
+Select the ability you want to use.
+
+-
+
+Cast your fishing rod toward a valid target or, for Grapple, a suitable terrain anchor.
+
+-
+
+Once the hook catches a target or reaches an anchor, reel in the rod to activate the selected ability.
+
+For Grapple, the hook can attach to terrain instead of a creature.
+
+Installation
+
+-
+
+Download the .mcpack file.
+
+-
+
+Open the file with Minecraft Bedrock Edition to import the pack.
+
+-
+
+Edit your world settings.
+
+-
+
+Enable Monster Fishing Rod under Behavior Packs.
+
+-
+
+Enter the world and start using your fishing rod.
+
+No separate Resource Pack is required.
+
+Compatibility
+
+-
+
+Game: Minecraft Bedrock Edition
+
+-
+
+Minimum game version: 1.26.0
+
+-
+
+Project type: Behavior Pack
+
+-
+
+Dependency: @minecraft/server 2.0.0
+
+The pack uses the vanilla fishing rod and fishing hook, so it does not require custom items or a separate Resource Pack.
+
+Credits
+
+Created by PigManPluss.

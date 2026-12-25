@@ -1,0 +1,63 @@
+Collection Rush three survival speedrun challenges
+
+Craft every required hoe, build a traffic light, or explore for every log type. Collection Rush times your run and detects the finish, so you can focus on your route and try to beat your personal best.
+
+Play alone or run alongside friends. Players can choose different challenges in the same world, with personal bests and world records for each category.
+
+Pick your challenge
+
+- Hoe RTA: hold all required hoe types. The full set has 7 types, including copper and netherite; disabling netherite reduces it to 6.
+
+- Traffic Light RTA: place a redstone block, a gold block, and a lapis lazuli block next to each other in one straight horizontal or vertical line. Any order works; diagonal or L-shaped arrangements do not.
+
+- All Logs RTA: hold all required logs and stems. The full set has 12 types, including poplar and the two Nether stems; excluding Nether stems leaves 10.
+
+Quick start
+
+The Clear Inventory on Start setting removes items when a run begins. Check it and store valuables before starting.
+
+- Open the .mcaddon file with Minecraft and activate both the Behavior Pack and Resource Pack.
+
+- Join with inventory space for the stopwatch menu item, then use it to select a challenge.
+
+- Review the required items and inventory settings before starting. Head out when the countdown finishes.
+
+- Complete the challenge and check your time in the records menu.
+
+Race your own record
+
+Hoe and log challenges check the items you hold, so you do not need to return to a deposit chest. Traffic Light RTA finishes when you place the required blocks in a line.
+
+The HUD shows elapsed time and the existing collection count for collection challenges. Personal bests and world records are saved in the world. Reduced Nether requirements use separate record categories; records are not shared automatically between worlds.
+
+Dark metal and cyan menus give the pack a stopwatch-and-instrument look. Japanese and English text are available in game.
+
+Options and help
+
+Options include the netherite hoe, Nether stems, night vision, and inventory clearing. Agree on the same conditions when comparing runs.
+
+Use /rta:menu if you cannot find the stopwatch. You can also retire from an active run through the menu. Leaving the world ends the current run.
+
+This is a Minecraft Bedrock addon. Check the file's supported game versions, keep BP/RP versions matched, and back up your world before updating. Follow the release notes for changes to challenge items and record categories.
+
+Japanese illustrated guide and playtest story Terms of use
+
+3
+
+3
+
+- RTA:76
+
+- RTA:L
+
+- RTA:1210
+
+- .mcaddon
+
+-
+
+-
+
+-
+
+/rta:menu

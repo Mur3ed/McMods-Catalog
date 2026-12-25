@@ -1,0 +1,21 @@
+Farmstead Legacy brings realistic cattle to Minecraft Bedrock: 25 breeds with genetics, crossbreeding, pregnancy, growing calves, milk, horns, fences, troughs and more.
+
+Credits: the base cattle model (cow, bull and calf) and the base animations come from the FarmLife Remastered mod. The breeds, textures, coats, horns, systems and scripts in this addon were built on top of that base model.
+
+Breeds (25). Pure breeds with spawn eggs and natural spawn: Holstein, Jersey, Nelore, Gir, Guzera, Sindi, Angus, Longhorn, Hereford, Shorthorn, Guernsey, Simmental, Brown Swiss, Ayrshire, Indubrasil, Girolando and Mini Cow. Crossbreed-only: Gabiru, Braford, Brangus, Santa Gertrudis, Droughtmaster, Simbrasil, Beefmaster and Murray Grey. Every breed crosses with every other one, and calves take the breed that matches their parents' genetics. Each breed has 516 coats, using only colors that exist in the real breed.
+
+Genetics. Per-animal breed composition, milk and beef genes, color inheritance, dominant polled gene, 8 horn shapes plus Longhorn (left and right horn can differ), mini size gene. A Herd Book item shows an animal's genetics and status.
+
+Breeding. Natural mating and artificial insemination (semen collector and syringes). 20-minute pregnancy, twins (including identical twins), visible belly growth, risky early pregnancies, animated birth.
+
+Calves. Growth stages up to adulthood, wheat makes them grow, they follow their mother, nurse when hungry and are weaned between 7 and 10 months. Horns and humps grow with age.
+
+Milk and udder. Cows start with a small udder and only give milk after calving. The udder starts growing 5 minutes before calving, and its size follows the breed (small on a Nelore, big on a Holstein). Milk with a bucket: up to 10 L depending on genetics, feed, water and lactation phase. The udder shrinks as milk is taken and refills slowly. Milk dries up over time after weaning or separation and returns near the next calving.
+
+Cowbell. Use a vanilla Bell on a cow or bull to fit it, shears to remove it. Different sounds for walking, running, standing and grazing.
+
+Farm life. Hunger, thirst and mood; grazing on plants and flowers, hay blocks that get eaten in parts, food and water troughs, fences and gates in 4 colors, cattle lying down to rest and ruminate.
+
+Requirements. Minecraft Bedrock 1.21.60+.
+
+Credits. Base cattle model and base animations: FarmLife Remastered. Cowbell sound: "Cowbell" sound effect by alban_gogh. Breeds, textures, coats, genetics, systems and scripts: the Farmstead Legacy team.

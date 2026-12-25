@@ -1,0 +1,43 @@
+BlazeCrop Capitator
+
+Harvest a connected patch of mature crops with one sneak-and-break action then automatically reset the harvested crops for regrowth.
+
+Features
+
+Connected crop harvesting harvest connected mature crops of the same type together.
+
+Up to 128 crops per activation the script stops after 128 harvested crop blocks.
+
+Sneak to activate simply crouch/sneak before breaking a mature supported crop.
+
+Automatic replanting effect harvested crops are reset to growth stage 0.
+
+8 supported crops:
+
+Wheat
+
+Carrots
+
+Potatoes
+
+Beetroot
+
+Torchflower
+
+Pitcher Crop
+
+Nether Wart
+
+Cocoa
+
+No custom harvesting tool
+
+No custom item
+
+No command
+
+No resource pack or texture changes
+
+Harvest feedback with a crop particle, sound effect, and action-bar message.
+
+Sneak or Crouch and break the crop zuup! All crop in your inventory and seed are replant automatically :-

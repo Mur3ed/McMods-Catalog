@@ -1,0 +1,69 @@
+Potato's Simple EntityTag+
+
+Question : Does it Need Experimental Settings?
+
+Answer : No.
+
+A lightweight and performance-friendly Minecraft Bedrock addon that displays entity names and live health above nearby mobs.
+
+Designed to be clean, simple, and easy to use without cluttering your screen.
+
+Features
+
+- Shows entity names above mobs
+
+- Displays live health (HP)
+
+- Dynamic HP colors
+
+- Green: High Health
+
+- Yellow: Medium Health
+
+- Red: Low Health
+
+- Boss mobs are highlighted with a special BOSS label
+
+- Works in the Overworld, Nether, and End
+
+- Only displays tags for nearby entities (10-block range) to reduce screen clutter
+
+- Optimized for good performance
+
+- Supports most custom addon mobs with a health component
+
+- Designed for Minecraft Bedrock Edition
+
+Boss Support
+
+Currently includes:
+
+- Warden
+
+- Wither
+
+- Ender Dragon
+
+Performance
+
+Unlike many entity tag addons that constantly update every mob in the world, Potato's Simple EntityTag only updates nearby entities, helping keep performance smooth even in worlds with many mobs.
+
+Compatibility
+
+- Minecraft Bedrock Edition
+
+- Multiplayer compatible
+
+- Survival friendly
+
+Notes
+
+- Players are not affected.
+
+- Items and experience orbs are ignored.
+
+- The addon does not modify gameplayonly entity nametags.
+
+If you find a bug or have a feature request, feel free to leave a comment. More features and improvements are planned in future updates.
+
+Enjoy!

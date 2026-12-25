@@ -1,0 +1,133 @@
+Nightmare's Infuse SMP by Nightmare00700
+
+Every player can hold up to two normal effects (Slot 1 and Slot 2) and an admin-granted Middle effect (Slot 3). Each effect has passives (always on while equipped) and a spark (an activated ability with a duration and a cooldown). Effects come in regular and augmented versions: augmented lasts twice as long and has half the cooldown.
+
+Requires beta APIs
+
+How it works
+
+Getting effects: craft them from the crafting menu (/nightmareinfuse:recipes shows every recipe). Crafting starts a timed ritual with a black beam; the length and the minimum number of players are configurable. (To access the crafting menu shift interact a brewing stand) The first selected amount of the effect will be a augmented effect
+
+Equipping: drink the effect bottle. Slots 1 and 2 fill in order. Slot 3 (Middle) can only be given by an admins.
+
+Removing: use leftdrain / rightdrain, or the Infuse extractor item. swap swaps Slots 1 and 2.
+
+Using a spark:
+
+Sword: Slot 1. Axe: Slot 2. Pickaxe: Middle. (Shift + right click.)
+
+Mace, shovel and hoe can be bound in /nightmareinfuse:playersettings.
+
+Commands: leftspark, rightspark, middlespark.
+
+HUD: the action bar shows the equipped icons, the cooldown bar, and the ritual timer. The cooldown number is red and flashes white if you try a spark early.
+
+Trust: /nightmareinfuse:trust and untrust stop your effects from hurting friends.
+
+Death: by default one random normal effect drops (the Middle effect never does). Admins can turn drops off or make everything drop.
+
+Safezones: admins can set areas where effects and passives do nothing.
+
+Compatibility: works alongside Blurry's Java PvP; the hearts system is Lifesteal's (the two packs cannot both be installed, since they share player.json).
+
+Commands
+
+leftspark / rightspark / middlespark
+
+everyone
+
+Activates the spark in that slot
+
+leftdrain / rightdrain
+
+everyone
+
+Removes the effect in that slot
+
+swap
+
+everyone
+
+Swaps Slots 1 and 2
+
+recipes
+
+everyone
+
+Opens the recipe book
+
+playersettings
+
+everyone
+
+Your own settings (tool-to-slot mapping, sneak requirement, HUD)
+
+trust / untrust
+
+everyone
+
+Manage who your effects will not hurt
+
+holder
+
+everyone (admins can turn it off)
+
+Lists every player and the effects they hold, including last-known for offline players
+
+wand / extractor
+
+everyone
+
+Gives the Infuse wand / extractor
+
+settings
+
+admins
+
+Opens the server settings (rituals, timing, bans, damage, limits, safezones, disabled passives/sparks, and more)
+
+giveeffect / givemiddle
+
+admins
+
+Gives an effect item / equips a middle effect
+
+resetcooldown
+
+admins (self or others)
+
+Resets cooldowns
+
+safezoneadd / safezoneremove
+
+admins
+
+Creates or removes a safezone
+
+Effects
+
+Hit counters ("every 10th hit") are configurable.
+
+Emerald
+
+Passives: Hero of the Village 1; mainhand gets Fortune 3 and Looting 3; 50% chance of EXP when you hit something; consumables (food, XP bottles) have a 50% chance not to be used up; taking 10 hits locks the attacker's food and EXP for 5s.
+
+Spark: Hero of the Village 5; 75% chance not to consume items; 100% EXP chance. A green plus/star aura swirls around you
+
+.
+
+Ender
+
+Passives: immune to magic damage; nearby untrusted players glow for you; eat dragon's breath like an enchanted golden apple; sneak + use dragon's breath launches a lingering dragon fireball (Instant Damage II on a direct hit, then a curse cloud); hitting an untrusted player curses them, and cursed players share damage and take double damage.
+
+Spark: teleport to your cursor (up to 15 blocks). Cursing a player resets the cooldown.
+
+Feather
+
+Passives: no fall damage; hitting after a fall of 3+ blocks makes a wind burst that launches you; a wind burst after taking 10 hits; wind charges fly 2x faster and recharge sooner.
+
+Spark (10s): launches you up, then slams you down for 45 damage in an area. While it is active, falling 3+ blocks and hitting with an axe does a mace smash.
+
+Fire
+
+Passives: Fire Resistance; auto-smelt for your mainhand; every 10th hit se

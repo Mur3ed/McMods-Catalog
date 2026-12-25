@@ -1,0 +1,169 @@
+Quick Vein Tree Capitator [Achievement Friendly]
+
+Cut down entire trees instantly with just one block break!
+
+Tired of breaking every log individually? Quick Vein Tree Capitator makes tree chopping faster and easier. Simply crouch (sneak) and break a tree trunk block to activate the Tree Capitator system, which detects connected logs and removes the tree's natural canopy.
+
+Designed for efficient gameplay, this addon features connected block detection, player-placement tracking, natural canopy validation, and support for multiple Overworld and Nether tree types.
+
+Features
+
+1. Instant Tree Felling
+
+- Crouch and break one tree trunk block.
+
+- Automatically detects and breaks connected logs and stems.
+
+- No need to manually chop every individual log.
+
+- Supports large and naturally generated tree structures within scanning limits.
+
+2. Wide Tree Compatibility
+
+Supports various Overworld tree types:
+
+- Oak
+
+- Birch
+
+- Spruce
+
+- Jungle
+
+- Acacia
+
+- Dark Oak
+
+- Mangrove
+
+- Cherry
+
+- Pale Oak
+
+- Poplar
+
+- Big Spruce
+
+- Mega Spruce
+
+- Mega Pine
+
+- Mega Jungle
+
+3. Poplar Tree Support
+
+Includes all three Poplar leaf variants:
+
+- Yellow Poplar Leaves
+
+- Orange Poplar Leaves
+
+- Red Poplar Leaves
+
+Also supports Poplar Logs, Stripped Poplar Logs, Poplar Wood and Stripped Poplar Wood.
+
+4. Nether Tree Support
+
+- Crimson Stems
+
+- Warped Stems
+
+- Crimson Hyphae
+
+- Warped Hyphae
+
+- Nether Wart Blocks
+
+- Shroomlights
+
+5. Player Build Protection
+
+- Tracks logs, stems and leaves placed by players while the addon is active.
+
+- Excludes tracked player-placed blocks from tree detection.
+
+- Uses Dynamic Properties for placement tracking.
+
+- Natural canopy validation helps prevent accidental destruction of player builds.
+
+6. Vanilla-Style Block Drops
+
+- Logs and stems drop their corresponding block items.
+
+- Preserves the correct block type for each drop.
+
+- Uses the air destroy command technique for natural canopy removal.
+
+- Allows the game's normal block loot handling to generate leaf drops.
+
+7. Performance Optimization
+
+- Bounded 26-direction block scanning.
+
+- Maximum 384 trunk blocks per scan.
+
+- Maximum 768 canopy blocks per scan.
+
+- Limited scanning radius.
+
+- Duplicate-position detection.
+
+- Tick-based block processing to reduce sudden processing spikes.
+
+How to Use
+
+- Import the addon into Minecraft.
+
+- Activate the Behavior Pack in your world.
+
+- Find a naturally generated tree.
+
+- Crouch (Sneak).
+
+- Break any suitable trunk block.
+
+- The connected tree blocks will be processed automatically.
+
+Addon Information
+
+Property
+Details
+
+Addon Name
+Quick Vein Tree Capitator
+
+Creator
+PlayZerMc
+
+Version
+1.2.0
+
+Minimum Game Version
+1.26.60+
+
+Pack Type
+Behavior Pack
+
+Product Type
+Addon
+
+Achievements
+Achievement-friendly intent; in-game verification required
+
+Important Notes
+
+- Placement tracking works for blocks placed through normal player placement events while the addon is active.
+
+- Previously built houses, command-placed blocks and structure-loaded blocks cannot always be identified correctly.
+
+- Natural tree detection uses connected trunk and canopy validation; it cannot guarantee perfect identification of every generated tree.
+
+- Fortune, Shears and special loot behavior may vary and should be tested.
+
+- Always test the addon in a separate world before using it in an important survival world.
+
+Created By PlayZerMc
+
+Enjoy faster tree chopping and a smoother survival experience!
+
+Creator: PlayZerMc (PawanBhai333519)

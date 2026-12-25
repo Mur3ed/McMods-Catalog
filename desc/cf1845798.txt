@@ -1,0 +1,31 @@
+Kill a mob and its loot multiplies at random
+
+Every time you kill a mob, its loot is generated again at random up to 50x on a normal world, and more on stronger devices. One zombie can drop a whole pile of rotten flesh; a lucky kill can shower you in loot. Players are never multiplied. Achievements stay on: stable Script API only, no experiments, no custom items. Made for Realms, dedicated servers and local worlds.
+
+What it does
+
+- When a player kills any entity (except another player), the entity's loot table is rolled again a random number of times and the extra loot spawns at the spot where it died.
+
+- The multiplier range follows your device's memory tier automatically: up to 10x on very low-end devices, 30x on low, 50x on mid (the usual case), 100x on high, and 255x on very high-end devices.
+
+- Loot respects the weapon in your hand, so Fortune and Looting still apply to the multiplied rolls.
+
+- Operators set their own range in game with /sepworks:lootconfig, check it with /sepworks:lootquery, and reset it with /sepworks:lootreset. Settings are saved in the world and survive a restart and /reload.
+
+Commands
+
+- /sepworks:lootconfig <min> [max] sets the loot multiplier range (1-255), for example /sepworks:lootconfig 2 10. Operators only.
+
+- /sepworks:lootquery shows the current loot multiplier range. Operators only.
+
+- /sepworks:lootreset resets the range to the automatic default based on your device's memory tier. Operators only.
+
+How it is built
+
+Script API only: @minecraft/server 2.3.0, stable. Commands are real slash commands, so they show in the chat's command list. Data is stored in the world, so it moves with the world.
+
+Install
+
+Open the .mcpack, then add the behaviour pack to your world, or put it in your server's behavior_packs folder and list it in world_behavior_packs.json. Needs Minecraft 1.17.0 or newer.
+
+Not affiliated with Mojang or Microsoft.

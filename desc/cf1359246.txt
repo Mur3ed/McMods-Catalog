@@ -1,0 +1,146 @@
+Proximity Voice Chat and Proximity Text Chat
+
+Minecraft Bedrock will add the ability for players to talk to each other when they approach each other, similar to the simple voice chat mod in Minecraft Java.
+
+Key Features
+
+- NEWDiscord Bot Integration: Start (/start) and join (/join) Proximity VC directly via Discord bot without opening a browser!
+
+- Super Easy Setup: Just configure options on the web page and copy/paste the commands!
+
+- 3D Spatial Audio: Sound comes from the direction of the speaker.
+
+- Mobile & iPhone Support: Easily join via web browser or dedicated app.
+
+- Server-Dedicated Addon: A special pack designed for servers requiring 24/7 uptime.
+
+- Proximity Chat Support: Limit not only voice but also text chat to nearby players.
+
+Important Notes
+
+- Redistribution is prohibited.
+
+- Claiming ownership/self-attribution is prohibited.
+
+- Making the entire source code publicly available externally is prohibited (allowed within the Support Server).
+
+- If you use this in videos or streams (YouTube, etc.), please include this URL in the description.
+
+- Beta APIs must be enabled to use Proximity Text Chat (TC).
+
+Changelog
+
+- NEWDiscord Bot Integration: Start (/start) and join (/join) Proximity VC directly via Discord bot without opening a browser!
+
+- Updated web setup screen design.
+
+- Fixed UI bugs.
+
+- Fixed Android app bugs.
+
+NEWHow to Use the Discord Bot
+
+By using the Discord bot, you can talk and manage Proximity VC directly on Discord without opening a browser. Add Bot to Server
+
+1. Start Proximity VC via Discord Bot
+
+Simply run the /start command in your Discord server to start a new Proximity VC room (session).
+
+- distance: Specify the maximum hearing distance (can be changed later).directly via Discord bot without opening a browser!
+
+- room_id: Optionally specify a custom room ID.
+
+- config: Launch using settings applied from an uploaded file.
+
+Afterward, follow the Connection Guide to connect with Minecraft.
+
+2. Connect via Discord Bot
+
+To join an existing Proximity VC, run the /join command on Discord.
+
+- room_id: Specify the target room ID to connect to.
+
+- name: Specify your name (such as your Gamertag).
+
+- Note: You must join the voice channel the bot is in beforehand.
+
+Simultaneous Use & Other Usage Notes Each bot instance can support up to 1 user per server. If multiple people want to use it simultaneously, please add another bot to a different channel, or use the Web/App versions.
+
+Discord Bot Command List
+
+Command
+Description
+Arguments
+
+/help
+Displays the bot help menu.
+None
+
+/start
+Starts Proximity VC.
+Creates a new session as host.
+distance (Optional): Distance
+room_id (Optional): Room ID
+
+/stop
+Ends/stops Proximity VC.
+None
+
+/join
+Connects to an existing Proximity VC.
+room_id (Required): Room ID
+name (Required): Name
+
+/leave
+Disconnects from the current Proximity VC.
+None
+
+/bot lang
+Sets the display language for the bot.
+language: Language
+
+/bot permission_start
+Manages roles allowed to start Proximity VC (/start).
+add [role] / remove [role] / list / reset
+
+/bot permission_admin
+Manages roles allowed to run admin commands (/stop, /config, etc.).
+add [role] / remove [role] / list / reset
+
+/config
+Checks current server settings and permissions.
+None
+
+/status
+Checks current connection status and bot status.
+room_id (Optional): Room ID
+
+How to use Proximity TC
+
+Please enable Beta APIs. Use this if you want to apply distance limits to the standard text chat in addition to voice.
+
+Main Commands
+
+- /tc-help: Show help.
+
+- /lang <ja/en/zh>: Change the display language.
+
+- /distance <number>: Set the chat reach distance.
+
+- /proximity <true/false>: Enable/Disable Proximity Text Chat.
+
+- ...and more.
+
+[Click here for the full command list]
+
+Super Easy! Proximity VC Setup
+
+Access this link!
+
+Just choose your preferred settings and press the start button!
+
+How to Start Proximity VC
+
+Note: If using on version 1.21.60 or later, the world owner must enable "Websockets Enabled".
+
+Note: Please turn off "Require Encrypted

@@ -1,0 +1,47 @@
+# AuraTrail - No-Torch Dynamic Light [Achievement Friendly]
+
+Trail on (If this leaves a trail when walking, the light is different from trail off, which only follows the player and doesn't leave a trail of light)
+
+Never get caught in the dark againwithout holding a single torch or disabling your achievements! **AuraTrail** is a lightweight, hands-free dynamic lighting add-on for Minecraft Bedrock that surrounds every player with a maximum-level invisible light source (`light_block_15`) wherever they walk.
+
+Unlike traditional dynamic light packs, **no torches, off-hand items, or experimental toggles are required**, keeping your survival world 100% **Achievement Friendly**!
+
+---
+
+### Key Features
+
+* **No-Torch & Hands-Free Lighting:** Automatically emits a bright **Level 15 light** (brighter than a standard torch) around your character while mining, exploring deep caves, or traveling at nightleaving your main hand and off-hand completely free.
+
+* **100% Achievement Friendly:** Built using standard `@minecraft/server` APIs without requiring Experimental Gameplay toggles or modifying `player.json`.
+
+* **Two Customizable Modes (Light Trail):**
+
+* **Trail OFF ** Light follows you dynamically and cleans up behind you as you move, keeping your world clean and allowing natural mob spawning behind you.
+
+* **Trail ON (Default):** Leaves a permanent trail of invisible light blocks along your path so you never lose your way in massive cave systems.
+
+* **Multiplayer & Realms Ready:** Supports multiple players simultaneously with independent tracking and automatic memory cleanup when players leave the game.
+
+* **Ultra-Lightweight & Lag-Free:** Runs smoothly without spawning invisible entities or causing FPS drops on mobile and low-end devices.
+
+---
+
+### How to Configure (Light Trail Mode)
+
+You can switch the **Light Trail** mode anytime via Behavior Pack settings or in-game commands:
+
+1. **Behavior Pack Settings (Achievement Safe):**
+
+* Before loading your world, open the **Behavior Pack Settings** menu and switch `dynamiclight:trail_mode` between `off` and `on`.
+
+2. **Can also be set within the world**
+
+*The way to do this is by pausing the game first, go to settings, then scroll to the left, look for the behavior pack option, then click on the AuraTrail dynamic light, look for the gear icon, then click on it, now it can be turned on and off.
+
+### Installation & Compatibility
+
+1. Download the `.mcpack` / `.mcaddon` file and open it to import into Minecraft Bedrock.
+
+2. Create a new survival world or edit an existing one.
+
+3. Activate **AuraTrail** under **Behavior Packs** (keep Cheats and Experimental toggles OFF to preserve Achievements).

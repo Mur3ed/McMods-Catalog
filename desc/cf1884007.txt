@@ -1,0 +1,85 @@
+# Spawner Wrenches
+
+Pick up, relocate, rename, and locate vanilla **Monster Spawners** in pure Survival! **Spawner Wrenches** adds 3 craftable tiered wrenchesfrom early-game Copper to endgame Netheriteso you can safely capture dungeon, mineshaft, and fortress spawners with 100% of their original mob data intact and move them straight to your mob farm.
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+` (compatible with `26.60+`)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **Lossless Spawner Capture:** Use any Spawner Wrench directly on a Monster Spawner to pack it into a **Captured Spawner** itempreserving the exact mob type (Zombie, Skeleton, Spider, Cave Spider, Blaze, Silverfish, Magma Cube) and original spawner behavior.
+
+- **3 Balanced Survival Tiers:** Progress from an Overworld **Copper Spawner Wrench** (4 uses) to an **Iron Spawner Wrench** (12 uses, Overworld & Nether) and a **Netherite Spawner Wrench** (48 uses, All Dimensions).
+
+- **Spawner Pulse Locator (Iron+):** Send out a scanning pulse (24-block radius on Iron, 40-block radius on Netherite) that fires glowing particle trails toward nearby hidden spawners through cave walls.
+
+- **Auto-Torch Guard (Netherite):** Automatically places a Torch from your survival inventory on top of newly placed spawners so your mob farm stays safely lit until you are ready to activate it.
+
+- **Custom Spawner Naming:** Open the **Spawner Wrench Console** to label any Captured Spawner in your inventory (e.g., *"Skeleton XP Farm"* or *"Blaze Grinder"*) for easy organization.
+
+---
+
+## How to Use
+
+- **Capture a Spawner (`Use` on a Monster Spawner):** Tap or right-click a Monster Spawner while holding a Spawner Wrench to pick it up as a **Captured Spawner**.
+
+- **Place a Captured Spawner (`Use` on a solid block face):** Hold the **Captured Spawner** and tap or right-click any solid block face to place the spawner into the world.
+
+- **Open Wrench Console (`Use` in the air):** Tap or right-click while not aiming at a spawner to trigger **Spawner Pulse**, rename a Captured Spawner, toggle **Auto-Torch Guard**, or view your stats and tier guide.
+
+- **Quick Spawner Pulse (`Sneak + Use` with Iron or Netherite Wrench):** Instantly scan nearby caves and fortresses for Monster Spawners without opening the menu.
+
+---
+
+## Wrench Tiers & Stats
+
+| Tier | Allowed Dimensions | Durability | Spawner Pulse | Special Perks | Repair Material |
+
+| :--- | :--- | :--- | :--- | :--- | :--- |
+
+| **Copper Spawner Wrench** | Overworld | 4 Uses | | Lossless spawner capture | Copper Ingot |
+
+| **Iron Spawner Wrench** | Overworld & Nether | 12 Uses | 24 Blocks | Sneak+Use quick pulse | Iron Ingot |
+
+| **Netherite Spawner Wrench** | All Dimensions | 48 Uses | 40 Blocks | Auto-Torch Guard on place | Netherite Ingot |
+
+---
+
+## Crafting Recipes
+
+All 3 recipes unlock automatically in your Crafting Table Recipe Book once you collect the tier's core materials:
+
+![Crafting Recipes](recipes_preview/recipes_grid.png)
+
+- **Copper Spawner Wrench:** 3 Copper Ingots + 1 Amethyst Shard + 1 Redstone Dust
+
+- **Iron Spawner Wrench:** 3 Iron Ingots + 1 Lapis Lazuli + 1 Copper Spawner Wrench
+
+- **Netherite Spawner Wrench:** 3 Netherite Ingots + 1 Blaze Rod + 1 Iron Spawner Wrench
+
+---
+
+## Installation
+
+1. Download `spawner-wrenches.mcaddon`.
+
+2. Open `spawner-wrenches.mcaddon` with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+3. In **World Settings Add-Ons**, activate **both** `Spawner Wrenches BP` and `Spawner Wrenches RP`.
+
+4. Leave all Experimental Toggles **OFF** and load your world.
+
+---
+
+## Compatibility & FAQ
+
+- **Does this disable Achievements?** No! Spawner Wrenches uses zero experimental toggles and works in pure Survival with cheats off, so Achievements stay enabled.
+
+- **Can I add it to an existing world?** Yes. Enable both packs in y

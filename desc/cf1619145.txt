@@ -1,0 +1,55 @@
+Also Turn on Beta API!!!!!!
+
+As long as Beta API is on, it won't break with future updates (probably)...
+
+Please Read Everything!!! to make sure the addon functions normally :)
+
+A subpack for a future SCP: SL like map, have fun with the first SCP before the map releases!!!
+
+This addon gives you a morph that turns you into SCP-173 and makes you function like it, from stopping when seen and force blinking everyone who is not 173.
+
+Also I know some of you don't know how to balance blink and walking, first you gotta keep holding forward and keep holding force blink in your hand, this makes it so that even if the counter got reset due to interrupted line of sight you can still inch forward to not waste a close distance encounter (also hold force blink in your hand or else the timer won't count down and you can't move)
+
+Oh No... I forgot to add the break neck to the crafting result and also forgot to remove the tag that makes anyone blink if they are not scp.... Well lets wait for v1.31 for the hotfix >:)
+
+Team Exceptions (New!) v1.1
+
+When you want to do PVP deathmatches add the tag "scp" to make sure that you don't accidentally freeze allied 173 players, this also means being immune to the puddle and neck snaps.
+
+Now Craftable!!! v1.2
+
+As requested it is now craftable and now gives all the kits of SCP-173 so no need to worry about trying to get the other resources for the abilitie
+
+Now Audible When Moving v1.3
+
+When SCP-173 moves, his stone scrapes are now audible and have subtitles aswell
+
+Image of SCP-173 (Might Change Someday)
+
+How to be SCP-173?
+
+First get two items from Equipments tab in Creative mode called Force blink and SCP-173
+
+These two items are the main function of the Addon. First wear SCP-173 on your "Chestplate" slot to run the processes. Also use Force Blink to teleport (Note: Force Blink is only usable when you are actively on screen on non-morphed player. Also if you want to use Force blink for fun do /tag @s add debug to use Force Blink without other requirement
+
+Force Blink Conditions (Revamp v1.3)
+
+After wearing SCP-173 you are now be able to freeze when you are seen, that means no moving, jumping, or even sneaking. To move to a desired location you need Force Blink to teleport to where you are aiming (Max of 9 Blocks Vertical). After teleporting you make others blink and play a sound to indicate where you are.
+
+There are 2 countdowns which are BLINK CD and WATCH, when you are seen you get2.5 secs of watch, the countdown for BLINK CD stays the same, however WATCH counts down when you are no longer seen, when this timer counts down then you are unable to blink, however if you are watched again the timer sets back to 2.5 secs no matter how short the watch timer was before you were last seen
+
+Teleport indicators are implemented, now you are able to know where you'll go and the other players don't
+
+OLD SCREENSHOT:
+
+Snappy (Removed Music v1.3)
+
+You are able to snap someone's neck by either being too close when not seen, or teleport right on them. Music was removed since I plan to make another pack that handled it leading to better jumpscare sounds, encounter, near, and close music, this was a decent choice since it would free up a bit of lag from the addon. However, making the music play without the music suddenly stopping and playing another track after depending on distance of the scps and also having combined tracks may prove to be a challenge as more scps get added, but it may be possible.
+
+Tantrum Puddle (Shield Update v1.3)
+
+This ability drops a puddle of waste on the ground that slows any players that step on it, great for slowing players down to easily capture, after killing someone on the puddle you get absorption as of v1.3. (The puddle isn't affected by /kill, the only way to remove it is by waiting 180 secs or despawning it by going further away)
+
+Breakneck Speed v1.3
+
+When using breakneck speeds you gain even more speed, teleport much faster, and have a farther teleport range but you don't have the abi

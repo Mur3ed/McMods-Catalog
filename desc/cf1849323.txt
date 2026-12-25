@@ -1,0 +1,93 @@
+====================================================================
+
+CLOCKHUI - 12H/24H WITH VOLTMETER & DATE INCLUDED (PUBLIC EDITION)
+
+DIVIDED BY LANGUAGE: SPANISH (ES), ENGLISH (EN), CHINESE (ZH)
+
+INCLUDES USAGE GUIDE & MINECRAFT COMMANDS
+
+INCLUIDES Clock (12/24h) Synchronized with Ticks
+
+Example:
+
+23000 Ticks = 5:00 AM / 5:00
+24000 / 0 Ticks = 6:00 AM / 6:00
+1000 Ticks = 7:00 AM / 7:00
+4000 Ticks = 10:00 AM / 10:00
+9000 Ticks = 3:00 PM / 15:00
+12000 Ticks = 6:00 PM / 18:00
+13000 Ticks = 7:00 PM
+
+====================================================================
+
+--------------------------------------------------------------------
+
+1. ESPANOL (ES)
+
+--------------------------------------------------------------------
+
+[NOMBRE SUGERIDO]
+
+ClockHUI - 12h/24h With Voltmeter & Date Included (Espanol)
+
+(Alternativa corta para manifest.json: ClockHUI [ES] 12h/24h, Fecha y Voltimetro)
+
+[DESCRIPCION CORTA manifest.json]
+
+HUD de reloj 12h/24h con fecha, estado del dia, PlayTime y voltimetro de redstone con escalado de red (120V480V).
+
+[DESCRIPCION LARGA PUBLICACION / DESCARGA]
+
+ClockHUI - 12h/24h With Voltmeter & Date Included (Version Publica)
+
+ClockHUI es un complemento HUD para Minecraft Bedrock disenado para mantener la informacion mas util de tu partida visible y ordenada en la barra de accion, combinando control del tiempo, calendario personalizable, seguimiento de sesion y medicion de Redstone bajo demanda.
+
+Caracteristicas principales:
+
+* Reloj 12h / 24h configurable: Cambia entre formato de 12 horas (AM/PM) o 24 horas (00:00), con opcion de mostrar o esconder los segundos (:SS).
+
+* Fecha y calendario inicial personalizable: Configura el dia, mes y ano de inicio de tu mundo y visualiza el avance de la fecha conforme pasan los dias en el juego.
+
+* Estado del dia: Muestra el momento actual del ciclo solar (Amanecer, Dia, Atardecer y Noche) con iconos claros.
+
+* PlayTime por jugador: Registra y muestra el tiempo de juego acumulado de cada jugador durante su sesion (h m o m s), con soporte para ocultar el HUD mediante la etiqueta hide_clock.
+
+* Voltimetro portatil (dylan:voltmeter) y escalado de red: Permite realizar lecturas puntuales de senales de Redstone (015) en el entorno del jugador y convertirlas proporcionalmente a tensiones nominales de red (120V, 220V, 230V, 240V, 320V y 480V), mostrando tambien el valor del marcador "voltaje" (#nivel) cuando esta activo.
+
+* Menu de configuracion (dylan:clock_configurator): Abre una interfaz modal (ModalFormData) para ajustar todos los modulos del HUD y la tension de red de forma rapida, guardando los cambios en las propiedades dinamicas del mundo.
+
+Como utilizar:
+
+1. Activa el Behavior Pack y el Resource Pack en tu mundo de Minecraft Bedrock (y asegurate de tener habilitadas las opciones de creador/scripting correspondientes a tu version y trucos si usaras comandos).
+
+2. Obten el configurador (dylan:clock_configurator) y el voltimetro portatil (dylan:voltmeter) mediante comandos o creativo.
+
+3. Usa (clic derecho / mantener presionado para usar) dylan:clock_configurator para abrir el menu modal y ajustar el formato de hora (12h/24h), segundos, fecha inicial, visibilidad de elementos del HUD y tension nominal de red (120V, 220V, 230V, 240V, 320V o 480V).
+
+4. Acercate o mira hacia una senal o bloque de Redstone (015) y usa dylan:voltmeter para obtener una lectura puntual en el chat calculada segun la tension de red configurada.
+
+5. Si deseas ocultar temporalmente el HUD a un jugador especifico, asignale o quitale la etiqueta hide_clock.
+
+Comandos utiles:
+
+* Obtener el configurador del HUD:
+
+/give @s dylan:clock_configurator
+
+* Obtener el voltimetro portatil:
+
+/give @s dylan:voltmeter
+
+* Ocultar el HUD al jugador actual:
+
+/tag @s add hide_clock
+
+* Volver a mostrar el HUD al jugador actual:
+
+/tag @s remove hide_clock
+
+* Crear o verificar el objetivo del marcador de voltaje:
+
+/scoreboard objectives add voltaje dummy voltaje
+
+* Establecer manualmente el valor del voltaje en el HUD (ejemplo

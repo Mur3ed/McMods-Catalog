@@ -1,0 +1,91 @@
+Timber Axes
+
+Fell entire trees in a single swing without breaking your Survival balance. Timber Axes adds three craftable tiers of Lumberjack Broadaxes that chop connected trunks and branches across every Overworld and Nether tree type, clear surrounding leaves for bonus saplings and apples, and automatically replant saplings from your inventory.
+
+- Minecraft Version: Bedrock Edition 1.21.50+ (26.60+)
+
+- Experimental Toggles: None required (Achievement-Friendly)
+
+- Multiplayer & Realms: Supported
+
+- Included Packs: Behavior Pack (BP) + Resource Pack (RP)
+
+Features
+
+- Single-Chop Tree Felling: Break any log with a Timber Axe to fell up to 48, 96, or 192 connected logs at onceincluding diagonal branches on Acacia, Dark Oak, Mangrove, Cherry, and Pale Oak trees, plus Crimson and Warped stems.
+
+- Sneak-Safe Precision: Hold Sneak while chopping to break a single log normally without triggering Tree Capitator.
+
+- House Protection (On by Default): Automatically checks for natural leaves or wart blocks around the timber before felling, keeping log cabins and wooden builds safe.
+
+- Fast Leaf Clear (Iron & Diamond Tiers): Clears connected leaves around the felled tree and rolls vanilla-faithful drops for saplings, sticks, and apples.
+
+- Auto-Replant Saplings: Automatically replants the matching sapling, propagule, or Nether fungus from your inventory right back onto the soil beneath the felled tree.
+
+- Direct-to-Inventory Pickup (Diamond Tier): Optionally sends all felled logs and leaf drops straight into your inventory, dropping any overflow cleanly at your feet.
+
+- Unbreaking & Fortune Aware: Respects Unbreaking for durability per felled log and Fortune for bonus sapling and apple drops, plus full Anvil repair support.
+
+- Timber Console: Use your Timber Axe in the air to toggle Tree Capitator, House Protection, Auto-Replant, Fast Leaf Clear, and Direct Pickup, and view your lifetime Lumberjack Stats.
+
+How to Use
+
+- Chop a Tree: Mine any log block with a Timber Axe while standing normally to fell the entire connected tree.
+
+- Single-Log Mode: Hold Sneak while mining to break only the targeted log.
+
+- Open Timber Console: Press Use (Right-Click / Tap) while holding a Timber Axe to pause/resume Tree Capitator, adjust settings, or check your stats.
+
+Items & Crafting Recipes
+
+Timber Axe Tiers
+
+Tier
+Max Tree Size
+Durability
+Attack Damage
+Special Abilities
+Repair Material
+
+Copper Timber Axe
+48 logs
+190
+5
+Tree Felling, Auto-Replant
+Copper Ingot
+
+Iron Timber Axe
+96 logs
+380
+6
+Tree Felling, Auto-Replant, Fast Leaf Clear
+Iron Ingot
+
+Diamond Timber Axe
+192 logs
+1,561
+7
+Tree Felling, Auto-Replant, Fast Leaf Clear, Direct Pickup
+Diamond
+
+All three Timber Axes unlock automatically in your Recipe Book as soon as you obtain Copper Ingots, Iron Ingots, or Diamonds, and are crafted on a Crafting Table in a 33 double-bit broadaxe pattern (5 tier materials across the top and sides + 2 Sticks down the center).
+
+Installation
+
+- Download timber-axes.mcaddon.
+
+- Open timber-axes.mcaddon with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+- Open World Settings Add-Ons and activate both Timber Axes BP and Timber Axes RP.
+
+- Keep all Experimental toggles OFFno experiments are needed.
+
+Compatibility & FAQ
+
+- Does this disable Achievements? No. Zero experimental toggles are used, so Achievements remain ON in Survival worlds.
+
+- Can I add this to an existing world? Yes. Craft any Timber Axe immediately on an existing world or Realm.
+
+- Will it break my wooden house? By default, House Protection requires natural leaves or wart blocks to be connected to the logs, and holding Sneak always disables Tree Capitator for single-block precision.
+
+- Does it work with other add-ons? Yes. It adds custom equipment and does not overwrite vanilla player or UI behavior.

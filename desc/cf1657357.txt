@@ -1,0 +1,73 @@
+The Movie Experience Reforged
+
+A fan-updated, rebalanced, and bug-fixed version of A Minecraft Movie Add-On for Minecraft Bedrock Edition and Minecraft Education.
+
+The Movie Experience Reforged preserves the original add-on's mobs, weapons, items, animations, sounds, encounters, and overall gameplay experience while correcting bugs, cleaning up outdated content, improving balance, restoring incomplete mechanics, and bringing several features closer to modern vanilla Minecraft and the original Minecraft Movie Live Event experience.
+
+The goal is not to redesign the original add-on.
+
+Reforged is intended to preserve what made the original experience unique while making it work more naturally alongside newer Minecraft features.
+
+Minecraft Bedrock & Minecraft Education
+
+The Movie Experience Reforged is designed for compatible Minecraft Bedrock Edition and Minecraft Education environments.
+
+Its behavior packs, resource packs, custom entities, recipes, items, and stable scripting systems use the same Bedrock add-on framework supported by modern Minecraft environments.
+
+This also makes the add-on suitable for Minecraft Education worlds involving creative storytelling, collaborative adventures, themed building projects, cooperative objectives, and custom classroom experiences.
+
+No Beta Script APIs or experimental gameplay features are required by the Reforged compatibility work.
+
+Battle Axes
+
+The custom Battle Axe lineup has been expanded and modernized.
+
+A Copper Battle Axe has been added using artwork based on the original Iron Battle Axe and recolored to match Minecraft's copper equipment.
+
+The Copper Battle Axe uses the add-on's existing custom combat mechanics and can be obtained through crafting with Copper Ingots or as a possible Movie Wandering Trader trade.
+
+Diamond Battle Axes can be upgraded into Netherite Battle Axes using a Smithing Table.
+
+To better match modern vanilla progression, Netherite Battle Axes can no longer be directly crafted or purchased from the Movie Wandering Trader.
+
+Enchantment Improvements
+
+Supported custom weapons now properly display Minecraft's enchantment glint while equipped.
+
+This includes the Battle Axe lineup and other compatible custom weapons within the add-on.
+
+Supported Movie equipment has also received additional enchantment compatibility improvements where appropriate.
+
+Saxophone
+
+The Saxophone has been restored as a functional survival item rather than remaining primarily a leftover from the original Live Event implementation.
+
+Holding the Saxophone plays its original music and animation while slowing the player's movement.
+
+Musical note particles now properly follow the direction the player is facing, and periodic sound-wave pulses push nearby enemies away from the performer.
+
+The knockback effect does not directly damage targets and is designed primarily as a crowd-control mechanic.
+
+Bosses are excluded from the Saxophone's knockback effect, preventing it from trivializing major encounters.
+
+The original Movie-style Saxophone model, animation, sounds, and visual presentation have been preserved wherever possible.
+
+Cactus Balls
+
+The Cactus Ball has been restored as a functional throwable hazard.
+
+Cactus Balls can be thrown at enemies, deal damage on direct impact, and remain embedded after striking floors, walls, or ceilings.
+
+Once deployed, they damage mobs and players that make contact with them.
+
+The contact-detection system has been adjusted so larger mobs properly register contact without requiring their center point to overlap the Cactus Ball.
+
+Cactus Balls remain non-solid and do not use a large physical collision box, allowing them to behave more like hazards than obstacles.
+
+Thrown Cactus Balls also retain ownership and recovery behavior. The original throw cooldown and visible cooldown indicator have been preserved.
+
+Mushroom Hat
+
+The Mushroom Hat now restores its intended disguise functionality.
+
+While worn, it can prevent Pillagers, Vindicators, and Evokers from detecting the

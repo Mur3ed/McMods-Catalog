@@ -1,0 +1,113 @@
+MineVideo | Video Player in Minecraft
+
+Turn your own videos into working TVs in Minecraft Bedrock, directly from your browser.
+
+Create a video pack at minevideostudio.com. No converter installation is needed, and you can use a computer or a compatible phone.
+
+MineVideo generates a downloadable .mcaddon containing the behavior and resource packs needed to play your video inside your world. Position your screen on a wall, floor or ceiling without building a giant redstone computer.
+
+Watch the tutorial
+
+Click the image to watch the video tutorial:
+
+Features
+
+- Your own videos in Minecraft: Convert a selected clip into an in-world video screen.
+
+- Adjustable screens: Choose from the screen sizes available to your plan.
+
+- Flexible placement: Preview the screens direction before locking its position.
+
+- Automatic setup kit: Get the items and commands needed to place your TV.
+
+- Localized instructions: Generate the in-game book, item names and chat instructions in your selected language.
+
+- Optional audio: Premium builds can include your videos sound.
+
+Free and Premium
+
+Free includes:
+
+- 1616 texture resolution per screen block.
+
+- A 32 landscape screen.
+
+- Normal 10 fps playback.
+
+- Silent video playback.
+
+Premium adds:
+
+- Texture resolutions from 3232 up to 256256.
+
+- Additional screen sizes, up to 128 blocks.
+
+- Portrait screens.
+
+- 2 and 0.5 playback options.
+
+- Your videos audio inside the pack.
+
+- An ad-free experience.
+
+Available clip length and frame count depend on your selected resolution and screen size.
+
+Create your video pack
+
+Open minevideostudio.com and choose a video file. Select the clip you want to use, continue to Settings, give your TV a name, and choose your available screen, resolution and playback options.
+
+Continue to Build, then download the generated .mcaddon.
+
+Set it up in Minecraft
+
+The examples below use mytv as the video name. Substitute the name you chose when building your pack. Item names may also be translated if you selected another language.
+
+Step 1: Import your downloaded pack
+
+Open mytv_tv.mcaddon with Minecraft Bedrock. Wait for Minecraft to finish importing the behavior and resource packs.
+
+Step 2: Activate both packs
+
+Open your worlds settings and activate:
+
+- mytv TV Behavior Pack under Behavior Packs.
+
+- mytv TV Resource Pack under Resource Packs.
+
+Enable cheats so you can run the setup command, then enter your world.
+
+Step 3: Run the setup command
+
+Stand where you want the playback command block to be placed and enter this command in chat:
+
+/function tv_mytv/setup
+
+The setup gives you a shulker box, an instruction book, placement eggs and a spare command block. It also places the repeating command block that handles the setup controls.
+
+Keep this command block in place while positioning your TV.
+
+Step 4: Place and aim your TV
+
+Use a place_tv_mytv egg at the location where you want the screen.
+
+An armor stand appears automatically with the correct name. Your placement eggs are then exchanged for tv_direction_mytv and lock_position_mytv eggs.
+
+Use a tv_direction_mytv egg to change the screens direction. Each use advances it to the next direction, and a still image previews where the screen will appear.
+
+Keep cycling until the screen faces the way you want.
+
+Step 5: Lock the position and start playback
+
+Use a lock_position_mytv egg when you are happy with the preview. The command block switches to the first playback frame, and chat tells you to power it with redstone.
+
+The setup removes the direction and lock eggs, along with any other bat spawn eggs in your inventory.
+
+Place a redstone block directly beside the playback command block to start your TV. Playback loops while the command block remains powered.
+
+For Premium packs containing audio, the sound starts with the video and restarts with each loop.
+
+Device recommendations
+
+Conversion runs on your device. Higher resolutions and larger screens need more memory, so start with smaller settings if your device struggles.
+
+Suggested starting po

@@ -1,0 +1,15 @@
+WorldEdit Touch
+
+A WorldEdit-style building toolkit for Minecraft Bedrock, built for touch no commands to type. Select a region with a wand, then fill, replace, wall off, hollow out, make spheres, copy/paste, stack and undo, all through a tap-through menu with a block picker.
+
+Installing
+
+Open WorldEdit.mcaddon on your device to import it it adds both a behavior pack and a resource pack.
+
+In your world settings, add both packs under Behavior Packs and Resource Packs (or Create New World packs, for a new one).
+
+Turn on Beta APIs under Experiments.
+
+Join the world. After a few seconds you'll get a chat message and two items: the WorldEdit Wand and the WorldEdit Menu.
+
+You need to be an operator (cheats on) or in Creative mode. If your items are missing, run /scriptevent we:give.

@@ -1,0 +1,69 @@
+KIT STATION 26.60
+Turn any chest, barrel or shulker box into a kit that refills itself.
+
+Kit Station lets server owners and admins set up kit containers in seconds. Fill a container with the items you want, set it up from an in-game menu, and it refills to exactly those items. Enchantments, custom names and even full shulker boxes are kept. It's made for PvP arenas, spawn kits, minigames, starter gear and loot rooms.
+
+FEATURES
+
+- Kit Settings item: a glowing gold gear in the creative inventory. Tap any container with it to open the admin menu.
+- Admin only: only operators or players with the "kit_admin" tag can open the menu.
+- Four refill modes:
+* After use: refills once the player walks away
+* When empty: refills as soon as everything has been taken
+* Timer: refills every 5 to 600 seconds
+* Manual: only refills when an admin presses Refill Now
+- Exact copies: every refill restores the saved items, including enchantments, custom names, durability and shulker boxes with items inside.
+- Change the look: switch a kit between a chest, trapped chest, barrel, or any of the 17 shulker box colours without losing its items.
+- Protected: players who aren't admins can't break kit containers.
+- No experiments needed: works without turning on any experimental toggles.
+
+HOW TO INSTALL
+
+1. Download "Kit Station 26.60.mcaddon".
+2. Open the file and Minecraft will import it.
+3. Open your world's settings and turn on:
+Behavior Packs -> Kit Station 26.60 (Behavior)
+Resource Packs -> Kit Station 26.60 (Resources)
+4. Load the world.
+
+HOW TO USE
+
+1) Get the Kit Settings item
+Find "Kit Settings" in the creative inventory, or use this command:
+/give @s kit:settings
+
+2) Make sure you're an admin
+World operators are admins automatically.
+To make someone else an admin: /tag <player> add kit_admin
+To remove admin access: /tag <player> remove kit_admin
+
+3) Create a kit
+1. Place a chest, barrel or shulker box.
+2. Fill it with the items you want in the kit.
+3. Hold Kit Settings and tap the container.
+4. Press "Create Kit".
+5. Give it a name, pick a refill mode and, if you chose Timer, set the time.
+6. Press "Create". That's it!
+
+4) Manage a kit
+Tap the kit with Kit Settings again to open its menu:
+- Save Current Items as Kit: replaces the saved kit with what's in the container right now
+- Refill Now: instantly resets the container to the saved kit
+- Refill Mode & Name: change the name, refill mode or timer
+- Change Look / Colour: switch between a chest, trapped chest, barrel or any shulker colour
+- Delete Kit: stops it refilling. The container and its items stay.
+
+Tip: to edit a kit, put the items you want in the container, then press "Save Current Items as Kit". You don't need to delete the kit and make it again.
+
+GOOD TO KNOW
+
+- Refilling REPLACES everything inside the container. It doesn't just add items.
+- In Timer and When empty modes, a refill that happens while someone has the container open will close it.
+- Shulker boxes can't go inside shulker boxes. If you change a kit to a shulker look, any shulker items in it drop on top of the block.
+- To remove a kit for good, an admin can break the container or use Delete Kit.
+- When updating the add-on, delete the old version in Settings -> Storage first.
+
+COMPATIBILITY
+
+- Minecraft Bedrock Edition 26.60. Should also work on 1.21.90 and later.
+- Works in single-player worlds, Realms and dedicated servers.

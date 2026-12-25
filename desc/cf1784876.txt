@@ -1,0 +1,27 @@
+Hold any food and see what eating it really gives you.
+
+The game shows your hunger bar but hides saturation, the number that decides how soon you get hungry again. Food Stats HUD puts one line above your hotbar while food is in your hand:
+
+- Hunger and saturation right now.
+
+- What this food adds: hunger and saturation.
+
+- What would be wasted because your bar is already full.
+
+Put the food away and the line is gone.
+
+No experiments needed
+
+Uses only the stable Script API. No experiments to turn on.
+
+Works with any food
+
+Every vanilla food is covered, and food from other add-ons works too: its values are read from the item itself. Nothing is written on your items, so your food keeps stacking.
+
+Achievements
+
+Like every add-on with a behavior pack installed outside the Marketplace, this one turns off achievements in the world you use it on (a Minecraft rule, not something we can change). Try it in a separate world if you collect them. Resource-pack-only add-ons don't do this.
+
+Modpacks
+
+Feel free to include it in any modpack, no need to ask!

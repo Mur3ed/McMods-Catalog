@@ -1,0 +1,95 @@
+Clear Lag +
+
+Minecraft Bedrock Edition 1.26.31+
+
+Keep your Minecraft Bedrock world running smoothly with Clear Lag BP, a lightweight, achievement-friendly Behavior Pack built using the official "@minecraft/server" Script API. Designed for survival worlds, Realms, multiplayer servers, and Dedicated Servers, it automatically removes unnecessary entities to reduce lag while protecting important items through configurable whitelists.
+
+Unlike many lag-clearing addons, Clear Lag BP requires no experimental features, no cheats, and no resource pack. All settings can be adjusted in-game using a user-friendly configuration menu, allowing server owners to customize cleanup behavior without editing files.
+
+Features
+
+- Automatic cleanup of dropped items
+
+- Configurable countdown warnings before every cleanup
+
+- Removes projectiles such as arrows, snowballs, tridents, potions, fishing hooks, and more
+
+- Removes empty boats and unused minecarts
+
+- Performance monitor with TPS estimate, entity count, and player count
+
+- Achievement-friendly custom slash commands
+
+- Live in-game configuration menu
+
+- Item whitelist support, including custom addon items
+
+- Custom projectile support for addon compatibility
+
+- Multiplayer, Realms, and Bedrock Dedicated Server compatible
+
+- Optimized cleanup using "system.runJob" to minimize lag spikes
+
+Commands
+
+- "/clearlag:status"
+
+- "/clearlag:now"
+
+- "/clearlag:pause"
+
+- "/clearlag:resume"
+
+- "/clearlag:reload"
+
+- "/clearlag:config"
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.26.31+
+
+- Survival friendly
+
+- Achievement friendly
+
+- No experimental APIs
+
+- No resource pack required
+
+- Multiplayer compatible
+
+- Realms compatible
+
+- Bedrock Dedicated Server compatible
+
+- Supports custom addon items and projectiles
+
+Performance
+
+Clear Lag BP is designed for efficiency. Cleanup tasks are spread across multiple ticks using "system.runJob", preventing large lag spikes and watchdog issues. Entity scans are scheduled only when necessary, ensuring consistent performance even on low-end devices and busy multiplayer servers.
+
+Whether you're hosting a large survival server or playing in a single-player world, Clear Lag BP helps maintain stable performance without disrupting normal gameplay.
+
+Copyright Disclaimer
+
+Clear Lag BP is an original work. All scripts, code, documentation, and assets included in this project are protected by copyright.
+
+You may:
+
+- Use this addon in your personal worlds, Realms, and servers.
+
+- Include this addon in videos or livestreams with proper credit.
+
+You may not:
+
+- Reupload this addon to any website, app, or file-sharing service without permission.
+
+- Redistribute modified or unmodified copies as your own work.
+
+- Sell, monetize, or include this addon in paid packs without permission.
+
+- Copy or reuse the source code, scripts, or assets in other projects without permission.
+
+Please download Clear Lag BP only from the official release page Forge or mcpedl. If you want to share the addon, share the official Forge or mcpedl link instead of reuploading the files.
+
+2026 All Rights Reserved. The author retains all rights to this project.

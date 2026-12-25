@@ -1,0 +1,165 @@
+Kits Add-on Guide
+
+Kitted Out is a kit system for Minecraft Bedrock servers and worlds. Admins build kits right in the game, either by saving their own inventory and armor or by importing a shulker box, and every item keeps its enchantments, custom names, lore and durability. Players then open a clean chest-style menu with /kits and claim a kit with one click. Each kit can have its own cooldown, a permission tag to limit who can use it, a custom icon and a spot in the menu, and the whole add-on can be managed from a built-in admin menu without editing any files.
+
+[!info] Who can do what
+/kits is for everyone. Every other command needs game director permission (operator).
+
+How it works
+
+- An admin saves a kit (a set of items, including armor) from their inventory or from a shulker box.
+
+- Players run /kits, see a chest menu and click a kit to claim it.
+
+- Each kit can have a cooldown and a permission tag.
+
+Everything is saved in the world. Kit items keep their enchantments, names, lore and durability.
+
+Quick start
+
+- Fill your inventory and armor with the kit.
+
+- Run /create starter.
+
+- Run /kits and click the kit.
+
+[!tip] Easiest way
+Run /admin. Every action below is a button there, so you never have to type a command.
+
+Creating kits
+
+Command
+What it does
+
+/create <name>
+Saves your inventory and armor
+
+/importshulker <name>
+Saves the shulker box you are looking at
+
+Use the same name again to replace the items. The kit's settings are kept.
+
+Names can only use letters, numbers and underscores. You can have up to 100 kits.
+
+Kits from a shulker box
+
+- Fill a shulker box with the items.
+
+- Place it down and look at it (within 8 blocks).
+
+- Run /importshulker <name>.
+
+How the slots are used:
+
+- Shulker slots 1-9 become the hotbar.
+
+- Slots 10-27 fill the two rows above the hotbar.
+
+- Helmets, chestplates, elytra, leggings, boots and shields go straight onto the player (armor or offhand slot).
+
+Editing kits
+
+Command
+What it does
+
+/manage [kit]
+Opens the editor for a kit
+
+/rename <kit> <name>
+Display name (use quotes for spaces)
+
+/seticon <kit> [item]
+Menu icon. Leave the item empty for the default
+
+/setpage <kit> <page>
+Which menu page it is on
+
+/setposition <kit> <slot>
+Slot on the page. 0 = automatic
+
+/setcooldown <kit> <minutes>
+Time between claims. 0 = none
+
+/setpermission <kit> [tag]
+Tag needed to claim it. Empty = everyone
+
+/delete [kit]
+Deletes a kit
+
+/deleteall
+Deletes every kit (asks to confirm)
+
+/list
+Lists every kit
+
+[!note] Leaving the kit empty
+/manage, /delete, /give and /setstarterkit open a menu to pick a kit when you leave the kit out.
+
+Giving kits and cooldowns
+
+Command
+What it does
+
+/give [kit] [player]
+Gives a kit and ignores cooldowns and permissions
+
+/resetcooldown [kit] [player]
+Clears a cooldown. No kit = all kits
+
+Permissions
+
+A kit with a permission needs a tag on the player.
+
+- Give the player the tag: /tag Steve add vip
+
+- Lock the kit to it: /setpermission vipkit vip
+
+Locked kits show a lock in the menu. To make a kit free for everyone again, run /setpermission vipkit with no tag.
+
+Bypass tag
+
+Players with the bypass tag (default kit_bypass) ignore every cooldown and permission. Handy for admins and testing.
+
+Change it with /setbypasstag <tag>.
+
+Settings
+
+Command
+What it does
+
+/setprefix <text>
+Text before every message. & color codes work
+
+/setcolor <part> <color> [bold]
+Part is prefix, brackets or message
+
+/setchestsize <small\|large>
+Size of the kit menu
+
+/setreplaceinventory <true\|false>
+true clears the inventory first. false adds the kit and drops what does not fit
+
+/setstarterkit [kit]
+Kit every new player gets once on first join. Empty = off
+
+/setbypasstag [tag]
+See above. Empty = off
+
+/setclaimsound <true\|false>
+Sound when claiming
+
+All of these are also in /admin under Global Settings.
+
+Controls
+
+Players
+
+- /kits opens the menu.
+
+- Click a kit to claim it. Use Previous and Next for more pages.
+
+- Hover a kit to see its items count, cooldown and what is needed.
+
+Admins
+
+- /admin opens the admin 

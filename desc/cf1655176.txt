@@ -1,0 +1,86 @@
+Make combat feel more dynamic with Real Ragdoll, a physics driven death overhaul for Minecraft Bedrock.
+
+Instead of playing the standard death animation, supported mobs collapse into simulated ragdolls. Humanoid mobs use six part rigs, while animals, creepers, spiders, and cave spiders use custom rigs. Each body reacts to the direction and strength of the killing blow, tumbles across the environment, collides with blocks and its own limbs, and eventually settles into a natural resting position.
+
+Ragdolls can be pushed by nearby players, and optional experimental features let you drag bodies with leads, ragdoll the player, and show the armor a body died in. Bodies automatically disappear after a configurable period 30 seconds by default while the Settings menu also lets you keep bodies forever or clear them all at once.
+
+v1.4.0 Changelog
+
+- Skeletons, strays, wither skeletons, bogged and parched die as loose bones, including when killed while knocked down. On by default.
+
+- Changed ragdoll fall behaviour.
+
+- Added "Fall height to ragdoll" slider, 10 to 100 blocks (default 10).
+
+- Knockback enchantments throw bodies further, about 1.5 blocks per level.
+
+- Ragdoll wearing armor now sink copper and chainmail sink slowly, up to netherite fastest, leather still floats.
+
+- Added a despawn "decay" transistion to ragdolls that are nearing it's lifespan
+
+- Burnt mobs will now transistion into ash
+
+- New craftable ragdoll item, hit a mob to knock it down, use it to go limp yourself. Craft one from a single block of dirt.
+
+- Ragdoll will now react to slime, bed, cobwebs, piston
+
+Check out my discord server to see update sneak peaks and my other project!
+
+https://discord.gg/SyB58Egh9z
+
+Features
+
+- Physics driven death reactions
+
+- Directional knockback from attacks and explosions
+
+- Terrain, limb, and self collision
+
+- Mob specific ragdoll models, textures, proportions, and variants
+
+- Bodies can be pushed by nearby players
+
+- Optional lead dragging for ragdoll bodies (experimental)
+
+- Optional player ragdoll, with falls, explosions, and the void (experimental)
+
+- Optional armor display on bodies (experimental)
+
+- Vanilla loot and supported player kill experience rewards
+
+- Configurable ragdoll toggle, corpse cap, despawn time, and quality presets
+
+- Optional Keep Bodies Forever setting
+
+- Automatic cleanup after a configurable duration, from 5 to 120 seconds
+
+Currently Supported Mobs
+
+Humanoids
+Zombies, Husks, Drowned, Skeletons, Strays, Wither skeletons, Bogged, Parched, Zombie villagers, Villagers, Wandering traders, Pillagers, Vindicators, Evokers, Witches, Piglins, Piglin brutes, Zombified piglins, Endermen
+
+Animals
+Cows, Mooshrooms, Pigs, Sheep, Chickens, Rabbits, Foxes, Wolves, Cats, Ocelots, Pandas, Polar bears, Goats, Llamas, Trader llamas, Horses, Donkeys, Mules, Skeleton horses, Zombie horses, Camels, Camel husks, Sniffers, Armadillos, Bats, Bees, Parrots, Turtles, Frogs, Tadpoles, Striders, Hoglins, Zoglins
+
+Aquatic
+Cod, Salmon, Tropical fish, Pufferfish, Squid, Glow squid, Dolphins, Axolotls, Guardians, Elder guardians, Nautilus, Zombie nautilus
+
+Hostile
+Creepers, Spiders, Cave spiders, Silverfish, Endermites, Slimes, Magma cubes, Blazes, Ghasts, Happy ghasts, Phantoms, Vexes, Shulkers, Ravagers, Breezes, Creakings, Wardens, Allays, Sulfur Cube
+
+Golems
+Iron golems, Snow golems, Copper golems
+
+NOTE: Lead dragging, player ragdoll, and armor display are experimental and disabled by default. Bosses and utility actors are not supported. More mobs are planned for future updates.
+
+Commands
+
+- /realragdoll:settings or /settings. open the Settings menu
+
+- /realragdoll:experimental or /experimental. open the Experimental menu
+
+- /realragdoll:clearall. remove every ragdoll in the world
+
+Extra Notes
+
+Held items are not displayed on ragdoll bodies. Armor display is experimental and disabled by default. On mobs it matches the armor type only, so enchantments, armor trims, and leather dye are not shown, and leggings currently sit wrong on a 

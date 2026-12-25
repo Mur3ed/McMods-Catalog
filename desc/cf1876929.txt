@@ -1,0 +1,25 @@
+Auto Totem
+
+Totems of Undying that work straight from your inventory.
+
+When you take damage that would kill you and neither hand is holding a totem, the addon uses one totem from your inventory and saves you, with the same effects as a normal totem.
+
+Features
+
+- Only triggers if neither hand (main hand or off hand) holds a totem
+
+- 1 Uses just one totem per death
+
+- Same result as vanilla: half a heart of health, Regeneration II, Absorption II and Fire Resistance
+
+- Totem sound and particles when it activates
+
+- Does not trigger in Creative or Spectator, against /kill, or in the void
+
+- Achievements stay enabled
+
+Requirements
+
+- Minecraft Bedrock 1.26.20 or newer
+
+- No experimental toggles needed

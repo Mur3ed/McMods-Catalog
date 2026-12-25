@@ -1,0 +1,93 @@
+Hello, this is a vehicle add-on that incorporates a nearly finished version of the XK Engine, which was under development as the successor to the fLUX Engine. While the engine is almost fully functional, it is not yet complete, and development has been discontinued. We are releasing it in its current state based on its current functionality. There are no plans for future updates.
+
+The instructions below are from the fLUX Engine era. While they are still largely compatible, some features have changed, and the Discord invite link no longer works.
+
+What is Oullim Spirra?
+
+Oullim Motors was founded in 1997 as South Koreas first handcrafted automobile manufacturer, focusing on the development of sports cars and limousines. Initially starting as "Proto Motors," it developed South Koreas first mid-engine sports car, PS-II, and later introduced the Spira model, officially entering the sports car market.
+
+In 2007, the company was acquired by the IT firm Oullim Information Technology and changed its name to Oullim Motors, continuing its pursuit of sports car development. However, due to government regulations favoring mass production, disputes with large corporations, and financial difficulties, the company faced bankruptcy in 2016 and disappeared from the market for several years.
+
+In 2023, Oullim Motors was reestablished and launched a full-scale effort to revive the brand. Through the development of new models and technological innovations, the company is striving to reclaim its place in the sports car industry and is implementing strategies targeting both domestic and international markets.
+
+Oullim Motors is determined to overcome past setbacks and is relentlessly researching and developing to showcase the potential of South Koreas sports car industry.
+
+I have modeled their first car, Spirra, and am now presenting it in Minecraft for the first time.
+
+Making flim
+
+This addon's model features PBR textures compatible with the 'Vibrant Visuals' introduced in Minecraft 1.21.83. Activate your highest graphics settings to experience its full visual quality!
+
+How does it work?
+
+What is fLux Engine?
+
+fLUX Engine is a fundamental add-on that transforms a basic vehicle add-ononce limited to boarding and movementinto a fully immersive driving experience with realistic features.
+
+Vehicle System Overview
+
+Vehicle Boarding & Ignition System
+
+- Boarding a Vehicle
+
+- Interact with the vehicle and press the board button to enter.
+
+- You must hold the car key item after boarding.
+
+- Ignition System
+
+- Vehicles can be started and turned off.
+
+- You cannot exit the vehicle while the engine is running.
+
+- Turning off the engine allows you to exit the vehicle.
+
+- Seatbelt System
+
+- After boarding, interacting with the car key opens a UI with ignition and seatbelt options.
+
+- Seatbelt usage is optional
+
+- You can start the engine without wearing it.
+
+- If worn, it reduces external damage from attacks.
+
+Automatic Transmission Controls
+
+- P (Park) The vehicle moves at a limited speed.
+
+- R (Reverse) The vehicle moves backward.
+
+- N (Neutral) Allows pushing the vehicle.
+
+- D (Drive) Enables normal-speed driving; speed adjustments available in the main UI.
+
+Speed Control & Fuel Management System
+
+- Vehicles can adjust speed in 5 stages, from 30 to 220.
+
+- Gradual accelerationRPM increases slowly before reaching the set speed.
+
+- The higher the speed, the more fuel is consumed.
+
+- When idle, fuel consumption is minimal, but the engine still uses a small amount.
+
+- High-speed driving depletes fuel quickly, so efficient speed control is essential.
+
+Engine Oil System
+
+- Vehicles have an engine oil condition, requiring regular maintenance.
+
+- If engine oil level reaches 0%, fuel consumption increases drastically.
+
+- Engine oil must be refilled at a charge item on gas station.
+
+- Poor engine oil condition reduces vehicle performance and fuel efficiency.
+
+- Routine engine oil maintenance is necessary for safe driving.
+
+Vehicle Functions & UI
+
+- Lighting Features
+
+- H

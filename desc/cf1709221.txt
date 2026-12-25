@@ -1,0 +1,97 @@
+- Presentation -
+
+Discover Phoenix's Lock & Block, a vanilla-friendly add-on that brings a variety of new security features and interactions to the world of Minecraft. Get new padlocks to protect your belongings and explore a whole new range of security features. Whether you're building a private base, exploring dangerous places, or playing with friends, Lock & Block brings a fresh layer of security to your Minecraft experience while keeping the vanilla feel intact!
+
+Latest Version: 1.0.0
+
+Features:
+
+- Adds 2 new items across 4 distinct tiers;
+
+- Padlocks: Lock blocks, preventing unauthorized interactions;
+
+- Keys: Open their corresponding padlocks;
+
+- Tiers: Copper, Iron, Diamond and Netherite;
+
+- Lockable Blocks: Any Chest (except Double Chests, for now) and Barrels.
+
+- Items -
+
+Padlocks
+
+Info
+
+- Interact with a lockable block to lock it;
+
+- Renders only while interacting;
+
+- Can only be unlocked with a key matching its Tier and Code;
+
+- Prevents player interactions such as opening or breaking the locked block;
+
+- Can only take damage from tools of the same or higher Tier, or from explosions;
+
+- Each breaking attempt deals 1 point of damage;
+
+- Each explosion deals 32 points of damage;
+
+- Unlocking the padlock resets its damage.
+
+Tiers
+
+- Copper: 16 points of durability Broken by copper tools or higher;
+
+- Iron: 64 points of durability Broken by iron tools or higher;
+
+- Diamond: 256 points of durability Broken by diamond tools or higher;
+
+- Netherite: 1024 points of durability Explosion-proof; broken by netherite tools or higher.
+
+Crafting
+
+Place the padlock in the crafting grid to remove its Code.
+
+Locking
+
+Breaking
+
+Keys
+
+Info
+
+- Interact with a locked block to unlock it or bind the key to it;
+
+- Can only unlock a padlock with the same Tier and Code;
+
+- When interacting with a padlock, the key uses its Code to unlock it. If the padlock has no Code, it adopts the key's Code;
+
+- If both the key and padlock have no Code, a new Code is generated and assigned to both;
+
+- Can be duplicated by interacting while holding a blank key of the same Tier in the offhand.
+
+Crafting
+
+*Put the key in the crafting grid to remove the key code;
+
+Copying Keys
+
+...
+
+- Notes -
+
+- The addon is under development and may present bugs. If you find one, let me know!
+
+- Compatible with many addons.
+
+- This addon is avaliable in following languages:
+- English - US
+- English - GB
+- Espanol - ES
+- Espanol - MX
+- Portugues - BR
+- Portugues - PT
+
+- If you are making a review, showcase, or gameplay video, don't forget to leave the official ModBay, Curse Forge or MCPEDL link!
+
+- Join our Discord to get access to news, other projects and early download: Click Here

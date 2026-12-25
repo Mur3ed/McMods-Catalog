@@ -1,0 +1,101 @@
+Warden PLUS: Extended
+
+The Warden family just got a lot bigger. Warden PLUS: Extended adds 25 new Wardens to Minecraft Bedrock Edition. There are dye-colored Wardens in all 16 dye colors, five metal-reinforced Wardens, three prehistoric Wardens, and the Creaking Warden, which lives in the Pale Garden. Every one of them works like the vanilla Warden: it hunts by vibration and sound, emerges from the ground, charges a Sonic Boom, and gets angry when provoked. Each has its own stats, drops and special effects.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.50 or newer (needed for the Pale Garden and the Creaking Heart)
+
+- Behavior Pack and Resource Pack both active
+
+- If something doesn't work in your world, try enabling Beta APIs
+
+How to get the Wardens
+
+Most Wardens are not found in the wild. You make them by using an item on a vanilla Warden: right-click a normal Warden while holding the item. One item is used up, and the Warden is transformed on the spot with a sound effect.
+
+Colored Wardens: use any dye.
+Reinforced Wardens: use a block of iron, gold, emerald, diamond or netherite.
+
+Only the Creaking Warden and the three Prehistoric Wardens have spawn eggs. Every Warden can also be summoned with a command (see the full list at the bottom).
+
+Colored Wardens (16 colors)
+
+Use any of the 16 dyes on a vanilla Warden to turn it into the Warden of that color:
+
+White, Orange, Magenta, Light Blue, Yellow, Lime (Toxic Warden), Pink, Gray, Light Gray, Cyan, Purple, Blue, Brown, Green, Red and Black.
+
+Colored Warden stats
+
+- Health: 500
+
+- Movement speed: 0.3
+
+- Knockback resistance: 1.4
+
+- Detection range: 30 blocks
+
+- Damage: 32 (White, Orange, Magenta, Light Blue, Light Gray, Cyan, Blue, Brown, Green, Red, Black), 30 (Pink, Purple, Yellow), 35 (Toxic and Gray, see below)
+
+- Drops: 1 Sculk Catalyst + 4 dyes of its own color (the Toxic Warden drops Lime Dye)
+
+Toxic Warden (Lime dye)
+
+- Damage 35, and every hit applies Poison for 10 seconds
+
+- Glowing toxic particles burst out of whatever it hits, with sparks, a rising toxic cloud and floating bubbles
+
+Gray Warden (Gray dye)
+
+- Damage 35, and every hit applies Wither for 10 seconds
+
+Attack particles for every colored Warden
+
+Every colored Warden shows the same glowing particle burst as the Toxic Warden whenever it damages something. The particles take the color of the Warden: red Warden, red glow; cyan Warden, cyan glow; and so on. It works for melee hits and Sonic Boom hits.
+
+Reinforced Wardens
+
+Right-click a vanilla Warden with a block of the matching metal. They are tougher and hit much harder.
+
+WardenItem usedHealthDamage
+
+Iron Reinforced WardenBlock of Iron51640
+
+Gold Reinforced WardenBlock of Gold50934
+
+Emerald Reinforced WardenBlock of Emerald51745
+
+Diamond Reinforced WardenBlock of Diamond52050
+
+Netherite Reinforced WardenBlock of Netherite52555
+
+Speed 0.3, knockback resistance 1.4 and detection range 30 for all of them.
+Drops: 1 Sculk Catalyst + 2 blocks of the metal used to make it. For example, the Netherite Reinforced Warden drops 2 Blocks of Netherite.
+
+Creaking Warden
+
+The Creaking Warden is the boss of the addon and the only new Warden that spawns naturally.
+
+Spawning
+
+- Spawns naturally in the Pale Garden biome, one at a time per area
+
+- Has a spawn egg in the creative inventory
+
+- Can be summoned with /summon bobgoldfish:creaking_warden
+
+Stats
+
+- Health: 777
+
+- Damage: 75
+
+- Knockback resistance: 4.0 (very hard to push around)
+
+- Speed 0.3, detection range 30, Sonic Boom attack
+
+Creaking Heart immortality
+While there is an active Creaking Heart within 32 blocks, the Creaking Warden cannot be damaged at all. A Creaking Heart is active when it is surrounded by Pale Oak logs and it is night. Break the heart, or wait until it deactivates, and the Warden becomes mortal again. While it is protected it gives off orange embers and sparks. Find and destroy the heart first, then fight the Warden.
+
+Second Wind
+When its health drops to 50%, the Creaking Warden becomes invulnerable 

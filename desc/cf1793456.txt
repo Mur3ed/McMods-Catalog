@@ -1,0 +1,103 @@
+DPG Rank by DPGCore
+
+Short Description
+
+DPG Rank adds a powerful rank management system to Minecraft Bedrock. Create custom ranks, assign players, set default ranks, configure rank-based starter kits, and display colorful ranks in chat and above player heads.
+
+Full Description
+
+DPG Rank is a Minecraft Bedrock add-on by DPGCore that brings a customizable rank management system to your world or server. Easily create and manage ranks, assign ranks to players, configure default ranks for new players, and set up rank-based starter kits using an interactive menu.
+
+Features
+
+Custom Rank Creation
+
+- Create ranks with custom names.
+
+- Choose from multiple text colors.
+
+- Customize text styles such as bold, italic, and underline.
+
+- Preview rank appearance before saving.
+
+Player Rank Management
+
+- View known online and offline player records.
+
+- Search players by name.
+
+- Assign created ranks to players.
+
+- Each player can have only one rank at a time.
+
+- Change or remove player ranks easily.
+
+Rank Deletion
+
+- View all created ranks.
+
+- Select and delete unwanted ranks.
+
+- Confirmation system to prevent accidental deletion.
+
+Default Rank System
+
+- Choose one default rank for new players.
+
+- Automatically assign the selected rank to first-time players.
+
+- Existing player ranks remain unchanged.
+
+Rank-Based Starter Kits
+
+- Configure starter kits for different ranks.
+
+- Use your inventory items to create custom kits.
+
+- Automatically give new players the kit associated with their rank.
+
+- Prevent repeated kit delivery.
+
+Colored Chat Ranks
+
+- Display player ranks before names in chat.
+
+- Apply configured rank colors and supported text styles.
+
+Rank Nametags
+
+- Display ranks above or alongside player names.
+
+- Update rank displays when a player's rank changes.
+
+Admin Management
+
+- Operator-controlled admin access.
+
+- Protected Rank Menu.
+
+- Members cannot access rank management features.
+
+Commands
+
+Open Rank Menu
+
+- "/rankmenu"
+
+- "/DPG:rankmenu"
+
+Admin Access
+
+- "/admin"
+
+- "/admin <player>"
+
+Only authorized operators and admins can manage ranks.
+
+Requirements
+
+- Minecraft Bedrock Edition
+
+- Compatible Behavior Pack and Script API support
+
+Created by DPGCore

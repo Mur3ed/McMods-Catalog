@@ -1,0 +1,49 @@
+Movement restrictions
+
+About
+
+With this Minecraft Bedrock Challenge you can restrict your own movement as you like!
+
+Restrictions
+
+There are in toal 18 different restrictions available and by default no one is active, so you have to Add them. When you find something interesting you get short description what it's restricts and you can choose between punishing and disable. The difference lies in the behavior if the restriction is violated. If disabled, you simply cannot perform this action at all, and if punishing is seleced, the entire challenge get canceled.
+
+View List here
+
+Installation
+
+Make sure that both the Challenge and the Timer are using the same CCS (Challenge Communication System) Version!
+
+- Download the latest challenge release from here.
+
+- Download the best timer release, mostlikely from here.
+
+- Open both .mcpack or .mcaddon files with Minecraft.
+
+- Create a new world OR edit an existing world
+
+- Navigate to: Behavior packs.
+
+- Click on "Available"
+
+- Activate the Challenge & the Timer
+
+- Play or Create your World
+
+License & Attribution
+
+This project is licensed under the MIT License.
+
+Attribution Requirements
+
+You are allowed to use code snippets from this repository in your own projects under the following conditions:
+
+- The copied code does not make up the majority of your project.
+
+- The reused code must be clearly marked with a comment in your code, for example:
+/*
+This code is part of Challenge by TheFelixLive:
+https://github.com/TheFelixLive/Challenge
+*/
+
+Thank you for respecting the license terms and supporting this project!

@@ -1,0 +1,143 @@
+Adds 8 craftable guns, 5 types of ammo and steel ingots to Minecraft Bedrock Edition. Every gun has a custom 3D model, handmade textures, its own gunshot sound and held animations. Crouch to aim down sights.
+
+Tested version: Minecraft Bedrock 1.26.33.1 (mobile).
+
+Gun stats
+
+Desert Eagle: ammo Bullet, damage 14, cooldown 0.5s, range 64 blocks, durability 758, semi-auto.
+
+Glock 17: ammo Bullet, damage 12, cooldown 0.4s, range 64 blocks, durability 700, semi-auto.
+
+AK-47: ammo Rifle Cartridge, damage 4, cooldown 0.1s, range 64 blocks, durability 857, full-auto (hold to fire), ignores invincibility frames.
+
+Winchester 1894: ammo Rifle Cartridge, damage 10, cooldown 0.6s, range 80 blocks, durability 450, lever-action with a lever sound after each shot.
+
+MP40: ammo SMG Bullet, damage 4, cooldown 0.07s, range 44 blocks, durability 1378, full-auto (hold to fire), ignores invincibility frames.
+
+P90: ammo SMG Bullet, damage 2, cooldown 0.05s, range 48 blocks, durability 1568, full-auto (hold to fire), ignores invincibility frames.
+
+Remington 870: ammo Shotgun Shell, damage 24 up close (full damage within 4 blocks) falling to 6 at long range, cooldown 1.0s, range 20 blocks, durability 387, spreads pellets in a cone and can hit several targets, pump sound after each shot.
+
+M82: ammo Sniper Bullet, damage 25 within 50 blocks and 20 beyond, cooldown 1.5s, range 100 blocks, durability 283, bolt-action with a bolt sound after each shot, crouch to scope with zoom and a black reticle.
+
+Every gun stack size is 1. Range is the maximum distance a shot can hit.
+
+Ammo and materials
+
+Steel Ingot: 1 iron ingot + 2 iron nuggets, makes 1 (shapeless).
+
+Bullet: 1 steel ingot + 1 copper nugget, makes 4 (shapeless).
+
+SMG Bullet: 1 iron nugget + 1 copper nugget, makes 4 (shapeless).
+
+Rifle Cartridge: 1 copper ingot + 1 iron ingot + 1 gunpowder, makes 4, stack of 32 (shapeless).
+
+Shotgun Shell: 1 steel ingot + 1 copper ingot, makes 2, stack of 16 (shapeless).
+
+Sniper Bullet: 1 copper ingot + 1 gunpowder, makes 2, stack of 16 (shapeless).
+
+Gun recipes
+
+Legend: S = steel ingot, I = iron ingot, N = iron nugget, c = copper nugget, C = copper ingot, P = any planks, _ = empty slot.
+
+Desert Eagle:
+
+S S S
+
+_ N I
+
+_ _ I
+
+Glock 17 (coal or charcoal both work, shown as K):
+
+S S S
+
+I N _
+
+K _ _
+
+AK-47:
+
+_ C _
+
+I I I
+
+c N C
+
+P90:
+
+I I I
+
+I N I
+
+N _ I
+
+MP40 (G = a Glock 17):
+
+S S S
+
+I _ G
+
+N _ _
+
+Remington 870: craft a Remington Handle and a Remington Barrel, then place them side by side (handle on the left, barrel on the right).
+
+Handle (V = any planks, N = iron nugget):
+
+_ V V
+
+V V N
+
+Barrel:
+
+_ _ N
+
+S S S
+
+M82 (T = spyglass):
+
+_ T _
+
+S S S
+
+_ N I
+
+Winchester 1894:
+
+S S C
+
+_ I P
+
+_ P P
+
+All recipes also show up in the recipe book.
+
+Features
+
+Hold-to-fire automatic weapons (AK-47, MP40, P90).
+
+Crouch to aim: the gun and both hands centre on the screen.
+
+M82 scope with zoom and a complex black reticle.
+
+Reload sounds for the Remington 870, M82 and Winchester 1894, synced with each gun's cycle animation.
+
+Moving parts on some models (lever, hammer, charging handle, pump slide, ejected casings).
+
+Rapid-fire guns ignore invincibility frames, so fast shots aren't wasted.
+
+Loud, gritty gunshots, with every gun close to the Remington's loudness.
+
+Guns use durability and consume ammo from your inventory when you shoot.
+
+Known Issues
+
+First-person animation bugs. The M82, Remington 870 and Winchester 1894 have reload and cycle animations (bolt pull, pump, lever). In first person view these animations can look wrong:
+
+The gun and arms can shake, tilt or move out of position while cycling.
+
+The moving parts (lever, hammer, charging handle, pump slide, ejected casings) are driven by the item cooldown. On some versions or devices they may not move at all and stay still.
+
+The M82 is hidden while you crouch and aim, so its cycle animation is not visible while scoped.
+
+These problems only affect how the guns look. Shooting, damage, ammo, durability, sounds and zoom still work normally. T

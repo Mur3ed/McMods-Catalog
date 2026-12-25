@@ -1,0 +1,56 @@
+Coco Java PvP V2.0 Beta
+
+Java 1.9+ PvP on Bedrock. Play with the cooldown, sweep, crits and shield rules from Java Edition.
+
+Features
+
+- Attack cooldown: Every weapon has its own attack speed. Spam clicking does less damage, and a timed hit does full damage.
+
+- Crosshair cooldown bar: A small bar under your crosshair fills as your weapon recharges.
+
+- Sweep attacks: Swords hit nearby targets when you attack fully charged, with a sweep animation.
+
+- Critical hits: Java crit rules, including the extra damage when falling.
+
+- Shields and axes: Axes disable shields, with a real cooldown on the shield.
+
+- Java sounds: Weak, strong, crit and sweep hit sounds like in Java.
+
+- Java-style items: Custom swords, axes, food and other gear that follow Java values.
+
+- Settings menu: Open it with /cjp:menu. Players change their own options, and admins control the whole server.
+
+- Tips and guide: /cjp:help explains how everything works.
+
+Commands
+
+Command What it does
+/cjp:menu Opens the menu
+/cjp:config Your personal settings
+/cjp:config world World settings (admins)
+/cjp:help Guide
+/cjp:credits Credits
+
+Install
+
+- Download the .mcaddon file and open it with Minecraft.
+
+- Create or edit a world.
+
+- Turn on the behavior pack and the resource pack. The Menu Skin pack is optional and turns the menus orange.
+
+- Join the world and type /cjp:menu.
+
+If you're updating, remove the old version from the world first.
+
+Requirements
+
+Custom commands and script support on. If it asks, turn on Beta APIs.
+
+Notes
+
+This is a beta. Some features may be rough, so please report problems in the comments with your device, game version and what you were doing.
+
+Follow
+
+More packs by ItzMrCoco: https://www.curseforge.com/members/itzmrcoco/projects

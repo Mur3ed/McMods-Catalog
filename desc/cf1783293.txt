@@ -1,0 +1,115 @@
+Aero Citation XLS Fly in Style!
+
+Welcome to the world of premium Minecraft aviation! Aero Citation XLS is a fully functional, script-driven 6-seater private business jet that will give you and your friends an unforgettable flight experience. Forget about boring minecarts and horses take the controls of a true luxury aircraft, explore the vast expanses of your world, or simply enjoy a romantic evening in the clouds.
+
+Key Features
+
+-
+
+Fully functional flight: Arcade yet responsive flight physics. The aircraft can accelerate down the runway, take off, climb, descend, turn, and land.
+
+-
+
+Luxurious interior: The aircraft features 6 seats (2 in the cockpit and 4 in the passenger cabin). Wooden trim, leather seats, carpets, ceiling lights, and a highly detailed instrument panel with PFD and MFD screens.
+
+-
+
+Advanced animations: Retractable landing gear, an opening side door with built-in stairs, spinning turbine blades, flaps, elevators, rudder, and flashing navigation lights (strobes).
+
+-
+
+Easy controls: Comes with special control items. You don't need to memorize complex commands simply right-click with the corresponding item while sitting in the pilot's seat.
+
+-
+
+Multiplayer: Invite up to 5 friends! Everyone can take a seat while the pilot flies the plane.
+
+Controls & Mechanics
+
+To control the aircraft, you receive a special set of items (automatically given upon first boarding):
+
+-
+
+Power: Toggles the engines on and off. To take off, close the door, release the brakes, and turn on power.
+
+-
+
+Brake: Keeps the aircraft in place. Release them before moving.
+
+-
+
+Gear: Retracts the landing gear in flight to improve aerodynamics or extends them before landing. (Warning: you cannot retract the gear on the ground!).
+
+-
+
+Door: Opens and closes the side door with stairs. The door must be closed for takeoff and open for a safe exit.
+
+-
+
+Camera: Switches the view. You can look in first-person from your seat or toggle a cinematic tail view of the aircraft.
+
+-
+
+Seat: Moves you to the next available seat (only available on the ground or when parked).
+
+-
+
+Exit: Safely disembarks you from the aircraft (only on the ground and with the door open).
+
+In-flight controls (Pilot):
+
+-
+
+Forward/Backward movement (Stick): Climb / Descend.
+
+-
+
+Left/Right: Turn (yaw).
+
+-
+
+Takeoff occurs automatically after a straight 45-block run at sufficient speed.
+
+Installation & Spawning
+
+-
+
+Download the Aero_Citation_XLS.mcaddon file.
+
+-
+
+Open it (the game will import the pack automatically).
+
+-
+
+Important: Activate BOTH packs (Behavior Pack and Resource Pack).
+
+-
+
+Make sure "Beta APIs" or experimental script features are enabled in your world settings (depending on your game version).
+
+-
+
+The aircraft can be found in the Creative inventory under the "Equipment" tab. Look for the airplane-shaped item.
+
+It is recommended to create a new test world. For takeoff, find a flat area without obstacles (at least 140 blocks long and 26 blocks wide).
+
+Important Limitations
+
+-
+
+Arcade physics: This is not an MSFS simulator. The flight model is simplified to be comfortable to play with a keyboard, gamepad, or phone.
+
+-
+
+Visual banking: The aircraft does not visually bank in turns to prevent player seats from "flying out" of the plane due to engine technical limitations.
+
+-
+
+Scripts: The mod uses @minecraft/server 2.0.0 and has been tested on version 1.21.90+. It will not work on older game versions.
+
+-
+
+Collisions: The aircraft's collision is simplified. It does not shatter into pieces upon hitting a mountain, nor does it have perfect rigid-body physics.
+
+Created with love for aviation. Fasten your seatbelts, we are taking off!

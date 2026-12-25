@@ -1,0 +1,47 @@
+Tired of strip-mining for hours and coming back with a handful of ore? Ore Boost fills the Overworlds underground with extra veins, so every trip below ground pays off. Diamonds get the biggest buff of all.
+
+Features
+
+- Far more coal, iron and copper, so early-game gear comes quickly
+
+- Extra gold, redstone and lapis veins spread through the deep layers
+
+- Heavily boosted diamond generation (roughly 3x the vein count) between Y -64 and 16
+
+- Works with stone, deepslate and tuff, and uses the matching deepslate ore variants
+
+Achievement Friendly
+
+- Built on the stable Script API only
+
+- No experimental toggles needed, so achievements stay enabled
+
+- Dont turn on Beta APIs; the pack doesnt use them
+
+How It Works
+
+- As you explore, ore veins are added to the chunks around you
+
+- It also works on chunks youve already explored
+
+- Vanilla ore generation is untouched; the boost sits on top of it
+
+- Overworld only. The Nether and the End arent affected
+
+Installation
+
+- Import the pack, or place it in your behavior packs folder
+
+- Activate it on your world under Behavior Packs
+
+- Leave Beta APIs and experiments off
+
+- Walk around for a moment so nearby chunks get processed
+
+Good To Know
+
+- Works with other addons and packs
+
+- Veins appear a short moment after chunks load
+
+With this many ores around, pair it with the Basic Glowing Ores. The glow makes veins easy to spot, for better visibility and smoother gameplay. https://www.curseforge.com/minecraft-bedrock/texture-packs/basic-glowing-ores

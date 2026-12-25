@@ -1,0 +1,26 @@
+# World Border Expansion
+
+A unique survival challenge for **Minecraft Bedrock Edition (1.26+)** where the world border expands dynamically based on the items you discover and collect!
+
+---
+
+## How It Works /
+
+* **Initial Border Size / :** `12x12` blocks.
+* **Item Expansion / :** Every unique item or block expands the border by **+7 blocks**!
+* **Item Limit / :** You can gain border expansion up to **3 times per unique item** (e.g., Dirt #1 gives +7, Dirt #2 gives +7, Dirt #3 gives +7. Dirt #4 will no longer expand the border).
+* **Visual Border / :** Glowing particles mark the edge of your allowed world area.
+
+---
+
+## How to Install & Play /
+
+1. Download and import the `.mcpack` file into Minecraft.
+2. Create a new world or edit an existing world.
+3. Apply the **World Border Expansion** Behavior Pack in world settings.
+4. Start the world and enjoy the challenge!
+
+---
+
+## Multiplayer Compatible
+Works seamlessly in both Singleplayer and Multiplayer worlds! All players contribute to a shared expanding world border.

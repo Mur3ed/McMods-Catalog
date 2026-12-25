@@ -1,0 +1,162 @@
+EVERY BLOCK YOU BREAK SPAWNS A RANDOM MOB
+
+Turn ordinary Minecraft mining into an unpredictable survival nightmare!
+
+Every block you break has a chance to summon a random mob. From harmless animals and friendly creatures to terrifying monsters and powerful rare enemies, you never know what will appear next.
+
+At first, mining might seem harmless. But the more blocks you break, the higher the spawn probability becomes. Soon, a simple mining session can turn into complete chaos!
+
+Mine carefully. Watch your surroundings. And whatever you do, don't underestimate a single block!
+
+1. ADDON OVERVIEW
+
+Every Block You Break Spawns a Random Mob is a Minecraft Bedrock Edition Behavior Pack designed to transform ordinary survival gameplay into a chaotic, unpredictable experience.
+
+The addon introduces a block-breaking event system that independently calculates a mob spawn chance whenever a player breaks a block.
+
+Instead of mining safely and collecting resources without consequences, players must now consider the risks of every block they destroy.
+
+The more you mine, the more dangerous your world becomes.
+
+Key Features
+
+- Random Mob Spawning: Breaking blocks triggers a random mob spawn calculation.
+
+- Progressive Difficulty: Spawn probability increases as players break more blocks.
+
+- Massive Mob Variety: Randomly encounter passive animals, hostile monsters, and rare mobs.
+
+- Rare Encounters: Discover powerful and uncommon creatures with special spawn probabilities.
+
+- Multiplayer Support: Each player has an independent block-breaking counter.
+
+- Dimension Awareness: Mobs spawn in the dimension where the player breaks the block.
+
+- Performance Protection: A configurable mob limit helps prevent excessive mob accumulation.
+
+- Dynamic Survival: Mining becomes increasingly unpredictable as gameplay progresses.
+
+2. HOW IT WORKS
+
+The addon monitors block-breaking events and performs a random spawn calculation for each eligible block-breaking action.
+
+When a player successfully breaks a block, the addon:
+
+- Detects the block-breaking event.
+
+- Identifies the player responsible for breaking the block.
+
+- Updates that player's individual block-breaking counter.
+
+- Calculates the current mob spawn probability.
+
+- Generates a random number to determine whether a mob should spawn.
+
+- Selects a mob from the available random mob pool.
+
+- Spawns the selected mob near the player, subject to valid spawning conditions and the configured mob limit.
+
+Every block-breaking action creates a new opportunity for something unexpected to happen.
+
+However, spawning is chance-based. Not every block is guaranteed to summon a mob.
+
+3. PROGRESSIVE SPAWN SYSTEM
+
+The addon becomes increasingly dangerous as players continue mining.
+
+The spawn probability starts relatively low, giving players an opportunity to prepare before the situation becomes chaotic.
+
+As players break more blocks, their individual spawn probability gradually increases.
+
+Default Spawn Configuration
+
+Setting
+Default Value
+
+Initial Spawn Chance
+35%
+
+Spawn Chance Increase
++5 percentage points
+
+Progression Interval
+Every 10 Blocks
+
+Maximum Spawn Chance
+90%
+
+Base Rare Mob Chance
+1.5%
+
+Maximum Rare Mob Chance
+8%
+
+Maximum Addon-Spawned Mobs
+40 per Dimension
+
+Spawn Chance Progression
+
+Blocks Broken
+Spawn Probability
+
+09
+35%
+
+1019
+40%
+
+2029
+45%
+
+3039
+50%
+
+4049
+55%
+
+5059
+60%
+
+6069
+65%
+
+7079
+70%
+
+8089
+75%
+
+9099
+80%
+
+100109
+85%
+
+110+
+90%
+
+Important: Spawn probability is calculated individually for each player. Reaching the maximum probability does not mean that every block automatically spawns a mob.
+
+4. RANDOM MOB SELECTION
+
+The addon introduces a variety of possible encounters to keep every mining session unpredictable.
+
+Depending on the configured mob pool, players may encounter different categories of creatures.
+
+Passive Mobs
+
+These creatures are generally less threatening and can provide unexpected encounters during normal survival gameplay.
+
+Examples include:
+
+- Cow
+
+- Pig
+
+- Sheep
+
+- Chicken
+
+- Rabbit
+
+- Wolf

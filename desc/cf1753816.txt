@@ -1,0 +1,91 @@
+Jujutsu Universe is a Jujutsu Kaisen add-on for Minecraft Bedrock built around survival play. You choose a character, grow your cursed energy, hunt curses and fight domain battles. Everything is craftable or dropped by mobs, techniques cost cursed energy and have cooldowns, and block damage is off by default.
+
+CHARACTER SELECTION
+
+Right-click the Sorcerer Registry Book (you get one on first join, and you can craft another) and pick your character. The choice is permanent, and you receive that character's starter kit.
+
+Satoru Gojo: Lapse Blue, Reversal Red, Infinity (toggle), Reverse Cursed Technique. Hollow Purple and Unlimited Void are crafted.
+
+Ryomen Sukuna: Dismantle and Cleave, Fuga, Reverse Cursed Technique, plus 50 extra max CE. Malevolent Shrine is crafted.
+
+Megumi Fushiguro: Divine Dogs, Nue, Toad and Rabbit Escape. Max Elephant and Mahoraga are crafted.
+
+Yuji Itadori: Black Flash at 15 percent chance and no CE cost, fingers cause no side effects, plus 20 extra max CE.
+
+Toji Fushiguro: no cursed energy at all, permanent Speed and Jump, and cursed tools.
+
+Technique items show their owner in the name. Anyone can craft one, but only its owner can use it.
+
+CURSED ENERGY
+
+A CE bar shows while you hold any JJK item. Techniques cost CE and most have cooldowns. Regeneration is slow, but crouching and standing still meditates for a big boost.
+
+Max CE grows through:
+
+Cursed Fingers: 25 each, up to 8.
+
+Sorcerer rank: earn points from kills, from Grade 4 up to Special Grade, with a bonus at each promotion.
+
+The Jujutsu High armor set.
+
+The Cursed Energy Draught is a craftable consumable that restores 60 CE.
+
+CURSES
+
+Cursed Spirit: spawns in the dark and drops Curse Residue.
+
+Finger Bearer: rare and tough, always drops a Cursed Finger, and uses a telegraphed Cursed Wave attack you can dodge.
+
+Jogo and Mahito: summoned with spawn eggs or /summon. They cast their own domains at you and are useful for testing.
+
+DOMAIN EXPANSION AND DOMAIN CLASH
+
+Malevolent Shrine (Sukuna) and Unlimited Void (Gojo) lock monsters inside a domain, then leave you with burnout afterward.
+
+When two domains overlap, they clash for about 2 seconds. The caster with more CE left, plus rank and fingers, wins. The loser's domain collapses and they are stunned. Clashes work between players, or between you and Jogo or Mahito.
+
+Your domains never harm you, other players, villagers, iron golems or tamed pets.
+
+GEAR AND CRAFTING
+
+Jujutsu High set: blindfold, jacket, pants and boots with worn models. The full set gives bonus max CE and regeneration.
+
+Playful Cloud, Inverted Spear of Heaven (strips enemy effects) and Sukuna's Cleaver.
+
+All recipes are always unlocked in the recipe book. Gear is crafted from Curse Residue plus vanilla materials. The Sorcerer's Handbook in game lists costs and effects.
+
+SURVIVAL FRIENDLY
+
+Techniques skip friendly targets such as players, villagers, golems and pets.
+
+Block damage is off by default. Operators can turn it on with /scriptevent jjk:griefing on.
+
+Ultimate techniques have heavy CE costs, long cooldowns or burnout.
+
+ADMIN COMMANDS
+
+/scriptevent jjk:griefing on or off
+
+/scriptevent jjk:resetchar (re-pick your character)
+
+/scriptevent jjk:refill (refill your CE)
+
+/scriptevent jjk:reset (reset your progress)
+
+REQUIREMENTS AND INSTALL
+
+Minecraft Bedrock 1.26.40 or newer. No experimental toggles are needed.
+
+Uses the Script API modules @minecraft/server and @minecraft/server-ui, both version 2.0.0.
+
+Open the .mcaddon file, then enable both the Behavior Pack and the Resource Pack on your world.
+
+NOTES
+
+This is an early release. Please report bugs and balance feedback in the comments.
+
+Fan-made and not affiliated with or endorsed by Gege Akutami, Shueisha, MAPPA or Mojang.
+
+CREDITS
+
+Created by AptSet3423

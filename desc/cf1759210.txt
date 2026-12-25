@@ -1,0 +1,16 @@
+Features
+- Single egg NPC Pro pick a skin (villagers, knight, mage, zombie, skeleton, creeper, spider, pig, cow, sheep, chicken, players...).
+- Roles: Shop, Dialogue, Quest, Heal, Gift, Gacha, Teleport, Blacksmith, Mailbox, Code lock, Training dummy.
+- Patrol: place a route marker (spawn egg) and the NPC walks home marker. Hit the marker to remove it.
+- Dialogue: via UI form, chat message or action bar.
+- Code lock: type a word get item / rank / teleport; wrong code is rejected.
+- NPCs can't be hurt, no red flash, no hit sound.
+- Walk animations for mob skins.
+- Survival crafting (shapeless): 2 sticks + paper = NPC egg stick + 2 paper = NPC item stick + gold nugget = route marker egg. arter kit of 16 eggs.
+
+No /tag needed for the world creator.
+
+Install
+1. Download NPC Pro.mcaddon and open it with Minecraft.
+2. Create/edit a world enable both NPC Pro RP and BP. (No Beta APIs / experiments needed.)
+3. Get the egg from the creative inventory (Spawn Eggs) or craft it. Tap an NPC as an admin to edit it.

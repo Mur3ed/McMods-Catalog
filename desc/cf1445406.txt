@@ -1,0 +1,121 @@
+Wheel of Creation: Natural Trees v1.0.0
+
+A lot of you asked me to update this add-on, so I rebuilt it from scratch. This version has very little in common with the old one.
+
+It replaces vanilla trees with trees made of actual branches. They start at one pixel thick at the tips and get thicker as they join, down to a trunk that can be wider than a block. If you chop the trunk, the whole tree tips over and falls.
+
+If you know Dynamic Trees from Java, this is based on it. The main difference is that trees here don't grow little by little: a sapling turns into a full tree in one go.
+
+Chopping
+
+Everything above the block you break comes down. If you only cut a branch, only that branch falls.
+
+Trees fall away from where you are standing. They stop when they hit the ground or a building and they don't break blocks, but they do hurt mobs and players. A big one can kill you, so don't stand in front of it.
+
+Thick trunks take longer to break. One that is a full block wide is eight times harder than a normal log. You can save time by cutting higher up, where it's thinner, but you'll leave a stump behind.
+
+You get logs according to how much wood you cut, plus sticks, seeds and fruit if the tree has any. Fortune works. You can also strip the thicker branches with an axe.
+
+Trees
+
+Tree
+Notes
+
+Oak
+Has its own swamp version, with vines
+
+Apple tree
+Drops apples. Rare, look for it in plains
+
+Birch
+Much taller in old growth birch forests
+
+Spruce, mega spruce
+The mega one is thicker than a block
+
+Jungle, mega jungle
+Same here, leave plenty of room if you plant one
+
+Cocoa tree
+Drops cocoa beans
+
+Acacia
+
+Dark oak, pale oak
+The thickest trunks along with the mega trees
+
+Cherry
+
+Mangrove
+Grows on top of its roots in swamps
+
+Azalea
+Doesn't generate in the world, you have to plant it
+
+There are 24 shapes of each one for world generation, so forests don't look copy-pasted.
+
+I kept bee nests and creaking hearts, since replacing the trees would have removed them. Nests can appear on oaks, birches, cherries and mangroves. Creaking hearts are at the base of roughly one in ten pale oaks. Trees you plant yourself don't have either.
+
+Planting
+
+Trees drop seeds when you chop them. Use one on grass, dirt, podzol, mycelium, moss, mud or sand and you'll get a sapling. Vanilla saplings also work.
+
+It needs light and enough space for the tree. If nothing fits, it stays as a sapling until you clear the area. Bone meal works, although it usually takes a few tries.
+
+Seeds left on the ground under open sky can also sprout by themselves after about a minute.
+
+Recipes
+
+All of them are shapeless.
+
+You can turn a sapling into a seed and back. I'm only showing oak here, but it's the same for birch, spruce, jungle, acacia, dark oak, pale oak, cherry, mangrove and azalea.
+
+Apple tree and cocoa tree:
+
+Mega spruce and mega jungle:
+
+Installing
+
+You need Minecraft Bedrock 1.26.70 or newer. It doesn't use experiments and doesn't depend on any other add-on.
+
+Open the .mcaddon file with Minecraft, then enable the behavior pack and the resource pack in your world.
+
+New trees only show up in terrain you haven't explored yet. The ones already in your world won't change. If you use another add-on that also changes vanilla tree generation, expect conflicts.
+
+Coming from the old version
+
+Make a backup of your world first. Trees from the old version will stop working, because this one builds its trees with different blocks.
+
+Remove the old packs before adding the new ones, don't keep both active. If you can, start a new world.
+
+Commands
+
+You need operator permissions and cheats enabled.
+
+This places a grown tree. If you get the name wrong, it shows you the list:
+
+/woc:nature-tree mega_spruce ~ ~ ~
+
+This changes a setting:
+
+/woc:nature-config fallDamage 0
+
+Setting
+Default
+What it does
+
+growthSpeed
+1
+How fast saplings grow (0 to 20)
+
+fallDamage
+1
+Damage dealt by falling trees (0 to 10)
+
+fallingTrees
+true
+Set it to false to skip the animation and get the drops right away
+
+replaceSaplings
+true
+Tu

@@ -1,0 +1,94 @@
+Ender Tank v1.1
+
+A utility addon focused on precise experience storage, built for Minecraft Bedrock using a consistent raw XP system.
+
+Compatible with Minecraft 1.21.100+
+API Version: 2.1.0
+
+Overview
+
+Ender Tank allows players to store, manage, and retrieve experience points in a reliable and predictable way. Instead of using levels, the system is entirely based on raw XP, avoiding vanilla inconsistencies.
+
+- Stores up to 30,970 XP per player ( 100 levels)
+
+- Per-player storage system
+
+- Balanced for survival gameplay
+
+Interface
+
+The interface was redesigned in v1.1 using the native modal form system, replacing the previous action-based UI.
+
+- Select exact XP values to deposit or withdraw
+
+- Precise control with slider-based input
+
+- Improved usability and consistency
+
+Storage System
+
+Experience is stored as a numerical value instead of levels. This ensures accurate calculations and prevents scaling issues present in vanilla mechanics.
+
+- No level-based conversion
+
+- No precision loss
+
+- Consistent deposit and extraction behavior
+
+Mechanics
+
+- Automatic interaction when near the tank
+
+- Seamless deposit and extraction flow
+
+- Designed for integration with XP farms and progression systems
+
+Crafting
+
+- 6x Obsidian
+
+- 2x Ender Eye
+
+- 1x Lapis Lazuli
+
+Localization
+
+- English
+
+- Portugues (BR)
+
+- Portugues (PT)
+
+- Espanol
+
+- Francais
+
+-
+
+- Bahasa Indonesia
+
+-
+
+-
+
+-
+
+Performance
+
+- Built using Script API
+
+- Optimized task handling system
+
+- Stable in multiplayer and Realms
+
+Compatibility
+
+- Multiplayer supported
+
+- Realms compatible
+
+- Lightweight and optimized
+
+Credits
+
+Add-on made by Athan213

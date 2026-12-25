@@ -1,0 +1,165 @@
+Vintage Terrain Player Guide
+
+Vintage Terrain makes the ground unstable: soil slides, sand slumps, and rock caves in if you dig too wide. Shore up your mines with log support beams.
+
+Back up your world before adding Vintage Terrain.
+
+Getting started
+
+Install it once and enable both packs on every world you want it in.
+
+-
+
+Open VintageTerrain.mcaddon. Minecraft imports it automatically.
+
+-
+
+In your world's settings, enable Vintage Terrain under both Behavior Packs and Resource Packs.
+
+-
+
+Play. No experimental toggles or cheats are needed.
+
+Requirement
+
+Value
+
+Minecraft Bedrock
+
+1.21.90 or newer
+
+Current add-on version
+
+2.0.2
+
+Experiments
+
+None
+
+Soil, sand and landslides
+
+Loose ground falls when nothing holds it up and slides off ledges at 45, piling up at the bottom.
+
+-
+
+Falling: dirt, grass, clay, mud, sand and gravel drop when the block under them is gone.
+
+-
+
+Sliding: a loose block next to a drop slides sideways and down, then keeps going downhill until it reaches ground that's stable for it: flat ground, or a slope too shallow for that material. Each slide can set off the blocks around it, so a hillside can turn into a landslide.
+
+-
+
+Beams: a beam within 3 blocks stops loose ground from starting to slide, but a block that's already moving runs straight past it.
+
+-
+
+Bridging: soil can reach 1 block sideways to something solid. A 1-wide tunnel through dirt holds; a 3-wide one drops its middle.
+
+-
+
+Walking: every step onto loose ground on a slope steeper than 45 sets it off. Sneaking cuts the chance by 80%.
+
+-
+
+Player placed bocks never become unstable.
+
+Material
+
+Slides when
+
+Walking sets it off
+
+Sand, gravel, dirt, grass, podzol, mycelium, dirt path, clay
+
+the space beside it and below that is open (steeper than 45)
+
+every step
+
+Mud
+
+same, but slumps slowly
+
+every step
+
+Rooted dirt
+
+there's a 2-block drop beside it
+
+every step
+
+This matches Vintage Story's sideways instability: no dice roll, so steep hillsides give way under you. True 45 slopes, with 1-block steps, are stable.
+
+Cave-ins
+
+A rock ceiling caves in when it has air under it and is too far from a wall, pillar or beam to hold itself up.
+
+When it's checked: only when something changes nearby. That means you mine a block, break a beam, or a nearby block falls. Caves you only walk through never collapse.
+
+What holds a ceiling block up: the game checks these in order. The first one that's true keeps it standing.
+
+-
+
+Something solid directly under it. Torches, rails, hanging dripstone and sulfur spikes don't count.
+
+-
+
+A support beam or post within 3 blocks.
+
+-
+
+A block with something solid under it, reachable sideways through the ceiling within the rock's stretch:
+
+Rock
+
+Stretch (blocks)
+
+Calcite
+
+2
+
+Andesite, tuff, dripstone block, sandstone, red sandstone
+
+3
+
+Stone, diorite, terracotta (all colors), cinnabar, sulfur, potent sulfur
+
+4
+
+Granite
+
+5
+
+Deepslate
+
+6
+
+Ores, including Nether ores and ancient debris
+
+same as the rock they're in
+
+A 1-wide tunnel is always safe. A stone room wider than about 9 blocks leaves its middle out of reach.
+
+How a collapse plays out:
+
+-
+
+Creaking: a block near its limit sometimes creaks. Stop widening, or add a beam.
+
+-
+
+Cracking: a block past its limit cracks for 1.54 seconds, with a gravel sound and falling dust. Place a beam or post within 3 blocks now and it settles instead.
+
+-
+
+Collapse: it falls as rubble. Stone becomes cobblestone and deepslate becomes cobbled deepslate; everything else, ores included, falls as itself.
+
+-
+
+Spread: its neighbours lost support, so they're checked again. Blocks right at their limit sometimes fail too, so holes come out jagged rather than square. One mining action or footstep knocks loose at most 10 blocks in that area, cave-ins and slides together. Chain reactions can carry on from there, up to 64 blocks per collapse.
+
+Never collapses: blocks you placed yourself, and building blocks such as cobblestone, bricks and planks.
+
+Overhangs and ledges
+
+Rock hanging over a drop can crumble when you mine near 

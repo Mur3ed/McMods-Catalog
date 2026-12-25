@@ -1,0 +1,127 @@
+Mob Detector
+
+Detect nearby mobs without opening a map or minimap!
+
+Mob Detector is a Minecraft Bedrock Edition add-on that detects nearby mobs within 48 blocks and displays useful information on an on-screen HUD.
+
+It shows each mob's type, distance, direction, and height difference, helping you explore caves, locate animals, and check for nearby hostile mobs.
+
+Features
+
+- 48-block detection range around the player.
+
+- Three mob categories: Hostile (red), Friendly (green), and Neutral (yellow).
+
+- Detailed HUD: Shows mob names, distances, relative directions, and height differences.
+
+- Customizable settings: Enable or disable the detector and individual mob categories.
+
+- Inventory-based detection: Keep the detector anywhere in your inventory, including the hotbar. You do not need to hold it.
+
+- Saved settings: Your preferences are retained when leaving and rejoining a world.
+
+- Language support: Japanese and English.
+
+- Automatic guide distribution: Receive a guide when entering a world for the first time, provided inventory space is available.
+
+Crafting Recipes
+
+Mob Detector (Crafting Table)
+
+Arrange 8 Copper Ingots around 1 Glass block.
+
+Copper | Copper | Copper
+Copper | Glass | Copper
+Copper | Copper | Copper
+
+Mob Detector Guide (Crafting Table)
+
+Combine 1 Paper and 1 Wooden Plank of any wood type in any arrangement.
+
+How to Use
+
+- Craft a Mob Detector.
+
+- Keep it anywhere in your inventory.
+
+- Nearby mobs will automatically appear on the HUD.
+
+- Hold the detector and use it to open the settings screen.
+
+- Choose which mob categories to display and save your settings.
+
+Important Notes
+
+- Only mobs in loaded chunks can be detected.
+
+- Players, dropped items, and projectiles are not displayed.
+
+- Mobs added by other add-ons are not supported.
+
+- The HUD has limited space. When many mobs are nearby, some entries are summarized as hidden counts.
+
+- The add-on is primarily intended for single-player use. Multiplayer behavior and performance are not guaranteed.
+
+- Other add-ons that modify the on-screen title area may conflict with the HUD.
+
+- While the detector HUD is active, normal on-screen titles may be hidden.
+
+- Features were tested on Minecraft Bedrock for Windows. Other platforms and configurations have not been fully verified.
+
+!
+
+Mob Detector()48HUDMinecraft
+
+- 48
+
+- 3: ()()()
+
+- HUD:
+
+- ON/OFF:
+
+- :
+
+- :
+
+-
+
+- :
+
+()
+
+81
+
+| |
+| |
+| |
+
+()
+
+1()1
+
+-
+
+-
+
+- HUD
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+- HUD
+
+- WindowsMinecraft

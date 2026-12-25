@@ -1,0 +1,83 @@
+Mob Controller by RG42X
+
+Decide which mobs can exist in your world one by one, from an icon panel. No cheats, no experiments.
+Turn any vanilla mob OFF and it vanishes from your world without dropping anything, and it can't come back in any way while it stays off. Turn it back ON whenever you want. Works in single player, Realms and Bedrock Dedicated Servers.
+
+No cheats needed No experimental toggles Server-side permissions English & Spanish
+
+Features
+
+- All 88 vanilla mobs checked against Mojang's official files (1.26.60), including the newest ones. Each one shows its official name in your game language.
+
+- Individual ON / OFF turning zombies off doesn't touch skeletons or creepers; turning cows off doesn't touch sheep or pigs.
+
+- OFF really means gone existing mobs disappear instantly with no loot and no XP, and nothing can bring them back: natural spawning, spawn eggs, spawners, breeding, transformations, built golems, raids...
+
+- Eggs aren't wasted using a spawn egg of a disabled mob is cancelled and you get a short notice.
+
+- Creative-inventory style panel an icon grid with tabs: All, Hostile, Animals, Aquatic, Villagers, Nether, End, Ambient, Bosses & Special, Other.
+
+- Search by name (English or Spanish, accents optional), by identifier (minecraft:creeper) or by namespace.
+
+- Quick actions Enable / Disable all, hostile mobs or passive mobs, and Restore defaults. All of them ask for confirmation.
+
+- Bulk edit real ON/OFF switches for a whole page.
+
+- Saved per world the settings belong to the world, are saved automatically and are shared by every player.
+
+- Admins only everyone can look at the panel; only operators and authorized players can change it.
+
+- Lightweight fully event-driven: no tick loops and no constant entity scans.
+
+- Bilingual English and Spanish (Spain & Mexico).
+
+The Mob Controller item
+
+- Get it with /mobcontroller. It doesn't stack, and you can't get a second one by accident.
+
+- Use it (right click / tap) to open the panel. It is not consumed.
+
+- Admins tap a mob to switch it ON or OFF. Players without permission can see everything in view-only mode.
+
+Commands
+
+All commands work in worlds without cheats. The short name (/mobspawn) works as long as no other add-on uses the same name; the full name always works (/rg42x:mobspawn).
+
+CommandWhat it doesWho can use it
+
+/mobcontrollerGives you the Mob Controller itemEveryone
+
+/mobpanelOpens the panel without the itemEveryone (view-only without permission)
+
+/mobspawn <mob> statusShows whether a mob is ON or OFFEveryone
+
+/mobspawn <mob> on
+/mobspawn <mob> offTurns a mob ON or OFF. Accepts names or identifiers: /mobspawn zombie off, /mobspawn "polar bear" onOperators, authorized players, server console
+
+/mobadmin add "Name"Authorizes a player (can be offline)Operators, server console
+
+/mobadmin remove "Name"Revokes accessOperators, server console
+
+/mobadmin listLists authorized playersOperators, server console
+
+Permissions
+
+- Operators always have access (detected directly from the game).
+
+- Authorized players can change the configuration; Settings stay operator-only.
+
+- Permissions are checked on the server for every command, panel and button.
+
+- The owner doesn't need to be online: the admin list is saved in the world.
+
+- If two admins edit at the same time, each tap applies the state that admin saw, so nothing flips back unexpectedly.
+
+Clear existing mobs (optional)
+
+Off by default an operator can enable it in Settings. It removes the mobs of a species (or a whole category) that are currently loaded, without disabling them, for example when there are too many cows. It shows how many will be removed and asks for confirmation. This tool never removes named, tamed, leashed or ridden mobs.
+
+Good to know
+
+- OFF also affects game mechanics. Iron golem OFF = golem farms stop working; pillager OFF = raids without pillagers; villager OFF = empty villages; Ender Dragon OFF = no dragon fight.
+
+- Pets too: disabling wolves, cats, parrots or horses also removes tamed and 

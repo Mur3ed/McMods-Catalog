@@ -1,0 +1,89 @@
+Shapes Pictures:
+
+Appear randomly when placed:
+
+- 1x1, 1x2, 2x1, 2x3
+
+Functions:
+
+Slide Mode
+
+The image will change every 10 seconds.
+
+Conditions:
+
+- Redstone in hand
+
+- Crouched down
+
+- Hold down the painting
+
+Bright
+
+Can be seen in the dark.
+
+Conditions:
+
+- Glowstone dust in hand
+
+- Crouched down
+
+- Hold down the painting
+
+Switch Frame
+
+Toggles between different frames.
+
+Conditions:
+
+- Crouched down
+
+- Hit painting
+
+Scale
+
+Changes the scale of the painting.
+
+Condition:
+
+- Stopped
+
+- Hold down
+
+Removing painting
+
+It will simply remove the box by returning the item.
+
+Recipe
+
+1 painting on the crafting table:
+
+Customizable
+
+I made this addon in a simple way, so that you can simply place the image you want without having to edit too much.
+
+You can put your own squares, just replace the images in the folders.
+
+- "textures/cuadro1x1",
+
+- "textures/cuadro2x1",
+
+- "textures/cuadro1x2",
+
+- "textures/cuadro3x2", with the same names and formats,
+
+Minimum image recommendations:
+
+- 1x1 images must be at least 16x16 pixels in size,
+
+- 1x2 images must be at least 16x32 pixels in size,
+
+- 2x1 images must be at least 32x16 pixels in size,
+
+- 3x2 images must be at least 48x32 pixels in size
+
+For suggestions or reporting bugs write to e-mail:
+
+- YouTube: youtube.com/@spartan11777
+
+- Twitter: twitter.com/SPARTAN1171346

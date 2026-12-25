@@ -1,0 +1,33 @@
+Economy by Johndoe adds a complete currency, shop, and shard system to your Minecraft Bedrock world or multiplayer server, allowing players to earn money, trade items, and check balances easily through chat commands.
+
+Key Features
+
+Dual Currency System: Track both standard money and rare shards, giving players multiple ways to earn and spend across your world.
+
+In-Game Shop & Selling: Buy items directly through a convenient shop interface or sell unwanted resources from your inventory for quick cash.
+
+Custom Pricing Controls: Server operators can customize buy and sell values to balance the server's economy.
+
+Player Balance Tracking: Check your own money, shards, and playtime at any time, or look up other players' stats (including offline players).
+
+Automatic Data Saving: Player balances are automatically saved to prevent data loss when logging out or restarting the world.
+
+Commands
+
+/shop Opens the main item shop menu where players can spend their money.
+
+/sell Sells the item you are holding or items in your inventory for money.
+
+/bal (or /bal <PlayerName>) Displays your current money, shards, and playtime, or checks another player's saved balance.
+
+/shardshop Opens a special shop menu where players can spend their shards on exclusive items or rewards.
+
+/shards Checks your current shard balance or manages shard currency.
+
+/shopprice Allows server operators to set or view the purchase price of items in the shop.
+
+/sellprice Allows server operators to set or view the sell value of items.
+
+How It Affects Gameplay
+
+This add-on turns standard survival or multiplayer worlds into an interactive economy server. Instead of relying solely on manual item trading, players can grind resources to sell for money, save up shards for special rewards, and compete on wealth without needing external plugins.

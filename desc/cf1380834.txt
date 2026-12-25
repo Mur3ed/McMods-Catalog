@@ -1,0 +1,108 @@
+1. Overview
+
+This addon brings a simple yet fun Battle Simulator experience into Minecraft Bedrock!
+It features two intelligent human-like units Red and Blue that automatically fight each other using any weapons or tools they can pick up, just like real players.
+
+2. Features
+
+Weapon Pickup System
+
+- Units can automatically pick up and use most weapons, tools and armor
+
+Special Abilities
+
+Some items grant unique powers when equipped:
+
+- Red Mushroom: Makes the unit grow larger and stronger
+
+- Wind Charge: Grants units the ability to shoot Wind Charges
+
+- Lightning Rod: Allows units to summon lightning bolts to strike their foes.
+
+- Echo Shard: Enables units to unleash a Sonic Boom attack, similar to the Warden
+
+Custom Weapons
+
+The addon also adds new weapons with special effects:
+
+- Support Staff: Includes Regeneration, Speed, Resistance, and Strength staves. Units equipped with these staves lose their attack ability but gain the power to buff nearby allies
+
+- Debuff Staff: Includes Wither, Slowness, Weakness, and Poison staves. A unit wielding this staff can inflict a debilitating effect on a single enemy.
+
+- Summon Staff: Includes Skull, Fireball, and TNT staves. This equipment allows a unit to summon offensive projectiles like Wither Skulls, Fireballs, or TNT to attack foes
+
+3. How to Play
+
+- Switch to Creative mode to access spawn eggs and items.
+
+- Spawn Human Red and Human Blue near each other to start the battle.
+
+- Drop any weapon, armor, or special item nearby units will pick them up automatically.
+
+- Units can use vanilla weapons, enchanted items, custom addon weapons, and even melee weapons from other addons.
+
+- Watch the battle unfold and enjoy unique interactions depending on the weapons and items given!
+
+4. Units
+
+Human Red & Human Blue
+
+Teams: Red / Blue
+
+Model: Player-like, fully colored (red or blue)
+
+Health: 100 HP
+
+Base Damage: 3
+
+Attack Range:
+
+- Melee: 25
+
+- Ranged / Support / Debuff / Summon: 15
+
+Abilities:
+
+- Can pick up weapons, armor, bows, including enchanted items
+
+- Can use custom addon weapons
+
+- Supports melee weapons from other addons
+
+- AI automatically fights the enemy team
+
+- V1.1 Can ride animals, including all mounts that zombies can ride and ravager
+
+5. Notes
+
+Priority Item Limitations: Due to how item priority works on Bedrock, its recommended to drop items one at a time especially those meant for the main hand. Wait for the unit to pick up the item before dropping the next to avoid potential bugs.
+
+Enchant Support: Units can use most vanilla enchantments, except for: Multishot (crossbow), All trident-specific enchantments
+
+Trident Limitation: Units holding a trident can currently only perform ranged attacks.
+
+Addon Melee Weapon Support: Units can use melee weapons from other addons If a melee weapon has special abilities, the unit may not be able to use those special effects.
+
+Creative Mode Recommended: Currently, all items and spawn eggs can only be obtained in Creative mode.
+
+Hardmode Recommended: Place units in Hardmode so that mobs have 100% hit chance.
+
+MobGriefing Required: Make sure mobGriefing is enabled so units can pick up items.
+
+6. Demo Video
+
+7. Requirements / Compatibility
+
+- Minecraft bedrock 1.21.100+
+
+- No Experimental Features Required
+
+8. Credits / Author Info
+
+- Author: Neon Cursor
+
+- YouTube Channel: Channel
+
+- Support / Donate: Patreon
+
+- Do not re-upload or modify without permission

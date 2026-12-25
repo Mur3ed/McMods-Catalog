@@ -1,0 +1,59 @@
+# Ground Ripper
+
+Two giant floating hands. One Ripper Core. Rip the ground apart and throw it.
+
+Hold the **Ripper Core** and your hands arrive: a blazing **Ember Fist** on your right and an icy **Frost Claw** on your left. Tap to dive, grab and lift a chunk of the ground. Tap again to hurl it exactly where you are looking.
+
+## Features
+
+- Two hand models with full animations: summon, idle, grab, lift, hold, throw, return and dismiss
+
+- The hands take turns: Ember Fist, then Frost Claw
+
+- Sneak and use: both hands rip one huge chunk, with a longer cooldown
+
+- Chunks match the ground: grass, stone, sand or snow
+
+- Ember chunks burn and set mobs on fire. Frost chunks slow and freeze them
+
+- Damage, knockback, particles, sound and a light camera shake on impact
+
+- Small temporary craters that heal by themselves
+
+- Only natural blocks are removed. Chests, builds and bedrock are never touched
+
+- The hands cannot be hit, pushed or damaged, and they keep the middle of your view free
+
+- The hands float over hills and move in close to walls instead of sinking into blocks
+
+- Made for touch controls: one item, one button
+
+- Multiplayer: every player gets their own pair of hands
+
+- Cleans up after itself when you die, leave, change dimension or reload the world
+
+## How to use
+
+1. Craft the Ripper Core: iron ingots in the corners, obsidian on the sides, a diamond in the middle
+
+2. Hold it. The hands appear
+
+3. Use: a hand grabs a chunk. Use again: throw it
+
+4. Sneak and use: a huge two-handed chunk
+
+5. Switch to another item: the hands leave
+
+## Compatibility
+
+- Minecraft Bedrock 26.60 and newer
+
+- Uses only the stable Script API. No experimental toggles needed
+
+- Activate both the behavior pack and the resource pack
+
+- Hands do nothing in Spectator and Adventure mode. Chunks do not hurt other players unless the setting in config.js is changed
+
+## Install
+
+Open the .mcaddon file with Minecraft, then activate both packs in your world.

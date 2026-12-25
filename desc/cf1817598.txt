@@ -1,0 +1,57 @@
+Want to film yourself from the sidelines? Record a short take, then stand wherever you like and watch a replay actor follow your movements in the world. It can wear your skin or a friend's, and everyone in the world can watch. Save a take and it will still be there the next time you open the world.
+
+Watch the actor turn its head and body as it changes direction.
+
+Set up your world
+
+- Open the .mcaddon file with Minecraft. For an existing world you care about, try the add-on on a copy first.
+
+- In the world settings, enable Cheats. Activate the Replay behavior pack and check that the Replay resource pack is active. Turn on Shared Packs so joining players get the same resources.
+
+- Under Experiments, enable Beta APIs, then enter the world. If you can't enable the experiment in an existing world, try a new world. Start with Replay as the only add-on if you run into conflicts.
+
+Record your first take
+
+- Type /replay:items @s in chat to get the eight controls. You can also find them in the Creative inventory.
+
+- Use Replay: Record: start / stop to record yourself. To record a friend instead, use the recorder on that player. Walk a few steps, turn around, or draw a bow.
+
+- Use the recorder again. In Save Recording, enter a unique name such as Take1. Names can be up to 32 characters. Keep the world open until saving finishes. Submitting a blank name or cancelling the naming form discards the take.
+
+- Use Replay: Load / close recording and choose Take1. The actor appears at the recorded location, paused on the first frame. Move to a good viewing spot, then use Replay: Play / pause to start. Use the same control to pause again, or the load/close control to end the replay.
+
+From left to right: record, load or close, play or pause, double speed, half speed, rewind 5 seconds, rewind 30 seconds, and delete.
+
+The speed controls toggle 2 or 0.5 playback. Use the active speed control again to return to 1. The two rewind controls jump back 5 seconds or 30 seconds. The delete control asks for confirmation before removing a saved take.
+
+What the replay shows
+
+Player skins. The actor references the recorded player's skin automatically. You can record another player without importing their skin texture into the resource pack. If that player is absent when you play the take, the actor uses Steve's appearance. Keep the same skin during a session.
+
+The blue-clad figure is the replay actor using the other player's skin.
+
+Movement and equipment. Replays capture walking and turning, sprinting, sneaking, jumping, swimming, sitting, sleeping, and visible equipment changes. Watch a chestplate appear as it is equipped, or follow a shield in either hand.
+
+A chestplate appears as the recorded player equips it.
+
+Item use and flight. Recorded actions include arm swings, eating, drawing a bow, using a crossbow or trident, and gliding with an elytra. The actor can also reproduce a hit reaction or turn invisible. A replay actor can keep its name tag while invisible.
+
+The bow follows the recorded draw animation.
+
+An elytra take, viewed from above the recorded flight path.
+
+Commands for map makers
+
+Run the commands in player chat or a command block with cheats and the required permissions. These three commands make a first take. Run the first, perform your actions, then run the second to save. Run the third after saving has finished.
+
+/replay:record_start @s
+/replay:record_stop Take1
+/replay:play Take1 @s
+
+In /replay:play Take1 @s, the recording name comes first. The optional player after it receives the action-bar timer. Everyone nearby can see the actor. The command starts playback immediately. The load item opens the take paused.
+
+- /replay:items @s gives you the controls. Use /replay:record_start @p in a command block to record the nearest player. Each target selector must resolve to one online player.
+
+- /replay:record_cancel discards the current unsaved take. Use a new name for each saved take.
+
+- /replay:pause, /replay:resume, and /replay:stop control the act

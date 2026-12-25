@@ -1,0 +1,93 @@
+Addon developed by ADERUONS
+
+ABOUT
+
+Mystery Deals is a survival addon that keeps offering you deals you can't fully see.
+
+Every few minutes a mysterious offer arrives. You only see its tier (Small, Medium, Large or Insane). The Reward and the Risk are both hidden until you accept. Take the deal, and you get the Reward right away while the Risk kicks in. Decline, and nothing happens.
+
+This addon is achievement-friendly, so achievements stay enabled as long as you don't turn on cheats or other experimental toggles in your world.
+
+FEATURES
+
+- 47 possible Rewards and 29 possible Risks across 4 tiers
+
+- Reward and Risk in one deal always share the same tier: bigger prize, harsher price
+
+- Rewards: items, potion buffs, XP levels and random loot pouches
+
+- Risks: debuffs, mob ambushes, hunters, debts to repay, item and XP taxes, lost armor and more
+
+- Some Risks are one-time hits, others last until a timer or goal ends
+
+- Track your active Risks and their progress at any time
+
+- Built-in beginner guide with the full Reward and Risk lists
+
+SURVIVAL-FRIENDLY
+
+- Declining is free, with no penalty
+
+- Tier chances: Small 50%, Medium 30%, Large 15%, Insane 5%
+
+- Up to 3 timed Risks active at once
+
+- Poison, Bleeding and Withering Touch are built so they won't finish you off
+
+- Item Tax never takes tools, weapons, shields, elytra, totems, shulker boxes or netherite
+
+- Creative and Spectator players don't receive offers
+
+- On Peaceful difficulty, mob-based and Hunger Risks are not offered
+
+- Timed Risks only count down while you are online
+
+HOW TO USE
+
+1. Wait for the offer notification in chat (a new offer every 3-6 minutes).
+
+2. Type /md:offer (close the chat to see the form).
+
+3. Choose Accept or Decline. Use /md:risks to check your active Risks.
+
+4. Type /md:help for the full guide built into the game.
+
+COMMANDS
+
+- /md:offer
+
+- /md:risks
+
+- /md:help
+
+LANGUAGES
+
+English and Bahasa Indonesia. Chosen automatically from each player's game language (English is the fallback).
+
+INSTALLATION
+
+Download the .mcaddon file and open it with Minecraft. Then enable the behavior pack on your world (the resource pack with the texts comes with it).
+
+REQUIREMENTS
+
+Minecraft Bedrock 1.26.50 or newer.
+
+No additional Experimental Toggles required.
+
+COMPATIBILITY AND KNOWN ISSUES
+
+Not yet tested with other addons. If you try it with one, please tell me in the Comments tab whether it works.
+
+- All active Risks end when you die (you keep the Reward).
+
+- The Mining Debt Risk may be impossible to finish in Adventure mode.
+
+CREDITS
+
+Created by Aderuons.
+
+License: You may include this addon in modpacks and videos with credit. Do not re-upload it as your own.
+
+Tiktok: https://tiktok.com/@aderuons5
+
+How to report: Report bugs in the Comments. Please include your Minecraft version and what you were doing.

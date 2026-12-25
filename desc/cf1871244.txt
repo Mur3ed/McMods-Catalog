@@ -1,0 +1,37 @@
+What it does
+
+This behavior pack changes the climate values of every Overworld biome so the game treats them as cold and wet. Whenever it rains, it snows instead, in jungles, savannas, badlands and deserts too. Snow falls and drifts as normal in-game weather, and it does not build up into layers on the ground, so it won't get in the way of building or farming.
+
+What changes (and what doesn't)
+
+- Changes: temperature, rainfall and snow accumulation of Overworld biomes.
+
+- Side effects: grass and leaves look colder in tone, and surface water may freeze while it snows.
+
+- Unchanged: terrain shape, structures, mobs, villages, items and recipes. The Nether and End are untouched.
+
+How to use
+
+- Import the .mcpack file.
+
+- Activate it as a Behavior Pack in your world. If biomes don't change, turn on the world's Experiments toggle.
+
+- Type /weather rain for snow and /weather clear to stop it.
+
+Requires Minecraft Bedrock 1.26 or newer. Always back up your world first.
+
+How to go back to normal
+
+- Run /weather clear to stop the snow.
+
+- Open Edit World > Behavior Packs and deactivate or remove Snow Everywhere.
+
+- On a server: delete the pack from the world's world_behavior_packs.json and the behavior_packs folder, then restart.
+
+Rain returns as rain, and deserts go dry again.
+
+What may stay behind: areas the game generated while the pack was on can keep some snow or ice, and so can water that froze during snowfall. To clean small areas, use /fill (for example, replace snow_layer with air, or ice with water). To fully restore, load your world backup.
+
+Credits
+
+Biome base files come from Mojang's official bedrock-samples, with only the climate values changed.

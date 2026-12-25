@@ -1,0 +1,143 @@
+Passport Mod:
+
+Passports, cities, an official registrar, an unofficial clerk and a marriage registry for Minecraft Bedrock. This guide explains what the add-on is, why it exists and how to use it, with separate parts for players and for the world owner.
+
+1. What it is and why
+
+The add-on adds real documents to the world. A passport is an item that stores a name, gender, age, city, validity period and marital status. You can show it to another player, lose it, forge it, renew it or replace it.
+
+Why it exists: for role-play. Every player has an identity, cities have borders, marriages and documents are recorded, and a forgery costs money.
+
+All payments are made in emeralds.
+
+2. Installation
+
+Open the file Passport.mcaddon. Minecraft imports both packs automatically (Passport and Passport Resources).
+
+Create a world or edit an existing one: open "Edit", then "Add-ons", and turn on both packs, the behavior pack and the resource pack.
+
+If nothing reacts in the game, turn on the experimental features (Beta APIs) in the world settings and rejoin.
+
+To use the owner commands, cheats must be enabled in the world.
+
+3. Where to get items and NPCs
+
+Everything is in the creative menu.
+
+What
+
+Where to get it
+
+Name
+
+Passport
+
+issued by the registrar
+
+Passport
+
+City book
+
+"Items" tab
+
+City Registration Book
+
+NPC spawn eggs
+
+spawn egg tab
+
+Clerk #1, Official Registrar, Marriage Registry
+
+NPCs can also be summoned with commands:
+
+/summon pass:registrar for the official registrar;
+
+/summon pass:clerk for Clerk #1 (unofficial passports);
+
+/summon pass:zags for the marriage registry.
+
+NPCs cannot be killed or pushed. To remove one, use /kill @e[type=pass:registrar] (or pass:clerk, pass:zags).
+
+4. For players
+
+How to get a passport
+
+Find the official registrar in a city and tap on them.
+
+Press "Get a passport (free)". Your first passport costs nothing.
+
+Fill in the form step by step:
+
+gender with a button;
+
+first name and surname: type them in, or press Random so you don't need the keyboard;
+
+age with a slider;
+
+the city is set automatically: it is the city where the registrar stands.
+
+Check your details and press "Confirm".
+
+If the registrar is not standing inside a city, they issue nothing. This is intentional: passports are only issued inside registered cities.
+
+If a form closes (for example because of the keyboard), nothing is lost. Talk to the registrar again and press "Continue": your form was saved.
+
+How to use your passport
+
+Open your passport: hold it in your hand and tap. A window with all your details opens.
+
+Show it to another player: hold the passport, aim at the player and tap. Your details open on their screen, and the passport stays with you.
+
+Look at your own passport when someone is standing nearby: tap while sneaking.
+
+If you aim at an NPC, the passport does not open: you talk to the NPC first.
+
+Age and validity
+
+Age grows by itself: 1 year equals 100 game days (the owner can change this).
+
+A passport is valid for 300 game days. You get a reminder when you join the world, starting 30 days before it expires.
+
+An expired passport is marked in red in the window and in the item description.
+
+Renew it at the registrar (Renew passport). The validity is extended, while the number and details stay the same.
+
+What else the registrar does
+
+Button
+
+What it does
+
+Default price
+
+Renew passport
+
+extends the validity
+
+16 emeralds
+
+Replace passport
+
+a new passport with new details, the old one is cancelled
+
+96 emeralds
+
+Duplicate
+
+a copy, if you lost the item
+
+2 emeralds
+
+When you replace your passport, your marriage moves to the new passport automatically.
+
+Unofficial passport (Clerk #1)
+
+This is a forgery for people who want different details.
+
+The player picks gender, first name, surname, age (from 10) and any city, even one that does not exist.
+
+Your real passport stays valid. The forgery is a separate document.
+
+Default price: 32 emeralds. Renewal costs 24 emeralds (hold the passport in your hand).
+
+A staff member with the tag pass_officer s

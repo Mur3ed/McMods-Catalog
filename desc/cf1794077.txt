@@ -1,0 +1,74 @@
+DYNAMIC HEALTH BAR [ YS ] See Every Mob's Health. Live.
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.26.0+
+
+Ever wondered how much health that mob has left? Dynamic Health Bar [ YS ] shows a live heart bar and exact HP number above the head of every nearby mob. Fight smarter, track boss health and know exactly when your enemy is about to fall. Built entirely with JavaScript scripts, with no entity files replaced.
+
+No more guessing. Every hit counts, and now you can see it.
+
+LIVE HEALTH DISPLAY
+
+Real-Time Heart Bar
+
+Every mob gets a heart bar above its head that updates live as it takes damage or heals. Full hearts are shown in red, half hearts in gold and lost health in gray.
+
+Exact HP Number
+
+Below the hearts you also get the precise health value, like 14/20 HP, so you always know the exact numbers.
+
+Custom Name Tags Stay Safe
+
+Named a mob with a name tag? Its name stays on top, and the health bar appears right under it. If you rename a mob later, the addon picks up the new name automatically.
+
+Boss & High-Health Support
+
+Mobs with huge health do not get a giant wall of hearts. Their bar is scaled down to a clean 10 hearts, and a living mob never shows an empty bar because of rounding.
+
+AUTOMATIC SYSTEM
+
+Fully Automatic: Install it and every nearby mob gets a health bar. No items, crafting or setup needed.
+48-Block Range: Mobs within 48 blocks of any player are labeled.
+Fast Updates: Health bars refresh twice every second.
+All Dimensions: Works in the Overworld, Nether and End.
+Smart Filtering: Players, dropped items and XP orbs are never labeled.
+Any Mob With Health: Works with vanilla mobs and custom mobs from other addons that have a health component.
+No Entity Replacement: Uses JavaScript scripts only, so your world and other addons stay untouched.
+
+COMMANDS
+
+Cheats must be enabled to use these commands.
+
+/scriptevent ys:off Disables the health bars and restores every mob's original name.
+/scriptevent ys:on Enables the health bars again.
+
+HOW IT WORKS
+
+1) Install the Addon: Import the addon and activate its Behavior Pack in your world.
+
+2) Enable Required Experiments: Enable the required scripting support/experiments if your Bedrock version requires them.
+
+3) Load Your World: A message in chat confirms that the addon has loaded.
+
+4) Look at Any Mob: Health bars appear above nearby mobs automatically and update live during fights.
+
+5) Customize: Use the script event commands to turn the bars off or on whenever you want.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.26.0+
+Behavior Pack with JavaScript scripting
+Requires @minecraft/server 2.11.0
+Works in Overworld, Nether & End
+Compatible with Survival & Creative Worlds
+Multiplayer support through world scripts
+Cheats required only for commands
+
+FUTURE UPDATES
+
+Dynamic Health Bar [ YS ] is an evolving project. Future updates may bring more customization options, new bar styles and extra display settings.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Dynamic Health Bar [ YS ] v1.0 Bedrock Edition

@@ -1,0 +1,109 @@
+AI Players: Companions
+
+Summon AI players that look and act like real players.
+
+They follow you, fight beside you and do the jobs you give them: chop trees, mine, farm, hunt, fish, cook, and even build a small house.
+
+No experimental features Achievements stay on Up to 10 companions each (you can raise or remove the limit)
+
+They look like players
+
+Player body, player animations and name tags
+
+22 looks to choose from: casual clothes, miner, farmer, knight, wizard, archer and more
+
+8 custom skin slots for your own skins (Steve and Alex arms)
+
+They chat like players with set lines. You choose how much they talk, or turn it off
+
+Give them a job
+
+Chop trees, even tall ones
+
+Dig tunnels and mine the ores they can see
+
+Farm: harvest, replant, use bone meal
+
+Hunt and cook the meat in a nearby furnace
+
+Fish in ponds and rivers: fish, junk and sometimes treasure
+
+Light up dark spots with torches
+
+Build a small house with furniture. They gather the wood themselves if needed
+
+"Find work on your own": they keep picking jobs by themselves until you stop them. You choose which jobs are allowed
+
+They fight with you
+
+Swords, axes, spears, bows, crossbows and shields, with vanilla enchantments
+
+Swords, axes and armor from other add-ons work too
+
+Shields work like a player's: raise to block, and an axe breaks the guard
+
+They eat when hurt, drink potions and run away when they are weak
+
+If a monster comes while they work, they stop, fight, then go back to work
+
+They live with you
+
+Give them a saddle, and when you ride, they ride their own horse next to you. They can put horse armor on it too
+
+At night they go inside and sleep in a free bed. If they follow you, they sleep when you sleep
+
+They run and swim to keep up with you
+
+Items
+
+Sneak + tap to open their 27-slot inventory. Put gear in and they equip the best of it
+
+Register a storage chest and they bring their loot there
+
+If they fall, bring them back with the same name and look (3 iron ingots + 2 redstone)
+
+Companion Horn
+
+See all your companions, call one or everyone, and give orders to the whole group
+
+How to start
+
+1. Survival: craft the "AI Player Summoner" (1 iron block, 2 gold ingots, 4 redstone). Creative: use the spawn egg
+
+2. Use it on the ground, then pick a name and a look
+
+3. Tap the companion to give orders
+
+You also get a guide book the first time you join.
+
+Questions
+
+Q. They only walk around and don't work.
+
+"Do your own thing" means free time: they stay nearby, stroll, and only sometimes chop or harvest. To make them work, tap them Give a job "Find work on your own".
+
+Q. How do I use my own skin?
+
+Open the AI Players resource pack and replace textures/entity/aip/custom/custom_1.png (up to custom_8.png) with your skin. Then tap a companion Settings Look "Custom Skin 1". If it still looks plain gray, the picture was not replaced. If you keep your skins in your own resource pack, add it to the world's Resource Packs, above AI Players.
+
+Q. The new one has a different look.
+
+Every new companion starts with a random look. Pick one on the name screen, or later in Settings. It stays after that.
+
+Q. Can I talk with them?
+
+Not really. They say set lines and can't read your chat. Orders are given with the menu and the horn.
+
+Team battles (needs cheats, so achievements turn off in that world)
+
+/scriptevent aip:spawn 10 red
+
+/scriptevent aip:spawn 10 blue
+
+Add "cavalry" to put them on war horses: /scriptevent aip:spawn 5 red cavalry
+
+Compatibility
+
+Multiplayer: everyone has their own companions, and only the owner sees their chat
+
+The companion limit is in the behavior pack settings (gear icon). 0 = no limit

@@ -1,0 +1,61 @@
+DPG NPC by DPGCore
+
+Interactive NPCs for your world or server.
+
+DPG NPC lets admins create interactive NPCs that players can click to run commands from DPG NPC or other compatible add-ons. Use them to build spawn hubs, server lobbies, shops, teleport points and custom server menus.
+
+Features
+
+- Left-click to interact: Players hit an NPC to run its configured actions immediately, without opening a menu.
+
+- Admin-only editing: Right-click an NPC to open its editor. Non-admin players receive an access-denied message.
+
+- Works with other add-ons: Commands run as the player who clicked the NPC, so commands such as /rtp, /spawn, /tpa or /home can act on that player.
+
+- 12 original skins: Guide, Merchant, Guard, Wizard, Miner, Explorer, Chef, DPG Agent, Farmer, Medic, Ranger and Nether Knight.
+
+- Custom colours and text: Configure the name, message and interaction prompt colours. Make names bold or use & colour codes.
+
+- Protected NPCs: NPCs ignore damage, have no gravity and cannot be pushed. If moved, they return to their saved position.
+
+- Up to 6 actions per NPC: Run a command, teleport to a location or display a message.
+
+- Simple admin menu: Create, rename, change skin, move, respawn, test and delete NPCs.
+
+- Persistent settings: NPC settings survive world restarts, and each NPC has its own permanent ID.
+
+- Server-focused protections: Editing is admin-only, and dangerous commands such as /op and /stop are blocked.
+
+Commands
+
+- /dpgnpc Open the admin menu.
+
+- /dpgnpc create <name> Create an NPC.
+
+- /dpgnpc edit Edit an NPC.
+
+- /dpgnpc remove Remove an NPC.
+
+- /dpgnpc list List configured NPCs.
+
+- /dpgnpc help View command help.
+
+Admin Access
+
+Operators can manage NPCs. Admin access can also be granted using the tag:
+
+/tag "Name" add dpgnpc.admin
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.100 or newer
+
+- No experimental toggles required
+
+Testing Notice
+
+This add-on has not yet been tested in Minecraft. Test its features in a world before publishing or using it on a live server, and verify that NPC interactions, command permissions, saved settings and protection behavior work as described.
+
+DPG NPC Interactive NPCs for your world or server.
+
+Created by DPGCore

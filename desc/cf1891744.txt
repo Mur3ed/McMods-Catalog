@@ -1,0 +1,41 @@
+PinBar Hotbar Notes
+
+Keep reminders, tasks, and coordinates pinned right above your hotbar using simple slash commands. No Beta APIs, no cheats, and 100% achievement friendly.
+
+Features
+
+- Achievement Friendly Works in Survival with Cheats OFF and Experiments OFF.
+
+- Native Slash Commands Fast autocomplete in chat with 9 text colors.
+
+- Pin Coordinates Save your current X, Y, Z & dimension in one command.
+
+- Saved Slots Store up to 10 notes per player that stay saved after leaving the world.
+
+- In-Game Menu Run /note with no text to edit, color, or manage notes easily on mobile and controller.
+
+- Quick Hide/Show Toggle your note off and on anytime without deleting it.
+
+Commands
+
+- /note [text] [color] Pin a note (use quotes for spaces, "remove" to clear, or leave blank to open the menu)
+
+- /notehere [label] [color] Pin your current coordinates and dimension
+
+- /notecolor <color> Change your note's color (white, yellow, gold, green, aqua, blue, light_purple, red, gray)
+
+- /notetoggle Hide or show your pinned note
+
+- /noteremove [slot] Remove your active note or delete a saved slot (110)
+
+- /notes [slot] Open saved notes or pin slot #slot
+
+How to Use
+
+- Import PinBar_BP.mcpack and enable PinBar [BP] in Behavior Packs.
+
+- Keep Allow Cheats and Experiments turned OFF.
+
+- Join your world and type /note!
+
+You can support me here:

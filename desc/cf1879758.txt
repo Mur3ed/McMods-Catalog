@@ -1,0 +1,95 @@
+CBS Studio (Cinematic Bedrock Studio) v2
+
+Film scenes directly inside your Minecraft world on Bedrock and Pocket Edition. Record actors, play them back as custom actors, set up camera shots and keyframe paths, dress the set with props, add sounds and particles, and reset everything instantly if something goes wrong.
+
+WHAT'S NEW IN 2.0.0
+
+- Custom actor models: three outfit actors that use a custom Blockbench-ready geometry, with textures, a render controller and animation templates.
+
+- Optional movement lock: lock player movement during camera shots and playback. It always unlocks when the shot stops, on Emergency Reset, on death, on dimension change, when you leave, and when the script reloads.
+
+- Safer storage: saves are split into chunks and written as a new generation, so a failed save keeps the last good save. Old 1.0.0 saves are migrated automatically.
+
+- Storage status in the Safety menu.
+
+STUDIO ITEMS
+
+- CBS Director Remote: opens the hub. Sneak and use it for an emergency reset.
+
+- Actor Recorder Slate: starts or stops recording Actor 1 after a countdown.
+
+- Morph Wand: picks the form for an actor (outfits or vanilla mobs).
+
+- Prop Placer: places the selected prop. Sneak and use it to remove the prop you look at.
+
+- Studio Reset Tool: emergency reset.
+
+HOW IT WORKS
+
+1. Craft the studio items at a crafting table.
+
+2. Use the Director Remote to open the hub: Scene Desk, Actor Lab, Camera Desk, Set and Props, Effects Desk and Safety Reset.
+
+3. Scene Desk: make a new scene or switch scenes.
+
+4. Actor Lab: record Actor 1 or Actor 2 with a countdown. Takes are up to 30 seconds. Play the scene to see the actors follow the takes. Pause, restart, loop, pick another take or delete an actor track. Set each actor's form.
+
+5. Camera Desk: pick a preset, build a keyframe path, set a target, adjust camera settings (length, easing, movement lock), or return the camera to you.
+
+6. Set and Props: place, remove or clear block props.
+
+7. Effects Desk: play a sound, spawn a particle or start a countdown.
+
+8. Safety Reset: stop everything, check storage, or remove leftover ghost actors.
+
+CUSTOM ACTOR MODELS (for creators)
+
+- Files: BP/entities (actor definitions) and RP/entity, RP/models/entity, RP/textures/entity, RP/animations, RP/render_controllers.
+
+- Replace the geometry with your own Blockbench export and paint your own outfits. See RP/CBS_CUSTOM_MODEL_GUIDE.txt.
+
+FEATURES
+
+- 5 studio items with crafting recipes
+
+- Recording at 10 frames per second with position, head rotation, sneaking, jumping and moving
+
+- Playback for up to 4 actors at the same time
+
+- 8 camera presets: Orbit Showcase, Side Pan, Push-In Dolly, Crane Rise, Tracking Follow, Tripod Static, Low Hero Angle, High Drama
+
+- Keyframe path with add, delete, time edit, move and preview markers
+
+- Target lock on you, the first actor, an entity or coordinates
+
+- Prop placement with 6 block types
+
+- Sound, particle and countdown effects
+
+- Automatic cleanup on death, dimension change, leaving, rejoining and script reload
+
+- Light on performance: one shared loop that runs only while something is active
+
+REQUIREMENTS
+
+- Minecraft Bedrock Edition or Pocket Edition 26.60 or newer
+
+- Stable Script API (@minecraft/server 2.11.0 and @minecraft/server-ui 2.0.0). No experimental toggles needed.
+
+INSTALLATION
+
+1. Remove the old CBS Studio 1.0.0 pack if you have it, then open the 2.0.0 .mcaddon file. Minecraft imports both packs.
+
+2. Edit a world and activate both packs under My Packs in World Settings.
+
+3. Get the items with /give @s cbs:director_remote (and the other cbs: item ids), or craft them.
+
+HOW TO TEST (for reviewers)
+
+1. Use the Director Remote. The CBS Studio hub should open.
+
+2. Actor Lab > Record Actor 1. The countdown should show, then REC with the time. Walk around, then stop. A take should be saved with the message "saved".
+
+3. Actor Lab > Actor form > Actor 1 > Red Outfit. Then Actor Lab > Play scene. A red actor with the name "Actor 1" should follow your path.
+
+4. Whil

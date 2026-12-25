@@ -1,0 +1,77 @@
+# Elemental Swords
+
+Wield the raw power of Fire, Frost, Storm, Earth, and the Void in Survival! **Elemental Swords** adds five balanced, craftable elemental bladeseach featuring a unique passive melee strike effect, a signature active skill on Use, full Sword enchanting and Anvil repair support, Safe PvE pet and player protection, and an in-game Elemental Mastery Console.
+
+## At a Glance
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+` (including `26.60+`)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **5 Balanced Elemental Blades:**
+
+- **Flamebrand Sword (Fire):** Ignites struck foes for 4 seconds with flame sparks. **Active Skill Inferno Wave (6s cooldown):** Sweeps a 7-block cone of fire forward and grants 6 seconds of Fire Resistance.
+
+- **Frostbite Sword (Frost):** Inflicts Slowness II (3.5s) and Weakness I (2.5s) on melee hits. **Active Skill Glacial Nova (7s cooldown):** Unleashes a 5.5-block frost ring that chills nearby enemies and grants 5 seconds of Absorption I.
+
+- **Stormcaller Sword (Storm):** Deals +2 bonus shock damage and arcs lightning sparks to up to 2 nearby enemies within 3.5 blocks. **Active Skill Thunderstrike (8s cooldown):** Calls down a real lightning bolt onto the targeted mob or block up to 24 blocks away.
+
+- **Terraquake Sword (Earth):** Delivers heavy tectonic knockback and Slowness I (2s) on hit. **Active Skill Seismic Slam (7s cooldown):** Launches surrounding enemies skyward within 5.5 blocks and grants Resistance I (5s) + Regeneration I (3s).
+
+- **Voidreaver Sword (Void):** Inflicts Wither I (3s) and siphons +1 HP (half a heart, 1s cooldown) on strike. **Active Skill Void Blink Slash (6s cooldown):** Safely teleports up to 16 blocks to your target and triggers a 4.5-block Void Slash.
+
+- **Safe PvE Protection (ON by Default):** Elemental AoE skills and chain sparks automatically protect other players, tamed pets, villagers, Iron Golems, Snow Golems, and Allaystoggleable anytime in multiplayer PvP.
+
+- **Full Enchanting & Anvil Repair:** Enchant your elemental swords with Sharpness, Smite, Bane of Arthropods, Fire Aspect, Looting, Knockback, Unbreaking, and Mending, and repair them on an Anvil using their elemental materials.
+
+- **Elemental Mastery Console:** Track lifetime Elemental Strikes, Skills Cast, and Enemies Slain, and customize Passive Hits, Safe PvE Mode, Action Bar Cooldown HUD, and Particles/Sounds per player.
+
+---
+
+## How to Use
+
+- **Melee Attack:** Deals base sword damage and automatically triggers the sword's passive elemental effect.
+
+- **Use (Right-Click / Tap):** Casts the sword's signature active skill (consumes 2 durability in Survival; respects Unbreaking).
+
+- **Sneak + Use:** Opens the **Elemental Mastery Console** to configure combat/safety toggles, view your lifetime combat stats, and browse the Elemental Blades Codex.
+
+---
+
+## Items & Crafting Recipes
+
+| Sword | Attack Damage | Durability | Active Skill (Cooldown) | Repair Material |
+
+| :--- | :---: | :---: | :--- | :--- |
+
+| **Flamebrand Sword** | 7 | 900 | Inferno Wave (6s) | Blaze Powder / Gold Ingot |
+
+| **Frostbite Sword** | 7 | 900 | Glacial Nova (7s) | Packed Ice / Amethyst Shard |
+
+| **Stormcaller Sword** | 8 | 1,350 | Thunderstrike (8s) | Diamond / Copper Ingot |
+
+| **Terraquake Sword** | 8 | 1,561 | Seismic Slam (7s) | Emerald / Diamond |
+
+| **Voidreaver Sword** | 9 | 2,031 | Void Blink Slash (6s) | Netherite Ingot / Ender Pearl |
+
+All five recipes unlock automatically in your Crafting Table Recipe Book as soon as you obtain their key materials.
+
+![Crafting Recipes](recipes_preview/recipes_grid.png)
+
+---
+
+## Installation
+
+1. Download `elemental-swords.mcaddon`.
+
+2. Open `elemental-swords.mcaddon` with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+3. Open **World Settings Add-Ons** and activate **both** **Elemental Sword

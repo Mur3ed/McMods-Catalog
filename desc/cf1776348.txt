@@ -1,0 +1,73 @@
+# Pyrow's Enchant SMP
+
+**Any enchantment on any item. Only one of each, ever.**
+
+Infinity on a golden apple? Frost Walker on a sword? Sharpness on a helmet? Go for it. Pyrow's Enchant SMP removes every enchanting restriction, then makes each enchantment + level unique across the whole server. Fight for the good ones.
+
+## How an SMP round works
+1. An operator runs `/pyrow:smpstart`.
+2. A **12-minute grace period** begins and everyone gets Saturation.
+3. When the timer hits, every player spins the **Enchant Slot Machine**. Your winning enchant goes onto the item in your hand.
+4. From then on, the only way to get more is to **kill players**. Their enchanted gear drops as plain items plus enchanted books.
+
+## Core features
+- **Any enchant on any item.** Use a book to pick any item to enchant: inventory, worn armor or offhand.
+- **One of each.** Only one copy of every enchant + level can exist (one Frost Walker I, one Frost Walker II, and so on). Enchants from tables, villagers or chests claim a free slot. If that slot is taken, the extra copy fades away.
+- **Death drops.** Enchanted gear turns into books when its owner dies.
+- **Trial Chambers** only give books that don't exist yet.
+- **Book rarity.** Common, Rare, Epic and Legendary, based on the level compared with the enchant's max.
+- **Enchants work from anywhere on you.** Main hand, offhand or armor all count. A Sharpness helmet still sharpens your sword arm.
+- **Achievements.** 30+ to unlock, including Lucky Spin, Bounty Hunter, Boomerang and Thor Was Here.
+- **In-game guide.** Opens on join, or any time with `/pyrow:smpguide`. It has a rules page, per-category enchant guides and a live book registry.
+
+## Enchants that behave in new ways
+**Combat**
+- **Density**: more damage the further you fall. Hit from 3+ blocks up and a shockwave knocks back everything nearby.
+- **Wind Burst**: bounce back up after a hit and land softly.
+- **Breach**: bonus damage that ignores armor.
+- **Channeling**: calls lightning in rain. In clear weather, hits build static, and the 4th hit within 5 seconds arcs to nearby enemies.
+- **Rapid Strike**: Efficiency V + Quick Charge on a weapon gives 1.8-style bonus damage.
+
+**Abilities** (sneak + right-click)
+- **Loyalty**: throw your weapon. It pierces targets and flies back to you.
+- **Riptide**: launch yourself in water or rain.
+- **Lunge**: dash forward.
+- Each ability has its own cooldown. **Quick Charge** recharges them all faster.
+- Your dashes and throws also trigger Sharpness, Fire Aspect, Smite and the rest.
+
+**Defense**
+- **Blast Protection IV**: no explosion damage at all.
+- **Projectile Protection**: a chance to deflect arrows completely.
+- **Fire Protection**: burning has a chance to put you out.
+- **Protection**: bonus hearts on a chestplate.
+- **Curse of Binding**: armor jumps back on if you take it off.
+
+**Utility**
+- **Infinity** on any item: food, pearls and blocks aren't used up.
+- **Mending** self-repairs and repairs fast when you pick up XP.
+- **Silk Touch** and **Fortune** work on any item.
+- **Efficiency** gives Haste.
+- **Frost Walker** freezes water under you.
+- **Lure** and **Luck of the Sea** give a guaranteed catch.
+- Plus **Power, Punch, Flame, Multishot, Piercing, Looting, Thorns, Soul Speed, Swift Sneak, Depth Strider, Respiration, Aqua Affinity** and the rest.
+
+Script-driven enchants show a pink **** lore line on the item.
+
+## Commands
+**Players**
+- `/pyrow:smpguide`: reopen the info panel.
+- `/pyrow:disenchant`: hold an enchanted item to strip its enchants and get each one back as a book.
+- `/pyrow:achievements`: view your achievements.
+
+**Operators**
+- `/pyrow:smpstart`: start the SMP.
+- `/pyrow:smpstatus`: show the timeline and book counts.
+- `/pyrow:restart`: make every enchanted book obtainable again.
+- `/pyrow:smpreset`: fully reset timeline, rolls and books.
+
+## Configurable
+Edit `scripts/config.js` in the behavior pack to change:
+- grace and roll timing
+- PvP during grace
+- curses in the book pool
+- whether death 

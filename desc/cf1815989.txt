@@ -1,0 +1,91 @@
+Full guide with pictures on my website
+
+New YouTube channel: @thedemontuanmc: pack showcases and new releases
+
+Always get the latest version and the newest updates first on thedemontuan.dev
+
+Sword blocking is back, like the old 1.8 PvP days. Hold sneak with any sword and you block: half damage from every direction, arrows included.
+
+One add-on, Bedrock 1.20.80 and newer (tested up to 26.66). No experimental toggles, works with every sword.
+
+Pictures on this page are AI-generated illustrations; the real in-game look is different.
+
+Quick start
+
+- Open the .mcaddon file. Minecraft imports the behavior pack.
+
+- Edit your world Behavior Packs activate Sword Blocking.
+
+- Hold a sword and sneak when something hits you.
+
+How it works
+
+- Sneak with a sword in your main hand = block. Bedrock players already raise a shield by sneaking, so it feels familiar.
+
+- You take (damage + 1) / 2, the exact 1.8 formula. A 7 damage hit becomes 4. Hits of 1 or less are not blocked.
+
+- From every direction, even from behind.
+
+- Blocks: melee hits, arrows and other projectiles, explosions, goat rams and mace hits. Doesn't block: fire, lava, falling, drowning, magic and wither, same as a shield.
+
+- Durability: each blocked hit costs the sword 1 durability.
+
+- Axes break your guard for 5 seconds, like they disable a shield.
+
+- Less knockback while blocking.
+
+- Sparks fly off the blade with a metal clang.
+
+Off hand
+
+Your off hand must be empty or hold something without a use (totem, name tag, map, compass, clock). With a shield, torch, food or block in your off hand the sword stays vanilla.
+
+Command (cheats on)
+
+- /scriptevent tdt_swordblock:toggle turns sword blocking on or off for everyone.
+
+Good to know
+
+- There is no raised-sword pose: the add-on doesn't replace the player animation, so it stays compatible with skin and animation packs.
+
+- It does not replace any vanilla file, so it works next to other add-ons.
+
+Also on Java Edition
+
+The original is a Java datapack (1.21.5+, hold right-click). The guide on my website covers both editions.
+
+More on my website
+
+TDT Datapack is the home of every pack I make: full guides with pictures, install help, changelogs and news when a new pack or update comes out.
+
+Want to play new datapacks, mods and add-ons early and get the newest updates for the ones you already have? Visit TDT Datapack first: new releases and updates come out there before anywhere else.
+
+- This pack: full Sword Blocking guide and changelog
+
+- More packs:
+
+- Saitama: One Punch Man: 8 punch modes, Genos and Lord Boros
+
+- Mahoraga: Wheel of Adaptation: adapt to any damage after 5 turns
+
+- Sukuna: King of Curses: Dismantle, Cleave and the Malevolent Shrine domain
+
+- Shadow Monarch: Arise: raise the mobs you kill as a shadow army
+
+- Realistic Survival: thirst, the toilet, injuries and body temperature
+
+- ThrowAxe: throw any axe and pick it up like a trident
+
+- Double Jump & Ninja Moves: air jumps, wall jumps and climbing
+
+- Never miss an update: tap the bell on the pack page to get a notification the moment a new version is out, or open "Check for updates" in the pack's in-game settings
+
+- Community: Discord server: new releases are posted there automatically, plus help and suggestions
+
+- Questions or bugs: contact me or leave a comment here
+
+- Videos: @thedemontuanmc on YouTube
+
+- Made by TheDemonTuan
+
+How to install: Video tutorial Written guide

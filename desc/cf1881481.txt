@@ -1,0 +1,43 @@
+Protection Stones Minecraft Bedrock (v26.70+)
+
+Protection Stones is a complete land-claiming and protection add-on designed for Survival servers, Realms, and multiplayer worlds in Minecraft Bedrock. It allows players to claim, manage, and secure their builds effortlessly without needing operator (OP) permissions.
+
+Key Features
+
+- PvP Protection in Claimed Areas: Disables player-vs-player damage inside protected territories to keep safe zones secure.
+
+- Anti-Overlap System: Prevents players from placing a protection stone on top of or too close to an already claimed area.
+
+- Intuitive UI Menu: Open the management interface easily by right-clicking (or long-pressing on mobile) on your protection stone or via commands.
+
+- Border Particle Visualization: Displays particles along the edges of your protected zone so you always know your exact boundaries.
+
+- Private Chat Alerts: Receive automatic, private chat notifications whenever you enter or leave a protected area.
+
+- Quick Teleportation (TP): Travel directly to any of your saved protected zones from the UI menu or with a command.
+
+- Configurable Claim Limit: By default, each player can own up to 4 simultaneous protections, adjustable up to 25 protections per player.
+
+- Fast Management & Deletion: View the exact center coordinates of every claim and remove saved protections with a single click.
+
+Available Commands (No OP Required)
+
+All players can run the following custom commands directly in chat:
+
+- /prot:menu Opens the main UI to manage your claims, check coordinates, and delete zones.
+
+- /prot:tp Opens the quick-teleport menu to travel to your protected areas.
+
+Installation & Requirements
+
+- Download the .mcaddon file (or both the Behavior Pack and Resource Pack).
+
+- Import them into Minecraft Bedrock 26.70 or newer.
+
+- Enable both packs in your world or server settings.
+
+- (Recommended) Enable Beta APIs in your world experiments if required for custom commands and UI functionality.
+
+Ideal for: Survival servers, Realms with friends, and communities looking for a lightweight, visual, and grief-free claiming solution.
+
+(This Logo Was Made By AI)

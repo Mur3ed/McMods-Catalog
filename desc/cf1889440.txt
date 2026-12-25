@@ -1,0 +1,33 @@
+Sport Car
+
+- Adds the entity car:sport_car, which can be spawned with /summon car:sport_car or a spawn egg (red and dark grey).
+
+- It has 80 health, takes no fall damage, can be renamed, and has a 2.2 1.2 block collision box.
+
+- It seats one player, who rides it using the horse-style ground controls. Its movement speed is set to 0.7.
+
+- It belongs to the car and vehicle families and is not experimental.
+
+- Minimum engine version is 1.20.0.
+
+Resource pack (SportCar_RP)
+
+- A custom 3D model, geometry.sport_car, with 30 cubes in 7 bones: root, body, four wheels and steering.
+
+- A 256256 texture and a pack icon.
+
+- A wheel animation that spins all four wheels based on the distance the car has moved.
+
+- English name: "Sport Car" for both the entity and the spawn egg.
+
+- The resource pack is linked to the behavior pack as a dependency, so the two load together.
+
+Notes
+
+- The wheels spin but don't steer. The steering bone is only the steering wheel in the model.
+
+- The car is basically a horse-style rideable entity with a car model, so it has no gas, gears or other vehicle mechanics.
+
+- The model and texture are my first guess at "sports car" from the file names. I haven't rendered them, so I can't confirm how it looks in game.
+
+To use it, open the .mcaddon on a Bedrock device (Windows, mobile or console) and it will import. Then enable both packs on a world.

@@ -1,0 +1,85 @@
+What this add-on adds
+
+Ultimate Infinite Omnipotent Weapons is a Minecraft Bedrock add-on built around a chain of ever-stronger weapons and armor. Every weapon is crafted from the one before it, and each sword keeps the powers of the last and adds new ones. It is built for creative worlds, testing and fun: many abilities are destructive (see Warnings).
+
+Crafting chain
+
+All sword recipes after the Nether Power Sword are shapeless, so the items can go anywhere in the crafting grid.
+
+Item Recipe
+
+Diamond Crystal 9 Diamond Blocks
+
+Nether Power Ingot 9 Diamond Crystals
+
+Nether Power Sword 8 Nether Power Ingots around 1 Diamond Crystal (center)
+
+Ultra 1000% Sword 2 Nether Power Swords + 3 Nether Power Ingots
+
+Void Sword 3 Ultra 1000% Swords + 1 Nether Power Sword
+
+Ultimate Greatsword 1 Void Sword + 2 Nether Power Swords + 4 Nether Power Ingots
+
+Ultimate Giant Apple 1 Ultimate Greatsword + 5 Apples
+
+Ultimate Ingot 9 Ultimate Greatswords
+
+Matter Infinity Sword 9 Ultimate Ingots
+
+Omnipotent Sword 9 Matter Infinity Swords
+
+Hyper Omnipotent Sword 9 Omnipotent Swords
+
+Infinite Omnipotent Sword 9 Hyper Omnipotent Swords
+
+Ultimate Infinite Omnipotent Sword 9 Infinite Omnipotent Swords
+
+Legend Armor
+
+Helmet, Chestplate, Leggings and Boots, crafted in the vanilla armor shapes from Nether Power Ingots (5 / 8 / 7 / 4).
+
+Infinite durability
+
+Each piece subtracts 2.1 billion from all incoming damage, even damage higher than your health
+
+Wearing it and attacking deals 1.7 billion extra armor damage per equipped piece
+
+Weapons and what they do
+
+Nether Power Sword: infinite attack damage, infinite durability.
+
+Ultra 1000% Sword: deals 1000% of max health as damage, ignores invincibility, and kills 10 times even if the target respawns. Unbreakable.
+
+Void Sword: permanently kicks whatever it hits (mobs never appear in the world again). While held: 4x health and 16x mining speed. Unbreakable.
+
+Ultimate Greatsword: infinite damage and durability, permanently banishes what it hits. While held: 100 XP per second, Health 255, Strength 133, Resistance 148, Haste 27, Speed 4. With Education Edition enabled, grants survival flight.
+
+Ultimate Giant Apple: 24-second eating time, then 120 seconds with no debuffs, huge defense and attack, and mining stone drops 9-100 diamonds.
+
+Matter Infinity Sword: all Greatsword powers. Mining any block drops 50 Nether Power Ingots + 12 Diamond Crystals. Nearby mobs and players get Poison 255.
+
+Omnipotent Sword: all Matter Infinity powers, plus Fire Resistance 9 and fast movement in lava.
+
+Hyper Omnipotent Sword: all Omnipotent powers, plus it sends nearby mobs and players into the void.
+
+Infinite Omnipotent Sword: all Hyper powers, plus a Night Vision debuff on nearby mobs and players and 250 lightning bolts per second within 1050x1050 blocks.
+
+Ultimate Infinite Omnipotent Sword: all Infinite powers, plus a Giant Meteor on sneak (200x200, 140-deep pit), Small Meteors while sneak-walking, and fast swimming with underwater breathing.
+
+Installation
+
+Download the file and open the .mcaddon with Minecraft (it imports both packs automatically).
+
+Create or edit a world and activate both the Behavior Pack and the Resource Pack.
+
+Make sure scripting is available for your world (the behavior pack uses the Script API, @minecraft/server). Turn on Education Edition in the world settings if you want survival flight.
+
+Requires Minecraft Bedrock 1.21.0 or newer.
+
+Warnings
+
+Many abilities permanently change your world (meteor pits, void teleport, permanent banishment). Back up your world before using it.
+
+To undo banished mobs, run /scriptevent uw:unban.
+
+Intended for creative and test worlds. Multiplayer use is at the server owners risk.

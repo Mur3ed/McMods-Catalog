@@ -1,0 +1,49 @@
+About
+
+Campfire Healing turns lit campfires into cozy resting spots that gradually restore player health.
+
+Set up camp after exploring or fighting, stay close to the fire, and recover without adding new items or changing vanilla crafting. Both regular and soul campfires work, while extinguished campfires provide no healing.
+
+Features
+
+- Restores 1 health point (half a heart) every second
+
+- Works within a spherical 6-block radius
+
+- Supports regular campfires and soul campfires
+
+- Requires the campfire to be lit
+
+- Heals players only; mobs and other entities are unaffected
+
+- Multiple nearby campfires do not stack the healing rate
+
+- Lightweight behavior-pack-only installation
+
+- Includes English and Russian pack localization
+
+How to use
+
+- Import the .mcaddon into Minecraft Bedrock.
+
+- Activate the Campfire Healing Behavior Pack for your world.
+
+- Light a regular or soul campfire.
+
+- Stay within 6 blocks of it to recover half a heart each second.
+
+Notes
+
+- Healing stops immediately when the player leaves the radius or the campfire is extinguished.
+
+- Campfires can heal through walls because the add-on uses a simple distance-based radius.
+
+- No experimental toggles are required.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.50 or newer
+
+- Campfire Healing Behavior Pack must be active
+
+- No external add-on dependency required

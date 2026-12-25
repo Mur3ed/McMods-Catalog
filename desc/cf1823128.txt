@@ -1,0 +1,36 @@
+Village Double Doors
+
+In vanilla Bedrock, double doors open one side at a time. Village Double Doors makes any pair of matching doors open and close together no matter who or what opens them. Your gates, halls and castle entrances finally work like real double doors, for you and for the villagers who live there.
+
+Who can open them
+- Players click either door, both swing open
+- Villagers when a villager walks through one side, the other side follows, and both close behind them
+- Redstone buttons, levers and pressure plates open iron double doors from one side
+- Workers and guards from my other add-ons Villagers Get Busy workers and Villagers Fight Back guards open double doors too (optional not required)
+
+Features
+- Works with all vanilla door types every wood type, copper and iron
+- No new blocks or items place two doors side by side the normal way and they link automatically
+- Doors stay in sync if one side is left open after a villager walks away, it closes again on its own
+- Auto-close double doors left open close by themselves after 10 seconds (never while someone is in the doorway)
+- Iron doors still need redstone, just like vanilla one button now opens both
+- Zombies and other mobs that can't open doors still can't get in
+
+How to use
+1. Place two doors of the same type next to each other, facing the same way (hinges on opposite sides the game does this for you)
+2. Open either one both open
+3. For iron doors, put a button, lever or pressure plate next to either door
+
+Commands (optional)
+- `/scriptevent dd:autoclose on|off` turn auto-close on or off (default: on)
+- `/scriptevent dd:debug` toggle debug info when you click a door
+
+Requirements
+- Tested on Minecraft Bedrock [26.60]. Should work on 1.21+
+- No experimental toggles needed
+- Behavior Pack only
+
+Notes
+- Trapdoors and fence gates are not linked
+- Works in existing worlds doors you already placed link automatically
+- Lightweight: doors are only checked near villagers and when something opens them

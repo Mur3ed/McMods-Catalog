@@ -1,0 +1,53 @@
+Pixel 2 Studios Staff :
+
+- BananeDX (Project Manager, General Developer)
+
+Presentation EN
+
+To work, this pack must be activated on top of the pack affected by MCPE-169754.
+
+This patch was created by following the High Resolution Items tutorial published on Bedrock Wiki : https://wiki.bedrock.dev/items/high-resolution-items.html
+
+Partial fix for MCPE-169754. However, this does not fix arrows, snowballs, and wolf armor. To add an item to fix, such as a custom item, copy an existing attachable and replace its id/name with the desired id/name, as well as its texture.
+
+If you are using the DX Faithful RTX pack, this fix is included in it.
+
+Here's an example of the bug on the left, then the fix on the right.
+
+Presentation FR
+
+Pour fonctionner, ce pack doit etre active par dessus le pack affecte par MCPE-169754.
+
+Ce patch a ete cree en suivant le tutoriel High Resolution Items publie sur Bedrock Wiki : https://wiki.bedrock.dev/items/high-resolution-items.html
+
+Correction partielle pour MCPE-169754. Cependant, cela ne corrige pas les fleches, les boules de neige et l'armure de loup. Pour ajouter un item a corriger, comme un item custom, copiez un attachable existant et remplacez son id/nom par l'id/nom souhaite, ainsi que sa texture.
+
+Si vous utilisez le pack DX Faithful RTX, ce correctif est inclus dans celui-ci.
+
+Voici un exemple du bug a gauche, puis le correctif a droite.
+
+How to add a new item to the patch ?
+
+As said above, you just need to create an attachable for the chosen item, even if it is a custom item.
+To do this, go to the pack files, then to the attachables folder.
+
+You can also use this method to update the pack yourself if you don't want to wait for it to be updated here.
+
+Comment ajouter un nouvel item au correctif ?
+
+Comme dit plus haut, il vous suffit de creer un attachable pour l'item souhaite, meme s'il s'agit d'un item custom.
+Pour cela, rendez-vous dans les fichiers du pack, puis dans le dossier attachables.
+
+Vous pouvez egalement utiliser cette methode pour mettre a jour le pack vous-meme si vous ne souhaitez pas attendre qu'il soit mis a jour ici.
+
+You will find one file per item, to add one, you will then have to create (or copy then modify) a new attachable for your item.
+
+Vous y trouverez un fichier par item, pour en ajouter un, vous devrez creer (ou copier puis modifier) un nouvel attachable pour votre item.
+
+Here is the code template, you just have to change the values of the identifier and the texture so that your item is patched. You can also have fun with animations and 3D models, but this is not a tutorial for those things, so I won't explain how to do it.
+
+For this tutorial, Visual Studio Code is used, but it also works with other code editors, as long as you don't change the .json extension or any other part of the code that you are not familiar with.
+
+Voici le modele de code, il vous suffit de modifier les valeurs de l'id et de la texture pour que votre item soit patche. Vous pouvez egalement vous amuser avec les animations et modeles 3D, mais ce n'est pas un tutoriel pour ces choses-la, donc je ne vais pas vous expliquer comment faire.
+
+Pour ce tutoriel, Visual Studio Code est utilise, mais il fonctionne egalement avec d'autres editeurs de code, a condition de ne pas modifier l'extension .json ou toute autre partie du code que vous ne connaissez pas.

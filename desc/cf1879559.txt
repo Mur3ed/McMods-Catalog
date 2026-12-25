@@ -1,0 +1,81 @@
+Technical Architecture of the .mcaddon Package
+
+The Utilpromax (4).mcaddon file follows the standard Minecraft Bedrock Edition packaging format (a renamed .zip archive) containing two independent and complementary sub-packs:
+
+- Behavior Pack (Utilpromax_BP): Responsible for game logic, scripts, item definitions, recipes, and behavioral metadata.
+
+- Resource Pack (Utilpromax_RP): Responsible for client-side visual assets, including user interface (UI) textures, item textures, texture mappings, and particle systems.
+
+- Metadata and Licensing Files: Both packs include manifest.json (identification, UUIDs, versions, and dependencies), pack_icon.png, LICENSE, and NOTICE.txt.
+
+Script Layer and Modules (Utilpromax_BP/scripts/)
+
+The structure suggests a modular architecture built around a main entry point and a configuration file shared across the modules in scripts/modules/:
+
+- main.js: The entry point of the script pack, responsible for initializing systems, registering events/loops, and loading modules.
+
+- config.js: Centralizes configurable parameters, constants, or global states used by the modules.
+
+- autoToolSwap.js: Module aimed at automated tool selection/swapping based on action context (for example, mining or interacting with blocks/targets).
+
+- weaponSwap.js: Module aimed at automated or assisted swapping of weapons/combat gear according to the situation or target.
+
+- slime.js: Module related to detection or logic associated with slime chunks / slime behavior.
+
+- slimeLabels.js: Module focused on visual or text labels/indicators associated with slimes or slime areas/chunks.
+
+- chunkBorders.js: Logic/state control module for displaying and calculating chunk borders.
+
+- chunkParticles.js: Module that coordinates the emission and positioning of chunk particles defined in the Resource Pack.
+
+- bookArmor.js: Module associated with interacting with or applying books/enchantments and armor.
+
+- forge.js: Module focused on forging, upgrading, combining, or processing mechanics for items/equipment.
+
+- ui.js: Module responsible for building and displaying user interfaces (such as forms/menus in Bedrock).
+
+- settings.js: Module for managing player/addon preferences and settings, integrating with config.js and ui.js.
+
+- guideBook.js: Module that controls the logic of the interactive book/guide linked to the utilpromax_guia item.
+
+Items and Recipes (Utilpromax_BP/)
+
+- items/utilpromax_guia.json: Defines the custom utilpromax_guia item in the Behavior Pack (identifier, item properties, and visual link to the Resource Pack).
+
+- recipes/utilpromax_guia.json: Defines the recipe (crafting or acquisition) associated with utilpromax_guia.
+
+Visual Assets, UI, and Particles (Utilpromax_RP/)
+
+The Resource Pack concentrates assets rendered on the client side:
+
+- Interface (textures/ui/utilpromax/):
+
+- logo.png: Logo/visual identity of the addon in the interface.
+
+- gear.png: Icon for configuration/settings sections.
+
+- map.png: Icon for navigation, chunks, or map features.
+
+- tools.png: Icon for utilities, tools, or forging.
+
+- Items (textures/items/ and textures/item_texture.json):
+
+- utilpromax_guia.png: Sprite/texture for the guide item.
+
+- item_texture.json: Maps the short texture name used by the item to the actual image path in textures/items/....
+
+- Chunk Particles (particles/ and textures/particle/):
+
+- JSON Definitions (particles/): Contains eight JSON files combining position and behavior variations:
+
+- Location/edge: chunk_inner (inner edges/faces) and chunk_outer (outer edges/faces).
+
+- Orientation/axis: _ew suffix (likely East-West, indicating directional/east-west axis variation).
+
+- Behavior: _static suffix (static/fixed particles) as opposed to non-static variants (dynamic/animated).
+
+- Particle Textures (textures/particle/): utilpromax_chunk_inner.png and utilpromax_chunk_outer.png, providing the visual sprites used by the particle definitions.
+
+Note on Code and JSON Inspection
+
+In the text representation received from the .mcaddo

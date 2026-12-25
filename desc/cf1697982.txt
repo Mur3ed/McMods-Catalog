@@ -1,0 +1,83 @@
+AchieveKit: Ultimate Starter
+
+Tired of spending the first few hours of every new survival world punching trees and digging for iron, but still want to earn Xbox Achievements? AchieveKit is the ultimate solution for Minecraft Bedrock Edition.
+
+Powered by Bedrocks Scripting API, this add-on automatically detects when a player joins a world for the first time and delivers an endgame starter kit directly into their inventorywithout enabling cheats or disabling achievements.
+
+Features
+
+- 100% Achievement Friendly: Earn all Xbox/Bedrock achievements while playing with an endgame loadout.
+
+- One-Time Auto-Grant: Items are granted automatically upon your very first spawn in a world. Rejoining will not duplicate the kit.
+
+- Multiplayer Ready: Works seamlessly on local worlds, Dedicated Servers, and Realms. Every new player who joins gets their own starter kit.
+
+- Zero Commands Required: Fully automated via background scriptsno need to enable toggleable experimental cheats or type /give commands.
+
+What's in the Kit?
+
+When you spawn, your inventory will instantly be equipped with:
+
+- Full Netherite Armor Set (Helmet, Chestplate, Leggings, Boots)
+
+- Full Netherite Tool Suite (Sword, Pickaxe, Axe, Shovel, Hoe)
+
+- Flight Gear: 1x Elytra & 3x Stacks of Firework Rockets (Flight Duration 1)
+
+- Ranged Combat: 1x Bow & 2x Stacks of Arrows
+
+- Consumables: 16x Enchanted Golden Apples ("God Apples") & 1x Stack of Cooked Beef
+
+- etc.
+
+How It Works
+
+AchieveKit uses native Bedrock Script API events to track player initialization.
+
+- Upon entering the world, the script checks the player for a unique internal completion tag.
+
+- If the tag is absent, the script places the full kit directly into the player's main inventory and armor slots.
+
+- A completion tag is immediately assigned to the player's data profile, ensuring the process only triggers once per unique player.
+
+Because the system uses standard scripting rather than legacy command blocks or behavior modifications that alter world rules, achievements remain completely active.
+
+Installation Instructions
+
+- Download the .mcaddon or .mcpack file from the Downloads section.
+
+- Open the file to automatically import it into Minecraft Bedrock Edition.
+
+- Edit your chosen Survival World settings.
+
+- Navigate to Behavior Packs in the world menu and activate AchieveKit.
+
+- No Beta APIs (or Scripting Capabilities, depending on your version) is required.
+
+- Enter your world and enjoy your immediate endgame setup!
+
+Redistribution Policy
+
+Upcraftx. All Rights Reserved.
+
+By downloading or using this add-on, you agree to the following terms:
+
+- Do NOT re-upload this add-on or any of its files.
+
+- Do NOT claim this add-on as your own work.
+
+- Do NOT modify and redistribute this add-on without permission.
+
+- Do NOT share direct download links on websites, apps, or social media.
+
+- You may showcase or review this add-on on YouTube or other platforms only if proper credit is given to the creator (Upcraftx).
+
+- Please share the official download page instead of re-uploading the files.
+
+Unauthorized redistribution, modification, or claiming ownership of this add-on may result in legal action under applicable copyright laws.
+
+Support the Creator
+
+If you enjoy this add-on, consider supporting Upcraftx by downloading future releases from the official source and sharing feedback to help improve upcoming updates.
+
+Thank you for using Ultimate Starter Kit [Achievement Friendly] v1!

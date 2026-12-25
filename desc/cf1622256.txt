@@ -1,0 +1,131 @@
+HOW TO USE
+
+----------
+
+When you first join a world with this addon enabled, you will
+
+receive a Compass in your inventory. This is your Karma Compass.
+
+> Sneak + Right-Click the Compass to open the Karma Menu.
+
+The Karma Menu shows:
+
+- Your current karma score (-200 to +200)
+
+- Your karma tier (Good, Neutral, or Bad)
+
+- A colour-coded karma progress bar
+
+- Your full action history and kill stats
+
+- Settings to customise your experience
+
+KARMA ACTIONS
+
+-------------
+
+Good Actions (+Karma):
+
+Kill a hostile mob +3
+
+Kill a boss mob +10
+
+Breed an animal +5
+
+Trade with a villager +8
+
+Plant a crop +2
+
+Sleep in a bed +1
+
+Bad Actions (-Karma):
+
+Kill a passive mob -5
+
+Kill a villager -20
+
+Break a young/unripe crop -3
+
+KARMA TIERS
+
+-----------
+
+Good (Score 50 or above)
+
+- Permanent Night Vision
+
+- Hero of the Village effect
+
+- Passive mobs are drawn toward you
+
+- Atmospheric good-karma messages
+
+Neutral (Score -49 to 49)
+
+- No effects, vanilla behaviour
+
+Bad (Score -50 or below)
+
+- Permanent Hunger debuff
+
+- Permanent Weakness debuff
+
+- Passive mobs flee from you
+
+- Nearby hostile mobs become faster and stronger
+
+- Lightning strikes near you during thunderstorms
+
+- Ominous atmospheric messages
+
+SETTINGS
+
+--------
+
+Open the Karma Menu and tap Settings to toggle:
+
+- Action feedback messages (actionbar popups per action)
+
+- Tier change title cards
+
+- Tier reminder messages on the actionbar
+
+- Mob behaviour effects
+
+- Bad-karma lightning storms
+
+Settings are saved per player and persist across sessions.
+
+REQUIREMENTS
+
+------------
+
+- Minecraft Bedrock Edition 1.21.0 or later
+
+- Compatible with: Windows, Xbox, PlayStation,
+
+Nintendo Switch, and Mobile
+
+- Enable the addon in your world settings before playing
+
+- No experimental toggles required
+
+MULTIPLAYER
+
+-----------
+
+Fully compatible with Realms and multiplayer worlds.
+
+Each player has their own individual karma score and settings.
+
+Karma is tracked and saved separately per player.
+
+COMPATIBILITY
+
+-------------
+
+- Uses the "classic:" namespace to avoid conflicts
+
+- Safe to use alongside other addons
+
+- Does not modify any vanilla blocks, items, or mobs

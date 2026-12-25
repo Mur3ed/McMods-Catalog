@@ -1,0 +1,33 @@
+How To Use:
+
+Craft the 'Superior Torch' block then place it to any area that you don't want any mobs to spawn.
+
+- It does not remove any existing entity in that area, only new entities that is spawning.
+
+- You can still breed mobs.
+
+- You can still summon snow golems and iron golems.
+
+- It doesn't affect wither and the dragon.
+
+- Mobs from mob spawners/trial spawners can still spawn.
+
+Recipe:
+
+Ingredients: 2x Planks, 1x Coal Block
+
+Command:
+
+- /scriptevent st:cfg - command for configuration
+
+- /scriptevent st:reset - command to reset configuration
+
+Command to show the configuration UI. You can change the area for the 'Superior Torch'
+
+Default Affected Area:
+
+8x16x8
+
+Having Problems:
+
+If you are having problems with the addon you join my discord to submit a bug report. https://discord.gg/DZ7Q2ugEeg

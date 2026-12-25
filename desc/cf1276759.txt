@@ -1,0 +1,41 @@
+The drawer can only store one type of item, and its default capacity is 32 PACKS.
+
+It has translations into Portuguese and English.
+
+When you break the drawer, all items will be drugged.
+
+Adds 12 cabinets, one for each wood type in Minecraft, plus 4 upgrades.
+
+FUNCTIONS:
+
+Clicking while holding an item will select it from the drawer and also store it.
+
+Holding Shift with your empty hand will remove the item from the drawer, but with a bit of logic: if the drawer has 64 or more, it will remove 64 at a time; if it has less than 64, it will remove 1 at a time.
+
+To place upgrades, simply click on some of them in your hand, and they will be spent, increasing the drawers capacity.
+
+UPGRADES:
+
+Iron Storage Upgrade: + 32 PACKS
+
+Gold Storage Upgrade: + 64 PACKS
+
+Diamond Storage Upgrade: + 96 PACKS
+
+Emerald Storage Upgrade: + 128 PACKS
+
+OBS: The Drawer has no upgrade limit, so you can place infinite upgrades.
+
+IMPORTANT: You cannot retrieve upgrades after placing them in the drawer.
+
+When the correct item is selected in the cabinet, the contents of the funnel above will be automatically inserted one by one. However, you won't be able to remove them with a funnel below.
+
+3D items or tools like sword, shovel, pickaxe, mace, shield, etc. are a bit buggy.
+
+- Example:
+
+Support my work with:
+
+LivePix:
+
+PayPal in the button just above labeled 'Donate'

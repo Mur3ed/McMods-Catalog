@@ -1,0 +1,54 @@
+Add a powerful sci-fi weapon to your Bedrock worlds! The Laser Cannon fires a bright blue beam that breaks blocks and pierces through multiple targets.
+
+Features
+
+- Hold the Use button (right mouse button on Windows) to fire; release it to stop.
+
+- Hold Sneak (Shift) to use the zoom scope, including while flying.
+
+- 50-block range.
+
+- Breaks ordinary blocks and obsidian with normal item drops.
+
+- Bedrock and barriers stop the beam and protect everything behind them.
+
+- Water and lava are not removed.
+
+- The beam pierces mobs and players, excluding the shooter.
+
+- Deals 10 HP (5 hearts) of damage, no more than once per second to the same target. Armor and normal protective effects apply.
+
+- In Survival, the cannon provides 120 seconds of total firing time. Pauses and using the scope do not consume it.
+
+- Creative mode does not consume durability.
+
+- Remaining firing time is preserved when the item is moved, dropped and picked up again.
+
+- No experimental toggles required.
+
+Crafting
+
+Place three diamonds across the top row of a crafting table. Place one gold ingot on the left and one on the right of the middle row. Leave the bottom row empty.
+
+You can also obtain the cannon with cheats enabled:
+/give @s mm:laser_gun
+
+How to install
+
+- Download and open the .mcaddon file to import both packs.
+
+- Create a new world or edit an existing one.
+
+- Activate both the Laser Cannon behavior pack and resource pack.
+
+- Enter the world and craft the cannon or obtain it with the command above.
+
+Compatibility and performance
+
+Built for Minecraft Bedrock 26.40 or newer. Tested on Bedrock 26.52.3.
+
+This add-on adds properties to the standard player entity and may conflict with other add-ons that replace minecraft:player.
+
+Destroying large numbers of blocks may cause lag on low-end devices.
+
+Made by YarikTheBuilder.

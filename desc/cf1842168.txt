@@ -1,0 +1,25 @@
+Place the last block and keep building. Gear Assist refills supplies, flags tools that are about to break, and keeps a spare Totem within reach.
+
+Smart Hotbar
+
+When you use the last item in the selected slot, Gear Assist moves a matching spare stack from your main inventory into that slot. The refill icon shows how many items were moved, so you can stay focused on the build.
+
+Tool Saver
+
+Get a warning when your held tool reaches roughly 10% durability. The pickaxe icon shows the remaining durability and turns red at two points or less.
+
+Smart Totem
+
+A spare Totem of Undying moves into an empty offhand automatically. The HUD also lets you know when your Totem supply is running low or the offhand is occupied.
+
+HUD and settings
+
+Run /gear:settings to turn each tool on or off independently. Pick Icons for a compact row above health and hunger, or Text for written warnings. The full settings menu also lets you switch between English and Vietnamese or use the shorter menu. Preferences are saved per player.
+
+Installation
+
+Open the .mcaddon in Minecraft Bedrock and enable its Behavior Pack and Resource Pack in your world. Tested in Survival on Bedrock for Windows 26.65.
+
+Lite on CurseForge
+
+The CurseForge download is Gear Assist Lite, with the three core tools and the compact pixel HUD. Standard edition on TDGL

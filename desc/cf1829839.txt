@@ -1,0 +1,37 @@
+**Shooting Star : Reawakening**
+
+A cinematic space-strike addon for Minecraft Bedrock Edition (MCPE).
+
+Right-click the **Stellar Remote** and the world changes: a full-screen cutscene plays, then a stellar strike hits right in front of you.
+
+**Features**
+
+- **Stellar Remote item.** Find it in the Equipment tab of the creative inventory. Right-click to start the sequence. It has a 45-second cooldown.
+- **Full-screen cinematic cutscene.** About 15 seconds, with music and sound.
+- **The Awakening.**
+- The sky turns crimson.
+- A giant pink petal-flare grows overhead while energy gathers into it.
+- Light needles fall, there is a dark beat, then a white-out.
+- A huge column of light hits the ground.
+- **Custom particle effects.** A glowing beam, spiral sparks, lightning, electric ground arcs, shockwave rings, a dust wave, a fire column, debris, embers and falling glitter.
+- **Camera work.** A free camera with screen shake pulls up for a crater overview at the end.
+- **A real crater.** The strike blows a hole in the terrain, leaves a magma rim and burns for about 35 seconds afterward.
+- **Safe to use.** You're locked in place and invulnerable while it plays, and the strike lands about 38 blocks from you.
+
+**How to use**
+
+1. Import the .mcaddon file.
+2. Create or edit a world and activate both the Behavior Pack and the Resource Pack.
+3. Turn on **Beta APIs** in the world's Experiments.
+4. Get the item with /give @s hamzah:stellar_remote, or find it in the creative inventory.
+5. Right-click with the Stellar Remote and enjoy.
+
+**Notes**
+
+- The strike destroys terrain. It can be switched off in the script (DESTROY_TERRAIN).
+- The effects use many particles, so low-end phones may drop frames.
+- Works on Bedrock 1.21+.
+
+**Credits**
+
+Made by **Hamzah**. The cutscene footage and audio come from a Shooting Star mod showcase video.

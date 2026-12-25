@@ -1,0 +1,105 @@
+Casino Games
+
+Bring a complete casino to your world, server or Realm! Open the casino with the Casino Chip item and play seven games, each with its own custom UI, animations and sounds. All games use fair odds with a small 1-2% house edge.
+
+This add-on only uses in-game items or scoreboard points. No real money is involved - it is just for fun.
+
+NEW in Update 1.5: Chicken Run
+
+Help the chicken cross the road! Every lane you make it across raises your multiplier, but a car can come on any lane, so cash out before it's too late.
+
+Games
+
+Blackjack - Hit, Stand, Double and Split on a real card table. Blackjack pays 3:2, insurance pays 2:1 and the dealer stands on all 17s.
+
+Coinflip - Pick Heads or Tails and keep your streak going. Every correct flip multiplies your win by 1.96x. Cash out at any time (up to 20 flips).
+
+Crash - Watch the rocket fly live on your HUD while the multiplier rises. Cash out by sneaking or by using the chip before it crashes! Optional auto cashout.
+
+Mines - A 5x5 grid with 1-24 mines. Every gem you find raises the multiplier. Cash out before you hit a bomb!
+
+Dice - A slider from 0 to 100: choose Roll Over or Roll Under and set your target. The lower your win chance, the higher the payout. Shows Multiplier, Roll Over/Under and Win Chance.
+
+Dragon Tower - Climb 9 levels and pick the eggs while avoiding the skulls. Five difficulties: Easy, Medium, Hard, Expert and Master.
+
+Chicken Run (NEW) - Help the chicken cross a busy road lane by lane: every lane you make it across raises your multiplier, but any lane can bring a car. Cash out whenever you want, or risk it all for the golden chicken on the last lane! 9 lanes, four difficulties: Easy, Medium, Hard and Extreme.
+
+Features
+
+- Custom casino UI (dark design) for the menu and every game
+
+- Animations: card pop-ins, explosions, glowing tower levels, live Crash HUD with a flying rocket, Dice roll animation
+
+- Win and loss banners, particles and sounds
+
+- Personal stats: bets, wins, biggest win, highest multiplier
+
+- Pause and resume: close a game and continue it later from the main menu
+
+- Works in singleplayer, multiplayer and on Realms
+
+- No experimental toggles needed
+
+Admin settings
+
+Give yourself the admin tag with /tag @s add Admin. An Admin tile then appears in the casino menu (or use /scriptevent casino:admin). There you can:
+
+- Choose the currency: any item (diamonds, emeralds, a custom item...) or a scoreboard objective (for example money)
+
+- Pick the currency item straight from your inventory
+
+- Set the currency name and the minimum and maximum bet
+
+- Turn single games on or off
+
+- Give casino chips to players
+
+- View and reset player stats
+
+Only players with the Admin tag can change settings.
+
+How to use
+
+- Open Casino.mcaddon - both packs are imported automatically.
+
+- Activate the Casino behavior pack in your world (the resource pack is added with it).
+
+- Get a chip: /give @s casino:chip
+
+- Hold the chip and use it (right-click or long-press) to open the casino. Alternative: /scriptevent casino:open
+
+Requires Minecraft Bedrock 1.21.90 or newer.
+
+Odds
+
+Game
+Rule
+
+Dice
+Multiplier = 99 / win chance
+
+Crash
+1% house edge, reaches 2x after about 11.5 s
+
+Mines
+0.99 x C(25,k) / C(25-mines,k)
+
+Dragon Tower
+0.98 x (tiles / safe tiles) ^ level
+
+Chicken Run
+0.98 / (1 - car chance) ^ lanes
+
+Coinflip
+1.96x per correct flip
+
+Blackjack
+3:2 payout, insurance 2:1, dealer stands on 17
+
+Notes
+
+- If you leave the world during a game, the bet is lost.
+
+- With item currency, winnings drop on the ground when your inventory is full.
+
+- Please report bugs in the comments!

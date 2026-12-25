@@ -1,0 +1,92 @@
+Full guide with pictures on my website
+
+Your body has needs now. You get thirsty, and river water can make you sick unless you boil it. You need the toilet, you get tired, you feel the cold at night and the heat in the desert, and a long fall can sprain an ankle or break a leg. Craft a canteen, boil your water, carry bandages and a splint. Every system works with the others, and each one can be turned off.
+
+One add-on, Bedrock 1.21.20 and newer (tested up to 26.66). No experimental toggles.
+
+Pictures on this page are AI-generated illustrations; the real in-game look is different.
+
+Quick start
+
+- Open the .mcaddon file. Minecraft imports the behavior pack and the resource pack.
+
+- Edit your world Behavior Packs activate Realistic Survival (the resource pack is added with it).
+
+- Watch the action bar above your hotbar: water, stamina and body temperature.
+
+- Open the menu with /function realism/menu, or sneak and use an empty canteen while not aiming at water.
+
+What you get
+
+- Thirst and clean water. Water drains over time and faster when you sprint or overheat. River water and plain water bottles can give you food poisoning; boiled water is safe.
+
+- A real canteen. Fill it at any water, or from a water cauldron over a fire (fire, lava, magma or a lit campfire right under it) for boiled water. Four sips per fill.
+
+- The toilet. Half of what you drink goes to your bladder, everything you eat fills your bowel. Crouch still with empty hands for a second to drink from water you face, pee, poop or let one go. Paper wipes; the manure fertilizes crops like bone meal.
+
+- Injuries. Falls of 4 blocks or more can sprain an ankle, 6 or more can break a leg, 13 or more always do. Heavy hits make you bleed. Bandages stop bleeding and wrap sprains, splints set broken legs.
+
+- Food poisoning. Unboiled water, raw chicken, rotten flesh, spider eyes and raw meat carry a risk: cramps, vomiting, diarrhoea and thirst for a few minutes. Oral Rehydration Salts halve it.
+
+- Body temperature. Snow and ice, nights in the open, rain and swimming cool you down; sand and terracotta heat you up. Leather armor keeps the cold out, a fire within 2 blocks warms you and dries your clothes.
+
+- Stamina and sleep. Sprinting, jumping and swimming spend stamina. Stay awake for days and you get tired, then nod off. Coffee keeps you awake.
+
+- Your rules. Four difficulties (Easy and Normal never kill you), a Realism slider from 25% to 300%, and every system can be switched off on its own.
+
+Crafting
+
+Item
+Recipe
+
+Canteen
+string on top, leatheriron ingotleather, leather at the bottom
+
+Boiled Water
+a water bottle in a furnace, smoker or on a campfire
+
+Bandage 3
+any wool + string
+
+Splint
+2 sticks + 2 string
+
+Coffee
+water bottle + cocoa beans + sugar
+
+Oral Rehydration Salts
+water bottle + sugar + dried kelp
+
+Good to know
+
+- The canteen is a different item for each number of sips left.
+
+- Bedrock scripts can't read the biome, so the ground decides the climate. Rain counts once the weather has changed once.
+
+- Every potion counts as unboiled water. Slowness effects replace the speed changes.
+
+- Settings: from the menu when you are alone in the world, or an operator runs /function realism/settings.
+
+- Creative players are left alone. Works in single player, Realms and servers.
+
+Also on Java Edition
+
+The same pack is a Java datapack + resource pack (1.21.11 26.4). The guide on my website covers both editions.
+
+More on my website
+
+TDT Datapack is the home of every pack I make: full guides with pictures, install help, changelogs and news when a new pack or update comes out.
+
+- This pack: full Realistic Survival guide and changelog
+
+- More packs:
+
+- Saitama: One Punch Man: 8 punch modes, Genos and Lord Boros
+
+- Mahoraga: Wheel of Adaptation: adapt to any damage after 5 turns
+
+- Sukuna: King of Curses: Dismantle, Cleave and the Malevolent Shrine domain
+
+- Gojo: Infinity: Infinity, Hollow Purple and the Unlimited Void domain
+
+- Shadow Monarch: Arise: raise the mobs you kill as a shadow

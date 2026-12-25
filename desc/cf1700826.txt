@@ -1,0 +1,81 @@
+About
+
+Arcane Enchantment turns experience into the exact enchanted books your survival world needs.
+
+Craft a reusable-style Blank Tome ingredient, open its responsive catalog, choose an enchantment and level, then pay the displayed number of exact XP points. Every successful purchase produces a normal vanilla enchanted book, ready for an anvilwithout random offers, custom currency, villagers, or experimental world settings.
+
+Features
+
+- Craftable and stackable Blank Tome
+
+- Catalog built from every enchantment registered in the current world
+
+- Categories for armor, weapons, tools, ranged weapons, tridents, fishing, treasure enchantments, and curses
+
+- Search by enchantment name or identifier
+
+- Localized descriptions and maximum-level information
+
+- Direct level selection with the exact XP price shown on each button
+
+- Balanced nonlinear prices that remain practical for Survival gameplay
+
+- Mending, Soul Speed, Swift Sneak, Wind Burst, Lunge, Density, and Breach support
+
+- Safe fallback entries for enchantments added by future updates or other add-ons
+
+- Extra confirmation before purchasing a curse
+
+- Vanilla enchanted books as the only purchase result
+
+- Safe transactions with double-click protection and resource refunds on failure
+
+- Drops the purchased book nearby if the inventory is full
+
+- English and Russian localization
+
+- Vibrant Visuals compatible
+
+How to use
+
+- Craft a Blank Tome at a crafting table.
+
+- Hold it in either hand and use it.
+
+- Search the catalog or open a category.
+
+- Choose an enchantment and one of its available levels.
+
+- Press the level button to spend one Blank Tome and the displayed amount of XP.
+
+- Apply the resulting vanilla enchanted book with an anvil.
+
+Buttons are disabled when the player does not have enough XP or no longer has a Blank Tome.
+
+Crafting
+
+Recipes use the ingredients and quantities shown below.
+
+Blank Tome
+
+Notes
+
+- Prices use exact experience points, not experience levels, so the same book always costs the same amount.
+
+- Arcane Enchantment does not enchant equipment directly.
+
+- The catalog reads the world's live enchantment registry and is not limited to a hard-coded list.
+
+- Curse purchases require an additional confirmation.
+
+- No experiments, custom blocks, villagers, trading entities, or external libraries are required.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.50 or newer
+
+- Activate the included Behavior Pack and Resource Pack
+
+- No additional add-ons required
+
+- No experimental toggles required

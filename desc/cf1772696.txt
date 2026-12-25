@@ -1,0 +1,81 @@
+Snow Physics
+
+Bring more life to the snow in Minecraft Bedrock Edition!
+
+Snow Physics adds a dynamic touch to Minecraft's snowy environments. Instead of snow layers remaining untouched as you walk over them, this addon makes snow react to the movement of players and living mobs.
+
+Explore snowy forests, climb frozen mountains, or walk through a winter village and watch the snow change as entities move across it.
+
+Features
+
+Dynamic Snow Compression: Snow layers become thinner when players or living mobs walk across them.
+
+Snow Displacement: Snow can shift sideways onto nearby snow layers or suitable empty spaces.
+
+Living Mob Interaction: The system also works with living mobs, making snowy environments feel more dynamic.
+
+Lightweight Script: Entity checks run at regular intervals instead of every single game tick.
+
+Vanilla-Friendly Design: The addon works with Minecraft's existing snow layers rather than introducing a completely new snow block.
+
+(Showcase)
+
+How It Works
+
+-
+
+Walk across naturally generated or placed snow layers.
+
+-
+
+As you move into new block positions, the addon checks for snow beneath you.
+
+-
+
+The snow layer loses height.
+
+-
+
+Some snow may be displaced to a neighboring location.
+
+The result is a more interactive snowy landscape that adds extra detail to survival gameplay and winter-themed worlds.
+
+Installation
+
+-
+
+Download the .mcpack file.
+
+-
+
+Open it with Minecraft Bedrock Edition to import the addon.
+
+-
+
+Activate the imported behavior pack in your world's settings.
+
+-
+
+Enter your world and test the snow physics.
+
+If Minecraft reports a missing dependency or script-related issue, check the addon's compatibility with your game version and the required Script API.
+
+Important Notes
+
+This addon is designed for Minecraft Bedrock Edition.
+
+Snow behavior depends on the surrounding blocks and the entity's movement.
+
+Snow displacement is limited to nearby locations.
+
+Compatibility may vary between Minecraft versions.
+
+Credits
+
+Created by BladeLow.
+
+Please credit the original creator when featuring this addon in videos or other content. Do not redistribute this project as your own.
+
+Enjoy a more dynamic winter in Minecraft!
+
+Made by BladeLow

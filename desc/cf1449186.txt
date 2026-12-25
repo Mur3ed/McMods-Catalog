@@ -1,0 +1,73 @@
+Spawner Catcher Addon Capture and Relocate Spawners for Minecraft Bedrock 1.21+
+
+Spawner Catcher Addon is a powerful Minecraft Bedrock survival utility addon that allows players to safely capture mob spawners and place them anywhere they want. It introduces a special Spawner Catcher item that stores spawner data inside itself and lets you relocate spawners without breaking them or using commands. This addon is designed for grinders, farms, and base building while remaining balanced through durability and cooldown mechanics.
+
+If you are looking for a Minecraft Bedrock spawner pickup addon, spawner mover mod, spawner relocation system, or survival spawner tool, this addon provides a clean and immersive solution that works naturally in survival gameplay and on SMP servers.
+
+What This Spawner Catcher Addon Does
+Players use the Spawner Catcher item on a mob spawner to capture it.
+The spawner is removed from the world and stored inside the item as structure data.
+The item remembers the captured spawner and becomes full until it is placed again.
+When used on another block face, the spawner is placed back into the world at the target location.
+
+Real Capture and Placement System
+The addon saves the spawner as a structure instead of copying blocks.
+Captured spawners keep their original mob type.
+Placement respects block face direction so players can choose where the spawner appears.
+After placing the spawner, the stored data is cleared from the item.
+
+Visual and Sound Effects
+Capturing a spawner triggers magical explosion and spiral particle effects.
+Placement creates a ring of energy and success particles.
+Custom sounds play during capture and release for strong feedback.
+The process feels powerful and immersive without being instant or silent.
+
+Smart Item Logic
+The item changes its internal state between empty and full.
+Lore text updates to show when a spawner is stored.
+Durability is consumed each time a spawner is captured.
+If durability reaches zero, the item breaks naturally.
+
+Cooldown and Safety
+Each player has a short cooldown between uses to prevent spam.
+Only one spawner can be stored per item at a time.
+Prevents duplication exploits and placement abuse.
+All logic is handled safely with dynamic properties and structure storage.
+
+Performance Optimized and Server Safe
+Uses structure manager instead of block scanning.
+No chunk corruption or block replacement loops.
+No heavy entity or tag spam.
+Safe for SMP servers and Realms.
+Script based addon with no resource pack dependency.
+
+How to Use
+Obtain the Spawner Catcher item.
+Right click a mob spawner to capture it.
+The spawner is stored inside the item.
+Right click another block face to place the spawner.
+Repeat to move spawners to your farm or base.
+
+Best For
+Survival worlds
+Mob farms and grinders
+SMP and Realm servers
+Base builders
+Adventure and RPG servers
+Vanilla plus gameplay
+
+Compatibility
+Minecraft Bedrock Edition
+script api need to be activated
+Works in singleplayer and multiplayer
+
+SEO Keywords Hidden but Powerful
+Minecraft Bedrock spawner catcher addon, spawner pickup mod, move spawners Minecraft Bedrock, spawner relocation system, survival spawner tool, mob spawner mover mod, SMP spawner addon, realm compatible spawner mod, Bedrock Edition script addon, Minecraft 1.21 spawner addon, capture spawner Minecraft, grinder spawner mod, farm spawner addon, no command spawner tool, vanilla plus spawner addon, base building spawner mod, secure spawner system
+
+Why Choose Spawner Catcher Addon
+Capture and move spawners in survival
+Keeps original mob type
+Balanced with durability and cooldown
+Beautiful visual and sound effects
+Optimized and server safe
+Designed for real gameplay without cheats

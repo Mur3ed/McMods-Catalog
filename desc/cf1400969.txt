@@ -1,0 +1,21 @@
+Biome Indicator is a lightweight, survival-friendly utility addon that helps you instantly identify the biome youre standing in just by holding a gold, iron, or copper nugget.
+
+Ever built a farm that should work... but doesnt? Some game mechanics are biome-dependent. So this addon instantly allows you to see what biome you're in to make that farm without having to do any guesswork or use websites like Chunkbase.
+
+Why use it?
+
+Some farms and mechanics only work in specific biome types, even when they look exactly the same. With Biome Indicator, youll always know what biome the game truly thinks youre in.
+
+Lightweight. Survival-friendly. Multiplayer compatible.
+
+FEATURES:
+
+- Gold nugget - Shows the biome id in the actionbar of the screen
+
+- Iron nugget - Shows the biome id in the subtitle area of the screen
+
+- Copper nugget - Shows the biome id in chat (only visible to you)
+
+Updates the biome indicator every 5 ticks (0.25 seconds)
+
+Also detects different biomes at different Y-level!

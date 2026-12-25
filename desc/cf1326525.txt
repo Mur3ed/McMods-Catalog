@@ -1,0 +1,119 @@
+Showcase Video
+
+What this Add-on does
+
+Adds Land Claims to your world so players can protect areas,
+
+set per member permissions, and manage claims.
+
+Upon first joining, you (and every player) will get a guide menu (can be disabled in the config),
+
+and also get the Land Claimer item.
+
+How do I make a Claim?
+
+1. Sneak + Use the Land Claimer item to enter Claim-Mode.
+
+2. Punch two blocks (Pos1 and Pos2) to set corners.
+
+3. A box will show the bounds.
+
+4. Use to confirm, or Sneak + Use again to cancel.
+
+Note: If you ever lose the Land Claimer, you can do /lc:claim_item to claim it again.
+
+Managing your Claims
+
+Use the Land Claimer (not sneaking) to open the Claims Menu.
+
+From there you can:
+
+-
+
+-
+
+1. Edit the claim (change name and perms),
+
+-
+
+2. Set a TP location and teleport to the claim,
+
+-
+
+3. Invite players,
+
+-
+
+4. Edit members (kick/permissions),
+
+-
+
+5. Delete the claim.
+
+Example:
+
+Permissions
+
+Claims have these permissions:
+
+1. Build
+
+2. Break
+
+3. Interact (doors, trapdoors, buttons, etc.)
+
+4. Use Items
+
+5. Open Containers
+
+6. Attack Players
+
+Members only get what you grant.
+
+(Note: members cannot be given the "attack players" permission).
+
+Invites
+
+You can send invites through the Claim Menu.
+
+You can view your current Claim Invites with /lc:claim_invites.
+
+Once a member joins your claim, you must set their permissions manually through
+
+the claim menu.
+
+Example:
+
+Combat Locking
+
+When you're attacked you cannot access the Claim Menu for 15 seconds.
+
+This is to prevent players from teleporting to their claim to avoid combat.
+
+Config
+
+Admins can change the config by doing /lc:claim_config.
+
+Max claims per player: (default: 5).
+
+Max members per claim: (default: 3).
+
+Max side length: X and Z (default: 100x100. cap of 256).
+
+Restricted areas: Areas where players cannot make a claim.
+
+Claim costs: Setup claims to cost items/scoreboards.
+
+Extra toggles: First join guide, first join claimer item, and anti grief toggles.
+
+Reset config: Resets the config.
+
+Claim Logs
+
+Claims Logs can be accessed with /lc:claim_logs.
+
+It allows you to lookup players' claims, you can give yourself OP permissions in their claim (gives you all permissions), and delete claims.
+
+Experiments Required
+
+Ensure the Beta-APIs experiment is enabled before using this add-on!

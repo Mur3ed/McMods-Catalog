@@ -1,0 +1,279 @@
+<div align="center">
+
+# Spawn Protection
+
+### Minecraft Bedrock Edition Behaviour Pack
+
+A powerful and easy-to-use spawn protection addon for Minecraft Bedrock Edition.
+
+Protect important server areas like spawn, shops, warps, admin zones, event areas, and more using a complete in-game UI system.
+
+![Version](https://img.shields.io/badge/Version-1.0.1-blueviolet?style=for-the-badge)
+
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.20 -green?style=for-the-badge&amp;logo=minecraft)
+
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+
+[![GitHub](https://img.shields.io/badge/GitHub-chriz--3656-181717?style=for-the-badge&amp;logo=github)](https://github.com/chriz-3656)
+
+[![Discord](https://img.shields.io/badge/Discord-Join_Server-5865F2?style=for-the-badge&amp;logo=discord)](https://discord.gg/gnanqEJnCD)
+
+</div>
+
+---
+
+# Developer Details
+
+| Field | Info |
+
+|---|---|
+
+| **Developer** | chriz3656 |
+
+| **GitHub** | https://github.com/chriz-3656 |
+
+| **Discord** | https://discord.gg/gnanqEJnCD |
+
+| **Pack Version** | 1.0.1 |
+
+| **Pack Type** | Behaviour Pack |
+
+| **Minecraft Version** | 1.21.20+ |
+
+---
+
+# Features
+
+- Protect blocks from breaking and placing
+
+- Block interactions with doors, buttons, levers, etc.
+
+- Protect containers like chests and barrels
+
+- Disable PvP inside protected zones
+
+- Block TNT and mob explosions
+
+- Create multiple named protection zones
+
+- Supports Overworld, Nether, and End
+
+- Easy-to-use in-game GUI menus
+
+- Visual particle border preview system
+
+- Teleport system for protection zones
+
+- Admin-only management system
+
+- Lightweight and optimized for servers
+
+- Fully standalone addon
+
+---
+
+# Requirements
+
+| Requirement | Version |
+
+|---|---|
+
+| Minecraft Bedrock Edition | 1.21.20+ |
+
+| Beta APIs | Enabled |
+
+| Type | Behaviour Pack |
+
+> Beta APIs must be enabled in world Experiments settings.
+
+---
+
+# Installation
+
+## Step 1 Import the Pack
+
+1. Download the `.mcpack` file
+
+2. Open it with Minecraft
+
+3. Minecraft will automatically import the addon
+
+---
+
+## Step 2 Enable in Your World
+
+1. Open Minecraft
+
+2. Edit your world
+
+3. Go to **Behaviour Packs**
+
+4. Activate **Spawn Protection**
+
+5. Enable **Beta APIs** in Experiments
+
+6. Save and enter the world
+
+---
+
+# Admin Setup
+
+Give yourself admin access:
+
+```mcfunction
+
+/tag <your_name> add sp:admin
+
+```
+
+This allows full access to all protection features.
+
+---
+
+# Quick Start Guide
+
+## Get the Spawn Protector Tool
+
+```mcfunction
+
+/sp:claim_item
+
+```
+
+---
+
+## Create a Protection Zone
+
+### 1 Use the Spawn Protector item
+
+Opens the protection management menu.
+
+### 2 Set Position 1
+
+Stand at the first corner and click:
+
+```text
+
+[ Set Position 1 ]
+
+```
+
+### 3 Set Position 2
+
+Move to the opposite corner and click:
+
+```text
+
+[ Set Position 2 ]
+
+```
+
+Particles will preview the protected area.
+
+### 4 Create Protection
+
+Click:
+
+```text
+
+[ Create Protection ]
+
+```
+
+Choose:
+
+- Zone name
+
+- Build protection
+
+- Break protection
+
+- PvP protection
+
+- Container protection
+
+- Interaction protection
+
+- Item use protection
+
+Done!
+
+Your protected zone is now active.
+
+---
+
+# Commands
+
+| Command | Description |
+
+|---|---|
+
+| `/sp:claim_item` | Get the Spawn Protector item |
+
+| `/sp:claim_guide` | Open the guide menu |
+
+| `/sp:claim_config` | Open admin config menu |
+
+| `/sp:claim_logs` | View all protection zones |
+
+---
+
+# Protection System
+
+Each protection zone can individually control:
+
+- Block Breaking
+
+- Block Placing
+
+- Interactions
+
+- Container Access
+
+- Item Usage
+
+- PvP Combat
+
+- Explosions
+
+Admins automatically bypass all restrictions.
+
+---
+
+# Zone Management
+
+Manage all zones directly from the in-game UI:
+
+- Edit permissions
+
+- Rename zones
+
+- Teleport to zones
+
+- Delete protections
+
+- View protection logs
+
+---
+
+# Dimension Support
+
+Protection zones work in:
+
+- Overworld
+
+- Nether
+
+- The End
+
+---
+
+# Compatibility
+
+Compatible with most Minecraft Bedrock addons and multiplayer servers.
+
+---
+
+# FAQ
+
+### Can normal players create protecti

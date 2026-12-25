@@ -1,0 +1,92 @@
+Sodium FPS Booster v2.5.0
+
+Resource-Pack Optimizer for Minecraft Bedrock / Pocket Edition
+
+Created by The_Zahin_GAMER
+
+About This Pack
+
+Sodium FPS Booster is a lightweight, vanilla-friendly resource pack designed to help low-end and mid-range devices run smoother by trimming heavy visual clutter.
+
+Note: This is a Bedrock resource pack, not a port of the Java Edition Sodium mod. It cannot change the renderer, culling, or chunk simulationpair it with lower Video settings for the best results.
+
+9 Selectable Profiles
+
+Pick your profile manually in Settings Global Resources Sodium FPS Booster Pack Settings:
+
+Profile
+Particles Off
+Key Features
+
+Balanced
+116
+Heavy particles off only; vanilla look untouched
+
+Particles ON
+0
+Nothing removed; fast leaves + light freeze
+
+Performance
+187
+Fast leaves + light freeze
+
+PvP
+182
+Crits & totem pops kept, low fire, small items, clear view
+
+Ultra Potato
+190
+ALL features, full freeze, weather & vignette hidden
+
+4 Chunk
+190
+Ultra Potato + fog at 4 chunks (64 blocks)
+
+3 Chunk
+190
+Ultra Potato + fog at 3 chunks (48 blocks)
+
+2 Chunk
+190
+Ultra Potato + fog at 2 chunks (32 blocks)
+
+1 Chunk
+190
+Ultra Potato + fog at 1 chunk (16 blocks)
+
+Key Features
+
+- Particle Removal: Cleanly disables heavy smoke, dust, explosions, bubbles, falling leaves, splashes, dragon breath, and fishing particles (use Particles ON if you want fishing cues back).
+
+- Two-Level Animation Freeze: Light Freeze stops 29 decorative animated textures (command blocks, lanterns, prismarine, magma, furnaces). Full Freeze stops 53 (adds fire, lava, water, portals, campfires, kelp, seagrass).
+
+- Fast Opaque Leaves: Removes leaf alpha-cutout overdraw in dense forests.
+
+- Low Fire (PvP, Ultra Potato & Chunk profiles): Halves fire and soul-fire height so flames cover less of your view.
+
+- Small Items (PvP, Ultra Potato & Chunk profiles): 47 custom ~30% smaller icons for swords, spears, pickaxes, axes, shovels, hoes, totem, apple, golden apple, ender pearl, and snowball.
+
+- Clear View (PvP, Ultra Potato & Chunk profiles): More transparent water, calmer flat orange lava (still solid), and near-clear pumpkin and spyglass overlays.
+
+- Chunk Fog Profiles (14 Chunks): Pulls air, weather, and underwater fog inward to 1664 blocks. (Fog only hides distancealso lower Render Distance to match for real FPS gains.)
+
+Recommended Video Settings
+
+- Render Distance: 68 chunks (low-end) | 1012 chunks (mid-range)
+
+- Simulation Distance: 46 chunks (low-end) | 68 chunks (mid-range)
+
+- Graphics Toggles: Turn off Fancy Graphics, Fancy Leaves, Beautiful Skies & Smooth Lighting
+
+Compatibility & Notes
+
+- Minimum Version: Minecraft Bedrock 1.21.0
+
+- Chunk Fog Profiles: Require Bedrock 1.21.90 or newer
+
+- Pack Format: Resource Pack (.mcpack) no scripts or behavior packs
+
+- Author: The_Zahin_GAMER
+
+- Not an official Minecraft product. Not
+approved by or associated with Mojang or Microsoft.

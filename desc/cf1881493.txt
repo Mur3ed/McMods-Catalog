@@ -1,0 +1,43 @@
+A tameable delivery rover for Minecraft Bedrock. It follows you, swims with folded wheels and carries your stuff.
+
+GitHub: https://github.com/BigTows/ya.rover-minecraft
+
+In game
+
+ActionResult
+
+Use an iron ingot on a wild roverTame it (1 in 3 chance)
+
+InteractOpen the trunk, 27 slots
+
+Sneak + interactWait here / follow me
+
+Use an iron ingot on a damaged roverRepair it
+
+Music from a jukebox nearbyIt dances
+
+- The rover never fights: it drives away when hit. Players cannot hurt it.
+
+- From December 17 to January 10 it wears a New Year garland with running lights.
+
+- At night it lights up the ground around it.
+
+How to get one
+
+Rovers do not spawn in the world. Craft one and put it down, it is yours right away. The recipe for a crafting table:
+
+- Left and right columns: 6 iron ingots
+
+- Middle column, top to bottom: redstone, chest, minecart
+
+In creative there is also a spawn egg, which makes a wild rover.
+
+Requirements
+
+Minecraft Bedrock 1.26.30 or newer. Turn on both packs, behavior and resource, in the world settings. The add-on is still in testing: please report problems on GitHub.
+
+About
+
+The source code is under the MIT license, in the same repository as the Java Edition mod. The code, model and textures are AI-generated.
+
+Unofficial fan project. Not affiliated with, endorsed by or sponsored by Yandex. The Yandex name and logo belong to their owner and are not covered by this project's license.

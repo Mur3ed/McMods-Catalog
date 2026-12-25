@@ -1,0 +1,21 @@
+About Afterlife Optimizer -
+
+are you looking for an awesome fps booster pack who only focus on optimisations? well than you are right place!
+
+Particles 171 files gutted (explosions, weather, mob effects, dust, etc.)
+
+Animal animations baby_transform disabled (chicken, cow, fox, pig, rabbit, sheep); sheep grazing + walk also disabled
+
+Eating animation disabled (use_animation: none) on 40 food items
+
+Biome blending removed; all 8 colormaps (grass, foliage, birch, etc.) flattened to one solid color
+
+Leaves switched to static (non-waving) textures
+
+Fog 84 biomes rerouted to custom lighter fog defs (73 fog files)
+
+Maximum subpack extra: water fog/surface color flattened to white across ~80 biomes, shorter water fog distances
+
+Entity culling real optimization: zombie/creeper/skeleton/spider/items/xp orbs stop rendering parts past a distance, shrinks further when sneaking/falling/moving
+
+Material tweak custom alpha-blend rule for entities vs water/lava/air

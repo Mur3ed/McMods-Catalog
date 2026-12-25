@@ -1,0 +1,61 @@
+Lock & Key Lock Blocks & Party System
+
+Minecraft Bedrock Edition: 1.26.0+
+
+Overview
+
+Lock & Key is a security addon for Minecraft Bedrock Edition that allows players to protect their doors, chests, and other blocks from unauthorized access and destruction.
+
+Craft your own key, lock important blocks, manage permissions, and create parties to share access with trusted players. Perfect for survival worlds, multiplayer servers, and private communities.
+
+Features
+
+Block Lock System
+
+- Lock doors, trapdoors, fence gates, chests, barrels, and shulker boxes.
+- Prevent unauthorized players from opening or breaking locked containers and doors.
+- Protect other blocks from being broken or destroyed by explosions.
+
+Key & Permission System
+
+- Craft a key using copper and iron ingots.
+- Unlock your own blocks with the key.
+- Grant special key permissions to trusted players.
+- Authorized permit holders can unlock other players' locks.
+
+Party System
+
+- Create your own party and invite other players.
+- Allow party members to open each other's locked doors and containers.
+- Manage your party with invite, kick, leave, and disband options.
+- Supports up to 10 party members.
+
+Guide Book
+
+- Learn how to craft and use keys.
+- Manage your party through the guide book menu.
+- Switch languages directly from the menu.
+
+Two-Language Support
+
+- English (EN)
+- Thai (TH)
+- Change the language in the guide book menu.
+
+How to Use
+
+1. Craft a key using 4 Copper Ingots and 1 Iron Ingot.
+2. Hold the key, sneak, and right-click a block to lock it.
+3. Sneak and right-click again with the key to unlock it if you have permission.
+4. Hold the key and right-click a locked door or container to open it.
+5. Use the Guide Book to manage your party and language settings.
+
+Important Notes
+
+- Locked blocks cannot be broken normally, even by their owner. Unlock them first.
+- Party members can open locks but cannot unlock or break them.
+- Pistons may still move locked blocks.
+- Beds must be locked on both halves.
+- Requires the Minecraft Script API and UI API.
+
+Protect your builds. Control access. Keep your world secure!

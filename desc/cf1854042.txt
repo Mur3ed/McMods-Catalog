@@ -1,0 +1,87 @@
+# Wizard Man Add-On (Minecraft Bedrock 1.21+)
+
+**Wizard Man** brings a fully custom-modeled 3D spellcaster entity (`wizard:magic_man`), a 10-spell magic system, usable 3D **Magic Staff** and **Spell Book** items, a 5-tier progression system, custom sounds and particles, and the **5,000-HP Grand Wizard Boss** to Minecraft Bedrock Editionwith **no experimental toggles required**.
+
+---
+
+## Key Features
+
+### 1. Custom 3D Wizard Man Entity (`wizard:magic_man`)
+
+- **3-Block-Tall Custom 3D Model:** Detailed pointed wizard hat with gold band, flowing dark-purple cloak, grey-streaked beard, glowing blue eyes, golden-buckled belt, arcane hand auras, staff, and spell book.
+
+- **13 Custom Bone Animations:** `idle`, `walking`, `running`, `staff_idle`, `staff_attack`, `spell_cast`, `book_open`, `book_read`, `teleport`, `levitate`, `hurt`, `death`, and `victory`.
+
+- **Custom Sound & Particle Effects:** 9 original sound effects and 9 synchronized spell particle emitters.
+
+- **Dynamic Player Interactions:**
+
+- Approaching a peaceful Wizard Man triggers a greeting animation, after which he opens and reads his Spell Book.
+
+- **Recruit (Ally Mode):** Interact using an **Emerald** or **Amethyst Shard** to make him defend you against hostile mobs.
+
+- **Challenge (Hostile Duel Mode):** Interact using a **Blaze Rod** to initiate a magic duel.
+
+---
+
+### 2. 10 Castable Spells
+
+Both the Wizard Man and players wielding the **Magic Staff** can cast 10 distinct spells:
+
+1. **Fireball** Launches a blazing projectile that leaves a fire trail and ignites targets on impact.
+
+2. **Ice Blast** Fires frost energy that applies *Slowness III* and *Mining Fatigue* with ice particles.
+
+3. **Wind Blast** Sends a high-speed air wave that knocks enemies back.
+
+4. **Magic Shield** Surrounds the caster in a rotating blue energy ring, granting *Resistance III* and *Absorption*.
+
+5. **Healing** Restores health and grants *Regeneration* with rising green particles.
+
+6. **Lightning** Strikes the target location with a visual lightning bolt and area damage.
+
+7. **Teleport** Warps the caster to a safe nearby spot in a burst of purple particles.
+
+8. **Earth Magic** Sends a wave of stone shockwaves along the ground that damages and launches targets upward.
+
+9. **Dark Magic** Fires a concentrated dark-purple orb inflicting *Wither II* and heavy magic damage.
+
+10. **Meteor Magic** Calls down flaming dark meteor particles from the sky for a balanced 4.5-block AoE blast *(non-griefing; does not destroy blocks)*.
+
+---
+
+### 3. Usable Magic Staff & Arcane Spell Book
+
+- **Arcane Spell Book (`wizard:spell_book`):** Use (right-click / tap) to cycle through all 10 spells and display the active spell on your action bar.
+
+- **Magic Staff (`wizard:magic_staff`):** Use to cast your currently selected spell with cooldown, custom particles, and sound effects. Both items feature custom 3D in-hand models.
+
+---
+
+### 4. 5-Tier Wizard Leveling System
+
+Wild and recruited Wizard Men gain experience over time and in combat, unlocking stronger spells, higher damage multipliers, and new robe/crystal appearances:
+
+| Level | Title | Health | Damage Mult. | Unlocked Spells & Visuals |
+
+| :--- | :--- | :---: | :---: | :--- |
+
+| **Lv. 1** | Apprentice Wizard | 120 HP | 1.0x | Fireball, Ice Blast, Wind Blast |
+
+| **Lv. 2** | Apprentice Mage | 150 HP | 1.2x | Unlocks **Magic Shield** & **Healing** |
+
+| **Lv. 3** | Advanced Wizard | 190 HP | 1.45x | Unlocks **Lightning** & **Teleport** *(Indigo robe & cyan crystal)* |
+
+| **Lv. 4** | Master Wizard | 240 HP | 1.75x | Unlocks **Earth Magic** & **Dark Magic** *(Gold-trimmed robe & golden crystal)* |
+
+| **Lv. 5** | Grand Wizard | 300 HP | 2.1x | Unlocks **Meteor Magic** & permanent **Levitation** stance |
+
+---
+
+### 5. Grand Wizard Boss (`wizard:grand_wizard`)
+
+- **5,000 HP** with a dedicated Boss health bar and sky-darkening aura.
+
+- **1.35x Scaled Boss Model** featuring golden crown horns, dark-purple cloak, and glowing red eyes.
+
+- Includes custom spawn and death ani

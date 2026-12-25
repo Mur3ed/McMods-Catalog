@@ -1,0 +1,53 @@
+RGB Outline
+
+Add some color to your world. RGB Outline draws an animated rainbow outline around the block you are looking at.
+
+Features
+
+- Smooth, continuously cycling RGB colors
+
+- Works on blocks up to 7 blocks away
+
+- Fits top and bottom slabs at half height
+
+- Draws only the edges on the sides facing you, to reduce particle load
+
+- In multiplayer, each player sees only their own outline
+
+Installation
+
+- Download the .mcaddon file and open it with Minecraft.
+
+- Edit your world (or create a new one).
+
+- Activate "RGB Outline v3" under Behavior Packs. Make sure "RGB Outline v3 (Resources)" is also active under Resource Packs.
+
+- Enter the world and look at any block.
+
+Requirements
+
+- Minecraft Bedrock 1.21.100 or newer
+
+Known Limitations
+
+- Stairs, fences, plants, and other irregularly shaped blocks get a full-cube outline.
+
+- The outline is made of particles, so it may affect performance on low-end devices or with many players.
+
+- Behavior packs normally disable achievements in the world.
+
+Customization
+
+Advanced users can edit scripts/main.js in the behavior pack:
+
+- REACH: maximum distance
+
+- STEPS: number of dots per edge (lower it for better performance)
+
+- SPEED: color cycle speed
+
+- PAD: gap between the outline and the block
+
+Feedback
+
+Found a bug or have a suggestion? Leave a comment!

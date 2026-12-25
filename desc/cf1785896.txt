@@ -1,0 +1,35 @@
+# RPG Weapons Fantasy
+
+Bring fantasy-RPG combat to Minecraft Bedrock. RPG Weapons Fantasy adds **8 original weapon types**, each with its own model, combo, three skills and an ultimate.
+
+## Weapons
+| Weapon | Type | Theme |
+|---|---|---|
+| Emberfall Greatsword | Greatsword | Fire |
+| Tempest Katana | Katana | Wind and lightning |
+| Reaper's Scythe | Scythe | Souls |
+| Thunder Maul | Warhammer | Lightning and earth |
+| Glacier Lance | Lance | Ice |
+| Shadow Fangs | Daggers | Shadow |
+| Graviton Gauntlet | Gauntlet | Gravity |
+| Starweaver Staff | Staff | Arcane |
+
+## Features
+- **Combos:** Left click anywhere (air, blocks or mobs) to play an attack animation. Chain 2 to 5 hits, and the last hit is a finisher.
+- **3 skills per weapon:** Use for Skill I, Sneak + Use for Skill II, Sprint + Use for Skill III. Each skill has a cooldown.
+- **Ultimate:** Fighting fills a gauge shown on your action bar. When it is full, Use while in the air to unleash the ultimate.
+- **Animations:** 21 player animations, including slashes, spins, smashes, lunges, kicks and guards. Each held weapon has its own pose and an animated glow.
+- **Visuals:** Custom 3D models, patterned textures, hand-drawn icons and a custom particle set.
+- **Survival friendly:** Every weapon has a crafting recipe.
+- **Weapon Codex:** Craft a book and a diamond to get an in-game guide listing every skill.
+
+## Install
+1. Download `RPG_Weapons_Fantasy_v1.3.0.mcaddon` and open it. Minecraft will import both packs.
+2. Create or edit a world and activate **both** the Behavior Pack and the Resource Pack.
+3. Load the world. You will find the weapons in the creative inventory under Equipment.
+
+Notes
+- The addon changes the player definition to detect left clicks. Other addons that also change the player may conflict with it.
+- Skills damage nearby mobs and players, so take care in multiplayer.
+
+do not modified this addon

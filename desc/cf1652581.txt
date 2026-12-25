@@ -1,0 +1,105 @@
+Build a base that fights back
+
+Defence 2.0 turns your base into a fortress. Power it with a coal and solar grid, run it from a Command Computer with a live radar, guard it with three kinds of auto turrets and bunker doors, and strike back from up to 1,500 blocks away with 8 guided missiles, the Nuke included. No experimental toggles. Built for survival, made for teams.
+
+What's new in 2.0
+
+Defence 2.0 is a complete rebuild of Defence 1.1: new models, new code, new effects and new sounds.
+
+- 8 missiles instead of 2, from the cheap Standard to the Nuke.
+
+- 3 auto turrets: machine gun, missile turret (it shoots down missiles) and laser.
+
+- A power grid: generator, solar connectors and power cables. Every machine runs on it.
+
+- Ammo & Rocket Factories: they build machine gun belts and rockets from power alone, speed up with your grid's free power (ECO to OVERDRIVE) and refill your turrets by themselves.
+
+- A Command Computer: live radar, remote fire control for up to 8 launchers, shop, production queue, live factory stats, team and stats.
+
+- Bunker doors: armored, watertight, blast-proof, and a garage door.
+
+- Credits earned from kills, a shop and a player market.
+
+- Teams: share your machines; your turrets never shoot your team.
+
+- Gas mask, radioactive fallout and toxic gas.
+
+- Cinematic explosions: real light at night, camera shake, and sounds that change with distance.
+
+- Vibrant Visuals ready: PBR textures with glowing screens and lights.
+
+- A Settings Book for the world and for each player.
+
+You asked, we built it
+
+Thank you for your comments on Defence 1.1. Here is what 2.0 answers:
+
+- Vibrant Visuals could not be turned on the resource pack now supports Vibrant Visuals.
+
+- Don't shoot my friends teams: your turrets never shoot your team.
+
+- The turret keeps switching targets turrets lock a target until it dies, leaves range or hides, with 3 targeting modes: Closest, First in range, Strongest.
+
+- Refilling ammo by hand a chest or a barrel next to a turret refills it.
+
+- Bunker busters? Nukes? both are here.
+
+- Missiles that break blocks turn on terrain damage in the Settings Book (off by default).
+
+- Bullet trails tracer rounds on the machine gun.
+
+- Too loud each player sets their own weapon volume.
+
+- How do I play in survival? craft 3 items to start, then earn credits (see Getting started).
+
+8 missiles, one launcher
+
+Missile
+What it does
+
+Standard
+A concentrated blast with a 22-block shockwave. Cheap.
+
+Multi-Frag
+Opens above the target and scatters 10 bomblets.
+
+Napalm
+A burning carpet along the flight path for 12 seconds.
+
+Bunker Buster
+Drills into the ground, then detonates. Triple damage to doors, turrets and launchers.
+
+EMP
+No damage: shuts down enemy defenses for 20 seconds and slows mobs.
+
+Cryo
+Freezes targets for 4 seconds, then slows them. Frozen targets take 50% more damage. Water turns to ice.
+
+Toxic
+A gas cloud that creeps into hollows for 20 seconds and poisons everything, undead included.
+
+Nuke
+A 30-second alert for every player, a blinding flash and a mushroom cloud. Everything within 96 blocks dies, damage reaches 160 blocks, and radioactive fallout covers 224 blocks for about 5 minutes.
+
+- The Missile Launcher has 3 slots. Load it by hand, from the computer, or order a missile delivered straight into a slot.
+
+- Fire from the Command Computer: X Z coordinates, a saved target, or a radar contact the missile follows. Range 32 to 1,500 blocks (a Nuke needs at least 224).
+
+- Salvo with every loaded slot, or a strike with several launchers at once. Cancel a launch during the countdown.
+
+- A 5-second countdown with a siren (30 seconds for the Nuke). Players near the target hear an attack siren and see MISSILE INBOUND until impact.
+
+- The missile leaves along the rail, climbs, cruises and dives on its target, with a smoke trail all the way. You get an impact report: position and targets hit.
+
+Auto turrets
+
+Turret
+Range
+Ammo
+
+Machine Gun Turret
+50 blocks
+Ammo Box (500 rounds), tracer rounds
+
+Missile Turret
+64 block

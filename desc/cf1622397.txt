@@ -1,0 +1,103 @@
+Waypoint System for Minecraft Bedrock
+
+Place a custom waypoint block, give it a name, and travel across your world with a smooth cinematic camera that ascends, flies, and lands before teleporting you.
+
+Supports travel within the same dimension or across the Overworld, Nether, and End, with automatic ceiling detection for a seamless experience.
+
+Each player has their own private waypointsother players cannot use or break them. A clean in-game UI lets you view, teleport, rename, or delete your waypoints. Deleting a waypoint returns the block to your inventory.
+
+Core Features
+
+- Custom 3D waypoint block (blazemaster:wp) with a pedestal model
+
+- Smooth cinematic camera flight:
+
+- Ascend
+
+- Travel
+
+- Descend
+
+- Cross-dimension teleportation
+
+- Overworld
+
+- Nether
+
+- End
+
+- Automatic ceiling detection before takeoff
+
+- Private waypoints for every player
+
+- Complete owner protection
+
+- In-game waypoint list with one-click teleport
+
+- Rename or delete existing waypoints
+
+- Recover the waypoint block when deleting
+
+- Configurable maximum waypoints per player (default: 5)
+
+- Crafting recipe:
+
+- 4 Iron Ingots
+
+- 4 Diamonds
+
+- 1 Compass
+
+- Lightweight and dependency-free
+
+Player Protection
+
+Every waypoint belongs exclusively to its owner.
+
+The system guarantees:
+
+- Only the owner can interact with their waypoint block.
+
+- Only the owner can break their waypoint block.
+
+- Other players receive a clear message when attempting to access someone else's waypoint.
+
+- All waypoint data is stored using Dynamic Properties, ensuring it persists through world reloads.
+
+Requirements
+
+- Minecraft Bedrock Edition (1.20+ recommended)
+
+- Script API enabled
+
+- Resource Pack (required for the custom block model and UI)
+
+Installation
+
+- Download the .mcaddon file.
+
+- Import it into Minecraft Bedrock.
+
+- Apply both the Behavior Pack and Resource Pack to your world.
+
+- Enable Script API / Beta APIs in the world settings.
+
+- Enable Cheats.
+
+- Craft or give yourself a blazemaster:wp block.
+
+- Place the block and interact with it to create your first waypoint.
+
+Use Cases
+
+- Fast travel between bases
+
+- Cinematic exploration
+
+- Multiplayer hub systems
+
+- Adventure map checkpoints
+
+- Survival quality-of-life without command blocks
+
+A polished, lightweight waypoint system built for Minecraft Bedrock Edition using the Script API.

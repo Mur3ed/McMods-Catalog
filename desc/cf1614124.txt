@@ -1,0 +1,27 @@
+More Server Commands by Frost Studios
+
+Essential server commands for Minecraft Bedrock: no cheats needed, nothing to set up.
+
+Commands
+
+- /spawn: teleport to the server spawn
+
+- /setspawn: set the spawn point (operators)
+
+- /rtp: random teleport to a safe spot in the Overworld
+
+- /tpa <player>: ask to teleport to a friend
+
+- /tpaccept and /tpdeny: accept or decline teleport requests
+
+- /config: settings menu (operators)
+
+Features
+
+- Combat timer: getting hit puts you in combat, so you can't teleport away mid-fight
+
+- Teleport countdown: a short countdown before every teleport, which cancels if you move or get hit
+
+- Safe RTP: loads the area before you arrive, so you never land in water or lava
+
+- Easy settings: change RTP distance, cooldowns, timers and more from an in-game menu

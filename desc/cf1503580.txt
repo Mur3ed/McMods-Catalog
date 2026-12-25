@@ -1,0 +1,77 @@
+Endra PvP: Superior Vanilla Knockback
+
+Endra PvP is a lightweight, high-performance Bedrock Behavior Pack engineered to bring consistant, responsive, Hive and Zeqa-style PvP physics to your local worlds and servers.
+
+Key Features
+
+-
+
+Tuned Combo Physics: Perfectly calibrated horizontal and vertical knockback parameters give hits an authentic competitive feel, allowing for smooth tracking and fluid hit-selecting combos.
+
+-
+
+Dynamic Sprint Multiplier (W-Tap Simulation): Aggressive movement is naturally rewardedsprinting attacks deliver a scaled knockback bonus to encourage distance control and movement skill.
+
+-
+
+High-CPS Protection (Durability & Hunger Fix): Protects gear durability and prevents instant exhaustion/hunger drain during rapid click-spamming on targets.
+
+-
+
+Weakness KB Bug Protection: Suppresses broken engine-level knockback spikes caused by vanilla status effect calculations.
+
+-
+
+Pure Script Performance: Built natively using modern JavaScript Script API handlers for zero-delay hit registration and minimal performance overhead.
+
+Technical Details
+
+-
+
+Target Platform: Minecraft Bedrock Edition (Windows, Mobile, Console)
+
+-
+
+Minimum Engine Version: 1.21.0+
+
+-
+
+Required Experiments: Beta APIs (Must be enabled in world settings)
+
+Installation Guide
+
+-
+
+Download the .mcpack file.
+
+-
+
+Double-click or open the file to import it directly into Minecraft.
+
+-
+
+Attach the Endra PvP Behavior Pack under your World or Realm Settings.
+
+-
+
+CRITICAL STEP: Navigate to World Settings -> Experiments and toggle Beta APIs to ON.
+
+-
+
+Load into your world and enjoy superior PvP mechanics!
+
+Permissions & Credits
+
+-
+
+Creator: Ender / Endra (JolteonLive)
+
+-
+
+Usage: Free to use in personal worlds, dedicated servers, and showcase videos.
+
+-
+
+Distribution: If including this pack in a public modpack, map, or showcase, please provide creator credit and a direct link back to this official page.
+
+Check out Ariolu.com for more stuff I make!

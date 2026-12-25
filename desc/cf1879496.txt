@@ -1,0 +1,51 @@
+Petting Animals
+
+Befriend Minecraft animals with a Petting Glove. Pet cats, wolves, pandas, and more to raise their friendship through three heart levels, give them names, and receive thank-you gifts.
+
+Features
+
+- Petting Glove item that never breaks and never damages animals
+
+- Pet animals by tapping, right-clicking, aiming, or tapping the screen
+
+- Sneak + glove opens the Petting Menu: Pet, Rename, Close
+
+- Three heart levels: Friend (rename up to 24 characters), Gift-Giver (gift every 10 minutes), Best Friend (gift every 5 minutes + nearby regeneration)
+
+- Friendship increases once per Minecraft day; unpetted days decay one heart down to 0
+
+- Each species has its own thank-you gifts
+
+- 24 supported animals: cat, wolf, cow, sheep, pig, chicken, rabbit, fox, horse, donkey, mule, llama, goat, parrot, panda, polar bear, bee, turtle, camel, armadillo, frog, axolotl, ocelot, sniffer
+
+- Displays automatically in Japanese or English based on the player's client language
+
+- Hearts, names, gift cooldowns, and last petted day are saved per animal
+
+How to use
+
+- Craft the Petting Glove with 4 Leather and 1 Pink Dye, or take it from the creative inventory.
+
+- Hold the glove and tap / right-click an animal, or tap the screen while aiming at it to pet it.
+
+- Sneak while using the glove on an animal to open the Petting Menu and rename it.
+
+- Keep petting once a day to reach 3 and unlock gifts and regeneration.
+
+Recipe
+L
+L D L
+L
+L = Leather x4, D = Pink Dye x1
+
+Notes
+
+- Requires Minecraft Bedrock 1.26.70 or newer. No experimental toggles required.
+
+- To advance the day for testing, use /time add 24000 with cheats enabled.
+
+- No photos or images are saved.
+
+License
+
+MIT

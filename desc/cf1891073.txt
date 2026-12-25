@@ -1,0 +1,147 @@
+Automatic Ore Generator Minecraft Bedrock
+
+Automatic Ore Generator is an add-on that introduces an automatic mining machine to Minecraft Bedrock, allowing players to generate valuable resources without mining, breaking blocks, or consuming fuel.
+
+The generator features a custom 3D model, pixelated textures, an automatic storage system, and speed upgrades using vanilla Minecraft pickaxes.
+
+Main Features
+
+- Unlimited ore generation.
+
+- Custom 3D model and textures.
+
+- Automatic production without fuel.
+
+- Automatic storage using single or double chests.
+
+- Seven production speed levels.
+
+- Pickaxe-based upgrades.
+
+- Dimension-specific resources.
+
+- Resource rarity system.
+
+- Craftable in Survival Mode.
+
+Crafting Recipe
+
+Use a crafting table and arrange the following materials:
+
+Iron IngotIron IngotIron Ingot
+
+RedstoneFurnaceRedstone
+
+Iron IngotHopperIron Ingot
+
+Required materials:
+
+- 5 Iron Ingots
+
+- 2 Redstone Dust
+
+- 1 Furnace
+
+- 1 Hopper
+
+How to Use
+
+- Craft the Ore Generator.
+
+- Place it on the ground.
+
+- The generator will automatically start producing resources.
+
+- Place a chest directly above the generator to automatically collect resources.
+
+- Use pickaxes to upgrade its production speed.
+
+Without a chest, resources will spawn above the generator. If the chest is full, production will wait until inventory space becomes available.
+
+Available Resources
+
+Overworld
+
+ResourceGeneration Chance
+
+Raw Copper22%
+
+Coal22%
+
+Raw Iron20%
+
+Redstone Dust12%
+
+Lapis Lazuli8%
+
+Raw Gold8%
+
+Diamond5%
+
+Emerald3%
+
+Nether
+
+ResourceGeneration Chance
+
+Nether Quartz60%
+
+Gold Nugget37%
+
+Ancient Debris3%
+
+Resources are randomly generated based on their respective probabilities.
+
+Upgrade System
+
+To upgrade your generator, simply interact with it while holding a pickaxe. Higher-tier pickaxes significantly increase production speed.
+
+Upgrade LevelTime per ResourceResources per Hour*
+
+Default5 seconds720
+
+Wooden4.5 seconds800
+
+Stone4 seconds900
+
+Iron3.5 seconds1,028
+
+Golden3 seconds1,200
+
+Diamond2 seconds1,800
+
+Netherite1 second3,600
+
+Estimated production assumes continuous operation in a loaded area without interruptions.
+
+The pickaxe is consumed when applying an upgrade in Survival Mode. You do not need to unlock previous tiers before applying a higher-level upgrade.
+
+Command
+
+You can obtain the Ore Generator using the following command:
+/give @s fredsf:fornalha_industrial
+How to Install
+
+- Download the .mcaddon file.
+
+- Open the downloaded file with Minecraft Bedrock.
+
+- Activate both the Behavior Pack and Resource Pack in your world settings.
+
+- Enter your world and enjoy the add-on!
+
+Supported Platforms
+
+Developed for Minecraft Bedrock Edition, including Windows, Android, and iOS devices that support add-ons.
+
+Credits
+
+Developed by Fredsf.
+
+Subscribe to my YouTube channel for more Minecraft add-ons, tutorials, updates, and gameplay content!
+
+YouTube: https://www.youtube.com/@oFredsf
+
+If you encounter any bugs or have suggestions for future updates, feel free to leave your feedback in the CurseForge comments section.
+
+Enjoy automatic mining and take your Minecraft survival experience to the next level!

@@ -1,0 +1,67 @@
+About
+
+Break one log with an axe to fell up to 64 connected logs. Sneak to cut just one, or use /treecap to allow any item or an empty hand.
+
+Your choice saves automatically for this world. Tools wear down as you chop, Unbreaking still applies and leaves decay naturally.
+
+Features
+
+- Whole-tree chopping break one log with an axe to fell up to 64 connected logs of the same wood family.
+
+- Build protection matching leaves or Nether wart blocks must be nearby, helping prevent accidental destruction of log-only structures.
+
+- Tool wear additional logs consume tool durability, with Unbreaking support. Swords use two durability points per extra log; other items with durability use one. Unbreakable items are respected.
+
+- Precision override sneak while chopping to break only the selected block.
+
+- Broad tree support works with oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak, poplar, crimson, and warped trees, including stripped variants.
+
+- Natural leaf decay only logs are removed; leaves and their drops continue to use normal Minecraft behavior.
+
+- Personal settings every player can choose axes only or any item and empty hand. Settings save automatically and persist after reconnecting. No operator permissions or cheats are needed.
+
+- Lightweight no recurring world scans or custom items.
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate both the Tree Capitator Lite Behavior Pack and Resource Pack for your world.
+
+- Break a tree log with an axe while standing normally.
+
+- Open /treecap or /tc to choose Axes only (default) or Any item or empty hand. Your choice applies only to you in this world and saves automatically.
+
+- Sneak while chopping whenever you want normal single-block breaking in either mode.
+
+Notes
+
+- The add-on searches upward from the chopped block and removes no more than 64 logs per tree.
+
+- Extremely large trees whose canopy is beyond the search limit may be left unchanged as a safety measure.
+
+- Wooden structures without nearby matching leaves are not treated as trees.
+
+- Creative mode removes the connected logs without spawning drops or damaging the held item.
+
+- Empty hands and items without durability can fell trees without a tool cost when the any-item mode is enabled.
+
+- Nearby decorative leaves can also satisfy the canopy check. Sneak when working on wooden builds near trees.
+
+- No experimental toggles are required.
+
+Related add-on
+
+You can track your axes remaining durability with Durability HUD Viewer.
+
+Languages
+
+The /treecap menu, chopping modes, tool wear tips and save messages are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French, German, Italian, Polish, Japanese and Korean.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.60 or newer
+
+- Tree Capitator Lite Behavior Pack and included Resource Pack must be active
+
+- No external add-on dependencies required

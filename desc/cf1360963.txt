@@ -1,0 +1,107 @@
+HallesMonsters Camile & Pirarem
+
+A compact but ferocious Bedrock behavior pack that adds two new creatures the gentle Camile and the dangerous Pirarem (plus a stronger pirarem.v2). New spawn rules, custom loot, and distinct AI/behaviour profiles make biomes feel alive (designed around format_version: 1.16.100).
+
+Overview
+
+HallesMonsters introduces creatures with clear roles in the ecosystem: Camile a calm, immobile animal that adds atmosphere and special drops; and Pirarem (two variants) hostile swamp-dwelling predators that hunt players and farm animals. Both come with spawn rules, loot tables, and tailored behaviors to slot smoothly into survival worlds.
+
+Key Features
+
+- Two new entities: hallesmonsters:camile, hallesmonsters:pirarem and hallesmonsters:pirarem.v2.
+
+- Distinct behaviors: Camile is immobile and sociable. Pirarem is a mobile melee predator with climbing, pathfinding and target selection.
+
+- Custom loot: Camile drops glowstone dust and other items; Pirarem drops gold nuggets and prismarine shards.
+
+- Spawn rules: Biome-filtered spawns with density and herd controls.
+
+- Two difficulty flavors: A standard pirarem and a stronger pirarem.v2 to add variety.
+
+- Easy integration: Pure JSON behavior pack assets drop them into your world and enable the pack.
+
+Entities & Stats
+
+Camile hallesmonsters:camile
+
+- Health: 30 (max 30)
+
+- Behavior: Immobile, looks at player
+
+- Resilience: Knockback Resistance 1.0
+
+- Loot table: loot_tables/entities/camile.json
+
+- Spawns: Forest, Meadow, etc.
+
+Pirarem hallesmonsters:pirarem
+
+- Health: 30 (max 30)
+
+- Damage: 5
+
+- Movement: 0.25, Can Climb
+
+- AI: Melee, targets players/animals
+
+- Loot table: loot_tables/entities/pirarem.json
+
+- Spawns: Swamp biomes
+
+Pirarem.v2 hallesmonsters:pirarem.v2
+
+- Health: 30 (max 30)
+
+- Damage: 8 (stronger)
+
+- Attack: Slower, harder hitting
+
+- Loot: loot_tables/entities/pirarem.v2.json
+
+- Spawns: Rarer in swamps
+
+Spawn & Loot Details
+
+- Camile: Spawns in peaceful biomes like flower_forest and meadow with a low herd size.
+
+- Pirarem: Both variants spawn in swamp biomes, with the v2 being rarer.
+
+- Loot: Drops are conditional on being killed by a player, with chances scaling with the Looting enchantment.
+
+Behavior & AI Notes
+
+- Camile: A passive, ambient creature. Great for adding life to forests.
+
+- Pirarem family: Actively hunts players and farm animals. Can open doors.
+
+Technical Implementation
+
+- Format Version: Built on 1.16.100 for wide compatibility.
+
+- No scripts required: Easy to read, modify, and extend via JSON files.
+
+Future Roadmap
+
+This pack is actively developed. Future updates are planned to introduce new content to expand the world, including:
+
+- More unique monsters with custom AI and loot tables.
+
+- New sets of functional armor with special properties.
+
+- A variety of powerful weapons to craft and discover.
+
+Installation & Troubleshooting
+
+- Install the Behavior Pack and enable it for your world. If entities do not spawn, restart the world to apply spawn rules.
+
+- Verify loot table paths in the entity JSON files if you encounter issues with drops.
+
+Compatibility
+
+Compatible with most modern Bedrock builds that support the format_version: 1.16.100. Always test in a copy of your world first.
+
+Made with by Halles
+
+HallesMonsters adds ambient and hostile mobs for richer biomes.
+
+Download MCPEDL / CurseForge

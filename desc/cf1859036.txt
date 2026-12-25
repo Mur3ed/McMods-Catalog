@@ -1,0 +1,41 @@
+Tree Physics
+
+Say goodbye to floating treetops! Tree Physics brings realistic lumberjack physics into your Survival worldchop just the bottom log of any tree, and the entire trunk and canopy will realistically tilt, fall sideways onto the ground with wood-cracking sound effects, and break down into ready-to-collect logs!
+
+Key Features
+
+One-Chop Realistic Felling:
+
+Break the bottom log of a tree, and the script automatically detects the connected trunk and leaves above it.
+
+Instead of vanishing instantly or floating in mid-air, the whole tree physically leans away from you step by step until it crashes onto the ground!
+
+Automatic Wood Collection:
+
+As soon as the falling tree hits the ground, it shatters with dust particles and impact sounds, dropping every single log neatly on the ground so you can collect all your wood in seconds.
+
+Supports All Tree Types:
+
+Works seamlessly with Oak, Birch, Spruce, Jungle, Acacia, Dark Oak, Mangrove, Cherry, and Pale Oak trees.
+
+Smart Forest Protection:
+
+Precision leaf detection ensures only the chopped tree falls down without accidentally pulling down neighboring trees in dense forests.
+
+100% Achievement Friendly:
+
+Built exclusively with stable Script APIs (@minecraft/server). No Beta APIs or experimental toggles requiredyour Survival achievements stay completely unlocked!
+
+How to Use
+
+1. Activate the Tree Physics Behavior Pack in your world settings.
+
+2. Walk up to any tree in Survival mode and break its bottom log block.
+
+3. Step back, watch the tree tip over and fall to the ground, and gather all your dropped logs!
+
+Compatibility & Requirements
+
+Experiments Needed: None (Do NOT enable Beta APIs or Cheats if you want to keep earning achievements).
+
+Multiplayer & Realms Ready: Works smoothly in singleplayer worlds, LAN games, and Realms without lag.

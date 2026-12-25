@@ -1,0 +1,81 @@
+Odyssey NPCs The Ultimate NPC & Server Framework
+
+Tired of broken NPC add-ons that require unstable Beta APIs, endless command lines, or crash your world upon every game update?
+
+Welcome to Odyssey NPCs a standalone NPC framework built from scratch for Minecraft Bedrock Edition. It requires ZERO Beta APIs and ZERO commands. Everything is managed through intuitive, performance-optimized UI menus.
+
+Whether you are creating an immersive RPG adventure map, managing a multiplayer server, building cinematic scenes, or looking for loyal companions in your survival world, Odyssey NPCs gives you complete control over your NPCs.
+
+What's New in v1.2.2 The NPC Testing & Interaction Update
+
+This update introduces a new Test Mode, allowing NPC owners and whitelisted players to experience their own NPCs just like regular players. It also improves NPC interaction routing and fixes visual issues in the NPC Interaction menu.
+
+NPC Test Mode
+
+Creating quests, shops, and dialogues is only part of building an NPC experience. Now you can test your creations directly without needing another player.
+
+NPC owners and whitelisted players can activate Test Mode to interact with their own NPCs as regular players.
+
+- Quest Testing: Open your NPC's quest list, accept quests, complete objectives, and claim actual rewards.
+
+- Shop Testing: Browse your NPC's shop, purchase products, and receive items through the normal trading system.
+
+- Dialogue Preview: View existing NPC dialogues exactly as regular players see them.
+
+- Owner & Whitelist Support: Both NPC owners and authorized whitelist members can use Test Mode.
+
+- Session-Based Access: Test Mode is isolated per player and NPC. It does not affect other players or other NPCs.
+
+- Automatic Reset: Test Mode automatically resets when a player leaves the world.
+
+Test Mode uses the existing Quest, Shop, and Dialogue systems rather than separate preview or simulation systems.
+
+Improved NPC Interaction System
+
+NPC interactions have been refined to make accessing different features more consistent.
+
+- Improved Empty-Hand Interaction: Right-clicking an NPC with an empty hand now opens the NPC's main interaction menu instead of automatically opening its dialogue.
+
+- Dedicated Dialogue Access: Dialogues can now be accessed through the dedicated Dialogue option.
+
+- Preserved Special Interactions: Existing armor equipment, special item interactions, Admin Wand, NPC Contract, and sneak interactions remain supported.
+
+NPC Interaction Menu Visual Improvements
+
+The NPC Interaction menu has received several visual fixes.
+
+- Improved Shop Icon: Replaced the broken Shop icon with a proper Minecraft-style emerald icon.
+
+- Better Text Readability: Improved the visibility of Quest, Shop, and Dialogue button labels, making them readable without hovering over them.
+
+Core Features
+
+Advanced AI & Behaviors
+
+- Follow, Wait, & Roam: Command your NPCs to follow you, remain at a location, or freely explore the environment.
+
+- Smart Teleportation: If an NPC in follow mode falls too far behind, it can automatically teleport to your position.
+
+Quick-Guard Combat System
+
+- Reflexive Defense: Toggle combat mode instantly by Sneaking + Right-Clicking your NPC (restricted to Owners and Whitelisted players).
+
+- Smart Target Filtering: NPCs can defend you against hostile threats while strategically ignoring world-destructive entities such as Creepers, Wardens, and the Wither.
+
+- Aggressive Mode: Turn NPCs into combatants or base guardians that can target survival players.
+
+- Visible Combat Animations: NPCs perform melee swing animations during supported scripted attacks.
+
+Advanced Ranged Combat
+
+- Equip an NPC with a bow and arrows through its inventory.
+
+- NPCs can use ranged combat while in supported combat modes.
+
+- When enemies get too close, the AI can dynamically switch between ranged and melee combat.
+
+Deep Equipment & Durability
+
+- Full Gear Customization: Equip helmets, chestplates, leggings, boots, main-hand items, and off-hand items.
+
+- 

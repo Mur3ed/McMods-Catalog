@@ -1,0 +1,51 @@
+Changelog Stamina Bar 1.15.0
+
+- Sprinting on the ground costs 12% less stamina after 2.5 seconds and 25% less after 5 seconds.
+
+- At 30% stamina or less, sneak in place for 2 seconds to restore an extra 20% of your maximum stamina. Second Wind recharges in 60 seconds.
+
+- Use /stamina:pace to check or toggle these mechanics. Use /stamina:status to check your stamina.
+
+- Supports Minecraft Bedrock 1.21.120 through 26.71 with stable Script API 2.1.0.
+
+Stamina Bar
+
+Track stamina as you sprint, swim fast and jump in Minecraft Bedrock. A pixel meter shows how much you have left and refills while you catch your breath.
+
+Movement and recovery
+
+- Sprinting. The meter drains as you sprint across land.
+
+- Fast swimming. Swimming quickly also spends stamina.
+
+- Jumping. A jump spends stamina when you take off.
+
+- Resting. Stop and stand still to let the meter fill. When stamina runs out, exhaustion briefly slows movement. Rest before taking another sprint.
+
+Pace and Second Wind
+
+Pace reduces the cost of continuous grounded sprinting after 2.5 and 5 seconds. When stamina is at or below 30%, crouch still for two seconds to trigger Second Wind and restore 20% of maximum stamina. Second Wind has a 60-second cooldown.
+
+The Full edition adds walking recovery, food effects, armor weight, optional survival links and the /stamina:ui layout menu.
+
+Pixel HUD
+
+The Modern meter shows sprinting, low stamina and exhaustion during play. Stamina is tracked per player in Survival and Adventure. Creative and Spectator stay outside stamina rules.
+
+Gameplay video
+
+Installation and compatibility
+
+- Download the .mcaddon from the Files tab and open it in Minecraft.
+
+- Enable the matching Behavior Pack and Resource Pack in your world.
+
+- Enter Survival, sprint until the meter drops, then stand still to see it refill.
+
+Requires Minecraft Bedrock 1.21.120 through 26.71 and the stable @minecraft/server 2.1.0 API. The resource pack supports Vibrant Visuals. Other resource packs that edit hud_screen.json may affect the HUD layout.
+
+Official website TDGL
+
+Download on CurseForge: Lite
+
+Stamina Bar Lite uses the Modern HUD and recovers stamina while standing still. Enable only one Stamina Bar edition at a time.

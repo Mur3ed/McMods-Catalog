@@ -1,0 +1,101 @@
+Right Click Harvest & Auto Replant [Auto-Magnet & Fortune]
+
+Tired of the tedious grind of breaking and manually replanting crops one by one? Right Click Harvest & Auto Replant is the ultimate Quality-of-Life (QoL) utility addon built specifically for Minecraft Bedrock Edition (MCPE / Windows 10 / Console)!
+
+Harvest your fully mature crops with a single tap or right-click. The addon instantly replants a seed in place, scales bonus drops using your tool's Fortune enchantment, and teleports everything straight into your inventorypreventing ground entity lag entirely.
+
+Key Features
+
+- One-Tap / Right-Click Harvest: Instantly harvest ripe crops without breaking your farmland or resetting tilled soil to plain dirt.
+
+- Smart Auto-Replant: Automatically consumes 1 seed/crop from the harvest to re-seed Stage 0 crops instantly.
+
+- Full Fortune Enchantment Support: Hold any tool enchanted with Fortune I, II, or III in your main hand to boost your crop yields and seed drops!
+
+- Direct-to-Inventory (Auto-Magnet): Harvested items go directly into your inventory. Zero dropped entities floating around means 0% FPS drop or farm lag.
+
+- Full Inventory Safety: If your inventory runs completely full, leftover items safely spawn at your feet instead of disappearing.
+
+- Accidental Harvest Protection: Immature (growing) crops are completely protected from accidental tapping.
+
+- Sneak-to-Clear Field: Crouch (Sneak) to break crops and farmland normally whenever you want to redesign your farm.
+
+- Realm & Dedicated Server Ready: Fully optimized using Minecraft's modern @minecraft/server Script API.
+
+Supported Crops & Drop Mechanics
+
+Wheat
+
+- Farm Action: Automatically replants 1 Seed (Stage 0)
+
+- Direct Drops: 1x Wheat + (0 to 3 + Fortune seeds into inventory)
+
+- Fortune Boost: Grants bonus seeds based on Fortune level
+
+- Required Age: Fully mature (Growth 7)
+
+Carrots
+
+- Farm Action: Automatically replants 1 Carrot (Stage 0)
+
+- Direct Drops: 1 to 4 + Fortune Carrots into inventory
+
+- Fortune Boost: Up to +3 extra carrots with Fortune III
+
+- Required Age: Fully mature (Growth 7)
+
+Potatoes
+
+- Farm Action: Automatically replants 1 Potato (Stage 0)
+
+- Direct Drops: 1 to 4 + Fortune Potatoes (2% chance for Poisonous Potato)
+
+- Fortune Boost: Up to +3 extra potatoes with Fortune III
+
+- Required Age: Fully mature (Growth 7)
+
+Beetroot
+
+- Farm Action: Automatically replants 1 Seed (Stage 0)
+
+- Direct Drops: 1x Beetroot + (0 to 3 + Fortune seeds into inventory)
+
+- Fortune Boost: Grants bonus seeds based on Fortune level
+
+- Required Age: Fully mature (Growth 7)
+
+Nether Wart
+
+- Farm Action: Automatically replants 1 Nether Wart (Stage 0)
+
+- Direct Drops: 1 to 3 + Fortune Nether Warts into inventory
+
+- Fortune Boost: Up to +3 extra Nether Warts with Fortune III
+
+- Required Age: Fully mature (Age 3)
+
+How to Use in Game
+
+- Mobile (Touch / Pocket Edition): Tap once on any fully grown crop.
+
+- PC (Keyboard & Mouse): Right-click on any fully grown crop.
+
+- Controller / Console: Press the Interact Button (LT / L2 / ZL).
+
+- Fortune Bonus: Hold a Fortune-enchanted tool (Hoe, Pickaxe, etc.) in your main hand while harvesting to trigger extra drops!
+
+Required World Settings
+
+To run this addon properly, enable the following in your World Settings:
+
+- Behavior Packs -> Activate Right Click Harvest & Auto Replant.
+
+- Experiments -> Enable Beta APIs (Required for Script API).
+
+Creator Credits & Terms of Use
+
+- Created by: PlayZerMc(PawanBhai333519)
+
+- Showcase & Reviews: You are welcome to showcase this addon in your videos or streams. Please link directly to the official download page.
+
+- Redistribution: Re-uploading or modifying this pack on third-party apps/sites without permission is strictly prohibited.

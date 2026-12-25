@@ -1,0 +1,37 @@
+This addon adds a shotgun and some shotgun shells, allowing players to craft ammunition according to their needs.(Compatible with other addons)
+
+To enable this addon's functionality. turn on Beta APIs experiments.
+
+How to use:
+
+(Obtain gunpowder and copper ingots to unlock corresponding recipes)
+
+1.Craft a shotgun at the crafting-table.
+
+2.Craft shotgun shells and primers at the crafting-table, then assemble them into usable ammounprimed shells can also be dyed for customization.
+
+3.Loading propellants(gunpowder) and projectiles
+
+A single shotgun shell takes up 31 slots and accepts custom loads. The gunpowder affects the projectile's muzzle velocity, while the pellets determine damage and on-hit effects.
+
+4.Loading & Firing:
+
+Load prepared shells into the shotgun. The shotgun has a 64-slot capacityholding at least 2 shellsand fires in semi-auto mode. Aim and shoot; sneaking reduces pellet spread.
+
+Fired shells return unprimed casings for reloading, or rarely, damaged casings. Damaged casings can be smelted to recover materials.
+
+Projectile Data
+
+1 Projectile damage scales with velocity!!!
+
+The damage values listed are per unit of velocity.
+
+2 All pellets ignore invulnerability frames!!!
+
+Every pellet that hits a single entity simultaneously will deal full damage (no damage cooldown).
+
+3 Bleeding (Wither Effect):
+
+The higher the damage taken per tick, the longer the effect lasts.
+
+This project is licensed under the CC-BY-NC 4.0 license.

@@ -1,0 +1,239 @@
+DPG Lifesteal Complete Lifesteal SMP Add-on
+
+Created by DPGCore | Minecraft Bedrock Edition
+
+Description
+
+Bring the ultimate Lifesteal SMP experience to Minecraft Bedrock Edition with DPG Lifesteal, inspired by popular Java Edition Lifesteal plugins.
+
+Fight other players, steal their hearts, increase your maximum health, and become the strongest player on the server. Every PvP battle matters! Defeat opponents to gain hearts, but be careful losing a battle means losing a heart.
+
+DPG Lifesteal includes a complete heart transfer system, custom heart items, elimination mechanics, combat tracking, leaderboards, player statistics, crafting recipes, and a professional admin panel.
+
+Features
+
+Heart Stealing System
+
+- Start with 10 hearts by default.
+
+- Gain 1 heart when eliminating another player.
+
+- Lose 1 heart when defeated in PvP.
+
+- Actual player maximum health synchronization.
+
+- Configurable starting, minimum, and maximum hearts.
+
+- Custom heart transfer messages and effects.
+
+Elimination System
+
+- Configurable minimum heart limit.
+
+- Multiple elimination modes.
+
+- Spectator mode support where available.
+
+- Temporary player lockout option.
+
+- Admin revival system.
+
+- No permanent ban by default.
+
+DPG Heart Item
+
+- Custom "dpg:heart" item.
+
+- Neon red heart design.
+
+- Use the item to gain an additional heart.
+
+- Increases maximum health.
+
+- Configurable maximum heart limit.
+
+- Custom crafting recipe.
+
+- Admin heart rewards.
+
+Combat System
+
+- Combat-tag tracking.
+
+- Configurable 15-second combat timer.
+
+- Actionbar combat status.
+
+- PvP heart transfer system.
+
+- Configurable combat logout penalties.
+
+- Anti-exploit protection against duplicate heart rewards.
+
+Player Statistics
+
+Track:
+
+- Total Player Kills.
+
+- Total Player Deaths.
+
+- Hearts Gained.
+
+- Hearts Lost.
+
+- Current Hearts.
+
+- Highest Heart Count.
+
+- Kill Streak.
+
+- Best Kill Streak.
+
+- K/D Ratio.
+
+Leaderboard
+
+View the Top 10 Lifesteal players.
+
+Leaderboard categories:
+
+- Most Hearts.
+
+- Most Kills.
+
+- Highest Kill Streak.
+
+DPG Lifesteal GUI
+
+Access all major features through one centralized menu.
+
+Main menu:
+
+- My Hearts.
+
+- Heart Item.
+
+- Lifesteal Statistics.
+
+- Top Players.
+
+- Heart Settings.
+
+- Help & Commands.
+
+- Admin Panel.
+
+GUI design:
+
+- Neon red, black, purple, and cyan theme.
+
+- Custom DPG Lifesteal logo.
+
+- Heart-themed interface.
+
+- Mobile-friendly menus.
+
+- Simple navigation.
+
+Admin Panel
+
+Available to Operators and players with the "dpg_lifesteal_admin" tag.
+
+Admin features:
+
+- View online players.
+
+- Set player hearts.
+
+- Add or remove hearts.
+
+- Revive eliminated players.
+
+- Reset player statistics.
+
+- View combat status.
+
+- Enable or disable Lifesteal.
+
+- Configure heart limits.
+
+- Manage elimination modes.
+
+- Configure combat logout penalties.
+
+Persistent Data
+
+- Save player hearts and maximum health settings.
+
+- Save kills, deaths, and statistics.
+
+- Save elimination status.
+
+- Save player data across world restarts and reconnects.
+
+Configuration
+
+Customize the add-on through "config.js".
+
+Available settings include:
+
+- Starting Hearts.
+
+- Minimum Hearts.
+
+- Maximum Hearts.
+
+- Hearts per Kill.
+
+- Hearts Lost per Death.
+
+- Combat Timer.
+
+- Heart Item.
+
+- Crafting Recipe.
+
+- Elimination Mode.
+
+- Environmental Death Rules.
+
+- Admin Tag.
+
+- Leaderboard Settings.
+
+Commands
+
+Player Commands
+
+- "/dpg:lifesteal" Open the main menu.
+
+- "/lifesteal" Open the main menu.
+
+- "/dpg:hearts" View your heart count.
+
+- "/dpg:hearttop" View the leaderboard.
+
+- "/dpg:lifestealhelp" View help.
+
+Admin Commands
+
+- "/dpg:lifestealadmin" Open the Admin Panel.
+
+- "/dpg:lifesteal sethearts <player> <amount>" Set hearts.
+
+- "/dpg:lifesteal addhearts <player> <amount>" Add hearts.
+
+- "/dpg:lifesteal removehearts <player> <amount>" Remove hearts.
+
+- "/dpg:lifesteal revive <player>" Revive a player.
+
+- "/dpg:lifesteal resetstats <player>" Reset statistics.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.100+.
+
+- Behavior Pack and Resource Pack enabled.
+
+- No experimental features

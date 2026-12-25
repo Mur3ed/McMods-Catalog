@@ -1,0 +1,35 @@
+Treasure Trees Loot in the Trunk
+
+Some trees are hiding something. With Treasure Trees, about 12 in 100 natural trees hide a loot chest inside the trunk break a log and the chest appears, filled with loot to match its tier.
+
+Features
+
+- Four chest tiers Common, Rare, Epic and Legendary, each with its own loot pool, from bread and iron up to enchanted netherite gear with names like Heartwood Edge, Rootbreaker, Timberfall, Barkskin Plate, Canopy Crown, Rootwalkers, Windleaf Bow and Seedwing, plus enchanted golden apples and netherite ingots.
+
+- Only natural trees count a tree needs natural leaves, so logs you placed for houses and fences never turn into chests. Saplings you plant grow natural leaves and do count.
+
+- Fair and safe each tree column can hide only one chest, and a chest is never placed on a log you already broke. Works in survival; creative mode is off by default.
+
+- Legendary finds are announced when someone finds a Legendary chest, the whole world hears about it.
+
+- Commands type /senjacraft:treasuretrees for the odds and how many chests you have found. Operators can preview any tier with /senjacraft:treasuretreeschest and tune chance, tier odds, the natural-leaves rule, creative mode and announcements in game with /senjacraft:treasuretreesconfig; settings are saved in the world.
+
+- Achievement-friendly stable Script API only, no Beta APIs, no experimental toggles and no cheats required.
+
+How to use
+
+- Import Treasure_Trees_v1.0.0.mcaddon and activate both packs in your world.
+
+- Chop natural trees as normal some trunks hide a chest.
+
+- Type /senjacraft:treasuretrees at any time to see the odds and your finds.
+
+Requirements
+
+- Minecraft Bedrock 26.50 / 26.60
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json.
+
+Not affiliated with Mojang or Microsoft.

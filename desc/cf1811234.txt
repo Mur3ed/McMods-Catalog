@@ -1,0 +1,43 @@
+Vibrant Visuals: Nuclear FPS v3.2 (All-In-One Optimizer)
+
+Vibrant Visuals: Nuclear FPS pushes Minecraft Bedrock's rendering pipeline to the lowest possible GPU, CPU, RAM, and thermal overhead, working with BOTH Vibrant Visuals and Classic/Fancy graphics, with zero RenderDragon patches, third-party loaders, or experimental toggles.
+
+Designed to eliminate thermal throttling, battery drain, and chunk-generation freezes on fanless devices (tablets, phones, low RAM devices, and thin laptops), v3.2 combines entity distance culling, passive-animal attachable stripping, all-biome fog optimizations, audio culling, optimized block animations, and built-in PvP/survival QoL visuals in one vanilla patchless Resource Pack.
+
+---
+
+Key Optimizations (Works With OR Without Vibrant Visuals)
+116-Controller Entity & Attachable Culling: Injects smart distance culling across 116 entity render controllers (dropped items, XP orbs, boats, minecarts, armor stands, and passive mobs) and disables unused attachable checks on 21 passive animal typesboosting FPS in bases, farms, and servers while keeping hostile mobs visible in combat.
+Low-RAM Chunk-Generation & Audio Fix: Minifies all pack JSONs, deduplicates subpack fogs, and caps 26 repetitive farm and weather audio definitions (cows, chickens, villagers, flowing water, rain, and XP orbs) to 16 blocks to stop chunk-border and farm stutters on low-RAM devices.
+All-Biome Volumetric Fog Optimization: Strips heavy 3D ray-marched volumetric fog across all 80 vanilla biomes (Overworld, Pale Garden, Cherry Grove, Deep Dark, Caves, Oceans, Nether, End, etc.) while preserving clean distance fog colors.
+Optimized Block Animation Frame Rate: Halves animation tick rates across 83 animated block textures (water, lava, fire, portals, magma, lanterns, etc.), keeping blocks smoothly animated while cutting GPU texture uploads by 50%.
+192-File Particle & Weather Stripping: Trims 272 particle emitter fields across all 192 vanilla particle files and replaces heavy rain/snow sheets with sparse low-overdraw streaks.
+Zero Point-Light Shadows, SSR & Menu Blur: Disables torch/lantern point-light shadows, screen-space water reflections, underwater caustics, and chest/inventory background blur.
+
+---
+
+Built-In PvP & Survival QoL Visuals
+Low Fire & Soul Fire: Cuts first-person fire height by 25% so burning never blocks your screen in PvP or the Nether.
+Transparent Pumpkin Overlay: Replaces the blinding carved-pumpkin border with a subtle corner frame for Enderman fights.
+Clean Borderless Glass: Removes noisy diagonal pixel streaks inside vanilla glass blocks for cleaner builds.
+Low-Overdraw Enchantment Glint: Softens multi-pass glint glare on enchanted armor and tools in crowded bases and lobbies.
+
+---
+
+5 Built-In Modes (Tap the Gear Icon)
+Nuclear Floor (Max FPS & Zero Heat) [Default]: 512px single-cascade shadows (24-block cutoff), zero volumetrics, zero SSR, and full entity/audio culling for maximum FPS and the coolest device temperature.
+Java Fullbright (True Cave Vision): Patches global and all 14 per-biome lighting definitions with post-exposure shadow lift so dark caves and midnight mines are completely visible without torches.
+Clear Water & Lava (Crystal Vision): Removes water surface waves, glare, and murky underwater/lava fog haze for crystal-clear ocean and Nether exploration.
+Balanced Lite (Soft Shadows): 1024px single-cascade shadows (40-block cutoff) for cleaner sun and moon shadows with minimal extra GPU load.
+Crisp Contrast (PvP & Building): 1024px shadows (64-block cutoff) with tuned contrast and clarity for sharp block edges in combat and building.
+
+---
+
+Recommended Video Settings
+Graphics Mode: Vibrant Visuals (or Fancy/Simple if playing without VV)
+Upscaling: Bilinear (max FPS / lowest heat) or TAAU at 66%80%
+Shadow Quality: Low (or Medium if using Balanced Lite / Crisp Contrast)
+Reflections: Low / Off
+Volumetric Fog: Low / Off
+Point Light Shadows: Off
+Load Order: Place this pack at the very top of Global Resources

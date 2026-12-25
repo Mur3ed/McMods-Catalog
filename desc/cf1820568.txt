@@ -1,0 +1,25 @@
+Mirai is a heavily modified Vibrant Visual pipeline that rebuilds almost all of its materials for the RenderDragon engine, aiming for a realistic look and an atmospheric feel. It's also a reboot of the earlier Mirai shader, reimagined around realism. It brings cleaner screen-space reflections with more vertical tracing, semi-physical atmospheric scattering, realtime permeable volumetric cumulus clouds alongside high-altitude cirrus layers, rain ripples and reflective surfaces, projected water caustics, better Snell's window, and natural tonemapping.
+
+Compatibility
+
+- Works on Android, Windows and iOS
+
+- For Minecraft Bedrock release/stable only, not preview
+
+- Colored lighting (flood/static light) is supported when combined with the Vibrant Visual pack
+
+- If you combine Mirai with other packs (including Vibrant Visuals packs), place it on top of them
+
+Before you start
+
+Volumetric clouds is off by default and heavy. Set the upscaling resolution to 50% or below before enabling it!
+
+Installation guide: How to use RenderDragon shaders
+
+Full information, changelog and FAQ: bambosan.github.io/mirai
+
+License
+
+MIT License
+
+RenderDragon Materials are assets of Minecraft: Bedrock Edition. Minecraft is a trademark of Mojang. This pack is not affiliated with Mojang or Microsoft.

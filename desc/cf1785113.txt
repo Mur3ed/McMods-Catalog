@@ -1,0 +1,9 @@
+Hey everyone!
+
+I saw a guy on YouTube making a Java mod that filled in some of the building blocks Mojang had skipped. I liked the idea and wanted to do something similar for Bedrock. I added a few ideas of my own along the way. The faded coal bricks are one of my favorites. I just thought charcoal would look pretty cool as a building block.
+
+There are 246 blocks in the addon now. A lot of them are slabs, stairs, and walls for materials that were missing those shapes. There are also chiseled, cracked, and mossy bricks. I wanted them to look right next to the blocks theyre made from. You can make the stone variants in the stonecutter, too.
+
+I originally had sets for calcite, snow, and ice, but Mojang just showed their own versions in the previews, so I took mine out.
+
+Quick note. I had to write a lot of the behavior for walls, slabs, and stairs myself. Getting the walls to connect, the slabs to stack, and the stairs to turn corners took a lot of testing, even with AI helping. To me, it feels about as close to vanilla as anything Ive tried in a Bedrock addon.

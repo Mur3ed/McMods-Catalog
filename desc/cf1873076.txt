@@ -1,0 +1,27 @@
+Epic Sky Bosses - Bedrock
+
+Ten animated bosses and four sky creatures for Minecraft Bedrock, made to guard the Epic Sky Dungeons. Every boss has its own model, boss bar, attacks and a second phase.
+
+Features
+
+- 10 bosses with custom models, animations and glowing parts, such as Captain Squall and Thunder Warden.
+
+- 4 creatures: Sky Raider, Cloud Golem, Wind Wisp and Harpy.
+
+- Custom projectiles and effects with their own particles.
+
+- Summon them yourself (cheats on): /scriptevent nicktale_sky:boss list shows every id, and /scriptevent nicktale_sky:boss captain_squall spawns one. The creatures also work with /summon nicktale_sky:harpy and the like.
+
+- Works alone, or together with Epic Sky Dungeons (Structures), which places them inside the dungeons.
+
+Requirements
+
+Minecraft Bedrock 1.21.100 or newer. Add both the behavior pack and the resource pack to the world.
+
+Known notes
+
+- A harmless "boss_key has already been overridden" warning can appear if both add-ons are installed.
+
+- Bedrock effects are simpler than on the Java version.
+
+Also available for Java (Forge, NeoForge and Fabric). All Rights Reserved.

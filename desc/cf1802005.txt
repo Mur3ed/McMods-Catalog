@@ -1,0 +1,124 @@
+Wasteland Motors
+
+Survive the end of the world on four wheels.
+37 hand-built post-apocalyptic vehicles, a real driving system and a complete crafting tree. Everything works in survival, at the vanilla crafting table, with no experimental toggles.
+
+37 vehicles
+
+Every model, texture and animation is original: opening doors, turning steering wheel, spinning wheels, working suspension, gauges and emergency lights.
+
+- 7 vehicles with 3 armor levels each: 4x4 Jeep, 4x4 Pickup Truck, Police Car, Ambulance, Van, Sedan and Red Station Wagon. Bolt on an armor kit and watch it change: steel plates, window guards, mounted weapons.
+
+- Trucks, bikes and heavy machinery: Cargo Truck, Tanker Truck, Fire Truck, Troop Transport Truck, Dirt Bike, Custom Motorcycle and Excavator.
+
+New in 1.1.0: the Quad and the Sidecar Motorcycle. A two-seat off-road ATV with chunky tires and cargo racks, and a three-seat military sidecar rig with a canvas-covered tub and a spare wheel. Both come with all 8 paint jobs.
+
+Driving
+
+- Hotbar controls. Take the wheel and your hotbar becomes the dashboard: Engine, Headlights, Siren, Horn, Defense, Lock. Right-click to use. Your own items come back when you get out.
+
+- Chase camera and real handling. Acceleration, braking, drifting, slopes, suspension and crashes. Hit something too fast and your vehicle takes damage.
+
+- Dashboard. Speed, fuel and condition are shown in the action bar.
+
+- Seats. Click the door you want to sit behind. Up to 10 passengers.
+
+- Headlights that really light up the road at night.
+
+- Lock your vehicle: only you and your friends can get in.
+
+Action
+How
+
+Place a vehicle
+Right-click the ground with the vehicle item
+
+Get in
+Right-click a door
+
+Drive
+Move keys / joystick
+
+Use a control
+Select it in the hotbar and right-click (left trigger on a controller)
+
+Refuel
+Hold a jerrycan, engine off, right-click the vehicle
+
+Paint
+Hold a spray can and right-click the vehicle
+
+Armor up
+Hold an armor kit and right-click the vehicle
+
+Pick the vehicle up
+Sneak and right-click it twice with an empty hand
+
+Salvage a wreck
+Sneak and right-click the burnt wreck
+
+Fuel and battery
+
+- Vehicles burn fuel. Use the 3D jerrycan menu to pour fuel into the tank or siphon it out.
+
+- Leave the headlights on while parked and the battery dies. Craft a new one and fit it.
+
+Armor kits and weapons
+
+- Armor Kits I, II and III, from raider plates to a full fortress. Any higher kit fits directly.
+
+- Armored vehicles get a mounted machine gun (twin guns at level III), or a roof flamethrower on the pickup. Turn on Defense, select the fire slot and hold right-click.
+
+- Machine guns load 5.56 or 7.62 ammo from your inventory. The flamethrower burns the vehicle's fuel.
+
+- The armored Van deploys a shield dome and carries medkits.
+
+8 paint jobs
+
+Factory, Sand, Urban Grey, Raider Black, Raider Red, Steel Blue, Snow White and Forest Green spray cans.
+
+Crafting
+
+Everything is made at the vanilla crafting table from vanilla materials: iron, copper, coal or charcoal, kelp, clay, leather, string, glass and redstone.
+All recipes are in the recipe book from the start.
+
+Raw materials parts vehicle.
+
+- 60+ parts: steel sheets, tubes, springs, gears, pistons, engine blocks, engines (500 cc, inline-4, V8, diesel), gearboxes, radiators, wheels, chassis, seats, steering wheels, headlights, light bars, armor plates and more.
+
+- Vehicle recipe: cabin on top, wheels and engine in the middle, chassis at the bottom.
+
+- Armored versions: vehicle + armor kit.
+
+Vehicle
+Iron (approx.)
+
+Motorcycles / Quad / Sidecar
+22 26
+
+Cars
+33 36
+
+Jeep / Pickup
+37 40
+
+Van / Ambulance
+41 42
+
+Trucks
+45 48
+
+Excavator
+53
+
+Destruction
+
+At 0 HP a vehicle explodes, throws its doors and wheels, and leaves a burnt wreck. Salvage the wreck for scrap.
+
+Compatibility
+
+- Minecraft Bedrock 1.26.60 or newer. No experimental toggles.
+
+- Works with other add-ons: no UI or player overrides, and every ID uses its own namespace (bdv:).
+
+- Multiplayer ready: the server checks locks, fuel and weapon

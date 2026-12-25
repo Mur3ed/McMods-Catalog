@@ -1,0 +1,32 @@
+TC Auto Water Rescue v1.0.0
+
+Support: https://ko-fi.com/toancao
+YouTube: https://www.youtube.com/@toancaomc
+
+TC Auto Water Rescue automatically places a water pool to save you from a dangerous fall, as long as you carry a water bucket in your inventory. The water appears right before landing and disappears on its own after you touch the ground. Your bucket is never consumed.
+
+How to play
+
+Keep at least one water bucket anywhere in your inventory. You do not need to hold it in your hand. When you fall fast toward the ground, the addon places water at the landing spot once you get within the trigger distance, so you land safely like a manual MLG.
+
+How to use the features
+
+- /tc:rescue - Open the main menu: status, on/off toggle, trigger distance shortcut, full settings.
+
+- The rescue only triggers on a fast, damaging fall. Slow drops of 1-2 blocks are ignored.
+
+- No rescue while swimming, flying Creative, gliding with Elytra, or under Slow Falling.
+
+- Blocked in the Nether by default. Allow it in the menu if you want artificial rescue there.
+
+How to install
+
+- Download the file TC_AutoWaterRescue_BP_v1.0.0.mcpack.
+
+- Open the file to import the behavior pack into Minecraft.
+
+- Create a new world or edit an existing one. Enable TC Auto Water Rescue under Behavior Packs. No resource pack needed.
+
+- Enable Beta APIs under Experiments. Cheats can stay off.
+
+- Enter the world and type /tc:rescue.

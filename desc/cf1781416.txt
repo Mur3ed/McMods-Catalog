@@ -1,0 +1,35 @@
+What it does
+
+SepWorks Never Hungry keeps your hunger and saturation bars full, so you can sprint, mine, explore and fight without stopping to eat. Every half second it tops hunger and saturation back up to your chosen target level.
+
+Features
+
+- Always full hunger and saturation are stabilised continuously, so food management never interrupts play.
+
+- Hunger-effect immunity negative hunger effects from husks, spoiled food, raw chicken and pufferfish are cleared automatically.
+
+- Optional fast healing when enabled, full food and saturation grant faster natural health regeneration.
+
+- Settings menu operators can toggle the addon, hunger-effect immunity and fast healing, and set target food and saturation levels (10 to 20).
+
+- Commands and settings stick operators can open the menu with /sepworks:neverhungry or /sepworks:hunger, or with the settings stick given on first spawn.
+
+How to use
+
+- Activate the behaviour pack in your world.
+
+- Play normally your hunger and saturation stay at the target level automatically.
+
+- Operators can open the settings menu with /sepworks:neverhungry to adjust toggles and target levels.
+
+Compatibility
+
+- Minecraft Bedrock 26.50 and 26.40.
+
+- No Beta APIs or experimental gameplay required.
+
+- A behaviour pack only it works alongside your existing resource packs.
+
+- Achievement note: the original description states achievement-friendly on Bedrock 1.26.40 and below; no achievement claim is made for 26.50.
+
+- License: MIT. Distribution: Allow distribution to 3rd party.

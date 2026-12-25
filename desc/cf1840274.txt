@@ -1,0 +1,59 @@
+More ores in every new chunk
+
+Ore Boost raises ore generation in Minecraft Bedrock. Every new chunk spawns with 70% more ore veins, from coal and iron down to diamonds and ancient debris. Each ore keeps its vanilla depths, vein sizes and biomes. There is simply more of it.
+
+Want even more? Type /oreboost and drag the slider up to 300%.
+
+How it works
+
+- +70% built into world generation. Ore Boost adds its own world-generation rules beside vanilla's, so new chunks generate with the extra veins straight away. At 70% no script runs at all.
+
+- Up to 300% with the slider. Above 70%, the chunks around players get the extra veins, once each. That includes ground generated before you installed the pack.
+
+All 11 ores, each in its place
+
+Coal, copper, iron, gold, redstone, lapis lazuli, diamond and emerald in the Overworld. Nether quartz, Nether gold and ancient debris in the Nether. Diamonds stay deep and emeralds stay in the mountains, just as in vanilla.
+
+Measured in the game
+
+Two worlds with the same seed, one vanilla and one with Ore Boost at 70%. Every ore block counted over 196 new chunks in each dimension (Minecraft 1.26.65):
+
+- Diamond +70%, gold +70%, lapis +71%, redstone +71%
+
+- Iron +74%, copper +75%, coal +65%
+
+- Nether quartz +69%, Nether gold +73%, ancient debris +72%
+
+See it for yourself: the same nine chunks of real game ground in both worlds, with the stone hidden.
+
+Turn it up to 300%
+
+Type /oreboost to open the menu:
+
+- Boost: from 70% to 300%, in steps of 5.
+
+- Spare builds: no extra ore next to your builds.
+
+- Speed: Gentle, Normal or Fast, to suit your device.
+
+- Ores: choose which ores get the extra above 70%.
+
+In multiplayer worlds only operators can change the settings. Everyone else can open the menu to see them. Operators can also type /oreboost 150 to set it directly.
+
+Good to know
+
+- No experiments needed. Built on world-generation rules and the stable script API.
+
+- Vanilla left untouched. Its own rules sit beside vanilla's, so other ore packs keep working.
+
+- New chunks get the built-in 70%. Older ground gets more ore only when you raise the slider.
+
+- Light on your device. At 70% the script does nothing at all.
+
+How to install
+
+- Download the .mcpack and open it. Minecraft imports it.
+
+- Create a world, or edit one, and turn on Ore Boost under Behavior Packs.
+
+- Explore new ground. Type /oreboost to change the boost.

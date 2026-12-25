@@ -1,0 +1,67 @@
+Chunk Border By Baku
+
+Define the limits of your Minecraft adventures with a configurable square world border! Choose your playable area, set its center, and customize what happens when players cross the boundary.
+
+Features
+
+- Custom Size & Radius Set the border dimensions to match your world.
+
+- Adjustable Center Center the border around your current position.
+
+- Cyan Border Visuals See the boundary as you approach.
+
+- Hard Border Mode Return players inside when a clear destination is available.
+
+- Outside Damage Adjust the damage beyond the border or disable it.
+
+- Build Protection Restrict direct block breaking outside and placement interactions across the edge.
+
+- Particle Options Choose normal or low particle density.
+
+- Saved Settings Keep your configuration between world sessions.
+
+Getting Started
+
+- Import the addon and activate both the Behavior Pack and Resource Pack.
+
+- As an operator, run:
+/tag @s add cb_admin
+
+- View the available controls:
+/scriptevent baku:cb help
+
+Useful Commands
+
+- Set center: /scriptevent baku:cb center
+
+- Set size: /scriptevent baku:cb size 500
+
+- Set radius: /scriptevent baku:cb radius 250
+
+- Set damage: /scriptevent baku:cb damage 2
+
+- Enable pushback: /scriptevent baku:cb hard on
+
+- Reduce particles: /scriptevent baku:cb quality low
+
+- Disable border: /scriptevent baku:cb off
+
+- Enable border: /scriptevent baku:cb on
+
+Pack Details
+
+Default Size: 500 500 blocks
+Default Center: X: 0, Z: 0
+Platform: Minecraft Bedrock Edition / MCPE
+
+The same X/Z limits apply across all dimensions. This addon creates a world boundary, not a 16 16 chunk grid. Build protection covers direct player actions; indirect changes such as explosions and pistons are outside its scope.
+
+Connect With Baku
+
+Join Discord
+
+Subscribe on YouTube
+
+Follow on Instagram
+
+Created by Baku

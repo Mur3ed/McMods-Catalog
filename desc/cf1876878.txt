@@ -1,0 +1,35 @@
+Hold to Power Your Tool Is the Buff
+
+Just hold it. With Hold to Power, the tool in your hand quietly grants a small status effect while you hold it no potions, no beacons, no crafting.
+
+Features
+
+- Sensible defaults a sword gives Strength II, a pickaxe gives Haste I and a trident gives Water Breathing, for as long as you keep holding them.
+
+- Every tool is a setting axe, shovel, bow/crossbow and mace can each be set to any effect at level 15, and the defaults can be changed or switched off.
+
+- Plays nicely with potions the add-on only tops up the effect it gave you itself, so a stronger potion or beacon effect is never cut short.
+
+- Per-player toggle type /senjacraft:holdpower to switch tool effects on or off for yourself and list what each tool currently gives.
+
+- Operator config in game tune every tool, level and option with /senjacraft:holdpowerconfig and /senjacraft:holdpowerconfigtext; settings are saved in the world.
+
+- Achievement-friendly stable Script API only, no Beta APIs, no experimental toggles and no cheats required.
+
+How to use
+
+- Import Hold_to_Power_v1.0.0.mcaddon and activate both packs in your world.
+
+- Hold a sword, pickaxe or trident the effect applies while it is in your hand.
+
+- Type /senjacraft:holdpower at any time to toggle or list your tool effects.
+
+Requirements
+
+- Minecraft Bedrock 26.50 / 26.60
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json.
+
+Not affiliated with Mojang or Microsoft.

@@ -1,0 +1,39 @@
+> !
+
+# Banner Markers
+
+Java-style banner map markers for Minecraft Bedrock with a parchment JSON UI compass.
+
+## Features
+
+- Instant Pinning: Right-click / tap any banner with a filled map to add a marker (no popups). Interact again to remove it.
+
+- All 16 Colors & Anvil Names: Automatically detects the banner's color and custom Anvil name.
+
+- Smooth Compass: Displays flag sprites, cardinal directions, distance, and coordinates when holding a filled map.
+
+- Auto-Cleanup: Breaking or exploding a banner removes its marker automatically.
+
+- Mobile & Auto-Language: Adjusts below touch buttons on phones and switches between English and Russian automatically.
+
+- No Beta APIs Required: Works out of the box without enabling Beta APIs or experimental toggles.
+
+---
+
+#
+
+- Java Edition Minecraft Bedrock JSON UI.
+
+##
+
+- : , ( ). .
+
+- 16 : .
+
+- : , , , .
+
+- : .
+
+- -: .
+
+- Beta APIs: , Beta APIs .

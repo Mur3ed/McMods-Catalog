@@ -1,0 +1,37 @@
+What it does
+
+SepWorks AutoSmelt smelts ores the moment you mine them. Break an iron, copper, gold or ancient debris ore with a pickaxe and the drop arrives already smelted as an ingot or netherite scrap, with a small burst of fire particles and a pop of experience. Sand and clay mined with a shovel smelt into glass and brick the same way. Fortune still works on your mining, and everything runs automatically once the pack is active.
+
+Features
+
+- Instant smelting on mining: raw iron to iron ingot, raw copper to copper ingot, raw gold to gold ingot, ancient debris to netherite scrap, sand to glass, clay to brick.
+
+- Works with Fortune and keeps the normal experience drop.
+
+- In-game config item: use the SepWorks AutoSmelt Config item (or craft it with iron ingots and cobblestone) to open settings for enabling AutoSmelt, particles, tool mode (pickaxe, shovel or both), activation mode (sneak, stand or any) and max smelt distance.
+
+- Default smelt distance of 6 blocks, adjustable from 1 to 20 in the config.
+
+- Sneak while mining an ore to keep smelting nearby drops for a short time.
+
+- Achievement-friendly: no cheats, no experimental toggles and no Beta APIs required.
+
+How to use
+
+- Add the behaviour pack and the resource pack to your world and start playing.
+
+- On your first spawn you receive the SepWorks AutoSmelt Config item automatically.
+
+- Mine iron, copper, gold or ancient debris ore with a pickaxe, or sand and clay with a shovel, and the smelted result drops straight away.
+
+- Use the config item any time to change the settings, or craft a new one at a crafting table with 4 iron ingots around 1 cobblestone.
+
+Compatibility
+
+- Works on Minecraft Bedrock 26.50 and 26.40.
+
+- Works in Survival, Hardcore, Realms and on dedicated servers.
+
+- Single-player and multiplayer friendly.
+
+- No experimental features required.

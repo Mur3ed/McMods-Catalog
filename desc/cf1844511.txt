@@ -1,0 +1,63 @@
+# Tree Feller
+
+Chop the bottom log with an axe and the whole tree falls. Simple, lightweight and works in vanilla Minecraft Bedrock - no experiments required.
+
+## How it works
+
+- Hold an axe, **sneak** and break a log
+
+- The whole connected tree is felled, log by log
+
+- Without sneaking, you break a single log as usual
+
+## Features
+
+- Works with all log and stem types (oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, crimson, warped...)
+
+- Axe required (configurable)
+
+- Axe durability: each extra log costs 1 durability point (not in creative mode)
+
+- Tool protection: the feller never breaks your axe, it fells fewer logs instead
+
+- Only real trees are felled: logs must touch leaves, so your log houses are safe
+
+- Stripped logs are never felled
+
+- Safety limits: max 128 logs and 10 blocks radius per tree
+
+- Uses only the stable @minecraft/server API - no experimental toggles
+
+## Configuration
+
+Open `scripts/main.js` and edit the `CONFIG` block at the top:
+
+- `requireAxe` - only fell trees with an axe
+
+- `sneakBehavior` - "require" (sneak to fell), "disable" (sneak to break a single log) or "ignore"
+
+- `maxLogs` / `maxRadius` - limits per tree
+
+- `onlyBreakAbove` - keep the stump
+
+- `requireLeaves` - protect log buildings
+
+- `logsPerTick` - collapse speed
+
+- `damageTool` / `protectTool` - durability behavior
+
+- `excludedBlocks` - block IDs that are never felled
+
+## Installation
+
+1. Download the .mcaddon file
+
+2. Open it with Minecraft - it imports automatically
+
+3. Enable the behavior pack "Tree Feller" in your world settings
+
+Requires Minecraft Bedrock 1.21.50 or newer.
+
+## License
+
+MIT - free to use in your worlds and modpacks.

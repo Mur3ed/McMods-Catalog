@@ -1,0 +1,43 @@
+Keystone Feature Overview
+
+Setup and Configuration You can open the main menu with the Mine Editor item or by typing /ct:mine_editor. Creating a mine is as simple as selecting a preset and breaking two blocks to define your corners. Everything is managed through a clean, intuitive user interface.
+
+Generation & Customization
+
+- Presets & Custom Mines Jump right in with beautifully balanced presets like Starter Cave, Nether Depths, Lumberjack's Dream, and End Treasures, or create a completely blank mine from scratch.
+
+- Weight-Based Blocks Fully customize the contents of your mine. Assign weights to different blocks, and the UI will automatically calculate and display the exact spawn percentages for you.
+
+- Multi-Add Mode Easily add multiple new blocks to a mine's generation pool by simply right-clicking blocks in the world with your Mine Editor tool.
+
+Performance & Stability
+
+- Zero-Lag Asynchronous Resets Large mines won't freeze your server! The add-on uses native TickingAreaManager queues and background jobs to place blocks smoothly over time, keeping your TPS at a flawless 20.
+
+- Chunk Failsafes Built-in auto-retry mechanisms ensure that even if the server is struggling to load chunks, no blocks are ever skipped or left behind during a reset.
+
+- Persistent Queues If the server restarts or reloads while a mine is resetting, the add-on remembers and perfectly resumes the job when the server boots back up.
+
+Player Safety & Resetting
+
+- Safe Reset Cover When enabled, resetting a massive mine will instantly spawn a Bedrock ceiling. The mine then generates safely underneath from the bottom up, and the bedrock is removed exactly when the timer hits zeroensuring players never fall into the void!
+
+- Smart Teleportation Automatically teleport players safely to the top of the mine, or to a custom manual location, right before the reset begins.
+
+Holograms & Quality of Life
+
+- Live Countdown Timers Display beautiful floating text above your mines with a live {timer} countdown showing exactly when the mine will reset next.
+
+- Customizable Displays Modify the scale, background color, background opacity, and static X/Y/Z rotation of your holograms directly from the UI.
+
+- Independent Floating Texts The add-on includes a built-in Floating Text Manager, allowing you to place standalone holograms (like a "Welcome" sign at spawn) anywhere in the world.
+
+Commands List /ct:mine_editor opens the Prison Mine Manager UI.
+
+Compatibility Beta API does need to be enabled.
+
+This Add-On works for any Minecraft Bedrock version above 1.26.20
+
+Join my Discord:
+
+Support On Kofi:

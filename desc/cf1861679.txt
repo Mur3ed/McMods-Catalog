@@ -1,0 +1,55 @@
+Disabilities: Bedrock Edition
+
+Live with 30 different disabilities and health conditions in Minecraft Bedrock. Each one changes how you play, and you collect them one by one while the game keeps handing out new ones.
+
+A Bedrock port of the Disabilities mod by OddSense, built entirely on the stable Script API. No experimental toggles are required.
+
+How it works
+
+Random timer. Every few minutes you get a new random condition. Pick the interval (10 seconds to 1 hour or your own) and choose how it works: Stacking keeps every condition, Replace swaps out the previous random one.
+
+Menu item. Right-click the Disabilities Menu item to add or remove any condition, control the timer, change settings and view statistics.
+
+Progress and stats. The mod tracks which conditions you have received and shows your history. You get the menu item again after every respawn.
+
+The 30 conditions
+
+Seizures, Diabetes, Tourette's, Deafness, Anosognosia, Hemophilia, Amputated Offhand, Asthma, Cancer, Kleptomania, OCD, Blindness, Schizophrenia, Parkinson's, ADHD, Vertigo, Short Stature, Cerebral Palsy, Pollen Allergy, Arthritis, Night Blindness, Insomnia, Amputated Leg, Claustrophobia, Brittle Bones, Narcolepsy, Scoliosis, Dementia, Panic Disorder and Lactose Intolerance.
+
+Every condition has an in-game page that explains what it does and how it is implemented.
+
+Settings
+
+Disable sharp visual effects (nausea, camera twitch)
+
+Never lock controls (seizures, narcolepsy)
+
+Sound, particles and camera shake strength
+
+ADHD intensity
+
+Russian and English interface
+
+Commands
+
+No cheats required:
+
+/disability:menu, give, remove, list, next, reset, timer, ids, unstuck, item, diag
+
+If you ever get stuck, /disability:unstuck releases all control locks.
+
+Requirements
+
+Minecraft Bedrock 1.26.30 or newer
+
+Enable both the Behavior Pack and the Resource Pack
+
+Good to know
+
+Bedrock has limits that Java mods do not, so some conditions are approximations. For example, the Script API cannot read light levels, so Night Blindness uses time of day, depth and nearby light sources instead. Dyslexia, Mute, Color Blindness and Prosopagnosia from the original are replaced by conditions that Bedrock can actually reproduce.
+
+Some conditions include screen shake and effects that can be uncomfortable. If you are sensitive to flashing or shaking, turn on the reduction options in the settings.
+
+Credits
+
+Based on the original Disabilities mod by OddSense. This is an independent Bedrock port.

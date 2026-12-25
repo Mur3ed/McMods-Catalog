@@ -1,0 +1,53 @@
+Tired of Totems of Undying clogging up your valuable inventory and raid farm chests? Stackable Totems solves this issue by allowing totems to stack up to 64 while preserving 100% of vanilla death-prevention mechanics and popping animations.
+
+Key Features
+
+- 64-Item Stacking: Store totems in full stacks of 64 inside your inventory, shulker boxes, hoppers, and chests.
+
+- Smart Offhand Auto-Refill: Works like an automatic chamber. Your offhand holds a ready-to-use active totem, and the moment it pops, the addon automatically chambers the next totem from your stack.
+
+- Raid Farm Compatible: Evokers drop stackable totems directly, preventing clogged hoppers and overflowing chest sorters.
+
+- Instant Conversion: Any standard vanilla totems entering your inventory instantly merge into stackable format.
+
+- 2x2 Grid Conversion: Includes shapeless crafting recipes to swap back and forth between stacked and vanilla totems in your personal inventory grid.
+
+- Zero Input Lag: Built using lightweight Scripting API cycles for smooth, delay-free performance.
+
+How It Works
+
+- Storage (64 Stack): All totems inside your inventory, ender chests, and storage systems stack up to 64 just like standard items.
+
+- Combat Ready: Place a stack into your offhand or let the system auto-refill it. It will hold 1 primed vanilla totem in your offhand while keeping the rest safely stacked in your inventory.
+
+- Vanilla Protection: Popping effects, invulnerability frames, fire resistance, and absorption work exactly like pure vanilla Minecraft.
+
+Crafting Recipes
+
+You can convert between item formats anytime using a standard crafting table or your 2x2 player inventory:
+
+- Vanilla to Stacked: 1x Vanilla Totem of Undying $\rightarrow$ 1x Stacked Totem
+
+- Stacked to Vanilla: 1x Stacked Totem $\rightarrow$ 1x Vanilla Totem of Undying
+
+Setup & Requirements
+
+- Apply both the Behavior Pack and Resource Pack to your world.
+
+- In world settings, navigate to Experiments and enable:
+
+- Beta APIs (Required for Scripting API inventory handlers).
+
+---
+
+Must-Try Addons & Worlds
+
+Auto-Refill & Auto-Totem QoL [Achievement Friendly] Download Here
+
+Auto-refill blocks, totems & shields instantly! Achievement-friendly QoL add-on for Bedrock.
+
+Credits & Information
+
+- Creator: PlayZerMc
+
+- Compatibility: Minecraft Bedrock Edition 1.21+

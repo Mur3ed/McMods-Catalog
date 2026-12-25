@@ -1,0 +1,53 @@
+Choose exactly which songs play and when. Turn any of the game's background songs on or off, one by one, and decide where each one plays.
+
+Which file do I need?
+
+Your Bedrock version
+Download
+
+26.70 or newer
+Zac's Music Control 1.1.0
+
+1.21.130 up to 26.66
+Zac's Music Control 1.0.0
+
+Any version
+Only C418 pack (optional, see below)
+
+Features
+
+- Turn each song on or off.
+
+- Give each song its own conditions: game mode, dimension, biome, underwater, weather, day or night, surface or underground.
+
+- Only C418 button: one click turns on every C418 song and turns off the rest.
+
+- Choose the gap between songs: 25 seconds, 12 minutes, 36 minutes, or vanilla's 1020 minutes.
+
+- Change song to fit: when you go somewhere the current songs don't fit (like leaving the Nether), it switches to songs that do.
+
+- Play this song now lets you hear any song straight away.
+
+Out of the box only C418's songs are on, and every song plays where it does in vanilla.
+
+How to use
+
+- Open the .mcaddon file to import it.
+
+- Edit or create a world Behavior Packs activate Zac's Music Control. Its resource pack is added automatically. No experimental toggles needed.
+
+- In the world, type /musicmenu to open the menu, or /musicskip to skip to another song. Cheats don't need to be on.
+
+Multiplayer
+
+Settings are saved in the world and apply to everyone. On shared worlds only operators can change them; everyone can skip their own song.
+
+Only C418 pack (optional extra file)
+
+Just want C418's music everywhere, with no menu? Download Zac's Music Control: Only C418 instead. It's a plain resource pack: turn it on under Settings Global Resources and every situation plays only C418's songs, title-screen and creative songs included in survival. Use one or the other, not both.
+
+Good to know
+
+- The add-on contains no music files. It plays the songs already in your game (or whatever a resource pack replaced them with).
+
+- It works inside worlds only; title-screen music stays as normal.

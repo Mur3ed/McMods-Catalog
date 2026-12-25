@@ -1,0 +1,31 @@
+FPS Counter Real (Achievement Safe)
+
+A lightweight, real-time FPS counter for Minecraft Bedrock Edition designed to blend seamlessly with the vanilla HUD. Built with custom 32x32 pixel-art icons and vanilla-matched numbers so you can monitor performance on PC or mobile without breaking immersion.
+
+Features
+
+- Real-Time FPS Tracking: Accurately monitors your frame rate directly in-game without external overlays or injectors.
+
+- 3 HUD Positions (Subpacks): Choose where the counter appears via the pack settings (gear icon):
+-Top Left(Default)
+-Bottom Left
+-Top Right
+
+- 100% Achievement Safe: Works in survival worlds, Realms, and servers without disabling Xbox achievements.
+
+- Vanilla-Matched Design: Custom 32x32 3D icons and clean pixel typography that match Minecraft's default UI.
+
+Lightweight: Minimal resource footprint, suitable for low-end mobile devices and PC.
+
+How to Install & Change Position
+
+1. Download and import the `.mcpack` file into Minecraft Bedrock.
+2. Go to Settings Global Resources My Packs and activate FPS Counter Real.
+(Tip: Activating it in Global Resources lets you use it in any world, Realm, or server).
+3. Click the Gear Icon () on the active pack to switch the HUD position (Top Left, Bottom Left, or Top Right).
+4. Place this pack at the very top of your active resource packs list.
+
+Compatibility Notes
+
+* Because this pack modifies `player.entity.json` to calculate real-time FPS, it may conflict with other packs that also edit the player entity (such as custom player animation packs like *Actions & Stuff*).
+* If the counter doesn't appear, make sure this pack is placed **above** all other UI or entity resource packs.

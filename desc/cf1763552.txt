@@ -1,0 +1,45 @@
+********SMP Essentials adds everything a vanilla-style survival server needs, as ordinary slash commands you type in chat. Players get comfortable teleporting, homes and a big personal settings menu; operators get a full moderation and fun toolbox. No cheats have to be enabled and no commands have to be set up - install, activate both packs, play.
+
+MEMBER COMMANDS (everyone)
+/tpa <player> Send a teleport request.
+/tpahere <player> Ask a player to teleport to you.
+/tpaccept [player] Accept the latest request, or the one from a given player.
+/tpdeny [player] Deny the latest request, or the one from a given player.
+/tpacancel Withdraw your own request.
+/tpauto Accept EVERY request automatically until you run /tpauto again.
+/rtp Random teleport. A safe, loaded spot is searched during the countdown; you are only moved once it is verified and are held in place until you stand.
+/home Homes Dashboard with 4 homes: click a bed to set the home, click the dye below it to teleport.
+/back Return to your last location (before your last teleport) or to your death point.
+/near List nearby players with distance and compass direction.
+/nv Infinite night vision (toggle).
+/ec /enderchest Places a temporary Ender Chest in front of you - tap it to open your Ender Chest. It disappears when you walk away.
+/sit Sit down on the block you stand on (sneak to get up).
+/fart A fart sound everyone within 20 blocks can hear.
+/hide Hide your name tag (run again to show it).
+/hat Wear the item in your hand on your head.
+/settings Personal settings menu (65 options, see below) with statistics.
+/smpcmds Lists every command of the addon. The list is generated automatically, so it is always complete.
+Teleports (/rtp, accepted /tpa and /tpahere, /home, /back) show a 3-2-1 countdown with sounds. Length, cancel-on-move and more are in /settings.
+
+STAFF COMMANDS (operators)
+/fly ONE command: on / off. Real flying while you stay in Survival: WASD, jump = up, sneak = down, sprint = fast. Landing ends the flight, double-tap jump takes off again. Fall damage is cancelled while it is on. Speed in /settings.
+/mute <name> /unmute <name> Mute / unmute a player (saved).
+/heal /feed Restore your own health / hunger.
+/vanish Invisible without effect particles (stays after death).
+/modtp <player> Teleport to a player without a request.
+/modrandom Spectate a random player; run it again to return to your place and game mode.
+/modfart A fart every player on the server hears, however far away. Chat shows "<name> Just Farted a bomb!".
+/playtime [name] Exact online time in hours and minutes (also for players who are offline).
+/smite <player> Vanilla lightning bolt on the player (sound and fire).
+/invsee <player> Menu to view and edit a player's inventory, hotbar, armor and off hand (take, swap with your held item, place, delete).
+/swap <player1> [player2] Swap the positions of two players (or you and one player).
+/size <player> <size> Scale a player from 0.1 (tiny) to 16 (giant) - model, hitbox AND camera (the camera sits just above the resized body). 25 size presets; any number snaps to the nearest one.
+/herobrine <player> A silent figure appears behind the player with a scary sound and the text "Turn Around" - and vanishes the moment he turns around.
+
+OWNER COMMAND
+/yeet <player> Launches a player fast and high in the direction you look (fall damage is cancelled). Only for the owner: a player with the tag "owner" (/tag <name> add owner) or the world host.
+
+SETTINGS MENU (/settings) - 65 options
+Teleport & Homes (13) countdown length, cancel-on-move, auto-accept, do-not-disturb, request sounds, quiet mode, teleport sound/particles, RTP range, home messages and coordinates, overwrite confirmation
+HUD & Info (17) action-bar HUD: coordinates, direction, dimension, in-game time, real clock, day, speed, health, XP level, players online, held item, durability, hostile mobs, target info; color, compact mode, update speed
+Alerts & Sounds (16) low health / low durability / hostile mob / full i

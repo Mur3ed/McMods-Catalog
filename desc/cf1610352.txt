@@ -1,0 +1,55 @@
+**RyzenVeinMiner** finds and mines an entire connected ore vein the moment you break one block of it turning a scattered ore formation into a single satisfying chain reaction instead of dozens of individual swings.
+
+## How to use
+
+Hold any pickaxe, **crouch (sneak)**, and break one ore block. Every connected block of that same ore breaks with it automatically. Not crouching? Only that one block breaks that's the default setting, and it's changeable.
+
+## Every vanilla ore, fully supported
+
+Coal, Copper, Iron, Gold, Diamond, Emerald, Redstone, Lapis Lazuli, Nether Quartz, Nether Gold, and Ancient Debris including every deepslate variant. Lit and unlit redstone ore connect as one vein.
+
+## Plays exactly like vanilla mining, just faster
+
+- Fortune and Silk Touch are fully respected on every block in the vein
+
+- XP is awarded per block, matching vanilla's exact ranges
+
+- Your tool takes durability damage for every block, including Unbreaking's real odds
+
+- Break a vein with too low a tool tier (if required) and it behaves like vanilla no drop, no chain
+
+## Built for real worlds, not just single-player
+
+- Two players mining into the same formation at once never duplicates drops or causes conflicts
+
+- Vein breaking is paced across ticks so even a full 128-block vein won't cause lag
+
+## Fully configurable no config files
+
+Run `/rvm:settings` in chat for a menu covering:
+
+- Enable/disable the whole feature
+
+- Maximum vein size (16 / 32 / 64 / 128)
+
+- Require sneaking to trigger
+
+- Require the correct tool tier
+
+- Animation, particle, and sound toggles
+
+Settings are saved per player and persist between sessions.
+
+## Requirements
+
+- Minecraft Bedrock **1.26 or newer**
+
+- No experimental toggles required
+
+Showcase
+
+https://youtu.be/m935IppQrV8?si=bALbgCLtHbdLrbI0
+
+---
+
+*Built entirely with the official Minecraft Bedrock Script API no external tools, no client-side mods.*

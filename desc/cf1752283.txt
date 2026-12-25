@@ -1,0 +1,109 @@
+Food & stuff
+
+An immersive restaurant simulator add-on for Minecraft Bedrock (Mobile). Farm, cook, build, and run your dream restaurant!
+
+Overview & Details
+
+Author: Mod Creator / Community
+
+Category: Add-ons / Simulation / Roleplay
+
+Game Version: Minecraft Bedrock (Mobile compatible)
+
+Current Version: 1.3.2 (Upcoming: 1.3.3 for bug fixes, 1.4 for expansions)
+
+Project Statistics
+
+Total Items: 170+ (Foods, Drinks, Ingredients, and Tools)
+
+Blocks: 43 unique blocks
+
+Recipes: ~300 craftable items
+
+Entities: 4 (Customer, Trader, Waiter, Scooter)
+
+Installation Guide
+
+Important Requirement: Make sure to enable Beta APIs under your world experiments, or the Cashier, Customers, Trader, Waiter, Book, and status effects will not function properly.
+
+1. Download and open the .mcaddon file to import it into Minecraft automatically.
+
+2. Go to your world settings and activate both packs: Behavior Pack & Resource Pack.
+
+3. Restart your game (close and reopen).
+
+4. Upon entering the world, the Recipe Book will automatically appear in your inventory.
+
+Appliances & Stations
+
+Appliance Functionality
+
+Pizza Oven (Brick / Iron) Works like a crafting table: place recipe ingredients + 1 coal/charcoal. Bakes 1 or 4 items at once using a single fuel source.
+
+Dough Mixer High efficiency: 2 wheats + 1 egg = 4 doughs; 2 tomatoes = 5 sauces.
+
+Blender Yields 2 juices or milkshakes instead of 1.
+
+Refrigerator Crafts ice cream, iced coffee, and popsicles.
+
+Cheese Press Right-click with a milk bucket to get 3 cheese, returning an empty bucket.
+
+Furnace / Chimney / Campfire Used to cook raw pizzas, raw donuts, dough, and eggs.
+
+Brick Oven Recipe: Surround a normal furnace with 8 bricks.
+
+Iron Oven Recipe: Surround a Brick Oven with 8 iron ingots.
+
+Foods & Drinks (140+ Options)
+
+Every food features a custom 3D model and grants unique status effects (Speed, Strength, Resistance, Absorption, Night Vision, etc.). Found under the Equipment tab in creative mode:
+
+Arabic Food (31): Kabsa, Mandi, Shawarma, Falafel, Hummus, Kunafa, Baklava, Arabic Coffee, Manakeesh, Mansaf.
+
+Japanese Food (20): Ramen, Sushi, Tempura, Onigiri, Mochi, Matcha Latte.
+
+Nether Food (15): Magma Pizza, Hoglin Steak, Lava Cake, Blaze Latte.
+
+Italian & Pizza (14): Regular/Mushroom/Cheese/Margherita Pizza, Lasagna, Calzone, Pasta.
+
+French Food (14): Croissant, Crepe, Macaron, Quiche Lorraine, Creme Brulee.
+
+Sea Food (11): Fish & Chips, Paella, Seaweed Salad, Sushi Bar.
+
+American & Mexican (10): Burger, Hot Dog, Fries, Nuggets, Taco, Burrito.
+
+End Food (10): Chorus Pizza, End Pudding, Dragon Coffee.
+
+Juices & Drinks (8): Apple/Melon/Berry Juice, Milkshake, Coffee.
+
+Desserts & Sweets (7): Donuts, Cake, Ice Cream, Pancakes, Berry Pie.
+
+Farming & Economy
+
+Crops (6): Tomato, Rice, Basil, Garlic, Onion, Mint. Plant on tilled soil and harvest mature crops via right-click for continuous growth.
+
+Palm Trees: Sapling made of 2 dates + dirt. Grow on sand or dirt to harvest date clusters.
+
+Cashier Box: Right-click holding a mod food to sell for 13 emeralds. Sneak + Right-click to sell stacks. (Recipe: Iron + Emerald + Slabs).
+
+Customers: Spawn near your cashier. Give them their ordered dish (right-click) to earn double the price!
+
+Delivery Service: Right-click the cashier with an empty hand to accept distant delivery requests (80200 blocks) using a Pizza Box and the Scooter.
+
+Restaurant Kits & Buildings
+
+Kit Restaurant Style Recipe
+
+Restaurant Kit Italian Pizzeria 8 Bricks around a Cashier Box
+
+Arabic Restaurant Kit Arabic Majlis 8 Sandstones around a Cashier Box
+
+Japanese Restaurant Kit Japanese Sushi Bar 8 Dark Oak Planks around a Cashier Box
+
+Place these blocks on the ground to instantly build a fully equipped restaurant facing you (clears the surrounding area in the process).
+
+Theme-Based Decorations & Seating
+
+General Restaurant: Table, Chair (sit-down feature), Counter, Lamp, "OPEN" sign, Menu sign, Hanging lights, Awning, Plates (pizza, burger, donut), Candle bottle.
+
+Arabic Style: Majlis Cushion (sit-d

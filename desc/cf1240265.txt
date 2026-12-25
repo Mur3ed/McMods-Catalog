@@ -1,0 +1,95 @@
+WARNING: You must enable 'Beta APIs' experiment, or this addon WILL NOT WORK!
+
+Wolves now come in 6 sizes, divided into 3 classes (Playful, Helpful, Protective). The smallest two are the Playful variants, followed by two mid-sized Helpful variants, and the two biggest are the Protective variants. Each class has a distinguishing collar: the Playful wolves wear the original collar, the Helpful wolves sport a bandana around the neck, and the Protective wolves have a bulky spiked collar. Each class of wolves will have unique abilities, and will enhance your experience through ways suggested by their class name.
+
+Size Variant Overview
+
+Playful: Wears basic collar.
+
+- Size 1 (model scale 1.0) - vanilla wolf size
+
+- Size 2 (model scale 1.2)
+
+Helpful: Wears bandana.
+
+- Size 3 (model scale 1.4)
+
+- Size 4 (model scale 1.6)
+
+Protective: Wears spike collar.
+
+- Size 5 (model scale 1.8)
+
+- Size 6 (model scale 2.0) - Alpha Wolf
+
+Breeding
+
+Breed any two wolves together to produce an offspring thats the averaged size of its parents! For example, a wolf of scale 1.0 and 1.4 will give birth to a wolf of size 1.2 (1.0 + 1.4 = 2.4 / 2 = 1.2). Likewise, two wolves of identical size will give birth to a same sized baby (ex. 1.6 + 1.6 = 3.2 / 2 = 1.6).
+
+On rare occasions, the baby wolf will be 1 size bigger than the expected average, or 1 size smaller. Two wolves of size 1.2 may give birth to a size 1.4 wolf (1.2 + 1.2 = 2.4 / 2 = 1.2 -> random chance to increase 1 size -> 1.4). Use this method to breed larger wolves, until at last you attain the massive Alpha Wolf!
+
+However if breeding isnt your style, you can still encounter and tame all of the variants in the wild, including the Alpha Wolf! Chances of those encounters arent very high though, so stock up on patience before you set out on your search.
+
+Distinct Characteristics & Unique Qualities
+
+Playful
+
+Small and friendly, these little guys are here to play with you and help you relax.
+
+- Playful wolves just want to play, which lets them focus on learning more tricks and commands.
+
+The Playful wolf can currently perform an additional 3 commands (down, roll left, roll right). More to come in the future!
+
+Helpful
+
+Coming Soon
+
+Protective (Alpha)
+
+The Alpha Wolf has many distinct features that will leave you with little doubt about its identity.
+
+- Most notably, when an Alpha Wolf spawns (or is birthed), it will give off a unique howl heard through the area. You will know one is in the area if you hear it while exploring, so listen closely!
+
+- Alpha Wolves dont de-spawn, and will remain in their area until killed, so dont worry if you cannot locate it immediately.
+
+- A tamed Alpha Wolf can be ridden like a mount! Its ground speed is significant, even at a trot.
+
+- You can further boost it with a bone for lightning fast travel. Custom wolf sprinting animations included!
+
+- Alphas can also jump!
+
+- An alpha wont let anyone ride it that isnt its owner. It will shake off the intruder and growl at them!
+
+- Alpha wolves don't like competition! A wild alpha will attack another alpha on sight, so be careful leaving your alpha where another can spawn.
+
+Giving Wolves Commands
+
+You can now communicate with your wolf through commands! The original vanilla sit command has been improved and added to, resulting in 6 total commands: stand, sit, down, roll left, roll right, come. Additionally, commands can now be given through gestures or verbally. Verbal commands can be given to all your pet wolves, or to specific wolves by using their name.
+
+- Stand
+
+- Gesture: interact with the wolf
+
+- Verbal: !stand or ![wolf name] stand (ex. !wolfie stand)
+
+- Sit
+
+- Gesture: interact with standing wolf (crouch + interact for Alpha)
+
+- Verbal: !sit or ![wolf name] sitDown (Playful only)
+
+- Down (Playful only)
+
+- Gesture: crouch + interact
+
+- Verbal: !down or ![wolf name] down
+
+- Roll Left (Playful only)
+
+- Gesture: crouch + interact, then look left
+
+- Verbal: !roll left or ![wolf name] roll left
+
+- Roll Right (Playful only)
+
+- Ge

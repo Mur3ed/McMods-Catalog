@@ -1,0 +1,47 @@
+Mojang has just announced a new weapon coming to Minecraft, but obviously we're not waiting on Mojang...
+
+Introducing the up-and-coming Throwable Discs! I spent a lot of time analyzing and comparing my discs recreation to the official announced at Minecraft Twitch Con and some!
+
+Let's see what's up!
+
+The throwing discs main function is to obviously be thrown. A disc can be thrown up to 10 blocks, of course dealing damage to whatever entity decides to get put in its tracks.
+
+Of course if you watched the video you would know that a disc ricochets up to four times before returning back to its owner, same thing applies with the add-on!
+
+Now this is kind of unofficial as we don't know fully how the disc operates, but I've decided that certain mobs can have the disc ricochet off of their bodies. Mobs like the iron golem, the elder guardians; bodies that are hard have this feature.
+
+if you are an Add-on Creator wanting to add your mob as a hard shelled entity, you can do so by giving it the hard category in BP/scripts/utils/hardMobs.js.
+
+Now a throwable disc wouldn't be a throwable disc if it couldn't activate Target blocks. Throw a disc at one and it will light up whatever you have on it!
+
+Discs will of course shatter any pot that it comes in contact with, very satisfying!
+
+Now another dream feature that I added to the discs in this add-on is making them cut through plants!
+
+A disc will now cut through almost any plant that it comes in contact with; cacti, sugarcane, bamboo, crops and even drip-stone!
+
+Now because of the limitations on Minecraft: Bedrock Edition, there's currently no way to add a new enchantment without having to add a new block. So instead I made it so that you can put sword enchantments on the disc. Such as fire aspect, sharpness and even knockback.
+
+To pair with vanilla, any netherite disc will not burn in lava or any kind of fire; which means you can throw a disc straight pass lava and hit whatever target is on the other side. Cool right?
+
+Another dream feature that I added to the discs is that certain blocks that discs ricochets off of will yield different results in its movement.
+
+If a disc ricochets off of a wool block it loses half of its power, speed andfriction.
+
+If a disc ricochets off of a haybale it loses a tiny amount of its friction, speed and power.
+
+If a disk makes contact with a honey block it will get wedged inside. losing all friction, speed and power.
+
+If a disc ricochets off of a slime block it will gain further distance and speed.
+
+If a player or a mob is wearing armor and that armor is hard enough, the disc will ricochet off of that armor piece while still doing the respective damage to the entity.
+
+If a player blocks an incoming disc with a shield the disc will ricochet off of that shield.
+
+If a disc ricochets off of a bulwark it will drain durability from the bulwark dealing damage, but the disc's friction, speed or power will not change.
+
+(Must have Scuted Up or Dry & Alive enabled)
+
+If a disc makes contact with quicksand it will get wedged inside the block thus losing all of its friction power and speed.
+
+(Must have Dune & Dry enabled)

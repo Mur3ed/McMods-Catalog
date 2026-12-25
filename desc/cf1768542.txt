@@ -1,0 +1,77 @@
+Versi Bahasa Inggris
+
+Efek Langit UsualTrain2370 Bintang Jatuh & Aurora
+
+Menambahkan suasana langit malam yang imersif ke Minecraft Bedrock: bintang jatuh yang melesat melintasi langit di malam hari, dan efek aurora yang bersinar saat Anda berdiri di area bersalju di malam hari.
+
+Fitur
+
+Bintang jatuh muncul secara acak di sekitar pemain pada malam hari (waktu dalam game 1300023000 tick)
+
+Aurora borealis muncul di atas pemain yang berdiri di atas salju, es, atau salju bubuk di malam hari.
+
+Tekstur partikel kustom dan gradien warna lembut (hijau ungu)
+
+Ringan kombinasi paket sumber daya + paket perilaku, tanpa perubahan pada pembuatan dunia
+
+Persyaratan
+
+Minecraft Bedrock / MCPE 1.21+
+
+Anda harus mengaktifkan "Beta API" di Pengaturan Dunia Eksperimen
+
+Baik Resource Pack maupun Behavior Pack harus diaktifkan.
+
+Cara kerjanya
+
+Skrip behavior pack memeriksa waktu lokal setiap pemain dan blok di bawah kaki mereka. Pada malam hari, bintang jatuh muncul di dekatnya. Jika pemain juga berdiri di atas salju/es pada malam hari, partikel pita aurora akan muncul di atas mereka.
+
+Catatan
+
+Add-on ini bergantung pada API Skrip Minecraft (Beta), yang masih dalam pengembangan mohon laporkan bug apa pun di kolom komentar.
+
+"Area bersalju" dideteksi oleh blok di bawah kaki pemain (salju/es/salju bubuk), bukan tag bioma resmi, karena keterbatasan API saat ini.
+
+Kredit
+
+Dibuat oleh UsualTrain2370
+
+Versi Bahasa Indonesia
+
+UsualTrain2370's Sky FX Bintang Jatuh & Aurora
+
+Menambahkan suasana langit malam yang lebih hidup ke Minecraft Bedrock: bintang jatuh yang melintas di langit saat malam, dan efek aurora yang bersinar saat kamu berada di area berkumpul pada malam hari.
+
+Fitur
+
+Bintang jatuh muncul secara acak di sekitar pemain saat malam hari (waktu game 1300023000 tick)
+
+Aurora muncul di atas pemain yang berdiri di atas salju, es, atau bubuk salju saat malam
+
+Tekstur partikel custom dengan gradasi warna lembut (hijau ungu)
+
+Ringan kombinasi paket sumber daya + paket perilaku, tidak mengubah generasi dunia
+
+Kebutuhan
+
+Minecraft Bedrock / MCPE 1.21+
+
+Wajib aktifkan "Beta APIs" di Pengaturan Dunia Eksperimen
+
+Resource Pack dan Behavior Pack harus sama-sama diaktifkan
+
+Cara kerja
+
+Script di behavior pack memeriksa waktu lokal tiap pemain dan blok di bawah kakinya. Saat malam, bintang jatuh akan muncul di sekitar pemain. Jika pemain juga berdiri di atas salju saat malam, partikel aurora akan muncul di atasnya.
+
+Catatan
+
+Add-on ini memakai Script API (Beta) Minecraft yang masih terus berkembang mohon laporkan bug lewat kolom komentar
+
+"Area pengumpulan" dideteksi dari blok di bawah kaki player (salju/es/powder snow), bukan tag biome resmi, karena keterbatasan API saat ini
+
+Kredit
+
+Dibuat oleh UsualTrain2370
+
+compatible Minecraft ORI mb loader and patch

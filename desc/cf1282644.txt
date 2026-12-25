@@ -1,0 +1,50 @@
+In Bedrock Edition, Mojangles only supports A-Z, numbers, symbols, and a very limited number of Latin letters with diacritics. Additionally, if a sentence contains characters that are not supported by Mojangles, the game will force the entire sentence to be displayed using GNU Unifont.
+This resource pack adds support for additional characters, allowing them to be displayed using Mojangles. Even if a sentence contains unsupported characters, only those unsupported characters will be displayed using GNU Unifont, while the rest will remain in Mojangles.
+
+!! Minecraft partially fixed this issue in Preview 26.60.21. Players using Preview 26.60.21 or later can download this resource pack according to their own needs. !!
+
+- Supported Languages
+
+Since there are so many languages in the world, there may be many languages supported by this package that I haven't listed above. If you're interested in this package but don't see your language listed, feel free to try it out in-game to check whether your language is supported. If it isn't, please report it and let me know! I'll do my best to add support for your language. (_)
+
+[1] It refers to all languages available for selection as the in-game display language, excluding Chinese, Japanese, and Korean. These include Danish, German, English, Spanish, French, Indonesian, Italian, Hungarian, Dutch, Bokmal, Polish, Portuguese, Slovak, Finnish, Swedish, Turkish, Czech, Greek, Bulgarian, Russian, Ukrainian.
+
+[2] This pack supports the Cyrillic and Cyrillic Supplement Unicode blocks, which should cover all modern languages that use the Cyrillic script. If you encounter any issues, please report them and let me know! (`)o
+
+- Preview
+
+- FAQ
+
+1. Abnormal Character Spacing
+
+- Occurrence: When you first apply this resource pack to the Global Resources, remove this resource pack from the Global Resources, or quit a world which this resource pack is applied.
+
+- Cause: See Postscript [1].
+- Solution: Restart the game.
+1 If you intend to apply it to the Global Resources, you only need to restart the game after applying/removing the resource pack.
+2 If you intend to apply it only to a world, this issue is unavoidable after quit the world. If you cannot tolerate this issue, please do not use this resource pack.
+
+2. Some Characters Differ from the Java Edition
+
+- Cause: See Postscript [2].
+- Solution: None currently available.
+
+3. Some Characters Cannot Be Displayed Correctly
+
+- Cause: See Postscript [3].
+- Solution: Change the resource pack setting to Compatible Mode. However, characters may appear abnormally bold in certain situations. Please report the characters which cannot be displayed correctly to me, I will fix them in the next update. ()
+
+- Notes
+
+- Font of the pack is based on Mojangles. The characters come from Minecraft: Java Edition and modified by me(kurosho).
+- This pack will gradually add all the characters of Mojangles of Java Edition.
+- This resource pack is generally intended to support newer versions. If you notice that the supported version hasnt been updated yet, theres a good chance I was too lazy or simply forgot to update it... (; `)
+- Except for Chinese, all localization for other languages was completed by ChatGPT (thanks to AI for saving me o((>< ))o). If you find any translation issues, bugs, or simply want to share your feedback, please let me know! <(_ _)>
+
+- Postscript
+
+[1] Minecraft automatically adds a few pixels of spacing between two characters. Since the modified characters and the original characters have different pixel widths, and Minecraft fails to correctly add/subtract the pixel, so the spacing between two characters may disappear/become larger.
+
+[2] In Java Edition, each character is drawn as a 129 pixel image (as shown below), while in Bedrock Edition, each character is drawn as a 88 pixel image. Therefore, some characters cannot be copied from Java Edition to Bedrock Edition without modification.
+
+[3] Each character in GNU Unifont is drawn as a 1616 pixel image, 

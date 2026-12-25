@@ -1,0 +1,37 @@
+1. The Gilded Cargo (Survival & Production) This is the gateway for players into the survival ecosystem. In this mode, the economy revolves around logistical trade and mass production. Survivors use the Sales Keg to sell their agricultural and resource production; at dawn each day, items are automatically collected and profit is deposited directly into the keg. The integrated decimal economic engine transforms daily effort into immediate liquid capital for the player to expand their farms.
+
+2. TradeCraft This pillar manages and professionalizes the server's economy through an organized and secure banking structure. It introduces the 6-Tier Monetary Hierarchy (Copper to Netherite) with a perfect 10:1 conversion rate. Server administration controls the flow, issuance, and convenience of money through unique tools such as the Portable ATM (for upgrading and saving larger coins) and the Portfolio Pack (an inventory wallet that optimizes storage and clears player slots).
+
+3. TradeCraft Tax (Dynamic Equilibrium via Script API) The technical brain and the project's stability differentiator. Using the Script API, this system runs automatically with the sole purpose of burning currency and balancing the server's economy. It acts as a financial regulator that drains excess capital from circulation, preventing inflation and the accumulation of infinite idle money. This mechanism mathematically guarantees ideal scarcity, keeping the value of each currency level always high and the server market stable in the long term.
+
+Mandatory Initial Setup
+
+For the collection and billing system to function correctly, the administrator must register the bank scoreboard as soon as the map is started for the first time. Execute the command in the chat:
+
+/scoreboard objectives add divida_banco dummy
+
+Status Tag System
+
+Social hierarchy and economic permissions are defined through native Minecraft tags applied to players:
+
+admin Full permission over addon commands and system management.
+
+tycoon Intended for players with the highest purchasing power on the server, activating specific triggers in the economy and fee collection.
+
+Shops and Sales System
+
+Sale Wand (cb:sale_wand): The indispensable tool for server merchants. This wand is used exclusively to register the sales barrel.
+
+Important Note: A regular sales barrel will not work if it is not previously registered using the Sale Wand. The registration links the container to the add-on's commercial system, allowing for the automated reading and sale of stored items.
+
+1. The Gilded Cargo (Sobrevivencia & Producao)
+
+E a porta de entrada para os jogadores no ecossistema survival. Neste modo, a economia gira em torno do comercio logistico e da producao em massa. Os sobreviventes utilizam o Barril de Vendas para escoar sua producao agricola e de recursos; ao amanhecer de cada dia, os itens sao coletados automaticamente e o lucro e depositado diretamente no barril. O motor economico decimal integrado transforma o esforco diario em capital liquido e imediato para o jogador expandir suas fazendas.
+
+2. TradeCraft
+
+Este pilar gerencia e profissionaliza a economia do servidor atraves de uma estrutura bancaria organizada e segura. Ele introduz a Hierarquia Monetaria de 6 Niveis (Cobre ate Netherite) com uma taxa de conversao perfeita de 10:1. A administracao do servidor controla o fluxo, a emissao e a conveniencia do dinheiro atraves de ferramentas exclusivas como o ATM Portatil (para upgrade e poupanca de moedas maiores) e o Pacote de Portfolio (uma carteira de inventario que otimiza o armazenamento e limpa os slots do jogador).
+
+3. TradeCraft Imposto (Equilibrio Dinamico via Script API)
+
+O cerebro tecnico e o diferencial de estabilidade do projeto. Utilizando a Script API, este sistema roda de forma automatizada com o objetivo unico de queimar moeda e equilibrar a economia do servidor. Ele atua como um regulador financeiro que drena o excesso de capital de circulacao, evitando a inflacao e o acumulo de dinheiro inf

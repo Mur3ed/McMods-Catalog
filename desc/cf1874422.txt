@@ -1,0 +1,15 @@
+Vending Machine add-on, v1.2.0. It's built and passes my stand-in game tests, but it hasn't been tested in Minecraft. It needs 26.30 or newer.
+
+Machine: two blocks tall, with a forward-facing hopper. Craft it from 6 Iron Blocks, a Gold Block, a Dispenser and a Hopper, and break it with any pickaxe.
+
+Using it: drop tokens within 1 block of the base. It processes one about every 2 seconds.
+
+Book Token: one book with one enchantment.
+
+Potion Token: one drinkable, splash or lingering potion.
+
+Food Token: ready-to-eat food.
+
+Dye Token: 8 dyes of one random colour. Craft it from 9 of the same flower.
+
+The Book, Potion and Food recipes each make 3 tokens; the flower recipe makes 1.

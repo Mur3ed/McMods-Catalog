@@ -1,0 +1,45 @@
+# Dharma Wheel: Reborn (Bedrock 26.60)
+
+**Summary (max 250 chars):** An adaptive halo that learns every kind of damage, plus an adaptive blade, a skill tree powered by Adaptation Points, a Codex UI and a custom logo. Bedrock 26.60.
+
+## What is it?
+
+Wear the **Dharma Wheel** and take hits from the same enemy or hazard: your damage reduction grows with every hit until you become **fully immune** to that kind of damage for several minutes.
+
+## Features
+
+- **Adaptive halo** (3 animated visual states) partial protection up to 75%, then total immunity per damage type (mobs, projectiles, explosions, fire, fall, drowning, ...)
+
+- **Adaptation Points + skill tree** 6 passive skills and 4 active skills (Dharma Burst, Phase Step, Sanctuary, Wheel Overdrive)
+
+- **Adaptive Blade** ranged purifying slash, learns each enemy type, bonus vs undead, resonance with the wheel
+
+- **Reprisal, Last Breath, Anticipation**, proactive resistances (fire, water, fall, poison, wither)
+
+- **Dharma Codex** browse adaptations, buy skills, blade mastery, personal + world settings
+
+- **Custom logo** shown when you join a world
+
+- Soulbound items, English + Bahasa Indonesia, custom icons, model, particles and sounds all original
+
+## How to get it
+
+Craft **Dharma Shard** (amethyst shard + gold ingot + redstone 2) then the Wheel, Blade and Codex. Operators can use `/scriptevent dwa:give`.
+
+## Commands
+
+`/scriptevent dwa:give` `dwa:codex` `dwa:logo` `dwa:reset` `dwa:ap <n>` (operator)
+
+## Install
+
+Download the `.mcaddon`, open it with Minecraft Bedrock, then enable both packs on your world. Works on 26.60. No experiments required.
+
+## Credits & License
+
+Created by **Patrick**. All assets and code are original.
+
+Do not re-upload or sell. Videos/streams and unmodified modpacks are allowed with credit see LICENSE.txt inside the add-on.
+
+Not an official Minecraft product; not approved by or associate
+
+d with Mojang or Microsoft.

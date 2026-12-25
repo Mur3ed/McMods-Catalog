@@ -1,0 +1,85 @@
+Important
+
+- Requires Beta APIs
+
+- Requires upcoming creator features
+
+- Customizable scoreboard objective (versions 1.2+)
+
+- Admin command: /shopconfig
+
+- Player command: /shop
+
+- Behavior Pack: 6entt's Shop BP
+
+- Resource Pack: 6entt's Shop RP
+
+- If Config not working on realms, do /tag @s add Op (versions 1.1+)
+
+- https://discord.gg/QVPXr4wrQP to report bugs
+
+Features
+
+- Fully customizable shop
+
+- Create and edit categories in-game
+
+- Choose category icons
+
+- Set category positions
+
+- Add items using their Minecraft ID
+
+- Set custom prices
+
+- Set custom names
+
+- Set custom descriptions
+
+- Add enchantments and choose their levels
+
+- Enchantment glint for enchanted items
+
+- Custom enchanted books
+
+- Custom potions
+
+- Drinkable and splash potion variants
+
+- Accurate potion durations
+
+- Correct potion icons
+
+- Set item positions
+
+- Players can browse and purchase items
+
+- Uses the Money scoreboard for currency
+
+How to Use
+
+Players
+
+Run:
+
+/shop
+
+Select a category, choose an item, and purchase it using your Money.
+
+Admins
+
+Run:
+
+/shopconfig
+
+From there you can create categories and customize everything in the shop.
+
+Money
+
+The shop uses the Money scoreboard.
+
+/scoreboard objectives add Money dummy
+
+Give yourself money with:
+
+/scoreboard players set @s Money 10000

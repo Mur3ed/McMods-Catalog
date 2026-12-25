@@ -1,0 +1,81 @@
+Aoki Artifacts
+
+A complete artifact gear system for Minecraft: Bedrock Edition. Hunt mobs for artifacts, roll for the stats you want, and build your character around ten distinct set bonuses.
+
+Note: There are two files: English (AokiArtifacts_EN) and Japanese (AokiArtifacts_JP). Download the one for your language, and don't install both in the same world.
+
+Update Log
+
+ver2.5.1
+
+ver2.5.1 English version and fixes for using with other Aoki add-ons
+
+- Added an English version (AokiArtifacts_EN). Download the file that matches your language. Don't install both in the same world
+
+- Earlier versions were the Japanese version. To update a world you already play, use the Japanese file (AokiArtifacts_JP). Switching a world to the English version may not carry over your equipped artifacts
+
+- Fixed the "connection format does not match" message that appeared every time you opened a world together with my other add-ons (Magic Sword, Aoki Mob Enhance, Offhand Relics). Please update Aoki Skill Allocation as well
+
+- Damage reduction against Aoki Mob Enhance's leveled enemies is now applied inside Mob Enhance's damage calculation, so the result no longer depends on behavior pack order
+
+- Evokers now count as minibosses as intended (guaranteed drop)
+
+- Wither Skeletons, Ghasts and Breezes now count as stronger mobs; Zombified Piglins and Zombie Villagers count as common mobs
+
+ver2.5.0 Works with Aoki Mob Enhance
+
+- With Aoki Mob Enhance installed, the rarity of dropped artifacts now depends on the monster's level. Monsters below Lv20 drop nothing, and 5 artifacts only drop from Lv500+ monsters. Bosses always drop artifacts as before
+
+- Opening an unopened artifact now requires a certain world Danger (2: 60, 3: 100, 4: 150, 5: 200). The required Danger is shown on the item
+
+- Fixed unopened artifacts not stacking in your inventory
+
+- Unopened artifact names now show the rarity as text (15), because the star symbol was not displayed correctly in game
+
+ver2.4.0 Works with other Aoki add-ons
+
+- Can now be used together with Aoki Skill Allocation. Attack, crits, max HP and movement speed are added together correctly instead of being applied twice, and crits are rolled only once
+
+- Reworked how max HP and movement speed are applied. Aoki Skill Allocation uses the same system, so bonuses from both add-ons stack properly
+
+ver1.1.0
+
+- Mob drop rates significantly increased: common mobs 3% 30%, stronger mobs 8% 60%, miniboss drops are now guaranteed
+
+- Fixed a bug where boss drops (Wither) could vanish in the explosion aftermath
+
+- You can now fish up unopened artifacts Luck of the Sea makes it more likely
+
+- Equipping a new artifact over one already equipped now swaps it in a single step, no need to unequip first
+
+- Fixed the Sonic Boom beam (Warden set) not being visible, and it now auto-retargets to a nearby enemy if the original target dies before it fires
+
+- Sonic Boom damage now scales with your ATK% and ranged damage stats instead of a fixed number
+
+- Tempest set now calls down real vanilla lightning instead of a particle effect
+
+- Bulwark set's damage reduction now has an 8-second cooldown (previously could be kept active indefinitely while taking hits)
+
+- Removed the unused "Healing Bonus" stat
+
+- The equip-swap list now also shows substats, not just the main stat and crit
+
+- Artifact Pouch and Enhancement Table recipes simplified and made cheaper
+
+Features
+
+Artifact System
+
+- Five virtual equipment slots: Verdant Bloom, Fallen Feather, Hourglass of Ages, Hollow Chalice, and Crown of Order
+
+- Rarity from 1 to 5 stars, with one main stat and up to four substats per artifact
+
+- Substats are added and grow every time you enhance a piece, so no two rolls end up the same
+
+- Ten set effects, each with a separate bonus at two and four equipped pieces
+
+Getting Artifacts
+
+- Mobs drop unopened artifacts: 30% from common mobs, 60% from stronger mobs, and a guaranteed drop from minibosses and bosses
+
+- Defeating the Wither or the Ender Dragon also guarante

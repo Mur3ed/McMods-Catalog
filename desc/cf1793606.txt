@@ -1,0 +1,5 @@
+Tired of your inventory filling up with endless stacks of the same block? Overstack lets a single slot hold up to 9999 of one item. Gather wood, stone, sand or anything else that normally stacks, and it all piles into one slot instead of spreading across your whole inventory.
+
+When you hold an item, a simple line above your hotbar shows its name in white and the real amount in green, for example Oak Planks x180. If you collect more than 9999 of the same item, a new slot starts with its own count, so nothing is ever lost.
+
+Your big stacks behave the way you would expect. If you drop a stack on the ground, a floating number appears above it showing exactly how many items are there, and picking it back up gives you the whole amount. If you die, your full stacks drop with their real amounts, so you can collect everything again. If a dropped stack falls into lava or fire, lands on a cactus, falls into the void or disappears over time, the whole stack is gone, just like normal items. In creative mode, deleting a stack deletes the whole amount.

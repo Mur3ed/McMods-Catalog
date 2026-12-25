@@ -1,0 +1,73 @@
+Eat new foods. Gain hearts. Every food you taste for the first time brings you closer to more max health, up to 20 hearts, kept forever.
+
+Inspired by the famous Java mod idea (Spice of Life), rebuilt from scratch for Bedrock. No experiments needed.
+
+New in 1.1.0
+
+- 6 food groups: Garden, Meat, Fish, Bakery, Stews and Treasures. Taste every food of a group to unlock its specialty for good: from then on, its foods also give a short effect.
+
+- World settings in the game for operators: maximum bonus hearts, specialties, cravings, announcements, free journal.
+
+- Players online page: who has tasted the most?
+
+- Your 1.0.0 progress is kept, and groups you already completed are unlocked when you join.
+
+Features
+
+- Bonus hearts: at 5, 10, 16, 23 and 30 different foods you get +2 hearts. Kept after death.
+
+- Food Journal: your rank, the foods you've tasted, the ones you still need (with a hint on where to find each one), food groups, milestones and ranks. You get one on your first join, or craft it (book + apple).
+
+- 37 vanilla foods count, including cake (eat a slice!).
+
+- Works with food add-ons: any food from another add-on counts too.
+
+- Daily craving: each day you crave one food. Eat it for Regeneration II and a full belly.
+
+- Not a meal: rotten flesh, spider eyes, poisonous potatoes and pufferfish don't count. Nice try!
+
+- Multiplayer friendly: progress is per player, milestones are announced in chat.
+
+- 7 ranks: from Picky Eater to Food Legend.
+
+- English and French.
+
+Food group specialties
+
+- Garden (10 foods): Haste, 30 s
+
+- Meat (10 foods): Strength, 30 s
+
+- Fish (5 foods): Water Breathing, 60 s
+
+- Bakery (4 foods): Speed, 30 s
+
+- Stews (4 foods): Resistance, 30 s
+
+- Treasures (4 foods): Night Vision, 60 s
+
+Updating from 1.0.0
+
+Open the new .mcaddon, then in your world settings remove Hearty Appetite BP and activate Hearty Appetite BP 1.1.0 (Minecraft advises you to copy your world first: do it). Your foods and hearts are kept.
+
+Installation
+
+- Download the .mcaddon file and open it: Minecraft imports both packs.
+
+- In your world settings, turn on the Hearty Appetite behavior pack (the resource pack comes with it).
+
+- No experimental toggles needed.
+
+Compatibility
+
+- Version 1.1.0 needs Minecraft Bedrock 1.21.100 or newer. For 1.21.80 to 1.21.99, use version 1.0.0. Tested on 26.70 and 26.71.
+
+- Does not edit player.json: compatible with most add-ons.
+
+- The bonus hearts use a hidden Health Boost effect. Milk removes it for a moment, it comes back right away.
+
+Settings
+
+Operators: Food Journal > World settings. On a server: /scriptevent hearty:set hearts 6, /scriptevent hearty:set cravings off (also specialties, announce, journal). Lost your journal? /scriptevent hearty:journal opens it.
+
+License: MIT.

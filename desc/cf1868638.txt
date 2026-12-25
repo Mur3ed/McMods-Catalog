@@ -1,0 +1,95 @@
+Instant Gaming PC Setup
+
+Build a complete gaming PC in Minecraft, piece by piece. Then place the full desk setup and power it on.
+
+HOW IT WORKS
+
+1. Craft the parts from common materials (iron, gold, redstone, glass, wool, planks).
+
+2. Assemble the PC: right-click a crafting table with each part in order (Case, Motherboard, CPU, RAM, GPU, PSU, SSD). Each join appears in chat.
+
+3. Place the setup: hold the assembled Gaming PC and use it on the ground while you have all 8 desk parts (Monitor, Keyboard, Mouse, Speakers, Mic Arm, Headphones, Gaming Chair, Gaming Desk). The desk, chair, PC tower, monitor, keyboard and speakers are built in front of you.
+
+4. Power on: press the stone button on the PC tower. A "MINE PC" logo shows for 3 seconds, then the home screen opens.
+
+5. Use it: the home screen shows 9 app icons with a search line. Each app opens a demo screen. Settings has toggles.
+
+6. Sit: right-click the chair seat. Sneak to get up.
+
+FEATURES
+
+- 16 items: 7 PC parts, 8 desk parts, and the assembled Gaming PC
+
+- Step-by-step assembly with chat progress
+
+- Desk setup built from a voxel 3D model (desk, monitor, RGB keyboard, mouse, speakers, mic arm, headphones, drink can, plant, RGB PC tower and gaming chair)
+
+- Power button with a 3-second boot logo
+
+- Home screen with 9 app icons: Minecraft, WhatsApp, YouTube, Chrome, Play Store, Settings, Discord, Gallery, Mail
+
+- Settings screen with toggles
+
+- Sit on the chair
+
+- Keyboard opens a typing box, mouse opens the home screen, headphones toggle on and off
+
+REQUIREMENTS
+
+- Minecraft Bedrock Edition 26.60 or newer
+
+- Stable Script API (@minecraft/server 2.11.0 and @minecraft/server-ui 2.0.0). No experimental toggles needed.
+
+- Open flat area of about 20 x 12 blocks in front of you
+
+INSTALLATION
+
+1. Open the .mcaddon file. Minecraft imports both packs.
+
+2. Edit a world and activate both packs under My Packs in World Settings.
+
+3. Craft the parts, or get them with /give @s instantpc:pc_case (and so on).
+
+HOW TO TEST (for reviewers)
+
+1. Craft the PC Case at a crafting table (4 iron ingots and 1 glass).
+
+2. Craft the other 6 PC parts and the 8 desk parts using the recipes in the pack.
+
+3. Right-click a crafting table while holding the parts in order. Each join shows "Joined..." in chat. After the 7th join, a Gaming PC appears.
+
+4. Hold the Gaming PC, collect all 8 desk parts, and right-click the ground. The desk setup should appear about 8 blocks in front of you.
+
+5. Press the stone button on the PC tower. "MINE PC" should show for 3 seconds, then the home screen should open with 9 app icons.
+
+6. Open each app. Each one should open its demo screen.
+
+7. Right-click the chair seat to sit. Sneak to get up.
+
+8. Right-click the keyboard to open the typing box. Right-click the headphones to toggle them.
+
+KNOWN LIMITATIONS
+
+- Real apps (WhatsApp, YouTube, Chrome and others) cannot run inside Minecraft. They are demo screens.
+
+- The home screen is a list of buttons, not a full phone screen with wallpaper.
+
+- Keyboard and mouse work through menus, not real typing.
+
+- The boot logo is text for now. A logo image will be added later.
+
+- Only one desk setup per world.
+
+- Speakers and mic arm are decoration only.
+
+- The seat uses an invisible minecart. Report it if it behaves oddly.
+
+- The setup area is cleared before building, so existing blocks there are removed.
+
+CHANGELOG
+
+See above.
+
+Found a bug? Comment with your Minecraft version, your device, and the steps to reproduce it.
+
+Made by MineMods Team.

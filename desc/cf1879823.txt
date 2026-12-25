@@ -1,0 +1,29 @@
+# Challenge Totem Item
+
+**Challenge Totem Item** is a script-based add-on for **Minecraft Bedrock Edition** that turns your survival world into an exciting **item collection challenge** centered around the Totem.
+
+## Features
+
+* **Custom Script Mechanics:** Powered by the Minecraft Script API (`scripts/main.js`) for smooth, lag-free tracking.
+
+* **Achievement-Friendly Structure:** Uses standard Behavior and Resource packs without modifying `player.json`.
+
+* **Plug & Play:** Just apply both packs to your world and start the challenge.
+
+## How to Install
+
+1. Download the `.mcaddon` file.
+
+2. Open the file to automatically import **ChallengeTotemItem_BP** and **ChallengeTotemItem_RP** into Minecraft Bedrock.
+
+3. Create a new world or edit an existing one.
+
+4. Activate both the **Behavior Pack** and the **Resource Pack** in your world settings.
+
+5. Make sure **Beta APIs** (Experiments) are enabled if required by your Minecraft version.
+
+## Compatibility
+
+* **Platform:** Minecraft Bedrock Edition (Windows, Android, iOS, Consoles).
+
+* **Multiplayer:** Compatible with realms and multiplayer worlds.

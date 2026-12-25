@@ -1,0 +1,145 @@
+ECLIPSE SOVEREIGN - Add-on Information
+
+======================================
+
+Version: v52
+
+Type: Minecraft Bedrock add-on (Behavior Pack + Resource Pack)
+
+File: EclipseSovereign_v52.mcaddon
+
+ABOUT
+
+-----
+
+A large boss and RPG add-on. Explore the Twilight Realm, Skyreach, Lost Isles and
+
+The Hollow, fight bosses with hundreds of abilities, build castles and homes, join
+
+factions, tame pets and mounts, farm, cook, brew and enchant.
+
+REQUIREMENTS
+
+------------
+
+- Minecraft Bedrock 1.21.120 or newer (the resource pack needs this version).
+
+- Turn on the "Beta APIs" experiment for the world.
+
+- Activate BOTH packs: Eclipse Sovereign [BP] and Eclipse Sovereign [RP].
+
+INSTALL
+
+-------
+
+1. Open EclipseSovereign_v52.mcaddon with Minecraft (it imports both packs).
+
+2. Create or edit a world, then add both packs and enable Beta APIs.
+
+3. Load the world.
+
+GATES AND MOBS (v47)
+
+--------------------
+
+Ordinary mobs and pets that walk into a lit gate travel to the Twilight Realm; walking
+
+into a gate there sends them back to where they came from. Eclipse's own mobs, boss-fight
+
+mobs, the Ender Dragon and the Wither stay where they are.
+
+RTX / VIBRANT VISUALS (v48-v51)
+
+-------------------------------
+
+- Includes PBR texture sets (normal + metalness/emissive/roughness maps) for blocks,
+
+entities and armor.
+
+- Soft shadows, colored point and static lights for glowing blocks, sun/moon lighting,
+
+and water waves, caustics and clear water color.
+
+- To see it: Settings > Video > Graphics Mode > Vibrant Visuals (or Ray Tracing on an
+
+RTX PC), and enable the Eclipse Sovereign [RP] pack in the world.
+
+- Vibrant Visuals / Ray Tracing cannot be forced on by an add-on; the player must
+
+choose it in Video settings.
+
+- Known limit: in vanilla biomes the game's own per-biome lighting overrides the pack's
+
+sun and moon lighting file. Shadows, block lights, PBR and water still apply.
+
+PACK DESCRIPTIONS
+
+-----------------
+
+[BP] Eclipse Sovereign v52 - a large boss and RPG add-on. Explore the Twilight Realm,
+
+Skyreach, Lost Isles and The Hollow, fight bosses with hundreds of abilities, build
+
+castles and homes, join factions, tame pets and mounts, farm, cook, brew and enchant.
+
+Mobs can use the gates. Requires Beta APIs.
+
+[RP] Eclipse Sovereign resource pack: custom models, textures, menu logo and backgrounds,
+
+plus RTX / Vibrant Visuals support with PBR textures, soft shadows, colored lights and
+
+water effects.
+
+VERSION HISTORY
+
+---------------
+
+v51: water reflections/caustics/waves, deeper shadows.
+
+v50: ULTRA RTX pass.
+
+v49: RTX shadows + colored lights.
+
+v48: RTX / Vibrant Visuals PBR texture sets.
+
+v47: Mobs can walk through the gates.
+
+v46: 4-style boss health bars, Starlit Log/Leaves, Glimmer Vine, Glow Pool.
+
+v45: Starlit Grass Block, Starlit Dirt, Moonpetal, Starlit Mossy Bricks.
+
+v44: Custom top-of-screen boss bar.
+
+v43: Enchant books.
+
+v42: Weapons, guardians, ruins, professions, machines, minigames, tester kit.
+
+v41: Crops, dishes, beasts, mounts, enchants.
+
+v40: Guide, starter kit, balance.
+
+v39: Boss mutators, legendary armor.
+
+v38: Lunar Sovereign, village, raids, medals.
+
+v37: Waystones, story, tower, dungeon, duels, market.
+
+v36: Reliable return to the Overworld.
+
+v35: One tap opens every workstation block.
+
+v34: Admin Console (settings menu), The Abyss (deeper Hollow layer, Abyss Sigil), War Titan, castle sieges, real beds + bedroom + greenhouse + furniture + friends' homes.
+
+v33: Mob abilities now work in every dimension (Skyreach, Lost Isles, The Hollow).
+
+v32: Ambient music per dimension and event, polished textures, balance fixes.
+
+v31: Faction castles on floating islands.
+
+v30: Hollow bosses + faction war.
+
+v29: Pets + Alchemy.
+
+v28: Total Eclipse + Meteor Showers, safer homes.
+
+v27: Blood Moon, treasure maps + dig spots, The Hollow dimension, private homes, Factions + reputation, Eclipse Forge (auto-smelter, alloys), custom enchants (Lifesteal, Cleave, Overload). Eclipse Sovereign: Herald, brood, 428 abilities, Twilight Realm (needs B

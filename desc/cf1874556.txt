@@ -1,0 +1,63 @@
+DESCRIPTION:
+
+LetterDrop turns Minecraft into a survival game show. Every round a letter spins, locks, and you get ten seconds to find a block that starts with it and stand on it. Miss, and the ground around you is deleted.
+
+How it works
+
+1. Press Start in the panel. A round begins after the interval you set.
+
+2. The letters spin in the title. One letter locks and holds for half a second.
+
+3. A countdown runs in the action bar, 10 down to 1.
+
+4. At zero you are frozen in place and every block in a 16x16 column around you is removed, from the top of the world down to bedrock, except blocks whose name starts with that letter. Bedrock always stays.
+
+5. If you are standing on a matching block you survive. If you are not, you fall.
+
+6. If you dropped three or more blocks, a single layer of glass appears at your old ground level. The moment you come to rest on bedrock, you are returned to the spot you froze at, so you can walk back to solid ground. If you only dropped a block or two, nothing is placed and nothing moves you.
+
+What you need
+
+- Minecraft Bedrock 1.26.60 or newer
+
+- No experimental features, achievements stay on
+
+- Behaviour pack only, nothing else to install
+
+Using it
+
+- Open the panel by right-clicking with the LetterDrop Book. It is given to you automatically on first join.
+
+- Start / Stop: one button, toggles the whole session.
+
+- Countdown: 5 to 60 seconds.
+
+- Round interval: 30 to 600 seconds.
+
+Letters and blocks
+
+23 letters can come up: A B C D E F G H I J L M N O P Q R S T U V W Y.
+
+K, X and Z never come up because the game has no solid full block starting with them (K has only kelp, X has none, Z has only a zombie head).
+
+The pack ships a curated list of 106 blocks, but at clear time any block whose name starts with the letter survives, including blocks from other packs. Water and lava only survive on a W or L round.
+
+Settings worth knowing
+
+- Keep inventory is switched on by the pack, so a fall costs you the round, not your items.
+
+- The letter pool comes from the blocks that actually exist near you, so a stone-and-dirt area gives you different letters than a jungle or a nether trip.
+
+Warning
+
+Every round permanently deletes terrain. Run it in a spare world, or in an area you do not mind losing. Stop does not restore the ground.
+
+Copyright Disclaimer
+
+Creator: Tamilcrafters
+
+2026 Tamilcrafters. All rights reserved.
+
+You may use this addon in your worlds, Realms, and servers. You may not redistribute, reupload, modify and republish, or claim this addon as your own without explicit permission from the creator.
+
+Please share the official download link instead of uploading the files elsewhere.

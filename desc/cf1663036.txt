@@ -1,0 +1,39 @@
+# SGM Admin & Troll Panel Addon (MCPE / Bedrock)
+
+Take full control of your Minecraft server with the ultimate **SGM Admin & Troll Panel**! Powered by Script API (`@minecraft/server`), this addon gives you access to advanced admin tools, fun pranks, item spawning, and world managementall accessible right from a **Compass**.
+
+---
+
+### Key Features
+
+* **Multi-Language Support:** Automatically detects player settings (English, Turkish, Russian, Japanese).
+
+* **Dynamic Player Selector:** Easily target specific online players for heals, clearing inventories, or pranks without typing names manually.
+
+* **Smart Item Spawner:** Automatically converts local item names (e.g., "netherite klc") into valid Minecraft item IDs.
+
+* **Troll & Prank Tools:**
+
+* Play fake Creeper sound right behind your friends.
+
+* Summon harmless lightning strikes.
+
+* Launch players into the air with Levitation.
+
+* Blind targets with instant Blindness effect.
+
+* **Admin Utility:** Toggle Gamemodes (Creative, Survival, Spectator), Teleport to players, bring players to you, and restore health.
+
+* **World Control:** Instantly change time (Day/Night) and weather (Clear/Rain) with a single tap.
+
+---
+
+### How to Use
+
+1. Grant yourself admin access in chat: `/tag @s add admin`
+
+2. Hold a **Compass** (`minecraft:compass`) and right-click / tap the screen.
+
+3. Access the menu and enjoy!
+
+> **Note:** Make sure **Beta APIs** (or HTML / Scripting Capabilities) is enabled in your world settings!

@@ -1,0 +1,5 @@
+Attempts to replicate the effects of entity culling by making players and certain other entities invisible when they are not on screen.
+
+Potentially increasing performance since it reduces work on rendering unnecessary entities. Especially on multiplayer servers.
+
+Mainly works on 26.52+

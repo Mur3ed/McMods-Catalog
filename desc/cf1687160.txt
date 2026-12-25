@@ -1,0 +1,47 @@
+This texture pack makes parts of your skin glow like enderman eyes! This is highly customizable, works on both the slim and wide arm models, and also works with 128x skins. This also works on servers.
+
+You can customize the resource pack using its settings:
+
+- You can enable/disable the pack anytime you want without leaving, even when in a server. This is to allow players to be able to disable it when they're using a custom player model, like when you switch costumes in the Hive server.
+
+- You can switch between using a slim and a wide arm model
+
+- You can choose to remove the built-in darkening on the sides of the emissive parts of your skin. This will make them render entirely in full brightness, but makes them look less natural.
+
+Limitations
+
+Unfortunately there are some limitations to this texture pack due to Bedrock being hardcoded or something just being impossible to do.
+
+- You can't see the emissive skins of other players, only your own.
+
+- This doesn't work with Vibrant Visuals due to Bedrock hardcoding it so that players will always never be emissive.
+
+- This texture pack uses the player.entity.json, which means that it is incompatible with all resource packs/add-ons that use the player.entity.json too.
+
+Images
+
+Milky skin from Casualties:Unknown; made by me
+
+Works with 128x skins too!
+
+Kasane Teto skin by Conaxx0369 (https://www.planetminecraft.com/skin/kasane-teto-6581859/)
+
+Works in servers like the Hive!
+
+Skin made by me :3
+
+It is also visible underwater
+
+How to Customize
+
+- After you have downloaded the texture pack, open its folder up and go to textures\entity\player_emissive_skin. There you will find a texture named emissive_skin_texture.png
+
+- Copy your skin into the folder and replace emissive_skin_texture.png with your skin. Make sure that the file name is still "emissive_skin_texture.png". It doesn't matter if your skin is 64x or 128x, since both of them will work fine.
+
+- Edit the texture. Remove all the pixels that you don't want to be glowing, and only keep the ones that do need to be glowing.
+
+- Save the file, and you should be good to go!
+
+This skin has been in my computer for almost a year now, and I have unfortunately forgotten where I originally found it. But I found a close match which is here: https://www.planetminecraft.com/skin/cool-boy-5698047/
+
+Here is also a video tutorial :]

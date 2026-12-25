@@ -1,0 +1,147 @@
+ZYNOVA'S REDLINK
+
+Wireless Redstone Network
+
+Addon for Minecraft Bedrock Edition
+
+Creator: Zynova
+
+Category: Redstone Technology Utility
+
+Version: 1.2.2
+
+Target: Minecraft Bedrock 1.21+ (Beta APIs required)
+
+OVERVIEW
+
+Zynova's Redlink is a wireless redstone system for Bedrock. Place a Transmitter, power it with a lever, dust, or any redstone source, then link one or more Receivers by coordinates. The receiver outputs the same signal no wires across your base, farms, or builds.
+
+Built for survival and hardcore: craftable, persistent links, safe with unloaded chunks, and designed to stay stable on mobile and desktop.
+
+FEATURES
+
+Wireless redstone send ON/OFF and signal level without cables
+
+Coordinate linking open the receiver UI and enter exact X, Y, Z of the transmitter
+
+One-to-many many receivers can listen to one transmitter
+
+Toggle / Level mode receiver follows the transmitter power (015)
+
+Pulse mode short pulse when the transmitter turns on
+
+Persistent links connections survive world reloads and chunk unload
+
+Chunk-safe links are not deleted when chunks unload; receivers re-sync when you return
+
+Empty-hand UI interact with the receiver without holding a block
+
+Survival recipes craftable with iron, redstone, and quartz
+
+Hardcore compatible same recipes and behavior as Survival
+
+BLOCKS
+
+REDLINK TRANSMITTER
+
+Compact industrial tower: black metal base, dark panels, red energy core, central antenna and side spikes. Detects redstone from levers, dust, torches, buttons, pressure plates, and more.
+
+REDLINK RECEIVER
+
+Industrial base with a tilted satellite dish, feed arm, and red signal accents. Links to a transmitter by coordinates and outputs redstone to adjacent dust, lamps, and devices.
+
+HOW TO USE
+
+1. Craft and place a Transmitter.
+
+2. Power it (e.g. lever on the side).
+
+3. Place a Receiver anywhere in the same dimension.
+
+4. Tap the receiver (empty hand is fine).
+
+5. Choose "Set Transmitter Coords".
+
+6. Enter the transmitters X, Y, Z (from the coordinates on screen).
+
+7. Choose mode: Level (follows the lever) or Pulse.
+
+8. Save. Put redstone dust or a lamp next to the receiver.
+
+Flip the lever the receiver matches the transmitter.
+
+TIPS
+
+Multiple receivers can use the same transmitter coordinates.
+
+Unload and reload chunks freely; when you come back, the receiver updates to the current transmitter state.
+
+Sneak + hold a block if you need to place against the receiver without opening the UI.
+
+CRAFTING
+
+TRANSMITTER
+
+RECEIVER
+
+Crafting table only. Both packs must be active for recipes to appear.
+
+INSTALLATION
+
+1. Download the .mcaddon file.
+
+2. Open it with Minecraft (or import from Storage).
+
+3. Create or edit a world Experiments enable Beta APIs.
+
+4. Activate "Zynova's Redlink Behavior" and "Zynova's Redlink Resources".
+
+5. Load the world.
+
+IMPORTANT: Beta APIs is required. Without it, scripts and the receiver UI will not run.
+
+COMPATIBILITY
+
+Minecraft Bedrock Edition 1.21+
+
+Windows, Android, iOS, Console (where addons + Beta APIs are available)
+
+Survival / Hardcore / Creative
+
+Does not require Education Edition
+
+Single player and local worlds
+
+Realms/servers only if they allow behavior packs + Beta APIs
+
+KNOWN LIMITS
+
+Same dimension only (Overworld Nether linking is not supported).
+
+Unloaded receivers cannot update in real time (engine limit). When the chunk loads again, they re-sync to the transmitter.
+
+Custom models are Minecraft-scale voxels (tower + dish silhouettes), not high-poly CGI.
+
+Keep redstone dust or lamps adjacent to the receiver for output.
+
+CREDITS
+
+Zynova design, branding, addon
+
+REDLINK wireless redstone system
+
+TAGS
+
+redstone, wireless, technology, utility, script-api, beta-apis, survival, hardcore, zynova, redlink, transmitter, receiver, automation
+
+SHORT BLURB
+
+Wireless redstone for Bedrock. Link a transmitter to receivers by coordinates no wires, survival-ready, chunk-safe.
+
+CHANGELOG
+
+v1.2.2 Recipe unlocks for crafting table
+
+v1.2.1 Pack name: Zynova's Redlink
+
+v1.2.0 Chunk-safe links; receivers re-sync 

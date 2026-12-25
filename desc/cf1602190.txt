@@ -1,0 +1,31 @@
+Corpse
+
+Join our discord: https://discord.gg/K5j5Y95tfn
+
+Instead of mobs vanishing into smoke the second they die, Corpse leaves behind a short-lived body in a ragdoll-style pose.
+
+It is purely visual. Vanilla death behavior stays untouched, so mobs still drop all their normal loot and XP.
+
+Features
+
+- Adds death visuals for a wide range of vanilla Bedrock mobs
+
+- Matches body shapes to humanoid, four-legged, small, and large mobs
+
+- Chooses front, back, left, or right poses based on movement and hit direction
+
+- Leaves vanilla loot and XP drops completely alone
+
+- Plays a subtle impact effect as the body hits the ground
+
+- Cleans up corpses after a few seconds
+
+- Limits active corpses at once to keep the world tidy
+
+- Bundles both the behavior pack and resource pack
+
+Notes
+
+Turn on Beta APIs in your world settings, as the addon relies on Bedrock scripting. A few entities are excluded on purpose, including players, projectiles, and certain special mobs.
+
+Built for players who want mob fights to have a bit more weight without messing with combat, loot tables, or survival balance.

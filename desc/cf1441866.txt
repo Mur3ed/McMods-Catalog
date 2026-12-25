@@ -1,0 +1,29 @@
+after a death
+
+After respawning, you receive a notification in the chat detailing which items and levels you lost. If you log out immediately after dying and log back in later, you will still receive this chat notification.
+
+When you die, a certain percentage of your items depending on the settings is copied into your grave, while the rest is kept. The same applies to your levels.
+
+Grave map
+
+After death, you receive a map with the coordinates and dimensions of the grave. If the grave is moved, for example by water, the coordinates will not be synchronized. When the map is used, the coordinates and dimensions are sent in the chat.
+
+settings
+
+The settings can be configured directly within the behavior pack and can be verified using /settings.
+
+Run /settings to display the settings directly in the chat.
+
+Private graves
+
+With the private graves setting enabled, only the owners of the graves can open their own graves. If the ignore players with OP setting is also enabled, players with operator privileges can open graves regardless of the "private graves" setting.
+
+Teleport with a map
+
+If you enable the allow teleporting setting in the behavior pack and then interact with the grave map, you will be teleported to the grave's location.
+
+Open grave
+
+You can open the grave by interacting with it and remove the items you want. To retrieve the remaining items as well as any levels from the grave, you must first crouch and then interact with the grave. Doing so will also display the items you have received in the chat.
+
+player heads: There is a 10% chance that destroying a grave will drop a player head bearing the name and coordinates of the grave.

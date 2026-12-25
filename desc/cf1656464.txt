@@ -1,0 +1,29 @@
+TPA Addon
+
+Player Teleport Request Add-on
+
+Ask to teleport to another player, the safe way with confirmation, so no one gets teleported without agreeing first.
+
+Features:
+
+- Request System: Send a teleport request to any online player
+
+- Accept / Deny: The target player decides whether to allow it
+
+- Auto-Expire: Unanswered requests automatically expire after 60 seconds
+
+- Teleport Cooldown: Prevents teleport spam between requests
+
+- Works for ALL players no operator permissions needed
+
+- Easy setup just install and use, no configuration required
+
+Commands:
+
+- /tpa:request <player> Send a teleport request to a player
+
+- /tpa:accept Accept the pending request (requester is teleported to you)
+
+- /tpa:deny Decline the pending request
+
+Ideal for SMPs and community servers where players want to meet up quickly without griefing risks from unwanted teleports.

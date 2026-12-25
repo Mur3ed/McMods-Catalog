@@ -1,0 +1,35 @@
+Project Name (PVP Classic)
+
+PVP Classic Sky Bridges & Team Duels (Multiplayer Mini-Game)
+
+Summary
+
+An automated multiplayer PvP mini-game for Minecraft Bedrock! Randomly splits friends into Red and Blue teams, spawns sky bases with maxed Netherite gear, and tracks live match scores.
+
+Full Description
+
+PVP Classic brings fast-paced, competitive team battles straight into your Minecraft Bedrock multiplayer world. Designed specifically for playing with friends, this add-on automatically builds high-altitude sky bases, equips both teams with top-tier gear, and manages every round from start to finish without requiring complex command blocks or manual setup.
+
+How It Works:
+
+Multiplayer-Only Protection: If you join a world alone, the arena stays inactive so you can play normal survival. As soon as 2 or more players join the server or world, the PvP match begins automatically.
+
+High Sky Lobby (Y = 230): Before each round, players are teleported to a high glass lobby in the sky. Anti-fall protection prevents players from jumping down early until teams are assigned.
+
+Random Team Assignment: Players are randomly shuffled and divided into Blue Team and Red Team, then teleported to opposing floating bases separated by a 70-block gap.
+
+Team Chests & Countdown (1 - 2 - 3 - Fight!): Inside each team's base house is a chest stocked with maxed-out enchanted Netherite armor, weapons, golden apples, and wool blocks (70 Blue Wool / 69 Red Wool) for bridging. Once both teams collect their gear from the chests, a full-screen 1 - 2 - 3 - Fight! countdown triggers and unlocks the base barriers.
+
+No Respawns Mid-Round & Live Scoreboard: A live score counter (Blue 0 / 0 Red) stays visible on your screen. If you are eliminated during a round, you enter Spectator Mode until one team wipes out the other.
+
+Dynamic Round Rewards: After every victory, the score updates (1 / 0, 0 / 1, etc.), teams are randomly reshuffled, and the base chests refill with randomized enchanted weapons, golden apples, and 69 blocks for the next battle.
+
+Quick Exit Menu: Need to leave the match? Simply Sneak + Use an item to open the Are you shore To exit PVP? confirmation menu (Yes / No).
+
+Installation & Setup:
+
+1. Download the PVP Classic .mcpack file and import it into Minecraft Bedrock.
+
+2. Create a new world (or edit an existing multiplayer world), go to Behavior Packs, and activate PVP Classic.
+
+3. Invite your friends to join the world the match will start automatically once at least 2 players are online!

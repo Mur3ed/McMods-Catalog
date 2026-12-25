@@ -1,0 +1,27 @@
+Your village is short on workers. Luckily the zombies need the money.
+
+Hold an emerald, tap a mob, and it signs up. A name tag appears over its head with its new job, and from then on it works for you. Every job is decided by who you hire:
+
+MobJobWhat it does
+
+Zombie or huskLumberjackBrings you logs from a real tree near it (a trunk of 3 or more logs with leaves on top), every 30 seconds. It never cuts your blocks.
+
+Skeleton or strayGuardShoots monsters that come within 10 blocks, if it can see them. Never other workers.
+
+ShulkerTurretStays on its block and fires a magic zap at monsters up to 16 blocks away, even with its shell shut, floating them up for a moment. Its own bullets are removed before they reach you. Shulkers live in End cities, so this is a late game hire: it guards the spot where you hire it, and if its block breaks it hops to a new spot and guards there.
+
+PigTruffle HunterDigs up a find every minute: potatoes, carrots, mushrooms, seeds, gold nuggets, and once in a long while a diamond.
+
+CowTannerA piece of leather every minute, no cow harmed.
+
+ChickenEgg FarmerEggs and feathers.
+
+SheepTailorWool in its own colour. Shear it and it takes a break.
+
+Payday One emerald pays a worker for one Minecraft day. Tap it again with an emerald to pay ahead, up to 7 days. Forget to pay and it goes on strike: the tag turns red and work stops. A whole unpaid day after that and it quits for good.
+
+Your workers are good employees. They stay close to where you hired them, never hurt you, your villagers or each other (only the guard's shots hit monsters), and hired zombies and skeletons do not burn in daylight. Their name tag also keeps them from despawning.
+
+Type /jobs:list any time to see who works for you and how long they are paid for. The host and operators can pause everyone with /jobs:off (wages pause too) and send them back with /jobs:on. No cheats needed.
+
+Limits: 12 workers per player. Workers only work while you are within 48 blocks, and they stop dropping things if 10 items are already lying at their feet. Mobs that already have a name cannot be hired. Achievements stay on. Script only, with a tiny resource pack for the sparkle. Works on Bedrock 1.26.50 and newer (tested on 1.26.70).

@@ -1,0 +1,3 @@
+This addon allows players to finally throw fire charges!
+
+Note: Before v1.1.0, this addon alters the small_fireball.json file in order to set it's minecraft:is_summonable to true. If you have another addon that changes small fireballs, it may conflict. (Unless it also has minecraft:is_summonable set to true)

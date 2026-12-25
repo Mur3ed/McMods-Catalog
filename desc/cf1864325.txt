@@ -1,0 +1,78 @@
+Kubik Blacklist
+
+Keep griefers and troublemakers off your server without commands, config files or restarts.
+Open the menu, pick a player, ban. Done.
+
+Features
+
+- Permanent & timed bans 1 hour, 1 day, 7 days, 30 days or a custom duration like 2h, 3d, 1d12h
+
+- Ban reasons shown to the banned player in their own game language
+
+- Player overview online players first, then everyone who has joined before. Tap a name to ban.
+
+- Join log with filters (name, time range, allowed/blocked) and time zones
+
+- Join attempt counter see how often a banned player tried to come back
+
+- Chat alert + sound when a banned player tries to join (all players or admins only, custom sound & text)
+
+- Admins & owner admins can manage bans and can never be banned. Operators are admins automatically.
+
+- Custom kick message with placeholders {player}, {reason}, {until}
+
+- 8 languages: English, Deutsch, Espanol, Francais, Portugues, Polski, Turkce,
+
+- All data is saved in the world no external files needed
+
+Stable or Beta?
+
+Stable
+Beta
+
+Experiments needed
+None
+Beta APIs
+
+Banned players
+Kicked right after joining
+Blocked before entering the world
+
+Detects name changes
+
+Banned players stay banned after changing their gamertag
+
+Use either Stable or Beta per world not both.
+
+How to use
+
+- Add the pack to your world (and enable Beta APIs for the Beta version)
+
+- Join as operator a welcome screen appears
+
+- Open the menu with /kubik:blacklist
+
+Commands (also work from the server console):
+
+- /kubik:blacklist open the menu
+
+- /kubik:blacklist ban <player> [duration] [reason] e.g. /kubik:blacklist ban Steve 7d "Griefing"
+
+- /kubik:blacklist unban <player>
+
+- /kubik:blacklist info <player> list log
+
+Works with Kubik Whitelist
+
+Kubik Blacklist runs side by side with Kubik Whitelist separate data, separate commands, no conflicts.
+Want a private server? Use the Whitelist. Public server? Use the Blacklist. Both? Go for it.
+
+Need a custom addon?
+
+I build custom Bedrock addons and server systems join my Discord!
+
+- Discord: discord.gg/4MPS7c8nZq
+
+- YouTube: youtube.com/@Prokubik-YT
+
+- TikTok: tiktok.com/@prokubik_yt

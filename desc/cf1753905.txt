@@ -1,0 +1,19 @@
+Makes it easier to terraform and manage your farms in survival worlds by disabling the durability mechanic from the shovel and hoe tools. Does not disable achievements.
+
+No_Durability_Shovels_and_Hoes
+
+Disables durability loss on shovels and hoes by resetting their durability damage (if there's any) every 20 ticks, essentially repairing them. This way the mod is not persistent and if you ever remove the mod the affected tools return to normal.
+
+No_Durability_Shovels_and_Hoes_Persistent
+
+Disables durability loss on shovels and hoes by making the tools unbreakable (if they are breakable). This is persistent, so if you ever remove the mod, the tools affected by the mod remain unbreakable.
+
+Installation
+
+Download the mod. You should get a .mcpack file.
+
+Double click the .mcpack file. Minecraft should launch.
+
+Once Minecraft is in the main menu you should get a notification that the mod is being installed.
+
+Once installed enable the mod in your world's behavior packs and you're done!

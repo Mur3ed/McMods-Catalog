@@ -1,0 +1,129 @@
+Relations
+
+Status Book Mod
+
+A Minecraft Bedrock Edition addon that adds a full XP-based character progression system. Every player spawns with a unique Status Book open it (right-click or type !status) to spend your experience levels across 13 stats and turn your character into a killing, mining, and survival machine.
+
+Achievement Friendly earn achievements while using this addon! No hidden experimental flags, no compatibility tricks it just works alongside your normal Survival progress.
+
+WHY STATUS BOOK? (Tech Advantages)
+
+Ultra Lightweight: The entire addon weighs ONLY ~16 KB! Zero lag, perfect for low-end mobile devices and heavy servers.
+
+100% Mod Compatibility: This addon DOES NOT use player.json! You can safely pack it into any custom modpack with other heavy addons, weapons, or armor without any code conflicts or breaks.
+
+Built on Script API: Modern, optimized, and safe code structure for the latest Minecraft versions runs entirely on the stable API track, no experimental toggles required.
+
+How It Works
+
+Upgrade currency is your experience levels
+
+Each stat has its own max level and a cost per level that scales gradually as you invest more
+
+Bulk purchase: buy up to 10 levels of a stat in a single transaction via a dedicated slider no more clicking one level at a time
+
+Any stat can be reset for a 75% refund of invested levels
+
+Full RU/EN language support with an in-menu toggle
+
+The book cannot be dropped or renamed it stays with you permanently
+
+What Full Progression Gives You (13/13 Maxed Out)
+
+Stat
+
+Max Level
+
+Effect at Max
+
+Health
+
+20
+
++200 HP on top of your base health (11x your standard health pool)
+
+Resistance
+
+25
+
+Resistance V (unlocks only once Health reaches level 10+)
+
+Speed
+
+20
+
+Speed XX fine-tune the actually applied level via a dedicated slider without losing what you purchased
+
+Strength
+
+20
+
+Strength XX a massive melee damage boost
+
+Fire Resistance
+
+1
+
+Full immunity to fire and lava damage
+
+Jump
+
+3
+
+Jump Boost III
+
+Vampirism
+
+10
+
+Heal 40% of the damage you deal on every hit
+
+Regeneration
+
+5
+
+Regeneration V
+
+Luck
+
+20
+
+80% chance of an extra ore drop when mining
+
+Haste
+
+5
+
+Haste V
+
+Exp Luck
+
+5
+
+Greatly increases the odds of maximum XP drops from kills (regular mobs: 5 XP, bosses: 50 XP)
+
+Auto Smelt
+
+2
+
+All mined ores and blocks (sand, cobblestone, netherrack, etc.) instantly become their smelted result on break
+
+Night Vision
+
+1
+
+Permanent night vision
+
+Extra Features
+
+Dedicated "Smelt All" button instantly converts every smeltable block in your inventory into its final product (with a confirmation prompt)
+
+Active Speed level slider buy the max, apply only what you need
+
+Bulk-buy slider for every stat plan your XP spending in one go instead of many small purchases
+
+Protection against accidental drops and anvil renaming of the Book
+
+Fully compatible with vanilla potion effects stack them freely
+
+Requirements: Minecraft Bedrock 1.21.10+. No experimental toggles needed works out of the box in a normal Survival world.

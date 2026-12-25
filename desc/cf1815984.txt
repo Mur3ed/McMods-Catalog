@@ -1,0 +1,125 @@
+Full guide with pictures on my website
+
+New YouTube channel: @thedemontuanmc: pack showcases and new releases
+
+Always get the latest version and the newest updates first on thedemontuan.dev
+
+Move like a ninja. Jump again in mid-air, slide down walls, hang on them, climb up and kick off into wall jumps. Normal jumping stays exactly like vanilla.
+
+One add-on, Bedrock 1.20.80 and newer (tested up to 26.66). No experimental toggles, no items, nothing to craft.
+
+Pictures on this page are AI-generated illustrations; the real in-game look is different.
+
+Quick start
+
+- Open the .mcaddon file. Minecraft imports the behavior pack.
+
+- Edit your world Behavior Packs activate Double Jump & Ninja Moves.
+
+- Jump, then press jump again in the air.
+
+Moves
+
+Move
+How
+
+Air jump
+Press jump in the air. 5 jumps before you touch the ground again.
+
+Wall slide
+Fall next to a wall while looking at it: you slide down slowly.
+
+Wall jump
+Press jump while touching a wall: you kick off away from it.
+
+Wall hang
+Hold sneak next to a wall: you hang on it. Your grip lasts 3 seconds.
+
+Climb
+Hold sneak and look up at the wall: you climb. At the top edge you vault onto it.
+
+Glide
+Hold sneak while falling in open air: you float down slowly.
+
+- No fall damage while you slide, hang, climb or glide.
+
+- The action bar shows your air jumps left and your grip.
+
+- Sprinting makes air jumps go further.
+
+Settings (cheats on)
+
+Command
+What it does
+
+/scriptevent tdt_doublejump:toggle
+Turns the moves off or on for you only
+
+/scriptevent tdt_doublejump:set air_jumps 3
+Air jumps per landing (default 5)
+
+/scriptevent tdt_doublejump:set cooldown 10
+Ticks between air jumps (default 10)
+
+/scriptevent tdt_doublejump:set power 100
+Jump strength in % (default 100)
+
+/scriptevent tdt_doublejump:set grip 60
+Wall grip in ticks (default 60 = 3 s)
+
+/scriptevent tdt_doublejump:set walls 0
+Turns all wall moves off (1 = on)
+
+/scriptevent tdt_doublejump:set enabled 0
+Turns the add-on off for everyone (1 = on)
+
+/scriptevent tdt_doublejump:reset
+Back to the defaults
+
+Good to know
+
+- Bedrock scripts on 1.20.80 can't read your movement keys, so "pushing into the wall" means looking at the wall.
+
+- Doesn't work while flying, swimming, gliding with an elytra, riding or on ladders and vines: vanilla handles those.
+
+- It does not replace any vanilla file, so it works next to other add-ons.
+
+Also on Java Edition
+
+The original is a Java datapack (1.18+). The guide on my website covers both editions.
+
+More on my website
+
+TDT Datapack is the home of every pack I make: full guides with pictures, install help, changelogs and news when a new pack or update comes out.
+
+Want to play new datapacks, mods and add-ons early and get the newest updates for the ones you already have? Visit TDT Datapack first: new releases and updates come out there before anywhere else.
+
+- This pack: full Double Jump guide and changelog
+
+- More packs:
+
+- Saitama: One Punch Man: 8 punch modes, Genos and Lord Boros
+
+- Mahoraga: Wheel of Adaptation: adapt to any damage after 5 turns
+
+- Sukuna: King of Curses: Dismantle, Cleave and the Malevolent Shrine domain
+
+- Shadow Monarch: Arise: raise the mobs you kill as a shadow army
+
+- Realistic Survival: thirst, the toilet, injuries and body temperature
+
+- ThrowAxe: throw any axe and pick it up like a trident
+
+- Sword Blocking: 1.8 sword blocking is back
+
+- Never miss an update: tap the bell on the pack page to get a notification the moment a new version is out, or open "Check for updates" in the pack's in-game settings
+
+- Community: Discord server: new releases are posted there automatically, plus help and suggestions
+
+- Questions or bugs: contact me or leave a comment here
+
+- Videos: @thedemontuanmc on YouTube
+
+- Made by TheDemonTuan
+
+How to install: Video tutorial Written guide

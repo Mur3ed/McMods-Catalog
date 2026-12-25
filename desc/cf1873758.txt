@@ -1,0 +1,85 @@
+Realistic Injury System is a survival add-on that introduces an injury mechanic designed to make combat, falls, and low-health situations more impactful. Instead of simply losing health, players can suffer different injuries that affect their abilities and require time to recover.
+
+Features
+
+Broken Bones
+
+- Players can suffer leg and arm fractures from falls and combat.
+
+- Injuries have two severity levels: mild and severe.
+
+- Leg fractures reduce movement speed.
+
+- Arm fractures reduce attack damage.
+
+Head Trauma & Concussions
+
+- Players can suffer concussions from dangerous falls and powerful combat hits.
+
+- Concussions cause temporary blindness and nausea.
+
+- Severe concussions also cause weakness.
+
+Injury Recovery System
+
+- Every injury has its own recovery timer.
+
+- Mild injuries take approximately 2 minutes to heal.
+
+- Severe injuries take approximately 5 minutes to heal.
+
+- Multiple injuries can occur at the same time.
+
+- Injuries are saved when players leave and restored when they rejoin.
+
+- Injuries are cleared upon death.
+
+Custom Sound Effects
+
+Experience injuries with custom audio effects:
+
+- Bone-cracking sounds when fractures occur.
+
+- Ringing sounds when concussions occur.
+
+- Heavy breathing when health reaches 3 hearts or below.
+
+- Heartbeat sounds during critical-health situations.
+
+Critical Health System
+
+Low health becomes more intense with additional audio effects:
+
+- Heartbeat.
+
+- Heavy breathing
+
+- Both audios activate at 3 hearts or below and stop repeating once health rises above that threshold.
+
+Medical Status
+
+Players can check their current injuries and recovery progress using:
+
+/scriptevent injury:check
+
+The medical status displays active injuries, their severity, remaining recovery time, and whether the player is healthy.
+
+Multiplayer Support
+
+The add-on is designed to work in multiplayer worlds, allowing players to experience injuries and their effects together. Custom sounds require the accompanying resource pack.
+
+Add-on Information
+
+- Platform: Minecraft Bedrock Edition
+
+- Current Version: 1.6
+
+- Type: Survival / Realism / Gameplay
+
+- Includes: Behavior Pack and Resource Pack
+
+Future Development
+
+More features may be introduced in future updates, including bleeding, medical supplies, bandages, splints, and advanced medical treatment.
+
+Make every fall, fight, and close encounter more dangerous with Realistic Injury System!

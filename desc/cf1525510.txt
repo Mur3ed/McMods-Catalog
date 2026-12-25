@@ -1,0 +1,25 @@
+This script will protect your home from other players and is perfect for multiplayer servers
+
+Lets get started!
+
+Opening the menu is very simple. Just open the chat and type:
+
+/vx:landclaim
+
+After confirming, the menu will appear.
+
+In the menu, the first three buttons are important. Press Get Land Tool to receive the tool used for claiming your land.
+
+Getting money is also very easy. Simply enable cheats in your world settings, then open the chat and type:
+
+/scoreboard objectives add money dummy
+
+/scoreboard players add @s money count
+
+More details on how to use it can be found in the "Land Tool"
+
+This add-on supports Core UI.
+
+Download Core UI here: https://www.curseforge.com/minecraft-bedrock/scripts/core-ui
+
+support Land Claim 1.0.2+

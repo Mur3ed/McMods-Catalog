@@ -1,0 +1,61 @@
+AFK CHUNK LOADER
+
+The Ultimate Survival-Friendly Chunk Loader & Automated Farm Simulator for Minecraft Bedrock & Realms.
+
+The AFK Bot Add-On by @Sycure_Gaming is a lightweight, all-in-one survival solution that keeps your chunks loaded and your farms actively producing resources even when you are far away, in another dimension, or offline on your Realm all while keeping your world 100% Achievement & Trophy Friendly.
+
+Crafting & Quick Setup
+
+Crafting an AFK Bot Remote is easy and accessible right in early-game survival:
+
+- Recipe Ingredients: Redstone Torch 2, Compass 1 (Crafting Table)
+
+How to Use:
+
+- Deploy: Hold the AFK Bot Remote and right-click / tap Use. An AFK Bot deploys directly at your feet, locking a 4-chunk ticking area and starting the active farm simulation engine.
+
+- Control Menu: Sneak + Use the Remote (or right-click an existing bot) to open the interactive AFK Bot Control Panel. Here you can toggle farm modules, inspect live nearby farm diagnostics, or teleport between your active bots.
+
+- Easy Removal: Sneak + Hit the bot to instantly pick it up and cleanly remove its ticking area.
+
+- Click Here And Get Your First Server -
+
+Use Code - "SycureGaming" for 25% Off
+
+Farm Compatibility (Now 100% Active!)
+
+Unlike standard /tickingarea loaders that only process redstone, this add-on features a custom Active Farm Simulation Engine that bypasses Bedrock's strict player-distance limitations:
+
+- Iron Farms: Automatically simulates player village activation. Spawns Iron Golems directly on farm platforms and assists kill-chamber harvesting when you leave the area.
+
+- Crops & Botanical Farms: Simulates random block ticks across a 64-block area. Actively grows Wheat, Carrots, Potatoes, Beetroot, Sugar Cane, Bamboo, Cactus, Kelp, Sweet Berries, Cocoa Beans, Nether Wart, Torchflowers, Pitcher Plants, and Melon/Pumpkin stems + fruiting.
+
+- Livestock & Animal Farms: Baby cows, sheep, pigs, chickens, rabbits, and villagers receive simulated aging ticks and mature into adults. Includes passive egg laying for chickens and wool regrowth for sheared sheep.
+
+- Hostile Mob Farms (Creepers, Zombies, Skeletons, Spiders, Witches): Solves Bedrock's instant despawn bug! Spawns hostile mobs in dark farm chambers within a 44-block sphere and grants despawn protection so mobs drop into your kill chambers instead of vanishing. Automatically detects trapdoor ceilings for specialized Creeper farms.
+
+- Realms Offline Catch-Up Engine: Bedrock Realms hibernate when 0 players are logged in. When any player reconnects, the bot calculates elapsed offline time (up to 12 hours), grows crops/animals, and deposits simulated loot (Iron Ingots, Gunpowder, Bones, Arrows, Rotten Flesh, String) directly into your farm's collection chests and hoppers!
+
+- Redstone & Machinery: Super-smelters, item sorters, minecart loaders, piston feeds, and flying machines run seamlessly.
+
+Key Features
+
+- 100% Achievement Friendly: Does not require experimental toggles or cheats, keeping Xbox achievements and PlayStation trophies fully enabled.
+
+- Invulnerable Bot Entity: The AFK Bot has built-in persistence, 100 HP, knockback immunity, fire/lava immunity, water breathing, and protection from monster and environmental damage.
+
+- Optimized Performance: Tick cycles are distributed across staggered intervals to prevent server lag and maintain smooth 20 TPS gameplay.
+
+- Teleport Navigation: Quickly navigate between all deployed bots across the Overworld, Nether, and End straight from the remote's menu.
+
+- Help Me -
+
+Frequently Asked Questions (FAQ)
+
+Q: Does this add-on disable achievements ?
+
+A: No. The add-on is 100% achievement-friendly. It runs purely on standard Script API and behavior pack components without requiring experimental toggles or cheats.
+
+Q: Why didn't basic chunk loading work for my farms before?
+
+A: In vanilla Minecraft Bedrock, the /tickingarea command only keeps redstone and basic block updates running. Iron golem spawning, crop random ticks, animal growth, and

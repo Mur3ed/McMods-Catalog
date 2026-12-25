@@ -1,0 +1,73 @@
+RSR Auth System - Stop Fake Accounts & Griefers
+
+Are you running a Bedrock server that allows Guest accounts?
+Tired of people joining with someone else's name to grief your world?
+
+This add-on adds a secure Login / Register system to protect your server!
+
+Features
+
+- Secure Authentication - Every player must Register on first join and Login on every rejoin
+
+- Full Anti-Bypass Protection - Unauthenticated players cannot:
+
+- Move or Fly
+
+- Send Chat Messages
+
+- Break or Place Blocks
+
+- Change Gamemode
+
+- Use Commands
+
+- Session Based - Players must login again after leaving, preventing session hijack
+
+- Password System - Simple and lightweight using Dynamic Properties, no scoreboard lag
+
+- Change Password - Built-in command to change your password anytime
+
+- Server Friendly - Works on Realms, BDS, Aternos, NetherHost, etc.
+
+- Lag Free - No ticking entities, no constant scoreboard checks
+
+How It Works
+
+- Install the Behavior Pack to your world/server
+
+- Enable Beta APIs in Experiments
+
+- First-time players will see a Register form
+
+- Returning players will see a Login form every time they join
+
+- Once logged in, players receive the tag rsr:logged and can play normally
+
+Commands
+
+- /rsr:change_password - Change your current password
+
+Technical Info
+
+- Saves passwords using Player Dynamic Properties (persistent after restart)
+
+- Uses inputPermissions to freeze players safely
+
+- Supports Minecraft Bedrock 1.21.90+
+
+License & Credits
+
+All Rights Reserved - Do Not Reupload
+Author: Randi Saputra R
+If you see this add-on re-uploaded without permission, please report it.
+
+FAQ
+
+Q: Does it work for Xbox / PlayStation players?
+A: Yes, all platforms.
+
+Q: Will passwords be lost after restart?
+A: No, passwords are saved permanently.
+
+Q: Can admins bypass login?
+A: No, everyone must login, but you can manually add tag rsr:logged if needed.

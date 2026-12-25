@@ -1,0 +1,85 @@
+Vortex CPS Manager [v1.2.0]
+
+Take total control of combat and clicking speeds on your server. CPS Manager is an advanced, lightweight management tool designed to limit clicks-per-second (CPS), detect autoclickers, and enforce fair play.
+
+IMPORTANT: This addon requires the BETA API toggle to be enabled in your world settings!
+
+i Looking for older versions? Note that legacy version v1.0.0 is exclusively available inside our Discord server.
+
+Commands & Configuration
+
+Managing your server's click limits is incredibly simple with in-game commands:
+
+- /cps:config Opens the configuration menu to toggle features, adjust settings, or reset to defaults.
+
+- /cps:status Checks your current live CPS stats (supports Command Blocks!).
+
+- /cps:display Toggles a live, real-time CPS counter on your screen.
+
+Key Features
+
+Limit & Customization
+
+- Adaptive CPS Limits: Set your maximum allowed CPS anywhere from 1 to 50 clicks.
+
+- Per-Item Tuning: Set distinct CPS limits depending on what you are holdingcustomize rules for Hand, Sword, or Axe.
+
+- Right-Click Restraints: Limit right-clicking speeds to stop block-spamming or fast item use.
+
+Anti-Cheat & Leniency
+
+- Pattern Detection: Advanced heuristics detect unnatural, repetitive autoclicker patterns.
+
+- Lag Leniency: Automatically adjusts thresholds during server lag to prevent false positives.
+
+- Join Grace Period: Gives players a brief moment to load in securely before click-tracking begins.
+
+- Exemptions Built-In: Admins and players with the cps_bypass tag are automatically exempt from limits.
+
+Punishment System & Escalation
+
+Choose exactly how you want to handle click violators. Punishments can escalate dynamically with free warnings before a penalty triggers!
+
+- Hit Cancellation: Silently cancels illegal hits.
+
+- Potion Effects: Inflict Weakness, Slowness, or Mining Fatigue (Levels I-V, 1-60 seconds).
+
+- Server Enforcement: Kick players, hand out temporary bans, or execute a Custom Command automatically.
+
+- Audio Alerts: Play warning sounds when a player triggers a click threshold.
+
+Custom Alerts & Localized Menus
+
+- Dynamic Chat Messages: Fully customize alert strings using smart variables like {cps} and {max}.
+
+- Multi-Language Support: Configure the addon seamlessly using the /cps:lang command. Fully localized in:
+
+- English
+
+- Spanish
+
+- French
+
+- Portuguese
+
+- German
+
+Changelog [v1.2.0]
+
+- + Re-designed configuration menu with an Enable switch and a "Reset to Defaults" option.
+
+- + Added right-click CPS and per-item limit tracking (Hand, Sword, Axe).
+
+- + Added autoclicker pattern detection, lag leniency, and a join grace period.
+
+- + Added escalating punishments with free warnings and warning sounds.
+
+- + Added dynamic potion punishments (Slowness, Mining Fatigue), kick, temp ban, and custom command execution.
+
+- + Added /cps:lang (English, Spanish, French, Portuguese, German).
+
+- + Added live visual UI tracking with /cps:display.
+
+- + Added command block support for /cps:status.
+
+- - Removed the legacy output mode dropdown menu (replaced by clean, individual feature toggles).

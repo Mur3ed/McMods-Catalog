@@ -1,0 +1,34 @@
+What it does
+SepWorks Vein Miner mines a whole connected ore vein for you. Sneak and break one ore block with a pickaxe, and every connected block of the same ore is mined automatically, one block at a time, until the vein is cleared or the block limit is reached. Your pickaxe must be strong enough for the ore, and mining stops if you switch hotbar slots or your pickaxe breaks.
+
+Features
+
+- Automatic ore-vein mining: sneak and break one ore block to clear the connected vein
+
+- Fortune, Silk Touch and Unbreaking are all respected, so drops and tool durability behave as if you mined each block yourself
+
+- Pickaxe tiers matter: a weaker pickaxe cannot mine a higher-tier ore and you get a warning instead
+
+- Mining stops safely when you switch hotbar slots or when your pickaxe breaks
+
+- Settings menu to turn vein mining on or off and to set the maximum blocks mined per vein (default 96, up to 128)
+
+- Works with stable script APIs, with no Beta APIs or experimental gameplay required
+
+How to use
+
+- Activate the SepWorks Vein Miner behaviour pack in your world.
+
+- Hold a pickaxe, sneak, and break an ore block to mine the whole connected vein.
+
+- To change settings, run sepworks:veinminer to open the settings menu; no cheats are required for this command.
+
+- Use a strong enough pickaxe for the ore you are mining for example, a diamond pickaxe for diamond ore.
+
+Compatibility
+
+- Minecraft Bedrock 26.50 and 26.40
+
+- No Beta APIs or experimental gameplay required
+
+- Works in single-player worlds; the config command does not require cheats

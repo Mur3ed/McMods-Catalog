@@ -1,0 +1,119 @@
+AuthUser is an Authorization personal information security
+
+It allows to secure your world before enter play & support for dedicated server upcoming soon, etc.
+
+HOW TO IMPORT & WORK?
+
+first your going to download mcpack and import minecraft
+
+when import done your going to make create world and Activate beta-api plus 26.20+ and make sure script works on latest version. to control admin commands Use: /tag @s add owner or more..
+
+WHY AUTHUSER?
+
+They are several many commands and super security it has contains 70+ commands so very secure mod! Use: "/" Prefix for command bedrock, so this mod still under developing. so please don't touch from the script maybe cause broke or may not work without permission and make sure don't forget to feedback us on the comment.
+
+AUTHUSER CHANGELOG TABLE: All known issues have been resolved!
+
+AuthUser v4.2(New) - Changelog
+
+All known issues have been resolved!
+
+What
+Was
+Fixed
+
+accountHistory and authConsoleLogs undeclared
+BUG
+Declared at top of core.js
+
+xalias.js keyed by name not ID
+BUG
+Switched to player.id + dynamic properties
+
+xconfig.js allowUi hardcoded false
+BUG
+Added auth:allowui toggle command
+
+xconfig.js owner tag self-assign
+BUG
+Removed owner from dropdown
+
+xgave.js keyed by name not ID
+BUG
+Switched to player.id
+
+auth:alias session-only
+BUG
+Now persists via dynamic properties
+
+auth:email name mismatch
+BUG
+Removed auth prefix from command list
+
+auth:unmute missing from center UI
+BUG
+Added to Commands List UI
+
+auth:spam name mismatch
+BUG
+Fixed command name
+
+auth:jslogs name mismatch
+BUG
+Renamed to auth:authjslogs
+
+auth:logfilter crashes at runtime
+BUG
+authConsoleLogs now declared
+
+auth:export crashes at runtime
+BUG
+accountHistory now declared and mapped correctly
+
+auth:loginhistory not registered
+MISSING
+New command added
+
+auth:sync not registered
+MISSING
+New command added
+
+auth:suspend not registered
+MISSING
+New command added
+
+auth:viewnotes not registered
+MISSING
+New command added
+
+auth:limit not registered
+MISSING
+New command added
+
+AuthUser v4.2(New) - ThirtyFoxMC - All issues resolved!
+
+AUTHUSER V2.0 TUTORIAL:
+
+SCREENSHOTS:
+
+(Register Preview Showcase 1/4)
+
+(Login Preview Showcase 2/4)
+
+(AuthUser Configuration Preview Showcase 3/4)
+
+(AuthUser Captcha Preview Showcase 4/4)
+
+CREDITS:
+
+Inspired by: @Nickuc
+
+The creator of OpenNLogin Plugin.,
+
+EXPERIMENT REQUIRE:
+
+SOCIALS
+
+JOIN OUR COMMUNITY!
+
+If you want to support the project!

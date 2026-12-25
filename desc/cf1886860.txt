@@ -1,0 +1,71 @@
+NexaryX Storage
+
+Stop opening every chest to find that stack of iron. Craft a Storage Phone, register your containers, and find what you need. Version 0.3.0 adds optional remote item retrieval.
+
+Minecraft Bedrock 26.70 minimum. Mojangs latest stable hotfix is 26.71. Import the .mcaddon and activate both the resource and behavior packs in your world. This is a public beta for Bedrock, not Java Edition.
+
+NEW IN 0.3.0 REMOTE RETRIEVAL
+
+Find items and transfer them directly from registered chests or barrels to your inventory. Each successful retrieval deducts 1 experience level from the player (free in Creative).
+
+Open Find items or Items, select a material, then choose Bring to inventory.
+
+Choose the quantity. The phone displays the verified stock and your experience level before you confirm.
+
+- Projects: Bring materials calculates the missing amount for each goal, subtracts what you already carry, and attempts to retrieve all available missing materials in a single action that deducts 1 experience level if items are transferred (free in Creative).
+
+- Trapped chests: single and double trapped chests are now supported.
+
+- Uses the nearest loaded, verified registered containers first and respects the selected zone.
+
+- Only items that fit are moved. Remaining items stay in storage; no XP is charged when nothing moves.
+
+- Enchantments and durability are preserved. Retrieval notifications are private to the phone user.
+
+- Performance: faster zone loading, fewer world writes, compact backward-compatible last-seen records, and updated phone and pack text.
+
+- Upgrade: Existing 0.1.9 worlds and registrations are intended to carry over. Back up your world before updating. Minimum engine 1.26.70; Script API modules remain unchanged.
+
+See Files for the availability of the 0.3.0 public beta.
+
+Craft the Storage Phone
+
+At a crafting table, put three copper ingots down each outer column. In the center column put a glass pane on top, an Ender Pearl in the middle, and redstone dust at the bottom. You craft the phone in Survival; it is not given automatically.
+
+Register storage
+
+Point the phone at a regular chest, trapped chest, or barrel you placed with the add-on active, then use it and choose a name. To register quickly, sneak and use. A double chest counts as one entry (54 slots); both halves must be yours. If a pair is ambiguous, leave a gap on each side.
+
+Find items
+
+Search by full or partial item name, or by ID. The phone shows the verified total, how many each container holds, and its distance. Unavailable containers are marked separately; older counts do not inflate verified totals.
+
+Mark a location
+
+Choose a search result to mark the container. A turquoise arrow and nearby outline point to the chest or barrel for up to 20 seconds. Opening the marked container clears your marker.
+
+My storage
+
+Browse up to 96 registered single or double regular chests, trapped chests, and barrels per player per world. Mark, rename, assign a zone, or remove a record without deleting the actual container.
+
+Items
+
+Browse verified stock by category and see the total and the containers for each material. Refresh to check the latest available stock.
+
+Projects
+
+Create a private material checklist and set a target for each item. See what you have and what is missing. Projects track progress without reserving items. In 0.3.0, use Bring materials to retrieve the available items you are missing.
+
+Zones
+
+Group your entries under labels like House or Workshop. Zones are private groups, not physical areas or claim protection.
+
+Storage statistics
+
+Check used and free slots, see capacity by container, and filter for full containers.
+
+Language
+
+Switch between English and Spanish from My storage. The preference is individual.
+
+Privacy and limits: The phone indexes your registered regular chests, trapped chests and barrels. Remote retrieval is optional and available in 0.3.0; it does not remotely open or physically lock containers or grant access to another players registered

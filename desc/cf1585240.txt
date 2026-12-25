@@ -1,0 +1,175 @@
+BlueMods Essential+
+
+https://bluemods.neocities.org
+
+An all-in-one Minecraft Bedrock addon designed to provide essential for both Realms and dedicated servers.
+
+Note:
+
+- This add-on is still not compatible with other add-on. (related to chat ranks)
+
+Features
+
+- The Best AutoMod Add-on
+
+- Panel for Everyone
+
+- Anti Dupe Bundles
+
+- Anti Stacked Items
+
+- Anti Crasher
+
+- Anti Badwords
+
+- Anti Spamming
+
+- Anti Force Nuker
+
+- Anti Illegal Items
+
+- Anti CBE Exploits
+
+- Anti Creative Mode
+
+- Anti Lore Containers
+
+- Anti Operator Blocks
+
+- Anti Duplicate Message
+
+- Anti Invalid Namespoof
+
+- Anti InCombat Logging
+
+- Anti Agent Mob & NPC Systems
+
+- Projectile Sound
+
+- Chat Ranks (Automated)
+
+- Previous Banned (Hackers)
+
+- Custom Welcome System
+
+- Custom Chat Rank Displays
+
+- Rank Display Name
+
+- Modules for Commands
+
+- Modules for Detection
+
+- Enable/Disable Chat Display
+
+- Chat Configuration
+
+Limitations
+
+The prevention system in our addon is basic, meaning not all exploits or cheat movements can be completely prevented. While it helps reduce unfair advantages, more advanced hacks may still bypass some detections.
+
+Installation
+
+-
+Go to the official BlueMods website or GitHub page.
+
+-
+Download the BlueMods Addon file.
+
+-
+Open your Minecraft world settings.
+
+-
+Import the downloaded BlueMods Addon into your world.
+
+-
+Enable Beta APIs and Education Edition in your world settings.
+
+-
+After importing, type !ping in the chat.
+
+-
+If the addon is working, youll get a response. If not, double-check the addons requirements.
+
+-
+Before using commands like !? or !help, you need to give a player admin rights.
+
+-
+Type: !op add <player> (replace <player> with the exact username, including capitalization).
+
+-
+If !op doesnt work, use this command instead: /tag @s add admin.
+
+-
+Using Commands: Always use the players exact username (including uppercase and lowercase letters) when running commands.
+
+-
+Important Tip: Never give the "op" or "trusted" tags to players you dont know or trust. This keeps your server safe.
+
+Contribute
+
+Want to help improve BlueMods AntiCheat?
+
+- Report issues on our GitHub Issues page.
+
+- Submit pull requests with bug fixes or new features.
+
+- Join our community for discussions and updates.
+
+Requirements
+
+- Beta APIs: Required to enable command functionality.
+
+- Upcoming Creator Features: Enable for custom entities and advanced features.
+
+Why enable these?
+
+These settings are essential for running commands and features that operate in beta mode. By enabling them, you ensure that your server is secure from cheaters and the addon functions as intended.
+
+License
+
+This project is licensed under the GNU AGPLv3, allowing you to modify.
+
+Recommendations
+
+- 8Crafter's Debug Sticks, Chat Ranks, Custom UI, and JavaScript Commands/Script REPL, and Server Utilities add-on - It is highly recommended that you enable this because it will allow for the UIs of this add-on to look a lot nicer, the add-on itself is also extremely useful. For more help with this add-on check out this discord server: 8Crafter Studios.
+
+Developers
+
+-
+@BlueModsYT (BlueShadow) - FOUNDER
+
+- Email: @bluemodsyt
+
+- Discord: BlueMods Studios
+
+- Website: bluemods.neocities.org
+
+-
+@Trokkk (Former Developer of BlueMods AC)
+
+- No Contact Details Provided
+
+-
+@ModdedPro (MP09) - HELPER
+
+- No Contact Details Provided
+
+-
+@8Crafter - HELPER
+
+- Email: @8crafter
+
+- Discord: 8Crafter Studios
+
+- Website: 8crafter.com
+
+- Website 2: wiki.8crafter.com
+
+Downloads
+
+- BlueMods (Recommended)
+
+- CurseForge
+
+Contact us by joining our official Discord server for bug fixes and suggestions.

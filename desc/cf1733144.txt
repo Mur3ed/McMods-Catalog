@@ -1,0 +1,87 @@
+Java-style OffHand for Minecraft Bedrock
+
+Hold a in one hand and keep your sword ready. Eat while you mine. Throw an without swapping. Use your offhand for weapons, projectiles, potions, food, tools and blocks, with a custom OffHand HUD that works on touch, controller and PC keyboard. Over 1,400 items supported.
+
+Requires Minecraft Bedrock 1.26.50 or later.
+
+Achievement friendly: this addon does not disable achievements, and /f works without cheats.
+
+Update note: until Mojang officially releases the OffHand in 2027, I'll stop updating this addon. If you want achievements in the meantime, BrineFlash OffHand is here for you.
+
+IMPORTANT
+
+Using Flarial Client? Set your Swap Method to Double-Sneak in the Behaviour Pack settings to avoid UI errors.
+
+Using Deesse UI? Set your Swap Method to Double-Sneak in the Behaviour Pack settings to avoid UI errors.
+
+Download BrineFlash-OffHand-V2.0.0.mcaddon (Behaviour Pack + Resources Pack) from the Files tab.
+
+New in V2.0.0 (and since V1.5.0)
+
+- Only 2 packs now. The Assets Pack is merged into the Resources Pack, so you only enable the Behaviour Pack and the Resources Pack. No more missing HUD icons.
+
+- Vanilla HUD restored. The hotbar, inventory button, boss bar and item name are back in their normal places.
+
+- Books & Pottery Sherds in the OffHand: and all 23
+
+- Feed and breed animals from the OffHand: love mode, babies, and animals that follow you while you hold their food.
+
+- More OffHand items: plus a you can block with by holding use, like Java.
+
+- Swap Method setting: choose Slot Swap or Double-Sneak in the Behaviour Pack settings.
+
+- Vibrant Visuals support.
+
+- Riptide fixes: it now works in natural rain, with a proper launch distance and no shaking.
+
+- Faster HUD: in my testing the frame rate went from 30-40 FPS to 50-60 FPS.
+
+- More reliable swap button, and armor trims are kept when you swap armor.
+
+- Firework fixes: and keep their flight duration, colors and effects, and the can use a from the OffHand.
+
+See the Files tab for the full changelog.
+
+- Download BrineFlash-OffHand-V2.0.0.mcaddon and open it. It imports 2 packs: Behaviour Pack and Resources Pack.
+
+- Create or edit a world.
+
+- Under Behavior Packs, activate BrineFlash OffHand Behaviour.
+
+- Under Resource Packs, activate BrineFlash OffHand Resources.
+
+- Put a supported item in your OffHand and use it.
+
+Make sure both packs are activated, or the HUD icons and visuals will not work.
+
+Updating from an older version? The old Assets Pack is not needed anymore. You can remove it from your worlds.
+
+Swap your Main Hand and OffHand in one tap, almost instantly.
+
+- Touch: tap the OffHand slot. With an empty OffHand, tap the highlighted area shown in the GIF.
+
+Empty OffHand: tap the highlighted area.
+
+OffHand with an item: tap the highlighted OffHand slot.
+
+- Controller: double-press Sneak (B on Xbox, Circle on PlayStation).
+
+- PC / keyboard: use the /f command (no cheats needed), or bind it to a Command Macro in Settings Controls Keyboard & Mouse.
+
+- Swap Method: in the Behaviour Pack settings, pick Slot Swap (default) or Double-Sneak. Double-Sneak works on any device and turns the invisible slot button off.
+
+Left-handed players: in the Behaviour Pack settings, set Left Handed Inventory to On to move the OffHand slot to the other side of the hotbar.
+
+Bow zoom (/setfov)
+
+When you shoot the from the OffHand, the screen zooms while you draw. To make the zoom match your game, run /setfov <30-110> (or /offhand:setfov) and type the same number as your in-game FOV slider. It works for every player and needs no cheats.
+
+More tips
+
+- Both packs must be on. If the HUD icons are missing, check that the Behaviour Pack and the Resources Pack are both active.
+
+- Main Hand goes first. If your Main Hand item, or the block you are looking at, can do something, that action comes first. If an OffHand item doesn't work, check this.
+
+- Eating: ordinary food can't be eaten at full hunger, like vanilla.
+
+- Books: an OffHand book can't open its reading or w

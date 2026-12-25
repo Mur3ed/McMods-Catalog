@@ -1,0 +1,33 @@
+Add two devastating, fully configurable weapons to your Minecraft Bedrock world using the Script API! Perfect for admin fun or chaos servers.
+
+1. The Sniper
+
+Item: Spyglass (Rename to sniper)
+
+Effect: Instant hitscan kill .
+
+Recoil: Applies heavy knockback to the shooter (Toggleable).
+
+2. The Arrow Canon
+
+Item: Fishing Rod (Rename to arrow gun)
+
+Shotgun Mode: Fires a horizontal wall of super-speed arrows.
+
+Rain Mode: Summons an air strike of arrows from the sky onto your target.
+
+Usage: Sneak + Right Click to switch modes. Right Click to fire.
+
+3. Admin Config UI
+
+Item: Fishing Rod (Rename to arrow config)
+
+Features: Open a GUI to adjust arrow counts, toggle sniper knockback, and manage a Whitelist/Blacklist system.
+
+Security: Only players with the op tag can access the menu.
+
+Persistent: All settings are saved to the world file.
+
+Created by : crownbossyt
+
+Disclaimer the image in gallery is enhanced by ai

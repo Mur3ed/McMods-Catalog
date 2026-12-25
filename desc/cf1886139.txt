@@ -1,0 +1,39 @@
+Land Claims and Shops Protect Your Land, Trade With Friends
+
+Run a friendly Bedrock server without the griefing headaches. Players claim the chunk they stand in, trust their friends to build there, and buy and sell through a money scoreboard and shop form all set up in game, with no experimental toggles.
+
+Claims
+
+- /claim protects the 16 by 16 chunk you stand in, from bedrock to sky.
+
+- /unclaim, /claims and /claiminfo manage and inspect your land.
+
+- /trust Name lets a friend build and open containers in your chunks; /untrust takes it back.
+
+- Walking into someone else's land shows their name on the action bar.
+
+Money and shop
+
+- /balance, /pay and /baltop run the coin economy.
+
+- /shop opens the shop form to buy and sell; /sellhand sells what you hold.
+
+- Operators tune claim limits, costs and prices in game with /claimadmin, /shopadmin and /eco.
+
+Good to know
+
+- Stable Script API only no experiments, achievements stay on.
+
+- Type /landhelp in game for the full command list. If another add-on uses the same command name, put senjacraft: in front, like /senjacraft:claim.
+
+- Works in local worlds, Realms and dedicated servers.
+
+Requirements
+
+- Minecraft Bedrock 26.50 / 26.60
+
+Install
+
+Open the .mcaddon, then add the behaviour pack to your world.
+
+Not affiliated with Mojang or Microsoft.

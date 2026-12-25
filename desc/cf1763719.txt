@@ -1,0 +1,119 @@
+ProxChat Bedrock Proximity Voice Chat for Bedrock Servers
+
+ProxChat adds proximity voice chat to Minecraft Bedrock. Players can speak to one another directly through their web browsers. The closer they are to each other in-game, the louder their voices will be.
+
+HOW IT WORKS
+
+-
+
+The mod allows players to use proximity voice chat on Minecraft Bedrock.
+
+-
+
+Each player opens the ProxChat website, enters their Minecraft username and inputs the 4-digit verification code displayed in-game.
+
+-
+
+Once connected, players can hear others nearby, with volume levels adjusted based on distance.
+
+-
+
+No additional voice software is required. All players need is a compatible web browser and a microphone.
+
+-
+
+Player positions are used to calculate the distance between players and adjust their voice volume.
+
+INSTALLATION ON A BEDROCK SERVER
+
+-
+
+Download the ProxChat Bedrock server mod.
+
+-
+
+Install the mod according to the provided instructions.
+
+-
+
+Configure the necessary server settings.
+
+-
+
+Enable the Beta APIs experiment in your world settings and make sure the required Script APIs and permissions are enabled.
+
+-
+
+Restart the server if necessary.
+
+-
+
+Players can then open the ProxChat website and follow the connection instructions.
+
+CONFIGURATION
+
+-
+
+Website: https://voilechatbedrock.archeo.workers.dev
+
+-
+
+Voice chat: Proximity-based voice communication.
+
+-
+
+Verification: 4-digit code displayed in-game.
+
+-
+
+Player positions: Used to calculate proximity and adjust voice volume.
+
+REQUIREMENTS
+
+-
+
+A compatible Minecraft Bedrock server.
+
+-
+
+A compatible Minecraft version.
+
+-
+
+An internet connection.
+
+-
+
+A modern web browser and a microphone for each player.
+
+LINKS
+
+-
+
+ProxChat Website: https://voilechatbedrock.archeo.workers.dev
+
+-
+
+ProxChat Paper Plugin: https://www.curseforge.com/minecraft/bukkit-plugins/proxchat-voice-bedrock
+
+-
+
+Discord: https://discord.gg/NYCJTBTdaF
+
+-
+
+ProxChat Helper for Bedrock survival worlds: https://voilechatbedrock.archeo.workers.dev/mods
+
+Credits and Authorization
+
+Original project: ProxChat
+Original author: flestpaslatour
+Author of this version: flestpaslatour
+
+I am the original creator of ProxChat and authorize the publication of this modified version.
+
+Modifications
+
+This version adapts ProxChat for use as a mod on Minecraft Bedrock servers.
+
+The goal is to provide proximity voice chat for Bedrock players while maintaining compatibility with the ProxChat website and its voice communication system.

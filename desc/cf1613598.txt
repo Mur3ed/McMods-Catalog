@@ -1,0 +1,53 @@
+About
+
+Auto XP brings experience from defeated mobs directly to the player who earned it.
+
+Kill a mob with a sword, bow, or another projectile and its experience orbs travel straight to you. There is no need to cross dangerous terrain, climb down from a distant position, or lose experience after a long-range shot.
+
+Features
+
+- Automatically delivers experience orbs from defeated mobs
+
+- Supports melee, bows, and other player-owned projectiles
+
+- Works across long combat distances while the defeated mob is loaded
+
+- Preserves the original vanilla experience orbs and their exact rewards
+
+- Keeps normal Mending repairs, pickup sounds, and visual feedback
+
+- Routes mob experience to the player who earned it in multiplayer
+
+- Lightweight event-based behavior with no recurring world-wide scans
+
+- No new items, menus, commands, or experimental toggles
+
+- Compatible with Vibrant Visuals
+
+How to use
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Activate both the Auto XP Behavior Pack and Resource Pack for your world.
+
+- Defeat a mob normally with melee or a projectile.
+
+- Its experience orbs automatically travel to you.
+
+Notes
+
+- Auto XP affects experience dropped by mobs defeated by players.
+
+- Experience from bottles, furnaces, mining, fishing, and commands keeps its normal behavior.
+
+- Experience cannot be retrieved from chunks that were already unloaded before the add-on could see it.
+
+- No gameplay settings or experimental toggles are required.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.0 or newer
+
+- Behavior Pack and Resource Pack must both be active
+
+- No external add-on dependencies required

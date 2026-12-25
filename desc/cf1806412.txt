@@ -1,0 +1,7 @@
+Running water finally reshapes the land. Place a water source on grass or dirt and watch it carve streams, dig pools and form waterfalls over time, just like real erosion. Flowing water digs into the ground beneath it, with the end of the flow and waterfalls digging the deepest, and it slowly dissolves walls of soft blocks when there is open air on the other side.
+
+Soil breaks down step by step, from grass to dirt, coarse dirt, mud, gravel, sand and clay, until it is finally washed away. Dense materials resist the current: cobblestone and stone bricks grow moss near water, and mossy stone erodes only very rarely, so building with dense blocks is the only real protection. Once soil is eroded, there is no way to restore it.
+
+Everything can be tuned from an in-game settings menu. Sneak and use a clock, or run /scriptevent fk:config, to choose a speed preset from Slow to Insane (up to 10000%), adjust downward, stream-bed and side erosion, control moss growth, set the range around the player, or turn erosion off completely. Settings are saved per world. This is a behavior pack only, no resource pack is needed, and erosion only happens near players, so it stays lightweight.
+
+Inspired by the Java mod "Water Erosion" by 13rac1.

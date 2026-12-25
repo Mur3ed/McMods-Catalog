@@ -1,0 +1,64 @@
+-----English Version-----
+
+Overview
+
+This add-on includes features to eliminate minor inconveniences that can sometimes be encountered while playing Minecraft.
+These features can be broadly divided into those that are activated by entering a special message in the chat box, and those that are activated by using a specific item ("using an item" refers to right-clicking while holding the item in your right hand).
+
+Definition of Terms
+
+"Command": A message sent in the chat box that executes a certain function.
+"Item and Function Linked": An item that executes a certain function when used.
+"Tool": An item that is linked to a function.
+"tpPlaces": A collection of coordinates and their names stored as pairs.
+"tp": A function that teleports the player 100 meters in line of sight or to coordinates stored in tpPlaces.
+"coord": A function that checks block coordinates.
+"cleaner": A function that kills item entities and XP orbs around the player.
+"tpTool": A tool that executes tp.
+"coordTool": A tool that executes coord.
+"cleanerTool": A tool that executes cleaner.
+
+List of Functions
+
+tp
+
+This function teleports the player 100 meters in line of sight or to coordinates stored in tpPlaces. This function is executed using both a tool and a command.
+
+tpPlaces was implemented to make teleporting more intuitive and easier.
+If you name the coordinates you frequently teleport to and register them in tpPlaces, you can teleport by typing the name instead of typing the coordinates in the chat box.
+You can also register as many coordinates as you like in tpPlaces.
+It's much easier to name and save the coordinates you frequently use than to memorize them all.
+Furthermore, if you select one of the coordinates registered in tpPlaces and link it to a tpTool, you'll be able to teleport to that location simply by left-clicking with the tpTool.
+- You can manage tpPlaces using the tpPlaces command.
+Enter "tpPlaces add <coordinate name>" to register the player's coordinates, along with their name, in tpPlaces.
+To delete a registered coordinate, enter "tpPlaces remove <coordinate name>".
+If you want to delete all coordinates at once, enter "tpPlaces reset".
+Alternatively, by entering "tpPlaces list", all registered coordinates will be displayed in the chat box along with their names.
+Furthermore, by entering "tpPlaces combine <coordinate name>", you can link the coordinates corresponding to that name to a tpTool.
+Incidentally, the coordinates registered in tpPlaces, their names, and the coordinates linked to tpTool will be maintained and not discarded even if you reload the add-on.
+- Enter "tp <coordinate name>" to teleport to the coordinates registered in tpPlaces.
+You can also return to your original location by entering "tp return" afterwards.
+- Using a tpTool (default is Echo Shard) will teleport you 100m in the line of sight.
+- Holding a tpTool and left-clicking will teleport you to the coordinates linked to the tpTool.
+
+coord
+
+This function checks the coordinates of a block and is executed using a tool.
+
+- Holding the coordTool (default: Compass) in your right hand and destroying a block will display the block's ID in the chat box.
+
+cleaner
+
+This function kills item entities and XP orbs around the player and is executed using a tool.
+
+- Using the cleanerTool (default: brush) will kill nearby item entities and XP orbs.
+
+Other
+
+- Executing the handItemId command displays the ID of the item held in your right hand in the chat box.
+- The cfTool command allows you to associate items with functions.
+Hold the item you want to associate in your right hand and enter "cfTool define <function name>" to associate that function with that item.
+For example, if you want to assign tp to a stick, hold the stick in your right hand and enter "cfTool define tp".
+By the way, the association between items and functions is maintained even if you reload the add-on.
+Also, typing "cfTool reset" will reset all associations between items and functions.
+In other words, tools will b

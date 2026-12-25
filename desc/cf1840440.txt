@@ -1,0 +1,73 @@
+Welcome to the Sudo Command Add-on! This pack adds the classic /sudo command and a /settings configuration menu to Minecraft Bedrock, allowing authorized players to send chat messages as online players with optional custom chat formatting.
+
+Key Features
+
+-
+
+Sudo Chat Command (/sudo): Send chat messages as another online player with native command autocompletion and multi-word message support (use quotation marks "..." for punctuation like !, ?, :, or /).
+
+-
+
+Tag-Based Access Control: Restricted exclusively to players with the admin, Admin, owner, or Owner tag.
+
+-
+
+Customizable Chat Formatting (/settings): Configure how sudo messages appear in chat:
+
+-
+
+Nick Command mode: Uses the target player's custom nameTag and arrow chat style instead of default vanilla <Name> formatting.
+
+-
+
+Remove brackets before the level: Strips [ ] around level numbers at the start of a name while keeping level text or ranks intact.
+
+-
+
+Show Level in Chat: Off by default; toggle on to display a leading level prefix before the player's name in sudo messages.
+
+How To Use
+
+-
+
+Make sure you have one of the required tags (admin, Admin, owner, or Owner).
+
+-
+
+Run /sudo <player> <message> in chat (wrap messages containing punctuation or special characters in quotes, e.g. /sudo PlayerName "Hello there!").
+
+-
+
+Run /settings to open the configuration menu and toggle Nick Command mode, Remove brackets before the level, or Show Level in Chat.
+
+Requirements and Disclaimers
+
+-
+
+Beta APIs: This script requires Beta APIs (Experimental Features) to be enabled in your world settings.
+
+-
+
+Chat Parser Note: In Bedrock command syntax, messages with punctuation (!, :, ?, /, etc.) should be enclosed in quotation marks "...".
+
+Terms of Use and Copyright
+
+-
+
+Original Creator: This pack is fully created and owned by PlayerLP.
+
+-
+
+Re-uploading: It is strictly prohibited to re-upload, redistribute, or share this pack on any other websites, apps, or platforms without direct permission.
+
+-
+
+Servers and Worlds: You are free to use this add-on in your personal worlds or servers, but any public sharing must link back to the official page.
+
+SOCIALS
+
+-
+
+Join My Discord: https://discord.gg/EVsFhyRWay (this is the ORIGINAL Discord Server of original Developer aka PlayerLP, and the Add-on).
+
+Thx for supporting!

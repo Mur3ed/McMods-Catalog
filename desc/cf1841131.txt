@@ -1,0 +1,84 @@
+Piggy Addon
+
+A survival-horror addon for Minecraft Bedrock inspired by Roblox's Piggy. Solve puzzles, find keys and escape the killer, or fight back with guns.
+
+Piggy
+
+- A killer that hunts players and Noobs across the map
+
+- Places up to 8 traps that hold anyone who steps on them
+
+- Jumpscare: she grabs you and gives you a scare
+
+- Chase music and sting when she gets close
+
+- Gives up on targets she can't reach, then goes back to hunting
+
+- Can be stunned by gunfire
+
+Noob Bot
+
+A fake player that acts like a Roblox player:
+
+- Runs away from Piggy
+
+- Searches the ground and chests for keys, fuses and crowbars
+
+- Solves the puzzles on its own
+
+- Chats, looks around and wanders the map
+
+Commands: /scriptevent pg:noob spawn, status, limpar (clear)
+
+Puzzles
+
+- Locked doors with padlocks and matching keys (iron, red, gold)
+
+- Generator that needs fuses
+
+- Levers that must be pulled in the right order
+
+- Boarded-up cells opened with a crowbar
+
+- Safe with a password and a code keypad
+
+- Color panel
+
+Use the Puzzle Item to build a complete, ready-made puzzle room. Just right-click.
+Commands: /scriptevent pg:estrutura limpar (clear) and lista (list)
+
+Weapons
+
+- Revolver and Rifle with craftable ammo
+
+- Headshots deal double damage
+
+- Shots stun Piggy for a few seconds
+
+Atmosphere
+
+Fog, blood and vignette screen effects when you take damage, plus visual hints on puzzle blocks.
+
+Requirements
+
+- Minecraft Bedrock 1.21.80 or newer
+
+- Enable both the Behavior Pack and the Resource Pack in your world
+
+Getting Started
+
+- Use /summon pg:piggy and /summon pg:noob (or the spawn eggs)
+
+- Grab the Puzzle Item from the items tab and build the room
+
+- Find the crowbar, open the cells, power the generator... and run!
+
+Credits
+
+- Addon: Rafael (redsorg addons)
+
+- Base: Puppet Combo addon
+
+- Weapons: The Watchtower, sheghwhsywywwge, Rafael 1989, HOLDFAST WW2
+
+Fan-made project, not affiliated with Roblox or the creators of Piggy.

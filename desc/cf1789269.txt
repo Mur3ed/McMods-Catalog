@@ -1,0 +1,213 @@
+HearthWild AI Living Mobs
+
+Version 1.0 | Make Your World Feel Alive.
+
+HearthWild AI Living Mobs transforms peaceful Minecraft animals and pets into living creatures with unique personalities, emotions, memories, relationships, families, and daily routines.
+
+Animals are no longer just ordinary mobs. They can become curious, playful, friendly, shy, affectionate, or independent. They can develop trust, form friendships, care for their babies, and follow natural daily routines.
+
+Important: This addon affects peaceful animals and pets only. Hostile mobs are not affected.
+
+Supported Animals
+
+- Cats
+
+- Wolves
+
+- Horses
+
+- Cows
+
+- Sheep
+
+- Pigs
+
+- Chickens
+
+- Rabbits
+
+- Baby animals
+
+Unique Personalities
+
+Animals can have different personalities:
+
+- Friendly
+
+- Curious
+
+- Shy
+
+- Playful
+
+- Lazy
+
+- Independent
+
+- Affectionate
+
+Baby animals have a chance to inherit their parent's personality.
+
+Trust and Relationships
+
+Build relationships with animals through everyday interactions.
+
+- Feed animals to increase their trust.
+
+- Pet them using an empty hand.
+
+- Spend time near them.
+
+- Develop relationships through four stages:
+
+1. Stranger
+
+2. Acquaintance
+
+3. Friend
+
+4. Best Friend
+
+- Animal friends may approach you and bring gifts.
+
+Sneak while using an empty hand on an animal to discover its trust level, relationship stage, personality, and mood.
+
+Emotions and Reactions
+
+Animals can experience different emotional states:
+
+- Happiness
+
+- Fear
+
+- Loneliness
+
+- Sadness after their owner has been away for a long time
+
+Pets can also hurry toward their injured owner.
+
+Smarter Pets
+
+Your pets can behave more naturally:
+
+- Pets become happy when their owner returns.
+
+- Cats may visit their owner's bed at night.
+
+- Use a stick to call nearby pets.
+
+- Tell pets to wait in place.
+
+Pet commands:
+
+- Use a stick to call pets within 48 blocks.
+
+- Sneak and use a stick to tell pets to wait within a 10-block radius.
+
+Waiting pets receive the "hw_stay" tag.
+
+Herds and Daily Routines
+
+Animals follow a more natural daily schedule:
+
+- Morning activity
+
+- Daytime grazing
+
+- Evening gathering
+
+- Nighttime rest
+
+- Random pauses and grass searching
+
+Herds can have leaders that influence group behavior.
+
+Social Interactions
+
+Animals can interact with one another:
+
+- Play with other animals.
+
+- Develop friendships with other pets.
+
+- Cats are naturally attracted to other cats.
+
+- Curious animals may approach players.
+
+- Nearby animals can react when another animal is attacked.
+
+Family Behavior
+
+Families make the world feel more alive:
+
+- Baby animals stay close to their parents.
+
+- As they grow, they gradually become more independent.
+
+- Parents react when their babies are in danger.
+
+Note: Vanilla breeding mechanics are unchanged in version 1.0.
+
+Living Ecosystem
+
+Animals react to their environment:
+
+- Rabbits and chickens fear wild cats and wolves.
+
+- Nearby animals can become frightened when another animal is attacked.
+
+- Weather conditions can influence animal reactions.
+
+Animals can also remember their favorite places and return to them during the day.
+
+Compatibility and Requirements
+
+Minecraft Bedrock Edition:
+
+- Minimum supported version: 1.21.20
+
+- Main build: 1.21.20 and newer, including supported 26.x versions up to 26.60.
+
+- Android
+
+- iOS
+
+- Windows
+
+- Multiplayer support
+
+Available Builds
+
+Main Build:
+
+"HearthWild_AI_1.0.mcaddon"
+
+- Script API: "@minecraft/server" 1.13.0
+
+- Minimum engine version: 1.21.20
+
+Alternative API 2 Build:
+
+"HearthWild_AI_1.0_API2.mcaddon"
+
+- Script API: 2.0.0
+
+- Minimum engine version: 1.21.90
+
+Only install ONE of these builds.
+
+Use the API 2 build only if the main build does not activate on your Minecraft version.
+
+Versions below 1.21.20 are not supported.
+
+Installation
+
+1. Remove older HearthWild packs from your world because this release uses new UUIDs.
+
+2. Open the ".mcaddon" file.
+
+3. Activate both the Behavior Pack and Resource Pack in your world.
+
+4. Enter your world and enjoy!
+
+Supported platforms: Android, iOS, and W

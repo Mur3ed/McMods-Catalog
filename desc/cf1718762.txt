@@ -1,0 +1,151 @@
+Vertex Teams
+
+A modern, UI-first teams system for Minecraft Bedrock Edition.
+
+Vertex Teams gives survival servers, Realms, SMPs, factions-lite worlds, and private communities a polished team system without forcing players to memorize a wall of commands. Players create and manage teams through clean Bedrock forms while the addon handles persistence, permissions, team safety, invitations, applications, homes, statistics, and administration behind the scenes.
+
+Version: 1.0.0
+
+Author: Nexium Labs
+
+Edition: Minecraft Bedrock Edition
+
+Type: Script / Behavior Pack
+
+Why Vertex Teams?
+
+A lot of team addons stop at create, invite, leave. Vertex Teams is built to feel like a real multiplayer system instead of a command demo. The main experience lives inside a simple in-game interface, with owner/officer permissions and sensible safeguards for real servers.
+
+Features
+
+Modern team management
+
+- Create teams with a custom name, tag, description, and color.
+
+- Choose between Open, Applications, and Invite Only join modes.
+
+- Browse discoverable teams from an in-game directory.
+
+- View a lightweight leaderboard based on team size and combat activity.
+
+Roles and permissions
+
+- Owner full control, ownership transfer, settings, moderation, and disbanding.
+
+- Officer member management, invites, applications, settings, and team home controls.
+
+- Member standard team access, chat, roster, stats, and team-home use.
+
+- Promote, demote, kick, transfer ownership, leave, or disband safely through confirmation screens.
+
+Friendly-fire protection
+
+- Friendly fire is blocked by default for players on the same team.
+
+- Team owners/officers can enable it per team when they want PvP practice or special game modes.
+
+- Damage is canceled before it is applied instead of healing players after the fact.
+
+Invitations and applications
+
+- Invite eligible online players directly from the team UI.
+
+- Invites persist and automatically expire.
+
+- Application-based teams can review player messages and approve or decline requests.
+
+- Duplicate invites/applications and team-size limits are validated automatically.
+
+Team chat
+
+- Send private messages to online teammates from the team UI.
+
+- Quick command available with /teams:chat "your message".
+
+- Messages are only delivered to current members of the same team.
+
+Team homes
+
+- Owners and officers can save the teams shared home location.
+
+- Members can teleport to it from the UI.
+
+- The saved dimension and coordinates persist with the world.
+
+Team statistics
+
+- Tracks team kills and deaths.
+
+- Same-team kills are not counted as team kills.
+
+- Team overview shows members, K/D, age, access mode, and other useful information.
+
+Administrator controls
+
+Server operators can open /teams:admin to:
+
+- Browse and force-disband teams.
+
+- Change the maximum team size.
+
+- Enable/disable team-home support globally.
+
+- Reset all Vertex Teams data with a confirmation step.
+
+Persistent world storage
+
+- Team data is stored using Bedrock world dynamic properties.
+
+- Storage is automatically split into chunks instead of relying on one oversized JSON property.
+
+- Teams, members, invites, applications, homes, settings, and stats survive world restarts.
+
+Installation
+
+- Download Vertex Teams v1.0.0 Production.
+
+- Open the .mcpack or .mcaddon file with Minecraft Bedrock Edition.
+
+- Edit or create a world.
+
+- Open Behavior Packs and activate Vertex Teams.
+
+- Start the world.
+
+- Run:
+
+/teams:menu
+
+No resource pack is required.
+
+Commands
+
+Command
+Access
+Description
+
+/teams:menu
+Everyone
+Opens the main Vertex Teams interface.
+
+/teams:chat "message"
+Team members
+Sends a private message to online teammates. Quote messages containing spaces.
+
+/teams:admin
+Operators/Admins
+Opens global administrator controls.
+
+Vertex Teams intentionally keeps commands minimal. Most features are available from the UI.
+
+First-time setup
+
+Vertex Teams works out of the box with sensible defaults:
+
+- Maximum team size: 20
+
+- Friendly fire: Blocked
+
+- Team homes: Enabled
+
+- Invit

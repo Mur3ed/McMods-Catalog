@@ -1,0 +1,81 @@
+DPG Grave by DPGCore
+
+Short Description
+
+DPG Grave creates a protected grave when a player dies, storing their items for recovery. Use "/back" to teleport to your grave with a 3-second countdown and recover your items before the timer expires.
+
+Full Description
+
+DPG Grave is a Minecraft Bedrock add-on by DPGCore that helps players recover their items after death. When a player dies with items, a grave is automatically created at the death location, safely storing their inventory and providing a Grave Key.
+
+Players can return to their grave using the "/back" command and recover their items before the grave expires.
+
+Features
+
+Automatic Grave Creation
+
+- Automatically creates a grave when a player dies with items.
+
+- Stores inventory items, armor, and supported item properties.
+
+- Displays the player's name on the grave.
+
+Protected Graves
+
+- Graves cannot be destroyed by players.
+
+- Graves cannot be destroyed by explosions.
+
+- Protects stored items from unauthorized access.
+
+Grave Expiration Timer
+
+- Graves have a limited recovery time of 510 minutes.
+
+- The timer continues even when the player is offline.
+
+- Expired graves and their stored items are automatically removed.
+
+3-Second Teleport Countdown
+
+- Teleport to your grave using "/back".
+
+- A 3-second countdown begins before teleportation.
+
+- Return to your death location and recover your items.
+
+- Teleportation is unavailable after the grave expires.
+
+Grave Key System
+
+- Receive a unique Grave Key when your grave is created.
+
+- Keys are linked to their respective graves.
+
+- Expired graves no longer allow key-based recovery.
+
+Safe Item Recovery
+
+- Recover your stored items from your grave.
+
+- Prevents item duplication.
+
+- Handles inventory overflow safely where supported.
+
+Commands
+
+- "/back"
+
+- "/DPG:back"
+
+Both commands teleport the player to their latest active grave after a 3-second countdown.
+
+Important Notes
+
+- Graves are protected from player destruction and explosions.
+
+- Players must recover their items before the timer expires.
+
+- Expired graves cannot be accessed through teleportation.
+
+Created by DPGCore

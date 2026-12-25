@@ -1,0 +1,117 @@
+FREE ENCHANTING
+
+ENCHANT WITHOUT SPENDING XP!
+
+Achievement Friendly
+
+Overview
+
+Ever wanted to enchant your favourite tools, weapons and armour without permanently losing your hard-earned XP?
+
+Free Enchanting introduces a temporary XP loan system that allows you to access all three vanilla enchanting-table options while refunding the XP spent during enchanting!
+
+Enjoy the original Minecraft enchanting experience without permanently sacrificing your XP levels.
+
+Features
+
+Access all three vanilla enchanting options
+
+Temporary Level 30 XP boost
+
+Automatic XP refund after enchanting
+
+Original enchantment randomness preserved
+
+Vanilla bookshelf requirements maintained
+
+Original enchantment levels preserved
+
+Independent player sessions
+
+No custom UI required
+
+No experimental toggles required
+
+How Does It Work?
+
+1. Open an Enchanting Table
+Your original XP is saved, and you temporarily receive Level 30.
+
+2. Choose Your Enchantment
+All three vanilla options become accessible when their other requirements are met.
+
+3. Enchant Your Item
+Enchantments work normally, including their randomness and Lapis Lazuli requirements.
+
+4. Get Your XP Back
+The XP spent by vanilla enchanting is refunded automatically.
+
+5. Finish Your Session
+Your original XP is restored, with XP collected during the session accounted for.
+
+What Remains Vanilla?
+
+Enchantment offers and randomness
+
+Bookshelf power and requirements
+
+Enchantment levels
+
+Lapis Lazuli consumption
+
+Enchantment results
+
+Note: This add-on refunds XP; it does not remove the Lapis Lazuli requirement.
+
+Important Information
+
+Your XP bar temporarily displays Level 30 during an active session.
+
+The add-on estimates when an enchanting session ends because there is no direct menu-close event.
+
+Movement, distance, other interactions and a 3-minute timeout can end a session.
+
+Being pushed may end your session early.
+
+Creative players are excluded.
+
+Other add-ons that modify XP may cause conflicts.
+
+Death during a session can affect vanilla XP drops.
+
+Test on a copy of your world first.
+
+Compatibility
+
+Minecraft: Bedrock Edition 1.26.50+
+
+Script API: @minecraft/server 2.10.0
+
+Pack Type: Behavior Pack
+
+Experimental Toggles: Not required
+
+Frequently Asked Questions
+
+Q. Does this remove all enchanting costs?
+No. XP is refunded, but Lapis Lazuli is still consumed.
+
+Q. Are enchantments random as usual?
+Yes! Vanilla enchantment randomness and offers remain unchanged.
+
+Q. Do I still need bookshelves?
+Yes. Vanilla bookshelf requirements are preserved.
+
+Q. Does it work in multiplayer?
+The implementation maintains independent XP sessions for each player.
+
+Q. Does it work in Creative Mode?
+Creative players are skipped because vanilla enchanting is already free for them.
+
+Q. Is the XP cost actually removed?
+No. The add-on temporarily provides XP and refunds the amount spent rather than modifying the enchanting-table cost itself.
+
+Q. Does it require experimental toggles?
+No. The pack is designed to use stable Script API functionality without experimental toggles.
+
+ENCHANT MORE. KEEP YOUR XP!

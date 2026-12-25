@@ -1,0 +1,123 @@
+New in v1.7.0
+
+Chest UI for shop, sell, AH, marketplace, bank, trade, quests, jobs, bounties, crates, chest shops, and admin
+
+Baltop net worth (wallet + bank), with bank amount shown when relevant
+
+Bank Settings in /shopeco:shopadmin (interest, limits, enable/disable)
+
+AH Search and AH Categories
+
+Economy freeze also blocks marketplace, trade, and bank
+
+Safer AH failed-purchase refund when tax is enabled
+
+## Command List
+
+All commands use the **`shopeco`** namespace.
+
+### Economy
+
+| Command | Description |
+
+|---------|-------------|
+
+| `/shop` | Open the server shop |
+
+| `/sellgui` | Sell items (select currency if multiple exist) |
+
+| `/balance` | View all of your currency balances |
+
+| `/bal` | View balance (optionally another player) |
+
+| `/baltop` | Richest players leaderboard |
+
+| `/pay` | Pay an online player |
+
+| `/payname` | Pay by name (works while offline) |
+
+| `/eco` | Admin: give / remove / set / reset currency |
+
+| `/worth` | Sell price of the held item |
+
+| `/bank` | Open the bank |
+
+| `/payxp` | Pay XP to a player |
+
+### Shop, Market & Containers
+
+| Command | Description |
+
+|---------|-------------|
+
+| `/shopadmin` | Admin: shop, economy, quests, marketplace, death tax |
+
+| `/marketplace` | Browse custom currency shops |
+
+| `/chestshop` | Create, manage, or remove a chest shop |
+
+| `/crate` | Crate tools and admin (place, keys, rewards) |
+
+### Quests, Jobs & Bounties
+
+| Command | Description |
+
+|---------|-------------|
+
+| `/quests` | View and claim daily quests |
+
+| `/jobs` | Choose Miner, Hunter, or Farmer |
+
+| `/bounty` | View or place player bounties |
+
+### Trade, Auction, HUD & Utility
+
+| Command | Description |
+
+|---------|-------------|
+
+| `/trade` | Trade items and money with another player |
+
+| `/ah` | Open the Auction House |
+
+| `/ahsell` | List an item on the Auction House |
+
+| `/holo` | Manage baltop holograms (admin) |
+
+| `/baltopholo` | Place a baltop hologram at your location |
+
+| `/hudconfig` | Configure scoreboard / title HUD |
+
+| `/lang` | Set UI and item-name language |
+
+### Gambling
+
+| Command | Description |
+
+|---------|-------------|
+
+| `/gamble` | Open the gambling menu |
+
+| `/gconfig` | Gambling configuration (admin) |
+
+| `/cf` | Coin Flip |
+
+| `/rps` | RockPaperScissors |
+
+| `/dice` | Dice Duel |
+
+| `/hl` | Higher / Lower |
+
+| `/war` | Card War |
+
+| `/nd` | Number Duel |
+
+| `/oe` | Odd / Even |
+
+| `/bj` | Blackjack |
+
+| `/slots` | Slots |
+
+---
+
+*Lightweight Event-driven No experimental toggles required*

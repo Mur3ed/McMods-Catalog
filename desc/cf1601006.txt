@@ -1,0 +1,71 @@
+Dynamic Economy Addon
+
+A Minecraft Bedrock Edition addon bringing a dynamic economy based on Supply & Demand, shaped by Daily Market Events, and featuring a Daily Hazards System (Hazards & Mitigation) and a Server Cooperative Project. Lightweight, safe, and 100% compatible with other addons since it never modifies player.json.
+
+Achievement Friendly: no experimental toggles required, so achievements stay fully enabled in your world.
+
+What's New in v1.3.5
+
+Verocraft Ecosystem Integration (Plug & Play / Zero-Config)
+
+- Verobank Integration: an [OPEN BANK] button automatically appears in the Global Market menu when the Verobank addon is installed in the world. Daily hazard events and cooperative donation progress are broadcast to Verobank automatically via loosely-coupled ScriptEvents.
+
+- Player Auction House Integration: a [PLAYER AUCTIONS] button automatically appears in the Global Market menu when the Auction House addon is installed.
+
+- Zero-Config Auto-Detection: admins no longer need to manually edit config.js. A session token system (vc:session_id, vc:session_de, vc:active_de) automatically detects installed companion addons when the world loads. The options in config.js now act purely as a killswitch if an admin wants to force a button off.
+
+New Environmental Hazard: Stench Outbreak
+
+Toxic methane gas and a foul rotting smell are seeping out of the ground! Working without respiratory protection while this hazard is active periodically triggers Nausea (dizziness) and Hunger (rapid hunger drain). Wear a Scented Mask in your Helmet slot to become immune to the toxic gas.
+
+- dyneco:scented_mask: 32 uses, craftable.
+
+- dyneco:super_scented_mask: 64 uses, Black Market exclusive (500 Ducats).
+
+3 New Minor Daily Events
+
+- Construction Boom (construction_boom): A neighboring town's building project drives wood prices up to 1.5x.
+
+- Fuel Shortage (fuel_shortage): Industrial coal supply runs low, mineral prices rise to 1.6x.
+
+- Arms Surplus (arms_surplus): Donated war supplies flood the market, equipment prices drop to 0.6x.
+
+Key Features
+
+-
+
+Dynamic Economy (Supply & Demand) Sell an item stock goes up price automatically drops. Buy an item stock goes down price automatically rises.
+
+-
+
+Bulk Pricing Prevents price exploitation on large buy/sell transactions using precise accumulative price calculation.
+
+-
+
+Sell Tax (Spread) System Sell price is set at 65% of buy price, keeping the economy stable and preventing infinite money-printing loops.
+
+-
+
+Daily Market Events & Economic Hazards Random daily events affect the market, plus 5 Daily Economic Hazards that disrupt productivity and require specific mitigation tools:
+
+- Crop Plague (crop_plague): Harvesting without Pesticide yields Spoiled Crop.
+
+- Volcanic Eruption (volcanic_eruption): Mining ore without a Stabilizer Chisel in your off-hand crushes it into Cobblestone.
+
+- Animal Disease (animal_disease): Slaughtering livestock without an Animal Vaccine only drops Rotten Flesh.
+
+- Wood Blight (wood_blight): Chopping any tree log without Tree Medicine in your off-hand crushes it into a plain Stick.
+
+- Stench Outbreak (stench_outbreak): Toxic gas triggers periodic Nausea and Hunger unless you're wearing a Scented Mask.
+
+Plus 7 minor daily events that shift category prices without needing mitigation: Great Harvest (crops 0.6x), Miners' Strike (minerals 1.6x), Blacksmith Holiday (equipment 1.5x), Mystical Eclipse (mob drops 1.4x), Construction Boom (wood 1.5x), Fuel Shortage (minerals 1.6x), and Arms Surplus (equipment 0.6x).
+
+Plus 7 broader market/crisis events: Normal Day, Famine (crops 1.8x), Gold Rush (minerals 0.6x), Monster Invasion (mob drops 1.6x), Monsoon Storm (wood 1.8x), Trader Festival (all prices 0.75x), and Nether Breach (Nether commodities spike sharply).
+
+-
+
+Server Cooperative Project A hazard won't end until the donation target is met. The target scales dynamically: Target Per Player Number of Online Players: still solo-player friendly.
+
+-
+
+Black Market A secret shop that 

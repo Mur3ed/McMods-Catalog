@@ -1,0 +1,25 @@
+My /better:replaceitem command is designed for detailed item customization, giving players creative control over the properties of their items. Heres how it works:
+
+It can apply a nametag, allowing players to personalize items with custom names that stand out.
+
+It can add lore, crafting unique descriptions or backstories that add depth to an item.
+
+It can enhance items with enchantments, empowering them with enchantments impossible with default /give.
+
+To do default nametag or no lore simply say "none" for the section.
+
+It can place armor in slots, adding the option that was originally not in /better:give
+
+Example: /better:replaceitem @s chainmail_chestplate 1 Chest none none none "unbreaking:1"
+
+With these features, I make item customization intuitive and expansive.
+
+Example Usage: /better:replaceitem @s diamond_helmet 1 Head "Super Diamond Helmet" "Very cool helmet,and shiny!" none "protection:1"
+
+This command also works in command blocks.
+
+SETUP
+
+1. Download the pack
+2. Put in the pack into your world
+3. Activate BETA-APIs

@@ -1,0 +1,89 @@
+SHORT INTRODUCTION
+
+Custom Music Disc Pack lets you replace Minecrafts default music discs with your own songs in just a few simple steps. No coding, no behavior packs, and no achievement disabling simply drop in your .ogg audio files, rename them, and enjoy. You can even customize disc names and textures to match your theme. Works on both Mobile and PC, With easy instructions included so anyone can set it up in minutes. Perfect for personal worlds, servers, or just giving your jukebox a whole new vibe!
+
+This pack allows you to:
+
+1.Custom Music Support
+
+- Compatible with every pack that doesn't change the way music works in Minecraft.
+
+- Replace any vanilla music disc with your own music (.ogg) file.
+
+- Easy file location: (rrecords/disc_name.ogg).
+
+- No duration limit short clips or long mixes both work. (Only supports on development_resource_pack for on device worlds).
+
+- Playback continues across dimensions (Only supports on development_resource_pack for on device worlds)
+
+2. Custom Disc Textures - Optional
+
+- Swap vanilla disc textures with your own textures (.png) file.
+
+- Organized location: (disc_texture/disc_name.png).
+
+- Works perfectly with Minecraft pixel ratios (i.e. 16x16, 32x32, 64x64).
+
+- Survival/achievement-friendly no behavior packs required.
+
+3. Custom Disc Names - Optional
+
+- Add unique disc names via texts/en_US.lang (or en_GB.lang) i.e. 1. en_US=English (United States) 2. en_GB=English (United Kingdom).
+
+- Supports color codes and formatting (bold, italic, etc.) learn about color coding HERE.
+
+- Example: rename (item.record_11.desc=C418 - 11) to (item.record_11.desc=Rickroll) changes the Minecraft disc name C418 - 11 to Rickroll.
+
+4. Additional Customization - Optional
+
+- Set custom block distance inside which the disc is audible in your world.
+
+- By changing the values in "max_distance" in "sounds/sound_definition.json" as high as desired the Block Distance can be changed (Minecraft has the distance set to 64 blocks the pack changes it to 512 i.e. 12 chunks you can change even more to listen across the world).
+
+- Discs play across multiple chunks without interruption.
+
+Note:
+
+- Long Duration only supports on development_resource_pack for on device worlds.
+
+- Only replaces vanilla discs; does not add new items.
+
+- Works on Bedrock Edition; tested for current versions.
+
+- Optional Features are really optional :)
+
+- Ensure that you follow the right process given below to avoid failures.
+
+Detailed explanation:
+
+Requirement:
+
+Android: Default file manager (or else ZArchiever) and text editor (like QuickEdit) for Optional Features.
+
+Windows: Default File Explorer is enough and Notepad for Optional Features. Ensure that in the File Explorer File Name Extension option is checked on the menu bar>view option>right top side>File Name Extension.
+
+Finally download the Custom Music Disc pack to proceed further.
+
+Locating the files and Decompressing Them:
+
+- Look for the Downloaded file (CustomMusicDisc.mcpack). Usually it is located in Downloads folder for all devices.
+
+- Now that you found the pack rename it and change the extension (from .mcpack) of file to .zip and decompress it.
+
+- After decompressing you will have a main folder named CustomMusicDisc with many other folders inside, we only have to work with the /rrecords folder (Unless you also want the optional features).
+
+Adding the Custom Music:
+
+- Get yourself a Custom music that is a .ogg audio type file don't worry if you have any normal audio extension just try online tools that convert .mp3 to .ogg or any audio type to .ogg then download the converted .ogg
+
+- Now that you have a correct audio type rename it to the disc that you want to replace with.
+
+- Delete the vanilla version of record from pack.
+
+- Copy and paste it inside Custom_Music_Disc/rrecords/your.ogg.
+
+- Double check your renamed audio file with the Renaming Table.
+
+Note:
+
+- If you only want a Particular disc to have Custom Music and others to have Default Minecraft Music then After pasting the

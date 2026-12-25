@@ -1,0 +1,83 @@
+Tired of walking all the way back to your base? Craft the Ender Book, save your favorite spots as waypoints, and teleport to them for a little XP.
+
+A Bedrock port of the Ender Book from Cyclic by Lothrazar, as seen in the Insane Craft series. It works in every dimension, and you can change how much teleporting costs.
+
+Requires Minecraft Bedrock 1.21.110 or newer. Experimental toggles are not required. However, the mod does disable achievements. This is a Minecraft change that applies to every add-on not from the Marketplace, not something specific to this mod.
+
+Features
+
+- Save waypoints. Name a spot and save your position and the direction you're facing.
+
+- Teleport for XP. Pick a waypoint from the menu and you're there. The cost depends on distance (1 XP per 10 blocks by default). Hover over a waypoint to see its coordinates and XP cost.
+
+- Back button. Teleported somewhere by mistake? Back takes you to where you were before your last teleport.
+
+- Waypoints live on the book. Give the book to a friend and they get your waypoints too.
+
+- Separate waypoints for each dimension. The Overworld, Nether and End each have their own list.
+
+- Adjustable settings. For teleport cost, waypoint limit and Back memory.
+
+Recipe
+
+Craft the Ender Book in a crafting table with 7 Ender Pearls, 1 Nether Star, and 1 Book:
+
+Want a cheaper recipe? Download the Pearl Ender Book variant pack. It's the exact same mod, but crafted with 8 Ender Pearls and 1 Book, no Nether Star. Books carry over between the two versions.
+
+How to use
+
+- Hold the Ender Book and use it (interact) to open the menu.
+
+- Press New, type a name (up to 16 characters) and save your current position.
+
+- Press a waypoint's name to teleport to it. Hover over it to see its coordinates and XP cost.
+
+- Press the X next to a waypoint to delete it.
+
+- Press Back to return to where you were before your last teleport. It's greyed out when there's nothing to return to.
+
+Good to know
+
+- You can only teleport within the dimension you're in.
+
+- You need enough XP to cover the cost, unless you're in Creative mode.
+
+- Each dimension has its own waypoint limit (16 by default), so a full Overworld list won't block waypoints in the Nether.
+
+- Back expires after 60 seconds by default.
+
+Settings
+
+Open the pack settings for this add-on in your world to change these:
+
+- Teleport cost: how many blocks you can travel for a 1 XP cost (1100, default 10). Higher is cheaper.
+
+- Waypoints per dimension: how many waypoints each dimension can hold (8, 16, 24 or 32, default is 16).
+
+- Back button memory: how many seconds Back remembers your last location (0600, default is 60). Set it to 0 to turn the Back button off.
+
+Settings apply to the world you change them in.
+
+Installation
+
+1. Download the file you want: Ender Book or Pearl Ender Book.
+
+2. Open the `.mcaddon` file to import it into Minecraft.
+
+3. Create a new world, or edit an existing one, and activate both the behavior pack and the resource pack.
+
+Install only one of the two files. They are the same mod with different recipes, so installing both makes one replace the other.
+
+Switching later? Remove the one you have before adding the other. Books you've already made carry over, waypoints included.
+
+Credits
+
+- Ender Book (Waypoints) by ChaosCreates.
+
+- Based on the Ender Book from the mod Cyclic by Lothrazar, as seen in the Insane Craft series. Cyclic is open source under the MIT license: https://github.com/Lothrazar/Cycli (also on CurseForge).
+
+This is an independent Bedrock port and is not affiliated with or endorsed by Cyclic, Lothrazar or Insane Craft.
+
+Permissions: You're welcome to use this in modpacks, videos and streams with credit and a link back to this page. Please don't re-upload it to other sites.
+
+Need help, found a bug, or want sneak peeks? Join my Discord: https://discord.gg/JfyP5RV5ZG

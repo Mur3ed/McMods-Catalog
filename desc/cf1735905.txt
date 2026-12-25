@@ -1,0 +1,67 @@
+The Walkers: New Version
+
+A survival-horror add-on for Minecraft Bedrock. Creatures stalk you across your world, show up at your windows, doors, bed and trees, and some of them hunt you down for real. Nothing is just decoration: each Walker has its own behavior, sounds, and way of ending your run.
+
+How it changes the base game
+
+Walkers spawn on their own while you play, so exploring, building, and sleeping stop feeling safe. Spawn rates are mostly higher at night.
+
+Death is real: most Walkers kill you instantly when they catch you.
+
+Some Walkers break blocks (glass, doors, even walls) to reach you. Mostus smashes through everything in his path.
+
+Scares use camera movement, sound, and screen effects (darkness, blindness, nausea).
+
+The Walkers
+
+Stalkers that follow you
+
+Stalker: appears behind you. It freezes when you look at it and moves when you look away. Look too long and it vanishes. If it reaches you, it hurts you.
+
+Hunter: a faster Stalker that kills on contact.
+
+Tall Stalker: watches from a distance. Get within about 8 blocks and it chases you while a chase song plays.
+
+Yellow Stalker: watches you quietly. Get close and the camera zooms into its face, it gives you 5 seconds to run, then chases you with a looping sound.
+
+Stalkers at your home
+
+Window Stalker: stands outside your glass, staring in. Look at it or get close and it shatters the window and kills you.
+
+Door Stalker: knocks louder and louder, then breaks the door.
+
+Peeking Stalker: peers over the top of a window, screams while shaking, then climbs away.
+
+Bed Stalker: appears in front of you when you fall asleep and disappears when you wake up.
+
+Special encounters
+
+Miedo Rotundo: a door opens, a face peeks out and hands reach in while music plays. The camera pushes in and you can't turn. Then it tells you to hide. You have 10 seconds, you can't leave the house, and it kills you when time runs out.
+
+Anderluster: appears once per world. Get within 6 blocks and its body twists into a deformed pose. Then it sprints at you, shaking, to its own soundtrack.
+
+Mostus: opens your door and begs for help ("Please, please help me... No, no, no..."). Then he gets angry, changes form, and chases you, breaking every block in his way.
+
+Tree Stalker: peeks out from behind a tree trunk with a song playing. Get within 6 blocks and it disappears.
+
+Countdown event
+
+Once per world, a 250-step countdown begins and lasts as long as its song. You're switched to Adventure mode so you can't break or place blocks, a figure creeps closer, and at 0 it kills you.
+
+Also included
+
+A custom sound plays whenever you die.
+
+Spawn eggs for several Walkers.
+
+Test commands, for example /scriptevent stalkers:miedo probar.
+
+Spawn rates, speeds, and distances can be edited in the pack's config.js.
+
+English and Spanish text.
+
+Installation
+
+Import the .mcaddon file, then enable both the Behavior Pack and the Resource Pack in your world. Requires Minecraft Bedrock 1.21 or newer.
+
+Warning: contains jump scares, loud sounds, flashing effects, and disturbing images.

@@ -1,0 +1,51 @@
+One terminal. Every chest.
+
+Vanilla Storage Expansion links your chests into a single storage system you reach from one block. Place a Storage Terminal against your chests and open it to see everything you own, search it, and move items in or out as you would with any chest. Inspired by Tom's Simple Storage for Java Edition, built for Bedrock.
+
+How it works
+
+- Place a Storage Terminal so it touches a chest. Any chest touching that chest joins too, in a chain of any length: sides, top or bottom.
+
+- Open the terminal. It's a normal chest screen, so drag, shift-click and split work as usual.
+
+- Use Storage Cables and Storage Connectors to reach chests that aren't touching.
+
+Features
+
+- Search, sort and filter your whole storage
+
+- Shift-click items in and they go straight to your chests
+
+- Take a stack and the next one refills automatically
+
+- Store your whole inventory in one click
+
+- Tidy button merges half stacks to free up space
+
+- Your items stay in your real chests; remove the mod and nothing is lost
+
+- Works with chests, barrels, shulker boxes and storage blocks from other add-ons
+
+- Modded items show with their correct icons
+
+Good to know
+
+- Place this pack above all other texture packs in your world's Resource Packs list. It works with Actions & Stuff and other add-ons as long as it's at the top.
+
+- No experimental toggles needed
+
+- Does not replace any vanilla textures or menus
+
+- Keeps Vibrant Visuals on
+
+- Does nothing in the background when no terminal is open
+
+- Requires Minecraft Bedrock 1.26.70 or newer
+
+Recipes
+
+- Storage Cable (makes 6): stone, redstone, stone in a row
+
+- Storage Terminal: 3 stone on top; cable, chest, cable in the middle; stone, redstone, stone on the bottom
+
+- Storage Connector (makes 2): 4 cables around a chest

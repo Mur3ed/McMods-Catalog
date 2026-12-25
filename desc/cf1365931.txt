@@ -1,0 +1,22 @@
+Carry crafting tables as items and open them anywhere! Capture tables with a stick, hold to craft, or sneak-place them back. No more running back to your base!
+
+### V2 Menu Update: Stability, Combat & Polish
+** Stability & Safety**
+- **Server Hygiene (Anti-Memory Leak):** Added a garbage collector to properly clean up player data when a user disconnects while using the item.
+- **Liquid Safety:** Prevents the table from accidentally destroying **water or lava source blocks** when a player walks nearby.
+** Combat Behavior**
+- **Combat Reflex:** The menu now **instantly closes when the player takes damage**, preventing abuse or getting stuck in UI during fights.
+** Visual Feedback**
+- **The Juice:** Added subtle **poof particles** and **soft sound effects** when the ghost table appears and disappears, giving it a magical feel instead of popping in abruptly.
+** Movement Handling**
+- **Stickier Movement:** Refined movement detection to allow **tiny aim jitters** while still strictly blocking actual walking.
+
+- How to get the crafting wand ??
+
+/> to get the crafting table just sneak and interact with the crafting table using a minecraft stick then you will get the crafting table wand :
+
+- Features !
+
+1- use crafting table anywhere without placing the crafting table :
+
+2- bundle feature thats lets you storage the ressources or the initial ressources :

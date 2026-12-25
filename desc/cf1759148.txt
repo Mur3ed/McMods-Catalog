@@ -1,0 +1,115 @@
+Here is the English version, ready to paste.
+
+Summary (up to 250 characters)
+Build shops with a chest or barrel and a sign. Write $:price qty:amount and the sign builds itself, with a seller-chosen currency, theft protection and leaderboard signs for the top sellers.
+
+Full description
+
+Chest & Sign Shops
+
+A Minecraft Bedrock addon that lets players build shops with a chest or barrel and a sign, with no commands. Purchases, payments, protection and a seller leaderboard all work automatically.
+
+Creating a shop
+
+- Put items in a chest, trapped chest or barrel.
+
+- Place a wall sign on the side of it.
+
+- Write on the sign: $:10 qtd:64 diamond
+
+- $:10 is the price of each sale.
+
+- qtd:64 is how many items the buyer gets per purchase. If you leave it out, it's 1.
+
+- diamond is the currency. If you leave it out, it's emerald.
+
+A regular sign on a chest does not become a shop. It only does when you write $:.
+
+Note: the sign keywords are in Portuguese (qtd), and the currency names accepted by text are both Portuguese and English (emerald/esmeralda, gold/ouro, iron/ferro, copper/cobre, diamond/diamante, netherite).
+
+How the sign looks
+
+The sign formats itself: price and amount per sale, currency name, item name and how many are left in the chest, with colors that change as stock gets low.
+
+Currencies
+
+- By name: emerald, gold, iron, copper, diamond and netherite.
+
+- Any item: the seller holds the item they want to receive and clicks the sign. That item becomes the currency.
+
+- The buyer pays with the shop's currency, and the seller receives it straight into their inventory. If the seller is offline, they receive it when they join the world.
+
+Free shops
+
+Write just $: or $:0 and the sign shows GRATIS.
+
+Buying
+
+The buyer clicks the sign. The addon checks they have enough currency, charges them, takes the items from the chest and hands them over. If there is not enough stock or currency, nothing is charged.
+
+Protection
+
+- Only the owner can open or break the shop's chest, barrel and sign.
+
+- Hoppers and hopper minecarts next to the chest are blocked, so nobody can steal from it.
+
+- Another chest can't be placed next to a shop chest, which prevents double chests.
+
+- Explosions don't destroy shops.
+
+- Anti-exploit: if the currency item is inside the chest, the shop locks and shows MOEDA NO BAU until the owner removes it or changes the currency.
+
+- Limit of 10 shops per player.
+
+Seller leaderboard
+
+Write on the first line of a sign:
+
+Sign
+Shows
+
+ranking
+1st, 2nd and 3rd place
+
+ranking 2
+4th, 5th and 6th
+
+ranking 3
+7th, 8th and 9th
+
+ranking 4
+10th
+
+- 1st place is shown in blue.
+
+- The leaderboard counts paid sales. Free sales don't count.
+
+- The sign updates itself, and only its creator (or an admin) can break it.
+
+Installation
+
+- Download the .mcaddon file and open it with Minecraft.
+
+- Create or edit a world.
+
+- Under Behavior Packs, activate Loja de Bau e Placa.
+
+- Join the world and place a sign with $:.
+
+Compatible with Minecraft Bedrock 1.21.130 or later (tested on 1.21.131).
+
+Limitations
+
+- Works with wall signs only.
+
+- Item names on the sign appear in English.
+
+- The leaderboard starts counting from when the addon is installed.
+
+- Payment arrives as a plain new item, without custom name or enchantments.
+
+- The currency is matched by item type, ignoring name and enchantments.
+
+- Some in-game messages and sign labels (like "No bau", "ESGOTADO", "MOEDA NO BAU") are in Portuguese.
+
+The last limitation matters for English players. Messages like "ESGOTADO" (sold out) and "MOEDA NO BAU" (currency in chest) are in Portuguese, and the sign's stock line says "No bau". If you want, I can make an English version of the addon with those texts translated.

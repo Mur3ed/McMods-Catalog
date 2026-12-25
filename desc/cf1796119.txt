@@ -1,0 +1,103 @@
+DPG Clear Lagg by DPGCore
+
+Short Description
+
+DPG Clear Lagg helps optimize Minecraft Bedrock worlds and servers by automatically clearing dropped items, controlling mob populations, and monitoring entity load with a simple admin menu.
+
+Full Description
+
+DPG Clear Lagg by DPGCore is a performance management add-on designed to help keep your Minecraft Bedrock world or server clean and running smoothly. It automatically removes unnecessary ground items, manages excessive mob populations, and provides useful entity-load information through an easy-to-use menu.
+
+Features
+
+Automatic Ground Item Cleanup
+
+- Automatically clears dropped items in all supported dimensions.
+
+- Configurable cleanup timer from 60 to 600 seconds.
+
+- Default cleanup interval: 300 seconds (5 minutes).
+
+- Reports the actual number of removed items.
+
+Cleanup Countdown
+
+- Chat warnings at 30, 10, and 5 seconds.
+
+- On-screen countdown display.
+
+- Broadcasts cleanup notifications to all players.
+
+Mob Population Control
+
+- Configure maximum populations for cows, sheep, pigs, chickens, zombies, skeletons, creepers, and spiders.
+
+- Helps prevent excessive entity buildup.
+
+- Customize limits for each mob type.
+
+Safe Entity Protection
+
+- Protects named mobs.
+
+- Protects tamed pets.
+
+- Protects villagers and bosses.
+
+- Protects mobs near players.
+
+- Never removes items from player inventories or chests.
+
+Performance Status Screen
+Displays:
+
+- Online players
+
+- Ground item count
+
+- Mob count
+
+- Entity load status: Good, Moderate, or High Entity Load
+
+- Time remaining until the next cleanup
+
+No fake FPS or TPS values are displayed.
+
+Easy Admin Menu
+Manage everything from one simple menu:
+
+- Cleanup Timer
+
+- Mob Control
+
+- Status
+
+- Clean Now
+
+All settings are saved and remain available after world or server restarts.
+
+Admin Permissions
+
+- Operator-only access by default.
+
+- Administrators can grant access to selected players.
+
+- Regular members cannot access admin controls.
+
+Commands
+
+- "/dpg:clearlagg" Open the Clear Lagg menu.
+
+- "/dpg:cleanup" Manually clear ground items.
+
+- "/dpg:lagstatus" Display performance status.
+
+- "/dpg:clearadmin <player>" Grant admin access to a player.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.100 or newer.
+
+- Behavior Pack and Resource Pack enabled.
+
+Created by DPGCore

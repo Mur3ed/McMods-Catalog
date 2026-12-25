@@ -1,0 +1,105 @@
+Toji Addon
+
+Wield the Sorcerer Killer's cursed tool in Minecraft Bedrock.
+
+The Inverted Spear of Heaven adds a fully animated 3D spear with a JJS-style skill kit inspired by Toji Fushiguro: stab through Infinity, whirl the spear on the Chain of a Thousand Miles, vanish and strike from behind, and awaken your Heavenly Restriction with the 3D Inventory Curse worm coiled around your body. Everything is made in a Minecraft pixel art style.
+
+Bedrock 1.21.90+ No experiments needed Mobile, PC and Console Works in multiplayer / PvP
+
+Features
+
+- 3D spear with a hooked side prong, wrapped grip and a chain on the pommel, held correctly in first and third person
+
+- The spear leaves your hand when thrown: only the chain stays until it comes back
+
+- 3D Inventory Curse worm that grows out and coils around you while awakened, slithering and gnashing its jaws
+
+- 12 smooth player animations: stabs, chain whirl, X cuts, jumping slams, low sweeps and more
+
+- 23 pixel art particles: shattering Infinity barriers, giant X cuts, anime impact lines, glowing slashes, cracked ground, shockwaves, afterimages and more
+
+- Every hit nullifies: the spear strips the target's positive effects (Resistance, Regeneration, Absorption, Invisibility...)
+
+- Awakening upgrades every other skill
+
+- Screen shake and flashes on big hits
+
+- On-screen guide and cooldown bar, works on mobile, PC and console
+
+Controls & Skills
+
+Input
+Skill
+Effect
+
+Right-click / tap
+Pierce Infinity
+Blink forward and stab 6 blocks ahead. A blue Infinity barrier appears on each target and shatters; the target is stunned and loses every buff
+
+Sneak + right-click
+Chain of a Thousand Miles
+The spear whirls around you on its chain hitting everything in the ring, then is hurled: hit an enemy to drag it to you, hit a wall to swing yourself there
+
+Sprint + attack
+Heavenly Ambush
+Vanish, reappear behind the enemy you look at and cut an X into its back
+
+Jump + attack
+Sky Splitter
+Smash the enemy straight down into the ground with a shockwave
+
+Crouch + attack
+Low Sweep
+Sweep at ankle height and launch enemies into the air
+
+Attack 4 times
+Combo Finisher
+The 4th hit is a spinning arc slash that knocks enemies away
+
+Hold the spear 20 s
+Heavenly Restriction
+Awaken for 15 s: the 3D worm coils around you, Speed II, Strength II, Jump Boost II, Resistance I, x1.3 damage, half cooldowns
+
+Hold 20 s + jump
+Heaven's Execution
+Chains hook every mob within 12 blocks and hang them in a ring in the sky. Toji flies between them piercing each one 3 times, then slams them all into the ground at once
+
+Awakened upgrades
+
+While awakened, every other skill becomes stronger:
+
+- Pierce Infinity: 70% longer reach, x1.6 damage, 3 stabs in a row
+
+- Chain: 3 wider laps, the hurled chain splits and hooks 2 more enemies
+
+- Ambush: jumps from back to back through up to 3 enemies
+
+- Sky Splitter: shockwave twice as wide with full damage
+
+- Low Sweep: a full 360 sweep that launches higher
+
+- Combo: the finisher comes on the 3rd hit as a full spin
+
+How to get it
+
+- Command: /give @s toji:inverted_spear
+
+- Crafting (shapeless): Trident + Echo Shard + Chain + Amethyst Shard
+
+- Creative inventory: Equipment Swords
+
+Type /scriptevent toji:help in game to see the guide again.
+
+Installation
+
+- Download the .mcaddon and open it, Minecraft imports both packs.
+
+- Edit your world Behavior Packs activate Toji - Inverted Spear of Heaven (BP).
+
+Updating? Delete the old Toji packs in Settings Storage first, then import the new file.
+
+FAQ
+
+Does it work on mobile? Yes. Right-click = tap the screen or the Use button. Sneak, sprint and jump use your normal buttons.
+
+Does it hit other players? Yes, even if the world's PvP setting is off. Players in Creative or Spectator are never affected.

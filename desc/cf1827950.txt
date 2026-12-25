@@ -1,0 +1,83 @@
+ChessCraft: Chess with a Phone, 3D Boards and Warrior Pieces
+
+Play real chess in Minecraft Bedrock. Every player gets a Phone with apps to play online, place boards and watch live matches. Choose the small 4x4 Chess Board, or the huge Warrior Board where life-size pieces walk, shoot, slash, jump and sink into the ground.
+
+The Phone
+
+Every player gets a Phone when they join, and only one, even if they rejoin. It can't be dropped or crafted, and you keep it when you die. Use it to open the apps:
+
+Online Chess Play inside the phone screen against a Bot or another player. Pick White or Black, and use Undo in bot games.
+
+Chess Board Place a 4x4 board. A green or red preview shows the free area.
+
+Warrior Board Place the giant 8x8 board in the same way.
+
+Chess Live Watch games that are being played right now (see below).
+
+Chess Board (4x4)
+
+3D pieces built into the blocks, so they stay solid and never fade out up close.
+
+Tap the board to open the menu, play the bot or another player, and pick your side.
+
+Full rules: check, checkmate, stalemate, castling, en passant and promotion. Draws by insufficient material, the 50-move rule and threefold repetition are included.
+
+No time limit.
+
+Warrior Board (8x8)
+
+A big board with one block per square and life-size pieces. You play by tapping: tap one of your pieces, then tap a green square, or an enemy piece to capture.
+
+Pawns are soldiers with a helmet and a rifle. They walk to their square and shoot when they capture.
+
+Knights are standing horses that rear up and then jump.
+
+Bishops are snipers with a lightning laser.
+
+Rooks are stone castle towers that sink into the ground and rise again at the destination.
+
+Queens swing a staff and absorb the aura of the piece they capture.
+
+Kings slash with a sword.
+
+Captured pieces crumble to ash.
+
+Games vs a bot get an Undo item. Games vs a player get a Resign item, which you use twice to confirm.
+
+Bot vs Bot mode lets you watch two bots fight, with Pause / Play and Undo.
+
+Chess Live
+
+Open the Chess Live app to see a scrollable list of Online Chess games.
+
+Order: Player vs Player is at the top, then Player vs Bot, and Bot vs Bot is always at the bottom.
+
+Always on: Three Bot vs Bot matches always run, so the list is never empty.
+
+Watching: Press Watch Live to enter a game and see the live board, the player names, whose turn it is and how many people are watching.
+
+Spectators: You can only watch. You cannot interfere with the game.
+
+Not listed: Chess Board and Warrior Board games don't appear in Chess Live.
+
+One game at a time
+
+You can only be in one thing at a time: an online match, your Chess Board or your Warrior Board. Starting a new one ends the others.
+
+Placing a Chess Board makes your Warrior Board vanish. Your online match and Warrior match are lost, and your opponent wins.
+
+Placing a Warrior Board makes your Chess Board vanish. Your online match and chessboard match are lost.
+
+Starting an online match makes your boards vanish. Any board matches you were in are lost.
+
+Good to know
+
+The Chess Board and Warrior Board can't be crafted and don't show in creative. You get them through the Phone apps.
+
+A mined board vanishes and drops nothing.
+
+Made for multiplayer, and it works in singleplayer too.
+
+Installing: Open the .mcaddon file to import it, then activate both the behavior pack and the resource pack in your world.
+
+Updating: Remove older ChessCraft and PhoneAddon versions first. They share block names and will conflict.

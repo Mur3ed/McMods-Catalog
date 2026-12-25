@@ -1,0 +1,65 @@
+YGP! Minecraft But Leaves Give OP Items v7.3.2 | Minecraft Bedrock Leaves OP Addon
+
+Break leaves, discover powerful rewards, collect YGP equipment, and explore unexpected Minecraft survival events! YGP! Minecraft But Leaves Give OP Items turns supported Minecraft Bedrock leaf blocks into a reward experience featuring OP loot, YGP V1 and V2 equipment, End items, treasure, forest adventures, special events, and the in-game YGP Leaves Wiki.
+
+About YGP! Minecraft But Leaves Give OP Items
+
+What if breaking leaves could give you much more than ordinary drops? YGP! Minecraft But Leaves Give OP Items transforms supported Minecraft Bedrock leaf blocks into a custom reward and event system. Break a supported leaf and the addon selects an outcome that can provide valuable items, survival resources, YGP equipment, End-related rewards, treasure, or a special encounter.
+
+The addon combines two generations of YGP equipment with a collection of leaf-themed rewards, treasure tiers, forest adventures, enemy encounters, and special events. It also includes the YGP Immortal Dog system, custom control items, and an in-game Wiki. Instead of relying on long automated chat announcements, the addon uses its Wiki menu to organize important information.
+
+One leaf break is designed to select one main outcome. The exact experience depends on the selected reward category and the event it triggers.
+
+Addon Overview
+
+Feature| Included content Main mechanic| Break supported leaves for custom outcomes Supported leaf types| 11 YGP V1 equipment| 11 named equipment rewards YGP V2 equipment| 9 custom items Leaf-themed rewards| Nature Sword, Leafbreaker Axe, Forest Bow and more Treasure| Common, Rare, Epic and Legendary pools End rewards| End-related items and resources Special encounters| Enemies, traps, Forest Guardian and adventures Pet system| YGP Immortal Dog integration Wiki| In-game YGP Leaves Wiki Chat announcements| Disabled in the script Behavior Pack| Included Resource Pack| Included Current package version| 7.3.2 Minimum engine version| 26.00 Script dependencies| @minecraft/server 2.5.0; @minecraft/server-ui 2.0.0
+
+Supported Minecraft Leaves
+
+The addon checks these 11 leaf block types:
+
+Leaf block| Supported Oak Leaves| Yes Spruce Leaves| Yes Birch Leaves| Yes Jungle Leaves| Yes Acacia Leaves| Yes Dark Oak Leaves| Yes Mangrove Leaves| Yes Cherry Leaves| Yes Pale Oak Leaves| Yes Azalea Leaves| Yes Flowering Azalea Leaves| Yes
+
+Breaking one of these supported blocks activates the leaf reward handler. Other block types are not part of this leaf-break list.
+
+Leaf Reward System
+
+The current package contains several reward systems:
+
+- Good / OP Loot
+
+- Survival Supplies
+
+- End Rewards
+
+- YGP V1 Equipment
+
+- YGP V2 Equipment
+
+- Four Treasure Tiers
+
+- Enemy Encounters
+
+- Trap Events
+
+- YGP Immortal Dog integration
+
+- Forest Guardian
+
+- Random Teleport
+
+- Leaf Adventures
+
+- Special Leaf Events
+
+- Weather Events
+
+- Legendary Tree reward
+
+Important probability information: the current script's cumulative threshold order does not match the older probability table supplied for this description. The in-game Wiki also lists percentages that do not total 100%. For that reason, this description does not present those older percentages as verified current drop rates. The reward categories and event handlers are present in the package, but the probability-selection logic should be corrected and tested before publishing a definitive percentage table.
+
+YGP V1 Signature Equipment
+
+YGP V1 is the first generation of the YGP equipment collection. Its reward pool contains 11 named equipment options.
+
+Equipment| Main enchantments configured in the script YGP Treebreaker Sword| Sharpness V, Looting III, Fire Aspect II, Unbreaking III, Mending I YGP Treebreaker Pickaxe| Efficiency V, Fortune III, Unbreaking III, Mending I YGP Treebreaker Axe| Efficiency V, Sharpness V, Unbreaking III, Mending I YGP Guardian Helmet| Protection IV, Respiration III, Unbreaking III, Mending I YGP Guardi

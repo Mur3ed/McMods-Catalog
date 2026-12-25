@@ -1,0 +1,99 @@
+Minecraft but XP = Death
+
+The addon that turns your survival instincts into a death wish.
+
+In this Bedrock addon, gaining even one XP orb means instant death. No warnings. No second chances. Mine coal? Dead. Smelt iron? Dead. Accidentally tap a chicken? Dead.
+
+Every green orb is now your enemy. Every kill, every craft, every accidental pickup all of it can end you. This isn't normal survival. It's psychological warfare disguised as Minecraft.
+
+Perfect for: Twitch/YouTube challenges destroying friendships on SMPs hardcore runs testing your composure. Spoiler: you will fail.
+
+FAIR WARNING: I am NOT responsible for broken keyboards, lost hardcore worlds, destroyed friendships, or uncontrollable rage. Use a test world first. You have been warned.
+
+Requirements
+
+- Minecraft Bedrock: v1.26.10 or higher
+
+- Platform: Windows 10/11, Mobile, Console
+
+- Cheats: Only required for the /xpdeath:settings admin command. After configuration, cheats can be disabled again if desired.
+
+- Permissions: Operator status is required for admin commands such as /xpdeath:settings
+
+- No experimental toggles needed. Works using standard vanilla Bedrock APIs.
+
+Important: The addon is OFF by default after installation. An operator must run /xpdeath:settings at least once to choose a game mode and configure the addon.
+
+Cheats are only needed to access the settings command. The core XP death system does not require experimental features or permanently enabled cheats.
+
+The Five Rings of Suffering
+
+Open /xpdeath:settings and choose your preferred level of chaos. There is no easy mode only different levels of suffering.
+
+Off
+
+The addon sleeps. You are free to farm XP like a coward. Not recommended if you have any self-respect.
+
+Solo Suffering
+
+Only you die when you touch an XP orb. Your friends watch. They laugh. Your base burns. Your dreams collapse with you.
+
+Shared Suffering
+
+One player touches XP. EVERYONE on the server dies instantly. No exceptions. No mercy. Perfect for discovering how much your friends actually trust you.
+
+Russian Roulette
+
+A player gains XP. A completely RANDOM player in the world is struck down instead. It could be you. It could be the guy AFK in his farm. Pure paranoia. Pure chaos.
+
+Collateral Damage
+
+You touch XP? You die. Everyone within 15 blocks dies too. No innocents. No survivors. Just a radius of destruction and regret.
+
+Configuration
+
+Type /xpdeath:settings in chat to open the admin menu. Requires Operator status and Cheats enabled.
+
+- Switch between all 5 game modes in real-time no world reload required
+
+- Adjust XP detection delay a fraction of a second of pure panic before death kicks in
+
+- Toggle death broadcast messages announce deaths to the whole server or keep them silent
+
+/xpdeath:settings opens the main configuration panel
+
+OLD COMMAND NOTICE: /xpdeath:open was only available in v1.0.0-beta and no longer works in any later version. Use /xpdeath:settings from v1.0.1 onwards.
+
+Settings UI Screenshots
+
+Installation
+
+File naming guide:
+
+- Stable release: xp-death-bedrock-vX.X.X-release.mcpack or simply xp-death-bedrock.mcpack
+
+- Beta: xp-death-bedrock-vX.X.X-beta.mcpack a testing build that may still change and may contain bugs
+
+- Alpha: xp-death-bedrock-vX.X.X-alpha.mcpack an early experimental build for testing and not guaranteed to be stable
+
+Version note: The x.x.x part is the addon version number. Bigger changes usually mean a higher version. Use release builds for normal play, and beta/alpha builds only if you are comfortable with unfinished behavior.
+
+Standard Local Worlds (Singleplayer & Multiplayer)
+
+- Download the latest .mcpack release file
+
+- Double-click or tap the file Minecraft will import it automatically
+
+- Create or edit a local world go to Behavior Packs
+
+- Find XP=Death Bedrock and toggle it ON
+
+- Enable Cheats if you want to use admin commands
+
+- Make sure the player using commands has Operator (OP) permissions
+
+- Load the world and type /xpdeath:settings
+
+- Suffer.
+
+Standard world means a normal local

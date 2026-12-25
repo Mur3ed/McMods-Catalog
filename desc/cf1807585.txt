@@ -1,0 +1,111 @@
+Gravestones
+
+Your loot waits for you. For a while.
+When you die, everything you carried goes into a grave: inventory, armor, offhand and all your experience. Come back before the timer runs out and get it all back, exactly where it was. Wait too long... and a Grave Zombie claws its way out of the ground.
+
+A grave that keeps everything
+
+- Everything you were carrying goes into the grave: enchantments, names, durability, shulker boxes and books stay intact. Items that were not yours (a chest broken by the same explosion, blocks from the crater) stay on the ground, like in vanilla.
+
+- Back where it belongs. Sneak + use your grave: armor goes back on, your shield back in your offhand, every item back in its original hotbar or inventory slot.
+
+- All your XP, not the small part vanilla gives back. The vanilla XP orbs are removed, since the grave already keeps everything.
+
+- Nothing is copied. The server moves each item in one step. Inventory full? What doesn't fit simply waits in the grave.
+
+- 3 hand-made graves: stone headstone, old mossy headstone, wooden cross. Random, or pick one style for your world.
+
+Easy to find
+
+- Death coordinates in your chat, a reminder when you respawn and when you join the world again.
+
+- Floating countdown above the grave, from green to blinking red.
+
+- Your grave appears on the locator bar.
+
+- Hold a compass to see the distance and time left. The vanilla recovery compass points to where you died.
+
+Ten minutes. Then it wakes up.
+
+- In the last 30 seconds the headstone shakes and something groans under the dirt.
+
+- At zero, the grave collapses, the loot is gone, and a Grave Zombie crawls out of the ground with its own emerge animation, dirt and sounds.
+
+- The timer keeps running in unloaded areas: if time is up, the zombie rises when you get there.
+
+Safe placement
+
+- Never in lava, fire, water or the void. Died in a lava lake? The grave goes to the last safe ground you stood on. Fell out of the End? It waits where you last stood.
+
+- In deep water with no shore around, the grave stands on a mossy cobblestone block, removed when the grave is emptied or collapses.
+
+- Graves can't be destroyed: explosions, lava, pistons and water do nothing. Even /kill can't empty one: the grave comes right back with its content.
+
+Built for servers and Realms
+
+- By default only the owner can open their grave.
+
+- Optional: trusted players can open your graves, and/or anyone after X minutes. They take the items; your XP always stays for you.
+
+- Operators can always open any grave, send its content back to the owner, or add 10 minutes.
+
+- Offline when something happens to your grave? You get the news when you come back.
+
+- If keepInventory is on, Gravestones does nothing.
+
+Settings (operators)
+
+Open the settings form with /blokapik:grave_config (or /scriptevent blokapik:grave_config), or set values directly:
+
+Command
+Default
+What it does
+
+/scriptevent blokapik:grave_set duration 10
+10
+Grave lifetime in minutes (0 = forever)
+
+/scriptevent blokapik:grave_set zombie on
+on
+A Grave Zombie rises when time is up
+
+/scriptevent blokapik:grave_set friends off
+off
+Trusted players can open graves
+
+/scriptevent blokapik:grave_set public_after 0
+0
+Anyone can open after X minutes (0 = never)
+
+/scriptevent blokapik:grave_set pause_offline off
+off
+Pause the timer while the owner is offline
+
+/scriptevent blokapik:grave_set coords on
+on
+Death coordinates in chat
+
+/scriptevent blokapik:grave_set waypoint on
+on
+Graves on the locator bar
+
+/scriptevent blokapik:grave_set style random
+random
+random, stone, mossy or cross
+
+/scriptevent blokapik:grave_reset
+
+Back to defaults
+
+/scriptevent blokapik:grave_list
+
+List all active graves
+
+Players: /blokapik:grave_menu shows your graves (and lets you pick your trusted players when that option is on). No cheats needed.
+
+Compatibility
+
+- Minecraft Bedrock 1.26.60 or newer. No experimental toggles (stable Script API only).
+
+- Its own namespace (blokapik:), no player or UI override: works next to other add-ons.
+

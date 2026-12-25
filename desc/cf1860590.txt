@@ -1,0 +1,31 @@
+Placing & Popping Animations gives your world a satisfying squash-and-pop every time you place a block, and adds smooth swing animations to doors, gates and trapdoors so everything feels alive and polished. It works with vanilla textures, so you can keep your favorite look while making building and exploring feel far more responsive.
+
+Features
+
+- Squash-and-pop placing: about 730 blocks pop into place with a bouncy squash animation, including stone, wood, concrete, wool, glass, terracotta and more.
+
+- Stairs and slabs: 97 stair types and 101 slab types pop in with a shape-accurate animation. It follows the stair's direction and whether the slab is top or bottom.
+
+- Walls: 32 wall types animate with their connections.
+
+- Fences and gates: all 12 wood types of each, with connecting fence arms and a gate slam animation.
+
+- Trapdoors: 21 trapdoor types, with separate top and bottom animations.
+
+- Directional blocks: logs, pillars, chests, barrels, furnaces and other blocks that face a direction pop with the correct orientation.
+
+- Vanilla-friendly: it uses the game's own textures, so it works with your favorite look.
+
+FAQ
+
+- How do I install it?
+Download the .mcaddon file and open it, and Minecraft will import both the behavior pack and the resource pack. Then create or edit your world, go to Behavior Packs and Resource Packs, and activate both. The animations need both packs to work.
+
+- Will it cause lag?
+No. It limits how many animations can play at once, so fast building won't flood the game. If you place blocks very quickly, some may skip the pop animation.
+
+- Why don't some blocks or doors animate?
+Ores, job-site blocks (like composters and smithing tables) and grass blocks are skipped on purpose. Doors animate when you open or close them by hand, but not when placed, and iron doors or doors opened with redstone stay as vanilla.
+
+- Is it compatible with other packs, shaders and add-ons?
+Yes, it should work with most texture packs, and with your favorite shader and actions-style add-ons too. It only adds animations, so it doesn't replace your textures, lighting or other effects. If you use a custom texture pack, put this resource pack above it in the list.

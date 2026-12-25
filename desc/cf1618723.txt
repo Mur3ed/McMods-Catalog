@@ -1,0 +1,121 @@
+About
+
+Bake seven kinds of pie in Minecraft Bedrock and share each one in four visible portions.
+
+Place a pie on the table and interact to eat a slice. Sneak and interact to take a slice with you. The model changes as each portion disappears.
+
+Features
+
+- Seven craftable pies: Apple, Sweet Berry, Glow Berry, Chocolate, Honey, Mushroom, and Whole Pumpkin Pie
+
+- Four visible portions in every pie
+
+- Eat slices directly from a placed pie
+
+- Sneak-interact to take portable slices into your inventory
+
+- Different nutrition and saturation values for every flavor
+
+- Glow Berry Pie grants 10 seconds of Night Vision and gives off a small amount of light while placed
+
+- Honey Pie removes Poison
+
+- Intact pies can be picked up again, while partially eaten pies cannot duplicate a whole pie
+
+- Custom pixel-art models, block textures, and slice icons
+
+- Multiplayer and Vibrant Visuals support
+
+How to use
+
+- Craft one of the pies at a crafting table.
+
+- Place it on a solid surface.
+
+- Interact normally to eat one portion.
+
+- Sneak while interacting to remove one portable slice instead.
+
+Players must be hungry to eat directly from a placed pie. Portable slices stack in the inventory and can be eaten like other food.
+
+Crafting
+
+Craft whole pies at a crafting table. Every whole pie contains four slices.
+
+Nutrition is shown per slice; two hunger points equal one full food-bar icon.
+
+Pie
+Hunger points
+Saturation
+
+Apple Pie
+5
+6
+
+Chocolate Pie
+6
+9.6
+
+Glow Berry Pie
+4
+2.4
+
+Honey Pie
+5
+6
+
+Mushroom Pie
+6
+9.6
+
+Pumpkin Pie
+8
+4.8
+
+Sweet Berry Pie
+4
+3.2
+
+Apple Pie
+
+Chocolate Pie
+
+Glow Berry Pie
+
+Honey Pie
+
+Mushroom Pie
+
+Whole Pumpkin Pie
+
+Sweet Berry Pie
+
+Screenshots
+
+Notes
+
+- Breaking an untouched pie returns the whole pie.
+
+- Breaking a pie after a portion has been removed does not return a fresh whole pie.
+
+- A pie automatically drops if the block supporting it is removed. Partially eaten pies disappear without duplicating food.
+
+- Candles are not supported in this release.
+
+Languages
+
+Whole pie names, slice names and the full hunger message are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French and German.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.30 or newer
+
+- Behavior Pack and Resource Pack must both be active
+
+- No experimental toggles required
+
+- No external add-on dependencies required
+
+Related add-on
+
+To craft on the road, carry a Portable Crafting Table for access to a 33 grid.

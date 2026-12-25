@@ -1,0 +1,83 @@
+Sneak Magnet (Iman al Agacharse)
+
+Tired of picking up drops one by one? Just crouch.
+
+Sneak Magnet pulls every loose item around you straight to your chest the moment you sneak. It works the same on PC and mobile, it's tuned to stay light on performance, and each player controls their own settings through private commands.
+
+---
+
+Features
+
+- Crouch to attract:hold Shift on PC or use the sneak button on mobile, and nearby items fly smoothly toward you.
+- **Adjustable range:** the default radius is 6 blocks, and each player can set their own between 2 and 10.
+- **Void and lava rescue:** items are pulled toward your chest instead of falling, and an extra upward boost helps items below you avoid getting stuck on corners, blocks or slabs.
+- **Subtle effects:** soft end rod particles and a gentle pop sound, both rate-limited so they don't hurt FPS on mid and low-end phones.
+- **Lightweight:** the script runs every 2 ticks and only does work for players who are crouching with the magnet enabled.
+- **Per-player settings that persist:** your on/off state, radius and language are saved even if you leave the world or close the game.
+- **Private bilingual commands:** command messages are hidden from public chat, and replies are shown only to you, in English or Spanish.
+- **Safe and stable:** item and particle handling is protected so no errors appear in the Content Log when an item is picked up mid-pull.
+
+---
+
+## Commands
+
+Use `!magnet` or `!iman`. Both work with every command.
+
+| Command | What it does |
+|---|---|
+| `!magnet on` / `!iman on` | Enables the magnet |
+| `!magnet off` / `!iman off` | Disables the magnet |
+| `!magnet radius <2-10>` / `!iman radio <2-10>` | Sets your pull range |
+| `!magnet lang <en/es>` / `!iman idioma <en/es>` | Switches your language between English and Spanish |
+| `!magnet help` / `!iman ayuda` | Shows the quick guide and your current settings |
+
+**Defaults:** magnet ON radius 6 language English
+
+**Backup commands**, in case chat commands don't respond on your version:
+
+```
+/scriptevent magnet:cmd help
+/scriptevent magnet:cmd radius 8
+```
+
+---
+
+## Installation
+
+1. Download the `.mcpack` file.
+2. Open it with Minecraft. It imports automatically on Windows, Android and iOS.
+3. Create or edit a world, go to **Behavior Packs**, activate **Sneak Magnet**, and play.
+
+---
+
+## Compatibility
+
+- **Minecraft Bedrock Edition:** 1.26.60 or newer
+- **Platforms:** Windows 10/11, Android, iOS
+- **Beta APIs / Experiments:** not required
+- **Script API:** `@minecraft/server` 2.0.0 (stable)
+- **Multiplayer:** works on worlds and servers that allow behavior packs with scripting
+
+---
+
+## FAQ
+
+**Does it work on mobile?**
+Yes. The sneak button on mobile works as a toggle, and the magnet is active while you're crouching.
+
+**Do other players see my commands?**
+No. Commands are cancelled before they reach public chat, and replies are private.
+
+**Can each player have a different radius?**
+Yes. Every player has their own radius, language and on/off setting.
+
+**Will it conflict with other addons?**
+It only affects dropped items near crouching players, so it should be compatible with most packs. If you notice a conflict, please report it in the comments.
+
+---
+
+Feedback
+
+Found a bug or have a suggestion? Leave a comment and include your Minecraft version and platform.
+
+Enjoying it? Leave a and share it with your friends!

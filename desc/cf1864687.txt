@@ -1,0 +1,35 @@
+Health Tracker See Every Hit, Every Heart
+
+Health Tracker shows you the fight as it happens. Every mob and player gets a heart and health number above its head, updated live, and every hit you land pops up a floating damage number right where it landed coloured by what caused the damage, so fire, poison, drowning and lightning all read differently at a glance. Healing shows up as a green number too, so you can see exactly how much a mob or player just recovered.
+
+Features
+
+- Live health bars above every entity's head, including players and bosses. A heart icon and HP number, updated in real time as the fight goes on.
+
+- Floating damage numbers on every hit, coloured by damage type: fire, poison, wither, drowning, lightning, explosions, thorns and more.
+
+- Green floating numbers whenever an entity heals, so you can see exactly how much a mob or player just recovered.
+
+- Works on mobs, animals, players and bosses no setup and no commands needed.
+
+- No Beta APIs, experimental gameplay or cheats required. Achievements stay on.
+
+- Singleplayer and multiplayer/server support.
+
+How to use
+
+- Import Health_Tracker_v1.0.0.mcaddon.
+
+- Activate both the Behavior Pack and Resource Pack in the world.
+
+- Play normally health bars appear above every entity automatically. Hit any mob to see its damage number float up; watch the health bar drop as the fight goes on.
+
+Requirements
+
+- Minecraft Bedrock 26.40+
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json. Needs Minecraft Bedrock 26.40 or newer.
+
+Not affiliated with Mojang or Microsoft.

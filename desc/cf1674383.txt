@@ -1,0 +1,13 @@
+How it works The addon tracks ore blocks within the world. When an ore block is completely surrounded by other blocks, the addon temporarily replaces the actual ore with a fake block using the `feber_studio` namespace. The fake block is selected based on the surrounding terrain to blend in with the environmentsuch as stone, deepslate, dirt, gravel, sand, wood, cobblestone, netherrack, basalt, or blackstone. When the fake block is mined, destroyed, blown up, or subjected to similar actions, the addon reverts it to the original Minecraft ore type. Ore blocks that are already exposed remain undisguised.
+
+### Co che hoat ong
+
+Addon theo doi cac khoi quang trong the gioi. Khi quang uoc bao phu hoan toan boi cac khoi xung quanh, addon thay the tam thoi quang that bang mot khoi gia co namespace `feber_studio`.
+
+Khoi gia uoc chon theo ia hinh xung quanh e hoa lan voi moi truong, chang han nhu a, deepslate, at, soi, cat, go, cobblestone, netherrack, basalt hoac blackstone.
+
+Khi khoi gia bi nguoi choi ao, pha huy, no hoac chiu tac ong tuong tu, addon khoi phuc no ve ung loai quang Minecraft ban au. Cac khoi quang a lo ra ngoai khong bi nguy trang.
+
+Link discorr:https://discord.gg/CdjYgGN85d
+
+Link Youtube:https://www.youtube.com/@Nova_Sky_004

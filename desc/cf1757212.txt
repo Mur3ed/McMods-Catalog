@@ -1,0 +1,208 @@
+DOMAIN EXPANSION V1 Infinite Void & Malevolent Shrine
+
+Bring two iconic Jujutsu Kaisen-inspired Domain Expansion techniques into Minecraft Bedrock Edition 26.52!
+
+Domain Expansion V1 lets you unleash Gojo's Infinite Void or Sukuna's Malevolent Shrine using custom craftable fishing rods. Each domain has its own size, visuals, music, combat mechanics, and special effects.
+
+Choose your technique, activate your domain, and turn the surrounding battlefield into a supernatural arena!
+
+INFINITE VOID GOJO'S DOMAIN
+
+Unleash Infinite Void and surround your battlefield with a massive, dark domain.
+
+Features:
+
+-
+
+32-block radius approximately 2 chunks.
+
+-
+
+Custom domain barrier made from black concrete blocks.
+
+-
+
+Dark custom fog inside the domain.
+
+-
+
+A cinematic activation sequence and custom intro music.
+
+-
+
+Custom background music while the domain is active.
+
+-
+
+Harming I damage against affected enemies, dealing approximately 3 hearts per second.
+
+-
+
+Blood-burst particle effects on enemies.
+
+-
+
+Temporary protection of the domain area against block placement, breaking, and other interactions.
+
+The domain takes approximately 10 seconds to complete its opening sequence before its main effects begin.
+
+MALEVOLENT SHRINE SUKUNA'S DOMAIN
+
+Unleash Sukuna's Malevolent Shrine and transform a much larger area into a destructive battlefield.
+
+Features:
+
+-
+
+64-block radius approximately 4 chunks.
+
+-
+
+A custom-built Japanese-style shrine.
+
+-
+
+A red domain boundary using custom fog effects.
+
+-
+
+Custom activation sequence, intro music, and background music.
+
+-
+
+Fire patches across the surrounding terrain.
+
+-
+
+Repeated katana slashes and cutting particle effects against enemies.
+
+-
+
+Harming II damage, dealing approximately 6 hearts per second.
+
+-
+
+Slowness II, Wither, and Hunger effects on affected enemies.
+
+-
+
+Effects refresh automatically while the domain remains active.
+
+Unlike Infinite Void, Malevolent Shrine does not use the same black-concrete spherical barrier. It uses its own shrine and red boundary effects.
+
+CUSTOM AUDIO
+
+Both domains include their own audio experience.
+
+-
+
+Infinite Void: Dedicated intro music and background music.
+
+-
+
+Malevolent Shrine: Dedicated intro music and background music.
+
+-
+
+Domain Collapse: A custom ending track.
+
+-
+
+Katana Sound: A custom slashing sound used during Malevolent Shrine combat.
+
+The music changes according to the domain's stage, helping create a more immersive anime-inspired experience.
+
+DOMAIN CLASHES
+
+The addon includes a domain-clash mechanic. Activating your domain while inside another player's active domain can trigger a clash, with a 40% chance to win and a 60% chance to fail.
+
+DOMAIN DURATION
+
+Each domain receives a random duration when activated:
+
+-
+
+1 minute: 70% chance
+
+-
+
+2 minutes: 20% chance
+
+-
+
+3 minutes: 10% chance
+
+The domain ends when its duration expires. It can also end if its owner dies, leaves the dimension, or uses /enddomain.
+
+The addon uses scheduled, time-sliced construction and restoration jobs to reduce the impact of large builds on game performance.
+
+CRAFTING RECIPES
+
+Both custom rods are crafted at a crafting table using a 33 grid.
+
+Sukuna's Rod Malevolent Shrine
+
+Ingredients:
+
+-
+
+4 Redstone Blocks
+
+-
+
+4 Iron Ingots
+
+-
+
+1 Fishing Rod
+
+Crafting pattern:
+
+Redstone Block | Iron Ingot | Redstone Block
+Iron Ingot | Fishing Rod| Iron Ingot
+Redstone Block | Iron Ingot | Redstone Block
+
+Gojo's Rod Infinite Void
+
+Ingredients:
+
+-
+
+4 Diamonds
+
+-
+
+4 Iron Blocks
+
+-
+
+1 Fishing Rod
+
+Crafting pattern:
+
+Diamond | Iron Block | Diamond
+Iron Block| Fishing Rod| Iron Block
+Diamond | Iron Block | Diamond
+
+Place the ingredients exactly as shown. The custom recipes unlock through the vanilla Fishing Rod item.
+
+COMMANDS
+
+Important: Cheats must be enabled to use these commands.
+
+Gojo Infinite Void
+
+Command
+Function
+
+/gojodomain
+Give yourself 1 Infinite Void Rod
+
+/gojodomain 5
+Give yourself 5 Infinite Void Rods
+
+/gojodomain1
+Give yourself 1 Infinite Void Rod
+
+/gojodomain2 /gojodomain64
+Give yourself

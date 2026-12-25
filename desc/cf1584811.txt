@@ -1,0 +1,9 @@
+Total functionality of Experience Clumps v1.0: Automatically merges XP orbs within a 10-block radius into larger clusters by level (10 x0.25 orbs become x0.50, 10 x0.50 orbs become x1.0, 10 x1.0 orbs become x1.5, continuing up to a maximum of x10) while preserving the total XP value, automatically splits XP orbs when 2 or more players are within a 2-block radius (for example x1.0 splits into 2 x0.50 orbs, x10 splits into up to 5 orbs for 5 players), doubles the movement speed of XP orbs when merging or when flying toward players, intelligently manages by storing the size and XP value of each orb, groups nearby orbs for efficient processing, skips XP orbs near players within a 2.5-block radius to avoid interference, processes a maximum of 20 orbs per tick to prevent lag, supports all 3 dimensions (Overworld, Nether, The End).
+
+Author: FEBERNAISYSTUDIOS
+
+Studios: Hac Long Studios
+
+Youtube: https://www.youtube.com/@Nova_Sky_004
+
+Discord: https://discord.gg/GENPmkaEPA

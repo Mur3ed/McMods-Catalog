@@ -1,0 +1,55 @@
+UtilityCraft: Travel & Graves adds fast travel and death protection for Minecraft Bedrock.
+
+Waypoints
+
+Seven 2-block-tall waypoint variants: Stone, Sandy, Mossy, Stone Brick, Mossy Stone Brick, Nether and End.
+
+Right-click one to activate it. Right-click an activated one to open a themed travel menu.
+
+In the menu you can pin, rename and forget waypoints, and sort by name or distance.
+
+Teleporting can cost XP levels (by distance) and has a cooldown. Both are configurable.
+
+Creative players can make a waypoint global, so everyone can use it.
+
+Warp Stone
+
+Use it anywhere to open the travel menu and warp to any waypoint you know.
+
+Return Scroll
+
+Hold right-click to warp to your bed or respawn point. It has 4 uses.
+
+Gravestones
+
+When you die, your drops move into a gravestone at the spot where you died.
+
+Only you (or a creative player) can open or break it, and explosions can't destroy it.
+
+Open it to see how and when you died, then recover everything with one click.
+
+Deleting a gravestone also deletes its items, after a confirmation. This can be switched off in the config.
+
+An Obituary item records the time, cause and place of death.
+
+Installation
+
+1. Open the .mcaddon file so Minecraft imports it.
+
+2. Enable both the behavior pack and the resource pack on your world.
+
+3. Requires Minecraft Bedrock 1.21.100 or newer.
+
+Configuration
+
+Cooldowns, XP costs, dimension rules, naming and gravestone options are in BP/scripts/config.js.
+
+Testing gravestones: drop a few items, then run /scriptevent utilitycraft:testgrave.
+
+I haven't tested the pack in the game, so check these points against what you see:
+
+Requirements: confirm the version number and whether the game asks you to turn on any experimental toggles.
+
+Return Scroll: the description says it warps to your bed or respawn point, because that is what the config comment in your addon says. Check that against how it plays.
+
+Defaults: your addon's config currently has no waypoint cooldown and a 10-second Warp Stone cooldown.

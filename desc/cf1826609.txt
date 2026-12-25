@@ -1,0 +1,45 @@
+Outline Shader Bedrock Edition
+
+A cartoon outline shader for Minecraft Bedrock Edition. Once installed, the blocky world gains a dark outline, and light and shadow become clearer.
+
+1. Features
+
+Outlines
+
+Blocks and objects get a dark line along the edges of their textures, making them look hand-drawn.
+
+Clear light and shadow
+
+Block faces are lit according to the direction of the sun: faces toward the sun are brighter, faces away from it are darker. It is not a flat, uniform brightness.
+
+2. Based on Better RenderDragon
+
+This shader is built on Better RenderDragon (BRD for short). You must install BRD first.
+
+- Requires Better RenderDragon v1.7.5 or newer
+
+- Requires Load Shaders from Resource Pack to be enabled
+
+If BRD is not installed, or that option is not enabled, this pack will not do anything.
+
+3. Enable "Vibrant Visuals"
+
+When using this shader, you must turn ON "Vibrant Visuals".
+
+If Vibrant Visuals is off, this shader will not take effect.
+
+In the BRD panel, uncheck Force Enable Vibrant Visuals; if the game settings also have a Vibrant Visuals toggle, turn that off as well.
+
+4. How to install
+
+- Import OutlineShader.mcpack into Minecraft
+
+- Enable it under Settings Global Resource Packs
+
+- Make sure Vibrant Visuals is turned ON
+
+- Fully restart the game (re-entering the world is not enough)
+
+- Push the reload shader button after enter the world
+
+After changing the shader, always do a full restart. The game caches materials, so re-entering the world will not refresh them.

@@ -1,0 +1,51 @@
+# Every Step Give You OP Item
+
+Walk, and get rewarded. Every time you travel a set number of blocks, you receive a random OP item straight into your inventory.
+
+## Features
+
+- Random OP rewards: enchanted netherite gear, bows, crossbows, tridents, maces, elytra, totems, enchanted golden apples, beacons, nether stars and more.
+
+- Works with other addons: items added by other addons can also appear as rewards, with no setup needed.
+
+- Subpacks for distance: choose how many blocks you must walk per item: 1, 5, 10, 20, 30, 40, 50, 60, 70, 80, 90 or 100.
+
+- Full inventory? The item drops at your feet.
+
+- Achievement friendly: no experimental toggles needed.
+
+- Hand-drawn style textures.
+
+## Step Gem
+
+- Use: Double Reward for 3 minutes.
+
+- Sneak + use: Haste Steps (half the blocks needed per item) for 3 minutes.
+
+## Greater Step Gem
+
+- Craft: 4 Step Gems (corners), 4 Diamonds (sides), 1 Emerald Block (center).
+
+- Use: Triple Reward and Haste Steps for 5 minutes.
+
+- Buffs reset when the world is reloaded.
+
+## How to choose the distance
+
+Open the world settings, go to Behavior Packs, select this pack and pick a subpack.
+
+If subpacks do not apply on your device, use these commands (cheats must be on, which disables achievements):
+
+- /scriptevent esgop:blocks 25 (any number)
+
+- /scriptevent esgop:blocks reset
+
+## Installation
+
+Open the .mcaddon file, then enable BOTH the Behavior Pack and the Resource Pack in your world.
+
+## Notes
+
+- Only horizontal walking counts. Teleporting does not.
+
+- Multiplayer friendly: each player has their own progress and buffs.

@@ -1,0 +1,131 @@
+Advance Command block Custom Command block addon
+
+Description:
+
+Advance Command Block is a fully custom command block addon for Minecraft Bedrock Edition. Unlike the vanilla command block, this block is player-interactive any player can press it to run pre-set commands, while only Operators in Creative mode can configure or place it. Perfect for multiplayer servers, minigames, and interactive maps
+
+Bring a new level of power and flexibility to your Minecraft Bedrock worlds with Advance Command Block. This addon is designed for map makers, server owners, and command creators who want more control than the vanilla Command Block can provide.
+
+Unlike a normal Command Block, Advance Command Block comes with advanced execution systems, security features, player controls, customizable settings, and multiple command slots, allowing you to create complex mechanics without building large command block chains.
+
+Whether you're creating mini-games, adventure maps, Skygen,sell,shop, server utilities, automated events, or custom gameplay mechanics, this addon gives you the tools to build smarter and more efficient command systems.
+
+Execute Commands As The Activating Player
+
+One of the most powerful features of Advance Command Block is its ability to run commands as the player who activated it.
+
+When a player presses the block, commands can automatically use that player as the command source. This allows creators to make personal menus, teleport systems, kits, rewards, quests, and many other player-specific mechanics without additional setup.
+
+Allow @s Target Switch
+
+Control how the @s selector behaves with a simple toggle.
+
+Enabled
+
+When Allow @s Target is enabled, the player who activates the block becomes the command source. This means selectors such as @s will target the activating player.
+
+Example:
+
+give @s diamond 1
+
+The player who pressed the block receives the diamond.
+
+Disabled
+
+When disabled, commands run normally without assigning the activating player as the command source.
+
+This provides additional flexibility depending on the type of system you want to create.
+
+Up To 10 Commands In A Single Block
+
+No need to place large chains of command blocks for simple systems.
+
+Each Advance Command Block can store and execute up to 10 different commands, helping you keep your worlds cleaner, more organized, and easier to manage.
+
+Multiple Execution Modes
+
+Choose how your commands run:
+
+Normal Mode
+
+Runs commands once when activated.
+
+Repeat Mode
+
+Automatically repeats commands with a customizable tick speed.
+
+Perfect for timers, score systems, automatic effects, and background mechanics.
+
+Chain Mode
+
+Execute multiple commands one after another with adjustable delays between each command.
+
+Great for cutscenes, events, quests, and complex command sequences.
+
+Adjustable Timing Controls
+
+Fine-tune your command systems with:
+
+Repeat Tick speed
+
+Chain Delay
+
+Execution Count
+
+This gives you precise control over how and when commands execute.
+
+9 Built-In Color Variants
+
+Organize your projects using multiple Command Block colors:
+
+Red
+
+Orange
+
+Yellow
+
+Green
+
+Sky Blue
+
+Blue
+
+Pink
+
+White
+
+Black
+
+Perfect for separating systems and making large projects easier to understand.
+
+Editor Lock Protection
+
+Protect your command setups from unwanted changes.
+
+Enable an Editor Password to prevent other players from opening and modifying your Command Block settings.
+
+Break Lock System
+
+Important systems shouldn't be destroyed by accident.
+
+The built-in Break Lock feature helps protect your Advance Command Blocks from unauthorized removal.
+
+Secure Activation Options
+
+Control who can use your Command Blocks.
+
+Password Verification
+
+Require players to enter a password before activation.
+
+Player Tag Verification
+
+Allow only players with specific tags to use the block.
+
+Perfect for server admins, adventure maps, and secure systems.
+
+Command Output Control
+
+Choose whether command results should be displayed or hidden.
+
+Keep chat clean while your systems run in the backgr

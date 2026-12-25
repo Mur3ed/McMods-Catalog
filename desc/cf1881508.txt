@@ -1,0 +1,69 @@
+Cross your crops. Breed better seeds. Discover 7 hybrids.
+
+Crossroots turns farming into plant breeding, inspired by the classic Java mod idea of crop sticks and crossbreeding. Place Crop Sticks on farmland between two ripe crops and a new plant sprouts: a child that inherits its parents' stats, or sometimes a brand new hybrid species.
+
+No experiments needed. Survival friendly. Works in multiplayer and on Realms. English and French.
+
+How it works
+
+- Craft Crop Sticks (4 sticks, makes 4) and place them on farmland, touching your crops.
+
+- When at least 2 neighbours are ripe, green sparkles appear: the sticks are crossbreeding.
+
+- After a while a new crop sprouts on the sticks. It is a child of two ripe neighbours.
+
+- Harvest it: you get its seed back with its stats written on it. Plant it to keep the stats.
+
+Three stats (1 to 10)
+
+- Growth: the crop grows faster (about 8 times faster at 10) and parents with high Growth crossbreed faster.
+
+- Gain: more produce at every harvest.
+
+- Vigor: better children, more mutations, and more chance of a second seed.
+
+A child starts from its parents' average and can gain (or lose) a point. Cross two copies of the same plant to improve it fastest. Can you breed a perfect 10 / 10 / 10 seed?
+
+7 hybrids to discover
+
+HybridParentsGives
+
+SwiftwheatWheat + CarrotSwift Grain: Speed for 45 s
+
+Sweet SpudCarrot + PotatoSweet Spud: one of the most filling foods
+
+EmberrootCarrot + BeetrootEmberroot: Fire Resistance for 30 s
+
+MoonbeetPotato + BeetrootMoonbeet: Night Vision for 60 s
+
+GildwheatSwiftwheat + Sweet SpudGold nuggets
+
+GlowbulbEmberroot + MoonbeetGlowstone dust (and it glows at night)
+
+GemsproutGildwheat + GlowbulbEmeralds
+
+Tools
+
+- Field Lens (glass pane + copper ingot + stick): hold it and look at a crop to see its stats and growth, or at crop sticks to see the parents and possible mutations.
+
+- Breeder's Journal (book + wheat seeds, also given on first join): your rank (Seedling to Master Breeder), the hybrids you found, their recipes, and a full guide.
+
+- Bone meal works on hybrids. Breaking crop sticks gives them back.
+
+Install
+
+Download the .mcaddon and open it (or both .mcpack files), then enable Crossroots BP on your world (the resource pack comes with it). No experimental toggles needed.
+
+Requires Minecraft Bedrock 1.21.90 or newer (tested on 26.70). Uses the stable Script API.
+
+Notes
+
+- Stats are written on the seeds in English (Growth, Gain, Vigor), whatever the game language.
+
+- Keep crop sticks and hybrids on watered farmland: dry farmland turns back into dirt and drops them.
+
+- Crops planted from plain seeds are "wild" (1 / 1 / 1) and behave exactly like vanilla.
+
+- Admins: /scriptevent crossroots:debug fast speeds everything up for testing, normal puts it back.
+
+Made with the help of AI. MIT license: free to use in your worlds, maps, servers and modpacks.

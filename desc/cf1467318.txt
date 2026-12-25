@@ -1,0 +1,67 @@
+Health Bar Indicator
+
+See every mob's health at a glance. Health Bar Indicator adds a colour-coded health bar with real HP numbers above every mob in your world. Watch health drop as you fight, or check on your pets and mounts without guessing.
+
+About
+
+How much health does that Warden have left? Does your wolf need healing? Health Bar Indicator shows a health bar above every mob's head, with its exact HP right underneath. The bar updates in real time, always turns to face you, and scales correctly for baby mobs.
+
+It's a pure resource pack: no behavior pack, no experiments, no commands. Just activate it and play.
+
+v1.11.0 Update
+
+- Updated for Minecraft 26.70, with player animations working properly again
+
+- Real HP numbers now replace the percentage
+
+- Bars now sit above name tags on named mobs and other players
+
+Features
+
+- Real HP numbers. The exact health shows under each bar. A full-health zombie reads 20, and a Warden can read up to 500
+
+- Real-time health tracking. Bars update instantly as mobs take damage or heal
+
+- 86 mobs supported. Covers every mob in Minecraft Bedrock, including the newest additions: nautilus, zombie nautilus, camel husk, parched, sulfur cube, copper golem and happy ghast. The Ender Dragon and Wither keep their own boss bars
+
+- Colour-coded bars. The bar and number go from green to orange to red as health drops, so you can read them in a split second
+
+- Name tag friendly. On named mobs and other players, the bar moves up above the name so nothing overlaps
+
+- Always facing you. Bars rotate toward the camera so they're readable from any angle
+
+- Baby mob scaling. Each mob has its own tuned bar height and size, with separate settings for babies
+
+- Clean and lightweight. Bars only show within 32 blocks, and hide on invisible mobs, in inventory screens and on spawn egg previews
+
+- Two display modes (chosen with the gear icon on the pack):
+
+- Player + Mobs Health Bars. Health bars on all mobs and on other players (your own bar is hidden in first person)
+
+- Mobs Health Bars. Health bars on mobs only
+
+Installation
+
+- Download the .mcpack file
+
+- Open it, and Minecraft imports it automatically
+
+- Activate it in Global Resources or in a world's Resource Packs
+
+- Tap the gear icon on the pack and choose Player + Mobs Health Bars or Mobs Health Bars
+
+Compatibility
+
+- Minecraft Bedrock Edition 26.70 or newer
+
+- Playing on an older version? Download v1.10.4 from the Files tab
+
+- Android, iOS/iPadOS, Windows 10/11, Xbox, PlayStation
+
+- Works in single-player, on servers and on Realms
+
+- No experimental features required, and achievements stay on
+
+Note
+
+Health Bar Indicator modifies mob entity files. If another resource pack changes the same mobs, only one pack's version will show. Place Health Bar Indicator above the other pack if you want the health bars to take priority. Texture packs that only change how mobs look work fine alongside it.

@@ -1,0 +1,53 @@
+Hogwarts Floo Powder
+
+Travel across your Minecraft Bedrock world using the Floo Powder!
+
+This add-on introduces a magical travel system inspired by the Floo Network. Use Floo Powder to open a destination menu and instantly travel between locations marked by staff members.
+
+Features
+
+- Floo Powder item: Use the item to open the destination menu.
+
+- Custom destinations: Staff members can register destinations wherever they are standing.
+
+- Easy travel: Select a destination from the menu to teleport there.
+
+- Magic effects: Green flames and sound effects accompany each journey.
+
+- Destination management: Staff can add, list and remove destinations.
+
+- Saved destinations: Destinations are stored in the world and remain available after restarting.
+
+How to use
+
+1. Obtain Floo Powder.
+
+2. Use the item to open the destination menu.
+
+3. Select your destination.
+
+4. Enjoy your magical journey!
+
+Staff commands
+
+These commands use Minecraft's "/scriptevent" system:
+
+- "/scriptevent hpc:floo list" List all saved destinations.
+
+- "/scriptevent hpc:floo add <name>" Add a destination at your current position.
+
+- "/scriptevent hpc:floo remove <name>" Remove a destination.
+
+Staff access is available to players with the "prof" tag, operators, or players in Creative mode.
+
+Technical information
+
+- Platform: Minecraft Bedrock Edition
+
+- Add-on type: Behavior Pack + Resource Pack
+
+- Minimum engine version: 1.21.50
+
+- Item identifier: "hpc:poudre"
+
+Note: Floo Powder is not consumed by default. The destination menu and staff management tools are designed for multiplayer roleplay worlds and magical adventures.

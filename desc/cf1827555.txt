@@ -1,0 +1,20 @@
+# OmniTools QoL (No Experimental Toggles Required!)
+
+**OmniTools QoL** is a lightweight, lag-free survival utility add-on built with the stable Minecraft Bedrock Script API (`@minecraft/server`). It removes tedious survival grinding while keeping your worlds safe**no Experimental Toggles needed**, and it works smoothly on mobile devices, Windows, and Realms!
+
+---
+
+### Features Included
+
+* **Smart Vein Miner:** Hold **Sneak (Crouch)** while mining any ore with a Pickaxe to break up to 32 connected ores at once. Fully supports **Fortune**, **Silk Touch**, and **Unbreaking** enchantments.
+* **Smart Tree Capitator:** Hold **Sneak (Crouch)** while chopping the bottom log of a tree with an Axe to fell the entire tree and clear surrounding leaves automatically.
+* **One-Tap Auto-Replant:** Simply interact (right-click or tap) on fully grown **Wheat, Carrots, Potatoes, or Beetroot** to harvest the crops and automatically replant the seeds in one action.
+* **Death Coordinates Logger:** Whenever you die, your exact **X, Y, Z coordinates** and **Dimension** are sent directly to your chat so you never lose your loot.
+
+---
+
+### How to Install
+1. Download the `.mcaddon` file.
+2. Open/tap the file and select **Minecraft** to import it automatically.
+3. Open your World Settings $\rightarrow$ **Behavior Packs** $\rightarrow$ Activate **OmniTools QoL**.
+4. Load your world and play**do not** turn on any Experimental toggles.

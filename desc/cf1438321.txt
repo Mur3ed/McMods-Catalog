@@ -1,0 +1,113 @@
+TPA Flag
+
+Core Info
+
+Non Experimental
+Built to run without experimental features.
+
+No Cheats Required
+Does not require enabling Cheats.
+
+Achievement Friendly
+Achievements stay on because the addon does not require cheats or experimental features.
+
+Does not use player.json
+This add on does not replace or edit player.json or vanilla player files.
+
+Works on Worlds, Realms, and Servers
+Designed to run in singleplayer worlds, Realms, and dedicated servers.
+
+Addon Friendly
+Works with other addons just fine.
+
+Join the Discord for any help. Spectral Ascension HQ
+
+Getting the TPA Flag
+
+Automatic Setup
+You do not have to hand anything out.
+On first join, players automatically receive the TPA Flag.
+It is locked in inventory so it does not get dropped by accident.
+It is kept on death, so players do not lose access.
+you can also use the command /tpaflag allowing players to remove or restore the TPA Flag item in their inventory.
+
+How to Open the Menu
+Hold the TPA Flag in your main hand and use it.
+Or place the TPA Flag in your offhand and Sneak + Jump to open the menu.
+you can also use the command /tpaui allowing players to open the TPA menu without needing the TPA Flag item.
+
+Fair Teleport Rules
+
+Countdown
+Most teleports start with a countdown before they happen.
+Default countdown for most teleports is 10 seconds.
+If you move, the teleport cancels.
+Staff can edit countdown times.
+
+Cooldown
+After a successful teleport, players must wait before using that teleport again.
+Default cooldown for most teleports is 10 seconds.
+Staff can edit cooldown times for balance.
+
+XP Level Cost
+Teleports can cost XP levels.
+If you do not have enough XP levels, the teleport will not start.
+Staff can adjust XP costs at any time.
+
+Main Menu Features
+
+Spawnpoint
+Teleports you to your bed respawn point, not world spawn.
+If you have not set a respawn point yet, sleep in a bed first.
+
+Warps
+Your personal saved travel list.
+Set warps at bases, mines, farms, portals, and more.
+Rename warps, delete warps, or update a warps coordinates without deleting and remaking it.
+Warp names support color codes, so players can color their warp names.
+Warps save the dimension, so they work across Overworld, Nether, and End.
+Players can also toggle a warp to be visible to friends.
+This Friends Public option is off by default.
+
+Warp Shop
+Lets players buy more personal warp slots using XP levels.
+The Warp Shop button only appears when Warp Shop is enabled by staff.
+When Warp Shop is ON, the normal personal warp limit system is overridden for normal players.
+In shop mode, players start with 0 purchasable warp slots.
+Existing personal warps can either be kept or wiped when staff turns Warp Shop ON or OFF.
+Each new slot costs more than the last one.
+Default costs are 10 XP for the first slot, then 20 XP, 30 XP, and so on.
+Default max slots players can buy is 10, but staff can change this.
+
+TPA to Players
+Pick an online player and send a teleport request.
+Requests expire automatically if ignored.
+Nobody gets surprise teleported without permission.
+The person teleporting is the one who pays the XP cost.
+
+Inbox
+See incoming requests.
+Accept makes the requester teleport to you, and countdown rules still apply.
+Deny rejects the request.
+
+Private and Friends
+Two systems in one place: Private protection and Friends teleporting.
+
+Private Toggle
+Off by default.
+When Private is ON, only players you add to Trusted Players can send you a normal TPA request.
+Trusted players still use the normal request system and must still be approved in the Inbox.
+
+Trusted Players
+Add or remove players you trust.
+Best for teammates you want to allow, while still forcing them to request first.
+
+Friends
+Friend requests must be accepted by the other player.
+Friend requests expire if ignored.
+Once someone is your friend, they can start teleporting to you without needing inbox approval.
+Only add people you truly trust as friends.
+
+Block Players
+Block or unblock specific players.
+When someone is blocked, they cannot send

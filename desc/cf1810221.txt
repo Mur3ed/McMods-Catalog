@@ -1,0 +1,39 @@
+3D Chess for Minecraft Bedrock
+
+Bring a real chessboard into your world. Build a raised wooden board with a full set of 3D pieces, then play another player or the AI.
+
+Features
+
+Physical board: a raised 1010 wooden plinth with light and dark squares, built around a Chess Panel you craft and place.
+3D pieces: king, queen, rook, bishop, knight, and pawn in white and black. Each piece is a single interactive block with a taller model.
+Two players or AI: play a friend on the same server, or challenge the AI at five strengths: Beginner, Easy, Intermediate, Advanced, and Expert.
+Full chess rules: legal moves for every piece, check, checkmate, stalemate, castling, en passant, and pawn promotion.
+Automatic draws: insufficient material, threefold repetition, and the fifty-move rule end games without a claim.
+Multiple boards: run several games in one world, and they stay independent.
+Saved games: boards and their positions are stored with the world and restored after a reload.
+How to Play
+Craft a Chess Panel: 8 oak planks around 1 iron ingot, in a crafting table.
+Clear a 1010 area beside where youll place it, 4 blocks high.
+Place the panel on flat ground. The board is built around it.
+Right-click the panel to open the menu. Start a 2-player game, or choose a difficulty for an AI game.
+Move by right-clicking one of your pieces, then a highlighted square. To capture, right-click the enemy piece on a highlighted square.
+Promote a pawn by choosing a piece from the menu when it reaches the last rank.
+
+The panel menu also offers Undo (against the AI), Resign, Show Board (an overhead camera view), and Exit View.
+
+Removing a Board
+
+Break the Chess Panel to remove its board. The ground underneath is never changed.
+
+Commands (Creative and Operators)
+/scriptevent chess3d:chess create: builds a board a few blocks in front of you.
+/scriptevent chess3d:chess remove: removes the nearest board within 16 blocks.
+
+Requirements
+
+Minecraft Bedrock Edition with Script API @minecraft/server 2.12 (stable) and @minecraft/server-ui 2.4.
+Beta APIs must be enabled in your world settings.
+Notes
+Pieces stay on their squares. Click the lower part of a piece to select it, since the top of the model is visual only.
+Expert AI can take up to a second per move. Lower difficulties respond faster, especially on mobile.
+Draw offers are not supported. Draws happen automatically under the rules above.

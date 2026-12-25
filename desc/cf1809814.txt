@@ -1,0 +1,53 @@
+ENGLISH
+
+This mod adds a computer, new music discs, a "Shedletsky chicken," and a "Shedletsky sword."
+
+How it works:
+
+Computer
+It functions as a full block. You can insert a music disc into it, much like a jukebox. The music continues to play even when a disc is removed or reinserted; you can toggle the playback on or off by tapping the block. It remembers the last disc played and can resume playback.
+
+#Bug warning: The computer may appear dark; place it on top of partial blocks (slabs, etc.) with torches underneathdo this both behind the screen and behind the keyboard. Also, it must be mined using a tool with the Silk Touch enchantment.#
+
+Chicken
+When consumed, it triggers a 30-second cooldown and grants 60 seconds of Regeneration (level 255) and Strength (level 6). It is crafted using two cooked chickens in a crafting table.
+
+#Bug warning: If you start eating the item but do not finish consuming it, the cooldown may still be triggered.#
+
+Yellow/Black Stick
+Required for crafting the sword.
+
+Shedletsky Sword
+Capable of killing almost anything in a single hit, but it has a cooldown and low durability.
+
+#Bug warning: Occasionally, the cooldown mechanic may malfunction and fail to trigger.#
+
+Music Discs
+A nod to fans of Sans and the game Forsaken.
+
+There will be no further updates for this mod; this is the final version.
+
+:
+
+:
+
+-
+,
+
+# : . #
+
+-
+
+30 60 255 6 2
+
+# : #
+
+, -
+
+-
+
+# :
+
+-
+
+.

@@ -1,0 +1,115 @@
+Hello, this is a vehicle add-on that incorporates a nearly finished version of the XK Engine, which was under development as the successor to the fLUX Engine. While the engine is almost fully functional, it is not yet complete, and development has been discontinued. We are releasing it in its current state based on its current functionality. There are no plans for future updates.
+
+The instructions below are from the fLUX Engine era. While they are still largely compatible, some features have changed, and the Discord invite link no longer works.
+
+What is Daewoo Tosca?
+
+The Dewoo Tosca is a front-wheel-drive mid-sized sedan that GM Daewoo Auto & Technology in South Korea launched in 2006 and 2010. It was the first six-cylinder car to be released in South Korea, and it was highly satisfied by owners due to its high stability and soft driving feeling. In addition to South Korea, it was also released and sold as 'Chevrolet Epida' in Eastern Europe, Australia/New Zealand, and China. At the request of a maniac who cares about Daewoo's brand three years ago, I modeled this vehicle for Minecraft and released it as an add-on, and it received a good response. Recreating the memories of that time,
+
+Making flim
+
+Click the image
+
+How does it work?
+
+What is fLux Engine?
+
+fLux Engine is a fundamental add-on that transforms a basic vehicle add-ononce limited to boarding and movementinto a fully immersive driving experience with realistic features.
+
+Vehicle System Overview
+
+Vehicle Boarding & Ignition System
+
+- Boarding a Vehicle
+
+- Interact with the vehicle and press the board button to enter.
+
+- You must hold the car key item after boarding.
+
+- Ignition System
+
+- Vehicles can be started and turned off.
+
+- You cannot exit the vehicle while the engine is running.
+
+- Turning off the engine allows you to exit the vehicle.
+
+- Seatbelt System
+
+- After boarding, interacting with the car key opens a UI with ignition and seatbelt options.
+
+- Seatbelt usage is optional
+
+- You can start the engine without wearing it.
+
+- If worn, it reduces external damage from attacks.
+
+Automatic Transmission Controls
+
+- P (Park) The vehicle moves at a limited speed.
+
+- R (Reverse) The vehicle moves backward.
+
+- N (Neutral) Allows pushing the vehicle.
+
+- D (Drive) Enables normal-speed driving; speed adjustments available in the main UI.
+
+Speed Control & Fuel Management System
+
+- Vehicles can adjust speed in 5 stages, from 30 to 220.
+
+- Gradual accelerationRPM increases slowly before reaching the set speed.
+
+- The higher the speed, the more fuel is consumed.
+
+- When idle, fuel consumption is minimal, but the engine still uses a small amount.
+
+- High-speed driving depletes fuel quickly, so efficient speed control is essential.
+
+Engine Oil System
+
+- Vehicles have an engine oil condition, requiring regular maintenance.
+
+- If engine oil level reaches 0%, fuel consumption increases drastically.
+
+- Engine oil must be refilled at a charge item on gas station.
+
+- Poor engine oil condition reduces vehicle performance and fuel efficiency.
+
+- Routine engine oil maintenance is necessary for safe driving.
+
+Vehicle Functions & UI
+
+- Lighting Features
+
+- Headlights, high beams, fog lights, reverse lights
+
+- Left/right turn signals & hazard lights
+
+- Window Control for Each Seat
+
+- Toggle Passenger Boarding On/Off
+
+- Enable/Disable Vehicle Customization Mode
+
+- Honk the Horn
+
+- Exclusive Features for Certain Vehicles
+
+Vehicle Key System
+
+- When spawning a vehicle, a unique key for that specific vehicle is automatically provided.
+
+- Keys cannot be used on other vehicles, even of the same model.
+
+- Backup Key AvailableEach vehicle receives two keys (one main, one spare) in case of loss.
+
+- Keys must be held to interact with the vehicle for boarding.
+
+Vehicle Repair System
+
+- If a vehicle's HP decreases, you can restore its health by using Iron Ingots, Gold Ingots, Emeralds, Diamonds, or Netherite Ingots on the vehicle.
+
+Vehicle Spawning & Crafting
+
+- Creative ModeVehicles can be instantly

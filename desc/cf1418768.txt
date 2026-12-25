@@ -1,0 +1,43 @@
+In a virtual world, powered in a weak core, you got some seeds and started planting. However as more seeds sprout, the core slows down when more calculations are needed... From planting wood to emeralds, do you slow the core to a crawl, or obtain the secret code within?
+
+The main gimmick of the map are the various seeds, which has many attributes that can be upgraded
+
+The items you get can be used in a gigantic skill tree system, allowing you to upgrade the plants you got!
+
+Other than that, the crafting system has been revamped with custom recipes and Minigames! (The one shown below is for armor crafting)
+
+When you develop redstone technology, you can automate some actions (e.g. harvesting) while you do something else! Just don't flood your inventory with items! (You can turn the machines off if needed)
+
+The path ends after two primal netherite... Can you obtain the two special items to beat this map?
+
+Note: This a beta release! Not all features are implemented!
+
+Please report any bugs you found!
+
+[This map is tested with a high resolution texture pack with low render distance. Actual speed of processes in the map may differs. Encountering lag is INTENDED]
+
+Note (again): This map is only available on CurseForge and MCPEDL! Please link to this page if you intend to make a video of this map!
+
+For map announcements: https://discord.gg/PRvftmWGn8
+
+(yes i am changing my username again)
+
+Update Information:
+
+Download latest map: mcworld file with version 1.1
+
+Update previous version: mcpack file without version 1.1
+
+To update your current world:
+
+- Install the mcpack
+
+- Apply it to your old world (ignore errors)
+
+- Run the following commands (near 0,0):
+
+i. /function setup
+
+ii. /function load 1_1 (This command teleports you to random locations. This is normal. If you are not teleported back to the play area, run /tp 0 200 0 or /tickingarea add 0 0 0 0 0 0)
+
+iii. /function desetup

@@ -1,0 +1,105 @@
+Random Chunk Mod
+
+Walk into a new chunk and the whole thing turns into one random block, instantly.
+
+Every chunk changes only once, so your world stays consistent.
+Danger events | Steve | Loot chests | Lucky Blocks | Shrines | Farms | Danger Detector
+
+Getting started
+
+A one-time pop-up appears when you first enter the world. Pick your difficulty and switch features on or off. Reopen it any time with /randchunk:menu (works for everyone).
+It has toggles for particles, chunk name, explosion sound, loot chests, lucky block chunks, shrines, farms, Steve, the lag cleaner and the live stats line, plus a shortcut to the chance sliders.
+
+Difficulty
+
+The difficulty is the chance that a new chunk is dangerous.
+
+Peaceful0%No dangerous chunks at all
+
+Easy5%
+
+Normal13%
+
+Hard22%
+
+Insane28%
+
+Chaos35%Darkness while a dangerous chunk is within 4 chunks of you
+
+Extreme43%Blindness while a dangerous chunk is within 4 chunks of you
+
+Want something different? The chance sliders (below) let you tune every number yourself.
+
+Danger chunks
+
+Lava and magma, plus danger events: primed TNT, a mob ambush, a lightning storm, poison gas, a meteor strike and Steve.
+
+Meteor strike
+
+A meteor lands about 3 seconds after you see it, with a ring of flames on the ground showing where. It hurts, but it can never kill you in one hit.
+
+Steve
+
+A hostile Steve appears and just stares at you while a 10 second countdown runs, with a creepy whisper. Then he chases you and attacks. He gives up after 2 minutes. Normal difficulty and above only.
+
+- Tough: 40 health, hits hard, and rare among danger events.
+
+- Smart: he can jump, swim, open doors and finds his way to you.
+
+- Iron doors will not save you for long: he smashes them in 4 hits, with 5 seconds between hits.
+
+- Beat him and you get 100 XP and his defeated sound.
+
+Lightning storm
+
+A few bolts strike around you, never right on top of you, and you get a short fire protection so a near miss will not set you alight.
+
+Lava safety
+
+On a lava chunk, a big safe obsidian platform (7x7 by default) appears under you for 2 seconds so you can get your bearings and run.
+
+Rationed
+
+After a lava chunk or a Steve chunk, the next 10 new chunks cannot be the same again.
+
+Lucky chunks
+
+Loot chest
+
+A treasure chest appears next to you (4% of safe chunks). Open it and hope it is not a trap or a mimic.
+
+Lucky Block chunk
+
+The whole chunk turns into Lucky Blocks (1.5% of safe chunks, and never twice within 20 new chunks). Each one you break has a small chance of a great reward, a small chance of terrible luck, and otherwise drops something random. Lucky Blocks can also be crafted: 8 gold ingots around a dropper.
+
+Shrine chunk
+
+A small shrine appears that heals you, cleanses bad effects and sets your respawn point.
+
+Farm chunk (Overworld only)
+
+The chunk turns to grass and a fenced farm appears at its edge, with crops, water in the middle, torches on the corners and a composter. Use the gate and help yourself.
+
+Danger Detector
+
+A new item that senses danger chunks you have already created around you.
+
+- Hold it: the action bar shows the nearest danger chunk and which way it is. It pings faster the closer you get.
+
+- Right click: get a full report, including lucky chunks nearby.
+
+- Craft it: iron ingots and redstone around a compass. Operators can also use /randchunk:detector.
+
+- Range can be set from 1 to 8 chunks in the chance sliders.
+
+Make it yours
+
+Chance sliders
+
+Open /randchunk:chances (or tick "Edit chances" in the menu) to set how often things happen: danger chunks, events, Steve, loot chests, lucky blocks, shrines and farms, how lucky or unlucky each Lucky Block is, the Danger Detector range and the lava platform size. One tick resets everything.
+
+Stats and live HUD
+
+See your chunks discovered, danger chunks, lucky finds, shrines, farms and Steves defeated with /randchunk:stats, or /randchunk:stats top for the best explorers. A live stats line above your hotbar can be switched off if it clashes with another addon.
+
+A world you can ac

@@ -1,0 +1,68 @@
+KING OF THE HILL [BETA]
+
+Control the hill. Hold your ground. Take the prize.
+
+MyKoth turns any spot on your map into a competitive King of the Hill event. Players fight to stay inside the zone, the clock or the points tick up for whoever dominates, and the winner walks away with rewards you define.
+
+What is a KOTH?
+
+A KOTH (King of the Hill) is a competitive event where players fight to control a specific point on the map to win rewards.
+
+Features
+
+Events
+
+- Multiple KOTHs: run several events at the same time, each with its own name and zone
+
+- Two game modes: Time Mode (victory by total time controlled) and Points Mode (victory by points earned)
+
+- Zone tools: pick exact boundaries in-game with the zone selector
+
+- Warmup countdown: give players time to get ready before an event starts
+
+- Random KOTH: let the addon pick and start events for you
+
+Rewards
+
+- Command rewards: run any command for the winner, such as /give or /structure
+
+- Offline-safe: if the winner is offline, the reward is delivered when they rejoin
+
+Live feedback
+
+- Sidebar, boss bar and action bar: show the remaining time and the player currently dominating
+
+- Custom messages: every alert and notification is editable
+
+- Sounds and particles: configure them per event
+
+Menus and stats
+
+- Custom UI: clean admin panel and player menu with animations
+
+- Top players, personal stats and winners history
+
+- Open menus your way: /koth:admin, /koth:menu, or a menu item
+
+- Languages: English and Spanish
+
+Server tools
+
+- Anti-spam and message filter to keep chat clean
+
+- Zone optimizer to keep large servers running smooth
+
+Quick Start
+
+- Enable both the Behavior Pack and the Resource Pack in your world.
+
+- Give yourself the Admin tag (or be an operator).
+
+- Run /koth:admin to open the panel and create your first KOTH.
+
+- Players can open their menu with /koth:menu.
+
+Requires: Minecraft Bedrock 1.26.20 or newer.
+
+Code 100% free. By BellowInfinity, with love.
+Want the complete addon without minify? Contact me on Discord as BellowInfinity.

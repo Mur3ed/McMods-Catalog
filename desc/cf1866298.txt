@@ -1,0 +1,29 @@
+Break a block and watch textured 3D fragments tumble, bounce, and settle. Explosions scatter chunks away from the blast, while Deep Freeze makes brittle ice crack in connected patches and sends loosened icicles falling.
+
+Gameplay
+
+Diamond ore shatter
+
+Block shatter in motion
+
+Falling icicles
+
+Deep Freeze cave collapse
+
+Physics features
+
+- Block shatter. Stone, ores, wood, and ice break into material-specific 3D fragments that tumble, bounce, and settle.
+
+- Blast debris. Nearby blocks throw textured chunks away from the blast.
+
+- Deep Freeze. Block breaks, projectile impacts, and blasts can trigger chain fractures in brittle ice. Hanging icicles fall when their supports break or a blast dislodges them.
+
+- Ice and crystal glow. Toggle the glow effect in the settings menu.
+
+- Settings. Use /gfphys_std:menu to toggle individual effects. The project offers Mobile, Balanced, Cinematic, and Off presets. The CurseForge download includes Mobile and Off.
+
+Installation
+
+Open the MCADDON with Minecraft Bedrock and activate the Behavior Pack in your world. The Resource Pack is bundled. Tested on Bedrock 26.70 using the stable Script API.
+
+Find the project guide and updates at TDGL.

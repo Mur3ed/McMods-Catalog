@@ -1,0 +1,63 @@
+Dynamic Footstep Erosion
+
+Every step leaves a mark. The world remembers.
+
+Transform your Minecraft world into a living environment that reacts to player movement!
+
+Inspired by the Java mod named "The Roads More Travelled".
+
+Dynamic Footstep Erosion introduces a dynamic terrain deterioration system where frequently traveled surfaces gradually become worn down. Walk, sprint, build pathways, and revisit familiar places to see the ground physically change over time.
+
+Features
+
+-
+
+Dynamic Erosion: Walking gradually wears down supported terrain.
+
+-
+
+Sprint Detection: Sprinting contributes twice as much erosion.
+
+-
+
+3 Erosion Stages: Terrain develops increasingly visible wear.
+
+-
+
+24 Visual Variations: Eight different patterns for each erosion stage.
+
+-
+
+Natural Regrowth: Abandoned terrain gradually recovers.
+
+-
+
+6 Supported Materials: Grass, dirt, sand, red sand, snow, and podzol.
+
+-
+
+Customizable Settings: Adjust erosion speed, cooldowns, recovery time, and particles.
+
+-
+
+Persistent Configuration: Your settings are saved to your world.
+
+Installation & Requirements
+
+-
+
+Minecraft Bedrock Edition 1.21.0+
+
+-
+
+Both Behavior Pack (BP) and Resource Pack (RP) are required.
+
+-
+
+Activate both packs in your world's settings.
+
+-
+
+Requires the Minecraft Script API (@minecraft/server 1.13.0).
+
+Your world isn't static anymore. Every journey leaves a history.

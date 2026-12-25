@@ -1,0 +1,41 @@
+GlowMotion brings handheld lighting to Minecraft Bedrock. Put a torch, lantern, glowstone or any other light source in your hand and the area around you lights up, with the same brightness the item has in vanilla. Move around and the light follows you. Put the item away and the light disappears.
+
+Features
+
+Works from the offhand or the main hand
+
+Uses vanilla light levels: a torch gives 14, a soul torch 10, a lantern 15
+
+Light follows you as you move
+
+Sneak to swap the light item to your other hand
+
+Leftover light blocks are cleaned up when you leave the game
+
+Works in multiplayer, and other players see the light too
+
+Supported items: torches (all types), lanterns, glowstone, sea lantern, shroomlight, froglights, jack o'lantern, campfires, end rod, lava bucket, beacon, conduit, redstone lamp, copper bulbs, candles, amethyst, crying obsidian, and more.
+
+How to use
+
+Put a light item in your offhand: press F on PC, or drag it to the offhand slot on mobile.
+
+Walk around: the light follows you.
+
+Sneak to move the item to your other hand.
+
+Installation
+
+Download GlowMotion.mcaddon and open it with Minecraft.
+
+Create or edit a world and activate the behavior pack.
+
+If it does not work, enable Beta APIs in the world's Experiments.
+
+Notes
+
+Light does not work underwater.
+
+Tested on Bedrock 26.50.
+
+Tags: Addons, Utility, Gameplay, Lighting

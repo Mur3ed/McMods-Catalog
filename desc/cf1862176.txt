@@ -1,0 +1,103 @@
+Overview
+
+SecurityCraft is an anti-griefing add-on for Minecraft Bedrock Edition. Its greatest strength is its post-incident tracking system that lets you identify griefers through detailed logs.
+
+Features
+
+Placement Log
+
+View who placed a block, what block it was, and when it was placed.
+
+How to use: Enable Placement Check Mode, then interact with any block.
+
+Break Log
+
+View who broke a block, what block it was, and when it was broken.
+
+How to use: Enable Break Check Mode, then interact with any block in the area.
+
+Access Log
+
+View who opened containers, furnaces, or signs, what action they took, and when.
+
+Rollback System
+
+All block placements, breaks, and explosions are recorded. Select an area and restore it to a previous state.
+
+Coordinate Log
+
+Player coordinates are logged once every minute.
+
+- Search by player list
+
+- Search by coordinate range
+
+Entity Kill Log
+
+View the death history of entities.
+
+Block Data Search
+
+Filter placement and break logs by conditions to quickly track specific events, such as finding only chest break records.
+
+Performance Diagnostics
+
+1.Check real-time TPS.
+
+2.Monitor server status over time to identify lag causes.
+
+Player Surveillance / Management / Logs
+
+1.Viewpoint Surveillance: Monitor a player's perspective.
+
+2.Inventory Management: View and manage player inventories,
+
+3.Detailed Log Viewing: Browse logs in an easy-to-read list format.
+
+Installation
+
+- Enable Cheats in your world settings.
+
+- Enable Beta APIs in the Experiments section.
+
+- Have an operator join the world and run:
+
+code
+/sc:start
+The player who runs this command will gain full access to all add-on features, including the settings UI and exemptions from detections.
+
+How to Use
+
+All SecurityCraft features are accessed through a dedicated UI. Open it using either of the following methods:
+
+- Run the /sc:ui command.
+
+- Use the dedicated item (obtained via /sc:getitem).
+
+UI Sections
+
+- Check Mode Toggle: Switch between placement, break, and access history check modes.
+
+- Coordinate Log: View player movement logs or search logs around specific coordinates.
+
+- Rollback: Select an area and restore it to a previous state.
+
+- Entity Kill Log: View death history of monitored entities.
+
+- Player Surveillance / Info / Logs: Monitor viewpoints, check inventories, and view player records.
+
+- Block Data Search: Filter placement or break logs by conditions.
+
+- Trusted Members: Edit the trusted member list.
+
+- Performance: Check server lag causes and TPS.
+
+- Settings: Configure each system.
+
+Update Schedule Notice
+
+This add-on is developed primarily in Japanese, and the Japanese version is updated first. English localization and releases may follow with a short delay.
+
+Disclaimer
+
+Although we carefully test this add-on before release, HARUAddons assumes no liability for any damage caused by its use, including but not limited to world data corruption, game crashes, or unexpected bugs. Please use this add-on at your own risk. We strongly recommend making regular backups of your world.

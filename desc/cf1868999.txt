@@ -1,0 +1,37 @@
+Debug Screen Java-Style Debug Overlay
+
+Debug Screen adds a Java-style debug overlay to Minecraft Bedrock. Two live panels show what is happening around you while you play no cheats, no Beta APIs, no experimental toggles.
+
+Features
+
+- Left panel TPS, chunk position and entity count, dimension, biome, XYZ coordinates plus the matching Nether/Overworld position, facing direction, rotation, velocity and light level.
+
+- Right panel day, time of day, moon phase, difficulty, gamemode, and detailed info about the block or entity you are looking at: location, distance, redstone power, block light, tags, container size, health and more.
+
+- Configurable type /senjacraft:config to toggle any of the 18 fields on or off. Settings are saved per player in the world, and the command does not require cheats.
+
+- Easy toggle press F8 on desktop, or tap the button at the top of the screen on mobile.
+
+- Works everywhere singleplayer, multiplayer, Realms and dedicated servers.
+
+- Achievement-friendly achievements stay enabled.
+
+How to use
+
+- Import Debug_Screen_v1.0.0.mcaddon.
+
+- Activate both the Behavior Pack and Resource Pack in the world.
+
+- The overlay appears in game; press F8 (or tap the top button on mobile) to hide or show it.
+
+- Type /senjacraft:config to choose which fields are shown.
+
+Requirements
+
+- Minecraft Bedrock 26.40 / 26.50
+
+Install
+
+Open the .mcaddon, then add both packs to your world (behaviour pack and resource pack), or put them in your server's behavior_packs / resource_packs folders and list them in world_behavior_packs.json / world_resource_packs.json. Needs Minecraft Bedrock 26.40 or newer.
+
+Not affiliated with Mojang or Microsoft.

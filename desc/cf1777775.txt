@@ -1,0 +1,76 @@
+Villagers Fight Back
+
+Give your villagers a weapon and they become Village Guards! They protect your village, follow you into battle, rank up with experience, unlock star skills and march as a squad of up to 100 under your banner or fight other players' armies in PvP.
+
+Updating from v1.37 or older? Remove the old pack from your world first, and take back your guards' gear before updating.
+
+How to get a Guard
+- Survival hold a weapon and right-click an adult villager
+- Guard Kit right-click a villager with a filled Kit to arm it fully in one go
+- Creative Village Guard Spawn Egg (give it 1 emerald to hire it), or the Guard Spawner for whole armies
+- Villagers Get Busy give a weapon to a worker to make it a guard
+
+Controls
+- Right-click with a weapon / shield / armor piece equip it (the old item comes back to you)
+- Right-click with food heal the guard
+- Right-click with a Guard Kit equip the whole set
+- Empty hand open the guard menu: mode, equipment, rank, dismiss
+- Dismiss turns the guard back into a villager with its original job and trades
+- Emote nearby guards raise their weapons and cheer
+
+What Guards Can Use
+- Melee all swords & axes (incl. copper), spears, mace
+- Ranged bow, crossbow, trident
+- Armor all helmets, chestplates, leggings and boots, shield
+- Enchantments Sharpness, Smite, Bane of Arthropods, Fire Aspect, Knockback, Breach, Power, Flame, Punch, Multishot, Impaling, Channeling, Protection, Thorns, all with real enchant glint
+
+Ranks & Star Skills
+Guards earn points for every hostile mob they kill. Each star adds HP, damage and combat speed, and the skills are kept for good.
+- (20 pts) Power Strike: a double-damage hit every 20s; can carry a 2nd weapon (Skirmisher: melee + bow, swaps by distance)
+- (60 pts) Second Wind: heals 30% at low HP; archers draw for stronger arrows
+- (160 pts) Ultimate: Ground Slam shockwave (melee) or Arrow Rain (archers); Marksman range and critical hits
+Eyes glow white during every skill.
+
+Guard Kit
+Craft with 1 leather + 3 string.
+- Pack 2 weapons, shield, helmet, chestplate, leggings, boots and arrows
+- Auto fill picks the best gear from your inventory
+- Right-click a guard, villager or Medic to equip the set (the Kit is used up)
+- A fallen guard drops a Kit with its gear inside
+
+Medic
+Craft a Medic Satchel (leather + string + 3 bread) and give it to a villager.
+- Medics carry food and heal wounded guards (not players)
+- Following rushes to wounded allies, even in the middle of a fight
+- In a squad holds its place and heals anyone who comes close
+- Aid station stays at its post and helps nearby guards
+- Give them arrows to resupply your archers; guards low on HP or arrows fall back to a Medic
+- Medics wear full armor and a shield, and take cover behind your guards
+
+Squads Command Banner
+Craft a Command Banner (banner + stick) to lead up to 100 guards and medics.
+- Orders Fall in, Break ranks, Follow me / Hold position, Move to where I look, Charge!, Forward / Back / Turn
+- Formations Line, Turtle, Parade, Arrow (grow with the squad)
+- Recruit add followers or pick guards one by one
+- Squad Info members with rank, job and HP, plus the fallen list
+- The squad stays on the ground below you while you fly
+
+PvP Armies (optional)
+Turn on with /scriptevent vfb:pvp on (cheats on).
+- Each player gets a team color, shown as a plume on their guards and medics
+- Guards of different colors fight each other; your own never do
+- Change color with /scriptevent vfb:color <color> or Command Banner Squad Team color
+- Kill points: guard 1, 2, 3, 4, medic 1
+
+Guard Spawner (Creative)
+- Set type, stars, gear (copied from your inventory) and amount
+- Right-click the ground to spawn up to 20 at once in neat rows, optionally straight into your squad
+- Spawned guards don't drop gear when they die
+
+Following
+- Follow close / loose guards run to catch up, swim after you and jump down cliffs after you
+- Teleport only when far away and out of sight
+- Never walk into lava, fire or cave hazards
+
+Guard Modes
+- Stand

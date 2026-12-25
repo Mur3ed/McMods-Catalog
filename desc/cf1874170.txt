@@ -1,0 +1,113 @@
+STAND ON THE LETTER : MCBE
+
+Every minute the game draws a random letter, and you have 10 seconds to find a block whose name starts with it and stand on it. When time runs out, the ground around you disappears into the void. Only blocks that start with the letter are left. Picked "L"? Run for an Oak Log! Picked "C"? Find cobblestone or coal ore. Standing on the wrong block? Enjoy the fall.
+
+Bedrock port of the Java mod "StandOnTheLetter" by Paulem, rebuilt from scratch for Minecraft Bedrock Edition.
+
+HOW A ROUND WORKS
+
+1. Every 60 seconds, letters shuffle on your screen like a slot machine, with a click for each one ("Spinning...").
+
+2. The shuffle stops on one letter with a level-up sound and a gold "Gone in 10s" underneath.
+
+3. After 10 seconds, "Gone!" appears. The 3x3 chunks around every player vanish layer by layer, from the top down to the void.
+
+4. Every block whose name does NOT start with the letter disappears. Blocks that match the letter stay, so stand on one to survive.
+
+5. A few seconds later the whole area rebuilds from the bottom up, exactly as it was.
+
+FEATURES
+
+Smooth top-to-bottom disappearing and bottom-to-top return animations
+
+Letter shuffle with clicking sounds before every draw
+
+Smart letter draw: the game scans the blocks around you, so rare blocks nearby make their letter more likely, and blocks in your inventory count a bit extra. The same letter never comes up twice in a row.
+
+Every word of a block's name counts. "Oak Log" works for O and L, and "Deepslate Coal Ore" works for D, C and O.
+
+Mobs are safe: animals, mobs and items on the ground are saved before the area vanishes and come back afterwards
+
+Chests, barrels and signs keep their contents when the area comes back
+
+Blocks you place while the area is gone stay where you put them
+
+Kept sand, gravel, carpets, rails and similar blocks don't fall when the ground under them vanishes
+
+Players stuck inside blocks after the return are lifted to the surface
+
+Safe if the game closes mid-round: the area is restored the next time the world loads
+
+Works in multiplayer: every player gets their own danger zone, and each dimension runs its own rounds
+
+Spectators are ignored
+
+Texts translated into English, German, Spanish, French, Russian and Ukrainian
+
+SETTINGS
+
+Open the settings with /sotl:settings or the "Letter Settings" item (craft it from 1 Book and 1 Paper, or take it from the creative inventory).
+
+You can change:
+
+Time between rounds (default 60 s)
+
+Delay before the area disappears (default 10 s)
+
+Delay before the area comes back (default 4 s)
+
+Chunk radius around players (default 3x3 chunks)
+
+Height destroyed above your feet
+
+How deep the game scans when choosing a letter
+
+Rare block bonus and inventory bonus
+
+Number and speed of the shuffled letters
+
+Shuffle click sound on/off
+
+Speed of the disappear and return animations
+
+Live countdown on screen
+
+All on-screen messages (use {seconds} for the countdown)
+
+Performance limit per tick
+
+Pause/resume rounds, start a round now, reset to defaults
+
+Only operators can change settings, unless you are alone in the world.
+
+COMMANDS (no cheats needed)
+
+/sotl:settings: open the settings
+
+/sotl:round: draw a letter right now
+
+/sotl:stop: pause the rounds
+
+/sotl:start: resume the rounds
+
+/sotl:status: show the time until the next round
+
+INSTALLATION
+
+1. Open the .mcaddon file. Minecraft imports both packs.
+
+2. Create or edit a world and activate the Behavior Pack (the Resource Pack is added automatically).
+
+3. No experimental toggles needed.
+
+4. Join the world. The first letter appears after 60 seconds.
+
+Requires Minecraft Bedrock Edition 1.26.0 or newer.
+
+CREDITS & LICENSE
+
+Based on "StandOnTheLetter" by Paulem (Java Edition mod): github.com/Paulem79/StandOnTheLetter
+
+This is an independent Bedrock port, not the original mod, and not affiliated with or endorsed by its author.
+
+Licensed under CC BY-NC 4.0. You may share and modify it with credit, but commercial use is not allowed, so don't sell it or put it behind a pa

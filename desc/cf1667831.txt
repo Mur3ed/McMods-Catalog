@@ -1,0 +1,29 @@
+Welcome to Command Forge!
+
+Are you tired of complex command blocks and long setups just to make simple custom commands for your server or realm? Command Forge is here to save your time!
+
+Developed by PAT STUDIOS, this utility add-on allows admins to create, edit, and manage custom chat commands directly through an easy-to-use in-game UI menu. Key Features
+
+- In-Game GUI Menu: No more messing with external files. Just right-click the custom stick and manage everything on your screen!
+
+- Custom Prefixes: Set your own prefix (like ! or ?) without conflicting with vanilla / commands.
+
+- Chain Up To 5 Commands: A single custom command can execute up to 5 different vanilla commands in a row! (Example: Teleport the player, play a sound, and give them an item all at once).
+
+- Secure Admin System: Only players with the Admin tag can access the creator menu or get the stick. Regular players can't mess with your setup.
+
+How To Use?
+
+- First, make sure you give yourself the admin tag: /tag @s add Admin
+
+- Type your prefix + stick in the chat (Default is !stick or !st) to get the Command Creator item.
+
+- Right-click with the stick to open the Forge Menu.
+
+- From the menu, you can change your server's prefix, add new commands, or delete old ones!
+
+-
+
+IMPORTANT: Experimental Features
+
+This is a script-based add-on. You MUST enable Beta APIs in your world settings for this to work properly!

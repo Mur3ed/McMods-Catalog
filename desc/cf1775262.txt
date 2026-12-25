@@ -1,0 +1,53 @@
+DREAD - Horror Atmosphere
+
+Something is watching you.
+
+Dread turns Minecraft Bedrock into a nightmare. Thick gray fog creeps in, the world dies, and a bloodshot eye stares down from the sky. It works on any device and does NOT need Vibrant Visuals or shaders.
+
+WHAT IT CHANGES
+
+- Creeping gray fog that thickens in the distance, darker in rain, murky underwater
+
+- A dead, dry world: sickly grass and leaves, with dusty savannahs
+
+- A bloodshot EYE instead of the sun
+
+- A cracked moon with a SKULL face in its craters
+
+- Dark, heavy clouds
+
+- A custom DREAD title logo with dripping blood
+
+BEST AT NIGHT
+
+Dread looks scariest after dark. To test it, type: /time set night
+
+HOW TO INSTALL
+
+1. Download the .mcpack file and open it with Minecraft.
+
+2. Go to Settings, then Global Resources, and activate Dread.
+
+3. Fully close and reopen Minecraft to see the new title logo.
+
+FOR ADD-ON MAKERS
+
+Dread includes extra fogs you can trigger with commands:
+
+/fog @a push dread:fog_blood scary (blood-red fog)
+
+/fog @a push dread:fog_black scary (pitch-black fog)
+
+/fog @a push dread:fog_pale scary (white mist)
+
+/fog @a pop scary (removes it)
+
+Pairs perfectly with my horror add-on, The Hollow: https://www.curseforge.com/minecraft-bedrock/addons/the-hollow-and-the-watcher
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.20 or newer. Tested on [your version].
+
+This is not a true shader. Colors of the sun and moon look a little different in daylight and at night.
+
+Found a bug or have an idea? Leave a comment and I'll check it out.

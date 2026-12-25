@@ -1,0 +1,89 @@
+[~ Glitch SMP Addon ~]
+
+The Glitch SMP Plugin ported to Bedrock by Spork3r.
+
+This addon contains glitches that can be equipped by players that will give unique abilities depending on what glitch the user obtains and equips in their limited 2 slots. Each ability does their own thing that can be for combat, movement, and grinding.
+
+Progress of want I want to add in the Future
+
+- Missing Glitches - Dream Glitch, Dupe Glitch, Glide Glitch, Item Glitch, Soul Splitter Glitch, Virus Glitch, and Voodoo Glitch
+
+- Advancement System - Instead of crafting for Glitches it would be only be able to be obtained once or what the host wants so its more accurate to the Real SMP
+
+List of Glitches
+
+Bedrock Glitch
+
+Border Glitch
+
+Crash Glitch
+
+Dash Glitch
+
+Diffuser Glitch
+
+Effect Glitch
+
+Freeze Glitch
+
+Gravity Glitch
+
+Horsetamer Glitch
+
+Immortality Glitch
+
+Inventory Glitch
+
+Invisibility Glitch
+
+Raycast Glitch
+
+Rewind Glitch
+
+Redstone Glitch
+
+Rocket Glitch
+
+Telekinesis Glitch
+
+Teleport Glitch
+
+Windburst Glitch
+
+Commands
+
+- /glitchsmp:withdraw - Unstashes one of the glitches the user has equipped
+
+- /glitchsmp:cooldownreset - Resets the users cooldowns
+
+- /glitchsmp:configcooldown <id> <seconds> - Changes any cooldown available to change to whatever you like. EXAMPLE: /glitchsmp:configcooldown freeze 120 If you want to reset all cooldowns back to default settings it will be /glitchsmp:configcooldown default 0
+
+How To Use Abilities
+
+There are 3 ways to activate them
+
+Method #1 - Using Axe and Sword by crouching then useing Sword for Slot One and Axe for Slot Two
+
+Method #2 - Ability Activator - Interact for Slot One and Crouch Interact for Slot Two
+
+Method #3 NOTE: ONLY FOR KEYBOARD AND MOUSE AS THIS USES THE NEW COMMAND MACROS THAT IS EXCLUSIVE FOR KBM - To set this up go to
+
+"settings>keyboard & mouse" then scroll down towards the Command Macros Section then put the two commands to any area
+
+of your liking and set the bind up then input the command as shown below
+
+If Image Doesnt load commands are /glitchsmp:ability1 or /glitchsmp:ability2
+
+More Info about the Addon
+
+This addon does not have player.json so it is compatible with nearly every addon and yes including Blurry's Java PvP. The addon still uses action bar so issues can appear there but nothing else if you set it up right.
+
+Fun fact this was made within a week then another week for bug fixes, quality of life, and extra features the community wants
+
+Socials
+
+Discord Spork Central: https://discord.gg/FwFFdbPMvY
+
+Youtube: https://www.youtube.com/@Spork3r
+
+Patreon: https://patreon.com/Spork3r

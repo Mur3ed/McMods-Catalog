@@ -1,0 +1,89 @@
+IMPORTANT
+
+(To use it, simply rename it to .mcpack using a file explorer.)
+
+Genere WorldEdit for Minecraft Bedrock
+
+Bring WorldEdit-style building tools to Bedrock Edition. Select an area with a wooden axe, then fill, replace, copy, paste, shape and smooth it with more than 50 commands. No Beta APIs or experiments needed.
+
+Features
+
+Selection: a wooden axe works as the wand (left click = pos1, right click = pos2). Also pos1, pos2, hpos1, hpos2, sel (cuboid, sphere or cylinder), expand, contract, shift, outset, inset, size.
+
+Region editing: set, replace, walls, faces, outline, hollow, overlay, move, stack, smooth and a global mask.
+
+Clipboard: copy, cut, paste, rotate, flip.
+
+Shapes and nature: sphere, hsphere, cyl, hcyl, pyramid, forest, flora.
+
+Brushes: turn any item (like a stick) into a sphere, cylinder or smooth brush and paint from a distance.
+
+History and utilities: undo, redo, thru, up, jumpto, ascend, descend, drain, fixwater, fixlava, snow, thaw, butcher, removenear.
+
+Block mixes: blend blocks with percentages, e.g. 70%stone,30%obsidian.
+
+Large edits are placed in batches, so the game doesn't freeze.
+
+How to use
+
+1. Enable the behavior pack in your world.
+
+2. Type /we: in chat to see every command with autocomplete.
+
+3. Run /we:wand to get the selection axe.
+
+4. Try /we:sphere 70%stone,30%obsidian 6, or /we:brush esfera obsidian,stone 5 while holding a stick.
+
+Notes
+
+Commands require operator permissions.
+
+Requires a recent Bedrock version (1.21.110 or newer).
+
+Rotate and flip move blocks but don't rotate block facing (stairs, doors).
+
+IMPORTANTE
+
+(Para usarlo, simplemente cambiele el nombre a .mcpack usando un explorador de archivos.)
+
+Genere WorldEdit para Minecraft Bedrock
+
+Trae las herramientas de WorldEdit a Bedrock Edition. Selecciona un area con un hacha de madera y luego rellenala, reemplazala, copiala, pegala, crea formas y suavizala con mas de 50 comandos. No necesita APIs Beta ni experimentos.
+
+Funciones
+
+Seleccion: el hacha de madera es la varita (clic izquierdo = pos1, clic derecho = pos2). Tambien pos1, pos2, hpos1, hpos2, sel (cuboide, esfera o cilindro), expand, contract, shift, outset, inset, size.
+
+Edicion de regiones: set, replace, walls, faces, outline, hollow, overlay, move, stack, smooth y una mask global.
+
+Portapapeles: copy, cut, paste, rotate, flip.
+
+Formas y naturaleza: sphere, hsphere, cyl, hcyl, pyramid, forest, flora.
+
+Brochas: convierte cualquier item (como un palo) en una brocha de esfera, cilindro o suavizado y pinta a distancia.
+
+Historial y utilidades: undo, redo, thru, up, jumpto, ascend, descend, drain, fixwater, fixlava, snow, thaw, butcher, removenear.
+
+Mezcla de bloques: combina bloques con porcentajes, por ejemplo 70%stone,30%obsidian.
+
+Las ediciones grandes se colocan por tandas para que el juego no se congele.
+
+Como usarlo
+
+1. Activa el pack de comportamiento en tu mundo.
+
+2. Escribe /we: en el chat para ver todos los comandos con autocompletado.
+
+3. Usa /we:wand para obtener el hacha de seleccion.
+
+4. Prueba /we:sphere 70%stone,30%obsidian 6, o /we:brush esfera obsidian,stone 5 con un palo en la mano.
+
+Notas
+
+Los comandos requieren permisos de operador.
+
+Requiere una version reciente de Bedrock (1.21.110 o superior).
+
+rotate y flip mueven los bloques, pero no giran hacia donde miran escaleras o puertas.
+
+Los nombres de bloques tambien se pueden escribir en espanol (piedra, obsidiana, cristal).

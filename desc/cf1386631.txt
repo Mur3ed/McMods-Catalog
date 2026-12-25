@@ -1,0 +1,75 @@
+~ Join Our Community:
+
+Discord
+
+~ Credits:
+
+By VictaoSigma
+
+~ Other Projects:
+
+AurorianCraft
+
+Aurorian Animals
+
+~ Video Guide:
+
+link
+
+- Main Features:
+
+Time passes faster when sleeping
+
+Easy sleeping system
+
+Compatible with any addon
+
+Multiplayer friendly (1-10 players)
+
+- How to sleep?
+
+To sleep, you simply need to sneak and use the emote "follow me".
+
+If the screen becomes black, it means you successfully sleep.
+
+- beds don't work to sleep on the regular way
+
+- Sleeping Conditions:
+
+Confortability: you must be on top of a comfortable block in order to sleep. Comfortable blocks are: grass, dirt, sand, hay bale, planks, wool, carpet and bed
+
+Position: player must be on dry land to sleep.
+
+Sneaking: player must be sneaking to sleep. If player stop sneaking, they will wake up.
+
+Movement: player must not be moving to sleep, or else they will wake up.
+
+Damage: player wakes up after receiving any type of damage.
+
+Auto Wake-up: all the players will automatically wake up after 15s that everyone started sleeping. 15s is the time it takes from evening to morning.
+
+- Affected by sleeping:
+
+Entities: move faster to simulate they walking by the time player is sleeping.
+
+Daytime: daytime is faster when all the players are sleeping.
+
+Blocks: some blocks are affected by the sleeping. They are:
+
+Grass: spreads faster.
+
+Fire: burns and spreads faster.
+
+Crops: grow quicker.
+
+Cauldrons: collect more liquids.
+
+Copper: oxidezes faster
+
+- Compatibility:
+
+This addon doesn't change any vanilla file, meaning it's totally compatible with any other component.
+
+Block speed up works with blocks from other addons as long as they use randomTick (block speed up is based on randomtickspeed).
+
+Confortability: blocks from other addons can be considered comfortable blocks. They just need to add the tag 'sca:is_soft'.

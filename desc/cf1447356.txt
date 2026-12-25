@@ -1,0 +1,31 @@
+Frequent Classic Music
+
+Bring back the nostalgia and silence the silence.
+
+Are you tired of the long periods of silence while mining or exploring? Do you miss the days when the soundtrack was purely the atmospheric piano and synth work of C418? (because I know I am)
+
+Frequent Classic Music is a Bedrock resource pack designed to overhaul how music plays in your game.
+
+Features
+
+Continuous Playback: The default game often waits 1020 minutes between songs. This pack reduces the delay to the absolute minimum. As soon as one song finishes, the next begins.
+
+Classic Playlist: The pack configures the sound definitions to prioritize the classic "Alpha/Beta" era tracks (Calm, Hal, Piano, and Nuance series).
+
+Biomes Covered: Applies to the Overworld, Nether, Creative Mode, and the Menu.
+
+How it works:
+
+This pack modifies music_definitions.json and sound_definitions.json. It sets the min_delay and max_delay variables to 20, ensuring a seamless musical experience without modifying the actual sound files (keeping the pack file size tiny).
+
+Installation
+
+Download the .mcpack file.
+
+Open the file to import it into Minecraft.
+
+Activate it in Global Resources or your specific World Resource Packs.
+
+Created by Muftis
+
+Check out my other projects here!

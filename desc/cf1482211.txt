@@ -1,0 +1,23 @@
+RR XP Bottle PRO v1.0.0 - The Ultimate Experience Bank
+
+Hey everyone. We all know the absolute worst feeling in survival Minecraft. You spend hours at your mob grinder, trading with villagers, or mining quartz in the Nether to finally reach level 50 so you can do some high-level enchanting. On your way back to your base, you miss a single jump and fall into lava, or a creeper drops on your head out of nowhere. Instantly, all those hours of grinding are gone forever. In vanilla Minecraft, when you die, you only drop a tiny fraction of your experience points, and the rest simply vanishes into thin air. It is incredibly frustrating and makes taking risks late in the game feel punishing.
+
+I wanted to create a completely safe, reliable way to protect your hard-earned levels. That is exactly why I created the RR XP Bottle addon. This is a survival utility that gives every single player on the server their own secure, personal XP bank. You can safely store your levels, withdraw them whenever you need to enchant gear, and even transfer them to your friends. There are no locked menus or hidden keys; the entire banking system is fully unlocked and ready to use right out of the box.
+
+v3.0.0 update this replaces the older death-saving, control and setup instructions below: Hold a Glass Bottle and START crouching to open the bank; do not press Use/Drink. Stats and operator settings are inside this menu; books/name tags no longer open it. Automatic death saving has been removed: deposit before danger, because only banked levels are saved. Operators can turn interest, lottery and daily bonuses OFF separately; all three initially remain ON. Existing balances stay in LEVELS, not conserved XP points; fractional progress is not deposited separately. History shows up to 15 entries, and the leaderboard shows online players only. Failed or interrupted exchanges may pause for operator review; a partly saved transfer needs both players online to finish. Back up worlds before upgrading and do not downgrade after playing v3. Requires Bedrock 1.21.120+. Do not enable experiments solely because the old instructions below say to. Achievement eligibility is not guaranteed.
+
+The XP Bank and Quick Controls
+
+The entire banking system is built around a very simple vanilla item. To access your personal vault, all you have to do is hold a standard Glass Bottle in your hand, sneak to crouch, and use the item. This instantly opens your main XP Bank menu.
+
+From this dashboard, you have total control over your experience. You can use a smooth slider to select the exact number of levels you want to deposit or withdraw. If you are in a rush while working at a mob farm, I added Quick Store and Quick Withdraw buttons that let you move 5, 10, 25, or 50 levels instantly with a single tap. There are also dedicated buttons to dump your entire XP bar into the bank, or withdraw your entire saved balance all at once.
+
+Auto Store on Death Protection
+
+The absolute best and most powerful feature in this entire addon is the Auto Store on Death system. If you open your admin settings by sneaking with a Name Tag, you can toggle this safety feature on for yourself.
+
+Once enabled, the script constantly monitors your character's current level. The exact moment before you take fatal damage and die, the addon automatically takes all of your current XP and safely deposits it into your personal bank. When you respawn back at your bed, you will see a message confirming that your levels were saved. You lose absolutely nothing. It completely removes the fear of dying and allows you to explore the world stress-free.
+
+Multiplayer Transfers and Live Statistics
+
+If you play on a multiplayer Realm or an SMP server with your friends, experience points become a highly valuable currency. I built a direct Transfer feature into the bank menu. You can select any online player from a dropdown list, set an amount, and instantly wire your banked XP levels directly into their account. It is perfect for payi

@@ -1,0 +1,141 @@
+This addon requires Create addon
+
+HEISENBERG COMPOUNDS
+
+A bedrock port of Broken bad
+
+(Hence the different name to not confuse anyone)
+
+Assets are not mine, for most is from create broken bad
+
+Have you ever wanted to sell......Compounds? To villagers?
+
+Well look no further with create you can now do exactly that!
+
+Start by buying ephedra from villagers and then sell the products you've created to any villager!
+
+!Cons!
+
+1.Alluminosillicate catalyst will not come back after mixing, because of the current limitations with the create compat
+
+2.Same thing with the trays, after pressing for your product it will not come back (let's pretend the metal from the tray is used in the product)
+
+3.any fluid+fluid are impossible with current create API, so instead I made it be mixable with the bucket version, but you won't get back the bucket
+
+Specifically these recipes
+
+Mixing "acetic anhydride bucket (item)" with "phenylacetic acid (fluid input)" for "phenylacetone"
+
+mixing "phenylacetone(fluid) and "methylamine bucket(item)" for "blue liquid"
+
+Mixing "ammonia(fluid)" and "methanol bucket(item)" for methylamine
+
+Update additions in V1.2
+
+Added: the ability to consume the blue an white powder, and you will get special effects :)
+
+Added: you can craft TNT with white phosphorus and sand which white phosphorus replacing gunpowder in the recipe
+
+Added: you can smelt the ammonia bucket for nitrogen
+
+Recipes
+
+Millstone
+
+Ephedra = Pseudoephedrine + Pseudoephedrine (50%) + Ephedra Seeds
+
+Sudafed = Pseudoephedrine
+
+Sudafed Box = Pseudoephedrine x4
+
+Match = Red Phosphorus (25%)
+
+Crushing Wheels
+
+Ephedra = Ephedra Seeds + Pseudoephedrine + Pseudoephedrine (50%)
+
+Clay Ball = Aluminosilicate Bit (10%)
+
+Clay Block = Aluminosilicate Bit (40%)
+
+Limestone = White Phosphorus + White Phosphorus (75%)
+
+Match = Red Phosphorus (25%)
+
+Beetroot = Nitrogen (50%)
+
+Apple = Cyanide
+
+Mechanical Press
+
+Pseudoephedrine = Sudafed
+
+Mysterious White Compound Tray = Mysterious White Powder + Tray
+
+Mysterious Blue Compound Tray = Mysterious Blue Powder + Tray
+
+Mechanical Mixer
+
+Aluminosilicate Catalyst + Water (heated) = Brine + Aluminosilicate Catalyst
+
+Brine = Iodine
+
+White Phosphorus (heated) = Red Phosphorus
+
+Pseudoephedrine + Red Phosphorus + Iodine + Water (heated) = Mysterious White Liquid
+
+Crushed Raw Copper x2 + Crushed Raw Zinc x2 (heated) = Copper-Zinc Catalyst
+
+Copper-Zinc Catalyst + Water (heated) = Oxygen + Copper-Zinc Catalyst
+
+Copper-Zinc Catalyst + Coal + Hydrogen = Methanol
+
+Nitrogen (heated) = Ammonia
+
+Sugar + Oxygen (heated) = Acetic Anhydride
+
+Cyanide + Water = Phenylacetic Acid
+
+Phenylacetic Acid + Acetic Anhydride Bucket = Phenylacetone
+
+Aluminosilicate Catalyst + Methanol Bucket + Ammonia = Methylamine
+
+Methylamine Bucket + Phenylacetone = Mysterious Blue Liquid
+
+Spout
+
+Empty Bucket + Mysterious White Liquid = White Liquid Bucket
+
+Tray + Mysterious White Liquid = Mysterious White Compound Tray
+
+Empty Bucket + Mysterious Blue Liquid = Blue Liquid Bucket
+
+Tray + Mysterious Blue Liquid = Mysterious Blue Compound Tray
+
+Empty Bucket + Oxygen = Oxygen Bucket
+
+Empty Bucket + Hydrogen = Hydrogen Bucket
+
+Empty Bucket + Methanol = Methanol Bucket
+
+Empty Bucket + Ammonia = Ammonia Bucket
+
+Empty Bucket + Acetic Anhydride = Acetic Anhydride Bucket
+
+Empty Bucket + Phenylacetic Acid = Phenylacetic Acid Bucket
+
+Empty Bucket + Phenylacetone = Phenylacetone Buc
+
+ket
+
+Empty Bucket + Methylamine = Methylamine Bucket
+
+Upcoming/planned additions
+
+a customer system for villagers that involves the brass call bell
+
+a red tint for the consumption of the products
+
+a way to get back the trays and the buckets and infinite catalysts
+
+hazmat suits

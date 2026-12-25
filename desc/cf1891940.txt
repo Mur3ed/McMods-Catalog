@@ -1,0 +1,71 @@
+# Better Hoppers
+
+Upgrade your survival farms and storage rooms with **6 tiered custom hoppers**, built-in **item filtering**, **round-robin splitting**, **magnetic vacuum pickup**, and **wireless Ender Hoppers** all crafted in pure survival with zero experimental toggles!
+
+## At a Glance
+
+- **Minecraft Version:** Bedrock Edition 1.21.90+ / 26.60+
+
+- **Achievements:** Achievement-Friendly (No Experimental Toggles Required, No Cheats Required)
+
+- **Multiplayer & Realms:** Fully Supported
+
+- **Included Packs:** Behavior Pack & Resource Pack
+
+## Features
+
+- **6 Tiered 3D Hoppers** Each tier increases transfer speed, buffer space, and automation abilities:
+
+- **Copper Hopper:** Moves **2 items per cycle** with a 5-slot buffer. Upgradeable with a Filter Module to unlock **3 filter slots**.
+
+- **Iron Filter Hopper:** Moves **2 items per cycle** with a 9-slot buffer and a built-in **9-slot Whitelist / Blacklist item filter**.
+
+- **Gold Speed Hopper:** Moves **4 items per cycle** with a 9-slot filter and **Round-Robin Split Mode** to distribute items evenly across nearby chests and furnaces.
+
+- **Diamond Vacuum Hopper:** Moves **8 items per cycle** with a 9-slot filter, Round-Robin Split Mode, and a **5-block magnetic vacuum** that pulls dropped items straight inside.
+
+- **Netherite Hopper:** Moves **16 items per cycle** with a **16-slot filter**, **7-block magnetic vacuum**, **Overflow Void toggle** to stop farm lag, and **blast-proof durability**.
+
+- **Ender Hopper:** Moves **8 items per cycle** with a 9-slot filter, **4-block magnetic vacuum**, and **wireless container linking** to teleport items directly into a saved chest, barrel, or furnace.
+
+- **Hopper Management Console:** Interact with any placed hopper to toggle filters, vacuum pickup, round-robin splitting, overflow voiding, pause/resume, and view live **moved / picked / voided** statistics.
+
+- **Hopper Wrench:** Copy and paste filter rules between hoppers, or **Sneak + Use** on any container to save its coordinates and wirelessly link an **Ender Hopper**.
+
+- **Hopper Speed Upgrades:** Apply up to **3 permanent speed upgrade levels** (+50% transfer speed per level, up to +150% faster!) directly to any placed hopper.
+
+- **Lossless Pickup:** Breaking a hopper safely drops any items still stored inside its buffer.
+
+## How to Use
+
+1. **Craft & Place:** Craft a **Copper Hopper** (or higher tier) and place it below a chest, farm, or item drop zone.
+
+2. **Open Console:** Interact with any Better Hopper to configure its **Whitelist/Blacklist filter**, **Vacuum**, **Round-Robin Split**, **Overflow Void**, or **Pause** state.
+
+3. **Add Filter Items:** Open **Configure Filter Add Item From Inventory** and pick any item from your inventory to allow or block.
+
+4. **Copy & Paste Filters:** Choose **Copy Filter to Wrench** inside a hopper's console, then **Sneak + Use** the **Hopper Wrench** on another filter hopper to paste the exact same filter.
+
+5. **Link an Ender Hopper:** **Sneak + Use** the **Hopper Wrench** on any chest, barrel, furnace, or container to save it, then **Sneak + Use** the wrench on your **Ender Hopper** to bind the wireless connection.
+
+6. **Upgrade Speed:** Hold a **Hopper Speed Upgrade** and use it directly on any placed hopper to boost its speed (up to Level 3).
+
+## Items & Tiers
+
+| Hopper / Item | Transfer Rate | Filter Slots | Vacuum Radius | Special Ability |
+
+| --- | --- | --- | --- | --- |
+
+| Copper Hopper | 2 items / cycle | 0 (3 w/ Module) | 1.5 blocks | Affordable early-game speed |
+
+| Iron Filter Hopper | 2 items / cycle | 9 slots | 1.5 blocks | Whitelist / Blacklist filter |
+
+| Gold Speed Hopper | 4 items / cycle | 9 slots | 2.0 blocks | Round-Robin split distribution |
+
+| Diamond Vacuum Hopper | 8 items / cycle | 9 slots | 5.0 blocks | Toggleable magnetic vacuum |
+
+| Netherite Hopper | 16 items / cycle | 16 slots | 7.0 blocks | Overflow Void & blast-proof |
+
+| Ender Hopper | 8 items / cycle | 9 slots | 4.0 blocks | Wireless container linking |
+
+| Hopper

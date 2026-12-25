@@ -1,0 +1,26 @@
+As an addon creator and a big fan of building in Minecraft, I hate /fill and /locate commands. And no, it's not the functionality part; it's the fact that we mobile players (and sometimes PC players) must memorize like 6 different numbers just for one command to work. And command blocks are even more tedious; some /execute commands that I've written have been the stuff of nightmares. Additionally, in survival, it's always really annoying when you want to remember a place, but it's just too many numbers and coordinates! "Coordinate Shortcuts" fixes just that.
+
+Main Features:
+
+You now have the ability to save coordinates as words to easily enter commands later! On spawn, every player gets three items (all with pretty cool custom textures). They can also run the command "/scriptevent e:z kit" in chat to get any items they may have lost. If you just try to get the items from the creative menu, THEY WON'T WORK! Additionally, because I'm such a nice guy, if a player dies, all three items are automatically restored to their inventory.
+
+The Three Items and their Textures:
+
+- Settings - "Use" this item (press and hold on mobile) first to set which mode you want. A menu will open; press "Choose Mode", and you will see three modes: "Current location", "View location", and "Type coordinates". These are how the pack saves your coordinates later on. "Current location" mode means that when you save a coordinate, your current location will be logged. "View location" mode means it'll save at the block you're looking at. "Type Coordinates" means you must type coordinates to save them. After you choose a mode, you'll also see a toggle on that same screen that says "Auto-fill Names". If turned on, the code will automatically choose a name for saved coordinates from a prebuilt list I created. If you want to pick your own names, leave this toggle off. Ignore the other options in the settings menu for now (I'll touch on those later in the "Multiplayer" section).
+The CRAZY item texture:
+
+In-Game Menu:
+
+- Save Coordinates - Next, use the pencil item to save coordinates. Depending on which mode you selected in "Settings", go (or type) wherever you want the coordinates to be saved. Then use the item, and if you set the "Auto-fill Names" toggle to off, put in a name for the location (e.g., base, cat, dog) that is easy for you to remember. After you click submit, those coords will be saved as that word, and this unlocks a bunch of shortcuts!
+The LEGENDARY item texture:
+
+Use in-game (OH that quality is fries):
+
+- Commands - Use the CMD-like item to actually execute commands with your saved coordinates. Let's say I saved location "base" and decided to teleport back. Instead of having to remember the three coordinates, I can use the CMD item, click on "Enter a Command", and type "/tp @s base" (with or without the "/"). NOTE: IT WILL NOT WORK IF YOU JUST TYPE "/tp @s base" IN CHAT!! There is a different way to do this for chat and command blocks, which I will mention later. You can also edit or remove saved coordinates with the CMD item. Just click "Saved Coords" and then "Edit/Remove Coords". After this, click the shortcut you want to change the location of. Editing a coordinate switches the old one to your current coords (in whatever mode is currently active in settings). Removing a coordinate will, obviously, remove it. The CMD's final option ("All Saved Coords") lists all your saved coordinates (names and numbers). Don't worry about forgetting your shortcuts now!
+ABSOLUTELY INSANE texture:
+
+Use in-game (I am not liable for any explosive damage):
+
+Using Saved Coordinates in Chat/Command Blocks:
+
+If you wish to do as the name suggests, then you must format the command differently. Sadly, Bedrock doesn't let you create custom commands, so the format is a bit weird. Type "/scriptevent e:z _______" where "_____" is your command. For example, if I wanted a command block to teleport the nearest player to "base", I would type "/scriptevent e:z tp @p base". It's r

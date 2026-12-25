@@ -1,0 +1,97 @@
+Life on Credit
+
+A heart-roulette survival challenge for Minecraft Bedrock
+
+Every heart is borrowed. The wheel collects.
+
+Created by Apricot634
+
+Overview
+
+Borrow hearts by hunting creatures, but never stop watching the clock. When the countdown hits zero, the roulette spins and decides how many hearts you owe. Stack enough hearts to survive the wheel, or pay the price.
+
+Key Features
+
+- Gain hearts by hunting. Every creature you kill adds its hearts to yours.
+
+- A countdown that never stops. It starts with your first kill and keeps running, even if you leave the world, restart or die.
+
+- A roulette that collects. Every 45 seconds, the wheel takes hearts from you.
+
+- A risky jackpot. The -MAX result cuts your maximum life down to half a heart.
+
+- Clean, minimal HUD. Your hearts and timer appear together: 10 | 00:45
+
+- Per-player progress. Each player has their own hearts and their own countdown.
+
+How It Works
+
+- You start with 10 hearts.
+
+- Kill creatures to gain their hearts. A pig gives 5 hearts, a zombie gives 10, and so on. They stack on top of the hearts you already have.
+
+- The countdown starts the moment you kill your first creature. It lasts 00:45 and never pauses.
+
+- When it reaches zero, the roulette spins and takes hearts from you.
+
+- If the roulette takes more hearts than you have, you die.
+
+- When you respawn, you return to 10 hearts, but the countdown keeps going.
+
+- The cycle repeats: hunt, stack hearts, survive the wheel.
+
+The Roulette
+
+The wheel can land on any of these results, with equal chances:
+
+- -4 hearts
+
+- -5 hearts
+
+- -10 hearts
+
+- -20 hearts
+
+- -30 hearts
+
+- -45 hearts
+
+- -MAX: your maximum life is cut down to half a heart
+
+Fair Play and Limits
+
+- Creatures that die from a fall, lava or drowning within 5 seconds of your last hit still count for you.
+
+- Tamed pets, armor stands, boats, minecarts and projectiles do not give hearts.
+
+- To prevent abuse, a single creature gives a maximum of 50 hearts, and you can hold up to 250 hearts in total.
+
+Commands
+
+Commands require cheats to be enabled in the world.
+
+- /function infovac - Shows the addon information and credits.
+
+- /scriptevent vac:estado - Shows your hearts and the time left for the roulette.
+
+- /scriptevent vac:reset - Resets your hearts and countdown (useful for testing).
+
+Installation
+
+- Download the .mcaddon file and open it with Minecraft.
+
+- Create a new world or edit an existing one.
+
+- Activate Vida a Credito under Behavior Packs.
+
+- Play, kill your first creature, and the clock starts.
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.50 or newer
+
+Credits
+
+Created by Apricot634.
+
+If you feature this addon in a video or stream, please credit the author and link back to this page. Feedback and bug reports are welcome in the comments.

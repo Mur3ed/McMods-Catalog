@@ -1,0 +1,91 @@
+THE SECOND UPDATE IS OUT, GUYS!!!
+
+This new update adds a Black Hole dimension, and now everything has texturesincluding the power-up items, making them easier to spot. (Ive got another bit of news: I found the Copper-9 world in the original mod's files, but theres a problem... in Minecraft bedrock, dimensions are limited to just the void biome; with nothing to generate, the place ends up being empty. So, let's hope Minecraft bedrock unlocks more biomes or adds new onesbecause if they don't... I'M GOING TO TRY IT ANYWAY!!!!!!!!)
+
+# Drones Assassinos: Drone de Desmontagem e Solucao Absoluta
+
+Uma versao para Minecraft Bedrock do mod Java (Forge) feito por fas **Murder Drones**
+
+(construido com KubeJS + Palladium), trazendo o **Drone de Desmontagem** de N
+
+transformacao e transformacao do **Solucionador Absoluto** de V para Bedrock, com
+
+Scripting personalizado recriando a mecanica original do carrinho eletrico com a maior fidelidade possivel.
+
+conforme permitido pela API de scripts do Bedrock.
+
+## Caracteristicas
+
+### Drone de Desmontagem (N)
+
+- Ative com um **Chip de Atualizacao**
+
+- Alterne entre 5 modos de arma: Garras, Motosserras, MP-5, PEM, Canhao de Plasma
+
+- Asas e cauda alternaveis (com voo real)
+
+- Garras/Motosserras: dano bonus corpo a corpo MP-5/Canhao: feixe de energia visivel
+
+EMP: Pulso lento e enfraquecido em area de efeito
+
+### Solucionador Absoluto (V)
+
+- Ative com um **Chip de Aprimoramento Corrompido** (custa PV + um golpe de Murchar, apenas
+
+como o mod original)
+
+- Alterne entre 3 modos: **Destruidor** (parede, explosao, raio de energia),
+
+**Criador** (engrenagem de ferro + roda de pocoes), **Redimensionador** (aumentar/diminuir)
+
+- +20 de saude maxima, imunidade a quedas, contorno brilhante enquanto transformado
+
+- Asas e cauda alternaveis (voo real)
+
+- Habilidade de buraco negro que atrai entidades proximas para dentro.
+
+## Como usar
+
+1. Obtenha um **Chip de Aprimoramento** ou um **Chip de Aprimoramento Corrompido** (Equipamento criativo)
+
+tab, ou `/give @s md:upgrade_chip` / `md:upgrade_chip_corrupt`)
+
+2. Use o chip para transformar
+
+3. Use o item que aparece no ultimo espaco da sua barra de acesso rapido para abrir o menu de poder.
+
+## Requisitos
+
+- Minecraft Bedrock **1.21.60+** recomendado (compilado e testado na versao 1.26.52)
+
+- Sem necessidade de configuracoes experimentais baseado na API de Script estavel.
+
+## Limitacoes conhecidas
+
+Esta e uma recriacao totalmente nova da API de Scripts do Bedrock, nao uma copia identica.
+
+Algumas mecanicas nao possuem equivalente no Bedrock e sao aproximadas:
+
+- Apenas uma variante de cor por formulario esta incluida nesta versao.
+
+- O modo de redimensionamento e aproximado pelos efeitos de Forca/Velocidade (Bedrock nao possui esse recurso).
+
+API em escala de entidade para jogadores)
+
+- Algumas dependencias originais de mods de terceiros (ex: redimensionamento de entidades) sao
+
+Reelaborado em vez de portado diretamente
+
+## Creditos
+
+Este complemento e uma adaptacao do mod original em Java **Murder Drones** (KubeJS +
+
+Paladio). Todos os creditos pelos designs originais, modelos e conceitos de habilidades.
+
+Os creditos vao para o(s) autor(es) original(is) do mod [AUTOR/LINK DO MOD ORIGINAL AQUI].
+
+*Murder Drones* e uma serie criada por Liam Vickers / Glitch Productions.
+
+Este e um conteudo nao oficial feito por fas e nao e afiliado ou endossado por nenhuma das partes envolvidas.
+
+Glitch Productions.

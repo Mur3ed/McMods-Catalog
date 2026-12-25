@@ -1,0 +1,74 @@
+CONTENT WARNING: sudden loud sounds, rapid flashing images and a jump scare. Not recommended if you are sensitive to flashing lights or easily startled.
+
+GAZHE
+
+It only comes at night.
+It doesn't chase you. It doesn't attack you. It doesn't make a sound.
+It just stands there, far away, watching.
+
+Whatever you do, don't look at it.
+
+WHAT IT ADDS
+Gazhe: a new creature, a pitch-black humanoid with two white eyes that glow in the dark. It can appear near you at night in the Overworld.
+A scripted encounter that begins the moment you meet its gaze. You'll find out the rest yourself.
+Custom model and animations, atmospheric fog, custom sounds and a jump scare.
+Built for survival: Gazhe appears at most once per player per night, and any Gazhe nobody has seen fades away at dawn.
+A spawn egg in Creative mode for testing or filming.
+
+REQUIREMENTS & INSTALLATION
+Minecraft Bedrock Edition 26.50 (the version it was developed and tested on).
+Download the .mcaddon file, open it to import it into Minecraft, then enable BOTH packs (Behavior and Resource) in your world.
+No experimental toggles required.
+
+RECOMMENDED
+Turn off "Mob dithering" in Settings > Accessibility. Otherwise Gazhe turns see-through when he gets close, which spoils the effect.
+Play without cheats: some of the rules rely on the honor system.
+Wear headphones. Trust me.
+
+COMPATIBILITY
+This add-on replaces the player's behavior definition, so it is NOT compatible with other add-ons that also modify the player (health, hearts, stats...).
+
+---
+[SPOILER"What really happens (click to expand)"]
+
+THE ENCOUNTER
+When you look at Gazhe, your camera locks onto his face and you can't move or interact. The crosshair disappears and your vision closes in as he teleports closer in jumps. You take no damage and nearby mobs freeze. He then stands still for a second, begins to breathe, and the breathing cuts off. One second of silence... and the jump scare.
+
+WHAT HAPPENS AFTERWARDS
+During the encounter, every living creature within 80 blocks silently vanishes: no death messages, no drops. Nothing living can spawn in that area for 60 seconds. Armor stands, boats, minecarts and dropped items stay.
+At the jump scare, you lose one heart of maximum health, permanently. 10, 9, 8... It carries over deaths and relogging.
+Quitting mid-encounter still costs you the heart.
+Lose your last heart and you die for good: you stay in spectator mode, like Hardcore. The world is NOT deleted. It relies on the honor system: cheats can bypass it.
+
+FIGHTING BACK
+Gazhe can be hurt outside of encounters. He has 80 hearts, teleports 815 blocks away every time he is hit, and heals fully after 60 seconds without damage.
+He is invulnerable during the encounter, and looking at him starts it, so approach without meeting his gaze.
+Defeating him restores all 10 of your hearts.
+
+ADMIN COMMANDS (require operator/cheats)
+/scriptevent mod:status shows saved hearts
+/scriptevent mod:hearts <0-10> sets hearts
+/scriptevent mod:revive clears the permanent death
+/scriptevent mod:release frees a stuck player
+
+Espanol:
+
+ADVERTENCIA: sonidos fuertes y repentinos, imagenes parpadeantes muy rapidas y un susto. No recomendado si eres sensible a las luces parpadeantes o te asustas con facilidad.
+
+GAZHE
+
+Solo viene de noche.
+No te persigue. No te ataca. No hace ruido.
+Se queda ahi, a lo lejos, observandote.
+
+Hagas lo que hagas, no lo mires.
+
+QUE ANADE
+Gazhe: una nueva criatura, un humanoide negro como el carbon con dos ojos blancos que brillan en la oscuridad. Puede aparecer cerca de ti por la noche en el Overworld.
+Un encuentro programado que empieza en el momento en que le sostienes la mirada. El resto lo descubriras tu.
+Modelo y animaciones propios, niebla ambiental, sonidos personalizados y un susto.
+Pensado para supervivencia: Gazhe aparece como maximo una vez por jugador y noche, y los que nadie ha visto se esfuman al amanecer.
+Un huevo de aparicion en el modo Creativo para pruebas o grabaciones.
+
+REQUISITOS E INSTALACION
+Minecraft Bedrock Ed

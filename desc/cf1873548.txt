@@ -1,0 +1,62 @@
+Cartoon Cat Horror Add-on
+
+Transform your Minecraft Bedrock survival world into a horror experience with Cartoon Cat, a hostile creature inspired by Trevor Henderson's character.
+
+Main Features
+
+- Automatically spawns near players every 15 minutes, at a distance of 816 blocks.
+
+- Has 225 hearts (450 health points).
+
+- Deals 6 hearts of damage per attack.
+
+- Detects players from up to 48 blocks away.
+
+- Hunts players during both day and night.
+
+- Climbs walls to reach elevated locations.
+
+- Crawls through passages as small as 1x1 blocks.
+
+- Disappears when the player dies.
+
+- Includes a custom 3D model, texture and spawn egg.
+
+- Features 22 custom animations, including walking, running, attacking, stalking, crawling, jumping and giant transformations.
+
+Survival Experience
+
+Cartoon Cat introduces a recurring threat to your Minecraft world. Players must remain alert while mining, exploring forests or building shelters.
+
+Traditional escape strategies become less effective because Cartoon Cat can climb walls and enter narrow tunnels. Its high health makes direct combat particularly challenging.
+
+Commands
+
+Spawn Cartoon Cat:
+
+"/summon cartoon_cat:cartoon_cat"
+
+List available animations:
+
+"/scriptevent cartoon_cat:play list"
+
+Play an animation:
+
+"/scriptevent cartoon_cat:play Giant2"
+
+Restore automatic animations:
+
+"/scriptevent cartoon_cat:play auto"
+
+Installation
+
+Import the MCADDON file and activate both the Resource Pack and Behavior Pack in your world.
+
+Enable cheats to use the animation commands.
+
+Compatibility
+
+Minecraft Bedrock Edition 1.21.90 or newe
+r.
+
+This is an unofficial fan-made horror add-on.

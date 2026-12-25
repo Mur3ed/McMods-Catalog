@@ -1,0 +1,69 @@
+Hide far-away entities and stop their animations to help your FPS. Choose your distance from 10 to 60 blocks.
+
+Important: read this first
+
+This is NOT real Java-style entity culling.
+
+The Java mod "Entity Culling" checks whether an entity is hidden behind blocks and skips drawing it. That needs custom game code. Minecraft Bedrock resource packs cannot read the blocks around an entity, so real occlusion culling is not possible with a texture pack.
+
+What this pack does instead is a distance-based version: entities that are far from your camera stop being drawn and stop animating. It shows what a resource pack can do to help FPS, but it is not the same thing, and it does not hide things behind walls.
+
+What it does
+
+Hides far mobs. Past the set distance, a mob's body, armor, and overlays are no longer drawn.
+
+Freezes animations. Hidden mobs stop animating, and their per-frame animation math is skipped. This saves CPU work, not just drawing.
+
+Cheaper effects at mid-range. At about 60% of a mob's range, armor, saddles, harnesses, clothing layers, and overlays (including enchant glint) turn off first. Head-look, tail, ear, and wag animations stop too. Past the full range, the whole mob is hidden.
+
+Per-mob ranges. Small and fast mobs hide sooner, big mobs stay visible longer.
+
+Tiny (0.5x): bats, silverfish, endermites, bees, fish, tadpoles, vexes, cave spiders
+
+Small (0.7x): chickens, cats, ocelots, foxes, frogs, armadillos, allays, rabbits, parrots, axolotls, turtles, copper golems
+
+Normal (1x): most other mobs
+
+Large (1.4x): horses, llamas, camels, pandas, polar bears, hoglins, endermen, striders, guardians, dolphins
+
+Huge (2x): ghast, warden, ravager, sniffer, iron golem, elder guardian
+
+More than mobs. Also culls xp orbs, arrows, all minecart types (including TNT minecarts), and armor stands.
+
+Choose your distance
+
+13 distance options in one pack: 10, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60 blocks.
+
+Activate the pack in Settings > Storage > Global Resources (or in your world's resource packs).
+
+Tap the gear icon on the pack.
+
+Pick your distance.
+
+If no choice is shown, the pack uses 32 blocks.
+
+Lower numbers hide more and can save more FPS. Higher numbers look more natural. For survival, 32 or more is the safer choice, since hostile mobs outside your view distance are hidden.
+
+Will it boost my FPS?
+
+It can help, mostly in places with lots of mobs, like mob farms, villages, animal pens, and busy servers. In empty areas you probably will not notice any difference. Results depend on your device and settings, so no exact numbers are promised.
+
+Good to know
+
+Only the drawing and animation are affected. Mobs still exist, move, attack, and make sound. You can hear a mob you can't see.
+
+Mobs reappear instantly when you get within range.
+
+Not affected: you and other players, NPCs, bosses (ender dragon, wither), and projectiles other than arrows.
+
+Dropped items and boats cannot be culled by a resource pack, so they are left alone.
+
+This pack replaces mob entity files. It can conflict with other packs that edit mobs (animation packs, ragdoll packs, custom mob models). The pack higher in your list wins.
+
+Requires a recent Bedrock version (1.26+).
+
+Credits and license
+
+Created by oSkullo.
+
+Please do not steal, re-upload, or redistribute this pack, and do not claim it as your own. You can use it for free and show it in videos or streams with credit. The full terms are in LICENSE.txt inside the pack.

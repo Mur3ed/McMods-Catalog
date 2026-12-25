@@ -1,0 +1,21 @@
+[Achievement Friendly]
+
+Have you ever wanted to get milk to your friend because you don't have cow yet? So you can remove status effects? This addon is for you!
+
+Introducing milkable addon by me!
+
+This addon adds ability to get milk by hitting a player with an empty bucket.
+
+This is fun to use when you want to prank your friends or just want to milk each other for fun lol
+
+This addon didn't use any new item for bucket instead it use the original milk bucked with auto rename to the player you get the milk with!
+
+HOW TO USE?
+
+Its simple just get your empty bucket , attack them once with that bucket , then you will get a milk bucket with their name! You can now troll them lol
+
+Funny part its work even creative or survival mode!!!
+
+How the addon works?
+
+The addon is built with JavaScript...this JavaScript detect if a player hitting another player , if this event happen, it will filter if that player is holding a empty bucket during that event...if not it will do nothing if yes then it will execute a command to delete 1 empty bucket to the player who hit then it will give that player a bucket of milk with custom name with the name of the player who got hit ...

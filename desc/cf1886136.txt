@@ -1,0 +1,41 @@
+I made this mod for a 1-Life Minecraft challenge where mining isn't safe anymore. Whenever you break a solid block, it wakes up with legs and glowing eyes and tries to fight you.
+
+Instead of using a fixed list of blocks, the mod checks each block's properties dynamically, so it works on vanilla blocks, newer update blocks, and blocks from other mods too.
+
+How it works:
+
+- Blocks are sorted into 5 tiers (Common, Uncommon, Rare, Epic, and Boss) based on how hard or rare they are.
+
+- 12 different block families have their own attack styles:
+
+- Diamond / Netherite / Beacon (Boss): Ground shockwave slam with lightning and heavy knockback
+
+- Magma / Netherrack / Furnace: Fire attacks that set you on fire
+
+- Ice / Snow: Freezes and slows you down
+
+- TNT: Primes a short fuse and explodes
+
+- Redstone / Copper / Glowstone: Fast dash attack + Mining Fatigue
+
+- Slime / Moss / Cactus: High bounce slam + Poison
+
+- Obsidian / Sculk / End Stone: Teleports behind you + Darkness
+
+- Stone / Deepslate / Bricks: Heavy charge with extra knockback + Weakness
+
+- Logs / Planks: Fast hopping + Speed boost
+
+- Sand / Dirt / Gravel: Dust burst that briefly blinds you
+
+- Glass / Amethyst / Quartz: Fast glass-cannon dash
+
+- Ores (Iron, Gold, Diamond Ore, etc.): Runs away for 3 seconds to bait you, then turns around for an ambush
+
+- Defeating a Living Block drops the block item so you can still progress in survival.
+
+Challenge Commands:
+
+- Bedrock: /scriptevent livingblocks:challenge_on, /scriptevent livingblocks:challenge_off, /scriptevent livingblocks:toggle
+
+If you try the 1-Life Challenge with this mod, let me know in the comments how far you made it before a Diamond Block got you.

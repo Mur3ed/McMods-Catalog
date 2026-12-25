@@ -1,0 +1,67 @@
+TC SneakGrow - Sneak to Grow
+
+TC SneakGrow allows players to rapidly accelerate the growth of crops, trees, tall flora, and vegetation simply by crouching near them.
+
+Features
+
+Sneak to Grow
+
+Crouch repeatedly near saplings or agricultural crops to stimulate their development. The addon respects vanilla growth limits and natural tree patterns.
+
+Extended Flora Support
+
+In addition to standard crops and trees, SneakGrow now supports:
+
+- Sugar Cane, Cactus, and Bamboo vertical height growth.
+
+- Pumpkin and Melon stems producing fruit on adjacent farmland or dirt blocks.
+
+- Tall flowers (Sunflower, Lilac, Rose Bush, Peony) replicating extra flower items.
+
+Auto Harvest and Re-Plant
+
+When enabled (active by default), sneaking around fully mature crops harvests them automatically, drops their harvest yields, and instantly replants a fresh seed at stage zero.
+
+Hold-to-Grow (Continuous Sneak)
+
+An optional continuous growth mode. When activated in the settings menu, holding the sneak button triggers a growth cycle every half second without needing to repeatedly tap crouch.
+
+Audio and Visual Feedback
+
+Subtle bonemeal particles and sound cues appear during growth, with cheerful celebration chimes and particles greeting fully ripened and harvested crops.
+
+Configuration Menu
+
+Operators can customize growth settings through an in-game modal interface:
+
+- Tree Growth toggle
+
+- Crop Growth toggle
+
+- Growth Speed slider (sneak cycles required)
+
+- Scan Radius slider
+
+- Hold-to-Grow toggle
+
+- Auto Harvest & Re-Plant toggle
+
+- Sound and Visual Effects toggle
+
+Access the configuration menu at any time by running:
+/tc:sneakgrow or /tc:grow
+Operators also receive a settings stick on initial world spawn.
+
+Installation and Compatibility
+
+Add the behavior pack to your world. No experimental toggles or Beta APIs are required.
+
+Links and Support
+
+- Ko-fi: https://ko-fi.com/toancao
+
+- YouTube: https://www.youtube.com/@toancaomc
+
+- Discord: https://discord.gg/9rch87H9yM
+
+- CurseForge: https://www.curseforge.com/members/toancao/projects

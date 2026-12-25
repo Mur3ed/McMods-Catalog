@@ -1,0 +1,47 @@
+This mod adds useful commands to Minecraft:
+
+Commands:
+
+/gmc {selector} > Sets game mode to creative
+
+/gms {selector} > Sets game mode to survival
+
+/gma {selector} > Sets game mode to adventure
+
+/gmsp {selector} > Sets game mode to spectator
+
+/day > Sets the day
+
+/night > Sets the night
+
+/ng {selector} > Gives Night Vision
+
+/feed {selector} > Fills the food
+
+/heal {selector} > Fills life
+
+/killitems > Kills all items
+
+/tpdimensions {selector} > Teleports players to a dimension
+
+/speed {selector} > Gives speed
+
+/height {number} > teleport higher
+
+/vanish {selector} > makes the player invisible
+
+/killallmobs > kills all entities except players
+
+/boom {selector} > creates an explosion on the target
+
+/fly {selector} > Toggles flight permission for the selected player (works in Survival and Adventure modes).
+
+/spawn {mob} {number} > Spawns a specified number of a mob at your location.
+
+/clearweather > Remove the rain
+
+/god {selector} >Make the player invincible
+
+/rtp {number} {selector} > Teleports the target to a random location
+
+WARNING: Enable beta APIs AND Education Edition in your world

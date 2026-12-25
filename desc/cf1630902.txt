@@ -1,0 +1,13 @@
+TopRight Minimap adds a simple, performance-friendly minimap to the top-right corner of your screen.
+
+Scans a 77 grid centered on the player and shows a color-coded overview of nearby terrain (grass, stone, sand, water, snow, lava, etc.)
+
+Your position is marked with a bold red dot in the center
+
+Updates automatically once per second
+
+Built using the actionbar UI (repositioned via resource pack) + a lightweight scripting API behind the scenes no extra texture assets needed
+
+Minimal performance impact: block scans are spread across ticks instead of running all at once
+
+Requirements: Minecraft Bedrock 1.21.50+, Beta APIs (Scripting) enabled.

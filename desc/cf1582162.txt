@@ -1,0 +1,53 @@
+== Travelers Titles (Bedrock Addon) ==
+
+Travelers Titles is a Minecraft Bedrock addon that brings an immersive exploration experience inspired by the Java Edition mod Travelers Titles.
+
+Whenever a player enters a new biome, a title appears on the screen showing the biome name along with a short subtitle, creating a more dynamic and atmospheric gameplay experience.
+
+Features:
+
+- Real-time biome detection using the Minecraft Script API
+
+- Displays a title when entering a new biome
+
+- Custom sound effect on biome discovery
+
+- Supports major Overworld, Nether, and End biomes
+
+- Smart detection for special areas like beaches and caves
+
+- Lightweight and performance-friendly (runs every few ticks)
+
+- How it works
+
+The addon continuously checks the players current biome using the native getBiome() function. When a change is detected, it triggers a title animation on screen and plays a discovery sound.
+
+This ensures smooth and accurate biome recognition without relying on block guessing.
+
+- Immersion
+
+Each biome discovery feels rewarding thanks to:
+
+On-screen title animation
+
+Subtitle description
+
+Sound feedback when entering a new biome
+
+- Compatibility
+
+Minecraft Bedrock Edition 1.21+
+
+Works on singleplayer and multiplayer worlds
+
+No experimental gameplay required (depending on version setup)
+
+- Future plans
+
+Advanced biome transitions with fade effects
+
+First-time biome discovery system
+
+Custom configuration file for user-defined biomes
+
+Expanded biome library support (including modded biomes)

@@ -1,0 +1,125 @@
+ENGLISH
+
+REDFORGE DUELSYSTEM v1.0.7
+
+RedForge DuelSystem is an advanced duel system developed with Script API (1.21+) for Minecraft Bedrock Edition.
+
+It allows multiple simultaneous duels, full in-game arena configuration, inventory-based kit creation, persistent player statistics, and an integrated admin control panel.
+
+This addon does not use traditional functions. The entire system is controlled through Script Events and interactive UI menus.
+
+MAIN FEATURES
+
+Fully automated duel system
+
+Multiple active duels at the same time
+
+In-game arena creation and management
+
+Custom kits created directly from player inventory
+
+Persistent player statistics (internal storage)
+
+Complete administrative control panel
+
+Automatic death and disconnect handling
+
+Optimized for servers and realms
+
+OFFICIAL COMMAND LIST
+
+Main commands:
+
+/scriptevent red:duels
+
+Opens the main duel system menu.
+
+/scriptevent red:duels_menu
+
+Opens the duel menu directly.
+
+/scriptevent red:duels_stats
+
+Opens the player statistics menu.
+
+/scriptevent red:config
+
+Opens the configuration panel (administrators).
+
+/scriptevent red:help
+
+Displays the list of available commands.
+
+ADMINISTRATIVE COMMANDS
+
+/scriptevent red:duels_admin
+
+Displays system information:
+
+- Active duels
+
+- Available arenas
+
+- Configured kits
+
+/scriptevent red:duels_clear
+
+Ends and clears all active duels.
+
+/scriptevent red:duels_resetall
+
+Resets all stored player statistics.
+
+/scriptevent red:duels_resetkits
+
+Restores kits to their default state.
+
+SETUP
+
+1. Enable the Behavior Pack in your world.
+
+2. Enable Script API (Minecraft 1.21+).
+
+3. Use:
+
+/scriptevent red:config
+
+From the configuration panel you can:
+
+Create and edit arenas
+
+Set the global spawn point
+
+Create kits from your inventory
+
+Manage system settings
+
+No manual file editing is required.
+
+REQUIREMENTS
+
+Minecraft Bedrock 1.21+
+
+Script API enabled
+
+Experiments enabled in the world
+
+INTERNAL SYSTEM
+
+This addon uses:
+
+@minecraft/server
+
+Modular managers (ArenaManager, DuelManager, KitManager)
+
+Internal persistent database
+
+Automatic duel death detection
+
+Disconnect handling
+
+Optimized update loop
+
+RedForge DuelSystem is designed for professional PvP
+
+servers that require a stable, scalable, and fully in-game configurable duel system.

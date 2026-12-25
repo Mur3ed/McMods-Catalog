@@ -1,0 +1,72 @@
+How to use this Add-On
+
+- Look in the recipe book to find what you need to craft an item which, when worn, lets you become Hawkeye! You are given a bow and some arrows as well as a new item which does the following:
+
+- Trick Arrow Selector: Right-click to switch to the next trick arrow. Sneak + right-click to go to the previous one. When a trick arrow is selected, use the bow like you would a normal bow and the arrow you fire will be different! Below is a list of trick arrows and what they do,
+
+#
+Arrow
+What it does
+
+1
+Conventional
+A normal vanilla arrow.
+
+2
+Grapple
+Hits a block: pulls you to that spot along a lead rope, for up to 5 seconds. You get slow falling while on the rope and for 2 seconds after, plus a small hop when you arrive. Sneak to let go.
+Hits a mob: yanks the mob toward you.
+
+3
+Pym
+14 damage to the mob it hits, plus 8 damage to everything within 3.5 blocks, all knocked outward.
+
+4
+Explosive
+Hits a mob: explodes right away.
+Hits a block: sticks and blinks for about 1.25 seconds, then explodes. Sneak to set it off early.
+The explosion is TNT-sized (power 3) and breaks blocks.
+
+5
+Pulse
+A shockwave within 8 blocks: 3 damage and a strong knockback, strongest near the center.
+
+6
+Thermal
+Sets everything within 3 blocks on fire, and the mob it hits burns for 8 seconds. It also places a lava block where it lands (only if that spot is empty).
+
+7
+Burst
+A chain of purple lightning that jumps between up to 8 mobs within 10 blocks, closest first. Each mob takes 4 damage and Wither II for 2 seconds.
+
+8
+Hacker
+Places a redstone torch where it lands, so you can power doors and circuits from a distance. No damage.
+
+9
+Scatter
+Splits into 6 plain arrows in a ring about 0.7 seconds after you fire. Sneak while its flying to split it earlier.
+
+10
+Putty
+Glues everything within 2.5 blocks in place (Slowness so strong they basically cant move) for 20 seconds. No damage.
+
+11
+Electric
+5 damage, 2 seconds of Wither II and Slowness III to everything within 3 blocks. It then leaves a crackling field for 2.5 seconds that zaps for 1 damage every half-second.
+
+12
+Acid
+Poisons the mob it hits for 5 seconds and nearby mobs for 3. It also dissolves the block it lands on, which drops as an item.
+
+13
+EMP
+Deletes redstone dust and redstone torches within 4 blocks. Mobs within 6 blocks get Slowness II and Weakness II for 5 seconds.
+
+14
+Smoke
+A smoke cloud with a 5.5-block radius that lasts about 13 seconds. Anyone else inside gets Blindness, Slowness and Weakness, and you turn invisible while youre inside it.
+
+15
+Trap
+Leashes up to 8 mobs within 6 blocks to a stake where it landed and freezes them for 10 seconds. Sneak to reel them all in to the stake, which lets them go about 1.5 seconds later.

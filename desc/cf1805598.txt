@@ -1,0 +1,95 @@
+Unofficial fan-made add-on.
+
+Grounded Weapons (Beta)
+
+A Minecraft Bedrock Edition add-on that adds four craftable weapons inspired by Grounded. Every weapon has its own on-hit ability, a custom first-person and third-person hold pose, and a recipe that uses only vanilla ingredients. No other items are added.
+
+The weapons
+
+Names are shown as they appear in game (Spanish) followed by the English name used on this page.
+
+Wolf Fangs
+
+- Ability: every hit poisons the target (Poison I, 15 seconds). The 5th hit on the same creature applies Poison II for 10 seconds. Each creature has its own hit counter.
+
+- Recipe: Potion of Poison (top-right), Flint (center), Stick (bottom-left).
+
+Flower Scythe
+
+- Ability: critical hits (hitting while falling) deal 50% more damage.
+
+- Recipe: Quartz (top-left), Quartz (top-middle), Red Shrub (top-right), Stick (middle-right), Stick (bottom-right).
+
+Burning Katana
+
+- Ability: every hit sets the target on fire for 4 seconds (it will not ignite creatures that are in water or rain).
+
+- Recipe: Fire Charge (top-right), Fire Charge (center), Stick (bottom-left).
+
+Salt Chipper
+
+- Ability: it is also a pickaxe. It mines faster than iron and slower than diamond, and it loses 1 durability per block mined in survival. Every 3rd hit on the same creature applies Wither I for 5 seconds.
+
+- Recipe: Quartz x3 (top row), Stick (center), Bamboo (bottom-middle).
+
+Acid Edge
+
+- Ability: it is also an axe. It chops wood at roughly diamond-axe speed and loses 1 durability per block chopped in survival. Every 3rd hit on the same creature applies Weakness I for 5 seconds.
+
+- Recipe: Slimeball (top-left), Emerald (top-middle), Emerald (middle-left), Stick (center), Stick (bottom-middle).
+
+Mint Mallet
+
+- Ability: every hit applies Slowness I for 4 seconds. This effect is temporary and will change in a future update.
+
+- Recipe: Blue Ice (top-middle), Twisting Vines (center), Twisting Vines (bottom-middle).
+
+Nail Scimitar
+
+- Ability: land 5 hits on the same creature within 3 seconds and the 5th hit applies Wither I (bleeding) for 3 seconds and Weakness I for 5 seconds.
+
+- Recipe: Bone (top-right), Gold Nugget (middle-left), Bone (center), Stick (bottom-left), Gold Nugget (bottom-middle).
+
+Mantis Blade
+
+- Ability: none. It is a plain, high-damage blade with low durability.
+
+- Recipe: Sugar Cane (top-middle), Turtle Scute (center), Stick (bottom-middle).
+
+Beta stats (they may change): total damage 4 / 6 / 7 / 5 / 7 / 5 / 6 / 7 and durability 300 / 400 / 400 / 350 / 400 / 350 / 350 / 208, in the order listed above.
+
+Installation
+
+- Download the .mcaddon file and open it (on Windows, double-click it). Minecraft imports the behavior pack and the resource pack automatically.
+
+- Create or edit a world and activate Grounded Weapons for Minecraft [BP]. The resource pack comes with it.
+
+- Find the weapons in the creative inventory, Equipment tab, in the Grounded Weapons group, or craft them. You can also use /give @s dfox:wolf_fangs, dfox:flower_scythe, dfox:burning_katana or dfox:salt_chipper.
+
+Compatibility
+
+- Tested on Minecraft Bedrock Edition 26.63 on Windows, single-player.
+
+- Experimental toggles: Not required
+
+- Not tested yet: multiplayer, servers, Realms, consoles and mobile.
+
+- It does not replace any vanilla files.
+
+Known limitations (beta)
+
+- Item names and descriptions are currently in Spanish only. English localization is planned.
+
+- Weapon descriptions appear once the item is in your inventory (not in the creative menu list).
+
+- The hold poses were adjusted for the default player model and may look different with add-ons that replace the player model.
+
+- Balance values are provisional.
+
+Feedback
+
+Please report bugs and ideas in the comments. If something does not work, include your Minecraft version and the content log text.
+
+Espanol:
+
+Un add-on para Minecraft Bedrock Edition que anade cuatro armas fabricables inspiradas en Grounded. Cada arma tiene su propia habilidad al golpear, una pose personalizada en primera y tercer

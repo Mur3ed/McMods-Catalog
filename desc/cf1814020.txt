@@ -1,0 +1,29 @@
+Advance Veinminer - Addon
+
+Advance Veinminer lets any pickaxe clear a whole ore vein or amethyst cluster group with a single break. Sneak + right-click your pickaxe to open the menu and set collect-to-inventory, pickaxe protection and max blocks.
+
+It works with Fortune, Silk Touch and Unbreaking, and each extra block costs a little durability, so your pickaxe stops safely when it breaks. An action bar message shows how many blocks you mined.
+
+Features
+
+- Vein Miner: Break one ore with any pickaxe and the whole connected vein breaks with it, including diagonals, up to your max block limit.
+
+- Amethyst Clusters: Break one cluster or bud and every cluster and bud around it in the geode is harvested. Amethyst blocks and budding amethyst stay in place so the geode keeps growing.
+
+- 22 and 33 Holes: Dig a 22 or 33 hole in the face you're mining, with protected blocks like bedrock, spawners and containers skipped.
+
+- Survival Friendly: Fortune, Silk Touch and Unbreaking apply to every block. Each extra block costs durability, and pickaxe tiers are respected.
+
+- Collect to Inventory: Drops and XP go straight to you, so nothing is left on the ground.
+
+- Settings Menu: Sneak + right-click a pickaxe to open the menu. It has toggles for each mode and for Collect to Inventory and Protect Pickaxe, plus a max blocks slider from 8 to 128. Settings are saved per player.
+
+How to install
+
+- Download the .mcaddon file.
+
+- Open it, and Minecraft will import it.
+
+- Edit your world, go to Behavior Packs, and activate Advance Veinminer - Addon.
+
+- Hold a pickaxe, sneak, and break an ore.

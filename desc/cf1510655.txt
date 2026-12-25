@@ -1,0 +1,57 @@
+FAIR WARNING BEFORE YOU START:
+
+This may affect your survival, this add-on works as a duplicator. Valuable blocks can be duplicated using Fortune.
+
+If you're looking for a balanced experience, this is not for you but if you just want to have fun, feel free to use this thing.
+
+---
+
+HOW IT WORKS:
+
+Fortune Extender listens for every block you break.
+
+If your tool has Fortune and no Silk Touch, it rolls a bonus drop based on the enchantment level:
+
+Fortune I = 67% for +0, 33% for +1 drop.
+
+Fortune II = 50% for +0, 25% for +1, 25% for +2 drops.
+
+Fortune III = 40% for +0, 20% for +1, 20% for +2, 20% for +3 drops.
+
+This works for all tools that are enchanted with Fortune.
+
+Vanilla Fortune blocks (ores, glowstone, etc.) are untouched to prevent conflict.
+
+---
+
+Compatibility:
+
+Blocks from other add-ons are automatically supported as long as they use standard block tags (stone, wood, dirt, plant, minecraft:is_pickaxe_item_destructible, etc.). No configuration needed from other developers.
+
+Perfect combo with my other add-on Hold To Enchant Auto enchant any tools you're holding.
+
+This add-on doesn't disable achievements!
+
+---
+
+Configuration:
+
+Type /fe:on in chat to toggle on/off the script globally (Operator only).
+
+Status feedback appears as a broadcast when toggled.
+
+---
+
+Requirements:
+
+- Minecraft Bedrock 1.21.90+
+
+---
+
+How To Install?
+
+1. Download the behavior pack (.mcpack)
+
+2. Import to Minecraft
+
+3. Activate it in your world.

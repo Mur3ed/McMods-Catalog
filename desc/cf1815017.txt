@@ -1,0 +1,61 @@
+TC Mob Indicator
+
+See how much health a mob has without aiming at it. The information sits right on the mob's own name plate, the way Minecraft already shows names, so it feels native and stays readable in a fight.
+
+By default you see a heart with the numbers, for example 12/20. Mobs with absorption show the extra health as +8, and mobs with potion effects show small vanilla effect icons under the numbers. A charged Creeper gets a cyan dot, a raid captain a purple dot, a baby a yellow one, your tamed pet a green one and a leashed mob a grey one colour tells you the state, so no extra words clutter the screen. Bosses get a short [Boss] label, and a mob that is coming for you gets !!!.
+
+Mob names are hidden by default to keep things clean. If you prefer names, turn them back on in the menu.
+
+- Note: Achievement friendly on Minecraft Bedrock, a few versions will not work.
+
+Settings
+
+Anyone with operator permissions can run /tc:mobindicator to open the settings menu. Settings are saved for the world, and each player can also pick English or Vietnamese.
+
+- General turn indicators on or off, how far away they show, how often they refresh.
+
+- Info lines pick exactly what appears: name, heart, numbers, state dots, effect icons, absorption, distance, hunting warning.
+
+- Health display numbers (12/20), percentage (60%), or a row of hearts (5 or 10).
+
+- Filters hostile, passive, players, bosses, only mobs hunting a player, hide behind blocks, hide at full health, hide while everyone nearby sneaks.
+
+- Effects how many icons to show, whether to show the level, whether to show the seconds left.
+
+- Advanced rebuild all labels, clean them up, or remove them before uninstalling.
+
+A note before you install
+
+This addon makes name plates permanent by adjusting 89 of Minecraft's own mobs. That is the only way to keep a name plate visible when you are not aiming at a mob; the mobs themselves are otherwise untouched same health, same behaviour, same drops.
+
+The catch: because those 89 mobs are adjusted, this addon wins over any other pack that also changes the same mobs. If you use one, you have two options: keep this addon and drop the conflicting pack, or turn off the behavior pack and keep the resource pack (you still get the icons, but name plates go back to showing only when you aim).
+
+Before you remove the addon, open Advanced and choose Remove all labels before uninstalling. That puts every original name back where it belongs.
+
+Installation
+
+- Import the .mcaddon and activate both packs.
+
+- Run /tc:mobindicator as an operator.
+
+- Adjust the settings to taste the defaults already look good.
+
+Good to know
+
+- No floating text, no extra entities, no model health bars: everything is written on the normal name plate.
+
+- Nothing here needs experiments or Beta APIs.
+
+- Armor is not shown, because Minecraft does not let addons read the armor a mob is wearing.
+
+- Do not run this together with another addon that redraws the same icon page, or one of them will replace the other's icons.
+
+Support
+
+- Ko-fi: https://ko-fi.com/toancao
+
+- YouTube: https://www.youtube.com/@toancaomc
+
+- Discord: https://discord.gg/WP75Uxbsrq
+
+- CurseForge: https://www.curseforge.com/members/toancao/projects

@@ -1,0 +1,49 @@
+RB AI Players
+
+Add AI companions to your Minecraft Bedrock world. Invite your favorite helpers who follow you, fight beside you, gather resources, craft, smelt, farm, sleep, store items in chests, and share what they find, all without you micromanaging them.
+
+Overview
+
+RB AI Players adds companions that look and behave like real players. Invite them from an in-game menu, and they follow you, fight beside you, gather, craft, farm and manage their own inventory.
+
+Preview
+
+Features
+
+Companions look and behave like real players: they have an inventory, hunger, health, worn armor, a held tool, and animations such as sneaking, sprinting, using items, drawing a bow, and sleeping.
+
+- Follow and guard. They stay with you, path around obstacles, take detours around ravines and hills, and can ride your boat. A companion defends you when you are attacked.
+
+- Combat. They fight hostile mobs with melee, bows, and shields. They back away from creepers, kite with a bow, stage against groups, and pillar up to fight outnumbered when it is safe. They flee at low health and heal with food or healing items.
+
+- Gathering. They chop logs (and replant saplings, picking up the dropped ones), mine stone and ore, strip mine, fish, and hunt animals for food. They also harvest mature crops, ripe melons, and sweet berries, and till dirt beside water to plant seeds when food is short.
+
+- Exploring. With nothing else to do, a companion wanders to new areas to look for logs, stone, ore, or animals it needs. It stays within a limited range of you (or of where it started, with follow off), avoids night and low health, and bridges, digs, or tunnels past terrain that blocks the way.
+
+- Crafting and smelting. They place a crafting table when needed, craft tools, armor, torches, chests, and beds, and cook or smelt at a furnace. They pick up a dropped table or furnace afterwards.
+
+- Survival instincts. They eat when hungry, equip the best armor, merge worn duplicate gear, place torches in the dark, escape pits and hazards (lava, fire, powder snow, water), and keep health regenerating. They use a water bucket to break a fall and refill it from a safe water source. They open doors and close them behind themselves, and pick up dropped items as they go.
+
+- Armor on the move. They swap in better armor even while fleeing or heading back to recover their items.
+
+- Day and night. At night they sleep in a bed (and hunt sheep for wool to make one), or dig in and build a shelter if no bed is available. If you are sleeping nearby, a following or guarding companion will join you in a bed and get up when you do.
+
+- Inventory care. They keep what is useful, drop junk, sort stacks, and deposit surplus in chests. If they are full with no chest available, they throw away snowballs and eggs and drop stacks they have no use for.
+
+- Sharing. They hand over spare items to nearby players and other AI players by tossing them. Ores and gems (coal, raw iron, copper, gold, redstone, lapis, diamonds, emeralds) go to whoever is short of them, and companions keep a reserve for their own crafting and smelting.
+
+- Death and respawn. If a companion dies, it respawns after a few seconds and can walk back to its death spot to recover items. Inventory is saved automatically, and follow and guard settings are kept through death and respawn.
+
+- Chat reports. Companions tell you what they are doing or why they are stuck, such as inventory full or no tools. Operators can turn these on or off from the menu's Admin screen (or see Admin commands).
+
+- RB Guide Book support. If the separate RB Guide Book add-on (CurseForge, MCPEDL) is installed, the RB AI Players guide pages also appear in its book, together with a setting to only use marked chests.
+
+Quick start
+
+You only need one command: /rb_aip:menu.
+
+- Create or open a world and add the RB AI Players behavior pack and resource pack.
+
+- Load the world. Cheats are not required.
+
+- Type /rb_aip:menu in chat and send it. The menu opens as soon as chat closes.

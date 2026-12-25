@@ -1,0 +1,63 @@
+English
+
+Authors and creators: NexaryX - Anto - Val
+
+UMBRAL is an administration add-on, not a survival item. Build a cinematic black hole event with a growing omen, silence before rupture, and a collapse that can leave a crater and obsidian spires.
+
+- Rehearsal: preview your settings without breaking blocks or pulling entities.
+
+- Visual event: start or schedule a longer spectacle without terrain damage or attraction.
+
+- Live launch: use your chosen gravity, excavation, effects and aftermath settings. Confirm before launching or scheduling.
+
+You choose the destruction limit. In Settings Terrain, set the excavation radius, height, depth and when digging begins, or turn off terrain deformation entirely. Materials and Remains controls what can break and what is left behind. Gravity settings control what gets pulled in. Changes to terrain are permanent; use a copy of your world.
+
+The menu has a skippable welcome, a guide, individual option help, presets, five named configuration slots, scheduling and performance readings.
+
+Installation and commands
+
+Import the .mcaddon and activate both packs. Do not mix it with older UMBRAL versions or the friends-only beta. Enable commands and run these as an operator while the target player is online:
+
+- /tag @s add umbral_admin grant access to yourself.
+
+- /tag "Player Name" add umbral_admin grant access to another player.
+
+- /tag "Player Name" remove umbral_admin (or /tag @s remove umbral_admin) revoke access. Review existing scheduled events separately.
+
+- /function umbral/abrir or /scriptevent umbral:abrir open the menu as a tagged player.
+
+With a free inventory slot, the core is given automatically only to tagged players. Operator status alone does not grant access. The core has no survival recipe. Use the core to open the menu, select a mode, then aim and use it again. Sneak while using it to cancel targeting, or select Collapse now to close a running event.
+
+This beta is primarily in Spanish. English support is planned for the final release.
+
+Use and modify UMBRAL freely in your private worlds. The limit is your imagination, and you do not have to promote it. Keep modified copies private; do not publish or redistribute them. For a private update or a feature tailored to your world, contact NexaryX.
+
+Espanol
+
+Autores y creadores: NexaryX - Anto - Val
+
+UMBRAL es un addon de administracion, no un objeto de supervivencia. Crea un agujero negro cinematografico con un presagio que va creciendo, un silencio antes de la ruptura y un colapso que puede dejar un crater y picos de obsidiana.
+
+- Ensayo: prueba tus ajustes sin romper bloques ni atraer entidades.
+
+- Evento visual: inicia o programa un espectaculo largo sin destruccion ni atraccion.
+
+- Lanzamiento real: usa tus ajustes de gravedad, excavacion, efectos y restos. Confirma antes de lanzar o programar.
+
+Tu pones el limite de destruccion. En Configuracion Terreno puedes ajustar el radio, la altura, la profundidad y cuando empieza la excavacion, o apagar por completo la deformacion. Materiales y restos decide que bloques pueden romperse y que queda al final. Gravedad y orbita decide que atrae el agujero negro. Los cambios al terreno no se pueden deshacer: usa una copia del mundo.
+
+El menu incluye bienvenida saltable, guia, ayuda para cada opcion, presets, cinco ranuras con nombre, programacion y mediciones de rendimiento.
+
+Instalacion y comandos
+
+Importa el .mcaddon y activa ambos paquetes. No lo mezcles con otras versiones de UMBRAL ni con la beta de amigos. Habilita los comandos y ejecutalos como operador con el jugador conectado:
+
+- /tag @s add umbral_admin darte acceso.
+
+- /tag "Nombre del jugador" add umbral_admin dar acceso a otra persona.
+
+- /tag "Nombre del jugador" remove umbral_admin (o /tag @s remove umbral_admin) retirar acceso. Revisa aparte los eventos ya programados.
+
+- /function umbral/abrir o /scriptevent umbral:abrir abrir el menu si tienes la etiqueta.
+
+Con un hueco libre, el nucleo llega automaticamente solo a quien tenga

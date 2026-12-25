@@ -1,0 +1,55 @@
+Leyline-HUD: Quantum Optics (Core Combat Radar Pro)
+
+NO EXPERIMENTAL TOGGLES REQUIRED! Works 100% out-of-the-box on existing survival worlds, Realms, and multiplayer serverspreserving achievements and offering seamless compatibility with other addons!
+
+Bi-Track 2D & 3D Healthbars Custom HUD Workshop Addon Entity Support Tactical Goggles & Bio-Purification (MCBE 1.21.40 1.26.70+)
+
+Leyline-HUD is a high-concurrency tactical combat HUD, customizable healthbar engine, and hardware-driven survival suite for Minecraft Bedrock Edition (1.21.40 1.26.70+). Engineered with zero-GC tick loops and dirty-packet caching, it runs smoothly on single-player worlds and 1000+ player servers without TPS drops.
+
+Core Combat & Survival Features
+
+- Bi-Track 2D & 3D Healthbars + Priority Re-Sorting (HUD-01) Displays crisp 2D group healthbars and floating 3D entity tags with live directional arrows ( 4m), proximity radar culling, and automatic threat-priority re-sorting during multi-mob ambushes.
+
+- Zero-Config 3rd-Party Addon Entity Support (HUD-02) Automatically detects custom mobs and bosses from any third-party Addon (e.g., Royal King, custom dragons, mechs) with exact max HP scaling and anti-overlap 3D bar stackingzero manual config files needed!
+
+- Tactical Goggles: Low-Durability Alerts, Anti-Break Protection & Night Vision (HUD-03) Issues low-durability warnings (<20), safely ejects broken Goggles and batteries into your inventory instead of destroying them, and maintains emergency Tactical Night Vision in dark caves.
+
+- Bio-Purification & Quantum Overdraft Matrix (HUD-04) Automatically purges Hunger and toxin debuffs from Husk ambushes or emergency Rotten Flesh consumptioneven drawing from bio-serum/durability via the Quantum Overload Matrix when battery power hits zero!
+
+- Portable Charging Dock & Hotbar Chip Swapping (HUD-05) Swap tactical chips directly from your hotbar for instant HUD module activation, and recharge depleted batteries in the Energy Core Charging Dock.
+
+- Custom HUD Workshop & 2D/3D Theme Studio (HUD-06) Switch between 2D, 3D, or Hybrid modes via the Quantum Optics Terminal, browse built-in theme presets, or customize bar brackets, block glyphs, and color codes into personal slots.
+
+Live Combat Showcase: Style Suits in Action
+
+- Modern Firearms Space Blackout () (HUD-THEME-01) Multi-shot crossbow ambush with proximity radar culling, shield-break damage numbers, and clean blackout bar termination.
+
+- Dark Souls Boss Bar () (HUD-THEME-02) Wide 3D floating dark-fantasy boss bar synced frame-for-frame with the Ender Dragon encounter.
+
+- Battle Power Scale () (HUD-THEME-03) High-contrast critical-red warning thresholds tested head-to-head against a 500 HP Warden in the Deep Dark.
+
+- Warped Forest Bi-Track Teleport Tracking (HUD-THEME-04) Simultaneous 2D + 3D tracking following an Enderman across rapid teleportations with zero tag desync.
+
+Built-in HUD Themes & 10 Genre Style Suits
+
+Every player gets 3 Quick Slots (#1#3) with independent 2D & 3D canvases (up to 6 custom presets saved simultaneously, blind-cycled via the Quantum Anchor!). Choose from 3 Default Built-in Themes or 10 One-Click Genre Style Suits inside the Photon Studio:
+
+Format Legend: Style Suit Name (Full / Empty Glyphs 3D Border Frame) Visual Inspiration
+
+- Default 1 Nexus Theme ( / Core Default): Warm golden-amber leyline telemetry.
+
+- Default 2 Polaris Theme ( / Core Default): High-contrast quantum cyan optics.
+
+- Default 3 Minimal Theme ( / Core Default): Clean monochrome tactical layout.
+
+- Suit 01 Anime Ki Scouter ( / MOB ): High-energy power level scouter.
+
+- Suit 02 Pirate Bounty Wanted ( / MOB ): Crimson & gold pirate bounty poster.
+
+- Suit 03 Tokusatsu Ranger Visor ( / [ MOB ] ): Neon cyan & emerald hero visor HUD.
+
+- Suit 04 Tactical FPS Transparent ( / (Space) [ MOB ]): Modern firearm rail with Space-Blanking empty bars.
+
+- Suit 05 Ninja Chakra Bar ( / MOB ): Sharp diamond chakra gauge.
+
+- Suit 06 Breath & Slayer Blade ( / MOB ): Slanted blade-slash e

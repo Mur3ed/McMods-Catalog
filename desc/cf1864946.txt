@@ -1,0 +1,93 @@
+# Mob Loot Bags
+
+Turn every dungeon raid, night hunt, and boss fight into a treasure hunt! **Mob Loot Bags** adds 5 collectible tiers of Loot Bags that drop from hostile mobs, elites, and bosses across your survival worldbursting open with curated ores, enchanted gear, potions, golden apples, and endgame artifacts.
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+` (`26.60` / `26.63`+ compatible)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported (per-player stats & personal opening preferences)
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **5 Collectible Bag Tiers:** Hunt for **Common**, **Uncommon**, **Rare**, **Epic**, and **Legendary** Loot Bagseach with its own curated survival reward pool, bonus experience orbs, celebration particles, and sound effects.
+
+- **Boss & Elite Guarantees:**
+
+- **Standard Hostile Mobs** (Zombies, Skeletons, Creepers, Spiders, Endermen, Blazes, Piglins, etc.): **12% base drop chance** (**15%** on player or tamed-pet kills).
+
+- **Elite Mobs** (Wither Skeletons, Evokers, Ravagers, Piglin Brutes, Shulkers, Breezes): **28%45% drop chance** skewed toward Uncommon, Rare, and Epic bags.
+
+- **Bosses (100% Guaranteed Drops):**
+
+- **Elder Guardian:** 1x Epic Loot Bag (+ 50% chance for a bonus Rare Loot Bag)
+
+- **Warden:** 1x Legendary Loot Bag
+
+- **Wither:** 1x Legendary Loot Bag (+ 75% chance for a bonus Epic Loot Bag)
+
+- **Ender Dragon:** 1x Legendary Loot Bag + 1x Epic Loot Bag
+
+- **4-to-1 Tier Upgrading:** Never let lower-tier bags pile up! Combine **4 bags of any tier** in a 22 crafting grid to upgrade them into the next tier all the way up to **Legendary**.
+
+- **Loot Bag Almanac & Preferences:** **Sneak + Use** any Loot Bag to open your personal Almanac without consuming the bagview your lifetime opened counts, last Rare+ pull, drop-rate guide, and toggle **ActionBar summaries**, **Chat loot logs**, **Particles & Sounds**, or **Multi-Open Mode** (open up to 5 bags at once).
+
+- **Inventory-Safe Delivery:** If your inventory is full when opening a bag, any overflow items drop cleanly at your feet so nothing is ever lost.
+
+---
+
+## How to Use / Controls
+
+| Action | Result |
+
+| :--- | :--- |
+
+| **Use** (Right-Click / Tap) | Opens 1 Loot Bag (or up to 5 if **Multi-Open** is enabled) and grants rewards + XP orbs |
+
+| **Sneak + Use** | Opens the **Loot Bag Almanac** (stats, drop guide, and personal preferences) without consuming a bag |
+
+---
+
+## Bag Tiers & Crafting Recipes
+
+| Tier | Rolls per Bag | Highlight Rewards |
+
+| :--- | :---: | :--- |
+
+| **Common** | 23 | Coal, Raw Iron, Copper Ingots, Bread, Cooked Beef, Arrows, Torches, Iron Tools |
+
+| **Uncommon** | 23 | Iron & Gold Ingots, Redstone, Lapis, Ender Pearls, Golden Carrots, Enchanted Iron Gear |
+
+| **Rare** | 34 | Diamonds, Emeralds, Blaze Rods, Ghast Tears, Golden Apples, Enchanted Diamond Gear & Books |
+
+| **Epic** | 34 | Ancient Debris, Netherite Scrap, Totem of Undying, Shulker Shells, Mending Books & Gear |
+
+| **Legendary** | 45 | Netherite Ingots, Enchanted Golden Apples, Nether Star, Elytra, Beacon, Trident, Netherite Gear |
+
+You can craft a starter **Common Loot Bag** using String, Leather, and Copper, or upgrade 4 lower-tier bags into 1 higher-tier bag in a 22 pattern:
+
+![Mob Loot Bags Crafting Recipes](recipes_preview/recipes_grid.png)
+
+---
+
+## Installation
+
+1. Download **`mob-loot-bags.mcaddon`**.
+
+2. Open the `.mcaddon` file with Minecraft Bedrock Edition (Windows, Android, or iOS) to automatically import both packs.
+
+3. Create a new world or edit an existing world under **Settings Add-Ons**.
+
+4. Activate **Mob Loot Bags BP** under Behavior Packs and **Mob Loot Bags RP** under Resource Packs.
+
+5. Make sure **Experiments** remain **OFF**no experimental toggles are needed, and achievements stay enabled!
+
+---
+
+## Compatibility & FAQ
+
+- **Are achievements still enabled?** Yes! Mob Loot Bags uses zero experimental toggles and works in pure Survi

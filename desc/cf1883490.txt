@@ -1,0 +1,181 @@
+Letter Survival
+
+Your blocks. Your letter. Your survival.
+
+Letter Survival is an automatic survival minigame for Minecraft Bedrock Edition. A random letter is selected, and you must find a block whose name contains at least one word starting with that letter.
+
+When the countdown reaches zero, all unsafe blocks in the play area begin disappearing!
+
+Features
+
+Smart Letter Selection
+
+The add-on analyzes your surroundings before choosing a letter:
+
+- Blocks around you.
+
+- Items in your inventory.
+
+- Nearby dropped items.
+
+- Nearby creatures and their possible drops.
+
+- Blocks you can realistically obtain or craft.
+
+If the analysis fails, the system falls back to a random valid letter.
+
+Automatic Gameplay
+
+- No commands or manually prepared arenas required.
+
+- 1-minute initial preparation delay.
+
+- 2-second letter roulette.
+
+- 20-second survival countdown.
+
+- GONE! event when time runs out.
+
+- Unsafe blocks disappear gradually from top to bottom.
+
+- Blocks are restored automatically from bottom to top.
+
+- 2-minute cooldown before the next round.
+
+Letter Matching System
+
+A block is considered safe if at least one word in its identifier starts with the selected letter.
+
+Examples:
+
+- T = Crafting Table
+
+- C = Crafting Table
+
+- F = Furnace
+
+- S = Stone
+
+Multiplayer Support
+
+- All participating players receive the same letter.
+
+- Each player gets a 2424 play area.
+
+- Overlapping areas are processed only once.
+
+- New players join the next round.
+
+- Death and respawning do not stop the game.
+
+- Server-side timing keeps rounds synchronized.
+
+World Protection
+
+- Important blocks such as chests, barrels, signs and spawners are protected.
+
+- Player builds are never overwritten during restoration.
+
+- Certain attached blocks are tracked and restored if necessary.
+
+- Dropped items from affected attached blocks can be cleaned up safely.
+
+- Unloaded chunks receive one restoration retry.
+
+Sound Effects
+
+Includes sound feedback for:
+
+- Letter roulette.
+
+- Final letter selection.
+
+- Countdown beeps at 3, 2 and 1.
+
+- GONE! event.
+
+- Block restoration.
+
+Persistent Timers
+
+Initial delays and cooldown timers are saved in the world. Leaving and rejoining does not reset these waiting periods.
+
+Installation
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft Bedrock Edition.
+
+- Activate both Letter Survival Behavior Pack and Resource Pack.
+
+- Join the world and start moving!
+
+No experimental toggles or commands are required.
+
+Compatibility
+
+- Minecraft Bedrock Edition
+
+- Minimum version: 1.21.70
+
+- Behavior Pack + Resource Pack
+
+- Script API: @minecraft/server 1.17.0
+
+Known Limitations
+
+- Block entity data, such as chest contents and sign text, cannot be restored by the stable API. These blocks are skipped.
+
+- If the world closes during block removal or restoration, already removed blocks may not be restored.
+
+- Some gravity blocks may leave an unrestored position.
+
+Created by wiraSAKA
+
+Have fun, survive the letters, and protect your ground!
+
+SCREENSHOTS :
+
+undefined
+
+Letter Survival Changelog
+
+v1.1.3 Hotfix
+
+- Fixed the explosion sound spamming and blocks not disappearing after GONE!.
+
+- Fixed fast block removal crashing on the Element Constructor block name.
+
+- Errors are now shown in chat.
+
+v1.1.2 Bug Fix Update
+
+Block Removal
+
+- Fixed unsafe blocks staying after GONE! if fast removal failed.
+
+- Added a second check on every layer to remove leftover unsafe blocks.
+
+- Added a backup removal method if the area can't be saved.
+
+Liquids
+
+- Water and lava now disappear unless they are safe for the letter.
+
+- Added an invisible barrier wall to stop outside liquids from flowing back in.
+
+- Flowing water and lava now count as Water and Lava for letter matching.
+
+v1.1.1 Gameplay Update
+
+- Increased the active gameplay area from 1616 to 2424 blocks.
+
+- Expanded the challenge area to prevent players from easily avoiding the survival mechanics.
+
+v1.1.0 Major Update
+
+Performance Optimization
+
+- Improved block removal and restoration performance.
+
+- Optimized pro

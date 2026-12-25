@@ -1,0 +1,37 @@
+Tired of your enchanted items wearing out? "Better Mending" enhances how the Mending enchantment works in Minecraft Bedrock. With "Better Mending," you can use your experience levels to repair your enchanted tools and armor more efficiently. Simply interact with the enchanted item and watch as your XP transforms into durability for your favorite items.
+
+Inspired by the Java mod "Better Than Mending"
+
+How It Works
+
+Interacting with the Item:
+
+- To repair an enchanted item with Mending, simply interact with it while you are sneaking.
+
+- Upon interaction, your experience levels will be used to restore the item's durability.
+
+Using Experience:
+
+- Each 1 experience point will be converted into 2 durability points for the item.
+
+- The process will continue until the item is fully repaired or your experience levels are depleted.
+
+Customize the Addon Settings:
+
+- A new command was added to change the maximum amount of XP that can be used to repair an item with a single interaction or click. The default setting is 24 and you need admin permission to use the command.
+
+- Command: /better_mending:bmconfig or /bmconfig
+
+- If the command doesn't work for you, use the ScriptEvent: /scriptevent better_mending:bmconfig
+
+Requirements
+
+- Mending Enchantment: Ensure the item has the Mending enchantment.
+
+- Experience Levels: You will need available experience levels to repair the item.
+
+Compatibility
+
+"Better Mending" is compatible with all tools and armor that can receive the Mending enchantment.
+
+Video Showcase

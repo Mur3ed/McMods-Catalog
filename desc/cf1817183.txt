@@ -1,0 +1,59 @@
+Animes Waifus do Trovao (v3)
+
+DESTAQUES
+
+- Nao remove as conquistas: jogue no seu mundo Survival normalmente mantendo suas conquistas ativas.
+
+Add-on de companheiras para Minecraft Bedrock (1.21.60+) focado em Himejima Akeno, Lucoa (Quetzalcoatl) e Kanna Kamui, com combate corpo a corpo e a distancia, inventario compartilhado, carregador de chunk individual e Menu do Lider.
+
+--- PERSONAGENS E HABILIDADES ---
+
+Lucoa - Quetzalcoatl (ac:lucoa) | 400 de vida
+
+- Doma: Papoula, Dente-de-leao, Peonia/Girassol, Biscoito, Maca ou Bagas Doces.
+
+- Combate: De 1 a 10 blocos usa ataque normal com espada de ouro; de 10 a 20 blocos (e contra Ghasts ate 36 blocos) dispara pela boca uma bola de fogo rosa guiada (ac:lucoa_fireball) com animacao de ataque e rastro de particulas.
+
+Himejima Akeno (ac:akeno) | 100 de vida
+
+- Doma: Os mesmos itens da Lucoa.
+
+- Combate: Equipada com espada de ouro e configuracao de ataque corpo a corpo igual a da Lucoa, alem de disparar bola de fogo rosa guiada contra Ghasts no ar.
+
+Kanna Kamui (ac:kanna) | 5 de vida
+
+- Doma: Biscoito, Maca ou Bolo.
+
+- Montaria no ombro: Quando estiver sentada, sobe no ombro do dono ao se aproximar.
+
+- Bau compartilhado (120 espacos): Todas as suas Kannas domadas dividem o mesmo inventario persistente (sincronizado ao abrir, mover itens ou coletar drops no chao a ate 1,8 bloco). Ao morrer, preserva os itens no cofre e solta a Alma de Kanna.
+
+--- ITENS E RECEITAS (BANCADA DE TRABALHO) ---
+
+Invocar Akeno: 5 Papoulas em cruz.
+
+Invocar Lucoa: 4 Fatias de Melancia em volta de 1 Melancia Reluzente.
+
+Invocar Kanna: 4 Quartzos em volta de 1 Peonia.
+
+Menu do Lider: 3 Lapis-Lazuli + 2 Gravetos + 1 Po de Pedra Luminosa.
+
+Espelho: 4 Obsidianas nos cantos + 4 Vidros Tingidos de Roxo + 1 Pedra Luminosa no centro (usado com as Almas para reviver companheiras caidas).
+
+Prisma de Ataque: 4 Pos de Blaze em volta de 1 Diamante.
+
+Prisma de Vida: 4 Papoulas em volta de 1 Diamante.
+
+Bola de Fogo Rosa (ac:lucoa_fireball_item): Item exclusivo do criativo/comandos para o jogador disparar bolas de fogo rosa manualmente.
+
+--- SISTEMAS DO ADD-ON ---
+
+Menu do Lider: Mostra status, coordenadas e distancia de cada companheira, permite teleportar, sentar/levantar, alternar modo Neutro/Passivo, dar ordens em grupo, ativar/desativar particulas de buff e escolher o idioma (PT, EN, ES, JP).
+
+Buffs de Progresso: Conforme o jogador coleta e doma as personagens (5% a 100%), recebe Resistencia, Forca e Regeneracao enquanto elas estiverem ativas em modo neutro.
+
+Carregador Individual de Chunks: Cada Akeno, Lucoa e Kanna domada mantem uma tickingarea de 16x16 blocos ativa ao seu redor (respeitando o limite de 10 areas do mundo), permitindo teleporte a distancia e processamento continuo na chunk dela.
+
+Subpacks: Spawn characters (spawn natural no mundo) e No spawn characters (apenas por crafting/invocacao).
+
+Creditos: Wd2002pr e Xione (skin/base).

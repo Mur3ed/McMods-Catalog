@@ -1,0 +1,36 @@
+What it does
+SepWorks Auto Harvest turns a waterlogged chest into an automatic farming station. Place a chest, fill it with water, put a hoe in its first slot, and run one command while standing on the chest from then on, every fully grown crop on farmland within 5 blocks is harvested automatically, the produce is stored in the chest, and the crop is replanted at growth stage 0 so it keeps growing. No redstone, no hoppers and no manual replanting needed.
+
+Features
+
+- Automatic harvesting and replanting for wheat, carrots, potatoes, beetroot, pitcher plants, torchflowers and sweet berries.
+
+- Harvest radius of 5 blocks around the chest station.
+
+- The hoe in the chest loses durability with each harvest and is removed when it breaks, so the station stops cleanly instead of running forever.
+
+- Works in the Overworld, the Nether and the End.
+
+- Behaviour pack only no resource pack needed.
+
+- No Beta APIs, experimental gameplay or cheats required, and achievements stay enabled.
+
+How to use
+
+- Place a chest on your farm and waterlog it (place water in the same block as the chest).
+
+- Put a hoe in the first slot of the chest.
+
+- Stand on the chest and run the command /sepworks:autoharvest you will see a confirmation message when the station is active.
+
+- Fully grown crops within 5 blocks are harvested into the chest and replanted automatically, every 2 seconds.
+
+- To stop a station, take the hoe out of the chest or break the chest.
+
+Compatibility
+
+- Works on Minecraft Bedrock 26.50 and 26.40.
+
+- No Beta APIs, experimental gameplay or cheats required.
+
+- Behaviour pack only; works alongside your favourite addons.

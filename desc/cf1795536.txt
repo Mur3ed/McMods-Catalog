@@ -1,0 +1,47 @@
+Ranks & Moderation
+
+Manage player ranks, bans, timed timeouts, and AFK status through a simple in-game Minecraft menu.
+
+Owner Setup (World / Realm Owners)
+
+Get the Menu Clock
+
+/give @s clock
+
+Grant Yourself Owner Permissions
+
+/tag YourName add owner
+
+Opening the Menu
+
+Right-click the clock to open the menu.
+
+Alternatively, type !menu in chat.
+
+Owner Permissions
+
+Owners have full access to all moderation features.
+
+Available Features
+
+Ban Players
+
+View Ban List & Unban Players
+
+Issue Timed Timeouts
+
+View Active Timeouts
+
+Set Player Ranks
+
+Manage AFK Status
+
+Non-Owner Permissions
+
+Non-owners can open the menu using the clock or !menu, but only have access to AFK management.
+
+Menu Summary
+
+A simple in-game system for managing player ranks, bans, timeouts, and AFK status.
+
+No Experimental Features Required.

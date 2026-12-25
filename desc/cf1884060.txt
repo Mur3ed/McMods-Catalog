@@ -1,0 +1,81 @@
+Storage Drawers
+
+Storage Drawers brings classic Java-style item drawers to Minecraft Bedrock. Store large amounts of a single item in one place, see what is inside right on the front, and pull or deposit items without even opening a menu.
+
+Drawer Types & Wood Variants
+
+All drawers come in 3 sizes and 12 wood types (Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Bamboo, Crimson, Warped, and Pale Oak):
+
+- 1x1 Drawer 1 slot, holds 32 stacks (2,048 items) by default.
+
+- 1x2 Drawer 2 slots, holds 16 stacks (1,024 items) per slot by default.
+
+- 2x2 Drawer 4 slots, holds 8 stacks (512 items) per slot by default.
+
+Note: Items with a max stack size of 1 (such as tools or armor) hold 1 item per slot.
+
+How to Use Drawers
+
+- Insert 1 item: Right-click (use) the drawer front while holding the item.
+
+- Insert a full stack: Sneak + Right-click while holding the item.
+
+- Take 1 item: Left-click (hit) the drawer compartment.
+
+- Take 1 stack: Sneak + Left-click the drawer compartment.
+
+- Open the Drawer menu: Right-click with an empty hand or a different item.
+
+- The menu shows your stored slot(s) at the top, 4 Upgrade slots, an Input slot on the right (quick-move items in automatically), and a close button in the top-right corner.
+
+- Break a drawer: Breaking a drawer drops all stored items and installed upgrades on the ground.
+
+Drawer Controller
+
+Connect a group of drawers together and manage them from one block.
+
+- Place a Drawer Controller touching your drawers (scans connected drawers up to 12 blocks away).
+
+- Single Right-click (holding an item): Deposits that stack into matching drawers in the network.
+
+- Double Right-click (empty hand or any item): Deposits all matching items from your inventory into your connected drawers.
+
+- Use a Key on the Controller: Locks/unlocks or toggles count numbers across every connected drawer at once.
+
+- Hoppers: Place a Hopper pointing into the top or any side of the Drawer Controller to pipe items directly into matching drawers.
+
+Upgrades & Keys
+
+Craft an Upgrade Template first to craft drawer upgrades:
+
+- Storage Upgrade (I) (2x) Doubles drawer capacity.
+
+- Storage Upgrade (II) (4x) Multiplies capacity by 4x.
+
+- Storage Upgrade (III) (8x) Multiplies capacity by 8x.
+
+- Storage Upgrade (IV) (32x) Multiplies capacity by 32x.
+
+- Storage Downgrade (1 Stack) Limits each slot to 1 stack.
+
+- Void Upgrade Deletes extra items once the drawer is full.
+
+- Illumination Upgrade Makes the displayed item, count, lock, and fill bar glow in the dark.
+
+- Redstone Upgrade Outputs a redstone signal (015) based on how full the drawer is.
+
+- Fill Level Upgrade Shows a fill bar across the drawer front.
+
+- Drawer Key Right-click a drawer to lock it to its current item type (keeps the item locked even when empty).
+
+- Quantify Key Right-click a drawer to show or hide the item count numbers on the corner.
+
+Um Storage Compatibility
+
+This addon works alongside Um Storage:
+
+- Place a Storage Bus from Um Storage facing your Drawer Controller (or any individual drawer).
+
+- Connect the Storage Bus to your Storage Core and Storage Terminal with Network Cables.
+
+- All items stored in your connected drawers will show up in your Storage Terminal with their full counts, and you can deposit, take out, or auto-craft with them directly from the terminal.

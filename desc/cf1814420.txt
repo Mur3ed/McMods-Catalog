@@ -1,0 +1,52 @@
+Die. Reset. Meet your echo.
+
+Every time you die, the world goes back to your last checkpoint, and an echo of you appears. Your echo does everything you did in that life. It walks where you walked, breaks the blocks you broke, places the blocks you placed and hits the mobs you hit.
+
+Die again and you get another echo. They stack up, so after a few deaths you have a whole team of past yous running around with you.
+
+How it works
+
+- When you first join, your checkpoint is set at the world spawn.
+
+- You also get the Echo Book. Use it to open a menu.
+
+- Set checkpoint here saves a new checkpoint where you are standing. This clears your old echoes.
+
+- End echo stops your echos recording. When you die, your echo only does what you did up to that moment.
+
+- When you die, the area around your checkpoint resets and you go back to it. All your echoes start their runs again from the beginning.
+
+- You can have up to 10 echoes. After that, the oldest one disappears.
+
+Tips
+
+- Use your echoes to help you. Let one fight a mob while you do something else.
+
+- Press End echo after you finish something useful, so your echo does the useful part and stops there.
+
+Known limits
+
+- Only the area near your checkpoint resets: 6 blocks around it, 6 up and 2 down. Changes further away stay.
+
+- Echoes dont use items yet.
+
+- Placed blocks like doors and stairs may face the wrong way when an echo places them.
+
+- Echoes and checkpoints are lost if you leave the world.
+
+- Your inventory does not reset when you die.
+
+Install
+
+- Open the .mcaddon file to import it.
+
+- Turn on both the behaviour pack and the resource pack in your world.
+
+- It needs Minecraft Bedrock 1.21.90 or newer.
+
+If you find a bug, please tell me in the comments!
+
+Credits
+
+Created by Roaround.
+https://www.youtube.com/@Roaround

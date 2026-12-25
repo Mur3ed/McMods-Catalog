@@ -1,0 +1,139 @@
+Panzerwaffe
+
+En
+
+The Panzerwaffe add-on introduces tanks from various generations.
+
+Documentation is used at the crafting table to craft and further modify vehicles. It is not consumed when used.
+
+Documentation No... required to craft vehicles of the corresponding generation.
+
+Modernization Documentation upgrades a vehicle to the next generation.
+
+Tank Destroyer Modification converts a tank into a tank destroyer.
+
+Self-Propelled Artillery Modification converts a tank into a self-propelled howitzer.
+
+Documentation can be recycled back into an empty book using a piece of resin (other materials will be lost).
+
+All vehicles are craftable in Survival.
+
+Vehicles can be dismantled into spare parts.
+
+Spare parts can be recycled into raw iron.
+
+Cars vehicles be repainted using a brush.
+
+Armor system: Built-in armor system based on projectile penetration whitelists. If a projectile lacks sufficient penetration, the target vehicle receives no damage. May be incompatible with other addons using similar damage-filtering mechanics.
+
+Ammunition: ammunition is required to fire the main gun. Insert it into the top inventory slot.
+
+Machine guns currently do not require ammunition.
+
+Repairs: all vehicles can be repaired using copper ingots, iron ingots, gold ingots, netherite ingots, netherite scrap, iron nuggets, gold nuggets, or redstone dust.
+
+Repair Kit allows you to repair a vehicle without consuming repair materials.
+
+Technical features:
+
+No modifications to player.json.
+
+No Script API or JavaScript scripts.
+
+Compatible with standard Bedrock gameplay without external script dependencies.
+
+Ru
+
+"Panzerwaffe" .
+
+, .
+
+No...- .
+
+- .
+
+- .
+
+- .
+
+( ).
+
+.
+
+.
+
+.
+
+.
+
+: . , . , .
+
+- .
+
+.
+
+, , , , , , , .
+
+- .
+
+:
+
+player.json.
+
+Script API JavaScript-.
+
+Minecraft Bedrock .
+
+Full list of vehicles/ :
+
+0 1916-17:
+
+...
+
+I 1917-20:
+
+PzIl (fr) - Light tank
+
+II 1920-30:
+
+...
+
+III 1930-37:
+
+PzIIIl (uk) - Light tank
+
+PzIIIm (de) - Medium tank
+
+PzIIIh (fr) - Heavy tank
+
+IV 1938-42:
+
+hPzIVm (de) - Medium Self-propelled howitzer
+
+V 1943-44:
+
+PzVm (us) - Medium tank
+
+VI 1944-45:
+
+...
+
+VII 1945-60:
+
+...
+
+VIII 1960-80:
+
+...
+
+IX 1980-2000:
+
+...
+
+/In development:
+
+PzIVm (de)
+
+JPzIVm (de)
+
+PzIVm (ru)

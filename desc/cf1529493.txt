@@ -1,0 +1,63 @@
+# AmiSpectator
+
+A simple spectator mode similar to other multiplayer video game
+
+## What is this?
+
+**AmiSpectator** is a Minecraft Bedrock addon that lets you silently watch any online player using camera
+
+Perfect for:
+- Content creators who want cinematic shots of their friends playing
+- Server admins keeping an eye on what players are up to
+
+### 6 Camera Perspectives
+
+**Third Person**
+**Close-Up**
+**Far View**
+**Overhead**
+**Left Side**
+**Right Side**
+
+### Live HUD
+
+A subtle action bar shows:
+- Who you're watching
+- How far away they are
+- Which dimension they're in
+- Current camera mode
+
+## How to Use
+
+1. **Get the Spectator Item** `/give @s ender_eye` (You can change this to another item in main.js and spectator.js)
+2. **Hold it** and **right-click / use** to open the menu
+3. **Pick a player** to start watching
+4. Use the menu again to **switch players**, **change camera**, or **stop spectating**
+
+## Known Limitations/Issues
+
+- Requires **Beta APIs** to be enabled (this is a script-based addon)
+- Auto-Switch camera doesn't work, i keep it for future update
+
+## Credits
+
+Created by AAAmiBotok
+
+## License
+
+License Agreement
+
+Copyright (c) 2026 LostShark Studios
+
+Permission is hereby granted to any person to use this project for personal or educational purposes only, subject to the following conditions:
+
+1. Modification Prohibited
+The project may not be altered, adapted, or modified in any form.
+
+2. Commercial Use Prohibited
+The project may not be sold, redistributed for profit, or used in any commercial product or service.
+
+3. Attribution
+Proper credit must be given to the original author when the project is used or shared.
+
+Any use of this project outside the terms above requires prior written permission from the copyright holder.

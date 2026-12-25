@@ -1,0 +1,63 @@
+Durability Display puts item durability where you actually look for it: on the HUD, in your inventory, inside item tooltips and next to every piece of armor you are wearing. It is a pure resource pack, so there is no behavior pack, no experimental toggle and nothing to set up in-game.
+
+New in v1.8.0
+
+- The HUD number now changes color as your item wears down, from green to yellow to red
+
+- Percentage (Right) is now the default display
+
+- Updated and tested for Minecraft 26.70
+
+Features
+
+- HUD readout: the durability of the item in your hand sits in the corner of the screen next to its icon. In Numbers mode the value counts smoothly when it changes
+
+- Armor & offhand: all four armor slots plus the offhand (shield) are listed in the corner of the inventory screen
+
+- Hover text: every tooltip gets a durability line. Percentage mode shows the percent, and Numbers mode shows the exact value with the percent next to it
+
+- Low durability warning: a blinking [!] appears on the HUD as soon as the held item drops below 25%
+
+- Color coded: the HUD number, armor and offhand values shift from green to red through a 20-step gradient as durability runs down
+
+- Container support: works inside chests, large chests and ender chests
+
+- Mobile friendly: full pocket/touch UI support, including the item details popup that appears when you tap a slot
+
+No behavior pack required. Everything runs client-side, so it works in any world, including Realms and multiplayer servers.
+
+Display options
+
+Tap the gear icon on the pack in your resource pack list and move the slider to pick a style. Each option sets the number format and which side of the screen the HUD and armor readouts sit on:
+
+- Percentage (Right): values such as 60%, bottom-right (default)
+
+- Percentage (Left): values such as 60%, bottom-left
+
+- Numbers (Left): values such as 150/250, bottom-left
+
+- Numbers (Right): values such as 150/250, bottom-right
+
+FAQ
+
+- Can armor durability show on the HUD without opening the inventory? Not with a resource pack. Minecraft only gives packs your armor info inside the inventory, so the armor list lives there.
+
+- Does it turn off achievements? No. Resource packs don't affect achievements.
+
+- Does it work with items from add-ons? Yes. Any item that has durability shows up, including tools and armor from other add-ons.
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.0 and newer, tested on 26.70
+
+- Windows, Android, iOS and consoles
+
+- No experimental features required
+
+Installation
+
+- Download the .mcpack file and open it. Minecraft imports the pack automatically.
+
+- Enable Durability Display under Settings Global Resources, or in a world's resource packs.
+
+- Optional: tap the gear icon on the pack to choose a display style.

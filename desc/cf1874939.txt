@@ -1,0 +1,49 @@
+Wild Foliages 3D Rounded Leaves & Interactive Grass
+
+Lush, dynamic canopies and step-reactive waving grass built natively for Minecraft Bedrock
+
+Transform your forests, meadows, and custom builds into living landscapes. Wild Foliages replaces flat, boxy tree leaves across all 14 tree species with multi-layered 3D foliage and introduces interactive waving grass that bends in the exact direction you walk, all customizable live in-game and designed to blend naturally with vanilla textures and Vibrant Visuals.
+
+Tree Foliage Overhaul
+
+- All 14 Tree Species Supported: Works automatically across Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Azalea, Flowering Azalea, Cherry, Pale Oak, and Orange, Red, and Yellow Poplar trees.
+
+- Exposed-Only 3D Swaying Foliage: Optional 3D animated leaf fronds and dangling tendrils attach strictly to exposed outer leaves, automatically skipping completely surrounded interior blocks to keep frame rates smooth.
+
+- Particle Tree Foliage Mode: Lightweight alternative to 3D leaf entities that renders species-accurate rustling leaf clusters and hanging tendrils directly onto exposed outer leaves using a canopy cache.
+
+- Species-Specific Hanging Tendrils: Cherry, Pale Oak, Flowering Azalea, Jungle, and Mangrove canopies drape delicate foliage tendrils over open air, grass, or flowers and automatically tuck away when a solid block is placed underneath.
+
+- Smart Neighbor Detection: Individual leaf faces only render outer 3D domes and clusters when touching open air or plants, staying flush and clean against walls, roofs, glass, and builds.
+
+- Custom Leaf Audio & Full Survival Parity: Includes natural leaf crunch and rustle sounds, log-distance leaf decay, Shears and Silk Touch harvesting, sapling bone-meal growth, and compatibility with Better Falling Leaves.
+
+Interactive Waving Grass
+
+- 4 Distinct Grass Variants: Adds Wild Grass, Wild Clover Grass, Wild Fescue Grass, and Wild Tall Grass, each extending slightly beyond a single block to hide harsh grid seams.
+
+- Directional Step Bending: Walking or running through grass bends blades in the exact direction you are moving and parts neighboring grass around your footsteps before smoothly springing back up. Mobs trigger this too.
+
+- Natural Spawning & Clearing Near You: Optionally populates bare grass, moss, and podzol surfaces as you explore (with a toggle to ignore existing vanilla grass), or switch to Clear Grass Near Me to sweep areas clean.
+
+- Cuttable 3D Grass & Drops: Punch 3D grass to clear it (with a chance to drop wheat seeds) or use Shears to harvest the grass block directly. 3D grass renders with zero circular ground shadows for a cleaner look.
+
+Grass Graphics Modes
+
+ModeHighlightsBest For
+
+Standard (Block Grass)Smooth flipbook wind sway, full 33 directional step bending, native biome tinting.Maximum FPS on mobile and large multiplayer worlds.
+
+Simple 3D (1-Bone Fast)18-strand 3D grass baked into a single animated bone for high FPS with full wind lean and directional step bending.Smooth 3D grass visuals on mobile and mid-range devices.
+
+Ultra 3D (18-Strand Full)Lush 18-strand articulated 3D grass tufts, directional wind gusts, 13 biome palettes (including Dappled Forest).High-end visuals, showcases, and cinematic gameplay.
+
+Lush Overhaul (Dense Meadow)High-detail 128128 botanical meadow atlases across all 13 biomes with sprawling edge skirts and scattered wildflowers.Dense, realistic meadow carpets and shoreline blending.
+
+Flaky Carpet (Swaying Scales)16-scale short grass carpet where every individual grass scale sways independently in the wind.Low, lush groundcover with rich per-scale wind ripples.
+
+In-Game Settings Item (No Subpacks Needed)
+
+Every player automatically receives the Wild Foliages Settings item once upon joining a world. Use it anytime to adjust visuals live without reloading packs:
+
+- Grass Graphics Mode: Switch live between Standard, Simple 3D, Ultra 3D, Lush Overhaul, and Flaky Carpet with automatic conversion of nearby gra

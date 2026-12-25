@@ -1,0 +1,119 @@
+Catch thieves, settle disputes, and protect your realm without guessing who touched your chests.
+
+Admin Container Logger is a moderation addon for Minecraft Bedrock 1.26.60+ (including newer 26.x releases). It records who opened storage, who took or placed items (with enchantments), who broke containers for loot, and risky grief actions like TNT and lava then lets trusted admins review everything in a clean in-game menu.
+
+No more "who stole the diamonds?" the answer is in the log.
+
+What's New in v1.0.55
+
+Inventory & Ender Chest Viewer (community request!)
+
+Admin Tablet Inventories:
+
+- Online players live view of armor, offhand, hotbar and inventory, with enchantments and custom item names
+
+- Offline players last saved inventory (saved on leave and every 5 minutes, up to 60 players)
+
+- Ender Chest scanned in a few seconds while the player is online; shows the total of every item and stays viewable after they log off
+
+The Ender Chest view shows item totals; enchantments inside the ender chest aren't visible (game limitation).
+
+Bundle contents (community request!)
+
+Logs now show what's inside bundles and shulker box items e.g. Diamond [Bundle] x6 when someone takes items straight out of a bundle.
+
+Fixes
+
+- Admin Tablet / Chest Scanner names now display correctly (thanks NinjaFlout!)
+
+- Admin names are no longer case-sensitive fixes "Access denied" on Realms
+
+v1.0.54 Reliable log storage
+
+Logs are saved reliably
+
+Each log category is now split across several storage slots, so the log keeps as many entries as your limit says even after a world restart. Before, a full log could quietly shrink (e.g. 300 transactions ~56) because of Bedrock's 32 KB per-property limit. Existing saves load as-is, nothing is lost.
+
+Accurate item counts
+
+Fixed double-counting in Transactions and Chest Scanner history when the same player took items from one chest several times in a row.
+
+No false theft records
+
+Breaking a chest while someone has it open no longer logs that person as having taken everything.
+
+Other fixes
+
+- Settings, admin list and player stats show an admin warning if saving ever fails
+
+- Player stats drop the least active offline players instead of hitting the storage limit
+
+- Log lists no longer jump to a different entry when a new record arrives while the menu is open
+
+Previous updates
+
+- v1.0.53 manage admins in-game (no repack): Admins menu, al_admin tag, operators
+
+- v1.0.52 logs no longer vanish after restart, 7-day retention setting, confirmation before "Clear all"
+
+- v1.0.49 Bedrock 1.26.50 support, Chest Scanner history, player profiles, timezone setting, Vibrant Visuals, EN/UK
+
+Key Features
+
+Advanced transaction logging
+
+See who, what, when, and how much was taken from or put into storage including enchanted items (e.g. Netherite Pickaxe (Efficiency 5, Fortune 3)), not just raw item IDs.
+
+Full container support
+
+- Chests & double chests
+
+- Copper chests (all variants) separate category in the menu
+
+- Barrels
+
+- Shulker boxes
+
+- Chiseled bookshelves
+
+Break / anti-grief logger
+
+If someone breaks a container, the log saves everything that dropped amounts and enchantments included.
+
+Interaction history
+
+Tracks who opened chests, barrels, shulkers, shelves, or doors even if nothing was taken. Ideal for spotting snoopers.
+
+Danger actions
+
+- Placing and igniting TNT
+
+- Flint and steel (fire placement)
+
+- Lava (block or bucket)
+
+- Breaking beacons
+
+Organized admin dashboard
+
+- Filter by category: transactions, broken loot, danger actions, each container type
+
+- Per-chest history with the Chest Scanner
+
+- Coordinates, dimension, and timestamps on every entry
+
+- Repeated actions are merged, so spam doesn't flood the list
+
+- Inventory & Ender Chest viewer for online and offline players
+
+- Admins menu add or remove admins in-game
+
+- "Clear all" asks for confirmation
+
+In-game settings
+
+Adjust log limits, per-chest history size, timezone, repeat-merge window and log retention (130 days, default 7) saved per world.
+
+How to Get the Tools
+
+Item

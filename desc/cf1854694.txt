@@ -1,0 +1,91 @@
+# CURSEFORGE LISTING KIT - Mythic Weapons & Altars
+
+## Project name
+
+Mythic Weapons & Altars
+
+## Summary (short description)
+
+10 mythic weapons with unique abilities, forged at 5 themed altars. Place a mythic on an altar to see its recipe, add the materials, and craft it.
+
+## Game / class
+
+Minecraft Bedrock -> Add-ons
+
+## Suggested tags/categories (pick the closest ones offered)
+
+Weapons, Items, Blocks, Combat/PvP, Magic/Abilities
+
+## Logo
+
+Use curseforge_logo_400.png (or curseforge_logo_512.png)
+
+## Full description (paste in the description box)
+
+### What is this?
+
+Mythic Weapons & Altars adds 10 powerful mythic weapons and 5 themed altars (Blood, Crimson, Frost, Viper and Gilded). Every weapon has its own abilities, and every altar has its own look.
+
+### How crafting works
+
+1. Hold a mythic weapon and right-click an altar to place it. This chooses what you're crafting, and the altar shows the weapon and the materials needed.
+
+2. Right-click the altar while holding the materials to deposit them. Chat tells you what is still missing.
+
+3. When everything is there, the weapon is forged automatically.
+
+4. Sneak + right-click with an empty hand to take your items back.
+
+- Altars ignore players who aren't holding crafting items.
+
+- The player who starts a craft owns the altar for 10 minutes.
+
+### The weapons
+
+- **Shattered Sword** - Strength III, Resistance IV, Fire Resistance. Crouch for a Domain Expansion: a 15x15 box traps you and nearby enemies (you get Strength V, they get Weakness and Slowness V). 30 s long, 60 s cooldown.
+
+- **Viper Sword** (10 dmg) - Breaks armor fast, Strength I, Speed I. Crouch to blur nearby players' vision (49 s cooldown).
+
+- **Void Sword** (15 dmg) - Strength III, Speed III, Resistance II, Fire Resistance, infinite saturation. Steals hearts per kill, right-click throws TNT, every 6th hit freezes.
+
+- **Brute Mace** (10 dmg) - Right-click dash, Weakness on every hit, real mace-style smash attack.
+
+- **Bone Spear** (12 dmg) - Works like a real spear with Lunge III you can spam, infinite saturation, Speed I.
+
+- **Wealth Pickaxe** - Netherite-tier pickaxe with Haste II, Fortune 10, and crouch + right-click to mine 3x3.
+
+- **Frost Scythe** (14 dmg) - Every 15th hit on a player freezes them for 19 s. Right-click throws frozen spikes.
+
+- **Legendary Katana** (12 dmg) - Strength V, Resistance V, Speed IV, Fire Resistance. Right-click dash with no cooldown, sneak + right-click shuffles and drops an enemy's items, every hit disables shields.
+
+- **Symbiote Axe** (13 dmg) - Works like a netherite axe, Wither on hit, right-click throws it, +6 hearts, Strength III.
+
+- **Void Mace** (10 dmg) - Infinite riptide launch, Resistance X, Wind Burst 6, Density 10, Breach 5, Sharpness 10.
+
+### Recipes
+
+- **Shattered Sword:** 40 gold blocks, 3 nether stars, 46 breeze rods, 5 heavy cores, 10 wither skeleton skulls
+
+- **Viper Sword:** 1 netherite sword, 30 orange concrete, 40 slime blocks, 4 nether stars
+
+- **Void Sword:** 20 netherite ingots, 12 player heads, 1 netherite sword, 1 dragon head, 1 dragon egg, 10 obsidian, 32 crying obsidian
+
+- **Brute Mace:** 10 heavy cores, 1 mace, 5 ominous trial keys, 3 ominous bottles, 7 trial keys, 5 player heads
+
+- **Bone Spear:** 1 netherite spear, 3 netherite blocks, 64 bone blocks, 45 diamonds, 10 wither skeleton skulls, 2 nether stars
+
+- **Wealth Pickaxe:** 64 each of diamonds, gold ingots, redstone, emeralds, lapis lazuli, coal
+
+- **Frost Scythe:** 2 nether stars, 10 player heads, 64 ice, 45 diamonds
+
+- **Legendary Katana:** 1 netherite sword, 64 magma blocks, 3 lava buckets, 45 magma cream, 64 gold ingots, 56 diamonds
+
+- **Symbiote Axe:** 1 netherite axe, 12 wither skeleton skulls, 10 netherite blocks, 45 diamonds, 35 gold ingots, 3 nether stars
+
+- **Void Mace:** 5 maces, 10 dragon heads, 50 shulker shells, 10 netherite ingots, 100 amethyst shards
+
+### Installation
+
+1. Download the .mcaddon file and open it with Minecraft.
+
+2. Create or edit a world and turn on BOTH the Behavior Pack 

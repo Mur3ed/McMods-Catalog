@@ -1,0 +1,91 @@
+Donut SMP Systems for Bedrock
+
+A Bedrock behavior pack that recreates the public Donut SMP-style survival loop: player economy, item selling, auction listings, buy orders, bounties, homes, random teleport, and player-to-player teleport requests. It uses native Bedrock Script API custom commands and forms.
+
+This is a standalone community-made implementation. It is not connected to Donut SMP's live servers or private backend. The public feature list does not expose the private balance tables or every server rule, so the included `/sell` prices are starter defaults rather than an official price mirror.
+
+## Requirements and install
+
+- Minecraft Bedrock 1.21.100 or newer.
+
+- Import `Donut-SMP-Systems.mcaddon` by opening it with Minecraft.
+
+- Enable the behavior pack in the world's Behavior Packs settings. No experimental toggle is required on supported versions.
+
+- For a multiplayer world, the host must enable the behavior pack; player balances and market data are saved in that world.
+
+## Main commands
+
+Use `/donut:menu` to open the systems menu. Bedrock may also expose the short command name (for example `/bal`) when it is not already used by another pack.
+
+| Command | Use |
+
+|---|---|
+
+| `/bal [player]` | Check a balance |
+
+| `/baltop` | Show the money leaderboard |
+
+| `pay <player> <amount>` | Pay an online player; sender pays 2% tax on top |
+
+| `/:sell` | Sell the held item at the configured base price |
+
+| `/sellall` | Sell all eligible plain items in inventory |
+
+| `/worth [item]` | Check an item's base price |
+
+| `/ah` or `/donut:auction` | Browse active listings, create a listing, or cancel one |
+
+| `/auction_sell <price>` | List the held item directly |
+
+| `/orders` or `/donut:order` | Browse, fill, create, or cancel buy orders |
+
+| `/bounty [player]` | Check a bounty or view the board |
+
+| `/bounty_add <player> <amount>` | Fund a bounty; it pays to the player who kills the target |
+
+| `/sethome`, `/donut:home`, `/donut:delhome` | Save, visit, or delete your home |
+
+| `/:rtp`, `/donut:spawn` | Random safe teleport within 48 blocks of your current location, or world spawn |
+
+| `/tpa <player>`, `/tpahere <player>` | Request a teleport |
+
+| `tpaccept`, `/tpadeny`, `/tpacancel` | Respond to or cancel a teleport request |
+
+| `/admin_give <player> <amount>` | Operator-only balance adjustment |
+
+## Economy behavior
+
+- `/pay` charges 2% to the sender; the recipient receives the amount typed.
+
+- Auction buyers pay the listing price plus 2%; sellers receive the listing price.
+
+- Buy-order creators pay 2% when placing an order. Cancelling refunds the unused escrow and unspent tax reserve.
+
+- Bounties are untaxed.
+
+- Auction listings expire after 48 hours. Expired/cancelled items are delivered to the seller's inbox on their next join.
+
+- This version limits each player to 18 listings and 18 buy orders, matching the publicly documented non-subscriber slot count.
+
+- `/rtp` only searches nearby loaded terrain so it can verify a safe landing. It does not provide Donut SMP's long-distance regional RTP.
+
+## Adjust `/sell` prices
+
+Edit the `SELL_PRICES` object near the top of `behavior_pack/scripts/main.js`. Values are the dollars paid per item, before multiplying by stack size. Keep item IDs in the `minecraft:item_id` form. Re-import the modified pack after changing it.
+
+Only plain items are accepted by selling, auctions, and buy orders. Enchantments, durability, custom data, and custom item properties are excluded so the pack cannot silently strip them. Market item storage is intentionally simple: listings store item type and quantity.
+
+## Source layout
+
+- `behavior_pack/manifest.json`: behavior pack and Script API dependencies.
+
+- `behavior_pack/scripts/main.js`: commands, economy, market, teleport, and persistence.
+
+- Please command any bugs
+
+- There will be new updates
+
+- Next update will be:
+
+- Spawners

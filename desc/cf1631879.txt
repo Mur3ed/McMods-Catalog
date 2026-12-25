@@ -1,0 +1,37 @@
+Inventory Organizer Addon
+
+Inventory Organizer is a utility addon for Minecraft designed to streamline inventory management through custom commands. It lets players sort items, merge stacks, and manage custom layouts without compromising item integrity.
+
+1. Before & after preview
+
+1. Feature Overview
+
+- Instant Sorting: Organize your inventory and hotbar with a single command (/org).
+
+- Item Integrity: Items are moved, not replaced. Enchantments and durability values remain fully intact.
+
+- Custom Profiles: Save and load your exact inventory layout using /saveinv [name] and /loadinv [name].
+
+- Smart Stacking: Unstacked items are automatically merged into full stacks.
+
+- Survival Optimized: Built for zero performance impact, even with frequent use.
+
+- Vanilla Friendly: Fully achievement support without altering core gameplay mechanics.
+
+2. Command Guide
+
+- /org: Instantly sorts the player's inventory and hotbar.
+
+- /saveinv [name]: Saves the current inventory layout as a named profile.
+
+- /loadinv [name]: Restores a previously saved inventory layout.
+
+changelog
+
+Update 1.1
+
+- Added the ability to organize containers
+
+- all types of containers (double chest, copper chests, ender chest, shulcker box, barrel)
+
+Compatibility: Optimized for survival mode and fully achievement-friendly.

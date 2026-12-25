@@ -1,0 +1,139 @@
+EndLock+ | SMP End Control
+
+Your Server. Your Rules. Your End.
+
+Tired of players entering the End before your SMP is ready? Want to organize an official End War or control your server's progression?
+
+EndLock+ is an advanced dimension management addon for Minecraft Bedrock Edition that gives server owners complete control over End and Nether access through a simple in-game admin menu.
+
+Features
+
+- End Lock & Unlock: Open or close the End without removing the addon.
+
+- Admin GUI: Manage all addon settings through a simple in-game menu.
+
+- Scheduled Opening: Automatically unlock the End at a selected date or time.
+
+- Live Countdown: Display the remaining opening time to players.
+
+- Opening Event: Celebrate the End opening with titles, sounds and announcements.
+
+- Player Whitelist: Allow selected players to access locked dimensions.
+
+- Admin Bypass: Allow operators to enter locked dimensions when enabled.
+
+- Custom Return Location: Set a safe location for unauthorized players.
+
+- Custom Messages: Customize dimension access messages.
+
+- End Status: Allow players to check dimension availability and opening schedules.
+
+- Access History: View the last 100 recorded denied access attempts.
+
+- Persistent Settings: Settings remain saved after server restarts.
+
+- Nether Lock: Optionally restrict access to the Nether.
+
+- Lockdown Mode: Immediately close the End and return unauthorized players.
+
+- Portal Protection: Restrict unauthorized access without destroying existing End portals.
+
+Commands
+
+- /baku:endlock - Open the admin menu.
+
+- /baku:endstatus - Check dimension status.
+
+- /baku:endlock lock - Lock the End.
+
+- /baku:endlock unlock - Unlock the End.
+
+- /baku:endlock setspawn - Set a custom return location.
+
+- /baku:endlock lockdown - Activate immediate End lockdown.
+
+Management commands are restricted to authorized operators.
+
+Scheduled End Opening
+
+Organize your next End War by scheduling an automatic End opening directly from the admin menu.
+
+- 30m - Open after 30 minutes.
+
+- 2h - Open after 2 hours.
+
+- 3d - Open after 3 days.
+
+- Custom date and time in UTC.
+
+Perfect For
+
+- Survival Multiplayer Servers (SMP)
+
+- End War Events
+
+- Minecraft Realms
+
+- Lifesteal Servers
+
+- Season-Based Survival Worlds
+
+- Controlled Server Progression
+
+Default Settings
+
+- End: Locked
+
+- Nether: Open
+
+- Admin Bypass: Disabled
+
+- Whitelist: Empty
+
+- Countdown: Enabled
+
+- Announcements: Enabled
+
+Lightweight & Vanilla Friendly
+
+- No custom items or blocks.
+
+- No additional resource pack required.
+
+- No experimental APIs required.
+
+- Designed for multiplayer environments.
+
+- Optimized dimension access checks.
+
+- Simple and clean vanilla-style interface.
+
+Installation
+
+- Download the EndLock+ addon.
+
+- Open the .mcaddon file with Minecraft.
+
+- Activate the behavior pack in your world.
+
+- Join your world as an operator.
+
+- Use /baku:endlock to configure your settings.
+
+Compatibility
+
+Edition: Minecraft Bedrock / MCPE
+
+Minimum Minecraft Version: 1.21.100
+
+Addon Version: 2.0.0
+
+Note: Players using existing active portals may briefly enter a locked dimension before being returned to a safe location.
+
+Created by Baku
+
+Enjoying EndLock+? Share it with your friends and SMP members!
+
+YouTube | Discord | Instagram
+
+Take control of your dimensions. Download EndLock+ today!

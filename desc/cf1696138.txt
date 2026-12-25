@@ -1,0 +1,103 @@
+Golther Elevators
+
+Convierte cualquier bloque de Minecraft Bedrock Edition en un ascensor completamente funcional.
+
+Descripcion general
+
+Golther Elevators es un complemento ligero que permite crear ascensores personalizados en cualquier mundo de Minecraft Bedrock Edition. No requiere fabricar bloques especiales ni realizar configuraciones avanzadas: basta con colocar un bloque, marcarlo mediante un comando y utilizarlo con un salto o una flexion.
+
+El sistema esta disenado para integrarse de forma natural en cualquier construccion, respetando los materiales que el jugador ya utiliza y sin alterar la apariencia del entorno.
+
+Caracteristicas principales
+
+1. Permite marcar cualquier bloque del mundo como ascensor mediante comandos de chat.
+
+2. Incluye comandos independientes para anadir, eliminar y listar ascensores.
+
+3. El desplazamiento hacia arriba se activa al saltar sobre un bloque marcado.
+
+4. El desplazamiento hacia abajo se activa al agacharse sobre un bloque marcado.
+
+5. La distancia minima entre ascensores es de 6 bloques y la maxima de 128 bloques, ambas configurables.
+
+6. Cada ascensor genera particulas purpuras pulsantes visibles unicamente cuando el jugador se encuentra en las proximidades.
+
+7. El bloque marcador es invisible, indestructible y no colisionable, garantizando que no interfiera con la construccion.
+
+8. Compatible con cualquier material: piedra, tierra, madera, lana, hormigon, losas y demas bloques del juego.
+
+9. Sistema de limites por jugador: cada jugador puede crear hasta 3 ascensores por defecto, ampliable con permisos.
+
+10. Deteccion de combate: los jugadores no pueden usar ascensores durante 15 segundos tras recibir dano.
+
+11. Modo silencioso: desactiva mensajes, sonidos y particulas por jugador.
+
+12. Contador de usos y sistema de favoritos por ascensor.
+
+13. Soporte de idiomas en ingles (EE. UU.), espanol (Espana) y espanol (Mexico).
+
+Compatibilidad con logros
+
+Este complemento no desactiva los logros del mundo. Los jugadores pueden seguir consiguiendo logros de Minecraft Bedrock mientras usan Golther Elevators.
+
+Permisos
+
+1. Los operadores del mundo tienen acceso completo a todos los comandos.
+
+2. Los jugadores con la etiqueta "Golther_Elevador" tambien pueden utilizarlos.
+
+3. La etiqueta puede asignarse con el comando correspondiente desde el chat.
+
+4. Los jugadores con etiquetas especiales tienen limites ampliados: Golther_Trusted (10), Golther_VIP (25), Golther_Admin (100), Golther_Unlimited (sin limite).
+
+Guia de uso
+
+1. Coloca un bloque en el suelo donde deseas iniciar el ascensor.
+
+2. Situate encima del bloque.
+
+3. Ejecuta el comando /elevator_add.
+
+4. Coloca otro bloque a una distancia minima de 6 bloques en vertical, manteniendo la misma coordenada X y Z.
+
+5. Ejecuta nuevamente el comando /elevator_add.
+
+6. Repite el proceso para cada piso que desees anadir.
+
+7. Para utilizarlo, subete sobre un bloque marcado y salta para subir o agachate para bajar.
+
+Comandos disponibles
+
+1. /elevator_add Marca el bloque situado bajo el jugador como ascensor.
+
+2. /elevator_remove Elimina la marca del bloque situado bajo el jugador.
+
+3. /elevator_list Muestra una lista de todos los ascensores registrados en el mundo.
+
+4. /elevator_info Muestra informacion detallada del ascensor actual.
+
+5. /elevator_help Muestra la lista de comandos disponibles.
+
+6. /elevator_rename Renombra el ascensor actual.
+
+7. /elevator_favorite Marca o desmarca el ascensor como favorito.
+
+8. /elevator_preview Verifica si un bloque cumple las reglas de distancia.
+
+9. /elevator_undo Deshace la ultima marca realizada.
+
+10. /elevator_silent Activa o desactiva el modo silencioso.
+
+11. /elevator_export (OP) Exporta todos los ascensores a un backup.
+
+12. /elevator_import (OP) Restaura los ascensores desde un backup.
+
+13. /elevator_setlimit (OP) Asigna un cupo de ascensores a un jugador.
+
+14. /elevator_clearlimit (OP) Quita el cupo individual de un jugador.
+
+Requisitos
+
+1. Minecraft Bedrock Edition 1.21.0 o superior.
+
+2. El paquete de compor

@@ -1,0 +1,43 @@
+..A Minecraft Bedrock resource pack focused on higher FPS, clean visibility, and native-feeling QoL tweaks without feeling like mods or cheats.
+
+Subpacks
+
+Vanilla: FPS boosts only with default texturesgreat for vanilla performance or stacking underneath other packs.
+
+ALL Good: Full FPS boosts plus all custom textures, sightline tweaks, and UI upgrades.
+
+FPS & Visibility
+
+Smart Animations: Freezes cosmetic block animations (like prismarine) while keeping gameplay cues (like trial vaults) active.
+
+No Fog: Removes biome and dimension fogs for unobstructed views.
+
+1x1 Concrete & Clear Water: Uses 1x1 pixels for concrete and lightly tinted clear water to cut overhead while keeping water easy to see through.
+
+8x8 Terracotta, Powder & Lava: Uses 8x8 textures for terracotta and concrete powder, and 8x8 for lava so it keeps natural grain instead of looking like flat orange concrete.
+
+Particles & Sightlines: Cuts extra particles (like campfire smoke) while keeping crits, removes pumpkin blur, and lowers the shield and fire.
+
+Visuals & QoL
+
+World & Biomes: Softens destroy stages like Java, brightens the End sky so obsidian pillars and crystals pop, adds custom colormaps, and gives long grass, deeper leaves, and darkened wood edges.
+
+Ores, Crops & Glass: Adds realistic ore outlines (including quartz and nether warts), golden pixels on mature crops, border-styled glass, and 1x1 transparent tinted glass.
+
+Late-Game Gear: Keeps wood/stone swords, upgrades and slightly shortens iron, diamond, and netherite tools/armor, and adds a custom totem and cleaner leaf litter.
+
+UI & QoL: Dark-mode UI, custom crosshair, custom hearts/hunger, Shredded-inspired font, FC Quick Loot, Fast Craft, and villager trade previews (great for hunting trades like Mending).
+
+Changelog Version 8
+
+Subpacks: Split into option_1_vanilla (FPS/stackable base) and option_2_all_good (FPS + full textures/QoL).
+
+Animations & Fog: Disabled cosmetic animations like prismarine in flipbook_textures.json (kept functional cues like trial vaults) and removed fogs.
+
+Pixel Scaling: Set concrete and clear water to 1x1, and terracotta, concrete powder, and lava to 8x8.
+
+Blocks & Environment: Added Java-style destroy stages, lighter End sky, custom colormaps, long grass, deeper leaves, darkened wood edges, realistic ore outlines (quartz/nether warts included), golden ripe-crop pixels, border glass, and 1x1 tinted glass.
+
+Gear, View & Font: Updated iron/diamond/netherite gear with slightly shorter tools (kept wood/stone swords), added custom totem and leaf litter, lowered shield/fire, brightened glint, removed pumpkin blur, trimmed extra particles (kept crits), and added a custom Shredded-style font.
+
+UI: Added dark-mode UI, custom crosshair, custom hearts/hunger, Quick Loot, Fast Craft, and villager trade previews.

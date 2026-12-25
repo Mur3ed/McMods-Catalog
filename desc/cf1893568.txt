@@ -1,0 +1,109 @@
+Simple Thirst
+
+A simple addon that introduces a thirst mechanic to Minecraft Bedrock Edition, while keeping the vanilla gameplay experience intact and avoiding unnecessary changes.
+
+Thirst System
+
+The system is simple: thirst works as a secondary hunger bar. When the thirst bar runs out, the player starts taking damage, with no additional negative effects. It uses the same standard damage behavior as hunger.
+
+Unlike hunger, thirst decreases even when the player is standing still, draining half a bottle every 5 minutes.
+
+The addon also features an invisible temperature system that directly affects how quickly thirst decreases, depending on the biome the player is in. The biome categories and their effects are listed below.
+
+Biome Temperature
+
+Very Hot Biomes
+
+Thirst decreases 20% faster.
+
+- Deserts: Desert, Desert Hills, and their Mutated variants.
+
+- Badlands: Badlands, Eroded Badlands, Wooded Badlands Plateau, Badlands Plateau, and their Mutated variants.
+
+- Nether: Nether Wastes, Crimson Forest, Warped Forest, Soul Sand Valley, and Basalt Deltas.
+
+Hot Biomes
+
+Thirst decreases 10% faster.
+
+- Jungles: Jungle, Jungle Hills, Jungle Edge, and their Mutated variants.
+
+- Bamboo: Bamboo Jungle and Bamboo Jungle Hills.
+
+- Savannas: Savanna, Savanna Plateau, and their Mutated variants.
+
+Temperate Biomes
+
+Thirst decreases at the normal rate.
+
+- Plains: Plains, Sunflower Plains, and Meadows.
+
+- Forests: Forest, Wooded Hills, Flower Forest, and Dappled Forest.
+
+- Birch Forests: Birch Forest, Birch Forest Hills, and their Mutated variants.
+
+- Dark Forests: Dark Forest, its Mutated variant, and Pale Garden.
+
+- Water: Swamp and its Mutated variant, Rivers, Beaches, Oceans, Deep Oceans, Warm Oceans, and Deep Lukewarm Oceans.
+
+- Caves: Lush Caves, Dripstone Caves, Sulfur Caves, and Deep Dark.
+
+- Other: Cherry Grove, Stony Peaks, Mushroom Fields, and Mushroom Field Shore.
+
+Cold Biomes
+
+Thirst decreases 10% slower.
+
+- Taigas: Taiga, Taiga Hills, and their Mutated variants.
+
+- Old Growth Taigas: Old Growth Pine Taiga and Old Growth Spruce Taiga, including their hilly and Mutated variants.
+
+- Windy Hills: Windswept Hills, Windswept Forest, Windswept Gravelly Hills, and their Mutated variants.
+
+- Other: Stony Shore, Cold Ocean, Deep Cold Ocean, and The End.
+
+Very Cold Biomes
+
+Thirst decreases 20% slower.
+
+- Snowy Taigas: Snowy Taiga, Snowy Taiga Hills, and their Mutated variants.
+
+- Frozen Plains: Snowy Plains, Snowy Mountains, and Ice Spikes.
+
+- Mountains: Grove, Snowy Slopes, Frozen Peaks, and Jagged Peaks.
+
+- Water: Frozen River, Snowy Beach, and Frozen Ocean, including its deep and legacy variants.
+
+How to Restore Thirst
+
+You can restore thirst by eating fruits or drinking water.
+
+Simply take an empty glass bottle and collect water from any water source. There is no need to purify it, making it easier to stay hydrated.
+
+Thirst restoration values:
+
+- Most fruits, except watermelon: 1.5 bottles.
+
+- Watermelon: 2.5 bottles.
+
+- Water Bottle, regular Potion, Long Potion, Thick Potion, and Awkward Potion: 5 bottles.
+
+- Potions with effects also restore a small amount of thirst.
+
+Now it's always good to carry a bucket of water with you.
+
+Warning, Please Read!
+
+Redistributing this addon is not allowed. If you modify it, you are also not allowed to republish it.
+
+If you feature this addon or use it in any video, please give proper credit and include the original download page link.
+
+This Addon:
+
+- No experimental features required.
+
+- Achievements remain enabled.
+
+If you encounter any bugs, please report them in the comments.
+
+Thank you for downloading!

@@ -1,0 +1,31 @@
+Force Item Battle Addon for Minecraft Bedrock
+
+This addon brings the Minecraft Java Force Item Battle challenge,known through BastiGHG to your Minecraft Bedrock world. Inspired by famous survival formats, this script-based game challenges players or teams to find specific, randomly assigned items within a time limit. It features a fully automated tracking system, a dedicated team management interface, and a joker system to keep the gameplay fluid and exciting.
+
+Key Features
+
+Dual Language Support The system is fully localized in both English and German. You can toggle the language at any time to suit your players' needs.
+
+Automated Item Tracking The script constantly monitors player inventories. As soon as you obtain the required item, it is automatically removed, a point is awarded to your team, and your next target item is assigned instantly.
+
+Dynamic Action Bar Keep your eyes on the prize without opening menus. The action bar above your hotbar cycles through three critical displays: your current target item, your team's total points, and the remaining match time.
+
+Strategic Joker System Every team starts with three Jokers (represented by Nether Stars). If you are assigned an item that is too difficult or impossible to find in your current biome, simply use the Joker to skip it and receive a new task.
+
+Comprehensive Item Pool The game includes over 60 diverse items ranging from basic blocks like Dirt and Cobblestone to rare finds like Diamonds, Totems of Undying, and Elytras.
+
+Commands and Setup
+
+The addon operates via the Minecraft Scripting API. To control the game, use the following script events in the chat:
+
+Language Setup Use "fib:lang eng" to set the system language to English or "fib:lang ger" for German.
+
+Time Management Use "fib:settime" followed by a number to set the match duration in seconds. For example, 1800 represents a 30-minute game.
+
+Team Management Create a team using "fib:createteam" followed by the team name. To add a player to a team, use "fib:setteam" followed by the player's name and the team name.
+
+Game Control Start the competition with "fib:start", which triggers the first item assignment and gives everyone their Jokers. Use "fib:stop" if you need to end the round early.
+
+Technical Requirement:
+
+Beta APIs and Cheats MUST be active

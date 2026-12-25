@@ -1,0 +1,119 @@
+Utilitycraft: XP Converter Integration
+
+By GAGPT
+
+Utilitycraft: XP Converter Integration is an unofficial addon created to expand the XP and fluid systems of UtilityCraft, adding machines capable of collecting Minecraft experience and converting it into XP Fluid.
+
+The main idea is simple: instead of leaving experience orbs scattered around your farms, the addon allows you to collect, store and transfer that experience as fluid.
+
+1 XP point = 1 mB of XP Fluid.
+
+The addon was designed to visually and functionally fit alongside UtilityCraft machines, using UtilityCraft materials and progression in its crafting recipes.
+
+XP Core
+
+The XP Core is a passive experience collector.
+
+It absorbs XP orbs in a 333 area around itself and stores the collected experience internally.
+
+Its current capacity is:
+
+100,000 mB of XP
+
+When powered by redstone, XP collection is disabled. When redstone power is removed, the collector returns to normal operation.
+
+If the block is broken while it still contains XP, its stored XP is returned to the world instead of simply being deleted.
+
+XP Converters
+
+The addon currently contains five XP Converter tiers:
+
+Machine Storage Output
+
+XP Converter 1,000 mB 20 mB/s
+
+Basic XP Converter 16,000 mB 100 mB/s
+
+Advanced XP Converter 64,000 mB 1,000 mB/s
+
+Expert XP Converter 256,000 mB 10,000 mB/s
+
+Supreme XP Converter 1,240,000 mB 100,000 mB/s
+
+Each tier increases both the internal storage capacity and the maximum XP Fluid output rate.
+
+The machines display their Storage and Output directly in their item descriptions so you can easily compare the different tiers.
+
+How it works
+
+XP orbs that enter the collection area are converted directly into XP Fluid and stored inside the machine.
+
+The conversion ratio is always:
+
+1 XP = 1 mB
+
+Converters can output XP Fluid downward to compatible UtilityCraft fluid receivers when the required conditions are met.
+
+The addon includes internal safety checks before performing transfers. If the destination is invalid, full, contains an incompatible fluid or cannot safely receive the transfer, the operation is cancelled and the XP remains stored inside the converter.
+
+This prevents XP from being deleted because of an invalid transfer.
+
+Machine progression
+
+The first XP Converter uses the XP Core together with UtilityCraft machine components.
+
+Higher tiers are then crafted progressively:
+
+XP Converter Basic Advanced Expert Supreme
+
+The upgrade recipes use components from the equivalent UtilityCraft progression tiers, including Fluid Tanks, Chips, Plates and other machine materials.
+
+Most converter recipes are crafted using the UtilityCraft Workbench.
+
+Creative inventory
+
+All XP Converter machines are organized together in the Construction section of the Creative inventory under their own XP Converter Integration group.
+
+This keeps the addon machines together instead of scattering them throughout the creative menu.
+
+Current version
+
+Version: 1.3.0 STABLE
+
+This is the current stable/base version of the addon.
+
+The addon already contains its complete core functionality. Future updates will focus on improvements, additional compatibility, visual upgrades and new features.
+
+Requirements
+
+Minecraft Bedrock Edition
+
+Minimum engine version configured in the pack:
+
+1.26.30
+
+UtilityCraft is required, as the addon uses UtilityCraft items, machines and fluid systems as part of its integration.
+
+Important
+
+This is an unofficial UtilityCraft integration.
+
+UtilityCraft is created by Dorios Studios.
+
+GAGPT is not affiliated with Dorios Studios, and this addon does not claim ownership of UtilityCraft or its original assets and systems.
+
+UtilityCraft remains the property of its respective creator.
+
+Credits
+
+Addon development: GAGPT
+
+UtilityCraft: Dorios Studios
+
+Minecraft: Mojang Studios / Microsoft
+
+Future plans
+
+This is only the beginning of the project.
+
+Future versions may expand the XP system with new visual effects, improved machine feedback, additional UtilityCraft compatibility and other ways to inte

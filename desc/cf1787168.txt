@@ -1,0 +1,143 @@
+CobbleDrock Pokemon Research V1.0
+
+A field-research journal for CobbleDrock. Discover, study and catalogue every Pokemon while you play survival.
+
+Requires: the CobbleDrock Core packs (BP and RP). Minecraft Bedrock 1.21.120 or newer. It uses only stable script modules (@minecraft/server 2.8.0, @minecraft/server-ui 2.2.0), so no Beta APIs or experiments are needed. The CobbleDrock Content packs are optional.
+
+It is a separate add-on and never modifies or replaces any CobbleDrock file.
+
+Overview
+
+Pokemon Research turns your world into a living Pokedex project. A craftable Pokemon Research Book tracks every Pokemon each player meets, rewards exploration and research, offers missions in both Pokemon and vanilla Minecraft styles, and gives server owners tools to create their own missions and community goals.
+
+Getting started
+
+Every player receives one Pokemon Research Book the first time they spawn.
+
+You can craft another with 1 Dirt + 1 Poke Ball (shapeless). The book is kept on death.
+
+Use the book to open the research interface. It has a built-in Field Guide that explains everything in game.
+
+Pokemon Encyclopedia
+
+All 1,025 CobbleDrock Pokemon, read from the pack's own files.
+
+Three states: UNKNOWN (no name, type or picture, so nothing is spoiled), DISCOVERED, RESEARCHED.
+
+Each entry shows icon, type, evolution stage, class, generation, rarity, habitat, your encounters and captures, first-recorded date, and the player who discovered it first in your world.
+
+Filters by status, type, generation, class and form. Search by name or Pokedex number. Pages of 8.
+
+Discovery tracking
+
+A wild Pokemon is recorded when it comes within 7 blocks of you, or when you look at it within 10 blocks. Both distances are adjustable.
+
+Records are per player, so one player's discoveries never unlock another player's book.
+
+Pokemon owned by players are ignored. Encounters can't be farmed, and XP is paid once per species.
+
+Captures count only for real catches. Your ball must hit a wild Pokemon, CobbleDrock must then report your storage changed, and the new Pokemon must show up in your party or PC.
+
+A species becomes RESEARCHED after 5 encounters and 1 capture (configurable).
+
+Notifications use chat, the action bar and sound. They never use screen titles, so CobbleDrock's own HUD is left alone.
+
+Pokemon Wiki
+
+A full reference for all 1,025 Pokemon, with search and filters by type, generation, evolution stage, rarity, spawn information and class.
+
+Type matchups: weaknesses (x4 and x2), resistances and immunities, calculated from CobbleDrock's own type chart.
+
+Evolutions: how many it has, the full family tree, and the level or condition for every step. That includes stones, trade, friendship, time of day, biome, held item, known move and party members.
+
+Spawning: rarity and spawn weight, plus surface, underwater or underground, biome tags, likely biomes, light level, height, group size, villages and spawn blocks.
+
+If CobbleDrock has no natural spawn rule for a Pokemon, its location is shown as Unknown.
+
+Research ranks
+
+15 ranks driven by Research XP:
+
+Rank
+
+XP
+
+Rank
+
+XP
+
+Beginner Researcher
+
+0
+
+Master Researcher
+
+23,000
+
+Rookie Researcher
+
+300
+
+Grand Master Researcher
+
+32,000
+
+Junior Researcher
+
+900
+
+Chief Researcher
+
+43,000
+
+Field Researcher
+
+2,000
+
+Distinguished Researcher
+
+57,000
+
+Senior Field Researcher
+
+3,800
+
+Professor
+
+75,000
+
+Advanced Researcher
+
+6,500
+
+Senior Professor
+
+100,000
+
+Expert Researcher
+
+10,500
+
+Legendary Professor
+
+135,000
+
+Elite Researcher
+
+16,000
+
+Each rank above Beginner has its own reward and a collectible Research Badge. The top three ranks are announced to the whole server.
+
+Exploration
+
+Biomes count as visited when you actually stand in them.
+
+Each biome page shows species you recorded there and a research percentage, estimated from CobbleDrock's spawn rules.
+
+A rare-discovery log (Legendary, Mythical, Shiny, Alpha) and a world-first log.
+
+Biomes from other add-ons are tracked too.
+
+Pokemon missions
+
+Daily: 3 active each day, from a

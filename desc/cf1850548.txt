@@ -1,0 +1,81 @@
+Hydro Sprinklers
+
+Automate your survival farms with tiered 3D irrigation sprinklers that hydrate soil without messy water holes, accelerate crop growth with cool water mist, store Bone Meal for Turbo Growth, and auto-harvest mature crops into chests below. Designed for smooth singleplayer, Realms, and multiplayer survival with zero experimental toggles required.
+
+- Minecraft Version: Bedrock Edition 1.21.50+ / 26.60+
+
+- Experimental Toggles: None required (Achievement-Friendly)
+
+- Multiplayer & Realms: Supported
+
+- Included Packs: Behavior Pack (BP) + Resource Pack (RP)
+
+Features
+
+- Automatic Farmland Hydration: Keeps all farmland within the sprinkler's coverage area fully hydratedeven without open water blocks or canals breaking up your fields.
+
+- Tiered Crop Growth Acceleration: Speeds up wheat, carrots, potatoes, beetroots, melon & pumpkin stems, sweet berries, nether wart, cocoa, torchflowers, pitcher pods, sugar cane, and bamboo with animated water-mist particles and growth sparkles.
+
+- Bone Meal Tank & Turbo Mode: Feed Bone Meal into any sprinkler's internal reservoir and toggle Turbo Mode for 2 growth speed (consumes 1 Bone Meal every 8 boosted growth pulses).
+
+- Extinguish & Cool (Iron & Diamond Tiers): Automatically extinguishes fire on nearby players and mobs inside the sprinkler's radius.
+
+- Auto-Harvest & Chest Deposit (Diamond Tier): Toggle Auto-Harvest & Replant in the Sprinkler Console to automatically harvest mature crops, replant them in place, and deposit the drops directly into a Chest or Barrel placed underneath the sprinkler (or drop them cleanly if no container is below).
+
+- Custom Sprinkler Console & Coverage Preview: Tap/right-click any placed sprinkler to open its custom-themed Sprinkler Console to pause/activate, feed Bone Meal, toggle Turbo or Auto-Harvest, and preview the exact 55, 77, or 99 coverage perimeter.
+
+How to Use
+
+- Craft & Place: Craft a Copper, Iron, or Diamond Sprinkler and place it in the center of your farm (at crop level or 1 block above farmland, or directly on top of a Chest/Barrel for Diamond Auto-Harvest).
+
+- Open Sprinkler Console (Use / Right-Click / Tap): Pause or resume irrigation, check your Bone Meal tank, toggle Turbo Mode, preview the coverage perimeter, or toggle Auto-Harvest (Diamond tier).
+
+- Quick-Feed Bone Meal (Sneak + Use): Sneak and interact with any sprinkler while carrying Bone Meal to quickly deposit up to 16 Bone Meal straight into its tank.
+
+- Recover Stored Bone Meal: Breaking a sprinkler drops the sprinkler itself plus any Bone Meal remaining in its tank.
+
+Sprinkler Tiers & Crafting Recipes
+
+Tier
+Coverage Area
+Growth Pulse
+Bone Meal Tank
+Special Abilities
+
+Copper Sprinkler
+55 (24 blocks)
+Every 6.0s (3 crops)
+64
+Auto-Hydration, Turbo Mode
+
+Iron Sprinkler
+77 (48 blocks)
+Every 4.0s (5 crops)
+128
+Auto-Hydration, Turbo Mode, Fire Extinguish
+
+Diamond Sprinkler
+99 (80 blocks)
+Every 2.5s (8 crops)
+256
+Auto-Hydration, Turbo Mode, Fire Extinguish, Auto-Harvest & Replant
+
+All recipes unlock automatically in your Crafting Table Recipe Book once you collect Copper Ingots or upgrade from the previous tier.
+
+Installation
+
+- Download hydro-sprinklers.mcaddon.
+
+- Open the .mcaddon file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+- Open World Settings Add-Ons and activate both Hydro Sprinklers BP and Hydro Sprinklers RP.
+
+- No experimental toggles are neededload your world and start building your automated farm!
+
+Compatibility & FAQ
+
+- Does this disable Achievements? No! Zero experimental toggles are required, so achievements remain enabled.
+
+- Can I add this to an existing survival world? Yes. It does not modify player.json or vanilla world generation, making it safe to add to existing worlds and combine with most other add-ons and texture packs.
+
+- How do I store auto-harvested crops? Place a Chest or Barrel directly underneath a Diamond Sprinkler and enable Auto-Harvest in the Sprinkler Console.

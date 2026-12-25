@@ -1,0 +1,33 @@
+Custom Player Tags Add-on
+
+Display custom, colored tags and ranks right above players' heads in Minecraft Bedrock (PE)!
+
+Features:
+
+-
+
+Custom Ranks & Roles: Assign any tag to players (e.g., [Admin], [King], [VIP]).
+
+-
+
+Color Support: Use standard Minecraft color codes with & (e.g., &c, &a, &l).
+
+-
+
+Multiplayer Ready: Works in single-player, local LAN, and dedicated servers.
+
+Commands:
+
+Note: Due to Minecraft Bedrock rules, custom commands require a namespace (addtag:).
+
+-
+
+/addtag:set <player> <text> Assign or change a tag for a player.
+
+-
+
+/addtag:clear <player> Remove a tag from a player.
+
+Example:
+
+/addtag:set player &c[Admin]

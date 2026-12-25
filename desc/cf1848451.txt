@@ -1,0 +1,79 @@
+Artisan's Chisels
+
+Shape, rotate, weather, and detail your survival builds without breaking a single block. Artisan's Chisels adds three tiered builder's chisels that let you rotate placed blocks in place, cycle architectural stone and brick variants, oxidize or wax copper on demand, and paint matching block families across walls and floors.
+
+- Minecraft Version: Bedrock Edition 1.21.50+ (including 26.60+)
+
+- Experimental Toggles: None required (Achievement-Friendly)
+
+- Multiplayer & Realms: Supported
+
+- Included Packs: Behavior Pack (BP) + Resource Pack (RP)
+
+Features
+
+- In-Place Block Rotation: Rotate stairs, logs, pillars, glazed terracotta, slabs (top/bottom), dispensers, pistons, and directional blocks without breaking and re-placing them. Use Sneak + Use to reverse-rotate or flip stairs upside down.
+
+- Architectural Variant Cycling: Cycle blocks 1-for-1 within their material familyincluding Stone, Cobblestone, Mossy & Cracked Stone Bricks, Deepslate, Tuff, Blackstone, Sandstone, Quartz, Prismarine, Nether Bricks, Purpur, Mud Bricks, Resin Bricks, Granite, Diorite, Andesite, and Basalt.
+
+- Copper Weathering & Waxing (Iron+): Age copper blocks, cut copper, grates, bulbs, stairs, and slabs through Exposed, Weathered, and Oxidized stages, or seal them with Honeycomb from your inventory. Sneak + Use unwaxes or scrapes oxidation back one stage.
+
+- Sample & Paint (Iron+): Sneak + Use on any supported architectural block to sample its style, then tap matching blocks in the same material family to convert them.
+
+- Area Plane Brush (Iron+ & Diamond): Switch between 11, 33 (Iron+), and 55 (Diamond) brush sizes to chisel entire walls, floors, and ceilings in one tap.
+
+- Custom Artisan Console: Use any chisel while looking at the sky or open air to open the custom-themed Chisel Console and switch modes, brush size, or action bar hints.
+
+How to Use
+
+- Use (Right-Click / Tap) on a Block: Applies your active chisel mode to the targeted block (and matching adjacent blocks if using a 33 or 55 brush).
+
+- Sneak + Use on a Block: Reverses rotation, cycles variants backward, scrapes/unwaxes copper, or samples the target block in Sample & Paint mode.
+
+- Use in Open Air: Opens the Artisan's Chisel Console to switch modes, brush size, and action bar hints.
+
+- Feedback: Every chisel action plays crisp stonecutter or copper-scraping audio, spawns subtle particles, and displays your updated count on the action bar.
+
+Items & Crafting Recipes
+
+Tier
+Durability
+Repair Material
+Unlocked Capabilities
+
+Copper Chisel
+192
+Copper Ingot
+Rotate Block, Cycle Variant, 11 Brush
+
+Iron Chisel
+512
+Iron Ingot
+All Copper abilities + Weather & Wax, Sample & Paint, 33 Brush
+
+Diamond Chisel
+1,561
+Diamond
+All Iron abilities + 55 Brush, Free Copper Waxing (no Honeycomb needed), 50% Reinforced Edge
+
+All three recipes automatically unlock in your Crafting Table Recipe Book as you collect Copper Ingots and craft each tier.
+
+Installation
+
+- Download artisans-chisels.mcaddon.
+
+- Open the .mcaddon file with Minecraft Bedrock Edition (Windows, Android, or iOS) to import both packs automatically.
+
+- Open World Settings Add-Ons, and activate both Artisan's Chisels BP and Artisan's Chisels RP.
+
+- Leave all Experimental Toggles turned OFFnone are required.
+
+Compatibility & FAQ
+
+- Do achievements stay enabled? Yes! This add-on requires zero experimental toggles, so Survival Achievements remain enabled.
+
+- Can I add this to an existing world? Yes, it is safe to add to existing Survival worlds, Realms, and multiplayer servers.
+
+- Does it work with other add-ons? Yes! It does not overwrite player.json or vanilla block definitions, and its custom console only skins its own menu.
+
+- Why isn't a block changing? Protected multi-block structures (like doors, beds, chests, and portals) are intentionally skipped so your storage and builds stay safe. In Cycle Variant and Sample & Paint modes, blocks only convert within their own material family.

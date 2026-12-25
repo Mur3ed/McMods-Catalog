@@ -1,0 +1,95 @@
+ORBITAL NULL CANNON V3
+
+Turn a simple Minecraft Fishing Rod into an orbital destruction weapon system with Orbital Skull Nuke and Orbital Skull Stab.
+
+The Orbital Skull Nuke launches a massive formation of Wither Skulls from high above the target. The skulls form multiple circular orbital rings and descend toward the ground, creating a devastating multi-stage attack. The Nuke fires through 5 complete rounds, with each round following the orbital sequence before the next round begins. It is designed to strike the surface even when the player activates it from underground.
+
+The Orbital Skull Stab is a completely different destruction system. It launches real vanilla TNT Minecarts along its attack path, creating a deep destructive tunnel that continues toward the bottom of the world and reaches the bedrock area.
+
+Weapons
+
+Orbital Skull Nuke
+
+- Vanilla Fishing Rod appearance
+
+- Orbital Wither Skull attack
+
+- Multiple circular rings
+
+- 5 sequential rounds
+
+- Surface targeting when activated underground
+
+- Explosive impact
+
+- Entity damage and Wither effect
+
+- Powerful terrain destruction
+
+Orbital Skull Stab
+
+- Vanilla Fishing Rod appearance
+
+- Uses real minecraft:tnt_minecart entities
+
+- Deep diagonal destruction path
+
+- Reaches the bedrock area
+
+- TNT Minecart attacks are protected from being dropped by the addons own explosions
+
+- Powerful terrain destruction and entity damage
+
+Commands
+
+The addon supports numbered commands for giving multiple weapons, such as:
+
+/skullnuke10
+/orbitalskullnuke10
+
+/skullstab10
+/orbitalskullstab10
+
+The number determines how many individual weapon items are given.
+
+There is also:
+
+/skullremove
+
+which can be used to remove the addons active skull/projectile entities. The Nuke and Stab weapon commands require cheats, while /skullremove is designed to remain usable without cheats.
+
+Survival Crafting
+
+The weapons can be crafted in Survival.
+
+Orbital Skull Nuke recipe:
+
+T W T
+W F W
+T W T
+
+Orbital Skull Stab recipe:
+
+M W M
+W F W
+M W M
+
+Where:
+
+- T = TNT
+
+- M = TNT Minecart
+
+- W = Wither Rose
+
+- F = Fishing Rod
+
+Built for Destruction
+
+Orbital Null Cannon V3 combines Minecraft's Wither Skull and TNT Minecart mechanics with custom scripted attack systems to create two different orbital weapons. The Nuke focuses on a huge multi-ring aerial strike, while the Stab focuses on deep underground destruction.
+
+Use the Nuke for a massive orbital bombardment.
+
+Use the Stab for a deep destructive strike toward bedrock.
+
+Orbital Null Cannon V3 aim, fire, and erase the target.

@@ -1,0 +1,69 @@
+Chronos Magitech
+
+Isekai Arcane Firearms for Minecraft Bedrock
+
+"When modern ballistic engineering collides with ancient grand sorcery."
+
+Achievement Friendly
+Key Features
+Arsenal
+Aiming
+Crafting
+Installation
+Changelog
+
+Chronos Magitech is an action-packed weapon addon for Minecraft Bedrock Edition inspired by fantasy transmigration (Isekai) lore. Step into the boots of an otherworldly artificer who re-engineered modern tactical firearms powered by mana cores, rune-etched cartridges, and elemental catalysts instead of gunpowder.
+
+Every weapon has custom 3D chamfered models, high-contrast specular and ambient-occlusion textures, tactical first-person handling (no awkward sword-swinging), a Dual-Spell Combat System (Primary Elemental Fire plus a Sneak Overcharge Ultimate), and a mobile-friendly aiming system with a smart crosshair and gentle aim assist.
+
+Achievement Friendly
+
+Keep earning achievements and trophies while you wield arcane firearms. Chronos Magitech needs no experimental toggles on stable 1.21.x releases, so your survival world stays fully achievement-enabled.
+
+Key Features
+
+- 5 unique arcane firearms: from a hex-barrel lightning gatling gun and an alchemical dragon-breath flamethrower to a black-hole singularity cannon.
+
+- Dual-Fire Mode (Primary + Sneak Overcharge):
+
+- Normal fire (tap or hold): rapid elemental projectiles, flame cones, or refractive lasers.
+
+- Overcharge Chant (Sneak + Fire): every weapon transforms into a far more devastating Ultimate Spell with its own signature effect and visible beam lines.
+
+- You can see Overcharge coming: sneaking with a weapon in hand turns the crosshair magenta, plays an activation chime, and wraps you in a weapon-colored mana aura. Release Sneak and it fades with its own sound.
+
+- Smart mobile crosshair: a small, semi-transparent crosshair that appears only while you hold a Chronos weapon and changes color when you aim at a mob or player.
+
+- Gentle aim assist (not auto-lock): built for touchscreens. Hit Assist forgives near-misses, and Soft Aim nudges your view toward targets while firing. You stay in control, and it never locks on.
+
+- Void-Core Event Horizon: the gravity orb sucks in mobs and players before it collapses. Overcharged shots also shatter blocks and inflict crippling status effects.
+
+- Royal Magitech 3D models and HD textures: smooth beveled 3D geometry with custom Obsidian Damascus, Royal Gold Filigree, and glowing Elemental Core textures.
+
+- Hand-drawn ammunition icons: all 5 mana ammunition items have redesigned pixel-art icons that match their weapon's color scheme.
+
+- Modern tactical handling and reloads: custom player arm overrides remove the vanilla sword-swinging animation on touchscreens and PC, plus a mechanical Dual-Item Reload System with custom 3D reload animations and multi-stage sound effects.
+
+- Zero-lag GPU particle engine: standalone GPU particle emitters deliver thick, vibrant spell visuals at a smooth 60 FPS, even on mobile.
+
+- 100% survival friendly: all 5 weapons and 5 mana ammunition types are craftable at a standard Crafting Table.
+
+The Arcane Arsenal
+
+Aegis Storm-Gatling
+
+cm:storm_gatling | Ammo: Arcane Mana Belt (cm:mana_belt)
+
+- Primary fire (standing): Plasma Helix Barrage: rapid-fire cyan lightning bolts (18 DMG per hit).
+
+- Overcharge Ultimate (Sneak + Fire): Thunderstorm Judgment: a visible lightning beam streaks to the target (50 DMG), then chain lightning jumps to up to 4 more nearby enemies (28 to 16 DMG), with a chance to call down a real lightning bolt.
+
+Salamander Ignis-Caster
+
+cm:ignis_caster | Ammo: Alchemical Pyro Flask (cm:pyro_flask)
+
+- Primary fire (standing): Dragon's Breath Cone: a true expanding flamethrower cone that ignites everything in front of you (18 DMG per hit, burn 8s).
+
+- Overcharge Ultimate (Sneak + Fire): Salamander Magma Wave: a far hotter inferno (40 DMG, burn 12s) that hurls enemies into the air and erupts pillars of fire where you aim. Pillars scorch enemies but never damage blocks.
+
+Fenrir Soul

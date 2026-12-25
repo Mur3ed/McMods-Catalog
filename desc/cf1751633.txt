@@ -1,0 +1,21 @@
+Know exactly how much health a mob has left. Look at a mob and its name and health bar appear on your screen. Hit it and you also see how much damage you did. It works on every vanilla mob, bosses and mobs from other addons.
+Features:
+Health bar with colors: green (healthy), yellow (hurt), red (almost dead)
+Shows the mob name, current health and max health, for example Zombie 12/20
+Shows the damage of your last hit, for example -7
+Appears when you look at a mob (up to 24 blocks) or when you hit it
+Does not show through walls
+Works with mobs from other addons and with named mobs
+Does not change the mobs, so nothing breaks and nothing stays behind
+Can be turned off for a player with a command (see How to use)
+No custom items, no Resource Pack
+How to install:
+Download the .mcaddon file and tap it. Minecraft opens and imports it automatically.
+Create a new world (or edit an old one) and open Add-Ons.
+Turn ON the Behavior Pack of the addon (and the Resource Pack too, if the addon has one).
+If something does not work, turn on Beta APIs under Experiments, then check Settings > Creator > Content Log.
+How to use:
+Install the addon and turn on the Behavior Pack for your world (there is no Resource Pack).
+Look at any mob. Its name and health bar appear above your hotbar.
+Hit the mob. You also see the damage you did, like -7.
+To turn it off for yourself, type /tag @s add mhb_off. To turn it back on, type /tag @s remove mhb_off.

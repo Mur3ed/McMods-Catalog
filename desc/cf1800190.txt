@@ -1,0 +1,69 @@
+Titanic Trees
+
+Giant Overworld & Nether forests, thick 22 trunks, craftable saplings & fungi you can grow into titan trees yourself, and optional Smart Timber.
+
+What's new in 1.4
+
+- Nether Trees (Crimson & Warped Fungi): natural Mid and Titan Crimson & Warped Fungi now generate in Nether Crimson and Warped Forests (ceiling-aware so they stay below the Bedrock roof and protect fortresses, bastions, and portals), plus craftable Mid Fungus (Crimson) and Mid Fungus (Warped) saplings.
+
+- Titan Mangrove Trees (Planted & Natural): plant 4 Mid Mangrove Saplings in a 22 square or discover them naturally in Mangrove Swamps featuring a solid center log trunk, arching prop roots, billowing weeping canopies, vines, and hanging propagules.
+
+- Titan Pale Oak & Plantable Titan Poplar: plant 4 Pale Oak or Poplar Mid Tree Saplings in a 22 square to grow their titan versions; Titan Pale Oaks also generate naturally in Pale Gardens.
+
+- Natural Giant Mushrooms: Mushroom Fields now naturally generate procedural Titan Red and Brown Mushrooms with shelf fungi, flared roots, and satellite foot mushrooms.
+
+- Smart Timber (Sneak + Axe): optional Survival-safe tree felling and fast persistent canopy decay (defaults to OFF for safety enable in Pack Settings or with /titantrees:timber on).
+
+- Behavior Pack Settings & New Commands: toggle Natural Titan Tree Spawning, Nether Trees, and Smart Timber right from the pack's gear-icon menu, plus new /titantrees:planted, /titantrees:nether, and /titantrees:timber commands.
+
+- /gamerule randomtickspeed Support: Mid Tree Saplings scale their natural growth speed, check rate, and retry cooldowns with randomtickspeed (1 = normal, 0 = paused).
+
+- Revamped Vanilla-Style Sapling Textures: all 15 Mid Tree Sapling and Mid Fungus textures updated to vanilla-matched 1616 pixel art, with quieter sapling logs moved to /titantrees:saplings.
+
+Pack Settings
+
+Open World Settings Behavior Packs Titanic Trees Gear Icon to configure world generation and survival helpers before loading your world:
+
+- Natural Titan Tree Spawning (Default: ON) toggles naturally generated giant trees in the Overworld and Nether (planted 22 titans still work).
+
+- Nether Mid & Titan Trees (Default: ON) toggles natural Mid and Titan Crimson/Warped Fungi in the Nether.
+
+- Smart Timber (Sneak + Axe) (Default: OFF) sneak while breaking a natural log, Nether stem, or giant mushroom block with any axe to fell connected wood in lag-free batches, drop stacked bundles of 64, stop safely at 1 durability remaining in Survival, protect player cabins/builds, and clear persistent canopies.
+
+Mid Tree Saplings & Fungi
+
+Craft one from 9 of the matching vanilla item in the Nature tab, then plant it on grass, dirt, mud, or nylium/netherrack (for Nether fungi). Bone meal speeds it up (not every use works), and natural growth follows /gamerule randomtickspeed. A short countdown warns you before a 22 titan tree grows so nobody gets stuck inside the trunk. Works in Flat worlds too.
+
+Sapling / FungusCraft withPlant 1Plant 4 in a 22
+
+Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Cherry, Pale Oak, Poplar9 matching saplingsMid treeTitan tree
+
+Mangrove9 propagulesMid mangroveTitan mangrove
+
+Azalea9 azaleaMid azaleaTitan azalea
+
+Red / Brown Mushroom9 matching mushroomsMid mushroomTitan mushroom
+
+Crimson / Warped Fungus9 matching fungiMid fungusTitan fungus
+
+Currently Supported Trees
+
+Giant / Titan trees
+
+Oak Birch Spruce Dark Oak Jungle Acacia Poplar Cherry Pale Oak Mangrove Swamp Red Mushroom Brown Mushroom Crimson Fungus Warped Fungus
+
+22 mid trees (world generation)
+
+Oak Birch Spruce Dark Oak Jungle Acacia Cherry Poplar Pale Oak Mangrove Swamp variants Crimson Fungus Warped Fungus
+
+Planted saplings only
+
+Azalea (Mid & Titan) Mid Red & Brown Mushrooms
+
+More tree types may be added in future updates.
+
+What it does
+
+- Places large, multi-part giant trees based on biome across both the Overworld and the Nether
+
+- Replaces many vanilla trees with thicker 22-trunk versions in both new an

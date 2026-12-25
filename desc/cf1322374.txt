@@ -1,0 +1,83 @@
+Alchemy Table:
+
+- The Alchemy Table is the core of your alchemical power. Inspired by equivalent transmutation, it allows you to convert items into EMC and then recreate them based on that value.
+
+How it works:
+
+When interacting with the Alchemy Table, a special interface will open with the following elements:
+
+- search bar
+
+- Transmutation Button (with portal texture):
+
+- Click this button with an item in your hand.
+
+- The item will be consumed and its EMC value will be added to your total.
+
+- The item is recorded as learned and can be recreated in the future if it has sufficient EMC.
+
+- List of Items Learned:
+
+- After converting at least one item, the right side of the interface will display a list of all the items you have transmuted.
+
+Each entry shows:
+
+- The name of the item.
+
+- Its EMC value.
+
+Clicking on any item in this list will take you to a crafting interface.
+
+- Creation Interface:
+
+Here you can rebuild any item you have already learned, as long as you have enough EMC.
+
+The interface includes:
+
+- The ID of the selected item.
+
+- Your current EMC value.
+
+- The EMC cost per item.
+
+- A slider to choose how many items you want to create (max: 64 at a time).
+
+Upon confirmation, the items will be added to your inventory and the EMC will be subtracted according to the quantity chosen.
+
+Philosopher's Shard:
+
+Special Functions (when holding Shift):
+
+- Holding Shift + Interact button with the Philosophers Shard in hand will open an interface with two main options:
+
+Automatic Fragment Crafting:
+
+- By enabling this option, the Shard will automatically start producing Fragments using items in your inventory, as if you were using a crafting table.
+
+- The cost of each Fragment is the same as manual crafting.
+
+- Created Fragments will be added to the inventory if there is space.
+
+Shard Level (Block Transmutation):
+
+The Philosopher's Shard has 4 power levels that affect the transmutation area when clicking the item on blocks such as wood (logs), stone, etc.:
+
+- levels:
+
+0 = 1x1
+
+1 = 3x3
+
+2 = 5x5
+
+3 = 7x7
+
+Features that version 1 has but don't have a function yet:
+
+- 'Obscure Matter' and the fragments 'Purified', 'Aureate' and 'Transcendent' still only contain crafting.
+
+I invite you to visit:
+
+- My YouTube channel
+
+- Our Discord Community

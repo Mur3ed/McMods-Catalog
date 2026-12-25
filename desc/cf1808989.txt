@@ -1,0 +1,27 @@
+Minecraft, but your sprint summons a shadow clone that strikes nearby enemies.
+
+Sprint to trace an energy path, then sneak to release your clone. It travels back along your route and dashes to supported hostile mobs near the trail.
+
+How it works
+
+- Sprint to record up to 6 seconds of movement. The trail stays available for up to 3 seconds after you stop.
+
+- Start sneaking to summon the clone. Longer charges increase its base damage from 3 to 6 damage points.
+
+- It can strike up to 8 supported hostile mobs once each, within 4 blocks of sampled trail points. There is an 8-second cooldown.
+
+Features
+
+- A player-shaped shadow clone with running and attack animations.
+
+- Energy particles, sounds, and an action-bar charge and cooldown display.
+
+- Automatic clone cleanup after the attack.
+
+Multiplayer and limits
+
+Each player builds a separate trail. Players, animals and terrain are not damaged. The clone uses its own shadow texture and does not automatically copy the players skin. Only selected vanilla hostile mobs are supported.
+
+Processing is limited to the first 32 players returned by the world and shared across players. Crowded areas can limit target detection, and simultaneous attacks can take longer. Trails and clones clear on death, disconnect or dimension change.
+
+Designed for Minecraft Bedrock 1.21.50 with the built-in stable @minecraft/server 1.16.0 API. No separate downloads, commands or experimental toggles are required. In-game compatibility has not yet been tested.

@@ -1,0 +1,23 @@
+Achievement Table by GxShake turns the Minecraft Enchanting Table into a custom enchanting menu.
+
+How to use it
+
+Hold any enchantable item, crouch, and click an Enchanting Table. Instead of the vanilla screen, a menu opens with the enchantments that item can get. A normal click or an empty hand still opens the regular table.
+
+Experimental Required
+
+Features
+
+- Smart enchantment list: The menu shows only enchantments that fit your item, such as Sharpness, Looting and Sweeping Edge for a sword, or Efficiency, Fortune and Unbreaking for a pickaxe. Mending and other treasure-only enchantments are left out, like the real table.
+
+- No clashing enchantments: Once you pick one, conflicting ones disappear. Sharpness hides Smite and Bane of Arthropods, and Fortune hides Silk Touch.
+
+- Bookshelf tiers: The number of bookshelves around the table (up to 15) decides how strong the enchantments can be. Few bookshelves give low levels, and 15 unlock everything. Locked levels show how many bookshelves they need.
+
+- XP cost by level: Higher levels cost more XP. For example, level 1 costs 10, level 3 costs 20 and level 5 costs 30 XP levels. Upgrading a level you already have only costs the difference.
+
+- Add several enchantments in one visit: The menu reopens after each one, so you can enchant an item fully without leaving the table.
+
+- Creative mode: Enchanting is free.
+
+Created by GxShake.

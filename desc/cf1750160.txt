@@ -1,0 +1,55 @@
+Midori's Stalker Bedrock Edition (v1.0.0)
+Remember: this add-on is on development. Expect bugs, rough edges and changes between versions.
+
+A horror add-on that fills your world with stalkers: flat, 2D-sprite creatures that always turn to face you, and that each break the rules of normal mobs in their own unsettling way. Every creature has custom sounds, and the one that kills you disappears afterwards. Dying to a stalker plays a jumpscare.
+
+Every creature has a spawn egg and spawns naturally in the Overworld. Stalkers are 4 blocks tall unless noted.
+
+The creatures
+Stalker
+The classic. It watches you, always facing you, and freezes the moment you look at it. Look away and it closes in.
+
+Event Stalker
+It spawns far away and watches quietly while its voice repeats. Look at it and it changes to its final pose and chases you, with its running voice and a music track playing at the same time.
+
+Silent Stalker
+A tall, quiet stalker that destroys glass, wood and stone within 3 blocks when you are not looking, with a faint door-creak sound. Near a window it becomes the Silent Hablando.
+
+Silent Hablando
+It moves to a window from the outside, shatters the glass, and reaches in to open nearby doors. When nothing is left to break or open, it reverts to the Silent Stalker.
+
+Stalker Bipedal Door
+It appears at the closest closed door to you and opens it. It waits about 5 seconds, then hunts you. A voice plays and a red action-bar warning tells you how far it is.
+
+Cave Stalker
+It teleports to the nearest cave and stares from the dark without moving. Get within 10 blocks and it vanishes.
+
+Hunter Stalker
+It does not freeze. It keeps coming whether you look or not and hits hard. It is the only classic stalker you can kill.
+
+Evil Stalker
+It watches you in silence. Look at it and a red warning flashes "Run before it's too late!" as the chase begins. It smashes every block in its path. If it catches you, it lifts you, drains your health slowly, and then ends you.
+
+Yelling Stalker
+It cycles through six poses, each change marked by a crack. When the sequence ends it screams and chases you.
+
+Peeking Stalker (2.5 blocks)
+It peeks through the nearest door and slowly slides to your left. Then it stands behind a window and switches between two poses, knocking each time. After 5 pose changes it breaks the window and disappears.
+
+Door Stalk
+It appears at the nearest closed door on your right with an unsettling sound and opens both leaves. About 10 seconds later it disappears.
+
+Orimmy Stalker
+It leaves a chest with Enemyte near you, then watches from far away with a creeping sound. Look at it and it changes face and chases you.
+
+The Locust (6 blocks)
+A tall, thin creature that walks with animated legs. It randomly chooses: to watch you (it vanishes if you get close or after 30 seconds) or to attack, running at you.
+
+Enemyte
+The mineral from the Orimmy's chest. Craft a sword, pickaxe, axe, shovel and hoe, with diamond-level durability and damage.
+
+Good to know
+Many stalkers open doors, break glass or smash blocks. Back up your world before you play.
+Please report bugs and ideas in the comments.
+Install
+Download the .mcaddon file and open it. Minecraft imports both the behavior pack and the resource pack. Enable both in your world and turn on Beta APIs in the world settings.

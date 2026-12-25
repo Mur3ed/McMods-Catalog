@@ -1,0 +1,67 @@
+Chat Ranks Chat Management
+
+Chat Ranks is a fully customizable Minecraft Bedrock Edition chat management addon designed for servers that want better chat formatting, ranks, player name customization, moderation tools, and easy configuration through simple in-game menus.
+
+Features
+
+- Chat Ranks Create custom ranks with customizable colors and styles.
+
+- Player Name Color Change the color and style of individual player names.
+
+- Message Color Customize the color and style of a player's chat messages.
+
+- Display Names Give players custom display names with custom colors and styles.
+
+- Use Custom Name Enable or disable a custom name for individual players.
+
+- Manage Chat Modifications Manage rank, name, message, and display-name modifications from one menu.
+
+- Remove Chat Modification Remove individual modifications without resetting everything.
+
+- Reset Player Completely reset a player's chat modifications.
+
+- Default Rank Automatically assign a default rank to players who do not already have one.
+
+- Undername Ranks Display a player's rank underneath their name.
+
+- Spam Filter Control how frequently players can send messages.
+
+- Player Mute Prevent individual players from chatting.
+
+- Global Mute Temporarily disable chat for the entire server.
+
+- Immune Tags Allow specific players or groups to bypass chat restrictions.
+
+- English & Spanish Switch the addon language between English and Spanish.
+
+Commands
+
+Chat Ranks uses its own /chat: command system.
+
+- /chat:config Opens the Chat Ranks configuration menu.
+
+- /chat:mute <player> Mutes a player from chat.
+
+- /chat:unmute <player> Unmutes a player.
+
+- /chat:glbmute Toggles global chat mute.
+
+- /chat:lang <EN|ES> Changes the addon language between English and Spanish.
+
+How to Use
+
+Install Chat Ranks on your Minecraft Bedrock Edition world or server and open the configuration menu using /chat:config.
+
+From Manage Chat Modifications, administrators can add ranks, customize player name colors, modify message colors, configure display names, and reset players.
+
+The Remove Chat Modification menu first asks for the player's name and then lets you select exactly which modification to remove.
+
+The Reset Player option completely clears the player's chat modifications.
+
+Languages
+
+- English
+
+- Espanol
+
+Use /chat:lang EN or /chat:lang ES to change the language.

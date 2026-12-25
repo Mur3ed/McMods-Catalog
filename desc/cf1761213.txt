@@ -1,0 +1,9 @@
+Four Islands Flat Water World
+
+Create a flat world with the Water World preset and this add-on builds four huge islands. Each is about 2,000 blocks across and at least 1,000 blocks of open ocean from the next, laid out as a square. You get a Plains island, a Desert island of dunes and oases, a Jungle island with giant trees, and a Barren island of red sand and terracotta. The Barren island has a massive volcano with a lava crater, a lava pool below it, and ancient debris near bedrock.
+
+Every island has wide beaches, ponds, palm trees and natural trees. Ore veins get richer the deeper you dig. Thirteen structures each hold one netherite item, with trimmed, Curse of Binding armor and three maces.
+
+Everything generates automatically with a live time estimate. The host then runs /scriptevent game:start to split players across the islands in boats with compasses, and /scriptevent border:remove to open the sea. Coordinates are shown only to the host.
+
+Needs Bedrock 1.26.40 or newer, and no experiments.

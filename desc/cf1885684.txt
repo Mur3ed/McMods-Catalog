@@ -1,0 +1,57 @@
+Underground traps
+
+The descent no longer feels like routine mining, as it now conceals dangers that can take even the most careless player by surprise....
+
+THE TRAPS
+
+Thermal Subterranean Turret
+
+Mounted in dark caverns with a faint red beacon on top, it tracks body heat within a straight frontal cone. Once it locks on with a short beep, it opens fireleaving fire as one of the few ways to briefly throw off its aim.
+
+Blinding Cannon
+
+A slow, heavy mount that watches long corridors in silence. When it fires, the impact does heavy damage and flashes the screen pure white for several seconds, making it hard to recover or see where the next hit is coming from.
+
+Landmine
+
+Nearly indistinguishable from the damp cave floor until you step on it. The metallic click gives you one second before it goes offand hitting it directly sets it off immediately.
+
+Bear Trap:
+
+Rusted iron jaws sitting flush against the stone. Stepping into it locks you completely in place, forcing you to break the trap yourself while everything else in the cave stays active.
+
+Jump Pad
+
+Built into the floor like reinforced steel plating. Triggering it launches you more than ten blocks straight into the air, turning an ordinary drop into a fatal fall.
+
+Spawn Intensity: Choose Low, Medium, or High cave generation in the Behavior Pack settings. (High by default)
+
+Locate Functions: Use /function locate and dedicated trap commands to find nearby hazards during testing or exploration (Teleports you automatically)
+
+locate_turret, locate_cannon, locate_landmine, locate_bear_trap, locate_jump_pad
+
+Things I haven't tried
+
+I don't know if they work with custom caves added by other add-ons.
+
+I haven't tested how they behave in heavily modded or multiplayer Realms with multiple players exploring separate caves at the same time.
+
+I don't know if turrets and blinding cannons reliably target custom mobs from other add-ons.
+
+I haven't tested how well the traps blend in or spawn with custom lighting ir shaders.
+
+I haven't checked performance on low-end mobile devices with the High spawn intensity subpack active
+
+Future plans:
+
+-Add more traps
+
+-Any device that helps you detect traps through walls
+
+-The traps could be camouflaged depending on the biome or block they are attached to.
+
+-Improve the animations
+
+-Fix lag
+
+TRAPS INSPIRED BY: CASUALTIES: UNKNOWN GAME | Amazing game, go play it!

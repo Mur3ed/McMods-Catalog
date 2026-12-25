@@ -1,0 +1,49 @@
+Enchant Shop (enchantments and economy pack)
+
+A custom enchanting system and a coin economy: buy enchanted books with XP levels or coins, apply them from a menu, sell loot, and buy levels and items from a shop.
+
+Enchantment Library
+
+- Open it by right-clicking a plain book.
+
+- Categories: Armor, Helmet, Leggings, Boots, Sword/Axe, Mining tools, Bow, Crossbow, Trident, Mace, Spear, Fishing rod and Universal.
+
+- Pairing: Enchantments that exclude each other are shown paired together, for example Sharpness / Smite / Bane of Arthropods and Silk Touch / Fortune.
+
+- Cost: It costs XP levels and scales with the enchantment level, so Sharpness is 3 levels per level, from 3 up to 15. Enchantments with no levels get a flat price: Mending 30, Infinity 20, Silk Touch 15, Multishot and Channeling 12, Flame 10, Aqua Affinity 8.
+
+- Result: Buying turns the book into an enchanted book. Enchantments your game version doesnt have are hidden automatically.
+
+Applying books
+
+- Crouch while holding an enchanted book. A menu lists every tool and armor piece in your inventory or worn that can take it.
+
+- Pick one and confirm. It costs 3 levels and the book is used up. You arent charged if nothing can be applied.
+
+Stackable Protection
+
+Protection, Fire Protection, Blast Protection and Projectile Protection can all go on one armor piece. The pack tries real stacking first. If the game refuses, the extra types are saved as lines on the item, and the pack applies their protection using the games own damage formula. That extra protection works just after a hit lands, so it cant stop a single killing blow.
+
+Coins and the shop
+
+- Earning coins: Sell items, or kill mobs. Examples are zombie 2, enderman 5, Warden 500 and Ender Dragon 1000.
+
+- /shop opens the menu with:
+
+- XP Levels: the k-th level costs 75 + 6k coins, so the first 10 levels cost 1,080 and the first 30 cost 5,040.
+
+- Enchanted Books: ready-made books at 150 coins per level they would cost.
+
+- Materials, Food, Building Blocks, and Gear & Special: items cost 12 times their sell price. The Elytra is 30,000 and the Totem of Undying is 3,000.
+
+- /sell opens a menu of everything sellable in your inventory. /sell hand and /sell all also work. For example, a diamond sells for 55 and a netherite ingot for 500, and block forms pay exactly 9 times the item. Netherite gear from the armor pack cant be sold.
+
+- /money shows your coins and levels. If slash commands dont work, !shop, !sell and !money work in chat.
+
+- Admin: /scriptevent enchantshop:givemoney <amount>.
+
+Requirements and compatibility
+
+- Needs a Bedrock version with custom commands, Script API 2.2.0 and UI module 2.0.0. If /shop isnt recognized, try /shop:shop.
+
+- It works on its own or together with the armor pack. Enchanting the netherite gear wont disturb its unique tags.

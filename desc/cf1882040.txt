@@ -1,0 +1,90 @@
+JAVA SATURATION 1.0.0 (Achievements Friendly)
+
+Bring Java Edition food to Bedrock. Saturation heals you fast like on Java, a gold outline on the hunger bar shows how much saturation you have left, holding a food shows what it will give you, and every food tells you its hunger, saturation and effects. Inspired by Java's AppleSkin mod.
+
+Achievement friendly: no Experiments, no Beta APIs, no cheats needed
+Script API @minecraft/server 2.12.0 (latest stable), Minecraft Bedrock 1.26.70+
+No player.json: works next to any add-on that changes the player
+Works with Vibrant Visuals and with other add-ons' HUDs
+
+Fast healing, like Java
+
+On Java, a full hunger bar with saturation left heals you much faster than on Bedrock. This add-on brings that back:
+
+- With hunger full (20), saturation above 0 and missing health, you heal every 0.5 seconds: up to 1 health (half a heart) each time.
+
+- Each health point costs 1.5 saturation, exactly as on Java. When saturation runs out, healing goes back to normal.
+
+- Only in Survival and Adventure, and only while the game rule naturalRegeneration is on.
+
+Saturation on the hunger bar
+
+A gold outline around the hunger shanks shows your saturation, like the Java resource packs: one shank outlined for every 2 saturation, counted from the right. When the outline is gone, your hunger bar starts to drop.
+
+Food preview
+
+Hold a food in your hand: the shanks and the saturation outline it would give pulse on the hunger bar, so you can see if eating now is a waste.
+
+Food tooltips
+
+Every food in your inventory gets lines under its name:
+
+- Hunger with shank icons
+
+- Saturation with gold shank icons (Java values)
+
+- Effects the food gives: blue for good ones, red for bad ones, with the chance when it is not 100% (Golden Apple, Enchanted Golden Apple, Pufferfish, Spider Eye, Poisonous Potato, Rotten Flesh, Raw Chicken)
+
+- A note for Honey Bottle (clears Poison), Chorus Fruit (teleports you) and Suspicious Stew (effect from its flower)
+
+- Food from other add-ons gets hunger and saturation lines too, unless that add-on writes its own lines
+
+Java food values
+
+Two foods give a different saturation on Bedrock. The add-on corrects them to Java's values:
+
+FoodBedrockJava (with this add-on)
+
+Sweet Berries1.20.4
+
+Dried Kelp0.20.6
+
+Everything else (hunger 0 to 20, exhaustion from running, jumping and fighting, slow healing, starving) already works like Java on Bedrock and is left as it is.
+
+Commands (cheats on)
+/scriptevent jsat:info shows your hunger, saturation and exhaustion in chat
+/scriptevent jsat:clearlore removes the food lines from your inventory (until you rejoin)
+Works with
+
+- JAVA PVP CORE 4.11.2 or newer: Java PvP Core turns off its own saturation healing while Java Saturation runs, so you never heal twice. Older Java PvP Core versions heal a bit more next to this add-on.
+
+- YTAUN HUD add-ons (Button skill, Mayhem Augments, Skill Tree, Ninefold Arcana): they share one HUD line with Java Saturation. Use their latest versions.
+
+- Pack order does not matter.
+
+How to install
+
+- Open the .mcaddon file. Minecraft imports both packs.
+
+- In your world, turn on YTAUN Java Saturation under Behavior Packs. The resource pack comes with it.
+
+- You don't need to turn on any Experiments.
+
+Requirements and notes
+
+- Minecraft Bedrock 1.26.70 or newer
+
+- Food with the new lines does not stack with food that has none yet. The add-on adds the lines to new food within half a second and stacks it back together.
+
+- Removing the add-on? Run /scriptevent jsat:clearlore first (cheats on), or the lines show as boxes without the resource pack.
+
+- Bedrock's own slow healing still runs next to the fast healing, so healing is a little faster than on Java.
+
+- Multiplayer: every player has their own hunger bar, preview and tooltips.
+
+More addons by me
+
+WEAPONS-Inverted Spear of Heaven: Toji's spear with chain whirl, ambush, Inventory Curse and Heaven's Execution.
+CurseForge MCPEDL
+
+BOSS-THE HARVESTER: a Grim Reaper Plague Doctor boss and the Harves

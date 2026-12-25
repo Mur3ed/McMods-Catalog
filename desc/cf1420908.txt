@@ -1,0 +1,65 @@
+BEDROCK CHUNK LOADER 2.1.0 THE CHUNK LOADER THAT LEARNS YOUR FARMS
+
+PUT DOWN THE BED. CANCEL THE AFK SESSION. LET YOUR FARMS RUN THEMSELVES.
+
+You built the iron farm. You timed the redstone. You wired up the sorting system. Then you went mining, and the second you were out of range, the whole lot froze.
+
+So you got a chunk loader. Your crops kept growing. Your hoppers kept hopping. And your mob farm still produced absolutely nothing. Because here's the dirty secret every other chunk loader keeps quiet about: mobs only spawn near players. Keep the chunks loaded all you like. With nobody there, nothing spawns, and nothing dies.
+
+This one fixes that. It watches your mob farm while you're there, learns exactly what it produces and how fast, then keeps it producing while you're on the other side of the world. No other chunk loader does this.
+
+LEARNED FARMS THE BIG ONE
+
+IT WATCHES. IT LEARNS. IT TAKES OVER.
+
+Turn on Farm mode, show the chunk loader where your farm's mobs die, and hang around while the farm runs. It counts every mob that dies there: what it was, how it died, whether a player got the kill, what Looting they had. After 10 minutes it knows your farm.
+
+Then you leave, and it keeps going. Every kill your farm would have made is rolled through the mob's real loot table, and the drops appear exactly where your real drops appear. Your water streams, hoppers, hopper minecarts and sorters pick them up like nothing changed. Because as far as your farm's concerned, nothing did.
+
+BUILD IT BETTER, GET MORE
+
+There are no preset farm types and no made-up numbers. It learns your farm. A scrappy little iron farm gets a scrappy little iron farm's output. A properly tuned monster gets a monster's output. Your engineering finally pays off while you're not even there.
+
+Any mob farm works. Iron farms. Gold farms. Guardian farms. Raid farms. Creeper farms. Spawner farms. Mobs from other add-ons. If it dies in your kill area, it counts.
+
+AND IT CAN'T BE CHEESED
+
+- No farm, no loot. A chunk loader on a hopper in an empty field produces nothing, because nothing's dying there
+
+- Fighting zombies next to your creeper farm? Doesn't count. Only kills inside the kill areas do
+
+- Bred animals don't count. No infinite beef from one afternoon of wheat
+
+- Player-only drops stay player-only. Iron from zombies, wither skeleton skulls and friends only come from farms where a player gets the kills, just like the real game
+
+- Full storage? It backs up. Drops piling up in the farm pause production until they're collected. No item lag explosions
+
+- Admins set a cap on kills an hour per chunk loader, so nobody's farm prints the whole server's economy
+
+SETTING UP A FARM DO IT ONCE, DO IT RIGHT
+
+It's quick, but it's clever, so read this bit. Two minutes now saves you an afternoon of "why isn't it working".
+
+1 PLACE THE CHUNK LOADER NEAR THE FARM
+
+Anywhere near it works, as long as the whole farm is inside its loaded chunks: the spawning platform, the kill chamber, the collection, all of it. Open the menu and hit Show area to see the loaded chunks outlined in purple. Farm crossing the line? Move the loader or turn the radius up.
+
+2 TURN ON FARM MODE
+
+Open the chunk loader (use it) and switch Farm mode on.
+
+3 MARK WHERE THE MOBS DIE
+
+Hit Add kill area. The menu closes, and an orange outline follows where you're looking.
+
+- Look at the spot where your mobs actually die. Not the spawning platform. Not the chest. The kill point: the lava blade, the magma floor, the trident spot, the fall landing
+
+- You can look through glass, from up to 32 blocks away, so you don't need to climb inside your own kill chamber
+
+- Crouch to place it. The menu pops back up
+
+4 SET THE SIZE
+
+Every kill area has a size slider. 0 is just that one block, and each step adds a block in every direction. Make it big enough to cover every spot where mobs die, and no bigger. Hit Show area again to see your kill areas outlined in orange.
+
+Mobs dying in several separate places? Add up to 8 kill areas.

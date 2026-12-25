@@ -1,0 +1,56 @@
+# Roaround's Random Drops
+
+Every block and mob drops something random. But once your world is made, the drops are locked in forever.
+
+Break dirt and get oak logs. Mine stone and get cake. Kill a zombie and get diamonds. Every world has its own drop list, so no two worlds are the same!
+
+---
+
+## How it works
+- When you create a world, every block and mob is matched to one random item.
+- The match never changes in that world. Dirt always drops the same thing, every time.
+- No two blocks drop the same item.
+- You get the same amount a block would normally drop, so Fortune and Looting still help.
+- Chests, barrels and shulker boxes still drop what's inside them normally.
+- When you die, your items drop normally. Only blocks and mobs are changed.
+
+## Drop Journal
+Every player gets a free Drop Journal when they join.
+- See every drop you've found, like Dirt Oak Log
+- Drops you haven't found yet show as ??? ???
+- Track your progress: Found 37 / 1,104
+- Search for any block you've already found
+- The whole world shares the journal, so friends can find drops together
+
+Lost it? Craft a new one with Book + Dirt.
+
+## Fair Mode (on by default)
+Fair Mode makes sure common blocks like dirt, stone, sand and logs give the things you need to beat the game: wood, cobblestone, iron, coal, obsidian, flint and steel, ender pearls and blaze rods.
+Turn it off for a pure random challenge. Some worlds might be impossible!
+
+## Commands (operators)
+| Command | What it does |
+|---|---|
+| `/scriptevent rd:on` / `rd:off` | Turn random drops on or off |
+| `/scriptevent rd:seed` | Show this world's drop seed |
+| `/scriptevent rd:seed <number>` | Use a set seed so friends can play the same drop list |
+| `/scriptevent rd:reshuffle` | Make a brand new drop list (run it twice to confirm) |
+| `/scriptevent rd:lookup <block>` | See what a block drops |
+| `/scriptevent rd:reveal` | Unlock every drop in the journal |
+| `/scriptevent rd:mobs on/off` | Random mob drops on or off |
+| `/scriptevent rd:fair on/off` | Fair Mode on or off |
+| `/scriptevent rd:menu` | Open the settings menu |
+
+## Great for
+- Challenge videos and "beat the game" runs
+- Multiplayer races on the same seed
+- Anyone who wants survival to feel brand new again
+
+## Notes
+- Bedrock Edition. Works on PC, mobile and console.
+- No Beta APIs needed.
+- Only blocks broken by players are changed. Explosions and pistons drop normally.
+
+---
+
+Found a funny drop? Tell us in the comments!

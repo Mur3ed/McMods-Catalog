@@ -1,0 +1,47 @@
+# Vill Poke Optimy - Serp Pokedrock Optimization Patch
+
+**Vill Poke Optimy** is a compatibility and optimization patch designed specifically to improve performance, fix engine discrepancies, and enhance gameplay when using the popular **Serp Pokedrock** addon in **Minecraft Bedrock Edition**.
+
+---
+
+## What does Vill Poke Optimy do?
+
+This project addresses compatibility issues caused by outdated `min_engine_version` declarations and mismatched entity components. It ensures that Serp Pokedrock mechanics, spawns, and entity interactions function seamlessly on current and updated Bedrock versions (1.20, 1.21, and beyond).
+
+---
+
+## Key Features
+
+* **Serp Pokedrock Optimization:** Tweaks entity behavior files and scripts to prevent lag spikes, freezing, and despawn issues.
+
+* **`min_engine_version` Fix:** Updated manifest configuration so the Bedrock engine recognizes modern entity components rather than falling back to legacy/deprecated behaviors.
+
+* **Localization & Translation (.lang):** Properly maps entity identifiers to eliminate raw unlocalized string tags (e.g., `entity.pokedrock:xxx.name`).
+
+* **Village & NPC Compatibility:** Ensures smooth interaction between custom Pokemon NPCs, structures, and Bedrock village systems.
+
+* **Clean Integration:** Compatible with Singleplayer worlds, Dedicated Servers, and Realms.
+
+---
+
+## Requirements & Installation
+
+### Prerequisites:
+
+1. **Minecraft Bedrock Edition:** Version 1.20.80+ / 1.21+ / 1.26+.
+
+2. **Base Addon:** You must have **Serp Pokedrock** installed and active.
+
+3. **Experimental Toggles:** Enable the following in your World Settings:
+
+* Molang Features
+
+* Custom Biomes / Experimental Gameplay (if required by the base pack)
+
+## Support & Feedback
+
+If you encounter any bugs, crashes, or version conflicts with Serp Pokedrock or Minecraft Bedrock, please leave a report in the **Comments** tab.
+
+Join the Discord to vote for the next add-on you want me to make a patch for
+
+https://discord.gg/v3umsDxYN

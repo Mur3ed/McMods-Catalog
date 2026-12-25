@@ -1,0 +1,21 @@
+Advance Tree Chopper is a Minecraft Bedrock script pack that fells a whole tree when you chop one log with any axe. Sneak and right-click with an axe to turn it on or off. It helps protect player builds, keeps durability fair, and clears leaves fast.Advance Tree Chopper is safe on player builds, so it only fells natural trees and leaves your wooden structures untouched.
+
+Features
+
+- Easy tree chopping: Break one log with any axe to fell the whole tree. No sneaking needed.
+
+- On/Off menu: Sneak and right-click (or long-press) with an axe to turn Tree Capitator on or off. Each player has their own setting, and it starts on.
+
+- Works across tree types: Covers logs, wood, stems and hyphae, including diagonal trees like acacia and Nether fungus trees.
+
+- Build protection: Only chops log groups touching natural leaves, and skips any touching building blocks such as planks, glass, doors or chests.
+
+- Fair durability: Extra logs use axe durability and respect Unbreaking. Extra chopping stops before it would break your axe.
+
+- Fast leaf cleanup: Leaves clear at roughly 20 per second after the tree falls. Leaves near another standing log stay.
+
+- Lag protection: Limits on tree size, spread and leaf removal help prevent lag.
+
+- Action bar message: Shows how many logs were chopped.
+
+Open the .mcpack file with Minecraft Bedrock to import it, then add it to your world as a behavior pack.

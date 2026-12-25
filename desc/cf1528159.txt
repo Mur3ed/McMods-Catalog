@@ -1,0 +1,106 @@
+Diamond's Shop V4.1.0
+
+PLEASE MAKE SURE TO DOWNLOAD THE NEWEST VERSION FOR ALL THE LATEST FEATURES
+THIS NEW UPDATE NOW HAS A RESOURCE PACK WITH IT
+
+What is it?
+
+Diamond's Shop is an Addon that adds the ability to Sell, Buy, and Create Stores! This pack adds over 20+ custom commands and a custom item that you can use that helps you use the commands. The commands uses the identifier "/shop:", so typing that will give you a list.
+
+With this pack you can:
+
+- Buy
+
+- Sell
+
+- Create & Manage Shops
+
+- Create & Manage Player Menus
+
+- Create Personal Warps
+
+- Add money
+
+This pack also have a settings option that lets you adjust certain features for all.
+
+Creating A Shop
+
+We made sure to give you, the players, a lot of customisability when creating the shop. Here is what you can do:
+
+- The Shop's Name
+
+- The Shop's Description
+
+- The Shop Identifier (Separates shops from each other)
+
+Adding Items
+
+As long as you have it in stock, you can sell it. I tried my best to copy the item's data and have it saved to be sold the same way. Here is what it saves
+
+- The Item's Id (Know what item it is)
+
+- Item's Custom Name
+
+- Item's Lore
+
+- If Kept On Death
+
+- Can Destroy
+
+- Can Be Placed On
+
+- Item's Enchantment (If Able)
+
+- Item's Durability (If Able)
+
+- Item's Book Data (If Able)
+
+- Inventory Data (If Able)
+
+When you add an item, you can set how much you are selling, for how much, and how much is in stock. If you are an Admin/Operator, you can set the stock to unlimited. Items will only be grouped if EVERYTHING matches.
+
+Money
+
+Money is the main currency, which is defined as "$". You can make money by selling materials. You can also buy them back for double the price, but you can change it by changing the Dynamic Pricing in settings. Here is what you can sell/buy:
+
+- Coal = $2 | $4
+
+- Copper Ingot = $5 | $10
+
+- Iron Ingot = $10 | $20
+
+- Lapis Lazuli = $15 | $30
+
+- Gold Ingot = $20 | $40
+
+- Diamond = $50 | $100
+
+- Emerald = $100 | $200
+
+These are modifiable in game by the Item List in the main menu. You can set the Sell and Buy prices separately or use the dynamic prices, which defaults to 0.5 (50%)
+
+Personal Warps
+
+Personal warps lets you create warps that is only available to you. It is simple to use, the first warp is free, but after each one will increasing get more expensive. Free to $500 to $1000 to $2000, and so on.
+
+When creating a warp, just stand where you want to create the warp, or know the coordinates, and create the warp. It needs a warp name (which can't be reused by the same player), the coordinates (x, y, z), the dimension, and if it uses the rotation. The rotation means that if you create a warp looking in a certain direction, you will teleport looking that way.
+
+This system has been updated, with a new dynamic menu, to have the ability to create warps with 2 modes: Advance & Simple. You can also now create warps in Custom Dimensions, with some Predefined Dimensions. The Predefined Dimensions will check if that Dimension exist in the world and then checks the dimension that you are in. If you are not in a predefined dimension, then it will create a default Dimension Data and generates a Dropdown with dimensions available. The dimensions will only show once you have unlocked it. You unlock it by entering the dimension.
+
+Advance Mode
+
+Advance will teleport you to the exact coordinates that is provided.
+
+Simple Mode
+
+Simple will teleport you to the coordinates on the centre of the block that you are on.
+
+Predefined Dimensions
+
+- Vanilla Dimensions (Overworld, Nether, The End)
+
+- Dimensional Travels Add-On (In The Marketplace)
+
+Player Menu Shops
+
+These unique menus are saved directly to each player, allowing you to access them easily. Simply use the shop item on the player to browse their offerings, but remember, the player must be online for you to make a purchase. Transactions are cancelled if the player disconnects during the process, so always ensure smooth connection. You can buy both items and services, but please purchase from 

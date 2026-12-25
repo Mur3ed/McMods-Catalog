@@ -1,0 +1,79 @@
+Bedrock QoL Suite
+
+A modular, high-performance Quality-of-Life add-on for Minecraft Bedrock Edition (1.21+) built with the modern Script API (@minecraft/server). Designed to reduce repetitive survival micromanagement while maintaining balanced vanilla mechanics.
+
+Features
+
+1. Dynamic Lighting
+
+- Held Light Sources: Torches, lanterns, glowstone, campfires, lava buckets, froglights, copper bulbs, and beacons emit real-time dynamic light around the player.
+
+- Stance Detection: Dynamic lighting adjusts between standing height (y + 1) and feet level (y) when swimming or crawling in 1-block spaces.
+
+- Water Safety: Dynamic light placements do not overwrite water source blocks.
+
+2. Agriculture & Automation
+
+- Balanced Crop Growth:
+
+- Standard crops follow a vanilla-adjacent growth cycle accelerated by a configurable multiplier (default: 1.25x).
+
+- Sweet berry bushes and cave vines use an accelerated foraging interval (5 seconds).
+
+- Right-Click Harvest: Right-clicking mature crops harvests drops and replants in a single action.
+
+- Signless Storage Automation: Crops harvested near any chest or barrel (within 10 blocks) deposit automatically without requiring labeled signs. Signs can still be placed for explicit multi-crop sorting.
+
+- Composter Routing: Setting up a chest above a hopper and composter within 10 blocks automatically receives surplus seeds and compostable items.
+
+- Farmland Protection: Farmland maintains hydration, resists trampling, and is protected from explosion damage.
+
+3. Inventory & Container Sorting
+
+- Quick Sorter Item: A dedicated management tool (qol:quick_sorter) with custom texture, inventory locking, and keep-on-death retention.
+
+- Container & Backpack Menus:
+
+- Category: Groups items by tools, armor, weapons, ores, building blocks, and consumables.
+
+- Tier / Quality: Sorts gear by material tier (Netherite down to Wood) and enchantment presence.
+
+- Alphabetical (AZ): Sorts by item display name.
+
+- Quantity: Sorts by stack size descending.
+
+- Compact: Merges matching partial stacks.
+
+- Hotbar Protection: Locks hotbar slots (08) during inventory sorting.
+
+- Usage:
+
+- Right-click any container with the Quick Sorter item to open container sorting options.
+
+- Normal attacks / punches break containers without menu interference.
+
+- Containers automatically sort upon closing when configured (strictly operates on pure storage: chests, barrels, and shulkers; exempts furnaces, blast furnaces, smokers, hoppers, dispensers, droppers, and crafters).
+
+4. Mob Health Bars
+
+- Typography: Segmented health bar nameplate formatted using Minecraft font glyphs.
+
+- Broad Entity Coverage: Renders over hostile, neutral, and passive mobs.
+
+- Visibility: Nameplates render at extended distance up to 64 blocks without requiring crosshair targeting.
+
+5. Survival Utilities
+
+- Morning Creeper Despawn & Daylight Burn: Surface creepers exposed to morning sunlight catch fire and burn in daylight like zombies and skeletons, with configurable burning, fizzing smoke poof particles, and despawn behavior. Underground caves, ravines, and named creepers are completely protected.
+
+- Experience Magnet: Collects loose XP orbs within 32 blocks toward the player.
+
+- Ground Egg Incubation: Laid chicken eggs on ground incubate over 30 seconds and hatch into chicks, subject to local density limits.
+
+- Auto Totem: Triggers Totem of Undying protection from inventory, hotbar, or offhand (supporting stacked totems and void rescue).
+
+- Auto Shield: Raises an equipped shield (offhand or main hand) against incoming attacks without crouching.
+
+- Auto Fishing: Detects bobber movement and recasts automatically.
+
+- Campfire Defense, Healing & Debuffs: Lit campfires provide area-of-effect regeneration for players, pets, neutral mobs (e.g. iron golems, bees, pandas), and passive mobs (e.g. livestock, villagers). Hostile mobs within 10 blocks are repelled, kept continuously on fire (3s duration), take campfire damage, and receive tactical debuffs (Slowness, Weakness, Minin

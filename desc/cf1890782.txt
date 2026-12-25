@@ -1,0 +1,39 @@
+Beast Whistle
+
+Call your tamed animals like a horse in an open-world game. Bind a whistle to your pet, blow it to let the animal go, and blow it again to call it back. The whistle never takes over your pet once called, it goes back to its usual behavior.
+
+How It Works
+- Bind Use an empty whistle on a tamed animal. The whistle takes the animal's name.
+- Release Blow the whistle (low tone). Your pet slips away as soon as nobody is looking at it.
+- Call Blow it again (high tone). Your pet appears out of sight on safe, open ground and comes to you.
+- Unbind Sneak + use the whistle.
+
+Keep Your Pets Safe
+- A released pet that has slipped away can't be hurt, despawn or get lost. It keeps its name, owner and gear until you call it back.
+- Pets never appear in mid-air or on fire, magma, campfires or cactus.
+- Lost your whistle? Craft a new one, sneak + use it, and pick your animal from the list.
+
+Features
+- Works with any tamed animal horses, donkeys, camels, llamas, wolves, cats, parrots and add-on creatures
+- Mounts that don't follow you (horses, donkeys, camels, llamas) appear close by, ready to ride
+- One whistle per animal carry several to manage a whole stable
+- Other players can't bind an animal that is already bound to your whistle
+- 3D whistle model when held, with custom call and release sounds
+- Works together with creature add-ons such as World of Snakes
+
+Crafting
+- Beast Whistle 1 Iron Ingot + 1 String (shapeless)
+
+Commands (cheats required)
+- /scriptevent bwh:status list bound animals
+- /scriptevent bwh:version show the add-on version
+
+Requirements
+- Tested on Minecraft Bedrock 26.x
+- Minecraft Bedrock 1.21.90 or newer
+- No experimental toggles needed
+- Apply both the Behavior Pack and the Resource Pack
+
+Notes
+- Release your pet before travelling far. A pet left behind in an unloaded area can't hear the whistle.
+- In third-person view you may see a pet vanish in a small puff of smoke. This is normal.

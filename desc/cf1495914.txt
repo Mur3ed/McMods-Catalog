@@ -1,0 +1,55 @@
+Better Minecart Add-on (Bedrock Edition)
+
+Created by: Arjun Sharma
+
+About This Add-on
+
+Tired of how incredibly slow vanilla minecarts are in Bedrock Edition? The Better Minecart add-on completely overhauls minecart speeds, making your rail networks actually worth building!
+
+Instead of pushing the speed to game-breaking limits that cause bugs, this add-on gives the power back to the player. You can now choose between three different versions to find the perfect speed for your specific world!
+
+Choose Your Speed (Version Guide)
+
+v1.0.2 (The Sweet Spot) - Speed: 0.75 | 15 blocks/sec
+
+Highly Recommended! This version is 87.5% faster than vanilla. It hits the absolute perfect balance between blistering high-speed travel and keeping your cart firmly attached to the rails during sharp turns.
+
+v1.0.1 (Safe & Steady) - Speed: 0.65 | 13 blocks/sec
+
+62.5% faster than vanilla. A reliable, modest boost that is perfect for complex rollercoasters and highly intricate rail networks with lots of twists.
+
+v1.0.0 (The Straightaway Bullet) - Speed: 1.2 | 24 blocks/sec
+
+Exactly 3x faster than vanilla.
+
+WARNING: This speed is unhinged! Because of Bedrock's hardcoded physics, going this fast will cause your minecart to derail and fly off the tracks on corners. It is not recommended for rollercoasters. However, if you are building massive, perfectly straight travel lines (or constructing physical walls around your turns to catch the cart), this is the fastest way to travel!
+
+Key Features
+
+Player Choice: Whether you need a stable rollercoaster or a straight-shot bullet train, pick the exact speed limit needed for your railway.
+
+Zero Rubberbanding: Unlike other "fast minecart" mods that set the speed to 999 and break the game's physics engine, this add-on dials in specific limits to prevent carts from glitching or reversing direction on powered rails.
+
+Lag Optimized: Custom tweaks to the conditional_bandwidth_optimization component ensure that your game won't struggle to render the minecart's movement, even at high speeds.
+
+Survival & Multiplayer Friendly: Perfect for long-distance travel, automated storage systems, and massive redstone builds.
+
+Technical Details
+
+Supported Versions: Minecraft Bedrock Edition (1.16+)
+
+Format: .mcpack (Behavior Pack)
+
+Modified Entities: Minecart
+
+Vanilla Comparison: Default vanilla speed is 0.4 (8 blocks/sec).
+
+Installation Instructions
+
+1. Choose your desired speed version and download the .mcpack file.
+
+2. Double-click the file to automatically open and import it into Minecraft Bedrock Edition.
+
+3. Apply the Behavior Pack to your world settings.
+
+4. Build a track with powered rails and enjoy the ride!

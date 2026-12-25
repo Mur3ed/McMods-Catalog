@@ -1,0 +1,50 @@
+Kittys Custom Image Diy Sidebar Scoreboard
+
+Set Sidebar Score Images:
+
+You Can Edit The Logo image From The Pack Itself Just Change Logo1.png To Any Image You Like :)
+Save The Pack And Your Ready To Go!
+
+Pack Allows Actionbar, TitleRaw And Sidebar Score To ALL Be On Screen
+
+Command Used In Image:
+execute as @a run titleraw @s title {"rawtext":[
+
+{ "text" : "7o ===================="},
+
+{ "text" : "7\n Time Played:\n2 "},
+
+{"score":{"name":"*","objective":"Days"}},{"text":"D "},
+
+{"score":{"name":"*","objective":"Hours"}},{"text":"H "},
+
+{"score":{"name":"*","objective":"Minutes"}},{"text":"M "},
+
+{"score":{"name":"*","objective":"Seconds"}},{"text":"S "},
+
+{ "text" : "7\n Money: 6$"},{"score":{"name":"*","objective":"Money"}},
+
+{ "text" : "7\n Deaths: 4"},{"score":{"name":"*","objective":"deaths"}},
+
+{ "text" : "7\n Rank: fMember"},
+
+{ "text" : "7\n Warnings: 4"},{"score":{"name":"*","objective":"Warning"}},
+
+{ "text" : "7\n Player: 6"},{"selector":"@s"},
+
+{ "text" : "7\n Entites: 4"},{"score":{"name":"*","objective":"Entites"}},
+
+{ "text" : "\n7o ===================="},
+
+{ "text" : "e\n Realms.gg/====="},
+
+{ "text" : "e\n Discord.gg/====="}
+
+]}
+
+Let Me Know If You Have Any Issues In My Discord Kittys Builds!*
+
+Want Builds? Also Check in My Discord I Have Over 500 Builds For Bedrock!
+And I Made A Build Bot That Works In Realms!
+
+https://discord.gg/aujyATgMVy

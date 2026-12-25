@@ -1,0 +1,167 @@
+# Gojo UI
+
+A custom interface pack for **Minecraft Bedrock Edition** and **MCPE**.
+
+Gojo UI gives Minecraft a cleaner menu layout, extra HUD information, and a custom title-screen background. It is a **resource pack only**. It does not add new items, mobs, or worlds.
+
+---
+
+## What you get
+
+### Custom menus
+
+- Redesigned start screen with a side menu
+
+- Cleaner play, pause, settings, and chat screens
+
+- Worlds and friends combined on one play screen
+
+- Custom buttons, icons, dialogs, and fonts
+
+- Import world / export world / quick play buttons shown on mobile
+
+- World folder name shown in the world list (Windows, iOS, Android)
+
+### HUD extras
+
+- Compass, clock, and recovery compass on the HUD
+
+- XP amount and XP percent
+
+- Boss bar percent
+
+- Held-item durability
+
+- Arrow count while holding a bow or crossbow
+
+- Chunk position (on by default)
+
+- Optional Overworld / Nether coordinates
+
+- Optional item ID label
+
+- Inventory overlay on the HUD (Tab on PC; toggle on mobile)
+
+- Chat docked lower, closer to Java-style chat
+
+- F1-style hide GUI button for touch
+
+### Inventory helpers
+
+Best in **Classic UI**:
+
+- Quick-craft button
+
+- Auto-move / auto-drop / creative destroy modes
+
+- Chest take-all / dump buttons
+
+- Empty-slot and held-item counters
+
+### World look
+
+- Grass sides use the top grass texture
+
+- Clearer water and much less underwater / lava fog
+
+- Block-break, explosion, and splash-potion particles turned down
+
+- Pumpkin and spyglass overlays made easier to see through
+
+---
+
+## Theme
+
+The menu wallpaper is a custom Gojo-inspired background. Menus stay on the left. The artwork fills the rest of the screen.
+
+---
+
+## Install
+
+1. Download **Gojo UI.mcpack**.
+
+2. Open the file so Minecraft imports it.
+
+3. Go to **Settings Global Resources** and turn **Gojo UI** on.
+
+You can also enable it on a single world.
+
+5. Restart your Minecraft
+
+**Important:** restart the game after enabling the pack or some screens will not update.
+
+### Load order
+
+- Use this pack as your main UI pack.
+
+- Put any extra background / theme packs **above** Gojo UI.
+
+---
+
+## Requirements
+
+- Minecraft Bedrock / MCPE
+
+- No behavior pack
+
+- Works in single player and on most servers (resource pack only)
+
+For the custom fonts to behave, English as the game language works best.
+
+---
+
+## Settings you can change
+
+Open the pack and edit `betmc_config/config.json` to toggle:
+
+- Chunk / dimension coordinates
+
+- Item ID label
+
+- Enchantment text on the HUD
+
+- World folder names on the play screen
+
+- Menu fonts (Noto Sans, Nunito, Comic Relief, Samsung One)
+
+- Custom background on or off
+
+Compass, clock, and similar HUD icons use numeric item IDs. After a big Minecraft update those IDs can change. If the wrong item appears on the HUD, update the IDs in that config file.
+
+---
+
+## Notes / known limits
+
+- This pack is based on a beta UI framework. A Minecraft update can shift menus.
+
+- Some inventory extras work only in **Classic UI**, not Pocket UI.
+
+- The HUD inventory overlay is more complete on PC than on mobile.
+
+- A music-player tab exists in settings, but music files are not included.
+
+---
+
+## Credits
+
+**Gojo UI** uses the **BetMC UI** framework by **BetSoi2411 / BetMC2411**.
+
+BetMC UI is licensed under **GNU GPL-3.0**. This pack keeps that license.
+
+Additional HUD / dialog / chat code credited in the original pack:
+
+- Asaki Yuki
+
+- TLGM2308
+
+Background art is fan-made menu artwork for this pack.
+
+Satoru Gojo and Jujutsu Kaisen belong to their original owners. This is an unofficial fan project and is not approved by those owners or by Mojang / Microsoft.
+
+---
+
+## Support
+
+After installing, restart the game.
+
+If menus look mixed with another UI pack, disable the other UI pack or change the resource pack order.

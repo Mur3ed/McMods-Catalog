@@ -1,0 +1,89 @@
+Paste the block below into the project Description, with the editor set to Markdown. Paste only that block. CurseForge already prints the project title, so this text uses bold lines instead of # headings. It also leaves out backticks, underscores, and square brackets, which that editor shows raw or turns into italics and broken links.
+
+Secure. Contain. Protect.
+
+Version 0.5 for Minecraft Bedrock 1.26.60 and newer. No experimental toggles.
+
+Site-19
+
+Use the blueprint on open ground and the facility builds itself: a walled compound with a main gate, watchtowers, a car park, and a helipad, and three storeys around one lift hall.
+
+- Entrance Zone, ground floor: lobby, cafeteria, medical bay, offices, records, armoury, firing range, Site Command.
+
+- Light Containment, first level down: D-Block, SCP-914, SCP-173, the testing chamber, and the low-risk chambers.
+
+- Heavy Containment, second level down: SCP-106, SCP-096, SCP-049, SCP-682 and others, with control rooms, two wings of cells, and the power hall.
+
+68 rooms, 23 populated cells. In a flat world the containment floors stand on top of the ground floor.
+
+Keycards
+
+You start with a Level 1 keycard, an orientation packet, and a Site Directory.
+
+- Level 1 opens Gate A and the Entrance Zone.
+
+- Level 2 opens Light Containment.
+
+- Level 3 opens Heavy Containment and Gate B.
+
+- Each room uses the level written on its sign.
+
+- Spare Level 2 and Level 3 cards are in Records.
+
+A shut door blocks light. Research points buy the next card. SCP-914 on Fine raises a card by one level. If a reader refuses the card in your hand, the message names those three places.
+
+Finding your way
+
+You also get a Site Directory. It lists every room by floor and hall, with the keycard level on the door. Any Foundation terminal can show the list again.
+
+Speakers name the zone when you enter it. They stay quiet during a breach, and while main power is off.
+
+Work shift
+
+Talk to the Clerk in the lobby, or choose Work Shift on a terminal. You get three jobs in rooms your clearance can reach. Finish them and turn the shift in. You are paid in research points, and your clearance goes up one level. The next shift is available after three minutes.
+
+If a breach is already open and your clearance can enter that room, one of those jobs becomes the response. Sealing it does not raise your clearance.
+
+Breach response
+
+When an anomaly leaves its cell, the site PA names it and the room from the Site Directory, then gives the recontainment step from its dossier. That response stays open until the cell is sealed. Sealing pays a research-point bonus on top of the smaller one. Mobile Task Force still arrives. A Level 1 card still cannot open Heavy Containment, and the response does not hand you a keycard.
+
+Weapons
+
+The rifle, the pistol, and the stun baton are models in your hand. Security, MTF, and Chaos carry the same rifle. The femur breaker is a clamp and a ram.
+
+Lifts and stairs
+
+Press the button inside a lift and choose a floor. Hold a Level 2 card for Light Containment and a Level 3 card for Heavy Containment. The lifts stop when the power fails. The emergency stairs do not.
+
+The anomalies
+
+The pack has 55 anomalies: 25 creatures, 15 items, 12 interactive blocks, the Pocket Dimension, a furniture store that is bigger inside than outside, and the SCP-5000 scenario.
+
+- SCP-173 moves when nobody is looking.
+
+- SCP-096 hunts anyone who saw its face.
+
+- SCP-106 drags you into its Pocket Dimension.
+
+- SCP-682 adapts to whatever hurts it.
+
+- SCP-939 hunts by sound.
+
+- SCP-023 starts a 90-second clock when you meet its eyes.
+
+- SCP-914 refines items.
+
+- Wear SCP-178 and a figure hunts you until you take the glasses off.
+
+- SCP-107 changes the weather.
+
+- SCP-205 moves only while nobody is looking.
+
+A cell knows when its SCP has left. A breach names the anomaly and the room, stays open until the cell is sealed, and calls in MTF.
+
+Install
+
+- Download the version 0.5 addon file.
+
+- Open the file. Minecraft imports the behavior pack 

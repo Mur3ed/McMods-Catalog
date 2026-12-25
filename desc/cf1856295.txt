@@ -1,0 +1,125 @@
+Admin Tools adds an Admin Panel item with its own custom interface. Manage players, teleports, bans, warnings and your world with a few taps no commands needed. Works on singleplayer worlds, LAN, Realms and servers. No experimental features needed.
+
+New in Update 1.2
+
+- Protected zones: protect your spawn or shop. Only admins can build there, and you choose per zone if chests, PvP, explosions and mob spawning are blocked
+
+New in Update 1.1
+
+- All players at once: heal, bring, freeze, gamemode, effects and items for everyone
+
+- God mode and effects (16 effects, level 15) for single players
+
+- Last death point and player stats (playtime, joins)
+
+- Take or delete single items from a player's inventory
+
+- Auto messages every 160 minutes
+
+- Maintenance mode: only admins can join
+
+Getting started
+
+- Activate the behavior pack (the resource pack is added automatically).
+
+- Give yourself the admin tag and the panel:
+
+- /tag @s add Admin
+
+- /give @s admintools:admin_panel
+
+- Use the Admin Panel item (right-click / long-press).
+
+Only players with the Admin tag can open the panel. Alternative: /scriptevent admin:open
+
+Features
+
+Players
+
+- Player info: health, position, gamemode, effects, warnings, playtime, joins, last death point
+
+- Teleport to a player or bring them to you
+
+- Heal & feed, clear effects, strike with lightning
+
+- Give effects (16 effects, level 15, 30 seconds to unlimited)
+
+- God mode: no damage, no hunger, no drowning or burning
+
+- Change gamemode
+
+- Freeze / unfreeze
+
+- View inventory with armor; take or delete single items, or clear all
+
+- Give items (any item ID, 164)
+
+- Warn, kick and ban
+
+- All players: heal, bring, freeze, gamemode, effects, items and clear effects for everyone at once
+
+Teleport
+
+- Warps: add, delete and teleport (up to 40)
+
+- Teleport to coordinates in any dimension
+
+Announcements
+
+- Send a message to everyone as chat, big title or action bar, with sound
+
+- & color codes supported
+
+- Auto messages: up to 10 messages sent one after another every 160 minutes
+
+World
+
+- Day / night, clear / rain / thunder
+
+- 12 game rules with one tap
+
+- Difficulty, world spawn, remove hostile mobs
+
+- Protected zones: up to 40, around you or from two corners
+
+- Block building, chests and doors, PvP, explosion damage, monster or animal spawning
+
+- Show the border, zone name when a player enters
+
+Moderation
+
+- Temporary bans (1 hour to 30 days) or permanent bans
+
+- Ban offline players by name
+
+- Ban list with unban
+
+- Warnings with automatic kick and automatic ban (limits can be changed)
+
+- See which admins are online
+
+- Maintenance mode: only admins can join, with your own message
+
+For admins
+
+- Vanish (invisible to other players)
+
+- Heal me, my gamemode
+
+- Clear lag: removes dropped items and XP orbs
+
+- Action log: the last 60 admin actions
+
+- Settings: welcome message, join notifications, warning limits
+
+- Give the panel to other players and make them admins
+
+Notes
+
+- All data (warps, zones, bans, warnings, log, settings, stats) is saved in the world.
+
+- The host of a local world can't be kicked or banned (Minecraft limitation). On Realms and servers this works.
+
+- Works together with our Casino Games add-on.
+
+Minimum version: 1.26.10

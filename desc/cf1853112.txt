@@ -1,0 +1,46 @@
+Fourth Dimension Bag
+
+A bag that holds far more than it should. Right-click it and a skeleton keeper rises from blue soul fire, carrying your own personal 54-slot chest.
+
+Important
+- Apply both the behavior pack and the resource pack
+- Your storage is kept under the world spawn don't remove the fdb_vault ticking area
+
+How It Works
+- Right-click the bag a blue magic sigil turns on the ground and soul fire bursts up in front of you
+- The keeper rises a skeleton climbs out of the flames, bones rattling, holding a chest
+- Right-click the skeleton your 54-slot chest opens (double-chest size, full stacks)
+- Walk away or look away for 5 seconds the fire flares up and the keeper sinks back into the ground
+
+Items
+- Fourth Dimension Bag summons your keeper and your chest
+- Recipe 1 Diamond, 1 String, 1 Leather (shapeless any slots)
+
+Features
+- One storage per player every bag you own opens the same chest
+- Lose the bag, keep your items craft a new bag and everything is still there
+- Owner only other players can't summon or open your chest
+- Safe return the keeper goes home when you walk away, teleport, die, leave the game or change dimension
+
+The Keeper
+- Classic skeleton with glowing eyes and mouth
+- Blue top hat, red nose, red collar and a tattered blue cape that sways
+- Turns to face you as it rises
+
+Soul Fire
+- Vanilla-style soul flames with a turning blue sigil, dirt and floating souls
+- Lights up the area with a blue glow
+- Never burns, spreads or hurts anything
+- Clears grass and flowers where it appears (crops and sweet berry bushes are left alone)
+
+Requirements
+- Tested on Minecraft Bedrock 26.x
+- Minecraft Bedrock 1.21.90 or newer
+- No experimental toggles
+- Apply both BP and RP
+
+Notes
+- Shulker boxes don't fit in the chest
+- Uses 1 ticking area (Bedrock allows 10 per world)
+- Works in single-player and multiplayer
+- Separate pack, works with other add-ons

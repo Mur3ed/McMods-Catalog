@@ -1,0 +1,121 @@
+This Resource Pack fixes a lot of issues in the game related to textures, models, animations, particles, and more. Both default and classic textures are supported.
+
+Full list of fixes:
+
+BLOCKS
+
+- Structure Blocks now use the correct textures [MCPE-48224]
+
+- Bee Nests and Beehives now correctly play wood sounds when placed [MCPE-53577]
+
+- The carried Grass Block top texture now matches the sides
+
+- Various fixes related to the command completion screen
+
+- Fixed 'lit_blast_furnace', 'lit_furnace' and 'lit_smoker' icons [MCPE-48042]
+
+- Fixed all 'standing_sign' and 'wall_sign' variants
+
+- Fixed 'tripwire' icon
+
+- Fixed 'powered_repeater' and 'unpowered_repeater' icons
+
+- Fixed 'powered_comparator' and 'unpowered_repeater' icons
+
+- Fixed 'potatoes' and 'carrots' icons
+
+- Fixed 'bamboo_sapling' icon
+
+- Fixed all 'candle_cake' variants (suggested by @agentms_)
+
+- Obsidian and Crying Obsidian can no longer be randomly rotated
+
+- Blackstone slabs, stairs and walls now use the correct textures on their top and bottom sides
+
+- Fixed the names of all "Per Bend" banner patterns [MCPE-169579]
+
+- Coral blocks now use the correct sounds [MCPE-76182]
+
+ENTITIES
+
+- Pillagers now have the correct height [MCPE-42631]
+
+- Shulkers are properly scaled now [MCPE-41736]
+
+- Tropical fish no longer have random rotations while flopping
+
+- Fixed the scale of fireballs and small fireballs [MCPE-66385]
+
+- Added level indicators for Zombie Villagers
+
+- Unskilled villagers now use the unskilled villager overlay
+
+- This isn't noticeable with the vanilla textures, but any modifications made to the texture will now be reflected in-game
+
+- Fixed the speed and range of all baby mobs' legs in their walking animations [MCPE-108385] (suggested by ExDrill)
+
+- Fixed Husks scale [MCPE-234633]
+
+- Burning arrows no longer look like theyre damaged by fire
+
+TEXTURES
+
+- Item Frame and Glow Item Frame breaking particles no longer display black borders
+
+- Fixed Pillager arms' back texture (suggested by @LilDibbun) [MCPE-48628]
+
+- Cats, Pandas and Wandering Traders Spawn Eggs now match the others in version locked worlds
+
+- Fixed misplaced head layer on some librarian Villagers and Zombie Villagers [MCPE-47297]
+
+- Fixed Ominous Banner's plain texture [MCPE-43233]
+
+- All the "Per Bend" banner patterns are now consistent with each other
+
+- Several Nether Update textures now match their Java Edition counterparts [MCPE-66085]
+
+- Fixed Phantom Eyes' texture (suggested by @agentms_)
+
+- Fixed Phantom having two incorrectly visible pixels when under the effect of invisibility
+
+- A few Caves & Cliffs textures now match their Java Edition counterparts [MCPE-122544]
+
+- Fixed opaque Azalea and Flowering Azalea leaves' background colors [MCPE-170481]
+
+- Fixed carried and opaque Mangrove leaves' background colors [MCPE-170481]
+
+- Fixed double chest and double trapped chest textures not matching the single chests
+
+- Fixed Z-fighting in horse reins
+
+- Fixed multiple issues with desert Villagers and Zombie Villagers' sandals and arms
+
+- Purple Glazed Terracotta's "sword" shape outline has been tweaked;
+
+- Removed grayish pixels from the Camels leg [MCPE-170480]
+
+- Corrected shape and color of unused levitation potions
+
+- Dirt background in UI now matches the dirt block
+
+- Fixed unused unskilled villager texture using the weaponsmith's clothes
+
+- Zombie Villagers' hat layering now matches regular villagers on all professions
+
+- Updated trident texture to be symmetrical
+
+- Warm frog's mouth texture is now consistent with the other types [MCPE-171722]
+
+- Fixed the bottom of Parrots' heads being inverted
+
+- Fixed inconsistent pixels in Trial Spawner's ejecting textures
+
+- All potion and tipped arrow colors are now fully accurate
+
+- The two most notable changes are the arrow of slow falling and the arrow of Infestation (which was suggested by @agentms)
+
+- Removed the misplaced pixel from the pink petals item [MCPE-171266]
+
+- Fixed copper torch flame particle [MCPE-228166]
+
+- Fixed baby Glow Squids M

@@ -1,0 +1,41 @@
+**This is not a port of the Continuity Java mod. This is the official Bedrock Continuity, made from scratch.**
+
+Continuity makes the ground in your world look like one connected landscape. Where two terrain blocks meet, their textures blend into each other and the seam breaks up into a natural, noisy transition. It works on the top faces and the sides, and it comes with Vibrant Visuals support.
+
+### Features
+
+- **14 blending blocks:** wet and dry farmland, grass, mycelium, sand, red sand, gravel, clay, podzol, dirt path, mud, rooted dirt, dirt and coarse dirt.
+
+- **Blend rank system:** when two blocks touch, the stronger one blends in a little of the weaker one, and the weaker one blends in a lot of the stronger one. They meet in the middle.
+
+- **Smart junctions:** where three or more block types meet, every seam is still covered, with no hard lines at the corners.
+
+- **Plants stay put:** flowers, grass, crops, cactus and sugar cane are protected when the block under them is swapped. If one pops off, it is put back.
+
+- **Vibrant Visuals ready:** the blend textures come with matching MERS files.
+
+- **Works on existing worlds:** blocks convert themselves as you play. Nothing needs to be placed or spawned.
+
+### How it loads
+
+- Blocks are processed in small **848 chunks**, nearest to you first.
+
+- When you join a world you get a short **"Don't move" countdown (10 seconds)** while the first big scan runs. This scan is heavy and can cause lag, so stand still.
+
+- After that, travelling **128 blocks** triggers a silent rescan with no warning and no timer.
+
+### Tips
+
+- To switch the blending off before removing the addon, run `/tag @s add cont_revert`. Everything turns back to vanilla.
+
+- Planting on a converted block flips it back to vanilla first, so you may need to click twice.
+
+### Requirements
+
+- Minecraft Bedrock Edition 1.26.0 or newer
+
+- Both packs enabled: **Continuity BP** and **Continuity RP**
+
+### Credits
+
+Rehuxzz

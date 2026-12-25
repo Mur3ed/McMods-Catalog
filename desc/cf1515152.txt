@@ -1,0 +1,27 @@
+What is Fast Regen?
+
+Have you ever found yourself regenerating health too slowly, with no potions or golden apples?
+
+Fast Regen is a Bedrock Edition addon designed to optimize player health regeneration, freeing you from the slow default regeneration speed of Bedrock Edition.
+
+Under default settings, health regenerates at a rate of 2 health points per second. One health point is restored after a 0.5second delay, and each regeneration consumes 1 hunger point (saturation is prioritized).
+
+Visual Panel
+
+OP players can change the regeneration speed using the visual panel.
+
+[
+
+NonOP players can only view the current regeneration speed setting.
+
+[
+
+Command
+
+/heal_config Opens the regeneration speed configuration panel.
+
+Miscellaneous
+
+- No need to enable Beta APIs.
+
+- Achievement friendly.

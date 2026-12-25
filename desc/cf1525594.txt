@@ -1,0 +1,83 @@
+Turn vanilla survival into life inside the Exclusion Zone. Radiation builds up every second, dynamic anomalies lurk across the world, emissions force you underground, and your PDA is the only thing between you and a lethal dose.
+
+Works in single player, on Realms and on dedicated servers 100% stable Script API only, no Beta APIs, no experimental toggles, Vibrant Visuals (PBR) compatible.
+
+A tribute to the memory of the 1986 Chornobyl disaster and the people who contained it.
+
+New in v2.0.0
+
+- Upgraded Pixel-Art Textures completely redrawn crisp vanilla-style 1616 textures for the Zone PDA and Anti-Rad Pills, plus 7 brand-new items and a wearable 3D Gas Mask helmet layer.
+
+- Wearable Zone Gas Mask (chornobyl:gas_mask) equips in your helmet slot, renders on your head, and cuts radiation intake by 35% (stacks with protective armor down to 30% exposure).
+
+- Dynamic Zone Anomalies & Zone Bolts (chornobyl:bolt) three anomaly hazards (Gravitational Vortex, Thermal Burner, Electro Discharge) appear as you explore. Use Zone Bolts to scan nearby anomalies, safely discharge them for 20s, and uncover rare Artifacts.
+
+- 3 Collectible Zone Artifacts & Lead Container carry Medusa (Resistance I), Fireball (Fire Resistance), or Moonlight (Speed I + Night Vision) for passive RPG buffs, or sell them in your PDA for bonus points. Carry a Lead Artifact Container to block 80% of artifact radiation.
+
+- Real Overhead Shelter System getting under a solid roof or underground during Emission, Radioactive Rain, Acid Dew, Ash Fall, or Ion Pulse drops event exposure by 65% and displays a [SHELTER] badge on your dosimeter.
+
+- Live Geiger Counter & Emission Siren Audio authentic Geiger counter clicks speed up as your dose rises (toggleable in PDA), paired with Emission warning sirens and anomaly discharge sounds.
+
+- Zone Medkit (chornobyl:medkit) instant emergency heal (Instant Health + Regeneration II) while removing 150 mSv of radiation.
+
+- Daily Zone Contracts a fresh bonus-points task every in-game day inside your PDA (ore mining, anomaly sweeps, decontamination, hot-zone endurance, artifact hunting).
+
+- In-Game Admin Panel (/scriptevent chornobyl:admin) operators and tagged admins can trigger or stop any of the 15 Zone events, spawn test anomalies, reset radiation, and tune radiation scale, anomalies, Geiger audio, and shelter rules.
+
+- Full 14-Language Localization every menu, item, contract, event, and message is now 100% translated across all 14 supported languages (no more English fallback).
+
+- 100% Save-Safe Upgrade keeps all pack UUIDs, player radiation, points, and professions from v1.x worlds intact.
+
+Radiation & Shelter
+
+Radiation rises about 1 mSv per second (max 1000) and depends on:
+
+- Biome forests, taiga and plains are safest; deserts, savanna and badlands are worst
+
+- Dimension Nether 1.7, End 1.35
+
+- Armor & Gas Mask Zone Gas Mask protects 35%; leather, gold, chainmail and turtle pieces protect 12% each; iron, diamond and netherite conduct it (+8% to +18% each)
+
+- Overhead Shelter standing under a solid roof or cave cuts outdoor hazard events (Emission, Radioactive Rain, Acid Dew, Ash Fall, Ion Pulse) to 0.35
+
+- Zone events from 40% to +90%
+
+- Artifacts carried artifacts add passive radiation (+0.35 to +0.55 mSv/s), reduced by 80% with a Lead Artifact Container
+
+In a safe biome with protective armor (or sheltered with a Gas Mask) and no active hazard pressure, radiation slowly drops.
+
+Dose
+Effect
+
+250 mSv
+Nausea
+
+450 mSv
+Poison + nausea
+
+700 mSv
+Wither + strong nausea
+
+Lower your dose: Anti-Rad Pills 250 Zone Medkit 150 (+ Heal & Regen II) Milk Bucket 40 Honey Bottle 25 mSv
+
+Anomalies & Artifacts
+
+Explore carefully three dynamic Zone anomalies spawn with distinct particle signatures:
+
+Anomaly
+Hazard
+Potential Artifacts
+
+Gravitational Vortex
+Knockback + Slowness + rad spike
+Medusa, Moonlight
+
+Thermal Burner
+Fire burst + burn damage + rad spike
+Fireball, Medusa
+
+Electro Discharge
+Shock + Nausea + heavy rad spike
+Moonlight, Medusa
+
+Use a Zo

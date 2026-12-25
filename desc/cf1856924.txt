@@ -1,0 +1,53 @@
+This is an addon that recreates/rebuilds the "The Awakening" mod. It's still under development, so some things may change. Currently, it includes 15 powers from the mod, which are:
+
+Pyrokinetic
+
+Chronokinetic
+
+Teleporter
+
+Shadow
+
+Brawler
+
+Velocity
+
+Cryokinetic
+
+Storm Caller
+
+Limitless
+
+Graviton
+
+Nuclear
+
+Reaper
+
+Gamma
+
+Spider
+
+Hydrokinetic
+
+The method for obtaining powers is the same as the original: you must survive with two hearts and the Catalyst, which gives you one if you don't have one, or another if you don't. There's also a power-up available only in Creative mode that lets you freely choose one power. Each power has a bar, which is its "stamina," and this is used to use the powers. Powers are unlocked by increasing your mastery.
+
+When testing the addon, you can use the following commands:
+
+/scriptevent awakened:clear: removes the Power
+
+/awakened:set <power>: Gives you the power you choose.</power>
+
+/scriptevent awakened:list: Gives you the list of powers in the original mod and also highlights the ones it currently includes.
+
+/scriptevent awakened:mastery level 10: Sets your level.
+
+/scriptevent awakened:mastery add 500: Adds 500 points.
+
+/scriptevent awakened:mastery reset: Resets mastery.
+
+/scriptevent awakened:stamina refill: Refills stamina.
+
+/scriptevent awakened:stamina infinite on: Makes stamina infinite.
+
+Enjoy the addon, thanks.

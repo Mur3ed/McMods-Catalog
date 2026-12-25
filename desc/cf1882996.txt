@@ -1,0 +1,33 @@
+A horror add-on for Minecraft Bedrock Edition. Ten minutes into your world, something very large and very fast starts hunting you, and it doesn't stop
+
+What it does
+
+- It arrives late. ENTITY-1 appears 10 minutes after the world loads, 10 blocks from you.
+
+- It keeps finding you. Every 5 minutes it teleports to a spot 10 blocks from the nearest player. If you killed it, a new one takes its place.
+
+- It only wants you. It hunts players and ignores every other mob, even through walls.
+
+- It is fast. Around 14 blocks per second when chasing, far faster than a sprinting player.
+
+- Getting hit hurts. Its bite does 18 damage, throws you back hard and slows you with Slowness II for 2 seconds.
+
+- It breaks things. It smashes through wood, stone, cobblestone and dirt blocks in its way, but leaves grass blocks alone.
+
+- It sounds the part. A haunting roar plays now and then, and a different roar plays when it's hurt or dies. Both are UI sounds, so they play at full volume anywhere.
+
+The model
+
+- Custom blocky model with idle, walk, run and attack animations
+
+- A split lower jaw with two halves angled apart and tilted open
+
+- Long arms that reach the ground
+
+Details
+
+- Custom spawn
+
+- 400 health, immune to knockback
+
+- It never despawns on its own, so it stays until it's killed

@@ -1,0 +1,71 @@
+Aegis Engine Premium
+
+Lag diagnostics and adaptive optimization for Minecraft Bedrock
+
+Aegis Engine helps you find the source of lag in a Bedrock world before making any changes. It tracks entity activity, dropped items, spawn rates and busy areas, then gives you a clear report so you can see what needs attention.
+
+Many lag tools remove items or entities on a timer. That can hide the symptom while deleting things players wanted to keep. Aegis focuses on identifying the problem first. If cleanup is enabled, it works within set limits and records what it did.
+
+What Aegis can show you
+
+The diagnostic report identifies busy locations, entity counts, item concentrations and the namespaces responsible for spawning entities. This is useful for finding an overloaded farm, a forgotten item pile or an addon creating more entities than expected.
+
+The report includes hotspot locations, dimension names, item and entity counts, spawn activity and practical recommendations. You get facts about what is present in the world, rather than a vague claim that something is causing lag.
+
+Adaptive performance control
+
+The built in Governor monitors tick stability. When the world becomes busy, Aegis reduces its own workload so it does not add pressure at the worst possible moment. Its activity can scale from full operation down to a light monitoring mode.
+
+Careful cleanup
+
+There is no global kill command. When cleanup is allowed, Aegis only removes a limited number of eligible dropped items from one busy area at a time. It avoids players and only acts on items old enough to qualify. Each removal is written to the log with the reason it was made.
+
+Protection by default
+
+Named mobs, tamed pets, bosses, villagers, mounts, leashed animals, recently damaged or fighting entities, and entities close to players are protected by default. Named and enchanted items are protected as well. Addon developers can declare entities that Aegis must never touch.
+
+About FPS
+
+A behavior pack cannot change your renderer, GPU, render distance or frame rate. Aegis does not claim to increase FPS.
+
+Instead, it can reduce simulation work caused by excessive entities, items or projectiles. That may help a world with a genuine entity problem. If the world is already healthy, Aegis will report that there is little or nothing to optimize.
+
+The included A B benchmark compares two runs under the same conditions. One run observes only and the other uses the selected Aegis profile. The result shows the raw measurements so you can judge whether there is a measurable difference.
+
+Designed for
+
+Bedrock Dedicated Server and Realms worlds with recurring lag.
+
+Long running survival worlds with old farms, accumulated items or large entity populations.
+
+Heavily modded worlds where you need to understand which namespace is producing entities.
+
+Addon developers who want to monitor the entity footprint of their own packs.
+
+Main features
+
+Event based tracking. Entities are indexed as events arrive instead of through repeated full world scans.
+
+Spatial grid. Virtual 32 by 32 cells provide quick lookups and incremental counters.
+
+Hotspot ranking. See the ten busiest areas with their dimension, coordinates and the reason they rank highly.
+
+Namespace analysis. Review the share of entities and spawns associated with each addon namespace.
+
+Item pressure handling. Soft, hard and emergency thresholds with cleanup limits.
+
+Projectile storm detection. Detect large concentrations of arrows and custom projectiles.
+
+Spawn monitoring. Track rates by area, entity type, namespace and cause.
+
+Anomaly detection. Learn the usual activity in your world and highlight meaningful changes.
+
+Dynamic data audit. Report dynamic property volume by addon without deleting another pack's data.
+
+Safe Mode. Run diagnostics only, with no entity removals.
+
+Profiles. Choose AUTO, SAFE, BALANCED, PERFORMANCE, AGGRESSIVE or CUSTOM.
+
+Platform presets. Realm, Dedicated, Mobile host, Heavy addons and Vanilla plus.
+
+Languages. English, Fre

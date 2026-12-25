@@ -1,0 +1,79 @@
+Crafting Recipe:
+
+When you use the potion, this menu shows up:
+
+This menu shows all players in the game, and the dimension they are in. To use just right click the potion.
+
+All Commands:
+
+- Prefix commands (deprecated in 1.5):
+
+- +tpotion accept: accepts a teleport request from another player
+
+- +tpotion deny: denies a teleport request from another player
+
+- +tpotion cancel: cancel a teleport request you sended to another player
+
+- Minecraft commands (added in 1.5):
+
+- /tpotion:tppotionhelp: accepts a teleport request from another player
+
+- /tpotion:tppotiondeny: denies a teleport request from another player
+
+- /tpotion:tppotioncancel: cancel a teleport request you sended to another player
+
+- /tpotion:tppotionhelp: Receive information about this addon.
+
+Customization:
+
+If you are a admin in the server, you can use the Customization Commands.
+
+Customization Commands:
+
+The customization commands were added in 1.1. Only People with tag people tagged with "Admin" can use this (only if you are not using minecraft commands), you can add tags using /tag.
+
+- Prefix commands (deprecated in 1.5):
+
+- +tpotion customprefix: customize the prefix of teleport potions. Default is "tpotion"
+
+- +tpotion differentdimensions: change the possibility of teleport between dimensions. Default is "false"
+
+- +tpotion timeoutdelay: change the delay to the time out in seconds of the tp requests. Default is: "60"
+
+- Minecraft commands (added in 1.5):
+
+- /tppotioncustomizedifferentdimensions: change the possibility of teleport between dimensions. Default is "false"
+
+- /tppotioncustomizedelay: change the delay to the time out in seconds of the tp requests. Default is: "60"
+
+Notes:
+
+- Please do not re-distribute this addon on any other website, modify it or make money with it, without the permission of @GatoBugadoBR
+
+- you can't teleport to people in other dimensions unless the OP changes the setting.
+
+- if you find bugs, please report them!
+
+- Teleport Potion texture by axolotlfishies
+
+Supported Versions:
+
+- 1.5.1 | supports 26.0
+
+- 1.5 | supports 1.21.111
+
+- 1.4 | supports 1.21.90
+
+- 1.3 | supports 1.21.80
+
+- 1.2 | supports 1.21.70
+
+- 1.1 | supports 1.21.60
+
+- 1.0 | supports 1.21.60
+
+This is my first published addon, so i accept suggestions, and thank you for using this addon!
+
+Made by: GatoBugadoBR, Jp._., The Craft Games
+
+For the addon to work, simply enable the Beta APIs experiment:

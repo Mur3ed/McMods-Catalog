@@ -1,0 +1,100 @@
+Magic Sword: Spells & Elements
+
+An add-on for Minecraft Bedrock Edition that lets you fight as a spellblade swing your sword and cast spells at the same time.
+Collect spell scrolls from mobs and structures, set them in your grimoire, and grow your spells from Novice to Grand rank.
+
+Update Log
+
+ver1.1.1
+
+ver1.1.1 Fixes
+
+- With Weapon Leveling: the "Level" lines and the "Engravings" lines no longer erase each other on engraved swords (swords engraved in 1.1.0 are fixed when you put them back in your inventory)
+
+- Evokers now drop scrolls (wrong mob id)
+
+- Max Mana engravings no longer show the max mana as "110.00000000000001"
+
+- With Mob Enhance: scroll ranks are no longer capped by the enemy's Tier, and Tier 0 enemies drop scrolls too. Tier only raises the drop rate of Adept and higher (Novice stays the same as without Mob Enhance), and Tier 4+ enemies sometimes drop Adept instead of Novice
+
+- With Mob Enhance: spells from leveled magic mobs are 0.6 (elite spells hit too hard)
+
+- With Mob Enhance: the Forbidden Spell trait's thunder and dark spells, and the Thunder Unicorn's Thunderstorm, were too strong
+
+- With Mob Enhance: enemy spells no longer get weaker when they land right after an enemy's melee hit
+
+- Pack names are now "Magic Sword (English)" and " Magic Sword ()" so the two versions are easy to tell apart
+
+ver1.1.0 Easier mana
+
+- Grimoires regenerate more mana, and attack spells cost a little less at Lv 10
+
+- Movement and utility spells no longer cost more mana as they level up
+
+- Runes are now crafted at a regular crafting table, and the Magic Workbench menu is simpler
+
+- New: fuse 3 Novice scrolls of the same element + 1 Mana Stone into an Adept scroll
+
+- Spell tweaks (Quick Cast, Silent Gaze, Chrono Stop, Wind Wall and more) and new spawn spots for some mobs and structures
+
+ver1.0.0
+
+- First release
+
+Full list of changes: see the Changelog of each file in the Files tab.
+
+Overview video (Japanese audio the gameplay speaks for itself)
+
+Features
+
+Spells
+
+- 122 spells in 4 ranks: Novice 29, Adept 39, Master 38, Grand 16
+
+- 8 elements: Fire, Thunder, Blast, Wind, Frost, Poison, Shadow, Holy
+
+- Attack, crowd control, buffs, healing, movement and utility spells
+
+- Charged spells, channeled spells (like a flamethrower) and rapid-fire spells
+
+Casting
+
+- Hold a grimoire, or hold a sword with a grimoire in your off-hand or inventory (sword and shield works too)
+
+- Use the item to enter spell select, scroll the hotbar to switch spells, and use again to cast
+
+- Spells use mana, which regenerates over time. Each spell has its own cooldown
+
+- Higher-rank grimoires hold more spells and give more mana
+
+Cast time
+
+- Most spells fire instantly: every Novice spell, quick buffs, shields and light attacks
+
+- Big spells (wide-area attacks, big heals and every Grand spell) take a moment to cast. Short casts let you walk slowly; long casts root you in place
+
+- Taking damage or sneaking interrupts the cast (no mana or cooldown is used)
+
+- Spellblade combo: cast right after hitting an enemy with your sword (within 1 second) and the cast time is skipped Grand spells cast twice as fast
+
+- Skip cast times with the Quick Cast spell, or shorten them with cast-speed engravings
+
+Getting spells
+
+- Mobs drop spell scrolls stronger mobs, Nether mobs and elite mobs drop higher ranks
+
+- Structure chests hold "unidentified" scrolls that reveal themselves in your inventory
+
+- At the Magic Workbench you can craft Novice/Adept scrolls of the element you choose, fuse 3 scrolls into a higher rank, and break down scrolls you don't need into Mana Shards
+
+Growing stronger
+
+- Level spells up to Lv 10 with Enhancement Runes. At Lv 4, 7 and 10 a spell gains new effects, not just more power
+
+- Some "late bloomer" spells start weak and become devastating at max level
+
+- Upgrade your grimoire: Novice Adept Master Grand
+
+- Engraving stones (13 types) for grimoires and swords: power, mana, cooldown and more
+
+- Elemental swords: strengthen spells of one element and add an

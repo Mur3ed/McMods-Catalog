@@ -1,0 +1,55 @@
+Discover Simplified Mining! Add 7 3D hammers for all basic materials to mine in a 3x3 area. Speed up your collection with full support for the Fortune and Silk Touch enchantments. Efficiency and amazing design!
+
+Join Our Discord Server!
+
+Join our Discord server to stay updated with everything about the addon! Follow spoilers, news, and future updates.
+
+ENTER DISCORD
+
+Features:
+
+- 7 Hammers (Wood to Netherite)
+
+- Mining area 3x3
+
+- Fortune and Silk Touch support
+
+- Unique and detailed 3D design
+
+Variable depth by Efficiency (33N)
+
+The hammer now mines at a depth depending on the Efficiency level:
+
+- Efficiency 01 331 (previous pattern)
+
+- Efficiency 23 332
+
+- Efficiency 45 333
+
+Anvil repair with a hammer
+
+When interacting with a damaged_anvil or chipped_anvil while holding a hammer, the vanilla GUI is canceled and the repair happens directly, consuming iron and hammer durability. The block's direction is preserved (no rotation). It has sounds and feedback particles.
+
+- damaged_anvil chipped_anvil: costs 6 iron ingots
+
+- chipped_anvil anvil: costs 3 iron ingots
+
+When repairing, the durability rating will always be 10, regardless of the condition of the anvil or the material of the hammer.
+
+Stun (Slowness) when attacking entities
+
+Hitting an entity with the hammer has a chance to apply Slowness. The base chance is 25%, with an additional 5% per Efficiency level. The level and duration of the Slow vary by tier.
+
+- Wooden: Slowness I for 40 ticks
+
+- Stone: Slowness I for 60 ticks
+
+- Iron: Slowness II for 100 ticks
+
+- Diamond: Slowness III for 120 ticks
+
+- Netherite: Slowness III for 160 ticks
+
+- Copper: Slowness II for 80 ticks
+
+- Golden: Slowness II for 70 ticks

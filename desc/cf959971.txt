@@ -1,0 +1,39 @@
+Modded Netherite items shouldn't burn. This fixes that.
+
+You're welcome.
+
+Installation instructions:
+
+- Download the pack
+
+- Install the pack
+
+- Enable the pack
+
+That's it.
+
+No experimental toggles, no messing with settings, it just works.
+
+Enjoy.
+
+Now, for other addon creators out there, I have a surprise for you.
+
+I have created SIX item tags that allow for some useful item properties. These can be applied to any custom item, no restrictions.
+
+- nsb:fireproof - makes the item fire immune
+
+- nsb:hydrophobic - item despawns when wet (water, rain, splash water bottles)
+
+- nsb:nocturnal - item can only exist on the ground at night
+
+- nsb:diurnal - item can only exist on the ground during the day
+
+- nsb:low_light - item despawns when exposed to light levels above 7
+
+- nsb:high_light - item despawns when in light levels below 7
+
+This addon runs on a lightweight stable script and the item.json behavior file. Due to the nature of item.json, I recommend using this as a "library mod" and not as a code reference, as having more than one item.json does not work.
+
+If you use this addon as a dependency, you are welcome to include an install in your mcaddon file, but please give credit and include a link to the original upload. Thanks!
+
+If you need something else this addon does not yet support, or have additional ideas, feel free to recommend them for this library pack to incorperate!

@@ -1,0 +1,16 @@
+Just a fun addon. Right-click (or tap) a mob and it turns into an item you hold in your hand. Hold right-click (or tap and hold) to eat it. Drop it and the mob comes back, name tag included.
+
+Works with about 90 vanilla mobs. Mobs that have their own click action (villagers, sheep, cows, horses, pigs, wolves, cats and so on) need sneak + right-click. Everything else is a plain right-click (or tap).
+Stuff to know:
+
+Stuff to know:
+
+- Only the name tag is kept. The mob comes back as a new one.
+
+- Every mob gives the same food.
+
+- Without sneaking, mobs like villagers and sheep keep their normal behavior (trading, shearing, riding). Sneak + right-click picks them up instead.
+
+- Some mobs look a bit off in your hand (the Ender Dragon has no tail).
+
+- Items are eatany:<mob>, for example /give @s eatany:cow.

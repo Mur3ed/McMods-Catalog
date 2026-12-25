@@ -1,0 +1,115 @@
+EssentialX Bedrock
+
+The all-in-one essentials add-on for Minecraft Bedrock. Works in Single Player, Realms and Dedicated Servers without any experimental toggles.
+
+When players join, they get a welcome message. Type /helpf to see every command, or /menu for an easy UI (great on mobile!).
+
+Features
+
+Teleportation
+
+- TPA requests: /tpa, /tpahere, /tpaccept, /tpdeny, /tpacancel
+
+- Random Teleport: /rtp finds a safe spot in the wild (with cooldown)
+
+- Spawn: /spawn (admins set it with /setspawn)
+
+- Back: /back returns you to your last location or death point
+
+- Teleport warmup: stand still for 3s, cancelled if you move
+
+Homes & Warps
+
+- Multiple homes: /sethome, /home, /delhome, /homes (home list UI)
+
+- Home limit per rank
+
+- Warp system: /warp, /warps
+
+- Public & private warps with full warp management UI for admins
+
+Economy
+
+- Money system with starting balance: /money, /pay
+
+- Admin shop with categories: /shop (fully editable in game)
+
+- Sell system: /sell hand / all / whole inventory, /worth
+
+- Withdraw money as a banknote item: /withdraw, /deposit
+
+- Auction house: /ah to list, browse, buy and claim items (keeps enchantments, names & durability)
+
+- Money leaderboard: /baltop + sidebar scoreboard support
+
+Land Protection
+
+- Land claims with a radius slider and border particles: /claim
+
+- Land settings: visitor build, interact (doors/chests), PvP, explosions
+
+- Trust players on your land
+
+- Protected areas for admins (spawn, shops, events...)
+
+Rank System
+
+- Create, edit, delete and assign ranks in a UI: /rank, /setrank
+
+- Rank prefix on the player's name tag
+
+- Per-rank home limit and admin permission
+
+Administration
+
+- Admin panel: /adminpanel (players, bans, ranks, warps, shop, settings, logs)
+
+- /ban, /tempban (e.g. 1d12h), /unban, /banlist
+
+- /ekick, /mute, /unmute, /broadcast
+
+- Inventory see: /invsee to view, take, copy or delete items
+
+- Gamemode commands: /gmc, /gms, /gma, /gmsp
+
+- /resetdata, /logs, /eco give|take|set
+
+Two versions
+
+Version
+Experiments
+Extras
+
+Stable (recommended)
+None needed
+Works everywhere, survives game updates
+
+Beta
+Requires Beta APIs
+Chat commands (type helpf or !tpa Steve), real chat mute, rank prefix in chat, chat logs, full PvP cancel in claims
+
+Install only one of them. The Beta version is made for a specific game version and may need an update after Minecraft updates.
+
+Installation
+
+- Download the .mcaddon and open it (it imports into Minecraft).
+
+- Activate EssentialX Bedrock in your world's Behavior Packs.
+
+- Join and type /helpf.
+
+Servers (BDS): extract the file into behavior_packs/ and add the pack to worlds/<world>/world_behavior_packs.json.
+
+Becoming admin: operators are admins automatically. You can also use /tag "Name" add ex.admin.
+
+Command conflict? Every command also works as /ex:<command> (e.g. /ex:helpf).
+
+Notes
+
+- On the Stable version, Minecraft does not allow add-ons to block chat. A muted player can't use social commands (TPA, pay, auction). Use the Beta version for a full chat mute.
+
+- The world host can't be kicked or banned in single player.
+
+- Like all add-ons, enabling it disables achievements on that world.
+
+EssentialX Bedrock is an independent project and is not affiliated with EssentialsX for Java Edition.

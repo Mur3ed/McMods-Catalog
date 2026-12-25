@@ -1,0 +1,55 @@
+ADMIN CORE 2.0.0 IS HERE!!!: THE Performance UI IS NOW MERGED INTO THE MAIN EDITIONS.
+The themed menus now open about 3 times faster than before, and the Performance UI's fast plain menus are built in as an option every player can switch to. So there are only 2 editions now: Server and Realm.
+All older versions are marked Alpha so they're hidden in the Files tab. Download the 2.0.0 files!
+
+Are you tired of addons not working together? Tired of one addon having some features and another having others, and wishing they would talk to each other to make life easier? Did you wish you had a real WorldEdit, or, if you're from Java, a real CoreProtect? Well, here we are.
+
+This is Admin Core. My magnum opus, my masterpiece of addons. It is the only addon you'll ever need to manage any Minecraft Bedrock server or Realm. It has around 13 addons combined into 1 single addon, and everything works together: one menu, one permission system, one economy, one log. 3 of these addons are also released separately, and more will be released as standalone addons if you only want that one piece, even though you can already turn off any module (addon) inside this one.
+
+Two downloads: pick the one for your world
+
+- Admin Core Server Edition: for dedicated servers, BDS hosts and single-player worlds. Every module, including Server Transfer.
+
+- Admin Core (Realm Edition): for Realms. Every module except Server Transfer (Realms can't send players to other servers).
+
+- Same features everywhere. Both are released together with the same version number, and every update reaches both.
+
+- Both menu styles are in both editions. No more separate Performance UI downloads (see below).
+
+- Switch Server Realm, nothing lost. Add both editions to a world and open Staff Settings Switch this world to .... Every setting, rank, home, balance, claim and log is copied over 1:1. Players who are offline get their data when they next join.
+
+- Download the right file:
+
+- AdminCore Server Edition 2.0.1: Server Edition
+
+- AdminCore Realm Edition 2.0.1: Realm Edition
+
+- Older versions are hidden. Every version before 2.0.0 (including the 1.x and Performance UI 100.x files) is now marked Alpha, so it's hidden in the Files tab and nobody downloads an old one by mistake.
+
+Two menu styles: every player picks their own
+
+- Themed: the full animated Admin Core menus, now about 3 times faster to open (about 0.28 seconds instead of 0.92 in our tests) and about 4 times faster between pages.
+
+- Plain: the Performance UI's plain, fast menus, now built in. Great for phones, older devices and busy servers.
+
+- Switch any time. Every player presses the Themed / Plain button on the main menu, and their choice is saved. New players are asked once, and staff set the default in Staff Settings.
+
+- Every feature in both. Every module, button and setting is there whichever style a player uses.
+
+- Menu stuck? /acplain opens the Plain menus straight away, and /acreset resets your own themed menu.
+
+New in 2.0.0
+
+- Economy module. Its own tile and menu for the shop, selling, the auction house, buy orders, the rank shop and everything new below.
+
+- Crates. Detailed custom crate blocks (not chests) in four tiers: Common, Rare, Epic and Legendary. Keys, a prize spin above the crate, item, money, key and command prizes, percentage chances, effects, and free keys for daily logins, playtime, job levels and quests.
+
+- Shop stalls. Player-run market stalls with a striped awning: stock several items, set prices, and get paid even while you're offline.
+
+- Bounties. Put money on a player. Whoever kills them collects it.
+
+- Diamond Exchange and currency items. Trade diamonds for money, and let players pay with diamonds or any item you give a value.
+
+- Scoreboard. A side panel with your own lines, per-player placeholders ({balance}, {rank}, {kills}, {playtime} and many more), an animated title and border colours.
+
+- Mailbox block, a WorldGuard fly flag, a compass easter-egg switch, players picked from a list everywhere,

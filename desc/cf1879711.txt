@@ -1,0 +1,33 @@
+Solvora Shader v1.0
+
+Features
+
+- Cinematic lighting: ACES tone mapping, deep orange sunrises and sunsets, and blue moonlight
+
+- Coloured light sources: torches, lava, soul fire, candles, froglights, amethyst and more each have their own glow
+
+- Soft shadows for a smoother, more natural look
+
+- Living water: animated waves and caustics, with distinct water for swamps and sandy areas
+
+- Biome atmosphere: custom fog, sky and colour grading across many biomes, including the Nether and the End
+
+- PBR textures: added depth and material detail on blocks
+
+Choose your mode (pack settings )
+
+- Heightmaps Mode: block depth from heightmaps, for high-memory devices
+
+- Normalmaps Mode: block detail from normal maps, for mid-range devices
+
+- None: the lightest option, without most of the PBR textures
+
+Requirements: Minecraft Bedrock on a device that supports Vibrant Visuals, with Vibrant Visuals turned on in Video settings.
+
+Credits: Based on Prizma Visuals by Thiefcraft.
+
+Before you publish:
+
+- Permission: check that Thiefcraft's terms allow you to modify and re-share Prizma Visuals.
+
+- Game version: your manifest says the minimum is 1.21.0, but Vibrant Visuals and the soft shadow settings need a newer version. I'd raise min_engine_version to at least 1.21.90 and test it.

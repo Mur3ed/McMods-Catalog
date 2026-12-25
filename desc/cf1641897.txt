@@ -1,0 +1,73 @@
+Dead by Daylight Add-On [Bedrock Edition]
+
+Official Release by Zero Squad
+
+You can watch a full review of this addon on the official YouTube channel MidoriyaMC:
+
+A full review of the FNaF chapter:
+
+Full review of the Halloween chapter:
+
+We have fully recreated the iconic asymmetrical horror experience of Dead by Daylight right inside Minecraft Bedrock! Forget clunky command blocks this add-on runs entirely on a high-performance JavaScript Script API engine. Physics, animations, health state machines, and custom HUDs are all processed in real time, delivering a seamless and terrifying survival trial.
+
+Core Gameplay Mechanics:
+
+Fluid Vaulting & Chase System:
+
+- Survivors: Press [JUMP] near window frames or dropped pallets to smoothly slide over obstacles in just 0.5 seconds. Features a 1-second cooldown to prevent spam, and dropping a pallet safely pushes the survivor to the opposite side.
+
+- Killers: Vault slower (1.1s) with heavy-breathing audio cues. Breaking dropped pallets takes a rapid 2.6 seconds.
+
+- Entity Window Blocker: To prevent infinite loops, vaulting the exact same window 3 times within 30 seconds causes the Entity to block it with spikes for that survivor.
+
+- Rear-View Camera (Look-Back): Survivors can trigger a dedicated look-back perspective to track the Killer mid-chase without breaking sprint momentum.
+
+Generator Protocol & Skill Checks:
+
+- Repair 5 fully modeled, interactive generators across the trial by holding [SNEAK].
+
+- Features random, script-driven on-screen skill checks with input lag compensation for clean timing.
+
+- Failing a skill check triggers an explosion, alerts the Killer, and regresses progress. Powering all 5 generators unlocks the exit gates and echoes a map-wide alarm horn.
+
+The Killer Roster & Unique Powers:
+
+- The Trapper: Lay down deadly Bear Traps across chokepoints and tall grass. Trapped survivors are immobilized, take damage, and must struggle to escape.
+
+- Springtrap: Hurl lethal projectiles with the Axe Throw (mi:springtrap_axe). Hitting survivors slows and marks them. Close the distance to trigger a cinematic jumpscare that immediately hoists the victim onto your shoulder.
+
+- Dynamic Terror Radius: Non-undetectable Killers broadcast an authentic multi-stage heartbeat and screen shake scaling at 32m, 16m, and 8m distances.
+
+Health State Machine & Hooks:
+
+- Dynamic character progression: Healthy Injured Downed (custom crawl state).
+
+- Injured survivors leave running blood trails. Healing teammates takes 16 seconds, with interrupted progress slowly decaying over time.
+
+- Features a full 3-Stage Sacrificial Hook System. Rescued survivors receive built-in Endurance and Haste to prevent tunneling.
+
+Lockers & Wiggle System:
+
+- Hide inside lockers to break line of sight. Idle hiding past 30 seconds attracts loud crows. Killers can search lockers to snatch hiding survivors instantly.
+
+- If picked up by the Killer, complete skill checks or struggle to break free (~16.5s). Dropping a survivor grants an immediate 25% wiggle progression boost.
+
+Mobile & Touchscreen Optimization:
+
+- Custom Mobile Ability HUD seamlessly maps Killer powers and Survivor look-back functions onto the screen.
+
+- The button dynamically updates its icons in real time depending on your active role (Trapper trap, Springtrap axe).
+
+Map Maker & Admin Setup:
+
+Dedicated Command Suite (/dbd:cmd):
+
+- /dbd:cmd help Opens the comprehensive in-game command terminal.
+
+- /dbd:cmd check Scans the arena and reports the exact count and status of all generators, hooks, gates, levers, lockers, pallets, and traps.
+
+- /dbd:cmd gen_rep Instantly completes all remaining generators and powers the exit gates for fast testing.
+
+- /dbd:cmd reset Complete match purge. Cleans all player tags, clears inventory slots, restores player models, resets hook barriers, and rebuilds pallets and generators.
+
+Role Selectors & Admin Controls: Hand out the Role Selector to configure trial roles, or spawn killers directly via morph helmets (mi:trapper_morph_

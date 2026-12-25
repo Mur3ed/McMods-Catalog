@@ -1,0 +1,153 @@
+Core Features:
+
+Streak GUI (Item)
+
+You can obtain the Streak GUI item by typing in the command: /item, /stk:item
+
+HUD Elements
+
+Your streak progress is always visible through in-game HUD elements:
+
+- Top Right Counter Shows current streak
+
+- "Streak Up!" Toast Appears after you successfully log in
+
+- "Streak Destroyed" Alert When you miss your streak and it breaks
+
+Streak on Player Name Tags
+
+Your streak count is visible above your character's head, integrated into your nametag. This allows other players to instantly see how consistent youve been with your logins.
+
+- The streak number updates live as your streak increases.
+
+- Fire intensity or color around your nametag may change based on your streak level (if using fire visuals).
+
+- A great way to motivate players to keep up and show off their dedication!
+
+Streak GUI (The Interface)
+
+Open the GUI item to access your streak menu, where youll find all options like streak info, quests, and shop.
+Its your one-stop hub to manage and view all streak-related features.
+
+Streak Info
+
+View details like:
+
+- Your current streak
+
+- Last active login
+
+- Whether your streak is active or broken
+
+There are two versions of this UI:
+
+-
+
+With Restore Button Appears if your streak was broken just a day ago and you have a restore available from the shop.
+
+-
+
+Without Restore Button Shows when no restore is possible (missed more than 1 day or no restores bought).
+
+Restore Info:
+
+- You can only restore a broken streak if it was broken exactly 1 day ago.
+
+- If more than 2 days have passed, restore is no longer possible.
+
+- Restore becomes available only after purchasing it from the shop.
+
+Quest System
+
+Take on 3 daily quests randomly selected from categories like:
+
+- Collecting blocks
+
+- Killing mobs
+
+- Eating
+
+- and more...
+
+Rewards vary depending on your streak level, with higher streaks giving harder tasks but better rewards.
+Completing a quest grants embers, which are used in the shop.
+
+Also includes:
+
+- Quest complete notification (with sound + optional GIF)
+
+- Quest UI with progress and reward display
+
+Shop System
+
+Shop restocks every 12 hours (noon & midnight, server time) and includes 4 item categories:
+
+- Bundles: Pre-enchanted armor or tool sets
+
+- Spins: Random reward from a spinning UI
+
+- Streak Restore: Needed to be able to restore broken streaks
+
+- Special Items: Limited powerful or exclusive items
+
+You can only buy 1 item per category per 12 hours.
+Items are marked as Sold Out after purchase.
+
+Leaderboards
+
+Compete with others and check:
+
+- Top all-time streaks
+
+- Top current active streaks
+
+Leaderboard updates automatically and helps highlight the most dedicated players on the server.
+
+Slash Commands
+
+Interact with the Streak Up! system using custom slash commands no cheats required:
+
+- /grant <@player>
+Grant another player operator-level access to the Streak Up! system menus (only usable by server operators).
+
+- /info <@player>
+Get streak information of a player.
+
+- /item
+Get the Streak Up! GUI item.
+
+Fire Colors Indicator
+
+As your streak count grows, so does the fire intensity and color:
+
+This gives a powerful visual reward and status boost to those keeping their streaks alive.
+
+Important Notes:
+
+- This pack may conflict with other script-based addons.
+
+- This pack doesn't need to turn on experimental.
+
+DO:
+
+- Record or showcase Streak Up! publicly (with credit to the creator).
+
+- Share your custom configs or ideas with the community.
+
+- Give feedback or suggestions to improve the system!
+
+DON'T:
+
+- Steal or copy any code from Streak Up!
+
+- Reupload or redistribute it without permission
+
+- Use this for commercial profit without explicit consent
+
+- Claim the project as your own
+
+- Customize my pack without my permission.
+
+For early access, support, or bug reports join my Discord Server.
+
+Showcase:

@@ -1,0 +1,35 @@
+DPG Economy
+
+Created by DPGCore
+
+Earn. Trade. Build Your Economy.
+
+DPG Economy adds a complete economy to Minecraft Bedrock multiplayer worlds. Players earn DPG Coins, buy and sell items, trade with each other, and get paid for doing jobs. Everything runs from one phone-style item, the DPG Economy Device.
+
+How it works
+
+Hold the device, crouch and use it, and the menu opens from anywhere in the world. Every new player gets the device when they first join, along with a short tutorial in chat.
+
+Features
+
+- Shop: about 1,000 items across 16 categories, including wood sets, stairs, slabs, colored blocks, ores, tools and food. It has search and a one-tap Sell Everything button.
+
+- Auction House: players list items at their own price, and other players can buy them, even in part. It includes search, filters, a listing fee, expiry and a collect box for unsold items.
+
+- Jobs: 12 jobs with 78 tasks: Woodcutter, Miner, Digger, Farmer, Rancher, Hunter, Archer, Builder, Gardener, Redstoner, Chef and Explorer. Accept a task, do the work, and the reward is paid automatically.
+
+- Balance and history: each player has a saved balance, earnings and spending totals, and a transaction history.
+
+- Admin panel: operators and players tagged dpg_admin can edit balances, shop prices, auction settings, listings and job rewards.
+
+- Anti-exploit: every transaction is checked by the games script. Balances cant go negative, rewards are paid only once, and blocks a player placed dont count for jobs.
+
+Commands
+
+- /getdevice or /dpg:getdevice gives you the device again.
+
+- /dpgdevice does the same.
+
+- /dpgbl shows your balance.
+
+- /dpghelp shows the tutorial.

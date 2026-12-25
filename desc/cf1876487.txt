@@ -1,0 +1,128 @@
+AUTO EAT
+
+Eat Smart. Survive Longer.
+
+Stop worrying about hunger in the middle of your adventure.
+
+Auto Eat is a smart survival addon that automatically manages your food consumption. It monitors your hunger and health, searches your inventory for suitable food, and eats when necessary allowing you to focus on exploring, fighting, and surviving.
+
+But this is more than just automatic eating. Auto Eat understands when you are healthy and when you are in danger.
+
+FEATURES
+
+01. Automatic Eating
+
+Never forget to eat again.
+
+- Automatically eats when your hunger drops to 12 points or below.
+
+- Searches your inventory for available food.
+
+- Works in Survival and Adventure modes.
+
+- Maintains hunger without requiring manual interaction.
+
+02. Smart Food Selection
+
+Not all food is worth consuming at the same time.
+
+Auto Eat evaluates available food and chooses an appropriate option based on your missing hunger, saturation, and current situation.
+
+- Prioritizes efficient food choices.
+
+- Avoids unnecessary food waste.
+
+- Considers saturation when selecting meals.
+
+- Keeps valuable food, such as Golden Carrots, from being wasted unnecessarily.
+
+03. Low Health Protection
+
+When your health drops below 50%, Auto Eat switches to a special food-selection mode.
+
+Instead of focusing only on hunger, it prioritizes food with better healing potential.
+
+- Gives healing value greater priority when health is low.
+
+- Maintains sufficient hunger to support natural regeneration.
+
+- Automatically considers stronger recovery foods.
+
+04. Emergency Golden Apple
+
+When things get dangerous, Auto Eat knows when to use your precious apples.
+
+Health Condition
+Automatic Action
+
+30% Health or Below
+Golden Apple
+
+20% Health or Below
+Enchanted Golden Apple
+
+The addon also avoids wasting these emergency items when you already have sufficiently strong Regeneration.
+
+05. Intelligent Food Handling
+
+Auto Eat recognizes different food types and their special properties.
+
+- Cooked and raw meats.
+
+- Fish and other seafood.
+
+- Fruits, vegetables, and berries.
+
+- Bread, potatoes, soups, and stews.
+
+- Honey Bottles and other special foods.
+
+- Rotten Flesh and raw Chicken are reserved for extreme hunger situations.
+
+It also handles returned containers, such as bowls and glass bottles, instead of simply consuming the food and losing them.
+
+06. Food Effects & Recovery
+
+Food does more than restore hunger.
+
+- Honey Bottles can remove Poison.
+
+- Golden Apples provide Regeneration and Absorption.
+
+- Enchanted Golden Apples provide powerful defensive and recovery effects.
+
+- Food-related effects are handled automatically.
+
+07. Toggle System
+
+Need to manage your hunger manually?
+
+You can turn Auto Eat on or off whenever you want using:
+
+/scriptevent autoeat:toggle
+
+Your current status will be displayed on your action bar.
+
+BUILT FOR SURVIVAL
+
+Auto Eat is designed to run efficiently without constantly performing unnecessary inventory checks.
+
+Technical Details
+
+- Minecraft Bedrock Edition 1.21.100+
+
+- Stable Script API
+
+- No experimental gameplay features required
+
+- Automatic checks every 0.5 seconds
+
+- 2-second eating cooldown
+
+- Survival and Adventure mode support
+
+SURVIVE WITHOUT THE DISTRACTION.
+
+Whether you are exploring dangerous caves, fighting powerful enemies, or traveling across the world, Auto Eat takes care of your hunger so you can concentrate on the adventure.
+
+Eat smarter. Waste less. Stay alive.

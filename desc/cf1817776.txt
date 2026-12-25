@@ -1,0 +1,112 @@
+LockCraft Secure Your Storage by RG42X
+
+Protect your chests and barrels with a personal 4-digit PIN no cheats, no experiments.
+Craft the Security Key, set a PIN on any chest, double chest, trapped chest or barrel, and nobody gets in without it. Built for multiplayer worlds and Bedrock Dedicated Servers, with every check done on the server.
+
+No cheats needed No experimental toggles Server-side security English & Spanish
+
+Features
+
+- Security Key a craftable survival item to secure and manage your containers. It's never used up.
+
+- 4-digit PIN any code from 0000 to 9999; leading zeros are kept.
+
+- Chests, double chests, trapped chests and barrels both halves of a double chest are protected.
+
+- Visible padlock a LockCraft padlock hangs on the front of every protected container, so you can tell at a glance.
+
+- Brute-force lockout 3 wrong PINs lock that player out of that container for 30 seconds. Leaving and rejoining doesn't reset it.
+
+- Grief protection protected containers can't be broken, blown up, drained by hoppers or hopper minecarts, or joined by someone else's chest.
+
+- Owner panel change your PIN, remove the protection or view the container's information.
+
+- PINs are never stored in plain text salted PBKDF2-SHA256 hash for every lock.
+
+- Reliable saving locks survive restarts and updates, with a backup copy and integrity checks for every record.
+
+- No cheats required Script API only. Designed to keep achievements enabled.
+
+- Lightweight event-driven, with no per-container loops running in the background.
+
+- Bilingual English and Spanish (Spain & Mexico).
+
+Crafting recipe
+
+Crafting table, shaped like a key:
+
+Result: 1 Security Key. The recipe unlocks in the recipe book when you get an Iron Ingot.
+
+How to use it
+
+Action
+How
+
+Secure a container
+Use the Security Key on an unprotected container, create a PIN and confirm it. Container successfully secured.
+
+Open it
+Use the container normally and enter the PIN. After Access granted, use it again within 10 seconds and it opens. The owner needs the PIN too.
+
+Manage it
+Use the Security Key on your own container: Change PIN, Remove Protection or Container Information.
+
+Make it a double chest
+Place a chest next to your protected chest: the protection extends to both halves automatically.
+
+Break it
+Remove the protection with your Security Key first.
+
+The Security Key is not a master key: on someone else's container it only shows You don't own this container.
+
+Command (operators)
+
+Works in worlds without cheats. Look at a chest or barrel (up to 8 blocks away). The full name /rg42x:lockcraft always works.
+
+Command
+What it does
+
+/lockcraft info
+Shows the owner, type, location and date the container was secured
+
+/lockcraft reset
+Removes the protection (for example, if the owner left the server). It's logged in the server console.
+
+/lockcraft stats
+Number of protected containers
+
+Operators can remove a protection, but they can't open a container without its PIN.
+
+Security
+
+- Every interaction is validated on the server; the client never decides who gets in.
+
+- Cancelling the PIN window never grants access.
+
+- Access is a personal, single-use pass: every other player still needs the PIN.
+
+- Hoppers and rails can't be placed under a protected container. If a piston pushes one there, it's dropped as an item together with its contents.
+
+- Pistons: the protection follows the container when it's moved.
+
+- If a lock's saved data is ever damaged, the container stays closed until an operator resets it it never opens by mistake.
+
+Installation
+
+Single player / local worlds
+
+- Open LockCraft.mcaddon Minecraft imports both packs.
+
+- In your world settings, enable LockCraft under Behavior Packs (the resource pack is added automatically).
+
+- No cheats, no experiments. Done!
+
+Bedrock Dedicated Server
+
+- Extract the behavior pack into behavior_packs/ and the resource pack into resource_packs/.
+
+- Add them to world_behavior_packs.json and world_resource_packs.json of your world.
+
+- Restart the server.
+
+Req

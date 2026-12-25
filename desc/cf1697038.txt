@@ -1,0 +1,217 @@
+SMART RAIL BUILDER
+
+Building long railway systems in Minecraft Bedrock can be repetitive and time-consuming.
+
+Smart Rail Builder makes railway construction easier by allowing you to plan and automatically build sections of railway based on your chosen settings.
+
+Choose how many blocks you want to build, select your building mode, and let Smart Rail Builder handle the construction.
+
+THREE BUILDING MODES
+
+NORMAL STRAIGHT
+
+Build a railway in the direction the player is facing.
+
+Perfect for:
+
+Long straight railways
+
+Flat terrain
+
+Simple slopes
+
+Fast railway expansion
+
+BRIDGE
+
+Build railways across gaps, valleys and water.
+
+Features:
+
+Adjustable bridge height
+
+Height limit: 16 blocks
+
+Gradual elevation
+
+Attractive lightweight bridge structure
+
+Selectable bridge building material
+
+Designed for long-distance railway construction
+
+UNDERGROUND
+
+Build railway tunnels through terrain.
+
+Features:
+
+Adjustable tunnel depth
+
+Maximum depth: 20 blocks
+
+Proper player clearance
+
+Minecart clearance
+
+Tunnel entrance and exit
+
+Underwater-compatible construction
+
+Safety checks before excavation
+
+MULTIPLE RAIL TYPES
+
+Smart Rail Builder supports:
+
+Rail
+
+Powered Rail
+
+Detector Rail
+
+Activator Rail
+
+Select the rail type you want to use and build your railway with it.
+
+PLAYER DIRECTION
+
+The railway follows the direction the player is facing.
+
+Simply position yourself where you want the railway to begin, face the desired direction, configure the build and start construction.
+
+SMART INVENTORY CHECKING
+
+Before construction, Smart Rail Builder checks whether you have the required resources.
+
+For example:
+
+Requested:
+
+20 rails
+
+Available:
+
+32 rails
+
+The build can proceed.
+
+If you don't have enough resources, the build is rejected instead of creating an incomplete railway.
+
+This helps prevent accidental resource problems.
+
+UNDERWATER RAILWAYS
+
+Smart Rail Builder is designed to support railway construction through underwater environments.
+
+Underground construction can be used to create protected railway tunnels beneath water.
+
+SAFETY & VALIDATION
+
+The addon validates important conditions before modifying the world.
+
+It is designed to avoid unsafe construction involving:
+
+Invalid terrain
+
+Dangerous excavation
+
+Lava
+
+Existing railway structures
+
+Insufficient resources
+
+Invalid height/depth settings
+
+Failed validation should prevent the construction from starting.
+
+PERFORMANCE
+
+Long railway builds are designed to run in controlled chunks rather than performing one massive operation at once.
+
+This helps reduce:
+
+Freezing
+
+Excessive lag
+
+Watchdog problems
+
+Unnecessary world operations
+
+MULTIPLAYER
+
+Smart Rail Builder is designed with multiplayer safety in mind.
+
+Each player maintains independent:
+
+Build settings
+
+Rail selection
+
+Construction state
+
+Inventory calculations
+
+Build jobs
+
+Cancellation state
+
+One player's construction should not interfere with another player's configuration.
+
+SURVIVAL & CREATIVE
+
+SURVIVAL
+
+The addon checks required resources before construction and handles resource consumption according to the build.
+
+CREATIVE
+
+Construction can be performed without normal Survival resource restrictions.
+
+HOW TO USE
+
+1. Hold a supported rail.
+
+2. Open the Smart Rail Builder interface.
+
+3. Choose the rail type.
+
+4. Enter the desired railway length.
+
+5. Select a building mode.
+
+6. If using Bridge Mode, select the bridge height.
+
+7. If using Underground Mode, select the tunnel depth.
+
+8. Select the bridge material when required.
+
+9. Review the requirements.
+
+10. Start the build.
+
+11. The railway is constructed in the direction you are facing.
+
+BUILD LIMITS
+
+Bridge maximum height:
+
+16 blocks
+
+Underground maximum depth:
+
+20 blocks
+
+These limits are intentionally enforced for stability and safety.
+
+DESIGNED FOR BEDROCK
+
+Smart Rail Builder is designed specifically for Minecraft Bedrock Edition / Minecraft PE.
+
+The addon uses the Bedrock scripting system to handle railway construction while keeping the project modular and optimized.
+
+IMPORTANT
+
+Minecraft's vanilla

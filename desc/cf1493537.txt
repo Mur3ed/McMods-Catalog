@@ -1,0 +1,75 @@
+Mob Catching Net bring mobs home
+
+Found an animal far from your base? Capture a supported mob with a net, carry it as a spawn egg, and release it where you want it to live.
+
+A Japanese/English in-game guide explains the recipes, capture and release steps, and which mob information can be saved. Start with an ordinary cow or sheep to try the full process.
+
+Quick start
+
+Capture does not preserve every detail. Health, ownership, equipment, inventory, villager trades, and other individual data are not fully preserved. Avoid valuable pets and equipped mobs.
+
+- Import the .mcaddon file and activate both the Behavior Pack and Resource Pack in your world.
+
+- Join with a free inventory slot to receive the guide book. Use it to read the recipes.
+
+- Craft a net, keep one slot free, and use it on a supported mob within 5 blocks.
+
+- Carry the captured egg home. Use it directly on a block with open space above to release the mob.
+
+Wait about one second after a successful capture or release. Use captured eggs directly on blocks, not in dispensers.
+
+Recipes
+
+The net uses a crafting table: 3 sticks, 4 string, and 1 red dye.
+
+- Top row: stick / string / string
+
+- Middle row: stick / string / string
+
+- Bottom row: stick / red dye / empty
+
+These shapeless recipes fit the inventory crafting grid:
+
+- Guide book: one paper + one string.
+
+- Return Marker: one stick + one cobblestone + one iron ingot.
+
+- Return Charm: one paper + one ender pearl.
+
+Saved information and return tools
+
+The addon saves mob type, name, baby state, and some colors. Sulfur Cubes also retain their size and absorbed block. The in-game guide explains the limitations.
+
+Use the Return Marker at your base and confirm the location, then use the Return Charm to travel back there. The marker is a handheld item, not a placeable flag block. The return point is shared by everyone in the world. Coordinate before replacing it. Personal respawn points are unchanged.
+
+Help and updates
+
+Use the guide book, sneak-use the net, or enter /mobcatchnet:guide to open the instructions. Use /mobcatchnet:lang to switch between Japanese and English.
+
+Check the file's supported Minecraft Bedrock versions before downloading. Back up your world before updating, follow the upgrade instructions for your previous version, and activate the matching BP/RP pair without leaving an older pair active alongside it.
+
+If you are upgrading from a version earlier than 1.5.0, select your language and register the shared return point again. Version 1.5.0 changed the pack identities; check your return point before relying on it.
+
+Japanese illustrated guide Terms of use
+
+MOB!
+
+- .mcaddon
+
+-
+
+- 15MOB
+
+- 1
+
+341
+
+1+11+1+11+1322
+
+MOB
+
+/mobcatchnet:guide/mobcatchnet:lang
+
+BP/RP
+
+1.5.0

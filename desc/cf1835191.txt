@@ -1,0 +1,5 @@
+ArmorHelth Compact replaces long or stacked health and armor indicators with compact, vanilla-style bars. It displays 10 shield icons and 10 hearts using a 20-color repeating layer system, supports half hearts, and animates a multicolor RGB effect when armor or health exceeds 100,000 points. It reads your actual stats without changing your health, armor, or item attributes.
+
+The HUD is automatically hidden in Creative and Spectator modes, as in vanilla Minecraft. Its UI memory system helps prevent interruptions when other addons display messages. Both the Behavior Pack and Resource Pack are included in the .mcaddon download.
+
+Built for Minecraft Bedrock, min_engine_version 1.26.60, using @minecraft/server 2.11.0. Some HUD resource packs or other title-driven addons may still conflict. This is a community addon and is not affiliated with Mojang or Microsoft.

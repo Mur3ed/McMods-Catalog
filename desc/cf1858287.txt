@@ -1,0 +1,73 @@
+Economy & Shop
+
+Economy & Shop adds a complete money system to your world. Every player gets a Wallet that opens a custom menu with a shop, a player market, jobs, daily rewards and more. Works on singleplayer worlds, LAN, Realms and servers. No experimental features needed.
+
+Getting started
+
+- Activate the behavior pack (the resource pack is added automatically).
+
+- Join the world - you get start money and a Wallet.
+
+- Use the Wallet (right-click / long-press) or type /wallet.
+
+The Wallet can't be lost: dropped wallets come back to you, and you get it back after dying.
+
+Features
+
+Shop
+
+- 8 categories with 95 items: blocks, ores, food, farming, mob drops, tools, redstone and utility
+
+- Buy with a slider (1-64), 12 items per page
+
+Sell
+
+- Sell everything at once or item by item
+
+- Named, enchanted or damaged items are never sold by accident
+
+Player Market
+
+- Sell your own items to other players for any price
+
+- Enchantments, names and durability are kept
+
+- Sellers get paid even when they are offline
+
+Jobs
+
+- Miner, Lumberjack, Farmer and Hunter
+
+- Earn money while you play - blocks you placed yourself don't pay
+
+And more
+
+- Pay other players
+
+- Daily reward with a streak bonus (up to 7 days)
+
+- Leaderboard of the richest players
+
+- Transaction history
+
+For admins
+
+Give yourself the admin tag: /tag @s add Admin - an Admin tile appears in the wallet.
+
+- Give, take or set money for any player
+
+- Shop editor: add items (held item or by ID), change prices and icons, add categories
+
+- Remove market offers
+
+- Settings: currency name and symbol, start money, daily reward, job pay %, market tax, sidebar money display
+
+Notes
+
+- Money is stored in the scoreboard money, so you can use it in commands too.
+
+- All data is saved in the world.
+
+- Works together with our Casino Games and Admin Tools Panel add-ons.
+
+Minimum version: 1.21.90

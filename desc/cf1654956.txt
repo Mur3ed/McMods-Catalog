@@ -1,0 +1,103 @@
+MineLife PlayZ's Mining Dimension v1.2.0
+
+Update Overview
+
+Version 1.2.0 brings a major underground overhaul to the Mining Dimension, featuring improved cave generation, richer ore distribution, new cave decorations, and several hidden structures to discover. Explore abandoned camps, collapsed tunnels, fossil sites, and mysterious underground vaults.
+The update also introduces third-party ore support, deeper underground features, expedition tracking, and a new Mining Dimension Guidebook.
+All existing features remain unchanged, including teleportation, the Teleport Pad, Condensed Copper, Compressed Eye of Ender, and the return system.
+
+==============================================================================================
+
+MineLife PlayZ's Mining Dimension
+
+MineLife PlayZ's Mining Dimension adds a dedicated mining dimension to Minecraft Bedrock Edition, giving players a separate world for exploration, mining, and resource gathering without constantly digging through their main Overworld.
+
+The dimension is designed around deep underground exploration, large cave systems, and resource-rich mining while keeping the Overworld available for normal survival gameplay.
+
+Features
+
+Dedicated Mining Dimension
+
+Travel to a separate custom dimension created specifically for mining and underground exploration.
+
+The dimension provides a deep underground environment with extensive caves and plenty of space for resource gathering.
+
+Overworld-Inspired Generation
+
+The terrain and cave generation are designed around the familiar Minecraft Overworld style, including natural cave formations and underground environments.
+
+Deep Underground
+
+The Mining Dimension extends far deeper than a normal shallow mining environment, providing a large underground area for long mining expeditions.
+
+Resource-Focused Mining
+
+The dimension is designed to provide a practical place to search for ores and underground resources while keeping the main Overworld less disturbed.
+
+Teleport Pad System
+
+A custom Teleport Pad provides the main way to travel between the Overworld and the Mining Dimension.
+
+Crouch on the Teleport Pad, jump, and uncrouch at the same time to activate the teleport system.
+
+Return Location Saving
+
+When entering the Mining Dimension, your return location is saved.
+
+When you return through the Teleport Pad, the system can return you to the location from which you originally entered instead of simply sending you to the world's default spawn.
+
+This makes long-distance mining trips much more convenient.
+
+Multiple Entry Locations
+
+Teleport Pads placed in the Overworld can be used as entry points, allowing players to travel to the Mining Dimension from different locations.
+
+Dedicated Mining Environment
+
+The Mining Dimension is separated from the normal Overworld, making it useful as a dedicated resource-gathering area.
+
+Mob-Free Mining Environment
+
+The Mining Dimension automatically removes mobs from the dimension, keeping the environment focused on mining and exploration.
+
+This system is restricted to the Mining Dimension and does not intentionally modify the Overworld, Nether, or End.
+
+Custom Teleport Pad
+
+The Teleport Pad is a custom block with its own model, texture, collision, and selection box.
+
+It can be crafted normally using the required custom materials.
+
+Crafting
+
+Condensed Copper
+
+Condensed Copper is a custom resource used for crafting the Teleport Pad.
+
+It is obtained by processing Copper Ingots.
+
+Compressed Eye of Ender
+
+The Compressed Eye of Ender is a custom crafting component.
+
+Recipe:
+
+Eye of Ender | Eye of Ender | Eye of Ender
+Eye of Ender | Eye of Ender | Eye of Ender
+Eye of Ender | Eye of Ender | Eye of Ender
+
+9 Eye of Ender 1 Compressed Eye of Ender
+
+Teleport Pad
+
+Recipe:
+
+Condensed Copper | Condensed Copper | Condensed Copper
+Obsidian | Compressed Eye | Obsidian
+Condensed Copper | Condensed Copper | Condensed Copper
+
+This produces 1 Teleport Pad.
+
+How to Enter the Mining Dimension
+
+- Craft and place a Teleport Pad in the Overwor

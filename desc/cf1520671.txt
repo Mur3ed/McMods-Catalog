@@ -1,0 +1,19 @@
+Durability HUD v2.1 Changelog
+
+New
+
+- Critical durability warning: the HUD now alerts you with a sound + on-screen message when an equipped item (helmet, chestplate, leggings, boots, offhand, or your held item) drops to 15% durability or below, so you don't get caught off guard when it breaks mid-fight or mid-mining.
+
+- The warning is smart: it only triggers once per item repair it or swap it out and the warning resets, ready to fire again if it drops low once more.
+
+Under the hood
+
+- Memory optimization: the addon now clears warning state for players who disconnect, keeping performance solid on servers with a lot of player turnover.
+
+Compatibility
+
+- No changes to the HUD layout or glyphs fully compatible with worlds already running v2.0.
+
+- Requires Minecraft Bedrock 1.21+.
+
+And for those who are interested, I have to tell you that we're now on Ko-fi. I'll be posting previews of future updates and new add-ons therejust click the link. Ko-FI

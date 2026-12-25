@@ -1,0 +1,60 @@
+TreeFeller
+
+TreeFeller is a simple quality-of-life add-on for Minecraft Bedrock that lets you bring down an entire tree in one action, while preserving survival balance and preventing accidental damage to builds.
+
+The add-on is designed to feel natural in gameplay and only activates under intentional player actions.
+
+---
+
+How to Use
+- Hold an axe in your hand
+- Sneak (crouch) by holding the Shift key
+- While sneaking, left-click to break the bottom log of a tree
+- When activated, all connected log blocks in that tree will break automatically
+- Tool durability is consumed for each block broken
+
+Breaking logs normally without sneaking will behave like vanilla Minecraft.
+
+---
+
+Features
+- Fells entire trees instead of single logs
+- Consumes tool durability proportional to blocks broken
+- Designed to be build-safe by targeting connected logs only
+- Survival-friendly and multiplayer-safe
+- No resource pack required
+
+---
+
+Compatibility
+- Minecraft Bedrock Edition
+- Behavior Pack only
+- Works in survival worlds
+- Compatible with most vanilla-style trees and log blocks
+
+---
+
+Installation
+Easy Install
+Download the .mcpack file and double-click it to import into Minecraft.
+
+Manual Install
+You may also install the pack manually by placing it into Minecrafts behavior pack directory and enabling it in world settings.
+
+---
+
+Notes
+- Extremely large or custom trees may be limited for performance reasons
+- Logs that are part of player-built structures may still be affected if directly connected
+
+---
+
+Icon License
+The TreeFeller icon is included for use with this project only.
+The icon may not be reused, redistributed, or modified outside of this add-on without permission.
+
+---
+
+Credits
+Made by Owen
+Minecraft is Mojang AB.

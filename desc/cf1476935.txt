@@ -1,0 +1,13 @@
+Technical alignment fix for the 2x2 crafting grid and output slot.
+
+In Vanilla Minecraft Bedrock, the 2x2 crafting grid is offset by 1 pixel to the left, while the output slot is offset by 1 pixel to the right.
+
+This Pack simply fixes that.
+
+BEFORE (Vanilla):
+
+AFTER (Fixed):
+
+And some other minor changes...
+
+Feel free to integrate this fix into your own Resource Packs.

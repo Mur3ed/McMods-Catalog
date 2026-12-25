@@ -1,0 +1,94 @@
+Addon Introduction
+
+Better Dyeing is an innovative Addon designed for Minecraft Bedrock Edition, revolutionizing the traditional dyeing experience by introducing 16 colored brushes and dye staining functionality. This addon makes block dyeing simple and fast while maintaining the balance of the original game.
+
+Production Information
+
+<details> <summary>Authors</summary>
+
+- Programming: Naitang_baka (Xuxinrui5201314)
+
+- Art: MaxCypher
+
+- Planning: Naitang_baka (A spur-of-the-moment idea) & MaxCypher (Another spur-of-the-moment idea)
+
+</details>
+
+Copyright Statement
+
+<details> <summary>Intellectual Property Information</summary>
+
+- Code License: Open source under the MIT license. You are free to use, modify, and distribute the code of this project in compliance with the license terms.
+
+- Resource License: Art resources (limited to files in the textures directory of the resource pack) automatically enter the public domain.
+
+</details>
+
+System Requirements & Installation
+
+Compatibility Information
+
+Recommended Version: Minecraft Bedrock Edition 1.21.100+
+
+Experimental Features: No need to enable any experimental options
+
+Achievement System: Fully compatible, does not affect achievement acquisition
+
+Multiplayer: Supports dedicated servers
+
+Installation Guide
+
+- Activate both the behavior pack and the resource pack simultaneously.
+
+- Server deployment requires adding the following to the configuration file:
+
+{
+"allowed_modules": [
+"@minecraft/server"
+]
+}
+
+Feature Introduction
+
+Brush Properties Introduction
+
+- Color: Each dye brush has its own color, 16 colors in total.
+
+- Durability: Dye brushes have 64 durability points. When durability drops to 1, the brush reverts to a regular brush.
+
+- Crafting: Each dye brush requires a regular brush and one dye to craft.
+
+Dye Brushes
+
+Use a regular brush and one dye to craft the corresponding dye brush.
+
+- Right-click on a cauldron with the brush to dye it the corresponding color.
+
+- Already dyed brushes can also be re-dyed to other colors using this method.
+
+Features
+
+-
+Dyeing Blocks
+
+- Right-click on a block with a dye brush to dye it and consume 1 durability point.
+
+-
+Durability Merging
+
+- They can merge durability like weapons by combining two identical brushes.
+
+-
+Enchantment Retention
+
+- Dye brushes cannot be enchanted directly. However, if a regular brush has enchantments, they will be retained after cauldron dyeing until the durability is depleted and it reverts to a regular brush.
+
+-
+Water Decolorizing
+
+- Right-click on a cauldron filled with water to remove the color.
+
+-
+Dye Staining
+
+- Right-click on a block with a dye to stain it and consume 1 dye.

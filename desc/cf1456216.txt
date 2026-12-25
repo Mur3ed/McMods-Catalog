@@ -1,0 +1,49 @@
+RR Soul Guard
+
+When you die, your items, your armour and your levels go into a grave at that spot. Only you can open it. Walk back, tap it, and everything is where it was.
+
+The grave
+
+- It holds everything you carried: all 36 inventory slots, armour, the item in your other hand, and your levels.
+
+- Only the owner can open it. Other players get a line that says whose grave it is.
+
+- Explosions, lava, water, pistons and hoppers cannot break it, move it or empty it.
+
+- It never expires, and it is still there after a restart.
+
+- Tap or hit it: items go back to their old slots and armour goes back on. What does not fit stays inside until you have room.
+
+- Died in lava or in the void? The grave waits on the last solid ground you stood on. If there is no such place, you keep your things.
+
+The Soul Compass
+
+After your first death you wake up with a Soul Compass. It stays with you when you die. If you lose it, craft one from a Bone and Redstone Dust.
+
+- Hold it: a line above the hotbar tells you how far your grave is and which way.
+
+- Use it: a list of your graves with place, dimension and age. Pick one to lead the compass there, or to teleport to it.
+
+- Settings: a light beam over your graves that only you can see, sounds, and taking your things back by walking onto the grave.
+
+A Recovery Compass opens the same menu.
+
+Good to know
+
+- The add-on switches Keep Inventory on, so the game does not drop your items before the grave has them. Everything still goes into the grave when you die.
+
+- Operators can switch off teleporting for the whole world. They can also break open another player's grave.
+
+- A command that kills every entity, such as /kill @e, also removes graves.
+
+- In both cases the items drop on the ground, and the owner gets the levels back and a chat line that says what happened.
+
+- Updating from version 3: old chest graves stay locked for their owner, and your death counts are kept.
+
+- No experiments needed.
+
+Install: one .mcaddon file with two packs. Turn on both. Minecraft Bedrock 1.21.130 and newer.
+
+The thumbnail and screenshots of this add-on were edited with AI tools.
+
+Made by Racing Raftaar

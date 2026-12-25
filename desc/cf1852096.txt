@@ -1,0 +1,169 @@
+Advanced Security Doors
+
+Bring an advanced security system to your Minecraft Bedrock world! Protect your bases, laboratories, buildings, storage rooms, and roleplay cities with animated security doors and customizable access permissions.
+
+Main Features
+
+- Custom 3D security doors.
+
+- Five-stage opening and closing animations.
+
+- Virtual fingerprint authentication.
+
+- Five color-coded access card levels.
+
+- Custom PIN codes containing 48 digits.
+
+- Combined card and PIN authentication.
+
+- Configurable automatic closing.
+
+- Audible and visual security alarms.
+
+- Temporary lockout after three failed access attempts.
+
+- Access history for the last 12 recorded attempts.
+
+- Fingerprint enrollment and removal.
+
+- Access card issuance and revocation.
+
+- Persistent door settings.
+
+- Survival crafting recipes.
+
+- Multiplayer-oriented functionality.
+
+- English and Arabic interfaces.
+
+Access Card Levels
+
+CardColorClearance
+
+Level 1SilverBasic access
+
+Level 2GreenIntermediate access
+
+Level 3BlueAdvanced access
+
+Level 4GoldHigh access
+
+Level 5RedMaximum access
+
+Higher-level cards can open lower-level doors belonging to the same card issuer.
+
+Crafting Guide
+
+Q1: How do I craft a blank access card?
+
+Required materials:
+
+- 1 Paper
+
+- 1 Iron Nugget
+
+- 1 Redstone Dust
+
+Place the paper in the top-left slot, the iron nugget in the top-middle slot, and the redstone dust in the center slot.
+
+This recipe produces two blank access cards.
+
+Q2: How do I craft a security door?
+
+Required materials:
+
+- 6 Iron Ingots
+
+- 2 Redstone Dust
+
+- 1 Copper Ingot
+
+Fill the left and right columns of the crafting table with iron ingots. Place redstone dust in the top-middle and bottom-middle slots, and place the copper ingot in the center.
+
+This recipe produces one security door.
+
+Q3: How do I upgrade an access card?
+
+Access cards are programmed through the door owner's control panel instead of the crafting table.
+
+- Craft a blank access card.
+
+- Place your security door.
+
+- Crouch and interact with the door.
+
+- Select "Issue access card".
+
+- Select a clearance level from 1 to 5.
+
+- Receive your programmed access card.
+
+You can issue any clearance level directly using one blank card and give the programmed card to another player.
+
+Door Configuration
+
+The owner can customize:
+
+- Door name.
+
+- Required clearance level.
+
+- Authentication method.
+
+- Security PIN.
+
+- Automatic closing delay from 0 to 30 seconds.
+
+- Alarm activation.
+
+- Registered player fingerprints.
+
+- Issued card permissions.
+
+Authentication Methods
+
+- Access card.
+
+- Virtual fingerprint.
+
+- PIN code.
+
+- Access card + PIN.
+
+- Any authorized method.
+
+Security Alarms
+
+Unauthorized access attempts can trigger a five-second security alarm. After three failed attempts, the player is temporarily locked out for 20 seconds.
+
+Installation
+
+- Import the MCADDON file into Minecraft.
+
+- Activate the Behavior Pack and Resource Pack.
+
+- Enter your world.
+
+- Craft and place a security door.
+
+- Select your preferred language and configure the door.
+
+Compatibility
+
+Designed for Minecraft Bedrock Edition 1.21.100 and above.
+
+Recommended For
+
+- Roleplay servers.
+
+- Modern cities.
+
+- Underground bunkers.
+
+- Laboratories.
+
+- Survival bases.
+
+- Adventure maps.
+
+Secure your world with Advanced Security Doors!

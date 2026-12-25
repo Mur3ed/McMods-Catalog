@@ -1,0 +1,17 @@
+Anti-Bundle Duplication Guard Hopper Exploit Prevention Script
+This Minecraft Bedrock script is specifically designed to prevent one of the most common duplication exploits involving bundles and hoppers.
+It works entirely on the stable Script API no experimental toggles required making it safe for production servers.
+How it works:
+Continuously monitors hoppers around players.
+If any bundle (including all dyed variants) is detected inside a hopper, it is instantly removed.
+Identifies the player responsible and kicks them from the server with a clear warning message: "Bundles are not allowed in hoppers."
+Broadcasts a public message to all players, informing them of the attempted duplication and the location of the incident.
+
+Features:
+Prevents all bundle-based hopper duplication methods.
+Supports all 16 dyed bundle variants and the default bundle.
+Runs efficiently without performance impact.
+Works on Minecraft Bedrock without beta features.
+License:
+Free to use on any server, credit appreciated but not required.
+Protect your server, keep gameplay fair, and stop bundle hopper dupes before they happen!

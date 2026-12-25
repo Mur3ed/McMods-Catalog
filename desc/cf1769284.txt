@@ -1,0 +1,48 @@
+CINESPAWN
+
+A smooth cinematic death-to-respawn transition for Minecraft Bedrock
+
+BEHAVIOR PACK SCRIPT API BETA APIS REQUIRED SINGLEPLAYER MULTIPLAYER
+
+ONE SEAMLESS TRANSITION
+
+DEATH
+
+CAMERA RISES
+
+FADE
+
+RESPAWN
+
+AWAKENING
+
+FEATURES
+
+- Cinematic rise from your death spot, then a smooth descent to your spawn
+
+- Rise-then-descend shot, or a high fly-down-only shot
+
+- Separate 1st, 2nd and 3rd person versions
+
+- Long, soft fades and eased camera moves
+
+- Your body appears with a small burst as the camera closes in
+
+- Hotbar and buttons hidden during the shot
+
+- Protection while it plays, and sneak to skip
+
+SETUP
+
+- Turn on Beta APIs for your world.
+
+- Add the CineSpawn behavior pack.
+
+- Keep immediate respawn on (the pack turns it on for you).
+
+Settings are on the pack settings screen: speed, camera height, shot style, camera view, fades, HUD, skip and protection.
+Per-player view: /tag @s add cs_1p, cs_2p or cs_3p
+
+MAKE DEATH PART OF THE JOURNEY
+
+Made by NoxeelMC. All rights reserved: no re-uploads or redistribution.

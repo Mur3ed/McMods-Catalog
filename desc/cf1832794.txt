@@ -1,0 +1,48 @@
+HARD Shop UI
+
+A hardcore economy add-on for Minecraft Bedrock. Kill mobs, grind for money, and spend it in a shop menu. Money is hard to earn, so every coin counts.
+
+FEATURES
+
+- Shop UI: buy food, wood, ores, tools, armor, blocks and rare items
+
+- Sell UI: sell 1, 10, 64 or all of an item, plus a Sell All button
+
+- Earn money by killing almost all vanilla mobs and animals
+
+- Mob Bounties list inside the menu showing every kill reward
+
+- Live money display (HUD) on screen, can be turned off
+
+- Works on Realms, single player and dedicated servers
+
+- Uses the stable Script API, so no experiments or Beta APIs needed
+
+HOW TO USE
+
+- Import the .mcaddon and enable the Behavior Pack on your world, Realm or server.
+
+- Use (right-click) the Clock you receive on join or respawn to open the shop.
+
+- Kill mobs, sell drops and ores, then buy gear.
+
+HARD MODE RULES
+
+- Low rewards (zombie $4, creeper $8) and high buy prices (diamond costs $500 but sells for only $120)
+
+- Dying costs you 10% of your money
+
+- No money from baby mobs or tamed pets
+
+- Anti-farm: more than 15 kills per minute gives 50% rewards, more than 30 gives 20%
+
+- Cobblestone and dirt cannot be sold
+
+FOR ADMINS
+Operators can add money for testing with: /scriptevent hard:give 500
+
+SERVER SETUP
+Place the pack in behavior_packs and enable the @minecraft/server and @minecraft/server-ui modules in your server config.
+
+NOTES
+Please report bugs or suggestions in the comments. Prices and rewards are easy to tweak in scripts/main.js.

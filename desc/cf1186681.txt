@@ -1,0 +1,37 @@
+Info -
+
+gives you the ability to give yourself and other people (up to 30) custom chat ranks without the use of any mods or addons.
+
+This only works with the vanilla chat so it wont work on servers or maps where they have a custom chat
+
+How to Use
+
+go into RP/player_ranks.json in their are 2 Elements
+
+Player_list:
+
+add new veriables for all the players you want to add
+
+Example:
+
+"$name_1": "YourPlayer",
+
+"$name_2": "YourPlayer2"
+
+Player_ranks:
+
+add elements to the array the elements have to look like this:
+
+{
+
+"player_1@common_vcr.player_rank": {
+
+"$name": "testplayer",
+
+"$rank": "testRank"
+
+}
+
+}
+
+if there are any more questions join my discord: https://discord.com/invite/6VSdRNytwt

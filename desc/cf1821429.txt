@@ -1,0 +1,33 @@
+# Dynamic Light Ported to Bedrock Edition
+
+Hold a light source and the world lights up around you.
+
+Torches, lanterns, glowstone, sea lanterns, candles and more now glow in your hand, just like the classic Dynamic Lights mod on Java, rebuilt for Bedrock Edition 1.26.60.
+
+## Features
+
+- **78+ light sources** plus every candle color, with vanilla light levels
+
+- **Water-aware lighting**: torches, campfires and candles go out underwater, while lanterns, sea lanterns and glowstone keep shining
+
+- **Lightweight design**: a single invisible light block follows you, instead of scanning the area around you
+
+- **Safe for your builds**: only removes the light it placed, never your own light blocks
+
+- **Clean behavior**: the light disappears when you put the item away, die or leave the game
+
+- **Plug and play**: one behavior pack, no commands, no setup
+
+## Supported items (examples)
+
+Torches Soul torches Copper torches Lanterns Copper lanterns Glowstone Sea lanterns Froglights Shroomlight End rods Candles Sea pickles Amethyst Lava bucket Enchanting table Beacon and many more
+
+## Installation
+
+1. Download the .mcaddon file and open it with Minecraft
+
+2. Enable the behavior pack in your world settings
+
+3. Hold a torch and enjoy
+
+**Version:** Minecraft Bedrock 1.26.60

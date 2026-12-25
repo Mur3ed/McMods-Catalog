@@ -1,0 +1,96 @@
+Chest side (next to the container name)
+
+Button
+What it does
+
+Sort Container
+Merges partial stacks and sorts the container
+
+Take All
+Moves everything from the container into your inventory
+
+Restock
+Takes only the item types you already carry
+
+Inventory side (next to "Inventory")
+
+Button
+What it does
+
+Sort Inventory
+Merges partial stacks and sorts your main inventory (hotbar is left untouched)
+
+with bar Deposit All + Hotbar
+Moves everything, hotbar included, into the container
+
+Deposit All
+Moves everything from your main inventory into the container
+
+Quick Stack
+Moves only the item types already in the container
+
+- Smart sorting. Items are grouped as weapons armor tools food blocks other.
+
+- Inside each group: swords before bows, helmets before boots, pickaxes before shovels, and so on.
+
+- Vanilla items come first, add-on items after.
+
+- Groups are detected from the item itself (enchantment type, edible, placeable), so well-made add-on items are sorted too.
+
+- Partial stacks are filled first. Wherever they sit, existing partial stacks are topped up before empty slots are used.
+
+- Hotbar is protected. Sorting, "Deposit All" and "Quick Stack" never touch your hotbar. Use "Deposit All + Hotbar" when you want everything gone.
+
+- Item data is kept. Names, enchantments and durability move with the item.
+
+- Tooltips on PC. Hover a button to see what it does. On touch screens, the buttons show text labels instead.
+
+- Quiet feedback. A soft sound tells you whether something moved. Nothing is printed on screen.
+
+- English and Japanese are supported.
+
+Supported containers
+
+- Chest, Trapped Chest, Barrel, all Shulker Boxes
+
+- All Copper Chests (every oxidation stage, waxed and unwaxed)
+
+- Ender Chest (uses your own ender inventory)
+
+- Chest Minecart, Chest Boat
+
+- Touch UI only: Hopper, Dispenser, Dropper, Hopper Minecart
+
+- Inventory-holding entities from other add-ons (for example backpacks)
+
+How it works
+
+Bedrock UI buttons cannot call scripts directly. While a container is open, each button is therefore linked to one of the last slots of your inventory (slots 3036).
+
+- If one of those slots is empty, an invisible placeholder is put there only while the container is open. It is removed when you close the screen.
+
+- If a slot already holds an item, nothing is moved or renamed.
+
+- Outside the container screen, your inventory is never touched.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.60 or later
+
+- Enable both the Behavior Pack and the Resource Pack
+
+- No experimental toggles needed
+
+Compatibility notes
+
+- UI packs that completely replace the chest screen may hide or misplace the buttons.
+
+- Other add-ons that put buttons in the same place on the chest screen may overlap with these ones.
+
+- While a container is open, slots 3036 may hold invisible placeholders. Add-ons that insert items into your inventory at that moment will not use those slots.
+
+Known limitations
+
+- While a container is open, pressing the drop key (Q) on an item in slots 3036 acts like pressing the matching button.
+
+- Block-based custom containers from other add-ons are not supported.

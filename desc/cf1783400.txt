@@ -1,0 +1,71 @@
+Welcome to the Super Simple Economy Addon.
+
+Simple Economy
+
+Simple Economy turns your world into a working city, with a bank, jobs, shops and an elected government.
+
+Install: import the .mcaddon and turn on both packs (behavior and resources). Requires Bedrock 1.21.50 or newer.
+
+Banking
+
+- 18 types of currency, from a $1 bill up to a $1,000,000 Briefcase of Diamonds, and all of them can be placed as blocks.
+
+- Hold a Credit, Gold or Black Card and click the two-block ATM to deposit, withdraw, transfer money to players or view your statement.
+
+- Tap a card in the air to check your balance.
+
+Jobs
+
+Each job has its own ranks and XP, and pay goes straight to your bank.
+
+- Maths: answer questions at the Job Computer, earning $10 to $50 per correct answer.
+
+- Lumberjack, Miner, Farmer, Rancher: sign on at a job board and earn a wage per minute plus a bonus for every log, ore, crop or animal task.
+
+Shops
+
+- One Shop block with four looks: Vending Machine, Food Cart, Newsstand Kiosk and Store Shelf.
+
+- Stock it with items from your inventory and set your prices. Customers pay from their bank.
+
+- Admins can create city shops with unlimited stock that can also buy items back from players.
+
+- A sales tax set by the government is added at checkout.
+
+Politics
+
+Every 21 days, players elect a President, Vice President and a 5-seat Congress at the Polling Station.
+
+- Register (3 days): run for President ($250, with a running mate) or Congress ($100).
+
+- Vote (2 days): pick one President ticket and one Congress candidate.
+
+- Results: the top ticket wins, and the top 5 take the Congress seats.
+
+Offices and daily salaries
+
+- President ($400): sets taxes, picks the cabinet, gives grants and makes announcements from the White House Desk.
+
+- Vice President ($250): breaks tied votes and takes over if the President is removed.
+
+- Treasury and Commerce Secretaries ($200): nominated by the President and confirmed by Congress. They can propose taxes, and the Treasury Secretary can give small grants.
+
+- Congress ($150): votes on tax bills (3 of 5 to pass) and can impeach officials (4 of 5). Members vote at a Congress Vote Panel at their seats.
+
+Taxes fill the treasury, and salaries are paid from it every day. If the treasury runs low, everyone gets a pay cut.
+
+Getting Started
+
+- Place ATMs, a Job Computer and job boards.
+
+- Add a few city shops.
+
+- Build a town hall with a Polling Station, a White House Desk and 5 Congress Vote Panels.
+
+- Start the first election from the Polling Station's Admin menu. After that, elections run on their own.
+
+Tags and Commands
+
+The only tag you ever add by hand is eco_admin. The office tags are kept in sync automatically, so adding them yourself does nothing, but you can use them in your own commands.
+
+eco_admin: you add it with /tag <player> add eco_admin. It opens the Admin menu at the Polling Station, lets the player manage any shop and create city shops, and lets them break any shop.

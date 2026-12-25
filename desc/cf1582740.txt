@@ -1,0 +1,57 @@
+# Ultimate Chess Add-On
+
+A full-featured 3D & 2D Chess add-on for Minecraft Bedrock Edition built with stable Script API V2. Play solo against a 4-level AI bot or **challenge friends in multiplayer** with ELO ratings, animated voxel boards, Vibrant Visuals PBR textures, and an interactive 2D Chest UI.
+
+## Features
+
+- **4 Playable Board Modes**
+
+- **8x8 Compact Block Board** 11 block squares with gold-inlaid rim and bare-hand right-click controls.
+
+- **16x16 Arena Block Board** Large 22 block squares with upscaled voxel pieces.
+
+- **4x4 Tabletop Entity Board** Compact 3D tabletop board with animated pieces.
+
+- **2D Quick Board Only** Instant Chest UI chess anywhere without placing world blocks.
+
+- **6 PBR Board Themes** Classic Walnut & Maple, Royal Mahogany & Ivory, Emerald & Marble, Obsidian & Slate, Frost Sapphire & Quartz, and Crimson Netherite & Gold.
+
+- **Complete Chess Rules** Legal move highlights, check/checkmate, stalemate, castling, en passant, pawn promotion, draw offers, resign confirmation, move history, PGN export, and optional timers (Unlimited, 3m, 5m, 10m, 15m).
+
+- **AI Bot & Multiplayer PvP** 4 bot tiers (Beginner, Casual, Club, Master), player-to-player challenges, and persistent server **ELO Leaderboard**.
+
+- **Safe Cleanup & Persistence** Matches auto-save on leave and resume on rejoin. Cleanup removes chess entities, wipes temporary match properties, and restores replaced ground blocks (with full block states) without affecting neighboring active matches.
+
+## Commands
+
+| Command | Description |
+
+| --- | --- |
+
+| /chess:menu | Open the full Ultimate Chess menu (3D & 2D modes) |
+
+| /chess:play | Start or open Quick 2D Chess (Chest UI only) |
+
+| /chess:board | Re-sync your active 2D Chess UI terminal |
+
+## Crafting & Usage
+
+- **Chess Table Block (chess:board_block)** 2 Quartz, 3 Coal, 1 Gold Ingot, 3 Planks. Place and interact to open the Chess Lobby.
+
+- **Ultimate Chess Board (chess:board_spawner)** 1 Gold Ingot, 2 Quartz, 1 Chess Table Block, 2 Coal, 1 Plank. Use on any block to spawn a match in front of you.
+
+- **Controls** Right-click / tap any 3D square or piece with a bare hand to move, open the 2D terminal behind your King for Chest UI controls, or sneak + hit the terminal to open the Cleanup menu.
+
+## Installation
+
+1. Download Chess_v2.mcaddon and open it with Minecraft Bedrock Edition.
+
+2. Open your world settings and activate **both**:
+
+- **Behavior Packs:** Chess BP
+
+- **Resource Packs:** Chess RP
+
+3. Leave all **Experiments** turned off and load the world.
+
+Created by **CrownBossYT**.

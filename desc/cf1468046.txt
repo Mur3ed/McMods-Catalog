@@ -1,0 +1,73 @@
+# Ultimate Survival Wand: Professional World Editor
+
+The **Ultimate Survival Wand** is not just another "fill" command addon. It is a professional-grade world editing tool built with the **Minecraft Bedrock Scripting API**, designed specifically for **Survival Players** who want to build massive structures without breaking the survival experience.
+
+---
+
+## Key Professional Features
+
+### Smart Inventory System
+
+Unlike Creative-only tools, this system checks your inventory. If you want to fill a 100-block area with Stone, you must have 100 Stone blocks. It bridges the gap between massive construction and survival gameplay.
+
+### Advanced Construction UI (Engineering Terminal)
+
+By holding the Build tool, you access the **Engineering Terminal** which includes:
+
+* **Fill Modes:** Choose between **Solid**, **Hollow** (perfect for houses), **Walls**, and even a **Pyramid Roof** generator.
+
+* **Material Mixing:** Select two different blocks and set a **Mix Ratio (%)** to create realistic textures and weathered looks.
+
+### Real-Time Visual Selection
+
+The script features an **Enhanced Particle Renderer**. Once you select two points, a high-fidelity 3D box made of particles (Endrod) appears around the area. You will see exactly what you are editing before you commit to the build.
+
+### Full Undo & Refund System
+
+Made a mistake? The **Undo** button doesn't just revert the blocks; it **refunds every single block** back to your inventory. No loss, no frustration.
+
+---
+
+## How to Use (Guide)
+
+1. **Selection:** Hold the **Creation Wand**.
+
+* **Point 1:** Interact normally with a block.
+
+* **Point 2:** Sneak and interact with the second block.
+
+2. **Configuration:** The **Build Tool** will automatically appear in your hotbar. Use it to open the **Engineering Terminal**.
+
+3. **Construction:** Select your materials from the dropdown menu, choose your mode, and hit Build!
+
+---
+
+## Technical Requirements
+
+To ensure the scripts run correctly, you **MUST** enable the following in your World Settings:
+
+* **Beta APIs**
+
+* **Holiday Creator Features (Optional but recommended)**
+
+* Compatible with **Minecraft Bedrock 1.21+**
+
+---
+
+## About the Creator & Copyright
+
+**Developed by: [ ]**
+
+This project is protected by copyright.
+
+* **Telegram:** @mcjalebe / @mcjalebe_addon
+
+* **YouTube:** @mcjalebe
+
+* **Permissions:** You are NOT allowed to re-upload this addon to other websites or use the script code in your own projects without my permission. To showcase this addon on YouTube, please link back to this official CurseForge page.
+
+---
+
+*If you enjoy this tool, please leave a comment and a rating! Your support helps me build more advanced tools for the community.
+
++1.21

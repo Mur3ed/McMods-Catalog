@@ -1,0 +1,59 @@
+The Troid 567HX
+
+A virus appears in your world and spreads through animals and fish. Catch it, and the best you can do is keep it under control.
+
+Features
+
+A spreading virus: After a couple of minutes in your world, The Troid 567HX appears in a nearby animal and spreads to other animals and fish (cows, pigs, sheep, chickens, cod, salmon, squid and more). If it dies out, a new outbreak shows up near you.
+
+Sick animals: Infected animals walk slowly, are wrapped in a sickly green mist and spores, have coughing fits, show a sick face above their heads and an "Infected" label.
+
+You can catch it too:
+
+6% chance when you touch an infected animal (hit it or stand next to it).
+
+87% chance when you eat raw meat from an infected animal. That meat is marked "Contaminated". Cooking it removes the contamination.
+
+Symptoms: Hunger, weakness, slowness, nausea and blindness. Without treatment, the disease gets worse in 3 stages.
+
+Anti-Troid 567HX Medicine: A custom item with a full 3D model.
+
+Recipe: Milk Bucket + Water Bucket (shapeless, crafting table).
+
+Use: Hold it in your hand and keep using it to drink.
+
+Effect: It controls the symptoms for 8 minutes (stacks up to 30). It does not cure the disease, and the virus stays in your body.
+
+If you're healthy: It halves your contact infection risk for 8 minutes.
+
+Installation
+
+Open the .mcaddon file to import it into Minecraft Bedrock.
+
+Edit your world and enable both the Behavior Pack and the Resource Pack.
+
+No experimental toggles needed.
+
+Commands
+
+/give @s troid:remedio_troid: get the medicine
+
+/scriptevent troid:iniciar: start the outbreak now
+
+/scriptevent troid:infectar: infect yourself
+
+/scriptevent troid:curar: remove your infection (testing)
+
+/scriptevent troid:limpar: remove the virus from all loaded animals
+
+/scriptevent troid:status: show the current status
+
+Notes
+
+Made for the latest Minecraft Bedrock Edition.
+
+Works with multiple players. Each player has their own infection status.
+
+Feedback and bug reports are welcome in the comments.
+
+Credits: 3D model by DuckPato

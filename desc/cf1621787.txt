@@ -1,0 +1,123 @@
+Requires Minecraft Bedrock 1.26.60+
+
+Yet Another Tiered Tools Add-on (YATTA) adds four new tools each available in all seven vanilla tiers (Wood through Netherite) extending what your existing tools can do.
+
+All tools are craftable at a standard crafting table and support vanilla or custom enchantments*
+
+If the add-on is activated correctly in a Minecraft world, every player will get a message and a config item on first join.
+
+Use the item or run /yatta:config in chat to open your personal settings menu.
+
+Operators get access to an additional World Settings menu.
+
+SCYTHE
+
+A melee weapon that sweeps all mobs/enemies in a 4-block radius, 60 arc in front of you. Tamed pets are ignored by default.
+
+Sweep damage: 2
+
+Can be increased by enchantments.
+
+Has an 800ms cooldown.
+
+(Damage Indicator is not included)
+
+Operators can enable/disable friendly fire between players globally via World Settings.
+
+You can also clear vegetation in the sweep cone when breaking plants, this costs no durability.
+
+Enchantment set: Sword
+
+Has 1.25 the durability of a vanilla sword.
+
+LUMBERAXE
+
+An axe that can fell the entire tree.
+
+Break any log from a natural tree and all connected logs will collapse automatically (up to 256 logs).
+
+You can interact with a log to strip all connected logs of the same species at once (up to 64 logs).
+
+Sneaking while breaking converts logs and woods including their stripped variants directly into planks (Conversion respects vanilla ratios).
+
+Enchantment set: Axe
+
+Has 2x the durability of a vanilla axe.
+
+EXCAVATOR
+
+A shovel that mines soil in bulk.
+
+Seven digging shapes:
+
+Cube (3x33, default), Flat (331), Wide (551)
+
+Drill (115 forward), Tunnel (215), Stairs (Small)
+
+and Stairs (Wide)
+
+Sneak to mine only the targeted block.
+
+Note for both Stairs modes: you need to tilt your view up to dig up, or tilt down to dig down (on the target block).
+
+Drops can be set to fall in place or pulled directly to you in General settings.
+
+Plus six path shapes for converting dirt to paths:
+
+Small (33, default), Medium (55), Large (99),
+
+Circle (55 round), Large Circle (99 round)
+
+and Line (5 blocks forward).
+
+Sneak to only convert the targeted block.
+
+Enchantment set: Shovel
+
+Has 1.25 the durability of a vanilla shovel.
+
+SPADE FORK
+
+Basically a vanilla hoe but can till a configurable area instead of a single block.
+
+Six shapes to choose from:
+
+Small (33, default), Medium (55), Large (99),
+
+Circle (55 round), Large Circle (99 round)
+
+and Line (5 blocks forward).
+
+Sneak to till only the targeted block.
+
+Spade Fork can also auto-plant the first seeds found from your hotbar or inventory after tilling.
+
+Enchantment set: Hoe
+
+Has 1.5 the durability of a vanilla hoe.
+
+No cheats or experimental toggle required. This add-on doesn't disable achievements.
+
+TECHNICAL INFO
+
+Settings are stored per-player via player tags and persist across sessions, deaths, and rejoins.
+
+The world settings are stored via dynamic properties and persist across world reloads.
+
+All block drops are generated through Minecraft's native loot table system, respecting Fortune, Silk Touch, and other enchantments.
+
+Modifying the script is allowed for PERSONAL USE ONLY.
+
+This add-on is available in 11 languages
+
+English, Indonesian, Japanese, Chinese (Simplified), German, French, Spanish, Portuguese, Russian, Thai, and Vietnamese.
+
+INSTALLATION
+
+1. Download the .mcaddon file
+
+2. Import to Minecraft
+
+3. Enable the resource behavior packs in your world
+
+4. Enjoy

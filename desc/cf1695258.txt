@@ -1,0 +1,31 @@
+Configurable Daily Reward [1.1]
+
+make some cool reward for your server? with this add-on, you can create rewards that you can configure however you like!
+
+How to Use
+
+- First, when you are creating a world don't forget to turn on the Beta-API feature in experimental
+
+- After entering the world, you need to add the admin tag to access the admin menu by typing /tag @s add admin.
+
+- /reward for everyone
+
+- /rewardsetting for the admin to set up a reward
+
+- Permission : Permission is used to decide who can claim a reward. For example, if you enter "VIP" as the permission, only players who have the "VIP" tag can claim the reward. Leave it empty if everyone should be able to claim the reward.
+
+- Display Rank : Display Rank is the rank name shown to players in the reward menu. For example, if the Permission is "VIP", you can set the Display Rank to "VIP". Players who do not have the required permission will see: "Required Rank: VIP", Display Rank is only used as a display name. It does not give players any rank or permission.
+
+- minecraft:diamond 5 (THIS IS JUST EXAMPLE) : This format is used to specify the item and its quantity. "minecraft:diamond" = the item you want to give, "5" = the amount of the item. So, "minecraft:diamond 5" means the player will receive 5 Diamonds. You can use the same format for other items, for example: "minecraft:emerald 10" = 10 Emeralds, "minecraft:gold_ingot 20" = 20 Gold Ingots, If no quantity is written, the reward uses the default amount of 1.
+
+Some screenshot in the game
+
+What's New?
+
+- supported minecraft version 1.26.51.1
+
+Join the Community
+
+Have questions, want updates, or see what I'm working on?
+
+> Join our Discord: Zepai Community

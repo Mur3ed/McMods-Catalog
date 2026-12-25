@@ -1,0 +1,39 @@
+Legends Of The Old Kingdoms: Ultimate Medieval Music Pack for Minecraft Bedrock is a complete music collection designed to fully transform the atmosphere of the game. From calm and majestic melodies in the Overworld to mystical and immersive themes in other realms, every track is crafted to enhance exploration and adventure. The Nether features aggressive and intense music that highlights its hostile and dangerous nature, while the End holds solitary and melancholic compositions that evoke the feeling of abandonment and absolute desolation of that dimension, delivering a truly epic medieval experience across all dimensions.
+
+For those who wish to support the project, a Ko-fi page is available where contributions are completely optional but received with deep gratitude: https://ko-fi.com/spacemles
+
+Technical Update Advanced Music Integration
+
+It is hereby officially declared that the mod has received a technical update focused on advanced music integration. The mod automatically replaces the game's vanilla music with medieval tracks, playing them in the same way Minecraft plays its original music, requiring no additional configuration from the player.
+
+However, for those players who wish to have more precise control and play specific songs of their choice, the following commands are available:
+
+- Overworld: music play music.overworld26
+
+- Nether: music play music.nether7
+
+- End: music play music.end3
+
+- Menu: music play music.menu / music play music.menu2 / music play music.menu3
+
+The full available ranges are as follows:
+
+- Overworld Series: from music.overworld1 to music.overworld50
+
+- Nether Series: from music.nether1 to music.nether21
+
+- End Series: from music.end1 to music.end15
+
+- Menu Series: music.menu1, music.menu2 and music.menu3
+
+- End Boss: music.endboss
+
+- Wither Boss: music.wither
+
+Compatibility with Vibrant Visual:
+
+Legends of the Old Kingdoms is compatible with Vibrant Visual, Minecrafts built-in graphics feature. You can enjoy its native visual effects while using this mod, without the need to install any additional mods to enable it.
+
+Technical Notice
+
+There is a small possibility that in some future versions of Minecraft the mod's music may not play at certain moments and the game's original vanilla music may play instead. This is due to technical limitations inherent to Minecraft itself and is not a fault of the mod. All possible measures have been implemented within the project to prevent this from occurring frequently, reducing its appearance to a minimum.

@@ -1,0 +1,197 @@
+SMP Core
+
+Requires Beta Apis
+
+Will need the admin tag
+
+to start off do /tag @s add admin
+
+Commands
+
+/admintool: gives an item which allows yourself to access the admin menu faster
+
+/ban: allows operators to ban players
+
+/blockdecay: has a selector of every block (commonly used on webs, planks and water) set a time after and after that time the block decays
+
+/bounty: able to put items (that are in your inventory) as a bounty on other players
+
+/cooldown: able to set a cooldown on interacting and attacking with certain items
+
+/effectlimiter: limits certain effects to a certain level
+
+/enchantlimiter: limits certain enchants to a certain level
+
+/grace: starts the grace period
+
+/home: opens your homes menu
+
+/infinitedura: toggles your mainhand with infinite durability
+
+/invincibilty: gives selected players invincibility, not allowing them to go below half a heart unless they're holding a totem
+
+/itemban: able to ban certain items from everyone except admins in creative
+
+/kitlimiter: able to limiter certain items
+
+/lagclear: /kills thrown items every selected time
+
+/mobspawn: toggle whether a mob is allowed to spawn
+
+/mobspawnlist: see a list of what mobs you've turned off
+
+/ritual: connect or disconnect items to rituals
+
+/safezone: able to create safezones that people can't attack or be attacked in it
+
+/smpcore: opens the menu
+
+/spawn: teleports you to the world spawn
+
+/tpa: sends a teleport request to someone
+
+/tpaaccept: accepts your most recent request
+
+/waypoint: opens the waypoint menu
+
+Modules
+
+Moderation:
+
+Freeze: able to freeze players
+
+mute: able to mute players
+
+inventory checker: Able to go through player inventorys
+
+enderchest checker: able to go through ender chests
+
+whitelist: able to set a whitelist
+
+blacklist: able to set a blacklist
+
+ban list: checks who's banned
+
+anti cheat: disable and enable anti cheat warnings
+
+logs: go through logs
+
+revive players: able to revive players if hardcore turned on via smp core
+
+Customization
+
+Broadcast: able to send broadcasts (either through 1 time use or every set time)
+
+safezones: able to edit and delete safezones
+
+Limiters
+
+Mace/spear/netherite: able to edit those limiters
+
+remove each other limiter
+
+Commands
+
+able to disable commands
+
+Exploration
+
+Worldborder: able to set a Java world border
+
+nether properties: when pressed it sets the nether world border 8 times smaller then the overworld
+
+dimension lock: able to lock players from certain dimensions
+
+locator bar: able to turn waypoints on and off
+
+Grace Period
+
+able to turn grace on off
+
+Can change the length of grace
+
+able to turn peaceful on while grace
+
+Pvp
+
+explosives: can turn damage off for crystals, tnt, and tnt carts
+
+drainban: can turn draining off
+
+Invis kill: can turn invis kill on and off, can turn invis chat on and off
+
+Explosions: max explosion damage, explosion damage nerf
+
+Combat Log: combat log, second in combat, no teleporting in combat, no elytra in combat
+
+Mace: no mace enchant (no density or breach), mace nerf
+
+Spear: max spear damage, spear nerf
+
+tnt cart: max tnt cart damage, tnt cart nerf
+
+protection: naked player protection, afk player protection
+
+Gameplay
+
+Disable villager trades:
+
+infinite villager trades:
+
+disable trial vaults:
+
+disable ominous vaults:
+
+infinite trial vaults:
+
+hardcore: hard difficulty, dying puts you in spectator
+
+happy ghast boost:
+
+ban locator maps:
+
+ban bundles:
+
+ban dispensers and droppers:
+
+ban hoppers:
+
+ban crafters:
+
+void protection:
+
+apple drop:
+
+trade cycling:
+
+veinminer and lumberjack:
+
+(has a sub toggle to only work while crouching)
+
+String duper:
+
+netheritelock:
+
+lag clear:
+
+mob cap:
+
+better villagers:
+
+Chat
+
+Anti Spam:
+
+Chat Filter:
+
+Message Rules:
+
+Chat Rank:
+
+Rituals
+
+Settings: how long the ritual is, how many players are needed online, the radius, starter must stay in circle, limit selected
+
+connected items: a list of the items
+
+connect an item:

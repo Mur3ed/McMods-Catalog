@@ -1,0 +1,57 @@
+DPG Tree Easy Cutting Animation
+
+Chop one log. Cut down the whole tree. Replant for the future!
+
+Make wood gathering easier and more enjoyable with DPG Tree Easy Cutting Animation, a Minecraft Bedrock Edition add-on created by DPGCore. Chop the base log of a supported tree and let the add-on handle the connected tree, with a smooth falling animation and automatic sapling replanting whenever possible.
+
+Features
+
+One-Hit Tree Chopping
+Break the correct tree log to cut down its connected logs and leaves, instead of chopping each log individually.
+
+Smooth Tree-Falling Animation
+Enjoy a satisfying tree-cutting effect using suitable particles, sounds, and timed block removal.
+
+Correct Wood Drops
+Collect the appropriate logs and other supported drops while avoiding duplicate items.
+
+Automatic Sapling Replanting
+The add-on attempts to plant a sapling of the same species as the tree that was chopped. If the location is unsuitable, the sapling should be preserved rather than lost.
+
+Multiple Tree Types
+Designed to support vanilla trees such as oak, birch, spruce, jungle, acacia, dark oak, mangrove, cherry, and pale oak where supported by the game version.
+
+Easy Activation and Deactivation
+Use the supported custom commands to control the feature:
+
+- "/dpg:activechop" Activate easy tree chopping.
+
+- "/dpg:deactivechop" Deactivate easy tree chopping.
+
+Safer Tree Detection
+The add-on should avoid affecting nearby unrelated trees and player-built wooden structures, with safeguards against excessive block processing.
+
+Multiplayer-Friendly Design
+Activation is intended to be tracked separately for each player, making it suitable for survival worlds and SMP gameplay when properly configured.
+
+Add-on Information
+
+- Name: DPG Tree Easy Cutting Animation
+
+- Creator: DPGCore
+
+- Platform: Minecraft Bedrock Edition
+
+- Pack Type: Behavior Pack with JavaScript
+
+- Category: Gameplay Enhancement / Quality of Life
+
+Make Wood Gathering Easier!
+
+Spend less time cutting trees log by log and more time building, exploring, and surviving. Chop smarter, collect wood, and help keep your forest growing!
+
+Created by DPGCore
+
+Note: Features depend on the implemented script and your Minecraft version. Test the add-on before advertising its commands, animation, automatic replanting, or multiplayer compatibility as fully working.
+
+#Minecraft #MinecraftBedrock #MinecraftAddon #TreeChop #DPGCore

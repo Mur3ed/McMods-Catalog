@@ -1,0 +1,23 @@
+Introduction
+
+This mod allows you to create chunk loaders that actually work in the game, allowing you to adjust the load from 1 to 4 chunks. The mod uses the game's native settings, which helps prevent errors or malfunctions in future versions.
+
+Credits
+
+Credits to Adolfo Emanuel for the recordings.
+
+Information
+
+In this mod, you can use 1 to 4 load chunks, with 1 to 4 chunks on each side of the block. Therefore, it is recommended to position the block in the center of a farm or in the location where you want it to be loaded. Upon entering the game, you will receive a book that allows you to control the following:
+
+This chunk loader uses a native system of the game itself, and from what I tested, it is not applied to entities, meaning that even with the chunk loader, the entities are not loaded.
+
+Try using the chunk loader on another type of farm, such as: plantations, sugarcane/baboo farms, farms like that. I think this is caused by some optimization system.
+
+Notice
+
+You can switch between 1, 2, 3, and 4 chunks for each side of the block, you can change the name of the chunk loader, you can remove the block, and activate and deactivate the chunk loader.
+
+There is a limit of 10 active chunk loaders simultaneously, so you can have up to 15 farms, but you can only use 10 of them at the same time.
+
+Recommendation: Don't overuse the mod if your device is weak; use it responsibly and carefully. I recommend a maximum of 4 to 5 chunk loaders at the same time. Don't try to load very large farms to avoid loading and chunking problems. I advise turning off all chunk loaders after you finish playing so as not to slow down your game when trying to load the map.

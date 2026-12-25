@@ -1,0 +1,24 @@
+Auction House Addon
+
+Buy, sell, and manage player listings through a custom Auction House GUI. Browse available items, create your own listings, and claim sold items all in one place.
+
+Join our Discord: https://discord.gg/tCnxzuHCMt
+
+Commands
+
+/p:ah Opens the Auction House GUI
+
+/p:ah sell Opens the sell flow to create a new listing
+
+/p:ah sell <price> Quickly lists the item in your selected hotbar slot at a starting price
+(Example: /p:ah sell 500)
+
+/p:ah cancel Cancels all of your active listings
+
+Economy Setup
+
+1. Create a money scoreboard:
+/scoreboard objectives add money dummy Money
+
+2. Give players starting money:
+/scoreboard players add @a money 1000

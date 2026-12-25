@@ -1,0 +1,56 @@
+Editable Starter Kit [Bedrock Addon]
+
+This addon adds a complete Starter Kit system for your Minecraft Bedrock Edition world or server, fully configurable in-game without editing external files.
+
+Features
+
+Automatically gives a Starter Kit to each player on their first join.
+
+Uses dynamic properties for persistence (data is saved even after restart).
+
+Admin menu to edit the kit in-game:
+
+Add items
+
+Remove items
+
+Modify items
+
+View current kit
+
+Reset to default kit
+
+Ensures players can only receive the kit once.
+
+Compatible with Bedrock 1.21.x.
+
+How It Works
+
+The NPC/Entity will display the name:
+
+lpSTARTER KIT
+8[b Click To Open 8]
+
+Regular players get the kit when they interact with it.
+
+Admins (with the admin tag) open the configuration menu.
+
+Installation
+
+1. Download the .mcaddon file.
+
+2. Open it with Minecraft to install.
+
+3. Enable the Behavior Pack in your world or server.
+
+4. Make sure scripting and experimental features are enabled.
+
+5. Done!
+
+Default Kit
+
+1x Stone Sword
+
+5x Bread
+
+You can change it anytime through the admin menu.

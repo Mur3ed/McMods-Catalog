@@ -1,0 +1,49 @@
+It has 39 blocks and megas are excluded everywhere. The blocks are:
+
+the Normal block;
+
+18 type blocks, where dual-type Pokemon appear in both of their types blocks;
+
+the Normal Shiny block;
+
+18 shiny type blocks;
+
+the Legendary block.
+
+Chances for Normal and type blocks match what you asked:
+
+Shiny Pokemon: 1.0%.
+
+Shiny legendary, mythical or ultra beast: 0.5%.
+
+Non-shiny legendary, mythical or ultra beast: 2.0%.
+
+Everything else: weighted by rarity.
+
+Legendary block: 2% of its results are shiny.
+
+Recipes, all survival-craftable:
+
+Normal: 4 gold ingots, 4 lapis, and a Poke Ball in the centre.
+
+Type: Normal block in the centre with 4 matching type gems around it.
+
+Shiny and shiny type: the Normal or type block in the centre with 4 Shiny Stone around it.
+
+Legendary: Normal block in the centre, 4 Ultra Balls and 2 diamonds and 2 netherite ingots.
+
+Type gems drop from Alpha Pokemon and chests, so a type block costs real effort.
+
+To turn on natural spawning, use the subpack slider in the add-ons Behavior Pack settings and pick Natural Spawn: ON (Rare). Blocks then generate at least 144 blocks apart. The slider has two OFF entries on purpose, so it defaults to OFF whichever way Minecraft picks the starting entry. A natural block can end up on top of a tree.
+
+The add-on uses its own lcky: namespace and creates Pokemon only through Cobbledrocks own spawn API, so nothing in Cobbledrock is edited. If a spawn fails, the block is handed back instead of lost.
+
+Things to know:
+
+Smaller species pool: this Cobbledrock build has 972 usable species and is missing many legendaries. Bug has no legendary-class Pokemon, and the only ultra beasts are Poipole and Naganadel. Those rolls just skip when a pool is empty.
+
+Water Pokemon: water-only Pokemon appear only when the block is opened in or next to water.
+
+Odds and testing: the odds can be edited in scripts/config.js, and /scriptevent lcky:simulate lucky_fire 20000 shows the real percentages in game.
+
+Extras: shiny and legendary blocks glow and have sparkle effects, and rare finds are announced to all players.

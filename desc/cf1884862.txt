@@ -1,0 +1,61 @@
+Auxiliary KAYRS a smart helper bot for Minecraft Bedrock
+
+A Steve-style companion bot named Kyrs that talks to you in chat (Arabic) and helps you in survival.
+
+FEATURES
+
+- Chat: type anything in chat and the bot replies
+
+- Follows you and collects items dropped from broken blocks
+
+- Guard: protects you from monsters
+
+- Auto-fight: hit any mob or animal and the bot grabs a diamond sword and fights it
+
+- Healer: heals you and removes bad effects
+
+- Builder: builds a house, a tower or a wheat farm
+
+- Farmer: harvests and replants crops
+
+- Miner and tunnel digger
+
+- Lumberjack: chops trees and replants saplings
+
+- Cook: cooks your raw food
+
+- Trader: sells and buys items for emeralds
+
+- Explorer: locates villages and other structures
+
+- Fisher, chest mover, chest organizer, tool repairer
+
+- Recipe helper: explains crafting recipes
+
+- Flying scout mode and health/danger monitor
+
+- Shapeshift: normal, warrior and worker forms
+
+- Anti-grief: a player who kills the bot 3 times is kicked and banned (ops are exempt)
+
+HOW TO USE
+
+1. Enable both the Behavior Pack and the Resource Pack in your world.
+
+2. Spawn the bot with its spawn egg (creative) or type:
+
+3. Type " " to see all commands.
+
+NOTES
+
+- Chat replies need the Beta APIs experiment. The Stable version does not, but you talk to the bot with: /scriptevent kyrs:say <message>
+
+- The bot's voice is a short robot sound, not real speech.
+
+- The bot answers from a built-in list of replies, it is not a real online AI.
+
+CREDITS
+
+This mod was made by YouTuber @2KAYRS
+
+Telegram: @KAYR59

@@ -1,0 +1,63 @@
+This addon adds a thirst bar to the game.
+In addition to managing your hunger, you now have to stay hydrated. As your thirst decreases, youll start to suffer negative effects like reduced speed. If your thirst bar reaches zero, youll begin to take damage. Stay hydrated to survive!
+
+Download on CurseForge
+
+Support me on PayPal
+
+How does it work?
+
+Now, youll need to stay hydrated,
+because hydration decreases when you run, swim, or mine.
+
+How to purify water?
+
+Unpurified Water
+
+Unpurified water will give you a bad effect.
+
+Water Filter
+
+Use the water filter to purify water.
+
+Campfire & Furnace
+
+You can also use a campfire or furnace.
+
+How to store water?
+
+Bottle Of Water
+
+Use a bottle to store purified water.
+
+Water Canteen
+
+Use a canteen to store up to 12 sips of purified water.
+
+Crafting
+
+Water Filter
+
+Water Canteen
+
+Dyed Canteen
+
+Administrator Interface
+
+With this interface, you can add more hydration elements. Only the first player to spawn into the world or with the "admin" tag can use this interface.
+
+/tag <player: target> add admin
+
+Note
+
+If you share this addon, please use the links to CurseForge or MCPEDL.
+
+Download on CurseForge
+
+Support me on PayPal
+
+Important
+
+- The addon doesnt use player.json.
+
+- This addon uses titles, so if you use the titles command or have another addon that uses them, it won't work.

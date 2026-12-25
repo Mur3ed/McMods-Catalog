@@ -1,0 +1,20 @@
+This Minecraft Bedrock command management system is designed to simplify command creation using a custom prefix (!). It provides features like:
+Easy command registration with callbacks.
+Permission system using player tags.
+Optional message filtering to prevent command messages from appearing in chat.
+Deferred execution to run commands in the next tick when necessary.
+Built-in commands like !help (lists available commands) and !echo (repeats input).
+
+How It Works:
+
+- Players type commands using the ! prefix (e.g., !echo Hello outputs "Echo: Hello").
+
+- Commands can have permissions (tags) to restrict access.
+
+- Messages can be canceled or allowed in chat based on the commands configuration.
+
+- Commands can execute immediately or in the next tick.
+
+- The !help command dynamically lists all registered commands based on user permissions.
+
+This script makes Minecraft Bedrock command management efficient and highly customizable for addon development!

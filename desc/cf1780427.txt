@@ -1,0 +1,87 @@
+Inspired by the "Minecraft, but I get a new disease every 5 minutes" challenge. Every few minutes, every player catches a random disease, and they never go away. They stack until your game is a mess of fog, hiccups, fake zombies and sudden naps.
+
+The diseases are made to be weird and inconvenient, not deadly. They mess with how you play rather than just draining your health. Dying doesn't cure them, and neither does milk.
+
+The 25 diseases
+
+DiseaseWhat it does
+
+MyopiaThick fog, you can't see far
+
+HallucinationsMobs that aren't really there, until you get close
+
+Auditory HallucinationsCreeper hisses and footsteps behind you
+
+VertigoYour view keeps drifting
+
+DisorientationYou suddenly face the other way
+
+NarcolepsyYou black out for a few seconds
+
+HiccupsRandom little hops
+
+Sneezing FitsBig sneezes knock you back, sometimes your item goes flying
+
+ButterfingersYou drop what you're holding
+
+AmnesiaYour hotbar gets shuffled
+
+TremorsBlock placing sometimes fails
+
+InsomniaYou can't sleep in beds
+
+HydrophobiaWater makes you panic
+
+PhotophobiaSunlight is too bright
+
+NyctophobiaThe dark makes you jittery
+
+ClaustrophobiaTight spaces underground make you panic
+
+AcrophobiaHeights make you wobble
+
+Motion SicknessLong sprints make you queasy
+
+Heavy LegsYou move slower
+
+ArthritisYou mine slower
+
+RavenousYou're always hungry
+
+Muscle WeaknessYour hits are weaker
+
+LightheadednessYou briefly float off the ground
+
+Restless LegsYou twitch sideways
+
+JumpinessGetting hurt makes you leap in fright
+
+How to play
+
+- When you join, chat tells you to run /diseases start to begin.
+
+- /diseases list shows your diseases, and /diseases status shows when the next one comes.
+
+- In multiplayer, everyone catches their own random disease.
+
+Operator commands
+
+- /diseases settings: set the time between diseases (160 min) and blacklist any diseases you don't want.
+
+- /diseases give <disease> [player]: hand out a specific disease.
+
+- /diseases next: everyone catches one right now.
+
+- /diseases stop: cures everyone and ends the challenge.
+
+Good to know
+
+- No experimental toggles needed.
+
+- It turns off the sendCommandFeedback gamerule so turning effects don't flood chat.
+
+Requirements: Minecraft Bedrock 1.26.60 or newer.
+
+check out the discord! https://discord.gg/xeygh2CT5
+
+Want a custom Bedrock add-on made for you? I take commissions on Fiverr: https://www.fiverr.com/thatobbyguy/make-a-full-custom-minecraft-addon-with-items-mobs-armor-and-more

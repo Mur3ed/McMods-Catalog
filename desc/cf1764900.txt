@@ -1,0 +1,61 @@
+3D workSWorkstations 3D pop up of minecraft Workstations this includes crafting table, chest, ender chest, anvil, copper chest, barrel chest, smoker, furnace, blast furnace, and other more, feel free to improve this addon to your liking, you can modify this addon its free to be honest, i just want bedrock version to have spatial GUI
+
+How it works
+
+Right-click a supported block and a floating screen opens in front of you, with a panel and one entity per item slot. You aim your crosshair at a slot and tap:
+
+Hit (attack): left click
+
+Select / interact: right click
+
+Sneak while tapping: shift-click
+
+Sneak + right-click on the block opens the normal vanilla screen instead. The s3w_vanilla tag does the same for a player permanently.
+
+Supported stations
+
+These get vanilla-style slot-grid screens:
+
+Storage: chest, trapped chest (including large chests), barrel, ender chest, shulker boxes (all colors) and copper chests (all oxidation stages, waxed or not).
+
+Smelting: furnace, blast furnace and smoker. You can collect the output and get smelting XP, which is configurable.
+
+Crafting table: a real 33 grid. A side panel lists everything you can craft with what you're carrying. Tap a recipe to fill the grid, or sneak-tap to craft as many as you can.
+
+These also get slot-grid screens, with list-style windows as the fallback:
+
+Brewing stand: 20-second brews by default, 20 brews per Blaze Powder, and brewing is tied to its stand. There are normal, long and strong potion pages.
+
+Smithing table
+
+Enchanting table
+
+Anvil: a "too expensive" cap of 39 levels and a 12% chance to damage the anvil per use, both as in vanilla.
+
+Smart placement (v2.5)
+
+It checks line of sight so the screen isn't buried in blocks.
+
+It shrinks automatically in tunnels and caves (down to 35% size).
+
+If you walk around a corner and the screen gets hidden, it moves to a visible spot.
+
+It stays in front of you.
+
+Safety fixes (v2.5.1)
+
+Items are returned more safely if you die or disconnect.
+
+Stray screens are cleaned up at startup.
+
+v2.6 extras
+
+Double-click collect-all: gathers matching items.
+
+Chest sorting: merges stacks and sorts by item type, and never deletes overflow.
+
+Quick-stack: moves items from your inventory into stacks that already exist in the chest.
+
+Item finder: highlights matching items.
+
+Per-player screen size and a debug mode.

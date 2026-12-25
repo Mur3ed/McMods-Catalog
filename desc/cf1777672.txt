@@ -1,0 +1,91 @@
+Advanced Mob Radar: Tactical Entity Detector & Tracker
+
+100% Survival & Achievement Friendly (Earn Trophies While Playing!)
+
+Tired of sneaky Creepers blowing up your builds or losing track of rare mobs in the dark? Advanced Mob Radar brings a full tactical navigation and entity detection system straight into your pure survival worldwithout disabling Xbox / PlayStation achievements or requiring cheats!
+
+Equipped with real-time 8-directional tracking, instant proximity hazard warnings, and a custom in-game radar device, this addon gives you full battlefield awareness while keeping your world completely achievement-compatible.
+
+Achievement Friendly Highlights
+
+- Achievements Stay ON: Fully compatible with survival worlds; earn your achievements and trophies without restrictions.
+
+- No Cheats Required: Operates cleanly in pure survival mode without /reload or command blocks.
+
+- Lag-Free Optimization: Zero impact on tick speed or world performance, ensuring a buttery-smooth multiplayer experience.
+
+Quick Controls (Custom Radar Device)
+
+No console commands or complex setups required. Simply hold and Right-Click / Long-Press your Radar Device:
+
+- Toggle Radar (On / Off): Instantly turn the radar actionbar HUD on or off to keep your screen clear during builds.
+
+- Open Main Menu: Launches the full settings dashboard (change ranges, switch HUD styles, customize filters, and inspect mobs).
+
+- Stop Tracking: Instantly clears any currently locked-on entity target.
+
+Key Features & Systems
+
+1. Real-Time Mob Detection
+
+- Active Area Scanning: Scans for entities smoothly around your position without lagging the world tick.
+
+- Multi-Category Classification: Automatically identifies Hostile, Passive, Neutral, and Boss entities.
+
+- Dimension Aware: Operates seamlessly across the Overworld, Nether caves, and The End.
+
+- Custom Detection Radii: Select your preferred detection range (16, 32, 48, or 64 blocks).
+
+2. 8-Direction Compass & Dynamic Relative Arrows
+
+- World Orientation: Calculates accurate cardinal and intercardinal compass bearings (N, NE, E, SE, S, SW, W, NW).
+
+- Relative Player Navigation: Visual HUD arrows (, , , , , , , ) pointing directly toward target mobs relative to your current camera view.
+
+- Precise Distance Display: Live distance readouts rounded to exact meters/blocks.
+
+3. Hostile & Creeper Danger Alerts
+
+- Creeper Proximity Alarm: Flashes an instant high-priority alert with audio warnings when a Creeper approaches within your danger zone.
+
+- Surrounding Threat Counter: Real-time count of nearby hostile enemies.
+
+- Custom Hazard Distance: Configure danger alerts to trigger at 8m, 12m, 16m, or 24m.
+
+4. Boss Detection & Health Status
+
+- Instant Boss Tracking: Immediately identifies the Ender Dragon, Wither, Warden, and Elder Guardian.
+
+- Visual Health Indicator: Displays exact numerical health () alongside a clean visual health bar ([]).
+
+- Bearing & Distance: Real-time directional guidance straight to the boss.
+
+5. Target Lock-On & Mob Tracking
+
+- Track Individual Mobs: Lock onto a specific entity (like a rare mob, wandering trader, or pet) and continuously follow its movement.
+
+- Track by Mob Type: Select and auto-track the nearest mob of any specific type.
+
+- Target-Loss Protection: Automatically notifies you if the tracked entity moves out of range or despawns.
+
+6. 3 Custom HUD Display Modes
+
+- Compact HUD: Clean, minimal single-line status displaying active mob counts and your nearest entity.
+
+- Detailed HUD (Default): Multi-line tactical readout showing the top 3 nearest mobs with health, distance, and direction.
+
+- Circular Tactical Radar: A lightweight 5x5 tactical grid mapping nearby entities relative to your player center ().
+
+7. Live Mob Counter Strip
+
+- All: Total count of active entities inside the scan zone.
+
+- H (Hostile): Enemy threat count (c).
+
+- P (Passive): Peaceful animal/villager count (a).
+
+- N (Neutral): Neutral mob count (e).
+
+- B (Boss): High-threat boss count (d).
+
+8. Mob Inspector & Custom Filtering

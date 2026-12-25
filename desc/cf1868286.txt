@@ -1,0 +1,29 @@
+eNo Durability automatically repairs eligible gear in Minecraft Bedrock. The Instan edition works as soon as you hold or equip an item. The book-based Standard edition is coming soon.
+
+Instan
+
+- Automatically repairs tools and weapons you hold, armor and elytra you wear, and shields you equip.
+
+- Removes Mending from protected gear and keeps its other enchantments.
+
+- Supports automatic repair for gear in your inventory when you enable inventory mode.
+
+In the Classic interface, open your inventory to check wear on excluded items. Instan hides their durability bars in the gameplay hotbar.
+
+Installation
+
+- Download both Instan files from the Files tab. Open the Resource Pack (RP) in Minecraft first, then the Behavior Pack (BP).
+
+- Activate both Instan packs in your world's settings. Use one eNo Durability edition per world.
+
+- Hold or equip a worn item to see it repair.
+
+Instan was tested on Minecraft Bedrock 26.70 for Windows and on Bedrock Dedicated Server. To change which items and players receive protection, edit scripts/config.js in the installed Behavior Pack and restart the world or server.
+
+Standard (Coming Soon)
+
+Use the Unlimited Durability Book to choose which gear gets protection. Standard will have its own download on this project page when it is ready.
+
+Created by EproMC.
+
+eNo Durability is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. Minecraft is a trademark of Mojang AB.

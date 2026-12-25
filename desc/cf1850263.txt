@@ -1,0 +1,97 @@
+Enchantments Level X Add-on
+
+Upgrade Minecraft enchantments up to Level X (10)! Enhance your weapons, tools, armor, and ranged equipment beyond their normal enchantment limits.
+
+Use an enchanted anvil to increase enchantment levels or lower them for free. Increasing levels requires XP, while upgrades are free in Creative Mode. When Minecraft's engine limits certain enchantment levels, the add-on uses virtual levels and simulates effects for supported enchantments.
+
+Features:
+
+- Upgrade enchantments from Level I to Level X.
+
+- Supports weapons, tools, armor, and ranged equipment.
+
+- Increase enchantment levels using an enchanted anvil.
+
+- Lower enchantment levels for free.
+
+- XP cost for upgrades in Survival Mode.
+
+- Free upgrades in Creative Mode.
+
+- Virtual enchantment levels when the game engine limits higher levels.
+
+- Simulated effects for selected enchantments.
+
+- English and Spanish language support.
+
+- Compatible with PC, console, and mobile controls.
+
+Supported Enchantments
+
+Weapons: Sharpness, Smite, Bane of Arthropods, Looting, Fire Aspect, Knockback, Density, Breach, Lunge.
+
+Tools: Efficiency, Fortune, Luck of the Sea, Lure.
+
+Armor: Protection, Fire Protection, Projectile Protection, Blast Protection, Feather Falling, Thorns, Respiration, Depth Strider, Soul Speed, Swift Sneak, Frost Walker.
+
+Ranged Equipment: Power, Punch, Quick Charge, Piercing, Impaling, Riptide, Loyalty.
+
+General: Unbreaking.
+
+Anvil Controls:
+
+- PC / Console: Sneak while interacting with the anvil.
+
+- Mobile: Sneak and tap or hit the anvil with a sword while in mining mode.
+
+Requirements:
+
+- Minecraft Bedrock Edition 1.26.60.
+
+- @minecraft/server 2.0.0.
+
+- @minecraft/server-ui 2.0.0.
+
+Chat Commands:
+
+- !enchant <name> <1-10> Apply an enchantment.
+
+- !enchant list Show available enchantments.
+
+- !enchant clear Clear supported enchantments.
+
+- !enchant status Check your enchantment status.
+
+- !enchant help Show command help.
+
+- !language en|es Change the language.
+
+Examples:
+
+- !enchant sharpness 10
+
+- !enchant protection 7
+
+- !enchant power X
+
+Spanish Commands:
+
+- !encantar <nombre> <1-10>
+
+- !encantar lista
+
+- !encantar limpiar
+
+- !encantar estado
+
+- !encantar ayuda
+
+- !idioma en|es
+
+Permissions: Creative Mode players, operators, or players with the encx_admin tag can apply or remove enchantments. To give yourself the tag, use:
+
+/tag @s add encx_admin
+
+Operators can also use the Script Event:
+
+/scriptevent encx:encantar <enchantment> <level>

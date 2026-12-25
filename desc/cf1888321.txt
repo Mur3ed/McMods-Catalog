@@ -1,0 +1,120 @@
+Craft Buddies
+
+Player-style companions for Minecraft Bedrock
+They farm, fight, chat and gather resources for you.
+
+Craft Buddies adds bots that behave like other players in your world. Each one spawns with its own name and skin, talks in chat, fights mobs and can be given simple jobs, such as chopping wood or mining iron and bringing it back to a chest.
+
+Overview
+
+- Players, not mobs. Boy and girl variants with more than 30 skins each, random names, and join and death messages.
+
+- A daily routine. They farm crops, eat, drink potions, open doors, share items, switch to a sword when a fight starts and sleep at night.
+
+- Different personalities. Some bots are calm, others are more aggressive towards mobs.
+
+- Friends. A bot you spawn becomes your friend, follows you and fights alongside you. Wild bots can be tamed with a diamond, gold, iron, emerald or netherite.
+
+Jobs
+
+Tap a bot to open its task menu. Each tap moves to the next option, and when you stop tapping for two seconds the selected task starts.
+
+- Chop wood. Finds natural trees and crafts a wooden axe and pickaxe when it needs them.
+
+- Mine. Crafts a stone pickaxe, then digs stone, coal and iron. Iron is delivered as raw iron, so you still need to smelt it.
+
+- Deliver. Walks back to the base and puts everything into a chest. If there is no chest, it crafts and places one.
+
+- Set base. Stand where you want the drop point and choose the base option in the menu.
+
+Bots avoid lava and water, stop to fight when a mob gets close, and only cut natural trees and ground blocks, so they will not break walls that players have built.
+
+Chat and language
+
+Bots answer in chat on topics like crafting, mobs, biomes, math, time and weather. They remember the players they talk to, have moods, and sometimes start a conversation on their own.
+
+Replies are in English by default. To switch to Hinglish (Hindi written in English letters), pick the last option in the tap menu, or type speak hindi. Type speak english to go back.
+
+Chat commands
+
+Typing commands requires Beta APIs to be enabled for the world. Everything else works without it.
+
+English
+Hinglish
+Action
+
+chop wood
+lakdi lao
+Chop trees and craft tools
+
+mine iron
+iron lao
+Mine iron and coal
+
+get stone
+patthar lao
+Collect cobblestone
+
+set base here
+base yahan
+Set the drop point
+
+deliver
+saaman rakh do
+Put items in the chest now
+
+follow / stay
+chalo / ruko
+Follow you or wait in place
+
+status
+status
+Show what the bot is doing
+
+stop
+kaam band
+Stop the current job
+
+Start a command with all (or sab) to give the same job to every bot nearby, or start with a bot's name to pick one.
+
+Getting a bot
+
+- Use the spawn eggs in the creative inventory: Spawn Craft Buddy (Boy), Spawn Craft Buddy (Girl) and Summon Craft Buddy (Random).
+
+- With Beta APIs on, type bot bulao for a boy or girl bot for a girl.
+
+- Bots can also spawn naturally in the world.
+
+Installation
+
+- Download the .mcaddon file and open it with Minecraft. Both packs are imported automatically.
+
+- Edit your world and activate both the Behavior Pack and the Resource Pack.
+
+- Optional: turn on Beta APIs in the world's Experiments to use the chat features.
+
+Requirements: Minecraft Bedrock 1.26.30 or newer. If you have installed an older version of Craft Buddies, remove its packs first.
+
+Tips
+
+- Place a chest at your base before starting a job, or let the bot place one.
+
+- Hold food or a taming item when you tap a bot to feed or tame it instead of opening the menu.
+
+Known issues
+
+- Pathfinding is basic. In rough terrain a bot can get stuck, in which case it walks back along its own path or teleports to the base.
+
+- Mining digs a straight tunnel towards the ore and does not search for caves.
+
+- Tool crafting is virtual, but the items delivered to the chest are real.
+
+- The task menu is tap-based and not a popup window.
+
+- Some of the longer chat answers, such as crafting and biome information, stay in English even when Hinglish is selected.
+
+Credits
+
+Created by Ashbuilder.
+
+Bug reports and sugges

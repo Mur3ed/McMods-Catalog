@@ -1,0 +1,53 @@
+Random Loot Block Every Block Hides a Surprise!
+
+What if breaking a block could give you almost anything? Turn your Minecraft survival world into an unpredictable adventure where every block type has its own random drop. But there's a twist: all drops are completely randomized again every 5 minutes!
+
+Forget your usual mining routine. You never know what you'll get next!
+
+Features
+
+- Random Block Drops Each block type gets assigned a random item. Break it to discover your unexpected reward!
+
+- Fresh Loot Every 5 Minutes All block drop mappings are cleared and randomized again, keeping every cycle unpredictable.
+
+- Survival Gameplay Random drops activate in Survival mode, while Creative mode keeps its normal behavior.
+
+- Container Protection Contents inside supported containers, such as chests and barrels, are dropped instead of being deleted when broken.
+
+- Tool Durability Tools and weapons still lose durability when used, with Unbreaking taken into account.
+
+- Loot Lookup Use a command to check which item is currently assigned to a block type.
+
+How Does It Work?
+
+- Enter your Minecraft world and activate the addon.
+
+- Start breaking blocks in Survival mode.
+
+- Discover the random item assigned to each block type.
+
+- Try different blocks and see what surprises you can find!
+
+- After 5 minutes, all block drops are randomized again.
+
+Want to check a block's current drop?
+
+Installation
+
+- Download and open the .mcpack file.
+
+- Import it into Minecraft Bedrock Edition.
+
+- Activate the Behavior Pack in your world settings.
+
+- Enter your world and start exploring!
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.26.0 or later (minimum version declared in the pack manifest).
+
+- Requires the @minecraft/server Script API dependency, version 2.8.0.
+
+Created by HuyNacl
+
+Ready to take a chance? Break your first block and see what Minecraft gives you!

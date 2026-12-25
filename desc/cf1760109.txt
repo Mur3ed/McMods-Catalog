@@ -1,0 +1,39 @@
+The terrifyingly funny Horror Comedy Addon
+
+A creepy shadow creature stalks you through the dark... and then it starts glitching.
+
+Features
+
+Shadow Monster: a custom entity with its own skin that chases and attacks players
+
+Animations: zombie-style arms, a walk cycle, random head twitches and an attack swing
+
+Horror messages: the monster whispers creepy lines when it spawns, vanishes or warns you
+
+Monster glitches: the longer you play, the more likely it breaks character with absurd lines
+
+Death sound: a loud sound plays for everyone when the monster kills a player
+
+Spawn egg: available in the Creative inventory
+
+How to use
+
+Open the .mcaddon file with Minecraft Bedrock to import it
+
+Enable both the Resource Pack and the Behavior Pack on your world
+
+Summon the monster with /summon abdou:shadow_monster or use the spawn egg
+
+Requirements
+
+Minecraft Bedrock Edition (Windows, mobile, console), version 1.20+
+
+Not compatible with Java Edition
+
+Tested on: (write your version and device here)
+
+Customization
+
+The chat messages are in scripts/main.js. You can edit the scary and glitch lists to write your own lines.
+
+Note: contains crude humor in the chat messages.

@@ -1,0 +1,27 @@
+Crit's
+
+This is just a simple addon that allows players to always deal critical damage without having to jump
+
+But I adjusted it a bit by adding a configuration ui, to open the configuration UI, simply use these command
+
+/config
+
+/crits:config
+
+UI
+
+The main UI view, before opening the main UI, players will be asked to verify by simply entering their in-game nametag
+
+Some Important Things
+
+Multiplier 0 = vanilla base crits damage (1.5)
+
+If you set it to max multiplier (20) you can kill a warden using a netherite sword in just 5 hits (if the sword is unenchanted)
+
+The command can be executed by all players in the world, the permission is Any
+
+I made this addon according to @v4elthar's request on my discord server
+
+Requires Minecraft Bedrock version 26.30+
+
+Join the gng

@@ -1,0 +1,110 @@
+Lunar Mob Leveling
+
+Moon Phase Events & RPG Mob Leveling for Minecraft Bedrock
+Hostile mobs grow stronger with your world's age, your exploration, and the phase of the moon. Survive Full Moons, Blood Moons, Blue Moons, New Moons, and Thunder Moons.
+
+Achievement Friendly Key Features Lunar Events Boss Scaling Admin Tools Installation Changelog
+
+Lunar Mob Leveling turns every night into something worth preparing for. Hostile mobs spawn with levels based on your world's age, dimension, exploration distance, and the current moon phase, then keep growing stronger while they survive and fight. On top of that comes a full 8-phase lunar cycle with five special night events, each with its own sky, fog, particles, audio, gear, and combat perks.
+
+Achievement Friendly
+
+Keep earning achievements and trophies. Lunar Mob Leveling uses 100% stable APIs with no Beta APIs and no experimental toggles, and all admin features work even with "Allow Cheats" turned OFF, so your survival world stays fully achievement-enabled.
+
+Key Features
+
+Hybrid Hostile Leveling
+
+Hostile mobs (monsters plus aggressive neutral mobs such as Enderman, Spider, Piglin, Zombified Piglin, and Drowned) spawn with a level based on:
+
+- the age of your world,
+
+- the dimension,
+
+- how far you have explored (with a safe buffer of more than 300 blocks in the Overworld),
+
+- and the current moon phase.
+
+While they survive and fight, they can gain up to +10 more levels, up to the Max Level (default 100).
+
+Combat, Themed Gear & Signature Perks
+
+- health_boost (up to +40 HP), speed, and Virtual Damage Mitigation that works even on the Ender Dragon and Wither.
+
+- Bonus damage for melee, projectiles, and Creeper explosions, while still respecting Shields and Totems of Undying.
+
+- Humanoid mobs receive dynamic gear that matches the current event. Undead mobs get no helmet, so they still burn naturally at dawn.
+
+Epic 2-Line RPG Nameplate
+
+Each mob shows a header with an accessible status symbol and a live, color-changing HP bar that reacts the moment you hit it:
+
+Symbol
+Meaning
+
+Blood
+Blood Moon mob
+
+Blue
+Blue Moon mob
+
+Shadow
+New Moon mob
+
+Thunder
+Thunder Moon mob
+
+Max
+Max Level mob
+
+Boss
+Scaled boss
+
+Angry Farm
+Defensive farm animal
+
+Example HP bar: 20/20 HP
+
+The Lunar Cycle & 5 Special Night Events
+
+8 phases of gentle warm-up: light, gradual modifiers at night, with calm actionbar hints at dusk (plus a warning before the Full Moon during Waxing Gibbous).
+
+Full Moon
+
+Active from Day 8 onward (Days 0 to 7 are Starter Grace Days).
+
+- New hostile mobs spawn at Max Level in an Iron Legion formation with iron armor and weapons.
+
+- 6 adult farm animals (cow, sheep, pig, chicken, mooshroom, goat) become defensive and fight back like Wolves if you hit them, until dawn.
+
+Blood Moon
+
+- A thick blood-red sky with crimson fog, floating embers (bloodmoon_aura), and periodic dread audio.
+
+- Extreme combat aggression, with a managed surface wave of mobs (the Blood Wave Director), and no Creepers, so your base is safe from griefing.
+
+- Mobs spawn as Crimson Berserkers with gold or iron armor and sharp weapons.
+
+- Vampiric Lifesteal: mobs recover +2.5 HP when they hit you.
+
+- Bleeding: inflicts Wither on the player.
+
+- Beds cancel sleep and night-skipping, but still set your Respawn Point.
+
+Blue Moon
+
+A rare variant that replaces the Full Moon (about 30% chance at Phase 0 after Day 8).
+
+- A glowing sapphire cosmic sky with warped fog, drifting stardust (bluemoon_glint), and periodic celestial crystal chimes.
+
+- Mobs spawn as the Celestial Diamond Vanguard with full diamond armor and diamond weapons (Protection II and Sharpness II).
+
+- Frost Chill: inflicts Slowness II on the player when they attack.
+
+- Cosmic Barrier Shimmer when they are hit.
+
+- 2.5x bonus XP, and rare vanilla drops (Diamond, Emerald, Golden Apple, Enchanted Book, Bottle o' Enchanting, Name Tag) are 2.5x more likely.
+
+New Moon (Stealth)
+
+- Void-dark fog, creeping shadow mist along the ground (newmoon_mist), and a periodic Darkness puls

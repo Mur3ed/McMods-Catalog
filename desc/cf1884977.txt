@@ -1,0 +1,41 @@
+# Aurora AI Companion (v1.0.0 Beta)
+
+Aurora AI Companion is a 100% offline, achievement-safe in-game assistant for Minecraft Bedrock 1.21+. No experimental toggles are required, and all 6 tools are accessible from an expanded UI (**in-game UI is currently in Spanish**).
+
+## Features
+
+- Chat with Aurora: Quick answers for ore levels (including diamond Y-levels), crafting recipes, potions, enchantments, and villagerstolerant to minor typos.
+
+- Keywords & Guide: Full keyword index with one-tap example prompts.
+
+- Quick Radar (32 blocks): Scans nearby mobs and animals with counts.
+
+- My Waypoints: Save, view, and delete coordinates per dimension.
+
+- Nether Calculator: Converts Overworld and Nether portal coordinates automatically.
+
+- Equipment Inspector: Checks durability values, remaining percentage, and gear status for held items and armor.
+
+## How to Open In-Game
+
+1. Double Sneak: Tap sneak twice quickly (Shift + Shift).
+
+2. Sneak + Book: Hold sneak and use a Book or Book and Quill.
+
+3. Commands: /aurora:menu or /aurora:chat (autocomplete without cheats).
+
+## Installation
+
+1. Open Aurora_AI_Companion_v1-0-0-beta.mcaddon with Minecraft Bedrock to import both the Behavior Pack and Resource Pack.
+
+2. Enable both packs in your world settings (no experiments needed).
+
+## Links & Notes
+
+- Official Portal (Aurora Net): https://auroranetdev.github.io/
+
+- GitHub: https://github.com/auroranetdev
+
+- Known Beta Notes: Equipment Inspector currently shows raw item names and lacks % symbols on some readouts; planned for v1.0.0.
+
+- Not affiliated with Mojang Studios.

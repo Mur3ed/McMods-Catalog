@@ -1,0 +1,25 @@
+What's up, Racing Raftaar here with an update for multiplayer survival worlds. RR Chat Bot adds stable chat commands for homes, teleport requests, player details and fun, plus an in-game Chat Terminal for menus and saved replies. No Beta APIs or experiments are required.
+
+Teleport Commands and TPA
+
+Use namespaced commands in regular chat, such as /rrchat:help, /rrchat:sethome and /rrchat:home. A home saves your current position and dimension; return to it only from that same dimension. To request a teleport, use /rrchat:tpa followed by a player's name. The other player can accept with /rrchat:tpaccept or decline with /rrchat:tpdeny. Requests expire after 30 seconds. Other commands show the online player list, your position, world time, world seed and saved stats, or reply to /rrchat:ping and /rrchat:roll.
+
+Chat Terminal and Saved Responses
+
+Use the Chat Terminal to open the dashboard, view commands, and manage custom commands and custom auto-responses. The legacy exclamation-command parser is available only in the Terminal text form; saved responses are triggered only by text submitted through that form. Regular Minecraft chat is not scanned, so writing a trigger such as gg in normal chat will not produce a bot reply. Messages submitted through the Terminal form can still be shared with the world.
+
+Existing homes, stats, saved commands and saved responses keep their current world data when you update from v1.0.0. Existing named Book and Clock items continue to open their old forms. Unnamed vanilla Books and Clocks no longer open add-on menus. A Chat Terminal is delivered once to each player; if it is lost, craft a replacement with a Book, Clock, Iron Ingot and Redstone.
+
+What's New in v2.0.0
+
+- Use stable /rrchat commands from regular chat for built-in multiplayer tools.
+
+- Open menus and use saved custom commands through the new Chat Terminal.
+
+- Keep existing world data and recover a lost Terminal with its recipe.
+
+- Use auto-responses only in the Terminal form, with no ordinary-chat scanning.
+
+AI Disclaimer
+
+The cover and gallery screenshots include images created or enhanced with AI.

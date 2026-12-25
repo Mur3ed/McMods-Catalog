@@ -1,0 +1,28 @@
+Custom Daggers adds a full material ladder of short blades for Minecraft Bedrock Edition. Theyre lighter than swords, faster on your feet, and built for dual-wield play.
+
+Features
+- 7 daggers: Wood, Stone, Copper, Iron, Gold, Diamond, Netherite
+- Main-hand mobility bonus (Speed) on most tiers wood is the lightest on your feet
+- Offhand bonuses: extra melee damage (+1 to +3) when a dagger is in your off hand
+- Slash-style hit feedback when the offhand bonus lands
+- Netherite exclusive: weak Speed while held in the off hand, even if your main hand isnt a dagger
+- Sword enchantments, anvil repair, cobweb clearing
+- Stone dagger crafts with cobblestone, cobbled deepslate, or blackstone
+- Netherite upgrades on a smithing table
+- Japanese & English localization
+
+How to get them
+Craft with material + stick (vertical recipe)
+
+Netherite: smithing table (diamond dagger + netherite upgrade + netherite ingot)
+
+Requirements
+- Minecraft Bedrock (recent versions with custom items / Beta APIs)
+- Enable both Behavior Pack and Resource Pack
+- Turn on Beta APIs (Experiments) in the world
+
+Commands
+- /daggers:set_enabled on|off toggle dagger bonuses
+- /daggers:cmdlist list commands
+
+Lightweight sidearm kit grab a dagger, keep moving, and dual-wield.

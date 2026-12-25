@@ -1,0 +1,41 @@
+A resource pack that turns a vanilla armor stand into a set of in-world overlay tools. Put a banner in the armour stand's hand, then crouch click the stand to change its pose. Each pose shows something different:
+
+PoseOverlay
+
+1Compass
+
+2 / 3 / 4Chunk borders: current chunk, 3x3, 5x5
+
+5Mob-spawning spheres
+
+6Slime chunks (7x7 around the stand)
+
+7Guardian spots (ocean monuments)
+
+8Witch hut spawning area
+
+9Spawner radius
+
+10Pillager outpost spawn spots
+
+11Spider blocking range
+
+12FPS counter
+
+13Nothing
+
+Holding other items instead of a banner:
+
+- treasure map = buried treasure spots
+
+- sugar cane = cane water range
+
+- water bucket = crop water range
+
+- torch = light level.
+
+Credits
+
+FoxyNoTail's Armor Stands+ & Markers - The inspiration for the addon.
+
+RavinMaddHatter/camerin's BE Technical Resource Pack - Reference for additional visualisations

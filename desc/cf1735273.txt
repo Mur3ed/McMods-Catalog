@@ -1,0 +1,41 @@
+This is a Minecraft Bedrock Edition add-on (a behavior pack with a script module) called Night Vision Pro v1.4. It gives players the Night Vision effect automatically. I opened the package and read the manifest and script, and it contains nothing suspicious. It only uses the standard @minecraft/server API and has no network access or external calls.
+
+Package details
+
+- Version 1.4.0, requires Minecraft engine 1.21.0 or newer
+
+- Uses @minecraft/server 1.8.0 (the Script API, so "Beta APIs" is not needed for this version)
+
+- Contents: manifest.json, scripts/main.js (about 5 KB) and pack_icon.png
+
+What it does
+
+- Default: Night Vision is always on for every player, with no particles.
+
+- Auto mode: The effect only applies in the Nether and End, underground (more than 3 blocks below the surface), or in the Overworld at night.
+
+- Effect handling: It checks once per second and tops the effect up before it runs low, so it doesn't flicker at the end. It doesn't remove Night Vision from potions when you're not in a managed state.
+
+Controls
+
+- /scriptevent nv:toggle turns it on or off.
+
+- /scriptevent nv:on and nv:off set it explicitly.
+
+- /scriptevent nv:auto and nv:always switch modes.
+
+- /scriptevent nv:status shows the current state.
+
+- Add a player name to target someone else, e.g. /scriptevent nv:off Steve.
+
+- Sneak + use a Clock toggles it in-game. It gives an action-bar message and a click sound.
+
+- The tag nv_off disables it for a player, and nv_auto marks auto mode.
+
+Notes
+
+- Settings are stored as player tags, so they persist per player.
+
+- /scriptevent needs cheats or operator permissions, but the Clock toggle works for everyone.
+
+- Double-click the .mcpack to import it, then enable it as a behavior pack in your world.

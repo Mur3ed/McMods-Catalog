@@ -1,0 +1,105 @@
+About
+
+Sift ordinary sand for a chance to find useful materials and rare treasures in Minecraft Bedrock.
+
+Load one block of sand into the wooden sifter and interact four times. Watch the sand level drop as you work. Each batch can yield a reward or leave the mesh empty.
+
+Features
+
+- Craftable wooden Sand Sifter with a custom 3D model and metal mesh
+
+- Load and process one Sand block at a time
+
+- Four manual sifting steps with visible progress
+
+- Weighted rewards including Flint, Clay Balls, Bones, Iron Nuggets, and Gold Nuggets
+
+- Small chances to uncover an Emerald or Diamond
+
+- Sand particles, sounds, and localized progress messages
+
+- Sneak-interact to recover unfinished sand
+
+- Breaking a loaded sifter safely returns its sand
+
+- Multiplayer support
+
+- Compatible with Vibrant Visuals
+
+How to use
+
+- Craft and place a Sand Sifter.
+
+- Hold a Sand block and interact with the empty sifter to load it.
+
+- Interact with the loaded sifter four times.
+
+- Collect the materials that fall from the finished batch.
+
+Sneak while interacting if you want to remove the sand before finishing.
+
+Crafting
+
+Recipes use the ingredients and quantities shown below.
+
+Sand Sifter
+
+Drop chances
+
+Each Sand block produces four independent loot rolls. Approximate chances are rounded for readability:
+
+Drop
+Chance per roll
+Chance of at least one per Sand block
+
+Flint
+~26%
+~70%
+
+Clay Ball
+~17%
+~53%
+
+Bone
+~7%
+~25%
+
+Iron Nugget
+~4%
+~13%
+
+Gold Nugget
+~1%
+~5%
+
+Emerald
+~0.2%
+~0.8%
+
+Diamond
+~0.1%
+~0.4%
+
+Each individual roll has about a 45% chance to produce nothing. Because a batch contains four rolls, the chance for an entire Sand block to produce no items is approximately 4%.
+
+Notes
+
+- A roll can produce nothing, so some batches will be more rewarding than others.
+
+- Sand is not consumed when loading the sifter in Creative mode.
+
+Languages
+
+Sifter name, loading instructions and progress messages are available in English, Russian, Spanish (Spain and Mexico), Brazilian Portuguese, French and German.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.30 or newer
+
+- No experimental toggles required
+
+- No external dependencies required
+
+Related add-on
+
+Prefer searching underground? Ore Detector points to the nearest matching ore within 16 blocks.

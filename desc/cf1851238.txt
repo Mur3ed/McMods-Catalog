@@ -1,0 +1,89 @@
+```
+
+Echosmetic is a pure cosmetic addon for Minecraft Bedrock that adds a complete Cosmetic Shop and Storage system. Players can buy, own, and equip stylish hats and backblings without affecting gameplay balance.
+
+Video Review:
+
+Watch Review by AhZanMC
+
+Features
+
+- Cosmetic Shop Buy new cosmetics using Coin or Money scoreboard
+
+- Cosmetic Storage Equip / unequip owned cosmetics anytime
+
+- 74 Cosmetics 35 Backblings + 39 Hats
+
+- Admin Tools Edit prices, change currency per item, manage NPCs
+
+- NPC Shop Support Summon and manage cosmetic shop NPCs
+
+- Custom Commands Easy access for players
+
+- Two Currencies Supports both coin and money scoreboards
+
+How to Use
+
+For Players
+
+- Hold Echosmetic item Open main menu
+
+- Or use commands:
+
+- /cshop or /echo:cshop Open Cosmetic Shop
+
+- /s or /echo:s Open Cosmetic Storage
+
+For Admins
+
+- Give yourself the tag admin
+
+- Hold Cosmetic Shop item to open admin menu
+
+- Summon NPC shops, edit prices, and change currency type
+
+Setup Commands
+
+/tag @s add admin
+
+/scoreboard objectives add money dummy "Money"
+/scoreboard objectives setdisplay sidebar money
+/scoreboard players add @s money 999000
+
+/scoreboard objectives add coin dummy "Coin"
+/scoreboard objectives setdisplay sidebar coin
+/scoreboard players add @s coin 999000
+
+Cosmetics Included
+
+Backblings (35)
+
+Angel Wings, Axolotl Plush, Butterfly Wings, Cuddle Bear, Demon Wings, Ender Wings, Kraken Tentacles, Lunar Wings, Soaring Heart, Solar System, Steampunk Wings, Turtle Shell, Bahamut Wings, Berseker Wings, Demonlord Wings, Dracula Wings, Imperial Drakegoa Wings, Oni Wings, and more variants.
+
+Hats (39)
+
+Arch Crown, Shining Crown, Cat Cap, Fox Buddy, Endolotl Buddy, Flower Crown, Witch Hat, Santa Hat, Gasmask, Cowboy Hat, Jester, Party hats, Boombox, and many more fun headwears.
+
+Requirements
+
+- Minecraft Bedrock 1.21.80+ / 26.0+ recommended
+
+- Experimental Features: Beta APIs (Scripting)
+
+- Scoreboard objectives: coin and/or money (recommended)
+
+Installation
+
+- Download the .mcaddon file
+
+- Open it with Minecraft
+
+- Activate both Echosmetic [BP] and Echosmetic [RP] in your world
+
+- Enable Beta APIs in world settings
+
+Purely cosmetic no gameplay advantage. Perfect for SMP, roleplay, and economy servers.
+
+Recommended for servers rather than regular survival worlds.
+
+```

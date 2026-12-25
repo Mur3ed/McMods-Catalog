@@ -1,0 +1,7 @@
+Ever wanted to create organic random patterns for paths or buildings, but were too lazy to change blocks by hand? Well, I was, so I coded this Add-On.
+
+By crafting a Block Randomizer as shown in the image, you will be able to achieve this effortlessly.
+
+Take your Block Randomizer and right-click to turn it on. A red light should appear on the item texture, and text above the hotbar will indicate the current state.
+
+When turned on, it will pick a random block from the last three slots of your hotbar. When a block is placed, it will switch to another slot within the same range.

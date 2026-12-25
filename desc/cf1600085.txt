@@ -1,0 +1,53 @@
+Lilys Player Permissions is a simple protected-area permission addon for Minecraft Bedrock Edition.
+
+This addon lets admins create protected areas in-game and choose what players are allowed to do inside each area. It is designed to be easy to use, with no command setup, no manual permission tags, and no complicated configuration files.
+
+To open the menu, a player needs the admin tag and the Protected Area Settings item. From there, admins can create new protected areas, manage existing ones, and change general settings.
+
+Each protected area can have its own permission toggles, such as allowing or blocking block breaking, block placing, container opening, trapdoors, doors, buttons, levers, signs, item frames, armor stands, item use, item pickup, liquids, buckets, fire, candles, campfires, spawn eggs, and more.
+
+Protected areas can also show a visible particle outline, making it easy to see the selected area in-game. Admins can turn this highlight on or off per area. Areas can also show a chat warning when a player tries to do something that is not allowed.
+
+Features:
+
+- Create protected areas in-game
+
+- Manage, edit, and delete protected areas
+
+- Easy toggle-based permission system
+
+- No manual permission tags required
+
+- No script events required
+
+- Admin-only settings menu
+
+- Optional protected-area particle outlines
+
+- Optional chat warning for denied actions
+
+- General setting for admin bypass
+
+- Supports overlapping protected areas
+
+- Blocks protected actions like breaking, placing, containers, signs, beds, buckets, fire, spawn eggs, item frames, armor stands, and more
+
+How to use:
+
+- Give yourself the admin tag.
+
+- Get the Protected Area Settings item.
+
+- Open the item to access the menu.
+
+- Create a new protected area.
+
+- Set position 1 and position 2.
+
+- Choose what players are allowed to do inside the area.
+
+- Save the area.
+
+Admin tag command:
+
+/tag @s add admin

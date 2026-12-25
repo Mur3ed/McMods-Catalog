@@ -1,0 +1,47 @@
+Walk into the cave like, whaddup, I got a big... torch?
+
+Get pumped up for version 2.0.0 of the leanest, simplest and faster-than-ever DA Dynamic Lighting addon, with scripting so "light", even low-power devices will easily keep up. No bloat, no drama, just light - right where you need it.
+
+But (how) does it work?
+
+Yes, it (just) does! Grab a light-emitting item (or throw it into your offhand!) for instant light right where you are - rain or shine, in the open air or submerged. The light will work just as you'd expect in that environment.
+
+This lighting pack plays nice in multi-player worlds, with or without offhand enabled.
+
+We've even designed it to work better with some partial blocks, like ladders, vines, etc.
+
+It also handles more chaotic light sources:
+
+- Entities that are on fire
+
+- Fire arrows once they land
+
+- Blazes
+
+- Magma cubes (scaled by size, because a big magma cube deserves a bigger glow)
+
+Drop it in, equip a light source, and stop bumping into walls like a lost miner.
+
+Release 2.0.0 Note
+
+Release 2.0.0 is giving back offhand functionality to Bedrock via the new Experimental toggle.
+
+Additionally, we've cooked up a few solutions for "the light doesn't show when I'm going down my ladder shaft", etc. Just turn on the Upcoming Creator Features experimental toggle and immediately gain access to light when climbing ladders, regular vines, and twisted/crimson/cave vine columns.
+
+We were able to improve efficiency greatly in this version, allowing you to have dynamic lighting even when flying at rocket speeds in your elytra!
+
+If you have a prior version of this addon - PLEASE! - review the pack settings before loading up your world! The only affected items should be our custom torches and lanterns, and we've included recipes to allow you to flip them back to vanilla, which will be the way to go for all versions following this release!
+
+Settings
+
+Turn on the off-hand parity experiment if you want to be able to have more vanilla usage from the items in your offhand, and set the Behavior Pack settings accordingly.
+
+Turn on the Upcoming Creator Features experiment to cast your light even while climbing ladders or vines.
+
+You might also like:
+
+- Snow walls & stairs, directional slabs, & so much more...
+
+- An expanded Terracotta block set
+
+- A simple, highly-functional Durability Viewer

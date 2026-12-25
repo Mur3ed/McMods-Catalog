@@ -1,0 +1,30 @@
+What it does
+SepWorks One Hit Sword adds a single powerful sword that defeats any mob in one hit. It is built for creative testing and fun survival challenges where you want troublesome mobs gone instantly, without commands or setup.
+
+Features
+
+- One-hit damage against any mob
+
+- 2000 durability, enchantable with Unbreaking
+
+- Repairable with heavy cores or another One Hit Sword
+
+- Strength effect while the sword is held in the main hand
+
+- Appears in the creative inventory under Equipment, in the sword group
+
+- No commands or settings required to use it
+
+How to use
+
+- Activate the SepWorks One Hit Sword behaviour pack and resource pack in your world.
+
+- Get the sword from the creative inventory (Equipment, sword group), or give it with /give @s sepworks:one_hit_sword
+
+- Attack any mob one hit defeats it.
+
+Compatibility
+
+- Minecraft Bedrock, game versions 26.50 and 26.40 for this file
+
+- Behaviour pack + resource pack (.mcaddon); scripts use stable @minecraft/server 1.14.0 with no Beta APIs or experimental toggles in the manifest

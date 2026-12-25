@@ -1,0 +1,19 @@
+Do you want to chill and parkour peacefully, or are you a server owner? Then you've come to the right place! This mod adds a simple command /parkour without initial setup. It creates parkour at a height of 200 blocks so as not to interfere with your world. After you make a jump, the blocks disappear behind you, and it is impossible for a player to break them. When you type the command, the mod changes your gamemode to avoid cheating. Don't worry, if you fall, you will be teleported back to the place where you were, and your previous gamemode will be restored. The mod also has sound effects when a block spawns to make it easier to orient yourself where it appeared. The further you go, the harder the parkour becomes.
+
+Now let's move on to the settings. This is mostly for server administrators, but it will also be useful for playing with friends. Type the command /scriptevent parkour:open to open the settings menu:
+
+- You can set a command to be executed by the server every N blocks to give rewards, or specify a single amount of blocks for a command.
+
+- You can write different commands by separating them with the % sign this allows several commands in one line.
+
+- The mod allows you to create a "zone" where the parkour will spawn. You can manually enter coordinates or use the interface for more convenient input. You can also highlight this zone to visually see its boundaries.
+
+- You can change the blocks that players jump on. Use any blocks you like and don't worry about them being stolen players cannot break them. You can set a block by typing it in the format minecraft:wood or by pressing the button to set the item currently in your hand.
+
+- If something goes wrong, you can reset all settings or just the block settings.
+
+Attention: To use this mod, please enable Beta API in your settings.
+
+Also, check out my other modifications - maybe you will like them!
+
+Join my Discord community to stay updated, get support, and connect with other players - https://discord.gg/UCrMnESjD

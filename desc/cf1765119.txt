@@ -1,0 +1,81 @@
+AI Agent Builder lets you build houses, castles, PvP arenas, 3D statues, and working Redstone doors in Minecraft Bedrock Edition using any AI chat agent (like ChatGPT, Google Gemini, Claude, or DeepSeek).
+
+Just ask an AI Chat what you want to build, copy the code box it gives you, and paste it straight into the tool AI Builder Wand menu inside the game!
+
+NEW MAJOR UPDATE: AI chat agents can now read .litematic, .schem, .mcstructure, and .nbt schematic files and build them block-for-block in Minecraft Bedrock!
+
+How to Use (First Step Instructions)
+
+Step 1: Copy the AI Template Prompt (One Time Only in Ai Chat)
+
+Copy everything inside the text box and paste it once into your AI Chat Agent so the AI learns how to make build plans for this addon, click ths link for the full text prompt: Copy Template Prompt (for schematic files just upload the files to your Ai Chat after the template prompt)
+
+Note: This is a fully customizable template prompt. You can refine/modify its instructions to make the AI build with specific architectural styles, extra detail, or your own custom rules for every structure it generates.
+
+Step 2: Ask the AI What You Want to Build
+
+After pasting the prompt above into your AI chat, just type what you want in simple words, for example:
+
+"Build a medieval stone watchtower with a working piston door"
+
+"Make a 2x2 Redstone piston door with a lever"
+
+"Build a large PvP arena with red and blue spawn rooms"
+
+"Build a 3D Peashooter statue"
+
+>Copy the export const currentBuildPlan = { ... }; code box that the AI gives you.
+
+Step 3: Turn On the Addon in Your World
+
+- Open Minecraft Bedrock Edition and create a new world or edit an existing world.
+
+- Turn ON Allow Cheats (or Creative Mode).
+
+- Go to Experiments on the left menu and turn ON Beta APIs.
+
+- Activate AI Agent Builder BP under Behavior Packs and AI Agent Builder RP under Resource Packs.
+
+Step 4: Paste Your Plan & Start Building In-Game
+
+- Get the AI Builder Wand from the Creative Inventory.
+
+- Hold the AI Builder Wand and look at the ground where you want to build. You will see a green + marker on the ground showing the size of the build.
+
+-
+
+Right-click (or long-press on mobile) with the wand to open the AI Builder Menu:
+
+Start Build: Starts building at the green + marker.
+Change Build Plan: Paste your AI code here (Ctrl + V on PC or mobile paste) and toggle Slow Scan and Build Mode ON or OFF.
+Position and Rotation: Rotate the build (0, 90, 180, 270) or move it with sliders.
+Remove Build Plan: Clears the saved plan.
+Undo Last Build: Restores the terrain from your last build.
+Stop Build: Stops the builder right away.
+
+Feedback if you encounter any errors
+
+you can message me on curseforge
+or by clicking this link: CurseForge Private Message page
+
+Possible (FAQ)
+
+Q: Does this addon work on Mobile (Android / iOS) and Windows PC?
+
+A: Yes! On PC, press Ctrl + V inside the Change Build Plan text box. On Mobile, tap the text box and tap Paste on your phone keyboard.
+
+Q: Why does the menu not open when I right-click or long-press with the AI Builder Wand?
+
+A: Go to your World Settings -> Experiments, and make sure Beta APIs is turned ON. Also make sure both AI Agent Builder BP and AI Agent Builder RP are active in your world.
+
+Q: What is the difference between "Slow Scan and Build Mode" and "Fast Standard Mode"?
+
+A: Slow Scan and Build Mode (ON) slowly scans your code first, automatically fixes Redstone Repeater, Comparator, Piston, and Lever directions, and places blocks carefully without lag. Fast Standard Mode (OFF) builds much faster and is great for normal houses, walls, or statues without complex Redstone.
+
+Q: Will the green + blocks on the ground stay there forever?
+
+A: No! The green + marker is only a temporary preview while you hold the AI Builder Wand. As soon as you switch to another item in your hand or click Start Build, the original ground blocks are restored right away.
+
+Q: How do I get the AI Builder Wand and Remover Tool?
+
+A: You can grab them from the

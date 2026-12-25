@@ -1,0 +1,23 @@
+This is a reworked version of the first ever test of the Interesting Clouds Resource Pack when it was still in development. This has multi-layered clouds with different shapes and sizes, and also works in Vibrant Visuals. You can also use this in multiplayer worlds and servers.
+
+Screenshots
+
+This resource pack has two customizable pack settings:
+
+- Cloud Y-level: changes the y level where the clouds will generate
+
+- Cloud Frequency: changes how many clouds will generate
+
+Bugs/Issues/Incompatibilities
+
+Unfortunately, this resource pack faces the same issues as its main version. These are unfixable due to Bedrock Edition's limitations, bugs, and glitches being in the way.
+
+- Clouds render in front of water, glass, and other blocks that have translucency.
+
+- [FIXED IN V2.2] Clouds generate in all dimensions instead of only generating in the overworld.
+
+- Due to using the player.entity.json file, it will not work properly with other resource packs and add-ons that also use the player.entity.json file. For example, this is not compatible and will not work with Actions & Stuff.
+
+Usage
+
+You can share and modify this however you want and even publish your own version of this as long as you credit me and this resource pack. Credit is all I ask.

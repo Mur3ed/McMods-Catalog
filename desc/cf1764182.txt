@@ -1,0 +1,31 @@
+Easy build without items brings Effortless Building-style tools to Minecraft Bedrock as an add-on. No special item is needed: just sneak while placing blocks.
+
+Features
+
+Sneak + place a block to set a start point, then sneak + place a second block to fill the line or box between them
+
+Modes: Normal, Line, Filled Box
+
+Mirror on the X, Z, or Y axis around a center you set
+
+Repeat (array) placement: up to 20 copies with a custom X/Y/Z offset
+
+Undo the last 10 builds
+
+Limit of 4,000 blocks per build
+
+How to use
+
+Sneak and place blocks to build with the tools. Without sneaking, building is normal.
+
+Open the settings menu by sneaking and looking straight up for 1 second, or by running /scriptevent eb:menu.
+
+Limitations
+
+No transparent preview before placing
+
+Directional blocks (like stairs) don't mirror correctly
+
+Doesn't consume items from your inventory
+
+Uses the Script API stable modules (@minecraft/server 1.14.0, @minecraft/server-ui 1.3.0)

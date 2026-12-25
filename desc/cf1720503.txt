@@ -1,0 +1,41 @@
+TNT Minecarts (Java style)
+
+- Base explosion power raised from 3 4 (same as regular TNT)
+
+- Explosion power scales with speed the faster the cart, the bigger the blast
+
+- High speed (velocity 5) can reach a random power between 4 and 11.5
+
+- Stacked carts on one rail become much more dangerous
+
+Flaming arrows & crossbows
+
+- A flaming arrow or flaming crossbow shot (Crouch and shoot with Crossbow) instantly detonates a TNT Minecart
+
+- Higher arrow / crossbow speed = more explosion damage
+
+- A full-charge shot hits harder than a weak one
+
+- Normal (non-flaming) arrows do not auto-ignite the cart
+
+Bow trajectory
+
+- Player arrows use a more accurate
+
+- Mild speed tweak so shots feel closer to Java Edition
+
+Insta Cart Preview
+Not uploaded yet:/
+
+How to use
+
+- Import the addon
+
+- Activate the Behavior Pack (and Resource Pack)
+
+- Turn on Beta APIs in World Settings Experiments
+
+- Join the world you should see a green Script loaded message in chat
+
+Works on Minecraft Bedrock 1.21+ / 26.x
+Made by Gax

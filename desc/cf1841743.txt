@@ -1,0 +1,60 @@
+by ALNStudios
+
+Register any Hopper with the Wireless Remote, then link up to 24 Chests, Barrels or Hoppers to receive everything it takes in.
+
+This pack adds the Wireless Remote and the Linked Wireless Remote. A normal Hopper becomes a wireless sender, and its items are shared out to every container you link, with no menus.
+
+Bedrock: 1.26+
+
+Experimental: No
+
+Achievements: Yes, achievement-friendly
+
+You craft a Wireless Remote and right-click a Hopper with it. The Remote turns into a Linked Wireless Remote with its own texture and shows which Hopper it controls. Use the Linked Remote on Chests, Barrels and other Hoppers to link them. A colored band around the Hopper marks it as registered, and each Hopper gets its own color. Anything it takes in is then split evenly across your linked containers, wherever they are.
+
+Wireless Remote
+
+A handheld tool that registers a Hopper. Right-click any Hopper and the Remote becomes a Linked Wireless Remote for that Hopper.
+How It Works: The Linked Remote's tooltip shows the Hopper's coordinates and dimension, so you can see which Hopper it controls.
+Good To Know: Right-click the registered Hopper again with its Linked Remote to unregister it. Its links are cleared and you get a blank Remote back.
+
+Registered Hopper Band
+
+A colored band appears around the body of a Hopper the moment you register it, even before any container is linked. Each newly registered Hopper gets a different color from a set of 12.
+How It Works: The Linked Wireless Remote's tooltip names the band color of its Hopper. The band is a small marker that stays on the Hopper. It is removed when you unregister the Hopper or break it.
+Good To Know: Bands are checked once per second, so a Hopper removed by an explosion or a command loses its band shortly after.
+
+Receiver Bands
+
+Every Chest, Barrel or Hopper linked to a registered Hopper gets a band in the same color as that Hopper's band.
+How It Works: The band appears when you link the container and disappears when you unlink it, unregister the Hopper or break the container.
+Good To Know: If a container is linked to more than one Hopper, it shows the color of the first one. Each half of a double chest has its own band.
+
+Link Preview
+
+Sneak and right-click a registered Hopper with its Linked Wireless Remote to list every container linked to it.
+How It Works: Chat shows each container's type, coordinates and filter, and the action bar shows the Hopper's color and link count.
+Good To Know: Without sneaking, the same click unregisters the Hopper.
+
+Receiver Filters
+
+A linked container can be limited to chosen items, such as only Iron Ingots.
+How It Works: Put the item in the hotbar slot to the right of the Linked Remote, then sneak and right-click the linked container. Repeat to add more items or remove one. A blank Wireless Remote in that slot clears the filter, and an empty slot shows the current filter.
+Good To Know: A container with no filter accepts everything, and a filter holds up to 16 items. Items that no container accepts stay in the Hopper.
+
+Linked Wireless Remote
+
+Links containers to the registered Hopper with a right-click and no menu.
+How It Works: Right-click a Chest, Barrel or Hopper to link it. Right-click a linked one again to unlink it.
+Good To Know: Each registered Hopper holds up to 24 links. Linking does not open the container.
+
+Wireless Delivery
+
+Items that enter a registered Hopper are moved out to the linked containers one item at a time, at the same pace as a normal Hopper.
+How It Works: Feed the Hopper the normal way: from a Hopper above it, from a dropper, or by dropping items on it.
+Good To Know: Like a normal Hopper, it stops sending while powered by redstone. It still pushes items into whatever it faces, so point it at a wall or empty space if you want every item delivered wirelessly.
+
+Even Distribution
+
+Each stack is divided evenly across all linked containers, one after another in rotation.
+How It Works: If a container is full, its share goes to the o

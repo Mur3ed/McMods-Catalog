@@ -1,0 +1,92 @@
+Please use this form for bug reports, update requests, and feature suggestions.
+https://docs.google.com/forms/d/e/1FAIpQLSesBt2y9EJ0saXTYVAdFEKeMeDETeiFerzpOA80VsRuifYaiQ/viewform
+
+Game Modes (7 Types)
+
+This addon features 7 different rules to play with.
+
+Entry
+
+The first player to obtain one of the specified items wins!
+
+A speed competition where being the fastest counts.
+
+Delivery
+
+The winner is the person who obtains the specified item and delivers it to the Goal (Beacon) generated at the starting point!
+
+The journey back is part of the challenge.
+
+Floor
+
+Compete for scores by collecting items from a public list.
+
+Items are "delivered" the moment you pick them up, adding points immediately.
+
+The player with the most points within the time limit wins.
+
+Random Floor
+
+Basically the same as "Floor", but the item list hides "Bonus (+10 pts)" and "Normal (0 pts)" items.
+
+You'll need luck on your side.
+
+Complete
+
+The first player to collect all specified items wins!
+
+You must gather every single type in your inventory.
+
+Mission
+
+Each player is assigned a different target item.
+
+The first person to obtain their assigned secret mission item wins.
+
+Mystery
+
+Only one "True Target" item is hidden within the public list.
+
+The player holding the most of that true target item when the time runs out wins.
+
+Admin Features
+
+Easy Setup: Use .mc setting to switch to Creative mode and register items in your inventory as game targets.
+
+Default List: Simply type .mc setting default to batch register about 60 major survival-obtainable items.
+
+Spectator Mode: Admins can choose not to participate and watch as a spectator.
+
+While spectating, look straight up to randomly teleport to a surviving player's viewpoint.
+
+Auto Teleport: At the start of the game, all players are randomly spread out and teleported to n 1000 coordinates. Play on fresh terrain every time.
+
+Status Reset: Health and hunger are recovered, and inventories are cleared automatically at the start and end of the game.
+
+Command List (Admin Only)
+
+All commands start with .mc.
+
+.mc setting: Toggle setup mode (Register items)
+
+.mc setting default: Register the default survival item list
+
+.mc setrule [time]: Set the game rule and time limit (seconds)
+
+Mode IDs: entry, delivery, floor, random, complete, mission, mystery
+
+.mc admin : Toggle Admin participation (Join or Spectate)
+
+.mc start: Start the game
+
+.mc end: Force end the game
+
+.mc help: Show help message
+
+Notes
+
+To use this addon, you must enable experimental features such as "Beta APIs" in your world settings.
+
+This addon uses Script API (JavaScript).
+
+Have fun!

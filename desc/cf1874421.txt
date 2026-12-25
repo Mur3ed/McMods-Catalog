@@ -1,0 +1,205 @@
+RANKS & CLANS
+
+The Ultimate Rank and Clan System for Minecraft Bedrock
+
+Create your identity. Build your clan. Dominate your world.
+
+Ranks & Clans is a multiplayer addon for Minecraft Bedrock that introduces a complete system for custom global ranks, clan management, custom clan ranks, alliances, rivalries and clan wars.
+
+Designed to give multiplayer worlds more organization and personality, the addon allows players and administrators to build their own communities, establish hierarchies and customize how ranks appear in chat and nametags.
+
+FEATURES
+
+GLOBAL RANK SYSTEM
+
+- Create custom global ranks.
+
+- Assign ranks to players.
+
+- Remove ranks from players.
+
+- Delete existing ranks.
+
+- View all available ranks and their IDs.
+
+- View your own ranks.
+
+- Customize rank prefixes.
+
+CLAN MANAGEMENT
+
+- Create your own clan.
+
+- Rename and delete clans.
+
+- Invite players.
+
+- Accept or refuse invitations.
+
+- Kick clan members.
+
+- Promote members to clan leaders.
+
+- Remove leader permissions.
+
+- Leave your current clan.
+
+CLAN RANKS & CUSTOM ROLES
+
+- Create custom clan ranks.
+
+- Assign ranks to clan members.
+
+- Remove assigned ranks.
+
+- Create additional custom clan roles.
+
+- Manage and view clan roles.
+
+- Organize your clan with its own hierarchy.
+
+ALLIANCES & RIVALRIES
+
+- Propose alliances with other clans.
+
+- Accept alliance proposals.
+
+- Remove alliances.
+
+- Declare rivalries.
+
+- Remove rivalries.
+
+- View allied and rival clans.
+
+CLAN WARS
+
+- Challenge other clans to wars.
+
+- Accept war challenges.
+
+- Cancel pending challenges.
+
+- End active wars.
+
+- View ongoing wars.
+
+- Track clan victories, losses and wars.
+
+CLAN STATISTICS
+
+- View clan statistics.
+
+- Check member counts.
+
+- Track victories and losses.
+
+- View the clan leaderboard.
+
+COSMETIC SYSTEM
+
+- Equip owned rank cosmetics.
+
+- Unequip rank cosmetics.
+
+- Display ranks in nametags.
+
+- Display ranks in chat.
+
+- Customize chat and nametag prefixes independently.
+
+COMMAND LIST
+
+IMPORTANT: All commands use the /rnc: namespace.
+
+GLOBAL RANKS ADMIN / OP
+
+/rnc:rankcreate <name> Create a rank.
+
+/rnc:rankdelete <rank> Delete a rank.
+
+/rnc:rankgive <player> <rank> Give a rank to a player.
+
+/rnc:rankremove <player> <rank> Remove a players rank.
+
+/rnc:ranklist List ranks and their IDs.
+
+/rnc:rankview View your own ranks.
+
+/rnc:adminrankdelete <rank> Force-delete a rank.
+
+CLAN MANAGEMENT CLAN LEADERS
+
+/rnc:clancreate <name> Create a clan.
+
+/rnc:clanedit <new_name> Rename your clan.
+
+/rnc:clandelete <clan> Delete your clan.
+
+/rnc:clankick <player> Remove a member.
+
+/rnc:clanleaderadd <player> Promote a member to leader.
+
+/rnc:clanleaderremove <player> Remove leader status.
+
+/rnc:claninvite <player> Invite a player.
+
+/rnc:claninviteaccept <clan> Accept an invitation.
+
+/rnc:claninviterefuse <clan> Refuse an invitation.
+
+/rnc:clanleave Leave your clan.
+
+CLAN RANKS & ROLES
+
+/rnc:clanrankcreate <name> Create a clan rank.
+
+/rnc:clanrankgive <player> <rank> Assign a clan rank.
+
+/rnc:clanrankremove <player> Remove a members clan rank.
+
+/rnc:clanranklist List clan ranks and IDs.
+
+/rnc:clanrolecreate <name> Create a custom clan role.
+
+/rnc:clanrolegive <player> <role> Assign a custom role.
+
+/rnc:clanroleremove <player> Remove custom roles from a member.
+
+/rnc:clanrolelist List custom clan roles.
+
+CLAN DIPLOMACY & WARS
+
+/rnc:clanpvp <clan> <on|off> Toggle clan PvP.
+
+/rnc:clanrivaladd <clan> Declare a rival.
+
+/rnc:clanrivalremove <clan> Remove a rival.
+
+/rnc:clanrivals View rival clans.
+
+/rnc:clanallyadd <clan> Propose an alliance.
+
+/rnc:clanallyaccept <clan> Accept an alliance.
+
+/rnc:clanallyremove <clan> End an alliance.
+
+/rnc:clanallies View allied clans.
+
+/rnc:clanwar <clan> Challenge another clan.
+
+/rnc:clanwaraccept <clan> Accept a war challenge.
+
+/rnc:clanwarcancel Cancel a pending war.
+
+/rnc:clanwarend End an active war.
+
+/rnc:clanwars View ongoing wars.
+
+STATISTICS & ADMINISTRATION
+
+/rnc:clanstats View your clan statistics.
+
+/rnc:clantop View the clan leaderboard.
+
+/rnc:adminclandelete <clan> For

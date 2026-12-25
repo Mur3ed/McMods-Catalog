@@ -1,0 +1,27 @@
+SepWorks Random Block Drops
+
+Every block you break drops a random item two by default. Break dirt, get a diamond. Break stone, get a golden apple. Break a tree, get TNT. No two worlds play the same.
+
+What it does
+
+- Random drops: every block you break drops a random item instead of itself. Fair mode makes common items show up most and diamonds and netherite stay rare; chaos mode makes every item equally likely.
+
+- Same item per block: in each world, the same kind of block always drops the same item until you reseed. Turn it off for a new surprise on every break.
+
+- Two items by default: each break drops two of the item (cut down to what the item stacks to). Change the amount any time.
+
+- Status any time: /sepworks:randomdrops shows the current mode, seed and pool size.
+
+- Operators: tune everything in-game with /sepworks:randomdrops (on, off, fair, chaos, same, mixed, reseed) and /sepworks:randomdropsconfig / /sepworks:randomdropsconfigtext amount, percent chance, mode and more. Settings are saved in the world.
+
+Compatibility
+
+- Minecraft Bedrock 1.21.100+ (game versions 1.21.100 to 26.60).
+
+- Script API only no Beta APIs, no experiments, achievements stay on.
+
+- Works in single player, Realms and servers.
+
+Changelog v1.0.0
+
+- First SepWorks release: every broken block drops a random item (two by default), fair or chaos mode, same-item-per-block with reseed, and full in-game settings (/sepworks:randomdrops, /sepworks:randomdropsconfig). No experiments, achievements stay on.

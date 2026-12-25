@@ -1,0 +1,77 @@
+# Inventory Pets
+
+Carry living pocket companions in your inventory to gain passive survival buffs and unleash powerful active skills whenever adventure calls. Craft 8 iconic petsfrom the **Chicken Pet** and **Dolphin Pet** to the **Enderman Pet**, **Iron Golem Pet**, and **Allay Pet**and customize your passive auras anytime from the built-in **Pet Almanac**.
+
+- **Minecraft Version:** Bedrock Edition `1.21.70+`
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Fully supported (per-player settings & cooldowns)
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **8 Craftable Living Pets:** Each pet grants a continuous passive aura simply by sitting in your inventory or hotbar, plus an on-demand active ability when used.
+
+- **Balanced Survival Progression:** Early-game companions (Chicken, Mooshroom) use accessible overworld materials, while mid-to-late-game pets (Blaze, Enderman, Iron Golem, Allay) reward Nether and cave exploration.
+
+- **Pet Almanac & Settings Console:** **Sneak + Use** any pet to open the **Inventory Pets Almanac**, read the full Pet Field Guide, view your personal stats, or toggle global and per-pet passive auras ON/OFF.
+
+- **Sneak-Safe Magnet & Non-Griefing Skills:** The **Allay Pet** pulls nearby dropped items and XP orbs within 6 blocks (and automatically pauses while sneaking so you can drop items safely), while the **Creeper Pet**'s Shockwave Blast damages and knocks back hostiles without destroying your builds.
+
+---
+
+## How to Use
+
+- **Passive Auras:** Keep any crafted pet anywhere in your inventory or hotbar to receive its passive effect automatically.
+
+- **Active Skill (`Use` / Right-Click / Tap):** Hold a pet in your mainhand and press **Use** to trigger its active skill. ActionBar hints display remaining cooldowns.
+
+- **Pet Almanac (`Sneak + Use`):** Sneak and press **Use** while holding any pet to open the **Inventory Pets Almanac** and customize your passive toggles.
+
+---
+
+## Pets & Crafting Recipes
+
+All 8 recipes auto-unlock in your Crafting Table Recipe Book as you collect their key ingredients.
+
+| Pet | Passive Aura | Active Skill (`Use`) | Cooldown | Key Crafting Materials |
+
+| :--- | :--- | :--- | :--- | :--- |
+
+| **Chicken Pet** | Slow Falling (no fall damage) | **Feather Leap** (upward wind launch) | 6s | 4 Feathers, 1 Egg, 2 Gold Ingots, 2 Wheat Seeds |
+
+| **Mooshroom Pet** | Gentle hunger sustain | **Stew Brew** (Instant Health I + Saturation) | 15s | 2 Red Mushrooms, 1 Brown Mushroom, 2 Bowls, 2 Gold Ingots, 2 Leather |
+
+| **Dolphin Pet** | Water Breathing + Swim Speed | **Aqua Surge** (water dash + Conduit Power 8s) | 10s | 4 Prismarine Shards, 1 Lapis Lazuli, 2 Gold Ingots, 2 Cod |
+
+| **Creeper Pet** | Speed I | **Shockwave Blast** (5.5-block non-griefing blast) | 12s | 4 Gunpowder, 1 Emerald, 3 Iron Ingots, 1 TNT |
+
+| **Blaze Pet** | Fire Resistance | **Flame Nova** (ignites hostiles + Strength I 6s) | 14s | 2 Blaze Powder, 1 Magma Cream, 3 Gold Ingots, 3 Blaze Rods |
+
+| **Enderman Pet** | Night Vision | **Ender Blink** (16-block safe teleport) | 8s | 4 Obsidian, 2 Amethyst Shards, 2 Gold Ingots, 1 Ender Pearl |
+
+| **Iron Golem Pet** | Resistance I | **Iron Bastion** (Absorption II 10s + knockback) | 18s | 5 Iron Ingots, 1 Poppy, 2 Iron Blocks, 1 Diamond |
+
+| **Allay Pet** | 6-block Item & XP Magnet | **Harmony Pulse** (12-block sweep + Regen II 5s) | 12s | 2 Feathers, 3 Amethyst Shards, 2 Gold Ingots, 1 Diamond, 2 Lapis Lazuli |
+
+---
+
+## Installation
+
+1. Download **`inventory-pets.mcaddon`**.
+
+2. Open the `.mcaddon` file with **Minecraft Bedrock Edition** (Windows, Android, or iOS) to import both packs automatically.
+
+3. Open **World Settings Add-Ons** and activate both **Inventory Pets BP** (Behavior Pack) and **Inventory Pets RP** (Resource Pack).
+
+4. Load your world and play**no experimental toggles are needed**.
+
+---
+
+## Compatibility & FAQ
+
+- **Does this disable Achievements?** No! Inventory Pets us

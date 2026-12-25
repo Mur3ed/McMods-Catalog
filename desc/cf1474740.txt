@@ -1,0 +1,63 @@
+RR Particle Trails
+
+Pick a trail of particles that follows you while you move. Other players see it too.
+
+How to use it
+
+- Use the Trail Wand. Every player gets one on the first join.
+
+- Or type /trails in chat. Every player can do that, also in a world without cheats.
+
+- Tap a trail. A few particles show it around you at once.
+
+- "No trail" switches it off.
+
+- Lost the wand? Craft a new one: an Amethyst Shard over a Stick.
+
+18 trails
+
+Heart, Flame, Smoke, Magic, Snow, Note, Happy, Angry, Critical, Enchant, Totem, Dragon, Soul, Lava Drip, Sparks, Petals, Blue Flame and Rainbow. All of them are open from the start. Rainbow runs through all colours once every 12 blocks.
+
+How the trail is drawn
+
+- The particles appear at your feet, along the way you moved.
+
+- One particle every half block. A sprint gives the same trail as a walk.
+
+- Standing still makes no particles.
+
+- No trail while you sneak, while you are invisible and in spectator mode.
+
+- A teleport leaves no line of particles behind it.
+
+Settings
+
+- How many particles: Few (one per block), Normal (one per half block) or Many (one per quarter block). Pick Few on a weak phone.
+
+- Only while I sprint.
+
+- Show me the trails of other players. Switch it off and you see only your own.
+
+- Set my blocks and titles back to 0.
+
+Blocks and titles
+
+The menu counts the blocks you travel with a trail. There are six titles on the way, from Trail Starter at 500 blocks to Trail Legend at 25000 blocks. One chat line tells you when you reach one.
+
+Good to know
+
+- Updating from version 2: your trail, your settings and your blocks are kept. Sneak + Amethyst Shard and Sneak + Book still open the menu, Sneak + Name Tag the settings.
+
+- Version 2 often drew no trail at all after a world was loaded. That fault is fixed.
+
+- The Bubble trail of version 2 is gone: the game has no such particle.
+
+- Petals are drawn thinner, because a petal stays in the air for a long time.
+
+- No experiments needed.
+
+Install: one .mcaddon file with two packs. Turn on the behavior pack and the resource pack (it holds the picture of the wand). Minecraft Bedrock 1.21.130 and newer.
+
+The thumbnail and screenshots of this add-on were edited with AI tools.
+
+Made by Racing Raftaar

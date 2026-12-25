@@ -1,0 +1,79 @@
+BlockAI - Advanced
+
+This Addon works perfectly on 26.0 and above (this line is updated regularly)
+
+For normal version: https://www.curseforge.com/minecraft-bedrock/addons/blockai
+
+For Official Dedicated Server (BDS) only (not for worlds/realms)
+
+An addon that adds gemini Ai (that knows its in minecraft) into minecraft bedrock complete with internet access and per-session memory Plus Command Execution in-game by Ai in natural language along with details that tell if its doing a google search or not. (special to advanced version)
+
+you can use it by typing: @g <your query> in chat. EX for commands: @g give me a full netherite armour and change the time to day. (it can execute multiple commands as mentioned ahead)
+
+it remembers context with-in a session :)
+
+If you want a cheap and extremely good server, check out gravelhost, use my link or the code for 25% off for your purchase.
+
+Features Details:
+
+This addon basically adds an AI chatbot (google gemini) in the game that you can talk to from the in-game chat.
+
+Just type @g before your question and Gemini will reply you.
+
+Gemini chatbot in this addon has access to internet and google search, so if you ask things like: @g whats the weather in london , it will reply with up-to-date information. And it has context awareness aswell, which means it can continue and remember conversations (it won't forget what you were talking about).
+
+This Ai chatbot is aware that its a minecraft ai so it has better context for your questions.
+
+But it can also talk about other topics if you ask, but it always assumes you're talking about minecraft, so specify if its a real-world question (mostly)
+
+(special to Advanced version):
+
+it can execute commands for you if you ask something like @g gimme a full netherite armour, change weather to clear and time to day IT can execute multiple commands one by one if you ask along with a single command execution. It can also check and see the world ariund your in the game, and have better context, it also knows which block youre looking at.
+
+it also shows when its searching, executing commands, looking around or just normal chatting
+
+IT retains all the memory as long as you don't restart the server (doesn't matter player joins or logs out). So you/players can also use it to save coordinates or other things.
+
+This addons requires experiments to be on (beta apis) and is only supported on 1.21.111+
+
+Installation:
+
+- get gemini api key from https://aistudio.google.com/
+
+- download the addon from here.
+
+- now you need to enable experiments on your server, there are 2 ways:
+
+- Make world in-game and enable all the experiments and activate the addon aswell (import .mcpack)
+
+- or edit the level.dat file for experiments (google it) and use https://github.com/DragonTech26/BDSAddonManager to enable addon on bds (windows).
+
+- if you use linux, then you can 100% figure out how to enable addons :)
+
+4. you also need to edit <server>/config/default/permissions.json. paste the following in this file (removing anything existing) and save:
+
+{
+"allowed_modules": [
+"@minecraft/server-gametest",
+"@minecraft/server",
+"@minecraft/server-net",
+"@minecraft/server-ui",
+"@minecraft/server-admin",
+"@minecraft/server-editor"
+]
+}
+
+5. finally, paste the api key you copied in first step using command /setapikey <your-api-key>
+
+now start server, join and type @g <your questions> and enjoy!
+
+NOTE: , this is related to api being overload, and will fix own its own when google's servers are free, or you can get premium tier api
+
+If you want to support me and donate a small amount, please consider this one time patreon donation (no subscription or membership)
+Join My Patreon
+
+Join the discord for help and chat:
+
+Areed's Discord Server
+
+don't publish any modified version anywhere.

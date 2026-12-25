@@ -1,0 +1,87 @@
+Anti-Dupe V6.0.0
+
+Anti-Dupe helps protect Minecraft Bedrock worlds, Realms and servers against common item duplication methods. Manage protections, staff access, alerts and punishments through an in-game menu.
+
+Quick Setup
+
+- Use Minecraft Bedrock 1.26.40 or newer, import the pack and activate it under Behaviour Packs. Cheats and Experiments can stay off.
+
+- Join with Minecraft's Operator permission.
+
+- Hold a clock, crouch, aim at a block and press Use/Interact. The clock is reusable and is never consumed.
+
+- On first setup, choose a six-digit administrator PIN and enter it twice to confirm.
+
+- Review Settings Configuration. All protections start enabled and automatic kicks start disabled. Existing worlds keep their saved settings.
+
+Use the same clock action whenever you want to reopen the menu. Ordinary players need no setup.
+
+Screenshots include earlier builds, so some menu labels and alert wording may differ from V6.
+
+Giving Staff Access
+
+Operators skip the PIN after setup. To add staff, open Access Control Enroll Online Player, select someone and privately share the PIN.
+
+Enrolled admins enter the shared PIN once per login or pack reload. Death and dimension changes do not sign them out. Owning a clock or knowing the PIN alone cannot give an ordinary player access.
+
+Through Access Control, operators can:
+
+- Enroll up to 32 admins.
+
+- Revoke an admin, including while they are offline.
+
+- Reset a forgotten PIN.
+
+- Revoke all enrolled admins.
+
+- Review recent access changes.
+
+Resetting the PIN requires enrolled admins to sign in again.
+
+Five incorrect PIN attempts within ten minutes cause a five-minute lockout. Repeated lockouts get longer, up to an hour. Reconnecting does not clear them.
+
+Existing admins can still use the bedrock shortcut and follow its setup or login prompts. First setup requires an operator or an existing legacy admin.
+
+Settings
+
+Use Settings Configuration to turn individual protections on or off.
+
+Use Personal Settings to choose whether you receive public messages and admin alerts.
+
+What the Protections Do
+
+Bundles, Hoppers and Droppers
+
+Bundles remain usable in player inventories, chests and barrels. By default, bundles of every colour are restricted from passing through hoppers, hopper minecarts and droppers.
+
+- Hoppers: restricted stacks found inside are deleted.
+
+- Hopper minecarts: restricted item pickup is blocked; restricted stacks found inside are deleted.
+
+- Droppers: restricted stacks are ejected above the block and cleared from its inventory.
+
+Hopper example
+
+Dropper example
+
+Monitoring continues while menus are open and when pistons move containers. Item totals are compared during suspicious interactions and at close to detect extra items, even if the bundle has already been removed.
+
+Change the list under Settings Restricted Transit Items. It supports up to 90 item identifiers, such as minecraft:bundle. These restrictions apply to protected transfers, not ordinary inventory or chest storage.
+
+If a storage item cannot be safely checked during a protected transfer, the whole item may be deleted or ejected according to the container's rule.
+
+Join/Leave Protection
+
+Anti-Dupe compares item totals before a normal departure and after rejoining. This includes carried items, the stack held by the inventory pointer, equipment, ender chest contents and bundle contents.
+
+When a valid comparison shows extra items, the excess is removed. A full inventory or pointer stack alone does not trigger removal. Missing or unusable records cannot authorise this correction.
+
+Corrections are logged for staff without adding player violations or issuing punishments.
+
+Older join/leave example: V6 records these corrections without the public accusation shown below.
+
+Tall Plants Beside Pistons
+
+Pistons and sticky pistons cannot sit immediately beside a supported double-height plant, including diagonally, at the height of either half.
+
+This covers tall grass, large ferns, sunflowers, rose bushes, peonies, lilacs and tall s

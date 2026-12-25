@@ -1,0 +1,19 @@
+Main features
+
+-
+
+- Java-style HUD: Two columns positioned in the upper corners, using the normal Mojangles font.
+
+- Keyboard toggle: Turn the debug screen on and off using a configurable keyboard macro.
+
+- Live updates: Refreshes information every game tick.
+
+- Player information: Game mode, dimension, XYZ coordinates, block coordinates, chunk and local coordinates, facing direction, yaw, pitch and velocity.
+
+- World information: Biome, light level, difficulty, day and world time, nearby entity count.
+
+- Target information: Targeted block, coordinates, block states, fluid and targeted entity information.
+
+- Diagnostics: Commands to inspect script operation, display status and data-collection issues.
+
+- NOTICE: THIS MOD IS ONLY FUNCTIONAL ON A COMPUTER, MOBILE IS A WORK IN PROGRESS.

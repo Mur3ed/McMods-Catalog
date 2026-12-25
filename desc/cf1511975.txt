@@ -1,0 +1,25 @@
+Better Cultivation is a lightweight Addon for Minecraft: Bedrock Edition. It introduces a more intuitive way to harvest crops simply right-click on crops with a hoe to instantly harvest them, with intelligent seed replanting.
+
+Core Features:
+
+- Right-click on fully grown crops with a hoe to harvest them
+
+- Each harvest consumes 1 durability point
+
+- Supports the Unbreaking and Fortune enchantments
+
+- Features an automatic seed replanting mechanism
+
+- Achievement-friendly does not rely on Beta APIs
+
+How It Works:
+
+- The addon automatically checks whether a crop is fully grown, ensuring only mature crops are harvested
+
+- If successfully harvested, the crop is reset to its initial (seed) state this process only consumes 1 durability point from the hoe and does not consume your seeds
+
+- Harvested loot is entirely based on vanilla loot tables, ensuring 100% compatibility with other addons
+
+- The minecraft:is_hoe tag is used to detect whether the player is using a hoe; the minecraft:crop tag is used to identify crops
+
+Enjoy your game!

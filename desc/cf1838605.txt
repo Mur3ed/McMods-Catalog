@@ -1,0 +1,5 @@
+This is an administration add-on that offers highly useful options for a world or server, such as: viewing other players' inventories, issuing bans, assigning tags to any player, immobilizing players, and an option to launch players into the air. In this new version 1.1 of the AdminCore add-on, released today, December 20, 2026, several new features have been added. These include the ability to assign ranks to players, as well as a cleanup option that removes only mobs and items lying on the groundperfect for servers with limited RAM. To use this administration tool in your world or server, simply enter the following commands:
+
+/tag @s add admincore:admin
+
+/give @s admincore:panel_key

@@ -1,0 +1,41 @@
+SepWorks SimpleTPA
+
+Teleport requests between players the familiar TPA system from multiplayer servers, now for Minecraft Bedrock. Send a teleport request to another player, or ask them to come to you, all from a simple in-game menu. No commands to memorise, no setup.
+
+What it does
+
+- Send TPA request: ask to teleport to another player. They accept or deny from their own menu.
+
+- Request them to you (TPA-Here): ask another player to teleport to you instead.
+
+- Pending requests: see every incoming request and accept or deny each one.
+
+- Cancel my request: pull back a request you sent before it is answered.
+
+- Player history: past interactions per player, with online status, last action and time tap a name to send a new request. Operators also get quick teleport / bring options from the history panel.
+
+- Menu clock: every player receives a TPA Menu clock on spawn. Use it (right-click / tap) to open the menu anywhere.
+
+- Safe by design: requests auto-expire after 90 seconds, a short cooldown stops accidental double-taps, and a request from an offline player can never be accepted by mistake.
+
+- Multiplayer-ready: works on Realms, dedicated servers and local worlds.
+
+How to use
+
+- Import the pack and activate SepWorks SimpleTPA in your world (Behavior Packs).
+
+- No experimental toggles needed the pack runs on the stable Script API.
+
+- When you spawn you receive a TPA Menu clock. Use it to open the menu, pick a player, and send your request.
+
+- The other player opens their own TPA Menu, goes to View Pending Requests, and accepts or denies.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.30 or newer
+
+- No Beta APIs / experimental toggles required
+
+Changelog v1.0.0
+
+Initial SepWorks release: teleport requests (TPA + TPA-Here), pending request management, player history with online status, menu clock on spawn, 90-second request expiry, 3-second send cooldown.

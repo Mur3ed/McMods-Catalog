@@ -1,0 +1,21 @@
+This addon adds the Heavy Spear item to the game. It is a hybrid of a spear and a mace.
+
+To get a survival item, you will need 2 windy rods and 1 heavy core.
+
+The spear has 2 types of attack: 1.a common attack, it works like a punch with mace
+
+2.A special attack (while holding the RMB) calculates the player's speed and the number of blocks
+
+The "lunge" enchantment has been blocked
+
+after the impact, there is a limit on the impact, about 1 second.
+
+The game is also provided on servers, for operators there is a command "hs:config" through it you can set up a spear, reduce damage (in%), view damage logs, set a limit on the entire server (from 1 to 100) if the limit is enabled, the addon will prohibit spear crafting and return resources to the player. If you take an item from the creative, it will automatically be marked as "crafted" on your behalf and will be included in the limit.
+
+support for custom animations. This addon disables achievements in the game!
+
+when creating the addon, I was inspired by a YouTube video from @snof1y
+
+the name of the video
+
+Update v2, a large number of bugs have been fixed, and it is recommended to update the addon if you have already uploaded it to the server or to the world.

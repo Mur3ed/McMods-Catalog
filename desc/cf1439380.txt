@@ -1,0 +1,45 @@
+Somehow we already facing an issue regarding to how much item wasted because we only need some of them to be crafted. But now i added a recipe for every planks to be able crafted in stonecutter.
+
+For Example:
+
+Currently Supported Planks:
+
+- Dead Planks
+
+- Fir Planks
+
+- Jacaranda Planks
+
+- Magic Planks
+
+- Mahogany Planks
+
+- Maple Planks
+
+- Palm Planks
+
+- Pine Planks
+
+- Redwood Planks
+
+- Umbran Planks
+
+- Willow Planks
+
+Also this addon comes with recycling items via stonecutter, just place any item with this supported_tags. This also recycle them into minecraft:stick (minecraft:iron_nugget for hanging_sign). Here's the tags supported:
+
+- minecraft:boat
+
+- minecraft:door
+
+- minecraft:hanging_sign
+
+- minecraft:logs
+
+- minecraft:planks
+
+- minecraft:sign
+
+- minecraft:wooden_slabs
+
+If you have a problem the item doesn't appear in the recycling recipe, it means that the item doesn't have the required tags to be detected by the recipe_tags.

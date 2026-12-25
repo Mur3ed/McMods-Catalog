@@ -1,0 +1,33 @@
+This addon add Colourblocks mobs, and you can be converted into the Colourblocks
+
+Default appearance can be set to normal player, Red, Yellow, Blue, random Hues, or random Colourblocks form
+
+When Default Colourblocks Character is Normal Player, the default form when spawning is normal player form; when Default Colourblocks Character is Red/Yellow/Blue, the default form when spawning is Red/Yellow/Blue form; when Default Colourblocks Character is Random Hues, the default form when spawning is random Hues Colourblocks form; when Default Colourblocks Character is Random Colourblocks, the default form when spawning is random Colourblocks form
+
+Method for turning into a Colourblocks:
+
+Press and hold the screen or right-click while holding morph item can morph Colourblocks characters (does not consume items)
+
+Remove Morph:
+
+Press and hold the screen or right-click while holding remove morph item can remove morph (does not consume items)
+
+Crafting recipes for remove morph item:
+
+Colourblocks Mobs:
+
+Colourblocks mobs will naturally spawn in the Overworld
+
+Naturally spawn Colourblocks mobs can be turn on or off of settings from Colourblocks behavior pack
+
+When Nature spawn Colourblocks mobs is true, the Colourblocks will spawn naturally; When the Nature spawn Colourblocks mobs is false, the Colourblocks will not spawn naturally
+
+All naturally spawned can morph Colourblocks drop their corresponding Morph item when they die
+
+Colourblocks spawned by spawn egg or /summon do not drop morph item upon death, and summon Colourblocks that drop morph item upon death:
+
+/summon <colourblocks:EntityType> ~ ~ ~ ~ ~ minecraft:nature_spawn
+
+Copy Colourblocks:
+
+You can put Colourblocks morph item into the crafting area to copy the spawn egg

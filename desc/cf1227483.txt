@@ -1,0 +1,172 @@
+Mythical Biomes is an add-on that introduces new biomes to your world, creating a fantasy-like environment. It includes new mobs, features, and blocks. Mythical Biomes currently replaces some vanilla biomes due to a Minecraft bug (MCPE-100700) that prevents custom biomes from generating alongside vanilla ones. As a workaround, some biomes had to be replaced to ensure the new biomes generate properly.
+(v1.13.1)
+
+NEW UPDATES:
+
+Version: 1.13.1
+
+Version: 1.13.1
+
+NOTE:
+
+- This update only works with Minecraft version 26.70 and higher.
+
+BLOCKS:
+
+- Custom blocks now produce vibrations and no longer obstruct vibration signals detected by Sculk Blocks and the Warden.
+
+- Added the Cracked Corrupted Stone Pillar.
+
+- Walls, Fences, Bars, and Glass Panes now only connect to custom blocks when attached to a full solid block or the appropriate connection side of a block. They will no longer connect to non-full solid blocks.
+
+- Hanging Moss can now grow naturally after being generated or placed. It can also be fertilized with Bone Meal to grow one additional block downward from the bottom.
+
+STRUCTURES:
+
+- Fixed a missing block in the Pile of Moss Sprouts Bale structure.
+
+TECHNICAL CHANGES:
+
+- Fixed an issue where some items and blocks were missing due to a Minecraft hotfix update.
+
+- Updated several files to 26.70 version.
+
+Version: 1.13.0
+
+Version: 1.13.0
+
+NOTE:
+
+- This update only works with Minecraft version 26.60 and higher.
+
+BIOMES:
+
+- Each custom biome now has its own unique foliage color, which also affects vanilla foliage blocks such as Grass Blocks and Leaves.
+
+- Improved custom biome generation.
+
+- Custom biomes will no longer replace vanilla biomes.
+
+MOBS:
+
+- Corrupted Raven:
+
+- Will no longer avoid players or Villagers.
+
+- Will now also be aggressive toward Axolotls, Endermites, Frogs, Silverfish, Small Amphibians, and Small Arthropods.
+
+- Will no longer be aggressive toward Iron Golems, Snow Golems, Scarecrows, and the player's aggressive tamed mobs.
+
+BLOCKS:
+
+- Added Mossed Corrupted Stone.
+
+- Added Mossy Corrupted Stone Bricks.
+
+- Added Mossy Corrupted Stone Brick Lantern.
+
+- Added Mossy Corrupted Stone Brick Stairs.
+
+- Added Mossy Corrupted Stone Brick Slab.
+
+- Added Mossy Corrupted Stone Brick Soul Lantern.
+
+- Added Mossy Corrupted Stone Brick Wall.
+
+- Added Corrupted Stone Tile Lantern.
+
+- Added Corrupted Stone Tile Soul Lantern.
+
+- Added Cracked Corrupted Stone Tile Lantern.
+
+- Added Cracked Corrupted Stone Tile Soul Lantern.
+
+- Revamped the textures of Overgrown Jungle Leaves and Overgrown Jungle Saplings.
+
+LOOTS:
+
+- Reworked all custom loot table pools.
+
+- Chests, barrels, decorative pots, and brushable blocks in structures can now also contain custom items.
+
+- Added the following vanilla items to structure loot tables:
+
+- Bundles
+
+- Copper Torch
+
+- Cushions
+
+- Filled Maps
+
+- Music Disc Bounce
+
+- Music Disc Lava Chicken
+
+- Music Disc Tears
+
+- Poplar Sapling
+
+- Red Shrub
+
+- Shelf Mushroom
+
+ITEMS:
+
+- Added Guide Books, each containing information about specific content or topics, such as mobs, biomes, blocks, and items.
+
+- Biomes Guide Book
+
+- Corpse Wood Guide Book
+
+- Corrupted Oak Troot Guide Book
+
+- Corrupted Raven Guide Book
+
+- Deopard Guide Book
+
+- Mossheep Guide Book
+
+- Mossman Guide Book
+
+- Mossy Willow Troot Guide Book
+
+- Overgrown Jungle Troot Guide Book
+
+- Pale Mossheep Guide Book
+
+- Selvander Guide Book
+
+TECHNICAL CHANGES:
+
+- Added structure generation subpack settings:
+
+- Normal Structure Spawn Rates
+
+- Lower Structure Spawn Rates
+
+- Higher Structure Spawn Rates
+
+- Updated several files to 26.60 version.
+
+Version: 1.12.1
+
+Version: 1.12.1
+
+NOTE:
+
+- This update only works with Minecraft version 26.40 and higher.
+
+BLOCKS:
+
+- Custom blocks now have assigned instrument sounds when played by a Note Block.
+
+- Fixed Custom Walls attaching to non-full solid blocks.
+
+MOBS:
+
+- Deopard:
+
+- Fixed a bug where Baby Tamed Deopards could not grow up.
+
+- Added 3 new color variants: Orange, Black, and Green, bringing the total to 

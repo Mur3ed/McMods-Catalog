@@ -1,0 +1,35 @@
+No Hostile Mobs - for SERP Pokedrock
+
+Tired of creepers blowing up your Pokemon Center or zombies chasing you through tall grass at night? This add-on removes every vanilla Minecraft hostile mob from your world, so the only battles you fight are Pokemon battles.
+
+It only affects vanilla mobs. Pokemon, trainers, nurses, shop clerks and every other Pokedrock NPC spawn exactly as normal.
+
+FEATURES
+- Natural spawning is turned off for zombies, husks, drowned, zombie villagers, skeletons, strays, bogged, parched, creepers, spiders, cave spiders, endermen, witches, slimes, magma cubes, phantoms, ghasts, blazes, piglins, hoglins, wither skeletons, zombified piglins, guardians, zombie horses, camel husks and pillager patrols.
+- Hostile mobs from other sources are removed as soon as they appear: mob spawners, raids, witch huts, ocean monuments, End cities, wardens, vexes, silverfish, endermites, breezes, creakings, and villagers that get turned into zombies.
+- Hostile mobs already saved in old parts of an existing world are cleaned up too.
+- Removed mobs drop nothing, so nothing piles up on the ground.
+- Animals, villagers, iron golems and wolves are not touched.
+- The Ender Dragon and the Wither are kept, so the game can still be finished.
+- You stay in normal survival: hunger, health and difficulty all work as usual (unlike Peaceful mode).
+- Lightweight and works in multiplayer and on Realms.
+
+COMMANDS (cheats on)
+/scriptevent nohostile:off - stop removing hostile mobs (natural spawning stays off while the pack is on)
+/scriptevent nohostile:on - start removing them again (default)
+/scriptevent nohostile:status - show whether it is on and how many mobs were removed
+To protect a single mob, tag it: /tag @e[type=zombie,c=1] add keep_mob
+
+INSTALLATION
+1. Install SERP Pokedrock from MCPEDL or serpzacek.com (this add-on does not include it).
+2. Open No Hostile Mobs.mcpack to import it into Minecraft.
+3. In your world's settings, go to Behavior Packs and activate No Hostile Mobs. Pack order does not matter.
+It works on new and existing worlds. Back up existing worlds before adding any add-on.
+
+GOOD TO KNOW
+- Blazes and endermen are removed too, so blaze rods cannot be collected. Ender pearls can still be bought from cleric villagers.
+- Other add-ons that use vanilla hostile mobs (for example zombie add-ons) will lose them while this pack is active.
+- Requires Minecraft Bedrock 1.21.90 or newer.
+
+CREDITS
+SERP Pokedrock is made by Zacek el Serpentin. This add-on is an unofficial companion and contains no SERP files.

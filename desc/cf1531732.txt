@@ -1,0 +1,17 @@
+Survive on Half a Heart lets you set a minimum health limit for players or entities, preventing them from dropping below that threshold no matter how much damage they take. It works for both players and all other entities. To target a specific entity, use /bey:hhid to get its ID and enter that value.
+
+Custom Commands :
+
+1. /bey:hhui- Opens a ui where you can put a player name or entity id. Then how much min health and save it. Your health wont go under it.
+
+2. /bey:getid- Shows all entities typeId and Id within 10 blocks radius.
+
+3. /bey:hhreset- Removes all hh data of all entities. This will allow you to clearn data If you mistakenly added someone.
+
+Extra: /kill will kill the player or entity even if they are in the data.
+
+Credits:
+
+- Beyond64: Programmer, Creator and artist
+
+For more updates or any additional questions reach us on Discord.

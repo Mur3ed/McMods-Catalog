@@ -1,0 +1,77 @@
+# Ore Generators
+
+Automate your survival stone, mineral, ore, and gem production without massive laggy farms or redstone clocks. Craft **6 tiered Ore Generators** that steadily produce building blocks, metals, redstone, lapis, amethyst, diamonds, and emeraldsand automatically send them straight into adjacent chests, barrels, or hoppers.
+
+- **Minecraft Version:** Bedrock Edition `1.21.90+` (including `26.60` / `26.63+`)
+
+- **Experimental Toggles:** None required (**Achievement-Friendly**)
+
+- **Multiplayer & Realms:** Supported
+
+- **Included Packs:** Behavior Pack (BP) + Resource Pack (RP)
+
+---
+
+## Features
+
+- **6 Progressive Generator Tiers:** Start with an early-game Cobblestone Generator and upgrade all the way to a Diamond Generator for late-game gems and obsidian.
+
+- **Selectable Output Resources:** Switch what each generator produces directly from its in-game control menuno extra blocks or complicated sorting filters needed.
+
+- **Automatic Container Output:** Every generator automatically transfers produced items into any adjacent Chest, Barrel, Hopper, or Shulker Box (above, below, or on any side).
+
+- **Safe Internal Buffers (256512 Items):** Even without a chest attached, generators hold items safely inside their internal buffer so dropped entities never pile up or cause lag.
+
+- **Speed Upgrades (Up to Level 3):** Install up to 3 Speed Upgrades per generator to multiply production speed up to **3.5x faster** (`1.5x` `2.25x` `3.5x`).
+
+- **Fortune Upgrades (Up to Level 3):** Install up to 3 Fortune Upgrades per generator for up to a **65% chance for double drops** and a **10% chance for triple drops** at max level.
+
+- **Lossless Break Protection:** Breaking a generator safely drops the generator itself, all stored items inside its buffer, and every installed Speed and Fortune Upgrade.
+
+- **Lag-Free & Chunk-Safe:** Runs cleanly with zero idle entity scans. Generators in unloaded chunks safely preserve all stored items, settings, and upgrades.
+
+---
+
+## Generator Tiers
+
+| Tier | Generator | Base Cycle | Buffer | Selectable Outputs |
+
+| :---: | :--- | :---: | :---: | :--- |
+
+| **1** | **Cobblestone Generator** | `3.0s` | `256` | Cobblestone, Smooth Stone, Cobbled Deepslate, Granite, Diorite, Andesite, Basalt, Blackstone |
+
+| **2** | **Mineral Generator** | `4.0s` | `256` | Coal, Raw Copper, Flint, Clay Ball (2), Nether Quartz, Gravel, Sand |
+
+| **3** | **Iron Generator** | `5.0s` | `320` | Raw Iron, Iron Nugget (3), Iron Ingot |
+
+| **4** | **Gold Generator** | `6.0s` | `384` | Raw Gold, Gold Nugget (3), Gold Ingot, Glowstone Dust (2) |
+
+| **5** | **Gem & Redstone Generator** | `7.0s` | `448` | Redstone Dust (2), Lapis Lazuli (2), Amethyst Shard |
+
+| **6** | **Diamond Generator** | `10.0s` | `512` | Diamond, Emerald, Obsidian |
+
+---
+
+## How to Use
+
+- **Open Control Menu:** Tap or right-click any placed generator to view buffer status, lifetime output, active resource, upgrade levels, pause/resume, toggle auto-output, toggle particles, or install upgrades.
+
+- **Quick Collect:** **Sneak + Tap / Right-click** any generator to immediately collect all stored items into your inventory.
+
+- **Quick Install Upgrades:** Hold a **Speed Upgrade** or **Fortune Upgrade** and tap / right-click a generator to install it directly.
+
+- **Generator Wrench Overview:** Use the **Generator Wrench** in the air to see a list of your closest generators, their distance, status, and stored buffer counttap any entry to open its menu remotely.
+
+- **Automate Storage:** Place a Chest, Barrel, Hopper, or Shulker Box directly above, below, or next to any generator and items will automatically flow in every cycle.
+
+---
+
+## Items & Crafting Recipes
+
+All recipes unlock automatically in your Survival Recipe Book once you collect the key crafting material:
+
+- **Cobblestone Generator:** Cobblestone, Glass, Water Bucket, Lava Bucket, and Iron Ingot.
+
+- **Mineral Generator:** Upgrades a Cobblestone Generator with Coal Blocks, Copper Block, Glass, and Iron Ingot.
+
+- **I

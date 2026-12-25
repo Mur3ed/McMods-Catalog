@@ -1,0 +1,65 @@
+NON-NATURE Disasters - The Cataclysm Addon
+
+LOG AVAILABLE IN MULTIPLE LANGUAGES For a complete experience, the full update log is also available in Portuguese, Spanish, French, and German on our Discord server. Join us to stay updated and connect with the community! Discord: https://discord.gg/HDy25yPXX7
+
+Requires both packs: Behavior Pack + Resource Pack (V2.0.0). Minimum engine version: 1.21.130.
+
+UPDATE LOG
+
+V2.0.0 The Cataclysm Update
+
+This is the biggest update so far. It bundles every internal build from 1.3.0 to 1.9.3.
+
+New disasters:
+
+- Gamma Ray Rain: beams fall from the sky, radiation spreads and craters open. Every strike vaporizes or flings the blocks above the ruined ground and turns sand into glass. It can leave drifting radiation clouds that corrode blocks.
+
+- Windstorm: leaves and debris fly and strong gusts push everything around. It has its own fog, wind ribbons, gusts and shockwave rings.
+
+- Fissure Earthquake: the ground splits open into a burning fissure with scorched edges, smoke and embers.
+
+- Giant Volcanoes: huge volcanoes with crater lava lakes, lava channels, lava bombs, ash plumes and lava rivers. They erupt on their own, and the Admin Menu can generate one ahead or make the nearest one erupt.
+
+- Volcanic Wasteland biome (la:volcanic_wasteland): a new biome of basalt, blackstone and tuff with basalt spires, lava pools and magma patches. Giant volcanoes now spawn inside this biome. Use /locate biome la:volcanic_wasteland to find it. It only appears in newly generated chunks.
+
+New physics and entities:
+
+- Flying blocks: blocks torn out by explosions, impacts, tornadoes and tsunamis now fly with their original texture and are placed where they land.
+
+- Blizzard now rains snow blocks, Hailstorm rains ice blocks (which melt after the storm) and Sandstorm raises tall sand mountains.
+
+- Tsunami rebuilt: a single giant, transparent, animated wave (curling crest, foam, splashes) that pushes everything and crosses blocks. It no longer disappears on its own.
+
+- Meteors are now real rocks made of blocks, tumbling as they fall. Each meteor picks one of 41 vanilla materials (stone, ores, ice, sand, nether, end and more). Nebulite, Quemenium and Galactite meteors are rare (6%). New glowing trail with sparks, halo and smoke.
+
+- Explosions: fireball, shockwave rings, smoke column, sparks and debris.
+
+Improved disasters:
+
+- Tornado: now roams fast (about 710 blocks/s), hunts distant players and rips blocks out in layers.
+
+- Cyclone: much taller (up to the cloud layer) and thicker. It has 3 satellite vortices, lightning, entity suction, a debris slingshot and shockwaves. It destroys even stone.
+
+- Acid Rain: blocks now turn into 40+ corroded variants (greenish textures) and are then destroyed. Corrosion goes from top to bottom. Thin acid puddles and pools burn and poison, and they evaporate after the storm. Corroded blocks and acid pools drop nothing.
+
+- Wildfire: lighter smoke, and it burns any plant.
+
+- Drought: dries up nearby water.
+
+- Silverfish Infestation: silverfish burst out of stone blocks, destroying them.
+
+- Mushroom Bloom: spore clouds and giant mushrooms.
+
+- Infection Cores (Nether, Ender, Spore): fixed in place and spreading faster.
+
+- Creeper & TNT Rain: creepers and TNT no longer vanish when the event ends.
+
+- All events now affect every living entity, not only players.
+
+- Big events (tornado, cyclone, tsunami, storms, drought, wildfire) are visible from very far away, and their chunks stay loaded.
+
+- New victim animations: shield (hail), acid choke, gamma sick, duck (meteor), heat (volcano) and panic run (tsunami).
+
+Event chains:
+
+- Many more combos with adjusted odds, for example: Drought Sandstorm / Wildfire / Meteor, Flood Tsunami / Landslide, Earthquake Fissure Earthquake / Landslide / Sinkhole / Tsunami, Volcano Wildfire / Acid Rain / Earthquake / Meteor Shower, Meteors Wildfire / Fissure Earthquake / Earthquake, Windstorm Thunderstorm / Wildfire / Sandstorm, Gamma Rain Wildfire / Acid Rain. Sti

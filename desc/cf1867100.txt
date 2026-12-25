@@ -1,0 +1,45 @@
+Stand On The Letter: Bedrock Edition
+
+Stand on the right block, or watch it vanish!
+
+Every couple of minutes, a letter spins on your screen and lands on one. You get a short countdown to find or place a block whose name has a word starting with that letter. When time runs out, every block around you that doesn't match is deleted. A few seconds later, everything comes back.
+
+How it works
+
+The letter is picked from blocks near the players, so there's always something you can stand on. Rarer blocks are more likely to come up, and it never repeats the same letter twice in a row.
+
+Any word in the name counts: coal_ore is safe for both C and O, and oak_planks for O and P.
+
+The letter spins for 3 seconds, slowing down as it lands. Then a 5-second countdown shows on the action bar.
+
+The blocks closest to you are deleted first, so the ground under you disappears right away.
+
+Chests and other containers get their items back when they're restored. Bedrock is never deleted.
+
+The break between rounds starts after everything has been restored, so you always get the full break. The default is 2 minutes.
+
+It works in all three dimensions and in multiplayer. Spectators aren't affected.
+
+Commands (cheats required)
+
+/scriptevent sotl:now [letter] starts a round immediately. Add a letter to pick it yourself.
+
+/scriptevent sotl:start and /scriptevent sotl:stop turn rounds on and off.
+
+/scriptevent sotl:config lists the settings, and /scriptevent sotl:config <setting> <value> changes one.
+
+/scriptevent sotl:status shows the current state.
+
+/scriptevent sotl:reset restores the default settings.
+
+Settings: break between rounds, spin length, countdown length, restore delay, destruction radius and depth, speed (msPerTick), and the on-screen texts.
+
+Good to know
+
+Don't leave the world while blocks are missing, because they're only stored in memory.
+
+Sign text and similar extra block data isn't restored, and mobs and dropped items aren't affected.
+
+Very large radius values can cause lag. Lower msPerTick if your device struggles.
+
+Credits: Bedrock port by Rouver Cabriana (Super Ores developer). Based on the Java mod by Paulem (https://modrinth.com/project/sotl), CC BY-NC 4.0. This is a port, and not affiliated with the original author.

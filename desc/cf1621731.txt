@@ -1,0 +1,35 @@
+Hi everyone how are you. Let us be completely honest for a second. Running a public Minecraft Bedrock realm or a multiplayer server is an absolute nightmare these days. You spend months building a beautiful spawn area, setting up a fair economy, and growing a super chill community of players. And then what happens? Some random kid joins your server using a free mod menu or a hacked client, and within ten minutes, they completely destroy everything you worked for. They fly around your map, nuke your buildings, auto-click your legit players to death in sweaty PvP arenas, and spam the chat until the server lags out.
+
+I was sick and tired of watching my community lose their minds over cheaters. I tried a bunch of older anti-cheats, but they were either outdated, caused massive server lag, or kept falsely kicking my legit friends just because they had a high ping. That is exactly why I sat down at Novacraft studios and developed Shield Anti-Cheat v2.0. I wanted a modern, highly optimized, and ruthless security system that catches actual hackers without ruining the vanilla experience for normal players. This add-on is your server's new automated security guard, and it does not mess around.
+
+THE EIGHT-PILLAR PROTECTION SYSTEM
+
+This is not just a simple script that stops people from flying; it is a full-blown security suite. I built eight distinct protection modules into this add-on that run silently in the background, monitoring everything:
+
+-
+
+Anti-Fly & Anti-Speed: If a player tries to hover in the air using a hack or tries to zoom across your map faster than the game naturally allows, the system instantly detects the abnormal movement, flags them, and physically teleports them back to the ground.
+
+-
+
+Anti-Reach & Anti-AutoClicker: PvP hackers are the worst. This module mathematically calculates the 3D distance between players during combat. If someone is landing hits from seven blocks away, or if they are using a macro to click twenty-five times a second, their hits are invalidated and they are flagged immediately.
+
+-
+
+Anti-Nuker & Anti-Scaffold: We all hate that guy who instantly mines out a 10x10 area of diamonds or instantly builds a perfect bridge while sprinting backward. Shield tracks exactly how many blocks a player breaks or places per second and shuts them down if they exceed human limits.
+
+-
+
+Anti-Spam & Anti-Illegal Items: The chat is protected from repetitive toxic spam with a strict cooldown window. Furthermore, the system actively scans inventories and automatically deletes banned items like bedrock blocks, barrier blocks, and command blocks so hackers cannot grief your world.
+
+THE THREE-STRIKE AUTO-KICK SYSTEM
+
+I designed this add-on to be extremely fair. Sometimes a player might experience a massive lag spike that makes them look like they are teleporting or flying. I do not want to ban innocent players. Because of this, Shield operates on a strict three-strike warning system.
+
+When a player triggers a cheat module, they get a giant warning message on their screen, and their internal flag counter goes up. If they get flagged three times, the add-on stops playing nice. It will automatically forcefully kick them from the realm and broadcast a public message to the server so everyone knows exactly why they were removed. As an admin, you will also receive real-time alert notifications directly on your screen the moment anyone does anything suspicious.
+
+GOD-TIER ADMIN CONTROL PANEL
+
+Managing a server should be easy, so I built a massive custom chat command system exclusively for admins. You do not need to pause your game to deal with a hacker. By using the special "!" prefix in the chat, you have complete control over your world.
+
+If you suspect someone is hacking, you can just type !freeze [playername] and they will be completely locked in place, unable to move while you interrogate them. You can type !check [playername] to pull up a full digital rap sheet showing exactly how many warnings they have, their current game

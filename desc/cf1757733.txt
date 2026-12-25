@@ -1,0 +1,51 @@
+Do you run a multiplayer server or realm and need a way to manage players afk status? Shadraelle's AFK manager may be just what you need.
+
+Features
+
+- afk timer which brings up a title screen message after a set time (1-240mins)
+
+- toggleable afk boot which will boot players after a set time (1-240mins)
+
+- admin exemption option
+
+- configurable custom exemption for other players
+
+Configuration
+
+To enable admin access to the admin menu admins need to be tagged with admin. This tag also allows admins to bybass the afk boot timer if the admin exemption is enabled.
+
+The menu can then be opened using /scriptevent shadraelle:menu and the avaliable settings can be seen below.
+
+There are 30 AFK title screens, a couple of examples are shown below
+
+Requirements
+
+Cheats are required to use scriptevents
+
+Please report any bugs you find.
+
+Addon Community
+
+join us in our new discord group - where you can report bugs and make suggestions about my addons. You can find it in the links section of the project page.
+
+Copyright
+
+This addon is for personal use. You can use and modify it for private use.
+
+You can
+
+Use this addon pack in videos or livestreams.
+
+You can not
+
+Distribute, re-upload, or sell this addon, either in its original form or with modifications.
+
+Claim ownership of any part of this addon.
+
+Create and distribute a modified version of this addon without the authors explicit permission.
+
+Sharing and Crediting
+
+If you share a link to this addon, please link directly to the official download page. Do not use an ad-filled link shortener or a direct download link.
+
+If you use this addon in a video or public project, please provide a link to the original download page and credit the author. Thank you!

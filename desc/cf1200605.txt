@@ -1,0 +1,5 @@
+Simple resource pack that reproduces Java Edition's Mipmap Levels settings in bedrock edition. Mipmap Levels is a Java Edition settings option that defines how blurred distant textures are. Disabling that might improve performance in certain scenarios and fixes HD pack texture blurriness
+
+pack config
+
+Mipmap levels are configured via subpacks. There're 8 presets for levels 0 (Mipmap OFF) to 8 (Bedrock Edition Default)

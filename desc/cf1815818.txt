@@ -1,0 +1,62 @@
+# Ruby Vault Gate
+
+Hit the ground with the Ruby Gate and a green portal pops up. Step inside, wait a second and a half, and you're in your own private vault. Put whatever you want in there. When you're done, do the same thing from inside the vault and it sends you back to the exact spot you left.
+
+I made this because I wanted quick personal storage without building a storage room or hauling an ender chest around. Just a gem and a patch of floor.
+
+## How to use it
+
+1. Hold the **Ruby Gate** in your hand.
+2. Hit the ground (left click, or tap and hold on mobile). A green portal opens in front of you.
+3. Walk into it. The screen wobbles a bit, and after 1.5 seconds you're in your vault.
+4. To go back, hit the floor of the vault with the Ruby Gate and walk into the new portal.
+
+The portal is 2 blocks wide and 3 blocks tall, and it doesn't need any frame or obsidian. Once you use it, it disappears. If you hit the ground again next to a portal that's already open, the portal closes instead of a second one opening, so they never pile up.
+
+## The vault
+
+- 12 x 12 floor, 6 blocks tall
+- White walls and floor, sea lantern ceiling and corner pillars
+- Fully lit, so no mobs and no need for torches
+- The walls, floor and lights can't be broken or blown up
+- You can place anything inside, and it all stays saved
+- Every player gets their own vault
+- It remembers where you came from, so you always return to the same spot
+
+## Getting the item
+
+- **Creative:** Equipment tab, look for "Ruby Gate"
+- **Survival recipe:** 4 redstone dust in a plus shape with a diamond in the middle
+- **Command:** `/give @s vault:ruby_gate`
+
+## Installation
+
+1. Download the `.mcaddon` file and open it. Minecraft imports both packs automatically.
+2. Create a world or edit an existing one.
+3. Activate the **behavior pack** and the **resource pack**.
+
+Made for Minecraft Bedrock 1.21.100 and newer.
+
+## Good to know
+
+- Vaults are built in the overworld at very far coordinates (around X/Z 400,000 and Y 290), so they never touch your normal terrain. There's no reason to go out there on foot.
+- The first trip to your vault takes a moment longer because the room gets built then.
+- If you delete the world, the vault goes with it, so keep a backup of anything important.
+- The Ruby Gate never breaks blocks, so you can hit the ground with it safely.
+
+## FAQ
+
+**Can other players enter my vault?**
+No. Any portal sends whoever walks in to their own vault.
+
+**What happens if I die inside the vault?**
+You respawn like normal. The vault and everything in it stays as it was.
+
+**Does it work in the Nether and the End?**
+The portal opens there too, and it brings you back to the same dimension you left from.
+
+## Feedback
+
+Found a bug or have an idea? Leave a comment and tell me your Minecraft version and what device you play on, it helps a lot.
+
+Made by Khalifa Hawill.

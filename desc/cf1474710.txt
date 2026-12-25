@@ -1,0 +1,90 @@
+TC Fast Furnace
+
+TC Fast Furnace is a powerful Minecraft Bedrock addon that dramatically increases smelting speed to help players save time and progress faster.
+
+It works with all three furnace types: Furnace, Blast Furnace, and Smoker. Ores, food, and other smeltable items are processed instantly based on smart fuel efficiency, making resource management more optimized and convenient.
+
+Fast Furnace automatically detects pre-existing furnaces when you interact with them, adding them to the fast-processing system.
+
+Features
+
+Instant & Super Fast Smelting
+
+All supported recipes are processed rapidly based on furnace type and fuel value. The system grants earned experience directly to nearby players.
+
+- Super Fast Mode: When enabled in Settings, the furnace calculates all available fuel burn capacity and immediately finishes the full batch directly into the output slot.
+
+- Smelt Animation: Enabled by default, providing visual rapid incrementing effects (1..8 items per fuel unit) so you can watch output items tick up smoothly and satisfyingly.
+
+- Animation Sound & Speed: Customizable tick speed (1, 2, or 4 ticks per item) and audio feedback.
+
+Full 1.26 Smelting Coverage
+
+The recipe list is synchronized with vanilla Bedrock 1.26.50.4:
+
+- 133 furnace recipes, 62 blast furnace recipes and 9 smoker recipes.
+
+- Copper gear: helmet, chestplate, leggings, boots, sword, pickaxe, axe, shovel, hoe and spear.
+
+- Iron, golden and copper nautilus armor, plus iron and golden spears.
+
+- Leaves to leaf litter, stripped logs, wood, hyphae and poplar variants.
+
+- Cracked stone, deepslate and nether bricks, smooth sandstone, smooth red sandstone and smooth quartz.
+
+- Resin clumps to resin bricks.
+
+- Raw ore blocks stay supported: raw iron block to iron block, raw gold block to gold block, raw copper block to copper block.
+
+Quick Extract
+
+Sneak and interact with a furnace using an empty hand to instantly collect all available outputs without opening the menu. If no output is available, the furnace menu opens normally.
+
+Status Particles
+
+Visual particle indicators display the furnace's current state with smooth, rotating animations:
+
+- Green Circle: Smelting is complete or the output slot is full.
+
+- Red Circle: Input is available, but the furnace has no fuel.
+
+- White Smoke Circle: Fuel is available, but there is no input.
+
+- Fire Circle: The furnace is waiting for the current fuel unit to finish burning.
+
+Live Action Bar Display
+
+Shows the input, fuel, and output status of the nearest furnace directly on your action bar.
+Note: This feature is disabled by default starting in v2.0.1 to keep your screen clear.
+
+Minimal Effects
+
+Enable Minimal Effects to lower particle and sound load on large furnace farms. Particles are budgeted per pass and sounds are coalesced per player, keeping performance smooth without losing functionality.
+
+Multi-language Support
+
+Choose from 14 display languages in-game: English, Vietnamese, Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, Brazilian Portuguese, French, German, Russian, Indonesian, Thai and Turkish. All menus, messages, alerts and the admin diagnostic test are translated, and your choice is saved per player.
+
+Commands and Settings
+
+Open the in-game control interface using custom commands:
+
+- /tc:furn: Open the main dashboard, scan or inspect nearby furnaces.
+
+- /tc:furn scan: Start a budget-friendly background scan that registers all furnaces within 16 blocks.
+
+- /tc:furn settings: Open the settings menu to configure features.
+
+- /tc:furn language: Open the language menu (also available from the main dashboard).
+
+- /tc:furn super_fast_on / super_fast_off: Quick toggle for Super Fast Mode.
+
+- /tc:furn animation_on / animation_off: Quick toggle for Smelt Animation.
+
+- /tc:furn anim_sound_on / anim_sound_off: Quick toggle for Animation Sound.
+
+- /tc:furn mute: Mute all sounds, alert messages, and action bar displays for yourself.
+
+- /tc:furn unmute: Unmute notifications for yourself.
+
+- /tc:furn_

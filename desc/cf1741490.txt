@@ -1,0 +1,103 @@
+Want to host a powerful and reliable Minecraft or Hytale server?
+
+Get started with Godlike [click here]
+
+Every block you walk on turns into something random. That's it. That's the whole addon. You take a step, the block under your feet shuffles into a completely different block. Could be dirt, could be diamonds, could be magma. You never know.
+
+It turns regular walking into something wild. Speedruns, survival, messing around with friends, everything hits different when the ground keeps changing under you. And you can customize pretty much all of it.
+
+Game Modes
+
+Safe Survival uses a curated list of blocks that won't wreck your world. It's weighted too, so you'll mostly get common stuff like dirt, stone, and wood. But there's a small chance you land on something rare like diamond ore or ancient debris. Think of it like a loot table for the ground.
+
+Full Chaos pulls from basically every block type in the entire Minecraft engine. Obsidian, crying obsidian, netherite blocks, magma, you name it. Zero safety. Pure chaos.
+
+Features
+
+Block Decay lets shuffled blocks revert back to the original after a set timer (up to 60s). Off by default, so changes are permanent unless you turn it on. It even preserves the block's exact orientation and states when restoring.
+
+Sounds & Particles play a little pop and some happy villager particles when a block shuffles. Can be toggled off if it gets annoying.
+
+Per-Player Toggles so you can enable or disable shuffling for individual players. Great for multiplayer when not everyone wants to deal with it.
+
+In-Game Settings Menu to configure everything without touching commands. Sneak + use a Clock to open it.
+
+Safe Block Handling automatically skips containers, signs, beehives, decorated pots, and anything with stored data. Your chests and inventories are safe.
+
+Commands
+
+Everyone can use the menu and help commands. Changing settings, modes, and other players' toggles requires operator permission.
+
+Command
+What it does
+
+/shuffle:menu
+Opens the settings GUI
+
+/shuffle:help
+Shows the help guide in chat
+
+/shuffle:toggle
+Turn shuffling on/off globally
+
+/shuffle:mode
+Switch between survival and chaos
+
+/shuffle:speed
+Set shuffle speed in ticks (5 = 0.25s)
+
+/shuffle:decay
+Set block decay time in seconds (0 = permanent)
+
+/shuffle:reset
+Reset everything to defaults
+
+Operators control who participates by default. There's a setting to let regular players toggle themselves on or off, but it's disabled out of the box so operators stay in control.
+
+Requirements
+
+Minecraft Bedrock Edition 26.20 or later
+
+Behavior Pack only, no resource pack needed
+
+Works in Singleplayer and Multiplayer
+
+No experimental toggles needed
+
+Installation
+
+1. Download the .mcpack file and open it, Minecraft imports it automatically
+
+2. Apply the behavior pack to your world
+
+3. Done. It initializes itself, no setup needed
+
+Works on existing worlds too, you don't need to create a new one. Just apply the pack and start walking.
+
+Good To Know
+
+Block decay saves across world reloads. If you close the game with pending timers, they pick up where they left off.
+
+If you break or place a block at a spot that's waiting to decay, the timer cancels. Your edits always take priority.
+
+Blocks in unloaded chunks stay in the queue and restore once the chunk loads again.
+
+Compatible with most addons. It only touches the ground block under players, doesn't mess with anything else.
+
+Please Read
+
+Do not copy, reupload, or repost this addon on your own account or on any other website. That's not cool.
+
+If you make a YouTube video about it, thank you! Just please link to the original CurseForge or MCPEDL page.
+
+For any problems, bugs, or questions, reach out on Discord.
+
+Join the Discord: discord.gg/Wvst4znsgk
+
+Lightweight, no setup, just walk and watch the ground go crazy. Have fun.
+
+Download the New Bedrock Manager application to easily install and manage your Minecraft addons, worlds and more!
+
+Download Now! (Windows only)
+
+Click the banner or [start here] to get 

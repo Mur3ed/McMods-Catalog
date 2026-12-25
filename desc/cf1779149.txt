@@ -1,0 +1,94 @@
+Veinminer for Bedrock
+
+Veinminer makes mining a little easier. Break one ore block, and the rest of the vein will break along with it. It's designed to be simple and lightweight, without adding features you don't need.
+
+This is a Bedrock Edition port of the original Veinminer data pack by Miraculixx. Credit for the original idea goes to them.
+
+Features
+
+-
+
+Easy to use: Break an ore block with a pickaxe, and the entire vein will be mined.
+
+-
+
+Fortune and Silk Touch support: Both enchantments work across the entire vein.
+
+-
+
+Custom settings: Choose which blocks and tools can be used, along with options for sneaking, cooldowns, and maximum vein size.
+
+-
+
+Multiplayer support: Works in singleplayer, Realms, and servers without requiring client-side mods or experiments.
+
+Default Settings
+
+By default, all vanilla ores can be mined with any pickaxe.
+
+The shovel, axe, and hoe block lists are empty, allowing you to add your own blocks if you want to mine things like logs, sand, or gravel.
+
+Sneaking is disabled by default, the cooldown is set to 10 ticks, and the maximum vein size is 128 blocks.
+
+Commands
+
+Commands require cheats to be enabled or operator permissions.
+
+Command
+Description
+
+/scriptevent veinminer:config
+Opens the settings menu
+
+/scriptevent veinminer:enable
+Enables Veinminer
+
+/scriptevent veinminer:disable
+Disables Veinminer
+
+/scriptevent veinminer:reset
+Resets all settings to their defaults
+
+Note: After entering the config command, close the chat window to allow the settings menu to open.
+
+Installation
+
+-
+
+Download and open the .mcpack file.
+
+-
+
+Edit your world, open Behavior Packs, and activate Veinminer.
+
+-
+
+Load into your world and start mining!
+
+Notes
+
+-
+
+Veinmining does not use any additional tool durability.
+
+-
+
+Mining XP goes directly to the player, meaning it won't trigger Mending.
+
+-
+
+Large veins can cause item lag, so the default maximum is set to 128 blocks.
+
+Credits and License
+
+-
+
+Original data pack: Miraculixx (Modrinth | GitHub)
+
+-
+
+Bedrock port: TheRealNev
+
+-
+
+License: AGPL-3.0. Source code is included in the pack (scripts/main.js).

@@ -1,0 +1,109 @@
+Bucket of Floodwater Classic 4X
+
+Turn one small water source into a rapidly expanding flood!
+
+Bucket of Floodwater Classic 4X adds a completely separate custom bucket that allows you to create a powerful, fast-spreading flood without changing the normal Minecraft Water Bucket.
+
+Simply use the Bucket of Floodwater and a single water source will be created in front of you. From that initial source, the flood can rapidly expand across the surrounding area and flow downward.
+
+Main Features
+
+Single Source Flood
+
+The flood starts from one initial water block instead of instantly creating a 33 area of water.
+
+4X Fast Flooding
+
+Water propagation is heavily accelerated so the flood can expand much faster than normal water behavior.
+
+Four-Way Horizontal Spread
+
+The flood can spread:
+
+East
+
+West
+
+North
+
+South
+
+Downward Flooding
+
+Water can also spread downward through available spaces, allowing it to flow into lower areas, caves, holes, valleys and other open spaces.
+
+No Upward Propagation
+
+The custom flood system does not intentionally propagate upward, keeping the behavior different from simply creating water everywhere around the player.
+
+Player-Facing Placement
+
+The initial water source is placed in the direction the player is facing rather than using a fixed direction.
+
+Solid Block Support
+
+If the position directly in front of the player is occupied by a solid block, the addon attempts to place the initial water source immediately above that block.
+
+No Artificial 64-Block Limit
+
+There is no custom 64-block distance/range restriction built into the flood system. The flood can continue expanding as long as valid blocks are available and Minecraft's own world/simulation limitations allow it.
+
+Vanilla Water Bucket Preserved
+
+The normal Minecraft Water Bucket is not replaced or modified. This addon uses its own separate item:
+
+Bucket of Floodwater
+
+How To Use
+
+Get the Bucket of Floodwater.
+
+Hold it in your hand.
+
+Face the direction where you want the flood to begin.
+
+Use/place the bucket.
+
+A single water source appears.
+
+Watch the water rapidly spread across the surrounding area and downward!
+
+Why "Classic 4X"?
+
+The Classic 4X version focuses on a simple flood concept:
+
+1 Water Source 4 Horizontal Directions + Downward Rapid Expansion
+
+It is designed to be simple, chaotic and fun for experiments, survival challenges, maps, testing worlds and flood/disaster-style gameplay.
+
+Technical Information
+
+Platform: Minecraft Bedrock Edition
+
+Target Version: 26.30+
+
+Custom Item: Bucket of Floodwater
+
+Behavior Pack: Included
+
+Resource Pack: Included
+
+Custom Texture: Included
+
+Script: Included for rapid flood propagation
+
+Artificial 64-block limit: None
+
+Upward propagation: Disabled
+
+Vanilla Water Bucket: Unchanged
+
+Performance Notice
+
+Large floods can create a very large number of water blocks. Extremely large floods may therefore increase world simulation workload or cause lag depending on the device and world size.
+
+For the best experience, test large floods in a backup/test world first.
+
+One bucket. One source. One massive flood.
+
+Bucket of Floodwater Classic 4X

@@ -1,0 +1,109 @@
+Make a tornado mod a realistic one it launch block in the air make grass block in to dirt launch mob and player and add whatever tornado do and this is picture for reference
+
+I'll make it as a Minecraft Bedrock add-on (phone, tablet or Windows) with a funnel shaped like your photos. If you play Java Edition, tell me.
+
+I've checked the add-on format. Now writing the tornado: funnel, flying blocks, grass turning to dirt, and launching mobs and players.
+
+Checking how the funnel looks before I test the rest.
+
+The test run passed. Now adding pack icons and zipping it into one file for Minecraft.
+
+I made your tornado mod for Minecraft Bedrock (phone, tablet, Windows). It does not work on Java Edition.
+
+Install
+
+Download Realistic Tornado.mcaddon and open it with Minecraft.
+
+Make a new world, or a copy of your world, because the tornado really destroys things.
+
+In the world settings, open Behavior Packs and activate Realistic Tornado.
+
+Join the world. You get a Tornado Wand.
+
+Play
+
+Use the wand to pick the strength (EF0 to EF5) and the shape (4 shapes based on your pictures).
+
+Sneak and use it to repeat your last tornado.
+
+The wand menu also has Stop all tornadoes and Settings.
+
+What the tornado does
+
+Comes down from a storm cloud, moves across the land, then gets thin and disappears
+
+Turns grass blocks into dirt
+
+Rips up trees and houses and throws blocks into the air (stronger tornadoes break tougher blocks)
+
+Pulls, spins and launches mobs, players and items
+
+Brings thunder, dust, fog, screen shake, wind sound and a warning siren
+
+To stay safe, hide under a solid roof or underground. A strong tornado can rip the roof off. Chests and furnaces are not destroyed, and plain stone ground stays.
+
+I tested the code in a simple fake game, not in real Minecraft. If something is missing or looks wrong, send me a screenshot and tell me your Minecraft version. If it lags, use a lower EF number.
+
+Add-ons like this can turn off achievements in that world.
+
+Sources: Bedrock manifest guide, Script API reference
+
+Realistic Tornado
+
+MCADDON
+
+This is cool make a description that can passed curseforge pass sistem
+
+Here is your CurseForge page. I wrote it to follow their rules, but the moderators decide, so I can't promise approval.
+
+Name: Realistic Tornado
+
+Summary: Summon EF0 to EF5 tornadoes that tear up trees and houses, turn grass into dirt, and launch mobs and players into the sky.
+
+Description (copy everything between the lines):
+
+Realistic Tornado
+
+An add-on for Minecraft Bedrock Edition. Watch a tornado come down from a storm cloud, move across the land, and find shelter before it reaches you.
+
+Features
+
+6 strengths: EF0 to EF5. Stronger tornadoes break tougher blocks.
+
+4 shapes: White Cone, Grey Twister, Dark Rope and Brown Stovepipe.
+
+Destruction: Turns grass blocks into dirt, rips up plants, trees and buildings, throws blocks into the air and can leave rubble.
+
+Powerful wind: Pulls, spins and launches mobs, players and items.
+
+Storm effects: Thunderstorm, dust, fog, screen shake, wind sound and warning siren.
+
+Settings: Control block damage, injuries, player pulling, weather, effects and duration. Random tornadoes in thunderstorms are optional and off by default.
+
+How to use
+
+Activate the behavior pack in your world settings.
+
+You get a Tornado Wand when you join. You can also craft it with 2 feathers and 1 stick.
+
+Use the wand, then choose a strength and shape.
+
+Sneak and use the wand to repeat your last tornado.
+
+Commands (cheats on): /scriptevent tornado:spawn 5 0 (strength 0 to 5, shape 0 to 3) and /scriptevent tornado:stop
+
+Staying safe
+
+Hide underground or under a solid roof. A roof will not protect you in the center of an EF3 or stronger tornado.
+
+Please note
+
+This add-on destroys blocks. Back up your world first.
+
+Chests, furnaces and other storage blocks are not destroyed. Natural stone stays.
+
+Up to 3 tornadoes can be active at once.
+
+Strong tornadoes may cause lag on weaker devices.
+
+Achievements may be disabled in worlds using t

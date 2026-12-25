@@ -1,0 +1,61 @@
+Smart Auto Totem
+
+Created by Sampadcarft
+
+Never lose a fight because your offhand was empty. Smart Auto Totem automatically moves a real Totem of Undying from your inventory into your offhand, the moment you need it.
+
+Why this addon?
+
+Many auto totem packs just spawn free totems or overwrite your offhand. This one doesn't.
+
+- Takes a real totem from your inventory (no duplication)
+
+- Never deletes your items. Whatever was in your offhand goes back to your inventory
+
+- If your inventory is full, the item drops at your feet instead of disappearing
+
+Features
+
+- Instant refill: a new totem is equipped right after one pops (about 0.1 sec)
+
+- 3 modes (right-click a totem to switch):
+
+- SMART (default): fills an empty offhand. If you're holding a shield, it swaps to a totem only when your HP is low (5 hearts or less), then puts your shield back once you've recovered (8 hearts or more)
+
+- ALWAYS: keeps a totem in your offhand at all times
+
+- OFF: disables the addon for you
+
+- Per-player settings: every player keeps their own mode
+
+- Action bar info: shows how many totems you have left, with a warning on your last one
+
+- Welcome screen on your first join
+
+How to use
+
+- Install the addon and add it to your world (Behavior Packs)
+
+- Join the world and keep totems in your inventory
+
+- Right-click a totem to cycle SMART ALWAYS OFF
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.80+
+
+- Works in singleplayer and multiplayer
+
+- Uses the script API (@minecraft/server), no resource pack needed
+
+Tips
+
+- Use ALWAYS mode for PvP or boss fights where one big hit can kill you
+
+- Use SMART mode for everyday survival if you like using a shield
+
+Credits
+
+Created by Sampadcarft
+
+Enjoy the addon? Leave a like and share your feedback!

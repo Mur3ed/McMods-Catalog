@@ -1,0 +1,129 @@
+ARINO2000 Physics Addon
+
+Bring a new level of physics and realism to Minecraft Bedrock Edition!
+
+ARINO2000 Physics Addon introduces an extensive collection of physics systems designed to make the Minecraft world feel more dynamic and interactive.
+
+From block destruction and falling debris to realistic powder behavior, ragdoll effects, liquid physics, and deformable towers, this addon adds a variety of physical effects to your Minecraft experience.
+
+Features
+
+Block Physics
+
+- Multiple block destruction styles.
+
+- Fractured and crumbled voxel effects.
+
+- Different visual styles for block debris.
+
+- Adjustable debris lifetime and spread distance.
+
+- Physics settings for different block categories.
+
+Mob Physics
+
+- Ragdoll mode.
+
+- Shard effects.
+
+- Body-part effects.
+
+- Adjustable effect duration.
+
+Item Physics
+
+- Additional physical effects for dropped items.
+
+Tower Physics
+
+- Tall 11 towers can bend and wobble.
+
+Snow Physics
+
+- Realistic snow behavior.
+
+- Footsteps press down the snow.
+
+Liquid Physics
+
+- Dynamic liquid blobs.
+
+- Splash effects.
+
+- Adjustable liquid lifetime and world limits.
+
+Advanced Powder Physics
+
+- Sand, gravel, and concrete powder can break into tiny grains after falling.
+
+- Natural-looking powder piles.
+
+- Grain stacking and sliding.
+
+- Powder pile collapse when the supporting ground disappears.
+
+- Footstep interaction with powder piles.
+
+- Falling objects can disturb and scatter powder.
+
+- Anvil impacts can crush powder.
+
+In-Game Settings
+
+The addon includes an in-game settings interface with separate sections for:
+
+- Block Physics
+
+- Mob Physics
+
+- Item Physics
+
+- Tower Physics
+
+- Snow Physics
+
+- Liquid Physics
+
+You can customize several effects and performance-related limits directly in your world.
+
+Installation
+
+1. Download the ".mcaddon" file.
+
+2. Open it with Minecraft Bedrock Edition.
+
+3. Wait for both Behavior Pack and Resource Pack to import.
+
+4. Create a world or edit an existing world.
+
+5. Activate the ARINO2000 Behavior Pack and Resource Pack.
+
+6. Enable any experimental features required by your Minecraft version, if applicable.
+
+7. Enter your world and test the addon.
+
+Compatibility
+
+- Edition: Minecraft Bedrock Edition
+
+- Minimum engine version declared in the current manifest: 1.21.60
+
+- Package format: ".mcaddon"
+
+- Includes: Behavior Pack and Resource Pack
+
+- Script API dependencies: "@minecraft/server" 1.15.0 and "@minecraft/server-ui" 1.3.0
+
+Compatibility with newer game versions should be tested before being listed as supported.
+
+Credits
+
+Created by ARINO2000.
+
+Thank you for supporting the project!
+
+If you enjoy the addon, consider leaving a comment, sharing your experience, and reporting bugs.
+
+---
+
+ARINO2000 Physics Addon A More Dynamic Minecraft World.

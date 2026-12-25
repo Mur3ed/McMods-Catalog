@@ -1,0 +1,37 @@
+Player Size Addon
+
+Change the size of players in Minecraft Bedrock Edition using a simple custom command!
+
+Features
+
+- Make players smaller or bigger.
+
+- Adjustable size from 0.1 to 10.
+
+- Supports multiple player selectors.
+
+- Works with @s, @p, and @a.
+
+- Easy-to-use command system.
+
+How to Use
+
+Use the following command:
+
+/size:set @s 0.1
+
+Replace 0.1 with any value between 0.1 and 10.
+
+Examples
+
+- /size:set @s 0.1 Make yourself tiny.
+
+- /size:set @s 5 Make yourself bigger.
+
+- /size:set @p 2 Change the nearest player's size.
+
+- /size:set @a 3 Change everyone's size.
+
+Important: Enable Experimental APIs And Experimental Creator Camera Feature if required by the addon.
+
+Have fun experimenting with different player sizes!

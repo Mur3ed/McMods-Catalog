@@ -1,0 +1,102 @@
+The Bedrock Statistics Add-On tracks player statistics in a Minecraft Bedrock world. This is similar to the Statistics in-game feature presented in Java Edition, where statistics in the form of numerical data, such as time played, number of blocks mined are tracked per world.
+
+Statistics Screen
+
+Currently, a player's statistics can be seen through the following methods:
+
+-
+Custom Commands - either /jayly:stats or /stats command, which opens up the statistics screen to a player.
+
+-
+Craft a statistics book item, which can be obtained using the following recipe:
+
+When the statistics book is used, it opens up the statistics screen to a player.
+
+Similar to the Java Edition statistics' screen, this add-on divides statistics into three sections:
+
+- General - Displays generic statistics of an indiviual player.
+
+- Items - Displays the number of times different items and blocks have been broken, crafted, used to destroy blocks, picked up and dropped.
+
+- Mobs - Shows for each different type of mobs or other living entities (players, armor stands) how many the player has killed, or the number of deaths caused by those mobs.
+
+- Settings - Change preference when viewing statistics.
+
+- Search - Search for statistics by item or entity type ids, or custom statistic ids.
+
+Search Feature
+
+IMPORTANT: Search functionality requires Minecraft Statistics Extension Pack, downloads separately.
+
+Search for statistics by item or entity type ids, or custom statistic ids. Please note that multi-language support is not supported in search feature, however results will still be displayed in the player's current language.
+
+Item Statistics
+
+Item statistics are viewed by each item type. To view player statistics for a specific item type, go to the Statistics screen, tap the Items button, then select the button for the desired item type.
+
+You'll then see detailed statistics on how players have interacted with that item.
+
+The following statistic types are recorded for each item type:
+
+Statistic Type
+Description
+
+Block Mined
+Tracks how many blocks of a specific type a player has mined.
+
+Item Broken
+Counts when an item breaks due to zero durability while breaking a block.
+
+Item Used
+Increases when a player uses an item or block, including block interactions
+
+Item Picked Up
+Tracks the number of dropped items a player picked up.
+
+Item Dropped
+Counts the number of items of a specific type from player's inventory.
+
+NOTE: The add-on also records item statistics for custom items, but icons for custom items may not be displayed properly in the items selection form.
+
+Mob Statistics
+
+Mobs statistics are viewed by each entity type. To view player statistics for a specific mob type, go to the Statistics screen, tap the Mobs button, then select the button for the desired mob type.
+
+You'll then see detailed statistics on how players have interacted with that mob.
+
+This add-on records the following statistics for each mob type:
+
+Statistic Type
+Description
+
+Number of entities killed
+Tracks the number of entities a player killed. Statistic increases when a player kills an entity of the specified type.
+
+Number of times player killed by entities
+Tracks the times of a player is killed by entities. Statistic increases when the player is killed by an entity of the specified type.
+
+General Statistics
+
+Known as custom statistics. These statistics includes generic statistics for a player. The following statistics are tracked by the add-on:
+
+Player Interactions with Cauldrons
+
+Statistics related to a player interacting Minecraft's cauldron block with various items.
+
+Statistic Name
+Description
+
+Armor Pieces Cleaned
+The number of dyed leather armors washed with a cauldron.
+
+Banners Cleaned
+The number of banner patterns washed with a cauldron.
+
+Cauldrons Filled
+The number of times the player filled cauldrons with water buckets.
+
+Shulker Boxes Cleaned
+The number of times the player has washed a shulker box with a cauldron.
+
+Water Taken from Cauldron
+The number of times the player took water fr

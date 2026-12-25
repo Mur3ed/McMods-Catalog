@@ -1,0 +1,172 @@
+PVP Minage
+
+Project name: PVP Minage
+
+Summary:
+
+Mine auto-refilling ores, turn them into money, gear up at the shop and fight in a PvP arena with 6 crates and an NPC lobby. No experiments needed.
+
+Description
+
+PVP Minage transforms your world, Realm or server into a complete Mining PvP game mode: mine resources, convert your ores into money, gear up at the shop, and then fight in the PvP arena.
+
+This is not a classic PvP Box: progression is based on mining.
+
+All in-game text is in French.
+
+One-Click Installation
+
+-
+
+Install the .mcaddon file and activate the pack on your world (no experimental features required).
+
+-
+
+Type /pmadmin Automatic Setup.
+
+-
+
+That's it! The lobby with its NPCs, the mine (below) and the PvP arena (above) are automatically built for you.
+
+Gameplay Progression
+
+-
+
+Mine ores in a protected mining zone that automatically regenerates (every 10 minutes, or when 70% of the mine has been cleared).
+
+-
+
+Convert your ores and blocks into money. Every resource has its own value: coal, iron, gold, redstone, lapis lazuli, diamonds, emeralds, obsidian, ancient debris, and more.
+
+-
+
+Gear up at the shop: weapons, armor, enchanted mining tools, food and potions.
+
+-
+
+Fight in the arena: every kill earns money, kill-streak bonuses and a chance to win a crate key.
+
+Progression matters: you need an iron pickaxe to mine gold and diamonds, and a diamond pickaxe to mine obsidian and ancient debris.
+
+NPC Lobby
+
+NPC
+Role
+
+Miner
+Teleports players to the mine and gives them a free pickaxe
+
+Converter
+Converts ores into money
+
+Merchant
+Opens the shop
+
+Fighter
+Teleports players to the arena and displays leaderboards
+
+Crate Keeper
+Sells keys and opens crates
+
+Guide
+Explains how to play
+
+On mobile devices, a Talk button appears when interacting with each NPC.
+
+6 Crates with Random Rewards
+
+-
+
+Diamond Crate: Diamond armor, swords and tools.
+
+-
+
+Mega Crate: Enchanted weapons and armor, bows, crossbows and tridents.
+
+-
+
+Legendary Crate: Full enchanted diamond armor, swords and tools with maximum enchantments.
+
+-
+
+Totem Crate: Totems of Undying, enchanted golden apples and money bonuses.
+
+-
+
+Upgrade Crate: Netherite upgrades, ingots and all armor trims.
+
+-
+
+Omega Crate (the rarest): Fully enchanted netherite armor and sword, chainmail armor, enchanted Elytra, Wind Charges, fireworks, totems, Strength potions, an enchanted mace and a jackpot Omega Kit.
+
+Crates feature opening animations, displayed reward probabilities and server-wide announcements for rare rewards.
+
+Fully Configurable In-Game (/pmadmin)
+
+-
+
+Ore prices at the converter.
+
+-
+
+Shop items and prices (simply add the item you're holding).
+
+-
+
+Crate rewards and their drop probabilities.
+
+-
+
+Mine composition (percentage of each ore) and regeneration time.
+
+-
+
+Money per kill, crate key drop chances and combat duration.
+
+-
+
+Custom zones if you want to use your own map.
+
+-
+
+NPC placement.
+
+Automatic Protection Systems
+
+-
+
+Only designated mining blocks can be broken; the rest of the map is protected.
+
+-
+
+No PvP in the lobby, mining zone or arena starting balcony.
+
+-
+
+Items drop when players die in the arena.
+
+-
+
+No teleportation for 10 seconds after taking damage (anti-escape protection).
+
+Player Commands
+
+/menu /lobby /argent /payer <player> <amount> /box
+
+Compatibility
+
+-
+
+Minecraft Bedrock 1.21.100 or newer.
+
+-
+
+Single-player worlds, Realms and dedicated servers (BDS).
+
+-
+
+No experimental features required. Commands work even without cheats enabled.
+
+-
+
+Admins are operators or players with the pm_admin tag.

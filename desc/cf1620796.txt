@@ -1,0 +1,25 @@
+Invisible Death Messages
+
+Hides the names of invisible players in death messages, so chat won't reveal who died while invisible. This is a lightweight Behaviour Pack that's perfect for PvP servers and SMPs.
+
+What does it do?
+
+- Invisible players show up as scrambled text in death messages, both the player who died and the player who killed them.
+
+- Supports TNT Minecarts kill credits (bow or crossbow) when it blows someone up. If the minecart has a name (via anvil), the message uses its name (e.g. "Bob was blown up by Steve using TNT_GOD").
+
+Configuration
+
+- Invisible Death Messages can be turned on or off in-game using "/idm:config" (admins only).
+
+- Important: Turn it off before removing the pack, or normal death messages will stay off.
+
+Compatibility
+
+- Works WITHOUT Beta APIs or Experimental Settings.
+
+Links
+
+Discord: https://discord.gg/dXbY7JGZAU
+
+YouTube: https://www.youtube.com/@bladex_mcpe

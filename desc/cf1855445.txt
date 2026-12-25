@@ -1,0 +1,21 @@
+Quick Build & Break
+
+This add-on is designed to make building in Minecraft much faster and easier. Normally, placing or breaking a straight line of 100 blocks requires 100 separate clicks, which takes a lot of time. With this add-on, you can set your desired length (up to 400 blocks) and complete the entire line with just one clickfor both building and breaking!
+
+Quick Build & Quick Break: Place or break up to 400 blocks in a straight line at once. You can enable both features simultaneously.
+
+Survival & Creative Compatible: In Survival mode, Quick Build uses blocks directly from your inventory and stops safely if you run out or hit an obstacle. Quick Break drops items normally and protects unbreakable blocks like Bedrock.
+
+2 Direction Modes: Switch between 4-Way Horizontal (forward onlyideal for bridges and floors) and 6-Way Auto (includes up and downideal for pillars).
+
+How to Use
+
+1. Hold a Stick in your hand and long-press the screen (or right-click on PC) to open the Quick Build & Break settings menu.
+
+2. Toggle Quick Build and/or Quick Break ON or OFF, enter the number of blocks (1 400), and choose your direction mode.
+
+3. Click Submit, then place or break a single block to trigger the line.
+
+Important Note Minecraft only allows placing or breaking blocks inside loaded chunks. By default, Simulation Distance is set to 4 chunks (~64 blocks), so if you set a length of 200400 blocks without changing this setting, the add-on will safely stop at the unloaded chunk border. To build or break seamlessly over longer distances, increase your Simulation Distance to the maximum (1012 chunks) in your World Settings.
+
+Compatibility Works on Minecraft 1.21.50 and above.

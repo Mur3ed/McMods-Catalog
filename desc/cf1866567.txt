@@ -1,0 +1,41 @@
+Building a firework display by hand means clocks, repeaters and a lot of patience. Firework Show Planner gives you a Show Remote: point it at your launchers, plan what fires when in a simple menu, and play the whole show back on time. Your own rockets, your own dispensers, no command blocks.
+
+Compatible with Actions & Stuff: the remote is held as a 3D firing box, with and without it, and Vibrant Visuals stays on.
+
+How to use
+
+- Craft Launch Pads (4 stone + redstone dust + gunpowder) and a Show Remote (stick + redstone dust + firework star).
+
+- Put a dispenser facing up on each pad and fill it with rockets.
+
+- Use the remote on a pad to add it as a launcher (up to 16). Crouch-use a pad to take it off the show.
+
+- Use the remote in the air to open the planner: add steps (which launcher, at how many seconds, in half seconds, up to two minutes), fire every launcher together, or copy a step every so many seconds for a quick rhythm.
+
+- The planner shows each launcher as ready, empty, missing or too far away.
+
+- Crouch-use the remote in the air to start the show; Stop is in the menu. Turn on loop for a show that repeats.
+
+- Redstone start: use a spare Launch Pad (no dispenser on it) with an empty hand, pick a show, and wire a lever, button or daylight sensor to it. The show starts each time the power comes on.
+
+Good to know
+
+- Each shot gives the pad a redstone pulse for a tenth of a second, so keep wiring, pistons and lamps away from launch pads: anything touching a pad gets that pulse too.
+
+- Launch Pads carry redstone like stone. Use a separate pad with no dispenser as the start pad, or that dispenser fires one rocket too.
+
+- An empty dispenser is skipped and the rest of the show carries on. A pad in an unloaded chunk is skipped until you come back.
+
+- The show lives on the remote: drop it, store it, hand it to a friend.
+
+Requirements
+
+- Minecraft Bedrock 26.60 or newer. No experimental toggles needed.
+
+- Replaces no vanilla file, so it sits happily beside Actions & Stuff and other packs.
+
+- Tested in single player. If you run shows in multiplayer or on a Realm, tell us in the comments how it goes.
+
+Licence
+
+Free to play in your own worlds, Realms and servers, and to show in videos and streams. Please share the CurseForge link rather than re-uploading.

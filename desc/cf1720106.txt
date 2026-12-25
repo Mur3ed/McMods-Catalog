@@ -1,0 +1,39 @@
+Minecraft Java Roof :
+
++ Bring the classic Java Edition Nether roof to Bedrock.
+
+In Bedrock Edition, the Nether ceiling is sealed off. This addon gives you the Java-style Nether roof, with open space above it so you can walk on top of it.
+
+Features :
+
++ Java-style bedrock ceiling with a flat top and a naturally uneven underside.
+
++ Walkable space above the roof, so you can explore the top of the Nether.
+
++ Lightweight and optimized: chunks are processed only when you're near the ceiling, and each chunk only once
+
++ No setup needed: install it, enter the Nether, and it works automatically
+
+Requirements :
+
++ Minecraft Bedrock "1.21.80 or newer".
+
++ Worlds and servers that support Script API behavior packs.
+
+Installation :
+
+1. Download the "mcaddon" file and open it to import it into Minecraft.
+
+2. Create or edit a world, then activate "Minecraft Java Roof" under "Behavior Packs".
+
+3. Turn on Beta API option on Experience category.
+
+4. Enter the Nether and head up to the roof useing glitch like lader with ender pearls.
+
+Notes :
+
++ The roof is generated chunk by chunk as chunks load, and the changes are "permanent" in your world. Back up your world before using the pack.
+
++ Chunks generated before you installed the pack are also converted once they load.
+
++ You have only 10blocks max high to build.

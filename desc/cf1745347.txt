@@ -1,0 +1,112 @@
+BetterHomeSystem
+
+inspred by random home plugins for java
+
+BisectHosting is an awesome Minecraft Server host for both Bedrock and Java editions!
+
+Their top-tier features include, but are not limited to:
+
+- Multi-Game Hosting: Server hosting for 110+ games with BisectOne.
+
+- One-Click Modpacks: Pre-install 2,300+ Minecraft modpacks automatically.
+
+- 24/7/365 Support: Round-the-clock troubleshooting for your server and mods.
+
+- Premium Performance: Powered by the latest Ryzen hardware.
+
+- Global Network: 21 locations across the globe for low latency.
+
+- Advanced Security: Built-in DDoS protection.
+
+- https://www.bisecthosting.com/Sisso
+
+Starting from just $5.99! Click the link below or use code "sisso" at checkout for 25% off your first month!
+
+commands:
+
+- Tpa | tpamenu | tpask | tprequest | call : opens thge tpa menu
+
+- home | homes | homelist | h : Go to one of your homes
+
+- sethome | sh | seth | addhome | newhome | createhome : sets a home
+
+- delhome | dh | removehome | rmhome | deletehome | delh | remove_home : deletes a home
+
+- listhomes | listhome | homeslist | home_list | allhomes : list your homes
+
+- spawn | sp | gospawn | gotospawn : go to spawn
+
+- rtp | randomtp | wild | randomteleport | rtpwild | survival : teleport to a random area
+
+- hshelp | hsh : sjow all commands
+
+Admin commands:
+
+- adminhomes : see the homes of ALL players
+
+- hsconfig : edit settings
+
+- hsreload : reload settngs
+
+- setspawn | setsp : set default spawn for /spawn
+
+CONFIG
+
+you can edit:
+
+- enable disable any command
+
+- cooldowns on commands
+
+- tp countdown
+
+- tpa requets expiration
+
+- RTP range
+
+- Maximum number of homes
+
+- and way way way more
+(you can edit alot of settings from the config menu but its better to edit config.js)
+
+TPA:
+
+- Tpa works by oppening a GUI
+
+- TPA GUI has 3 buttons:
+
+- TPA : opens TPA menu
+
+- TPA here : opens TPA here menu
+
+- Requests : opens requests menu (accept/deny/cacel TPA or TPA here requests)
+
+RTP:
+
+- Checks within range (default 50000 editable in config) for a safe spot to tp to
+
+- yeah thats it, you can set a cool down for it too
+
+Homes:
+
+- you can set a max home number in config (default 5)
+
+- GUI based, kinda like TPA but diffrent
+
+- standared home system
+
+TP countdowns:
+
+- counts down every second before Tping a player to their destination either with homes or rtp
+
+- default is 5 seconds
+
+- plays sounds (changable but only in config.js fles) when a tp is completed, counting dowm, or canceled
+
+CombatManager Support
+
+- If enabled players in combat can't teleport with /home /rtp or TPA
+
+- enabled by default
+
+- note: some of the combatmanager settings in config.js are unused (specificaly settings that also exist in combatmanager)

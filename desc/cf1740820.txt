@@ -1,0 +1,28 @@
+Atmosphere & sky packs
+I focus on mood and lighting. My packs change:
+
+Features
+
+- Custom skies and atmosphere. Zenith and horizon colour curves are tuned across the full day cycle, with vivid purple and pink sunrises and sunsets. There are separate atmospheres for the global world, the End and the pink (cherry grove) areas.
+
+- Biome-specific looks. About 90 biomes are given their own fog, water colour, sky colour, lighting and atmosphere. This covers the Overworld, Nether, End and cave biomes, including the Cherry Grove, Pale Garden, Mangrove Swamp, Deserts and Mesas.
+
+- Volumetric fog. There are five fog presets (default, desert, End, pink and white) with distance fog, weather fog and height-based volumetric density.
+
+- Lighting. Sun and moon illuminance and colour change through the day. There are four lighting profiles: global, desert, pink and white.
+
+- Cinematic colour grading. Boosted contrast and saturation, separate highlight, midtone and shadow tuning, a warm 6200K white balance and ACES tone mapping.
+
+- Water. Detailed animated waves, caustics and a tuned water-colour profile for lively, clear water.
+
+- Ore textures. Coal, copper, iron, gold, diamond, emerald, lapis, redstone, quartz, nether gold and ancient debris. Each has a normal/heightmap and a metalness-emissive-roughness map, and the deepslate variants are included too.
+
+- Custom sun and moon. Replacement sun, moon-phase and sun textures.
+
+-
+
+Two details I noticed that may need fixing:
+
+- The manifest description ("Biome colours, atmosphere, colour grading, and sunrise/sunset only") doesn't mention the ore textures that are in the pack.
+
+- The water file uses the identifier eternal_unreal:default_water, while the other files use reo: and ms:. You may want to make these consistent.

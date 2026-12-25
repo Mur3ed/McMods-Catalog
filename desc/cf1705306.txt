@@ -1,0 +1,60 @@
+Immortality.
+
+A large cultivation-progression addon for Minecraft Bedrock, built around a Chinese-xianxia-style power ladder, and it doesn't need world Cheats, so achievements stay on.
+
+--UPDATE NOTICE--
+there's actually a lot of new stuff in the addon, but it's once again mostly background work.
+first off, there's now a ragdoll system. that's probbably the biggest singular change in the addon. player only for now, cuz i haven't yet gotten around to making mobs work, but yeah. realragdoll by yebbs69 was the inspiration for this. pretty cool addon, check it out!
+
+less obvious changes:
+* 2 new weapons, the katana and the scythe. both have custom animations.
+* worked on the spear's animations, so check that out(coolest weapon in the game currently imo).
+* the spear and katana also let you block/parry with rmb/use.
+* the soul sea item isn't automatically granted or kept anymore. now it's granted whenever you meditate as long as you don't already have one, and if you drop it it isntantly despawns and you need to meditate again to get it back.
+* when you enter the soul sea, you lose the soul sea item. interact with the obsidian pillar in the middle of your soul to open the menu.
+* there's a new inner demon trial for nascent soul and soul transcendence. it learns, so be warned.
+
+cosmetic/minor changes:
+* the soul sea. at core formation, a transluscent core appears above your pillar. at nascent soul, a soul appears inside the core. rings also appear around the core, the number of rings depending on the quality of the core. at soul transcendence, the core disappears, leaving just the core soul and rings.
+* reworked the water/lava walking ability system. it should work better now.
+* there's a new ancient bloodline, obtained by consuming the sleeper's ichor. find it same way you find the watcher's ichor.
+* qi fall dampening also got revamped.
+
+there are a number of other changes/updates/optimisations/additions, so explore and check them out.
+
+as usual, if you encounter any bugs, please let me know!
+
+Planned for the next update:
+2 abilities; sword control and qi tracking
+One new system; weapon reinforcement
+A sub ability: qi waves: sword, spear, mace
+An ability i'm not sure about yet: qi weapons/tools. main problem is, with the weapon memory system, this feels kinda redundant.
+A new major realm: the seventh realm, immortality
+
+Core progression
+
+- Six realms, four stages each: Body Forging, Qi Gathering, Foundation Establishment, Core Formation, Nascent Soul and Soul Transcendence, each split into Early, Middle, Late and Peak.
+
+- Two meters: a Qi Pool that abilities spend, and a breakthrough meter that only fills once the pool is full.
+
+- How you gain progress: meditation (hold sneak with empty hands, or use a Tome of Meditation), combat, Spirit Stones and Spirit Pills.
+
+- Breakthroughs: minor ones just advance a stage. Major ones are an Inner Demon trial, then a Lightning Tribulation from Qi Gathering onward, which needs open Overworld sky. Totems of Undying can soften it.
+
+- Character variety: each player rolls a Qi Pool size (Small to Very Large), an elemental nature (Fire, Water, Wood, Metal or Thunder) at Foundation Establishment, and possibly a rare physique.
+
+- Fortify Roots: an early-stage roll to upgrade pool size, at 15%, 5% and 0.5% odds.
+
+- Death: you keep your cultivation but lose some breakthrough progress. Unprotected deaths can also drop a sub-stage.
+
+PLEASE NOTE: this addon is not supposed to be played as standalone content. progressing here is heavily reliant on progressing through minecraft normally, except you're a VERY sweaty player.
+
+Abilities and techniques
+
+- Movement and defense: Qi Dash/Step, Ethereal Dodge, and a Power Throttle that caps your own strength.
+
+- Domain and perception: Cultivator's Aura (pressure and sense modes), Cultivator's Sight, Time Stop, and Shadow Garden mist.
+
+- Weapon Memory: one permanent weapon imprint stored in your Soul Sea.
+
+- Five Elements Sutra: comes in Low, Mid and High grades, and

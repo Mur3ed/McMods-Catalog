@@ -1,0 +1,27 @@
+What it does
+SepWorks Debug Screen adds a Java-style debug overlay to Minecraft Bedrock. While the pack is active, live information is shown on screen, including your coordinates, FPS, biome, dimension, facing, rotation, speed, light level, day and time, moon phase, difficulty, gamemode, and what you are looking at.
+Features
+
+- Live debug overlay with coordinates, FPS, biome, dimension, target info and more
+
+- Two-sided layout showing world info on one side and player and target details on the other
+
+- Configurable fields: choose which pieces of information are shown
+
+- Works with stable script APIs, with no Beta APIs or experimental gameplay required
+
+- Simple to use: the overlay appears once the behaviour and resource packs are active
+How to use
+
+- Activate both the SepWorks Debug Screen behaviour pack and resource pack in your world.
+
+- Toggle the overlay with F8 on desktop, or with the button at the top of the screen on mobile.
+
+- To choose which fields are shown, run sepworks:config to open the config menu and pick the options you want.
+Compatibility
+
+- Minecraft Bedrock 26.50 and 26.40
+
+- No Beta APIs or experimental gameplay required
+
+- Works in single-player worlds; the config command does not require cheats

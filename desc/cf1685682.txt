@@ -1,0 +1,47 @@
+Chunk Border + Hitbox (Cyan) Minecraft Bedrock Edition Resource Pack
+
+By dhhBee | Version 1.0.1
+
+DESCRIPTION:
+
+This pack adds a visual cyan wireframe box around your player
+
+character in third-person view, showing your actual hitbox
+
+boundaries. It works by attaching a custom "boxframe" model to
+
+the player entity through the game's render controller system
+
+no mods, scripts, or behavior pack needed, just resource files.
+
+The frame automatically adapts based on what you're doing:
+
+- Standing full-height box around the player
+
+- Sneaking slightly shorter box
+
+- Low pose flattened frame (crawling/swimming)
+
+- Sleeping low, wide frame matching the sleeping hitbox
+
+- Hidden collapses to nothing (e.g. first-person/spectator)
+
+Built entirely with vanilla resource pack tools: a custom
+
+geometry (geometry.boxframe) made of box edges and corner rings,
+
+a matching render controller and material, and Molang-driven
+
+animations that scale/rotate the frame to track the player's
+
+body rotation and pose in real time.
+
+LICENSE:
+
+Free for personal use (worlds, videos, streams) with credit
+
+required. Re-uploading, modifying/redistributing, claiming
+
+authorship, or commercial use are NOT permitted.
+
+2026 dhhBee. All Rights Reserved.

@@ -1,0 +1,73 @@
+Sky Loop Void Teleport System
+
+Sky Loop is a lightweight Minecraft Bedrock addon that prevents players from dying in the void by teleporting them back to the sky. When a player falls below a specific Y-level, the system automatically lifts them back up and provides temporary resistance while falling.
+
+This addon is designed for survival maps, skyblock worlds, minigames, and custom servers where falling into the void should not immediately kill the player.
+
+Showcase
+
+Features
+
+- Automatic teleport when falling into the void
+
+- Smooth teleport animation instead of instant jump
+
+- Temporary Resistance effect while falling
+
+- Works in Overworld, Nether, and The End
+
+- Prevents players from exploiting the effect by jumping on blocks
+
+- Fully automatic system, no commands required
+
+- Lightweight Script API addon
+
+Teleport System
+
+Sky Loop detects when a player reaches a dangerous Y-level and safely teleports them back into the sky.
+
+If the player continues falling without touching the ground, the teleport loop can trigger again automatically.
+
+Dimension | Trigger Height | Teleport Height
+
+Fall Protection
+
+After teleporting to the sky:
+
+- Players receive Resistance Level 200 while falling
+
+- The protection lasts 10 seconds
+
+- If the player touches any block, the protection immediately ends
+
+- If the player reaches the void again before the timer ends, the teleport system resets and activates again
+
+- This prevents damage while falling but avoids exploits such as jumping repeatedly to gain resistance.
+
+Installation
+
+- Download the ".mcpack" file
+
+- Open the file to import it into Minecraft
+
+- Activate the Behavior Pack in your world settings
+
+- Make sure Beta API is enabled
+
+Use Cases
+
+Sky Loop works perfectly for:
+
+- Skyblock maps
+
+- Void survival worlds
+
+- Custom multiplayer servers
+
+- Parkour maps
+
+- Minigames
+
+It ensures players don't permanently die in the void while still maintaining gameplay balance.
+
+The system is designed to be lightweight and runs with minimal impact on performance. It only monitors players and activates the teleport system when necessary.

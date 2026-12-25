@@ -1,0 +1,89 @@
+Aquamarine God Arsenal & Wind Conquest (Bedrock Add-On)
+
+Enter a high-stakes PvP conquest with the Aquamarine God Arsenala complete set of custom aquamarine weapons, tools, armor, wind mobility artifacts, and unique world-locked gear. Only one player in the entire world can own each Aquamarine item, and defeating the current owner in PvP automatically steals ownership!
+
+Core Features
+
+1-Per-World Unique Lock & PvP Stealing
+
+- One Owner Per Item: The very first player to craft or claim an Aquamarine item locks ownership of it in that worldnobody else can hold or craft duplicates.
+
+- PvP Ownership Conquest: Defeating the current owner in PvP combat automatically transfers ownership of all their Aquamarine items to the victor with a server-wide broadcast.
+
+Custom Weapons & Mobility Artifacts
+
+- Aquamarine Wind Mace [Smash & Burst]:
+
+- Wind-Leap Burst (Use Item): Launches you 12 blocks into the air while blasting nearby enemies back for 18 wind damage.
+
+- Aerial Smash (Hit While Falling): Deals 34 base damage + up to +80 bonus fall-height damage, cancels fall damage on impact, and unleashes a 6-block Wind Shockwave.
+
+- Aquamarine God Spear [Infinite Lunge]:
+
+- Tap or hold use to dash endlessly across land or sky with zero cooldown, safe landing, and 24 AoE dash damage.
+
+- Aquamarine Throwing Disc:
+
+- High-speed throwable combat disc that deals 30 impact damage with knockback and drops back on the ground to pick up.
+
+- Aquamarine Wind Charge [+10 Launch]:
+
+- Launches you 10 blocks straight into the air with safe landing (also boosts vanilla Wind Charges to +10 blocks).
+
+- Aquamarine God Scythe & God Sword:
+
+- God Scythe: Deals 38 base damage plus a 3.5-block area sweep attack.
+
+- God Sword: Deals 35 base damage.
+
+Enchantable Tools, Armor & Custom Enchantment
+
+- Full Aquamarine Toolset: God Axe, Pickaxe, Shovel, and Hoeall fully enchantable at an Enchanting Table or Anvil.
+
+- Aquamarine God Armor & God Apple: High-durability enchantable armor set plus an Aquamarine God Apple granting heavy regeneration, resistance, absorption, strength, and speed.
+
+- Enchanted Book: Weaving I (Boots Only):
+
+- Apply to any Boots at an Anvil or Enchanting Table to automatically dissolve cobwebs as you walk, letting you move straight through spiderwebs at full speed.
+
+Crafting Recipes (Crafting Table)
+
+- Aquamarine Wind Mace: 4 Diamond Blocks surrounding 1 Wind Charge, over 1 Breeze Rod.
+
+- Aquamarine Wind Charge: 4 Prismarine Crystals around 1 Wind Charge.
+
+- Aquamarine Throwing Disc: 4 Diamonds around 1 Prismarine Shard.
+
+- Aquamarine God Scythe: 3 Diamond Blocks across the top row, 1 Prismarine Crystal + 1 Diamond Block in the middle row, 1 Stick in the bottom-left.
+
+- Aquamarine God Spear: 1 Diamond Block (top-right), 1 Prismarine Crystal (center), 1 Stick (bottom-left).
+
+- Aquamarine Tools & Armor: Standard tool/armor shapes using Diamond Blocks (or Diamonds for armor) accented with Prismarine Crystals.
+
+- Enchanted Book (Weaving I): 1 Book in the center, 2 Prismarine Crystals (left & right), and 2 String (top & bottom).
+
+- Aquamarine God Apple: 8 Prismarine Crystals around 1 Golden Apple.
+
+Admin & Testing Commands (Requires Cheats ON)
+
+- /function godmode Equips the full Aquamarine Armor set, all weapons/tools, Wind Mace, Wind Charge, Throwing Disc, Weaving Book, God Apples, and god buffs.
+
+- /function mace Gives the Aquamarine Wind Mace.
+
+- /function spear Gives the Aquamarine God Spear [Infinite Lunge].
+
+- /function wind Gives the Aquamarine Wind Charge.
+
+- /function tools Gives all 7 Aquamarine weapons/tools + Throwing Disc.
+
+- /function weaving Gives Enchanted Book: Weaving I + an Anvil.
+
+- /function resetowners Resets all 1-per-world ownership locks back to unclaimed.
+
+Important Installation & World Setup
+
+- Import the .mcaddon file into Minecraft Bedrock.
+
+- Open your World Settings and activate both the Behavior Pack and Resource Pack.
+
+- Scroll down to Experiments in World Settings and turn ON Beta APIs (required for PvP ownership stealin

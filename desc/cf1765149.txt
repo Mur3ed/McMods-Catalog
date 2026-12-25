@@ -1,0 +1,85 @@
+# DARK HARVEST Blood Moon
+
+*(Karanlk Hasat: Kan Ay)*
+
+> *The fields are quiet tonight... far too quiet.*
+
+**Dark Harvest** is an atmospheric **horror addon** for Minecraft Bedrock 1.21+. It draws on the harvest dread of vampire folklore: scarecrows nailed into the fields, altars fed with blood, and nights when the moon rises in red. Nothing in this pack exists without purpose every creature, every sound and every fog serves **the Harvest**.
+
+## Content
+
+### Boss: The Harvester
+
+The Harvester **never spawns naturally**. The only way to call him is to build a **Harvest Altar**, wait for nightfall and perform the ritual with the **Harvest Sickle** in your hand mobile friendly, three ways: tap the altar, long-press the sickle while looking at it, or sneak beside it. He rises from the soil **in front of your eyes, on solid ground** slopes, hills and ditches alike and if he somehow ends up inside a block, he climbs out on his own. The boss bar shows his real name, never "Unknown".
+
+At half health the earth bursts open and corpses claw their way up **phase two begins**. Slay him during a Blood Moon to trigger **THE FINAL HARVEST** finale.
+
+### Creatures (10)
+
+| Creature | What does it do? |
+
+|---|---|
+
+| **Scarecrow** | Stands in the fields, slowly turns with your gaze. Come within 7 blocks at night it WAKES. |
+
+| **The Watcher** | Freezes like a statue in caves while you watch... moves when you don't. |
+
+| **The Whisperer** | Hisses from the dark; strike it and blindness swallows your eyes. |
+
+| **The Buried** | Waits beneath the soil... rises at night. |
+
+| **The Digger** | A walking corpse of dirt. The ground simmers where it spawns. |
+
+| **The Coffin** | Don't approach the closed coffin on the road. It OPENS. |
+
+| **The Mourner** | Weeps in graveyards; darkness crushes everyone near it, and it teleports when struck. |
+
+| **The Reborn** | Collects the debt of every horror you have slain. |
+
+| **Black Crow** | An omen that circles the sky even at noon. |
+
+### Blocks & Items
+
+- **Old Candle** protection zone: ambushes and horror mobs cannot approach it
+
+- **Harvest Altar** the heart of the boss ritual
+
+- **Gravestone + Bone Pile** rare graveyards (~1 per 110 chunks) and buried bone piles generate in the world; gravestones snap to the terrain surface on slopes
+
+- **Harvest Sickle** the cursed scythe that reaps horror creatures
+
+- **Cursed Blade / Ember Amulet / Harvester's Heart** hex, defense and trophy; the Heart is also craftable (an expensive heart-shaped recipe)
+
+### Blood Moon
+
+Some nights (after the first 3 nights, some nights...) the moon rises in blood no random chance, a **predictable calendar**. Red fog falls, war drums pound, blood droplets drift through the air, every horror creature grows stronger and migrates toward the light of your base. **Light your candles. Stay away from the scarecrow.**
+
+---
+
+## Balance intentionally rare
+
+- The boss exists only through the ritual; only **one** Harvester can exist at a time
+
+- All natural spawns are rare: minimal weights, **2848 blocks away** from you, darkness only
+
+- **One creature per type** within 48 blocks duplicates silently vanish
+
+- Player cap: max 2 horror mobs on a normal night, 4 during a Blood Moon
+
+- Every block and item has a crafting recipe
+
+## Changelog highlights (v1.0 r5)
+
+- The Harvester now **always spawns on solid ground**: a surface scanner requires solid floor + 3 blocks of clear air (tries view direction, then the altar's sides, then your own feet) with a post-spawn safety net
+
+- Graveyard gravestones, bone piles and candles **snap to the terrain surface** on slopes no more floating gravestones in newly generated chunks
+
+- Earlier revisions: fixed boss bar name, fixed hitbox suffocation (the bar no longer drains by itself), fully mobile-friendly ritual
+
+## Installation
+
+1. Download and open the `.mcaddon` Minecraft imports both packs automatically
+
+2. Enable **both** the behavior pack and the resource pack in your world
+
+3. **No experiments needed** stable

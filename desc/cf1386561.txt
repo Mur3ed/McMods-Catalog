@@ -1,0 +1,72 @@
+RolesAndTags - Discord-like roles/tags in Minecraft Bedrock
+
+(This addon will likely continue to work even if the game updates, as it doesn't use experiments.)
+
+This addon adds Discord-style roles to Minecraft along with Icons (no resource pack required - built-in emojis!), support for custom roles, priority configuration, and multiple roles per person (the one with highest priority is shown above the player name).
+
+If you want a cheap and extremely good server, check out gravelhost, use my link or the code for 25% off for your purchase.
+
+How It Looks
+
+The tags appear above player names like this:
+
+Player Commands
+
+These commands are available to everyone:
+
+-
+/roles:myrole
+- Check your current role
+
+-
+/roles:list
+- View all available roles
+
+-
+/roles:help
+- Show all available commands
+
+Operator Commands
+
+To access the admin panel and manage roles, you need to be an operator (OP). Use these commands:
+
+-
+/roles:menu
+- Open the role management menu
+
+-
+/roles:assign
+- Assign a role to a player
+
+-
+/roles:remove
+- Remove a role from a player
+
+-
+/roles:create
+- Create a new custom role
+
+-
+/roles:delete
+- Delete a custom role
+
+Some of the menus include:
+
+- There are multiple icons to choose from for any custom roles you want to add.
+
+- You can also select multiple roles and priority
+
+- you can create custom roles
+
+- and more...
+
+That's It, Enjoy!
+
+This Addon Doesn't Disable Achievements :)
+
+If you want to support me and donate a small amount, please consider this one time patreon donation (no subscription or membership)
+Join My Patreon
+
+Join the discord for help and chat:
+
+Areed's Discord Server

@@ -1,0 +1,74 @@
+Dominion Crystal adds a mysterious new ore, the Dark Crystal, and the Crystal Staff, a magic staff that lets you bind creatures to your will. Its first fully custom follower is the Zombie Minion: it walks beside you, fights on its own, and keeps whether it was a baby or an adult, as well as the gear it was wearing.
+
+Whats inside
+
+- Dark Crystal Ore and Deepslate Dark Crystal Ore: new glowing ores that generate underground
+
+- Raw Dark Crystal, Dark Crystal and Block of Dark Crystal
+
+- Crystal Staff: bind creatures, cast the Crystal Bolt and open a control menu
+
+- Zombie Minion: a loyal custom follower with its own AI
+
+- English and Spanish translations
+
+Getting the Dark Crystal
+
+- Find the ore. Dark Crystal Ore generates underground in the Overworld, roughly between Y -60 and Y 24, in newly generated chunks. Mine it with a pickaxe to get 12 Raw Dark Crystals. As a safety net, mining stone (1 in 220) or deepslate (1 in 90) with a pickaxe can also drop one.
+
+- Refine it. Put a Raw Dark Crystal in a brewing stand and use an Echo Shard as the ingredient to brew a Dark Crystal. Raw Dark Crystals do not stack, on purpose.
+
+- Craft the staff. Use this recipe in a crafting table:
+
+[ ] [Amethyst Shard] [Dark Crystal ]
+[ ] [Stick ] [Amethyst Shard]
+[Stick ] [ ] [ ]
+Nine Dark Crystals craft a Block of Dark Crystal, and the block turns back into nine crystals.
+
+Using the Crystal Staff
+
+The staff has 400 durability. Only the Crystal Bolt wears it down (1 point per cast, except in Creative).
+
+- Use on a creature (up to 24 blocks away): binds it to you. You can bind up to 4 creatures. Use the staff on one of your creatures again to release it.
+
+- Use when you are not aiming at a creature to bind (or when binding is turned off): fires the Crystal Bolt: 7 damage plus Slowness II for 3 seconds.
+
+- Sneak + use: opens the control menu. Turn binding, spells, the aura and passive mode on or off, choose what your minions attack, summon or release each bound creature, or unlink them all.
+
+- Hit a creature with the staff in your hand: marks it as the target of your minions (see below).
+
+Zombie Minion
+
+Aim the staff at a zombie to turn it into a Zombie Minion. Unlike other bound creatures, minions use real AI, so they walk, jump and fight naturally.
+
+- Follows you like a tamed pet and catches up if it falls behind
+
+- Attacks the nearest living creature that is not you or another minion, then moves on to the next one
+
+- Choose its targets in the menu: Nearest, Monsters only or Marked target only. Hit a creature with the staff to mark it
+
+- Burns in daylight like a regular zombie, unless it wears a helmet
+
+- Keeps its baby or adult state, and its common armor and weapons (enchantments, durability and custom names are not kept)
+
+- Release it with the staff or from the menu to get a regular zombie back with the same age and gear. Careful: it will be hostile again!
+
+Other creatures
+
+Any other creature can be bound too, except the Ender Dragon, the Wither, the Warden and players. These use an older control system: they follow your gaze or follow you and attack nearby monsters, but they move by being pushed and teleported, so they look much rougher than minions. More minion types are being considered.
+
+Installation
+
+Requires Minecraft Bedrock Edition 1.26.0 or newer.
+
+- Download the .mcaddon file.
+
+- Open it with Minecraft (double-click on Windows, or open it with Minecraft on mobile). Both packs are imported automatically.
+
+- Create a new world (or edit an existing one) and activate both Dominion Crystal BP and Dominion Crystal RP.
+
+The ore only generates in newly generated chunks, so create a new world or explore unexplored areas.
+
+Espanol:
+
+Dominion Crystal anade una misteriosa mena nueva, el Cristal Oscuro, y el Baculo del Cristal, un baculo magico que te permite vincular criaturas a tu voluntad. Su primer seguidor totalmente personalizado es el Zombi esbirro: camina a tu lado, lucha por su cuenta y conserva si era bebe o adulto, ademas del equipo que llev
